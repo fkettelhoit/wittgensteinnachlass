@@ -37,7 +37,7 @@
   var status = root.querySelector(".search-status");
   var results = root.querySelector(".search-results");
   var more = root.querySelector(".search-more");
-  var end = root.querySelector(".search-end"); // more results, clear the search
+  var end = root.querySelector(".search-end"); // more results, clear the search, the syntax
   var mapBox = root.querySelector(".search-map"); // the home page's map (drawn here)
   var lightboxes = root.querySelector(".search-lightboxes");
 
@@ -145,8 +145,51 @@
     );
   }
 
-  function search(body) {
-    return fetch(host + "/indexes/" + encodeURIComponent(index) + "/search", {
+  // The alternatives of a query, separated by "OR" (capitalized, as a word of its own) or "|"
+  // outside quotes: 'Übersicht OR "übersichtliche Darstellung"' -> ["Übersicht",
+  // '"übersichtliche Darstellung"']; a query without them -> [query]. Meilisearch's query
+  // syntax has no OR (only phrases and exclusions), so each alternative is a search of its own
+  // (find, below). See /search-syntax/ (search-syntax.md).
+  function alternatives(q) {
+    var SEP = "\u0000";
+    var s = q
+      .split(/("[^"]*(?:"|$))/) // the quoted phrases at the odd indices
+      .map(function (part, i) {
+        return i % 2 ? part : part.replace(/\|/g, SEP).replace(/(^|\s)OR(?=\s|$)/g, "$1" + SEP);
+      })
+      .join("");
+    return s.split(SEP).map(function (a) { return a.trim(); }).filter(Boolean);
+  }
+
+  // Search for q, with the other parameters in body. Alternatives (above) are searched
+  // together as one federated multi-search, which merges their hits into one list: each remark
+  // once, by relevance and, among equally relevant ones, by body.sort, as for a single query.
+  // Its paging (page/hitsPerPage or limit), counts (totalHits, totalPages) and document facet
+  // are those of the merged list, so the response reads like a single search's.
+  function find(q, body) {
+    var alts = alternatives(q);
+    if (alts.length < 2) return post("/indexes/" + encodeURIComponent(index) + "/search", Object.assign({ q: alts[0] || q }, body));
+    var federation = {};
+    var each = {}; // the parameters of every alternative's search
+    Object.keys(body).forEach(function (k) {
+      if (k === "page" || k === "hitsPerPage" || k === "limit" || k === "offset") {
+        federation[k] = body[k];
+      } else if (k === "facets") {
+        federation.facetsByIndex = {};
+        federation.facetsByIndex[index] = body.facets;
+        federation.mergeFacets = {};
+      } else {
+        each[k] = body[k];
+      }
+    });
+    return post("/multi-search", {
+      federation: federation,
+      queries: alts.map(function (a) { return Object.assign({ indexUid: index, q: a }, each); }),
+    });
+  }
+
+  function post(path, body) {
+    return fetch(host + path, {
       method: "POST",
       headers: { "Content-Type": "application/json", Authorization: "Bearer " + key },
       body: JSON.stringify(body),
@@ -164,10 +207,13 @@
     return 'language = "' + currentLang() + '"';
   }
 
-  // Worded like a Nachlass Map view's count of its remarks (tools/map/map.py).
-  function summary(total, docs) {
-    return total.toLocaleString("en") + (total === 1 ? " remark" : " remarks") +
-      " in " + docs + " of " + (root.dataset.documents || "all") + " documents.";
+  // The count of the results, worded like a Nachlass Map view's count of its remarks
+  // (tools/map/map.py).
+  function showCount(q, total, docs) {
+    status.textContent = total
+      ? total.toLocaleString("en") + (total === 1 ? " remark" : " remarks") +
+        " in " + docs + " of " + (root.dataset.documents || "all") + " documents."
+      : "No results for “" + q + "”.";
   }
 
   // No search: no results, and the map (if any) without marks.
@@ -207,7 +253,6 @@
   // One page of the list. The first also counts the documents with hits (a facet).
   function listPage(q, page) {
     var body = {
-      q: q,
       hitsPerPage: PAGE,
       page: page,
       filter: langFilter(),
@@ -219,11 +264,11 @@
       highlightPostTag: CLOSE,
     };
     if (page === 1) body.facets = ["doc"];
-    return search(body).catch(function (err) {
+    return find(q, body).catch(function (err) {
       // An index without the orderings' fields (before its next reindex): by relevance only.
       if (err.status !== 400) throw err;
       delete body.sort;
-      return search(body);
+      return find(q, body);
     });
   }
 
@@ -250,12 +295,11 @@
     lightboxes.innerHTML = "";
     boxes = {};
     list = { q: q, page: 1 };
+    showCount(q, data.totalHits, Object.keys((data.facetDistribution || {}).doc || {}).length);
     if (!data.totalHits) {
-      status.textContent = "No results for “" + q + "”.";
       if (more) more.hidden = true;
       return;
     }
-    status.textContent = summary(data.totalHits, Object.keys((data.facetDistribution || {}).doc || {}).length);
     appendList(data);
   }
 
@@ -463,7 +507,7 @@
   // Every hit (the index's maxTotalHits is above the number of remarks, see
   // tools/search-index), and of each only where it is: no snippets or highlights.
   function allHits(q) {
-    return search({ q: q, limit: 200000, filter: langFilter(), attributesToRetrieve: ["doc", "fragment"] });
+    return find(q, { limit: 200000, filter: langFilter(), attributesToRetrieve: ["doc", "fragment"] });
   }
 
   function unmark() {
@@ -491,10 +535,24 @@
     if (more) more.hidden = true;
     if (embedded) showPageMap(true);
     else mapBox.hidden = false;
-    status.textContent = hits.length ? summary(hits.length, Object.keys(docs).length) : "No results for “" + q + "”.";
+    showCount(q, hits.length, Object.keys(docs).length);
   }
 
   // --- Searching ---------------------------------------------------------------------------
+
+  // A link to a search ending in #search (the examples on /search-syntax/) glides down to it
+  // once its results are shown: before them the page may be too short to scroll that far
+  // (while searching, the rest of the home page is hidden). No element has that id, so the
+  // browser itself does not jump there first.
+  var glide = window.location.hash === "#search";
+
+  function glideToSearch() {
+    var still = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    window.scrollTo({
+      top: Math.max(0, root.getBoundingClientRect().top + window.scrollY - 32),
+      behavior: still ? "auto" : "smooth",
+    });
+  }
 
   var latest = 0;
   function runQuery() {
@@ -515,6 +573,8 @@
         if (seq !== latest) return;
         if (asMap) showMap(q, data);
         else showList(q, data);
+        if (glide) glideToSearch();
+        glide = false;
       })
       .catch(function () {
         if (seq === latest) {

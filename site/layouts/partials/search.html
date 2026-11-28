@@ -37,6 +37,9 @@
   <input type="search" class="search-input" autocomplete="off" spellcheck="false"{{ if not $on }} hidden{{ end }}
          aria-label="Search Wittgenstein’s writings" placeholder="Search the Nachlass…">
   <span class="search-field-icon" aria-hidden="true"><svg viewBox="0 0 16 16"><circle cx="6.5" cy="6.5" r="4.75" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M10 10l4.5 4.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></span>
+  {{- /* A "?" in a ring at the end of the box (drawn like the magnifying glass), to the page
+    explaining the search's syntax (phrases, exclusions, OR; search-syntax.md). */}}
+  <span class="search-help"><a href="/search-syntax/" title="Search syntax" aria-label="Search syntax"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.75" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="8" y="12" text-anchor="middle" fill="currentColor">?</text></svg></a></span>
   </span>
   {{- end }}
   {{- if or $langs $map }}
@@ -58,7 +61,8 @@
   <div class="search-map" hidden></div>
   {{- end }}
   <p class="search-end" hidden><span class="search-more" hidden><button type="button">Show more results</button></span>
-    {{- "" }}<span class="search-clear"><button type="button">Clear results</button></span></p>
+    {{- "" }}<span class="search-clear"><button type="button">Clear results</button></span>
+    {{- "" }}<span class="search-syntax"><a href="/search-syntax/">See search syntax</a></span></p>
   <div class="search-lightboxes"></div>
   {{- end }}
 </div>

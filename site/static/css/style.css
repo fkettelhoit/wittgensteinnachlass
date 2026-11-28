@@ -1064,6 +1064,46 @@ body.bilingual {
   }
 }
 
+/* The search's syntax (/search-syntax/, from search-syntax.md), laid out like the sigils: an
+  example search, linked to its results, then what it does. Long examples wrap in their
+  column; on narrow screens the explanation goes below its example. */
+.syntax {
+  display: grid;
+  grid-template-columns: fit-content(45%) 1fr;
+  gap: 1rem 1.5rem;
+  margin: 2rem 0;
+
+  & dt,
+  & dd {
+    line-height: 1.75;
+  }
+
+  & dt {
+    font-weight: bold;
+  }
+
+  & dd {
+    margin: 0;
+  }
+
+  & dt a {
+    color: var(--color-text);
+  }
+
+  & dt a:hover {
+    color: var(--color-link);
+  }
+
+  @media (width < 40rem) {
+    grid-template-columns: 1fr;
+    gap: 0.25rem;
+
+    & dd + dt {
+      margin-top: 1rem;
+    }
+  }
+}
+
 /* The "?" after a work's sigil, linking to its explanation on /sigils/ (sigil-help.html). */
 a.sigil-help {
   margin-left: 0.1em;
@@ -1258,7 +1298,8 @@ a.sigil-help {
   line-height: 1.5;
   width: 100%;
   box-sizing: border-box;
-  padding: 0.125rem 0;
+  /* Room at the end for the "?" (.search-help). */
+  padding: 0.125rem 1em 0.125rem 0;
   margin: 0 0 0.5rem 0;
   color: var(--color-text);
   background: transparent;
@@ -1283,6 +1324,37 @@ a.sigil-help {
   /* Room for the magnifying glass before the placeholder (below). */
   &:placeholder-shown {
     padding-left: 0.9em;
+  }
+}
+
+/* The "?" in a ring at the end of the box, linking to /search-syntax/: on the box's line,
+   drawn like the magnifying glass at its start (.search-field-icon), in its colour. */
+.search-help {
+  position: absolute;
+  top: 0;
+  right: 0;
+  font-size: 1.125rem;
+  line-height: 1.5;
+  padding-top: 0.125rem;
+
+  & a {
+    color: var(--color-margin-link);
+    text-decoration: none;
+  }
+
+  & a:hover {
+    color: var(--color-link);
+  }
+
+  & svg {
+    width: 0.95em;
+    height: 0.95em;
+    vertical-align: -0.15em;
+  }
+
+  & text {
+    font-family: var(--font-body);
+    font-size: 11.5px;
   }
 }
 

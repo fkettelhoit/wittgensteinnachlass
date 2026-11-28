@@ -166,6 +166,21 @@ if [ -f "$ABOUT_SRC" ]; then
   } > "$CONTENT_DIR/about/_index.md"
 fi
 
+# Create the page explaining the search's syntax at /search-syntax (linked from the search box)
+SEARCH_SYNTAX_SRC="$SCRIPT_DIR/../search-syntax.md"
+if [ -f "$SEARCH_SYNTAX_SRC" ]; then
+  mkdir -p "$CONTENT_DIR/search-syntax"
+  {
+    echo "---"
+    echo "title: \"Search Syntax\""
+    echo "layout: about"
+    echo "---"
+    echo ""
+    # Drop the leading "# Search Syntax" (title comes from the layout's <h1>).
+    tail -n +2 "$SEARCH_SYNTAX_SRC"
+  } > "$CONTENT_DIR/search-syntax/_index.md"
+fi
+
 # Generate bilingual pages for documents with English translations
 en_count=0
 if [ -d "$EN_DIR" ]; then
