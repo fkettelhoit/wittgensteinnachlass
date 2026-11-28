@@ -207,13 +207,29 @@
     return 'language = "' + currentLang() + '"';
   }
 
+  // Every word of a search (of each alternative) is required (Meilisearch's matchingStrategy
+  // "all"), so the count, the list and the map are exactly the remarks with all of them. Only
+  // if no remark has them all is the search repeated with "frequency", which leaves out words
+  // until there are results, the most common ones first (e.g. for a quotation that differs by
+  // a word): the result says so (data.fallback, see showCount). run(strategy) searches.
+  function allOrSome(run) {
+    return run("all").then(function (data) {
+      if (data.totalHits || (data.hits || []).length) return data;
+      return run("frequency").then(function (some) {
+        some.fallback = !!(some.totalHits || (some.hits || []).length);
+        return some.fallback ? some : data;
+      });
+    });
+  }
+
   // The count of the results, worded like a Nachlass Map view's count of its remarks
-  // (tools/map/map.py).
-  function showCount(q, total, docs) {
-    status.textContent = total
-      ? total.toLocaleString("en") + (total === 1 ? " remark" : " remarks") +
-        " in " + docs + " of " + (root.dataset.documents || "all") + " documents."
-      : "No results for “" + q + "”.";
+  // (tools/map/map.py); for the fallback above, with what it is.
+  function showCount(q, total, docs, fallback) {
+    var count = total.toLocaleString("en") + (total === 1 ? " remark" : " remarks") +
+      " in " + docs + " of " + (root.dataset.documents || "all") + " documents";
+    if (!total) status.textContent = "No results for “" + q + "”.";
+    else if (fallback) status.textContent = count + ", none with all the words.";
+    else status.textContent = count + ".";
   }
 
   // No search: no results, and the map (if any) without marks.
@@ -247,12 +263,14 @@
   // --- As list -----------------------------------------------------------------------------
 
   var PAGE = 100;
-  var list = null; // the current list: {q, page}
+  var list = null; // the current list: {q, page, strategy}
   var boxes = {}; // facsimile lightboxes already on the page
 
-  // One page of the list. The first also counts the documents with hits (a facet).
-  function listPage(q, page) {
+  // One page of the list (with a matching strategy, see allOrSome). The first also counts
+  // the documents with hits (a facet).
+  function listPage(q, page, strategy) {
     var body = {
+      matchingStrategy: strategy,
       hitsPerPage: PAGE,
       page: page,
       filter: langFilter(),
@@ -294,8 +312,8 @@
     results.innerHTML = "";
     lightboxes.innerHTML = "";
     boxes = {};
-    list = { q: q, page: 1 };
-    showCount(q, data.totalHits, Object.keys((data.facetDistribution || {}).doc || {}).length);
+    list = { q: q, page: 1, strategy: data.fallback ? "frequency" : "all" };
+    showCount(q, data.totalHits, Object.keys((data.facetDistribution || {}).doc || {}).length, data.fallback);
     if (!data.totalHits) {
       if (more) more.hidden = true;
       return;
@@ -308,7 +326,7 @@
       if (!list) return;
       var mine = list;
       more.hidden = true;
-      listPage(mine.q, mine.page + 1)
+      listPage(mine.q, mine.page + 1, mine.strategy)
         .then(function (data) {
           if (list !== mine) return; // another search or ordering since
           mine.page = data.page;
@@ -506,8 +524,13 @@
 
   // Every hit (the index's maxTotalHits is above the number of remarks, see
   // tools/search-index), and of each only where it is: no snippets or highlights.
-  function allHits(q) {
-    return find(q, { limit: 200000, filter: langFilter(), attributesToRetrieve: ["doc", "fragment"] });
+  function allHits(q, strategy) {
+    return find(q, {
+      matchingStrategy: strategy,
+      limit: 200000,
+      filter: langFilter(),
+      attributesToRetrieve: ["doc", "fragment"],
+    });
   }
 
   function unmark() {
@@ -535,7 +558,7 @@
     if (more) more.hidden = true;
     if (embedded) showPageMap(true);
     else mapBox.hidden = false;
-    showCount(q, hits.length, Object.keys(docs).length);
+    showCount(q, hits.length, Object.keys(docs).length, data.fallback);
   }
 
   // --- Searching ---------------------------------------------------------------------------
@@ -566,8 +589,8 @@
     var seq = ++latest;
     var asMap = root.dataset.map && currentView() !== "list";
     var request = asMap
-      ? Promise.all([allHits(q), loadMap()]).then(function (r) { return r[0]; })
-      : listPage(q, 1);
+      ? Promise.all([allOrSome(function (s) { return allHits(q, s); }), loadMap()]).then(function (r) { return r[0]; })
+      : allOrSome(function (s) { return listPage(q, 1, s); });
     request
       .then(function (data) {
         if (seq !== latest) return;
