@@ -41,11 +41,12 @@ The site is built for one of two Hugo environments: **production** hides the not
 - **`make production`** / **`make staging`** -- full build from scratch: generates visualizations, covers, ebooks, PDFs, then builds the Hugo site for that environment. Run this after a fresh checkout or when the source markdown changed.
 - **`make quick`** -- rebuilds only the Hugo content and site for staging (skips covers, ebooks, PDFs, visualizations; assumes they already exist). Useful for iterating on site templates or CSS. Add `ENV=production` (`make quick ENV=production`) to re-render the production layouts (translations hidden) without regenerating assets.
 - **`make serve`** -- live local preview with auto-reload, using the staging environment (translations visible). Add `ENV=production` (`make serve ENV=production`) to preview the production layouts (translations hidden).
+- **`make -o content serve`** -- the same preview without regenerating the Hugo content first (`-o content` tells make to treat `content` as up to date), so it skips the content rebuild (about 10 s, more when the Nachlass Map has to be made anew). Use it whenever `site/content` is current, i.e. `md/` and `md-en/` haven't changed since the last `make content`/`serve`/`quick`.
 - **`make deploy`** -- rebuilds Hugo content, runs a production Hugo build, and deploys via `tools/deploy_site.sh`. Does _not_ regenerate assets -- run `make production` first if covers, ebooks, or PDFs changed.
 - **`make production deploy`** -- full rebuild followed by deployment.
-- **`make similar`** -- recomputes the textually similar remarks in `similar/similar.tsv` (no LLM, takes a few seconds). Run after the German sources changed and commit the result.
+- **`make similar`** -- recomputes the textually similar remarks in `similar/similar.tsv` (no LLM, takes a few seconds). Generated, not committed: `make content` and `make viz` run it first, so the version links and visualizations always match `md/`.
 
-Pushing to `main` triggers `.github/workflows/deploy.yml`, which regenerates everything from source and deploys to the Bunny CDN. Generated artifacts (`covers/`, `viz/`, `epub/`, `pdf/`, `graphics-cropped/`, `site/content`, `site/public`) are not committed. The deploy is gated by `make check` and the licensed SangBleu fonts are pulled read-only from the CDN at build time, never overwritten by the deploy.
+Pushing to `main` triggers `.github/workflows/deploy.yml`, which regenerates everything from source and deploys to the Bunny CDN. Generated artifacts (`covers/`, `viz/`, `epub/`, `pdf/`, `graphics-cropped/`, `similar/similar.tsv`, `site/content`, `site/public`) are not committed. The deploy is gated by `make check` and the licensed SangBleu fonts are pulled read-only from the CDN at build time, never overwritten by the deploy.
 
 Translations require [Ollama](https://ollama.com/) running locally. The translate tool uses git history to detect which German remarks changed since the last translation.
 
@@ -65,6 +66,7 @@ The `tools/` directory contains tools for processing and publishing the Nachlass
 - **[graphics](tools/graphics/)** -- crops raw A4-sized SVG drawings to their content bounding box and converts text to paths. Output goes to `graphics-cropped/` and is used by the ebooks and pdfs tools.
 - **[ebooks](tools/ebooks/)** -- generates EPUB ebooks from markdown files using Pandoc. Multi-part works are merged into a single volume with chapter navigation.
 - **[pdfs](tools/pdfs/)** -- generates PDF files from markdown files using Pandoc and WeasyPrint, with embedded TeX Gyre Pagella and SangBleu Empire fonts.
+- **[map](tools/map/)** -- generates the Nachlass Map at `/map/`: every remark as a small block, highlighting published remarks, the remarks of each major work, or the remarks on a theme (run by `tools/build_site.sh`, which keeps it in `site/.map-cache/` and only makes it anew when `md/`, `similar/similar.tsv` or the map's scripts changed).
 - **[similar](tools/similar/)** -- finds textually similar remarks (mostly other versions of the same remark) across all manuscripts and typescripts. Output goes to `similar/similar.tsv`, which the site build shows as links to other versions in the margin of each remark.
 - **[translate](tools/translate/)** -- translates German markdown files to English using Ollama (local LLM) or the DeepL API, with glossary support, automatic verification, and sibling document reuse. Output goes to `md-en/`.
 
@@ -103,8 +105,16 @@ The following HTML elements appear inline within paragraph text:
 
 The transcriptions use the remark numbering established by the Bergen Nachlass Edition. The facsimile images linked from the remark headings are provided by the Wren Library at Trinity College Cambridge, the Austrian National Library, and other institutions.
 
-Most of the drawings and diagrams in the `graphics/` directory come from the [Wittgenstein Nachlass Graphics](https://nachlass-graphics.wittgensteinproject.org/w/index.php/Project:About) project of the Ludwig Wittgenstein Project. These are released under a [Creative Commons Attribution-NonCommercial 4.0 International](https://creativecommons.org/licenses/by-nc/4.0/) license. When reusing these images, please credit the Wittgenstein Nachlass Graphics project and the Ludwig Wittgenstein Project.
+Most of the drawings and diagrams in the `graphics/` directory come from the [Wittgenstein Nachlass Graphics](https://nachlass-graphics.wittgensteinproject.org/w/index.php/Project:About) project of the Ludwig Wittgenstein Project. These are released under a [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/) license. When reusing these images, please credit the Wittgenstein Nachlass Graphics project and the Ludwig Wittgenstein Project.
 
-A small number of generated graphics (filenames starting with `gen-`) are programmatically produced and are not part of the Nachlass Graphics project. These are released under the same [Creative Commons Attribution-NonCommercial 4.0 International](https://creativecommons.org/licenses/by-nc/4.0/) license.
+A small number of generated graphics (filenames starting with `gen-`) are programmatically produced and are not part of the Nachlass Graphics project. These are released under the same [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/) license.
 
 Wittgenstein's writings are in the public domain in most jurisdictions, including the European Union and countries that apply a 70-year post mortem auctoris term (Wittgenstein died in 1951). In jurisdictions where the works remain under copyright, the rights are held by the Trustees of the Estate of the late Ludwig Wittgenstein, managed through Trinity College, Cambridge. Users should verify the copyright status of these works in their own jurisdiction before reproducing or distributing them.
+
+## License
+
+Unless otherwise noted, the contents of this repository (the transcriptions and translations, the code, and the website) are released under [Creative Commons Zero 1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/) (see [`LICENSE`](LICENSE)). The exceptions are:
+
+- the graphics in `graphics/` (see above), which are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/);
+- the TeX Gyre Pagella fonts in `site/fonts/tex-gyre/`, which are licensed under the [GUST Font License](https://www.gust.org.pl/projects/e-foundry/licenses);
+- Wittgenstein's writings themselves, whose copyright status is described above.

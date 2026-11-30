@@ -57,8 +57,8 @@ deploy: content
 
 # --- Build steps ------------------------------------------------------------
 
-# Hugo content (needs md/ + md-en/)
-content:
+# Hugo content (needs md/ + md-en/, and similar/similar.tsv for the version links)
+content: similar
 	tools/build_site.sh
 
 check-fonts:
@@ -69,13 +69,17 @@ check-fonts:
 		exit 1; \
 	fi
 
-# Visualizations (independent, needs only md/ + similar/similar.tsv)
-viz:
+# Visualizations (needs md/ + similar/similar.tsv)
+viz: similar
 	cd tools/visualize && cargo run --release -- --all --all-docs --all-similar
 
 # Covers (independent, needs only md/)
 covers:
 	cd tools/covers && cargo run --release -- --all $(COVERS_FLAGS) \
+		--font-bold "$(COVERS_FONT_DIR)/SangBleuEmpire-Bold-WebS.ttf" \
+		--font-regular "$(COVERS_FONT_DIR)/SangBleuEmpire-Regular-WebS.ttf"
+	# The works with their English titles, for the German/English home page.
+	cd tools/covers && cargo run --release -- --all --english --output ../../covers/en $(COVERS_FLAGS) \
 		--font-bold "$(COVERS_FONT_DIR)/SangBleuEmpire-Bold-WebS.ttf" \
 		--font-regular "$(COVERS_FONT_DIR)/SangBleuEmpire-Regular-WebS.ttf"
 
@@ -106,14 +110,15 @@ verify:
 
 # Build-broken gate: fail if English translations are missing, stale (German changed
 # since the translation was last committed), or fail quality verification. Read-only,
-# no LLM. Requires full git history.
+# no LLM. Requires full git history. Docs with no md-en/ file at all are skipped.
 check:
 	cd tools/translate && cargo run --release -- check
 
 # --- Misc -------------------------------------------------------------------
 
 # Find textually similar remarks across all manuscripts and typescripts and write them
-# to similar/similar.tsv (committed). Run by hand after the German sources changed.
+# to similar/similar.tsv (generated, not committed). Derived from md/ alone, so `content`
+# and `viz` regenerate it on every build (a few seconds) and it is never stale.
 similar:
 	cd tools/similar && cargo run --release
 

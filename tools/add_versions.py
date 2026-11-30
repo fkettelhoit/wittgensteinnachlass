@@ -8,10 +8,10 @@ Writes a copy of every Ms-*/Ts-* document and W-* work from <md-dir> to <out-dir
 with an HTML block inserted at the start of each remark that has versions (in works,
 the versions of the remark's source remark):
 
-    <nav class="versions"><a …>←172</a> <details><summary>+4</summary><a …>≈213</a>…</details></nav>
+    <nav class="versions"><a …>←172</a> <details><summary>+4</summary><a …>↔213</a>…</details></nav>
 
 The first entry of the remark's chronology is always visible; the rest are behind
-`+N`. Entries are ordered earlier (←), concurrent (≈), later (→), and by date within
+`+N`. Entries are ordered earlier (←), of uncertain order (↔), later (→), and by date within
 each group. Labels drop the Ms-/Ts- prefix; a document that occurs more than once in
 a remark's list gets a superscript index. The page template moves the block from the
 remark body into the heading, i.e. the margin column with the work references.
@@ -41,7 +41,15 @@ import re
 import sys
 from collections import defaultdict
 
-MIN_SCORE = 0.7
+
+
+def load_min_score(similar_path):
+    """The minimum score of a pair of similar remarks shown anywhere on the site:
+    similar/min-score.txt, next to similar.tsv (shared with tools/visualize)."""
+    path = os.path.join(os.path.dirname(similar_path), "min-score.txt")
+    with open(path, encoding="utf-8") as f:
+        return float(f.read().strip())
+
 # Minimum number of a document's remarks with versions in another document for a
 # visualization of the pair (tools/visualize: MIN_SIMILAR_VIZ).
 MIN_SIMILAR_VIZ = 10
@@ -50,16 +58,18 @@ FAC_SPAN = re.compile(r'<span class="fac">(.*?)</span>')
 FAC_LINK = re.compile(r"\[((?:\\.|[^\]\\])*)\]\((https?://[^)]+)\)")
 WORK_SOURCE = re.compile(r"^### \[((?:Ms|Ts)-[^\]]+)\]\(/")
 
-ARROWS = {"earlier": "←", "concurrent": "≈", "later": "→"}
-TITLES = {"earlier": "Earlier version", "concurrent": "Concurrent version", "later": "Later version"}
-GROUP_ORDER = {"earlier": 0, "concurrent": 1, "later": 2}
+ARROWS = {"earlier": "←", "uncertain": "↔", "later": "→"}
+TITLES = {"earlier": "Earlier version", "uncertain": "Version of uncertain order", "later": "Later version"}
+GROUP_ORDER = {"earlier": 0, "uncertain": 1, "later": 2}
 
 
 def remark_id(fac):
     """A document remark's heading id, as site/layouts/_default/_markup/render-heading.html
     derives it from all facsimile labels in the `fac` span, linked or not:
     `[1r\\[2\\]](url),1v\\[1\\]` → `1r-2--1v-1`."""
-    text = FAC_LINK.sub(lambda m: m.group(1), fac).replace("\\[", "[").replace("\\]", "]")
+    # (A link starts at an unescaped bracket: in `74av\\[4\\],[75r\\[1\\]](url)` the link is the
+    # second label only.)
+    text = re.sub(r"(?<!\\)" + FAC_LINK.pattern, lambda m: m.group(1), fac).replace("\\[", "[").replace("\\]", "]")
     return re.sub(r"[\[.]", "-", text.replace("]", "")).replace(",", "--").lower() or None
 
 
@@ -69,32 +79,38 @@ def date_base(siglum):
     return m.group(1) if m else siglum
 
 
+def page_refs(heading):
+    """The siglum part after the comma (`118[2]et119[1]`) of a remark heading, exactly as
+    tools/similar (parse.rs, page_refs) derives it: every facsimile label in the `fac`
+    span, linked or not (`XVIII-134-1\\[1\\],[XVIII-134-2\\[1\\]](url)`)."""
+    fac = FAC_SPAN.search(heading)
+    if not fac:
+        return ""
+    labels = []
+    for label in fac.group(1).split(","):
+        if label.startswith("[") and "](" in label:
+            label = label[1:label.index("](")]
+        labels.append(label.replace("\\[", "[").replace("\\]", "]"))
+    return "et".join(labels)
+
+
 def parse_remarks(md_dir, docs):
     """siglum → dict(doc, fragment, date_key, pos), mirroring tools/similar (sigla)
     and tools/search-index (fragments)."""
     remarks = {}
     pos = 0
     for doc in docs:
-        seen_sigla = defaultdict(int)
         with open(os.path.join(md_dir, doc + ".md"), encoding="utf-8") as f:
             for line in f:
                 if not line.startswith("### "):
                     continue
                 heading = line[4:].rstrip("\n")
                 fac = FAC_SPAN.search(heading)
-                labels = [
-                    m.group(1).replace("\\[", "[").replace("\\]", "]")
-                    for m in FAC_LINK.finditer(fac.group(1) if fac else heading)
-                ]
                 fragment = remark_id(fac.group(1)) if fac else None
-                # Siglum, exactly as tools/similar assigns it.
-                siglum = f"{doc},{'et'.join(labels)}"
-                seen_sigla[siglum] += 1
-                n = seen_sigla[siglum]
-                key = (date_base(siglum), n - 1)
-                if n > 1:
-                    siglum = f"{siglum}-{n}"
-                remarks[siglum] = {"doc": doc, "fragment": fragment, "date_key": key, "pos": pos}
+                siglum = f"{doc},{page_refs(heading)}"
+                # The parser guarantees unique sigla (tools/similar asserts it too).
+                assert siglum not in remarks, f"siglum occurs twice: {siglum}"
+                remarks[siglum] = {"doc": doc, "fragment": fragment, "date_key": date_base(siglum), "pos": pos}
                 pos += 1
     return remarks
 
@@ -226,19 +242,20 @@ def published_docs(md_dir, docs):
 
 
 def load_dates(path):
-    dates = defaultdict(list)
+    """siglum → (start, end), or None for undated remarks (md/dates.tsv, one row per remark)."""
     with open(path, encoding="utf-8") as f:
-        for row in csv.DictReader(f, delimiter="\t"):
-            dates[row["siglum"]].append((row["start"], row["end"]) if row["start"] else None)
-    return dates
+        return {
+            row["siglum"]: (row["start"], row["end"]) if row["start"] else None
+            for row in csv.DictReader(f, delimiter="\t")
+        }
 
 
-def load_versions(path):
-    """siglum → [(other siglum, group)] for pairs at or above MIN_SCORE."""
+def load_versions(path, min_score):
+    """siglum → [(other siglum, group)] for pairs at or above min_score."""
     versions = defaultdict(list)
     with open(path, encoding="utf-8") as f:
         for row in csv.DictReader(f, delimiter="\t"):
-            if float(row["score"]) < MIN_SCORE:
+            if float(row["score"]) < min_score:
                 continue
             a, b, order = row["a"], row["b"], row["order"]
             if order == "<":
@@ -248,8 +265,8 @@ def load_versions(path):
                 versions[a].append((b, "earlier"))
                 versions[b].append((a, "later"))
             else:
-                versions[a].append((b, "concurrent"))
-                versions[b].append((a, "concurrent"))
+                versions[a].append((b, "uncertain"))
+                versions[b].append((a, "uncertain"))
     return versions
 
 
@@ -259,10 +276,7 @@ def short_name(doc):
 
 def nav_html(entries, remarks, dates, first_line=False):
     def date_of(siglum):
-        base, occurrence = remarks[siglum]["date_key"]
-        ranges = dates.get(base, [])
-        d = ranges[occurrence] if occurrence < len(ranges) else (ranges[0] if ranges else None)
-        return d or ("99999999", "99999999")
+        return dates.get(remarks[siglum]["date_key"]) or ("99999999", "99999999")
 
     entries = [(s, g) for s, g in entries if s in remarks and remarks[s]["fragment"]]
     entries.sort(key=lambda e: (GROUP_ORDER[e[1]], date_of(e[0]), remarks[e[0]]["pos"]))
@@ -276,7 +290,7 @@ def nav_html(entries, remarks, dates, first_line=False):
     links = []
     for s, group in entries:
         r = remarks[s]
-        label = ARROWS[group] + short_name(r["doc"])
+        label = f'<span class="arrow">{ARROWS[group]}</span>{short_name(r["doc"])}'
         if per_doc[r["doc"]] > 1:
             index[r["doc"]] += 1
             label += f"<sup>{index[r['doc']]}</sup>"
@@ -304,7 +318,7 @@ def main():
     published = published_docs(md_dir, docs)
     linkable = {s: r for s, r in remarks.items() if r["doc"] in published}
     dates = load_dates(os.path.join(md_dir, "dates.tsv"))
-    versions = load_versions(similar_path)
+    versions = load_versions(similar_path, load_min_score(similar_path))
 
     works = sorted(f[:-3] for f in os.listdir(md_dir) if re.match(r"^W-.*\.md$", f))
 
@@ -315,29 +329,20 @@ def main():
     summaries = 0
     for name in docs + works:
         is_work = name.startswith("W-")
-        seen_sigla = defaultdict(int)
         out = []
         with open(os.path.join(md_dir, name + ".md"), encoding="utf-8") as f:
             for line in f:
                 out.append(line)
                 if not line.startswith("### "):
                     continue
-                fac = FAC_SPAN.search(line)
-                labels = [
-                    m.group(1).replace("\\[", "[").replace("\\]", "]")
-                    for m in FAC_LINK.finditer(fac.group(1) if fac else line)
-                ]
                 if is_work:
                     # A work remark is its source remark: `### [Ts-227a](/ts-227a/#1.1) …`
                     source = WORK_SOURCE.match(line)
                     if not source:
                         continue
-                    siglum = f"{source.group(1)},{'et'.join(labels)}"
+                    siglum = f"{source.group(1)},{page_refs(line)}"
                 else:
-                    siglum = f"{name},{'et'.join(labels)}"
-                    seen_sigla[siglum] += 1
-                    if seen_sigla[siglum] > 1:
-                        siglum = f"{siglum}-{seen_sigla[siglum]}"
+                    siglum = f"{name},{page_refs(line)}"
                 # A heading that starts with a link has references in the work column:
                 # works on document pages, the source document on work pages.
                 first_line = not line.startswith("### [")

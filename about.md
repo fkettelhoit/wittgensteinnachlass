@@ -1,6 +1,6 @@
 # About
 
-This website aims to provide a reader-friendly electronic edition of the (late) writings from Ludwig Wittgenstein’s _Nachlass_.
+This website aims to provide a reader-friendly electronic edition of the writings from Ludwig Wittgenstein’s _Nachlass_.
 
 It consists of a set of normalized transcriptions whose emphasis is on readability rather than on philological richness: we opted for editorial criteria whereby textual variants are not reproduced and only those features of the originals which have the strongest semantic significance are preserved.
 
@@ -8,9 +8,9 @@ The transcriptions are the result of a process in which both the facsimiles and 
 
 The transcriptions are mobile responsive, they are accessible to readers who use assistive tools, and they can be exported as e-books and PDFs.
 
-The scope of this website is currently limited to the manuscripts and typescripts composed by Wittgenstein between 1937 and 1951. In the future, we would like to expand the website to also include materials from the period between 1914 and 1936.
+The website includes all manuscripts and typescripts of the _Nachlass_ that are transcribed in the Bergen Nachlass Edition, from the notebooks of 1914 to Wittgenstein’s last writings in 1951. Documents that are available only as facsimiles, such as further copies of the dictations to Schlick and of the _Blue and Brown Books_, are not included.
 
-## Historical background
+## Historical Background
 
 The _Nachlass_ (estate) is the body of writings which Wittgenstein left behind upon his death on 29 April 1951. In his testament, he had appointed three among his most trusted students and friends as his literary executors and he had tasked them with publishing what they thought fit from his papers.
 
@@ -30,7 +30,7 @@ The first attempt at transcribing the _Nachlass_ digitally was made in Tübingen
 
 The first successful digitization of the _Nachlass_ was carried out in Norway and culminated with the publication of the Bergen Electronic Edition (BEE), consisting of six CD-ROMs that were published by Oxford University Press in 2000.
 
-The Norwegian Wittgenstein Project had been initiated by Viggo Rossvær in 1980, on the impulse of von Wright, to study the _Nachlass_ after four Norwegian universities had shared the financial burden of purchasing one copy of the Cornell Edition. During the early 1980s, the NWP produced some transcriptions. Although these were only intended as internal research tools and were not meant to be published, Anscombe—who was skeptical in the wake of the Tübingen debacle—prohibited the NWP from carrying on further transcription work. Starting in 1985, Claus Huitfeld, the new director of the NWP, now based in Bergen, made every diplomatic effort to obtain the literary heirs’ permission to resume working on the transcriptions, to no avail. The NWP was eventually disbanded in 1989.
+The Norwegian Wittgenstein Project had been initiated by Viggo Rossvær in 1980, on the impulse of von Wright, to study the _Nachlass_ after four Norwegian universities had shared the financial burden of purchasing one copy of the Cornell Edition. During the early 1980s, the NWP produced some transcriptions. Although these were only intended as internal research tools and were not meant to be published, Anscombe—who was sceptical in the wake of the Tübingen debacle—prohibited the NWP from carrying on further transcription work. Starting in 1985, Claus Huitfeld, the new director of the NWP, now based in Bergen, made every diplomatic effort to obtain the literary heirs’ permission to resume working on the transcriptions, to no avail. The NWP was eventually disbanded in 1989.
 
 Rush Rhees died in 1989 and his place as a trustee was taken by Peter Winch; Anthony Kenny also became involved in the decisions concerning the _Nachlass_ as von Wright’s designated successor. In 1990, thanks to Kenny’s mediation, the trustees agreed to the creation of the Wittgenstein Archives at the University of Bergen (WAB), to be led by Huitfeld, and granted this newly founded institution permission to produce a transcription of the entire _Nachlass_. This time, the transcription was indeed meant for publication. The BEE was the result of the work carried out by the WAB in the following decade.
 
@@ -46,7 +46,7 @@ On 1 January 2022, Wittgenstein’s writings entered the public domain in those 
 
 This website aims to fill the space between the WAB’s websites and the LWP’s. Its focus is mainly on the _Nachlass_, as is the case with the WAB, but its primary goal is to offer an intuitive reading experience that helps the user focus on the philosophical content of the texts rather than to provide detailed information on the text’s spatial layout, historical stratification, etc.—its approach is, in this way, similar to the LWP’s.
 
-## Editorial criteria
+## Editorial Criteria
 
 The webpages of which the site consists are shaped by a set of editorial criteria which deliberately prioritize simplicity and readability by choosing not to include information about some of the features of Wittgenstein’s originals.
 
@@ -57,10 +57,8 @@ To each remark from Wittgenstein’s _Nachlass_ corresponds a transcription in t
 The Markdown source files are presented on the website as HTML pages.
 
 The remarks can be browsed in two complementary ways:
-- Firstly, in their original arrangement as parts of manuscripts or typescripts. Manuscripts and typescripts, numbered according to von Wright’s catalogue, can in turn be browsed:
-	- [By name](/docs-by-name/), i.e., by number;
-	- [By date](/docs-by-date/);
-- Secondly, in the arrangement they were given by the editors when they were published [as books](/). Please be aware that the remarks thus arranged do not produce a running text that is _identical_ to that of the published editions, because, on the one hand, the editors may have processed variants differently than they were processed on this website and, secondly, they almost always made changes in terms of orthography, punctuation, etc., while this website always displays the original text from the _Nachlass_.
+- Firstly, in their original arrangement as parts of manuscripts or typescripts. Manuscripts and typescripts, numbered according to von Wright’s catalogue, can in turn be browsed [by name](/#by-name) (i.e., by number), [by date](/#by-date), or [by format](/#by-format);
+- Secondly, in the arrangement they were given by the editors when they were published [as books](/#edited-writings). Please be aware that the remarks thus arranged do not produce a running text that is _identical_ to that of the published editions, because, on the one hand, the editors may have processed variants differently than they were processed on this website and, secondly, they almost always made changes in terms of orthography, punctuation, etc., while this website always displays the original text from the _Nachlass_.
 
 The transcription is a linear, not a diplomatic one. The textual phenomena that have been retained are the following:
 - Paragraph breaks;
@@ -69,7 +67,7 @@ The transcription is a linear, not a diplomatic one. The textual phenomena that 
 
 All other textual phenomena have not been encoded in the source files and are therefore not reproduced in the HTML pages. In particular:
 - Variants have not been retained: where a choice of words is accompanied by one or more alternatives, usually marked through double slashes, only the first has been retained;
-- Deletions have not been retained: text that was stricken out has not been included at all;
+- Deletions have not been retained: struck-out text is omitted entirely;
 - Insertions marked as such have been retained, but they have not been marked in any way and are simply part of the flow of the text;
 - Underlines whose semantic value is other than that of an emphasis have not been retained (for example, Wittgenstein often used wavy underlines to mark his uncertainty about or dissatisfaction with a word or sentence);
 - Marginal signs (_Randzeichen_), which Wittgenstein used to highlight certain passages, to express his doubts about others, etc., have not been retained;
@@ -81,9 +79,11 @@ The images have been sourced from the [Wittgenstein Nachlass Graphics](https://n
 
 ## Copyright
 
-Ludwig Wittgenstein died in 1951. Therefore, the _Nachlass_ is in the public domain in all countries and territories where copyright expires 70 years or fewer after the author’s death. This includes most countries in Europe, the entirety of Africa, Asia, and Oceania, most countries in Central and South America, and Canada.
+Ludwig Wittgenstein died in 1951. Therefore, the _Nachlass_ is in the public domain in all countries and territories where 70 years having elapsed since the author’s death is a sufficient condition for a work by that author to be out of copyright.
 
-![Worldwide map of copyright term length, color-coded](https://upload.wikimedia.org/wikipedia/commons/5/59/World_copyright_terms.svg)
+![World map of the default copyright terms by country, from the author’s life + 25 years (Libya) to the author’s life + 100 years (Mexico); in most countries the term is life + 50 or life + 70 years](/images/copyright-map.svg)
+
+The map shows the default copyright terms only; many countries have special rules, e.g. for works published posthumously.
 
 For a literary work to be lawfully published on the Internet (which is tantamount to a worldwide simultaneous publication) it is usually considered a necessary and sufficient condition that it be in the public domain in its country of origin and in the country where the website is based. Regarding users who are not located in the country of origin of the work nor in the country where the website is based, it is their responsibility to comply with the copyright rules of their own country when visiting the website; and it is in the power of governments to block access to websites that contain materials which are copyrighted in their country.
 
@@ -125,6 +125,6 @@ The people who contributed to creating this website are:
 - [Frederic Kettelhoit](https://fredkettelhoit.com/) (publisher, lead editor, software developer);
 - [Michele Lavazza](https://michelelavazza.it/) (contributing editor, outreach).
 
-## Further reading
+## Further Reading
 
 Lavazza, Michele: [The Copyright Status of Wittgenstein’s Works](https://www.wittgensteinproject.org/w/index.php/Project:The_copyright_status_of_Wittgenstein%E2%80%99s_works), in: Wittgenstein-Studien 14 (2023), 153–183.

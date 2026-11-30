@@ -1,6 +1,3 @@
 {{ define "main" }}
-<main class="home gallery">
-  {{ partial "intro.html" }}
-  {{ .Content | safeHTML }}
-</main>
+{{ partial "home.html" (dict "page" . "lang" "de") }}
 {{ partial "footer.html" }} {{ end }}

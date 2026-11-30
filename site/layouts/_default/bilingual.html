@@ -1,62 +1,55 @@
 {{ define "main" }}
-<nav><a href="/">{{ .Site.Title }}</a></nav>
-<div class="sticky-title" aria-hidden="true"><div class="sticky-title-site"><a href="/" tabindex="-1">{{ .Site.Title }}</a></div><a class="sticky-title-text" href="#" tabindex="-1">{{ .Title }}</a></div>
-<script src="/js/sticky-title.js" defer></script>
-{{ $hasRemarks := findRE `\.webp\)` .RawContent }}
-{{ if $hasRemarks }}
+{{- /* German/English pages lead home to the German/English home page. */}}
+<nav>{{ partial "theme-switch.html" . }}<a href="/en/">{{ .Site.Title }}</a></nav>
+{{ partial "sticky-title.html" . }}
+<script src="/js/fragment-links.js" defer></script>
+{{- /* A page with remarks (### headings), with or without facsimiles; the others (the
+  overviews of works in several parts) have just their title and list of parts. */}}
+{{ $hasRemarks := findRE `(?m)^### ` .RawContent 1 }}
+{{- /* A document with nothing to translate (written in English: Ts-309, W-BBB, …) has no
+  English column (tools/merge_bilingual.py): it is shown like its German page, but with
+  the English title under the German one if they differ, and with links to the
+  German/English pages, so that readers stay in the translation. */}}
+{{ $translated := findRE `<div class="en"` .RawContent 1 }}
+{{ if and $hasRemarks (not $translated) }}
 <main>
-  {{ $c := .Content }}
-  {{ $stem := .File.ContentBaseName }}
-  {{ $downloads := printf ` (<a href="/epub/%s.epub">epub</a>, <a href="/pdf/%s.pdf">pdf</a>)` $stem $stem }}
+  {{ $c := partial "en-links.html" (partial "doc-format-links.html" .Content) }}
+  {{ $enTitle := "" }}
+  {{ if and .Params.entitle (ne .Params.entitle .Title) }}
+    {{ $enTitle = printf `<br><span class="en-title">%s</span>` .Params.entitle }}
+  {{ end }}
+  {{ $switcher := printf `%s</h1>%s<p class="lang-switcher"><a class="switch" href="/%s/">German</a>%s | <span class="switch" aria-current="page">German/English</span></p>%s` $enTitle (partial "doc-description.html" .) (.File.ContentBaseName | urlize) (partial "downloads.html" .) (partial "edition-note.html" .) }}
+  {{ $c = replace $c "</h1>" (printf "%s</h1>" (partial "doc-format.html" .Title)) 1 }}
+  {{ $c = replace $c "</h1>" $switcher 1 }}
+  {{ partial "remarks.html" (dict "c" (partial "title-hyphens.html" $c) "page" .) | safeHTML }}
+</main>
+{{ else if $hasRemarks }}
+<main>
+  {{ $c := partial "en-links.html" (partial "doc-format-links.html" .Content) }}
   {{ $enTitle := "" }}
   {{ if and .Params.entitle (ne .Params.entitle .Title) }}
     {{ $enTitle = printf `<h1 class="en-title" lang="en">%s</h1>` .Params.entitle }}
   {{ end }}
-  {{ $switcher := printf `</h1>%s</div><p class="lang-switcher"><a href="/%s/">German</a>%s | <span class="lang-active">German/English</span></p>%s` $enTitle (.File.ContentBaseName | urlize) $downloads (partial "edition-note.html" .) }}
+  {{ $switcher := printf `</h1>%s</div>%s<p class="lang-switcher"><a class="switch" href="/%s/">German</a>%s | <span class="switch" aria-current="page">German/English</span></p>%s` $enTitle (partial "doc-description.html" .) (.File.ContentBaseName | urlize) (partial "downloads.html" .) (partial "edition-note.html" .) }}
+  {{ $c = replace $c "</h1>" (printf "%s</h1>" (partial "doc-format.html" .Title)) 1 }}
   {{ $c = replace $c `<h1` `<div class="title-row"><h1 class="de-title" lang="de"` 1 }}
   {{ $c = replace $c "</h1>" $switcher 1 }}
-  {{ $c = replaceRE `</h3>` `</h3><div>` $c }}
-  {{ $c = replaceRE `<h3` `</div></section><section><h3` $c }}
-  {{ $c = replace $c "</div></section><section>" "<section>" 1 }}
-  {{ $disclaimer := `<div class="disclaimer"><div class="disclaimer-note">The translation has been generated using a large language model and is provided for orientation only. The German original is the authoritative text. To cite an English translation, use the books published by <a href="https://www.wiley.com/en-us/Philosophical+Investigations%2C+4th+Edition-p-9781405159289">Wiley-Blackwell</a>.</div><div class="disclaimer-warning"><strong>This translation may contain errors!</strong><br><strong>Do not quote from or cite this translation!</strong></div></div>` }}
-  {{ $c = replace $c "<section>" (printf "%s<section>" $disclaimer) 1 }}
-  {{ $c = replaceRE `</a>,<a` ` &amp;</a><br><a` $c }}
-  {{ $c = replaceRE `<a href="([^"]*/)([^/"]+)/([^/"]+)(\.webp)">` `<a href="#fac-$2-$3">` $c }}
-  {{ $c = replaceRE `<h3 id="([^"]+)"` `<h3 id="$1"><a class="fragment-link" href="#$1">§</a` $c }}
-  {{/* Move fac span from inside h3 to between h3 and content div */}}
-  {{ $c = replaceRE `(<span class="fac">.*?</span>)(</h3>)<div>` `${2}${1}<div>` $c }}
-  {{ $c = printf "%s</div></section>" $c }}
-  {{ $facs := findRE `https?://[^"]+\.webp` .Content }}
-  {{ $facs = uniq $facs }}
-  {{ $len := len $facs }}
-  {{ $.Scratch.Set "lightboxes" "" }}
-  {{ range $i, $url := $facs }}
-    {{ $id := replaceRE `^.*/([^/]+)/([^/]+)\.webp$` "$1-$2" $url }}
-    {{ $prev := `<span class="lightbox-prev"></span>` }}
-    {{ $next := `<span class="lightbox-next"></span>` }}
-    {{ if gt $i 0 }}
-      {{ $prevId := replaceRE `^.*/([^/]+)/([^/]+)\.webp$` "$1-$2" (index $facs (sub $i 1)) }}
-      {{ $prev = printf `<a class="lightbox-prev" href="#fac-%s">&lsaquo;</a>` $prevId }}
-    {{ end }}
-    {{ if lt $i (sub $len 1) }}
-      {{ $nextId := replaceRE `^.*/([^/]+)/([^/]+)\.webp$` "$1-$2" (index $facs (add $i 1)) }}
-      {{ $next = printf `<a class="lightbox-next" href="#fac-%s">&rsaquo;</a>` $nextId }}
-    {{ end }}
-    {{ $.Scratch.Add "lightboxes" (printf `<div id="fac-%s" class="lightbox"><a class="lightbox-backdrop" href="#_"></a><a class="lightbox-close" href="#_">&times;</a>%s<input type="checkbox" id="zoom-%s" class="lightbox-zoom-toggle"><label for="zoom-%s" class="lightbox-zoom"><img src="%s" loading="lazy"></label>%s</div>` $id $prev $id $id $url $next) }}
+  {{ $c = partial "remarks.html" (dict "c" (partial "title-hyphens.html" $c) "page" .) }}
+  {{ $note := `The translation has been generated using a large language model and is provided for orientation only. The German original is the authoritative text. To cite an English translation, use the books published by <a href="https://www.wiley.com/en-us/Philosophical+Investigations%2C+4th+Edition-p-9781405159289">Wiley-Blackwell</a>.` }}
+  {{- /* The Tractatus typescripts and the work assembled from them follow the Ogden/Ramsey translation. */}}
+  {{ if in (slice "Ts-202" "Ts-203" "Ts-204" "W-TLP") .File.ContentBaseName }}
+    {{ $note = `This translation is based on the 1922 translation by F. P. Ramsey and C. K. Ogden, which Wittgenstein reviewed, in its corrected form of 1933. It has been adapted to the German text shown here and to the terminology used on this site: <em>Sachverhalt</em> is “state of affairs” (was: “atomic fact”), <em>Sachlage</em> “situation” (was: “state of affairs”) and <em>unsinnig</em> is consistently “nonsensical” (was: “senseless”). The German original is the authoritative text.` }}
   {{ end }}
-  {{ $c = printf "%s%s" $c ($.Scratch.Get "lightboxes") }}
-  {{ $c = partial "viz-lightbox.html" $c }}
-  {{ $c | safeHTML }}
+  {{ $disclaimer := print `<div class="disclaimer"><div class="disclaimer-note">` $note `</div><div class="disclaimer-warning"><strong>This translation may contain errors!</strong><br><strong>Do not quote from or cite this translation!</strong></div></div>` }}
+  {{ replace $c "<section>" (printf "%s<section>" $disclaimer) 1 | safeHTML }}
 </main>
 {{ else }}
 <main>
-  {{ $c := .Content }}
-  {{ $stem := .File.ContentBaseName }}
-  {{ $downloads := printf ` (<a href="/epub/%s.epub">epub</a>, <a href="/pdf/%s.pdf">pdf</a>)` $stem $stem }}
-  {{ $switcher := printf `</span></h1><p class="lang-switcher"><a href="/%s/">German</a>%s | <span class="lang-active">German/English</span></p>` ($stem | urlize) $downloads }}
-  {{ $c = replaceRE `(<h1[^>]*>)` (printf `${1}%s<br><span class="en-title">` .Title) $c 1 }}
+  {{ $c := partial "en-links.html" (partial "doc-format-links.html" .Content) }}
+  {{ $switcher := printf `</span></h1>%s<p class="lang-switcher"><a class="switch" href="/%s/">German</a>%s | <span class="switch" aria-current="page">German/English</span></p>%s` (partial "doc-description.html" .) (.File.ContentBaseName | urlize) (partial "downloads.html" .) (partial "edition-note.html" .) }}
+  {{ $c = replaceRE `(<h1[^>]*>)` (printf `${1}<span lang="de">%s</span><br><span class="en-title">` .Title) $c 1 }}
   {{ $c = replace $c "</h1>" $switcher 1 }}
-  {{ partial "viz-lightbox.html" $c | safeHTML }}
+  {{ partial "viz-lightbox.html" (partial "title-hyphens.html" $c) | safeHTML }}
 </main>
 {{ end }}
 {{ partial "footer.html" }}

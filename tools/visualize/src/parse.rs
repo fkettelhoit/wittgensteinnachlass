@@ -7,6 +7,8 @@ use std::sync::LazyLock;
 /// A Markdown link: `[text](url)`, where the text may contain escaped brackets.
 static LINK_RE: LazyLock<Regex> =
     LazyLock::new(|| Regex::new(r"\[([^\]]*(?:\\.[^\]]*)*)\]\(([^)]+)\)").unwrap());
+static FAC_SPAN: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(r#"<span class="fac">(.*?)</span>"#).unwrap());
 static DATE_RE: LazyLock<Regex> =
     LazyLock::new(|| Regex::new(r"^(\d{2})\.(\d{2})\.(\d{4})$").unwrap());
 
@@ -33,10 +35,14 @@ pub enum RemarkBreak {
 pub struct SourceDoc {
     pub anchors: Vec<String>,
     /// Bergen-style siglum of each remark (`Ms-115,118[2]et119[1]`), as assigned by
-    /// tools/similar: repeated sigla get `-2`, `-3`, … in document order.
+    /// tools/similar (unique within a document).
     pub sigla: Vec<String>,
     /// For each remark (except the first), what kind of break precedes it.
     pub breaks: Vec<RemarkBreak>,
+    /// For each remark, its backlinks to work pages as (work slug, anchor on the work
+    /// page): `[PI](/w-pi/#ts-227a-1.1)` → ("w-pi", "ts-227a-1.1"). The anchor is that
+    /// of the version the work page shows, which may be another document's copy.
+    pub work_links: Vec<Vec<(String, String)>>,
 }
 
 pub struct Correspondence {
@@ -45,45 +51,54 @@ pub struct Correspondence {
     pub source_idx: usize,
 }
 
-/// Compute the anchor ID from a remark heading's page refs.
-/// E.g., heading `### [1\[1\]](url)` → page ref text `1[1]` → anchor `1.1`
-/// Skips work reference links (internal URLs starting with `/`) and only
-/// uses facsimile links (external URLs) for the anchor.
+/// Compute the anchor ID from a remark heading's facsimile labels, as the parser's
+/// remark_anchor_id does: `### <span class="fac">[1\[1\]](url),2\[1\]</span>` → `1.1+2.1`.
 fn anchor_from_doc_heading(heading: &str) -> String {
-    // Extract link text and URL pairs from the heading
-    let link_re = &*LINK_RE;
-    let mut parts = Vec::new();
-    for cap in link_re.captures_iter(heading) {
-        let url = &cap[2];
-        // Skip internal links (work references like /w-lw-1/#...)
-        if url.starts_with('/') {
-            continue;
-        }
-        let text = cap[1].replace("\\[", "[").replace("\\]", "]");
-        parts.push(text);
-    }
-    let joined = parts.join(",");
-    // Convert to anchor format: replace [ with ., drop ], join with +
-    // But actually we need to match the remark_anchor_id format from the parser:
-    // split by comma (which separates pages), then replace [ with . and drop ]
-    joined
-        .split(',')
-        .map(|seg| seg.replace('[', ".").replace(']', ""))
+    fac_labels(heading)
+        .iter()
+        .map(|label| label.replace('[', ".").replace(']', ""))
         .collect::<Vec<_>>()
         .join("+")
+}
+
+/// The work backlinks of a document remark heading, as (work slug, work page anchor).
+fn work_links_of_heading(heading: &str) -> Vec<(String, String)> {
+    LINK_RE
+        .captures_iter(heading)
+        .filter_map(|cap| {
+            let (slug, anchor) = cap[2].strip_prefix('/')?.split_once("/#")?;
+            Some((slug.to_string(), anchor.to_string()))
+        })
+        .collect()
+}
+
+/// The abbreviation of a work, from its filename stem, as the site shows it (see
+/// `work_display_label` in the parser): "W-PI" → "PI", "W-PG-1-App-3" → "PG I App III",
+/// "W-LW-2-MS-169" → "LW II MS 169".
+pub fn work_label(stem: &str) -> String {
+    let base = stem.strip_prefix("W-").unwrap_or(stem);
+    base.split('-')
+        .map(|seg| match seg {
+            "1" => "I",
+            "2" => "II",
+            "3" => "III",
+            "4" => "IV",
+            "5" => "V",
+            "6" => "VI",
+            "7" => "VII",
+            "8" => "VIII",
+            "9" => "IX",
+            "10" => "X",
+            other => other,
+        })
+        .collect::<Vec<_>>()
+        .join(" ")
 }
 
 /// Parse a work markdown file to extract source references.
 pub fn parse_work(path: &Path) -> Work {
     let content = fs::read_to_string(path).expect("Failed to read work file");
-    let filename = path.file_name().unwrap().to_string_lossy().to_string();
-
-    // Extract title from first "# " line
-    let title = content
-        .lines()
-        .find(|l| l.starts_with("# "))
-        .map(|l| l[2..].trim().to_string())
-        .unwrap_or_else(|| filename.replace(".md", ""));
+    let title = work_label(&path.file_stem().unwrap().to_string_lossy());
 
     // Parse each ### heading to extract source doc and anchor
     let heading_re = Regex::new(r"### \[([^\]]+)\]\(/[^)]+/#([^)]+)\)").unwrap();
@@ -101,12 +116,22 @@ pub fn parse_work(path: &Path) -> Work {
     Work { title, remarks }
 }
 
-/// Facsimile link labels of a remark heading (`118[2]`), skipping internal work links.
+/// Facsimile labels of a remark heading (`118[2]`): every label in its `fac` span, linked
+/// or not (labels without a facsimile are plain text: `XVIII-134-1\[1\],[XVIII-134-2\[1\]](url)`),
+/// exactly as tools/similar (parse.rs, page_refs) reads them.
 fn fac_labels(heading: &str) -> Vec<String> {
-    LINK_RE
-        .captures_iter(heading)
-        .filter(|cap| !cap[2].starts_with('/'))
-        .map(|cap| cap[1].replace("\\[", "[").replace("\\]", "]"))
+    let Some(fac) = FAC_SPAN.captures(heading) else {
+        return Vec::new();
+    };
+    fac[1]
+        .split(',')
+        .map(|label| {
+            let label = match (label.strip_prefix('['), label.find("](")) {
+                (Some(_), Some(end)) => &label[1..end],
+                _ => label,
+            };
+            label.replace("\\[", "[").replace("\\]", "]")
+        })
         .collect()
 }
 
@@ -127,8 +152,8 @@ pub fn parse_source_doc(path: &Path) -> SourceDoc {
 
     let mut anchors = Vec::new();
     let mut sigla = Vec::new();
-    let mut seen_sigla: HashMap<String, usize> = HashMap::new();
     let mut breaks = Vec::new();
+    let mut work_links = Vec::new();
     let mut current_has_separator = false;
     let mut current_date: Option<i64> = None;
     let mut prev_date: Option<i64> = None;
@@ -153,10 +178,9 @@ pub fn parse_source_doc(path: &Path) -> SourceDoc {
                 prev_date = current_date;
             }
             anchors.push(anchor_from_doc_heading(line));
-            let siglum = format!("{doc_name},{}", fac_labels(line).join("et"));
-            let n = seen_sigla.entry(siglum.clone()).or_default();
-            *n += 1;
-            sigla.push(if *n > 1 { format!("{siglum}-{n}") } else { siglum });
+            work_links.push(work_links_of_heading(line));
+            // Unique: the parser guarantees it, and tools/similar asserts it.
+            sigla.push(format!("{doc_name},{}", fac_labels(line).join("et")));
             current_has_separator = false;
             current_date = None;
             in_remark = true;
@@ -177,6 +201,7 @@ pub fn parse_source_doc(path: &Path) -> SourceDoc {
         anchors,
         sigla,
         breaks,
+        work_links,
     }
 }
 
@@ -223,59 +248,54 @@ pub fn source_doc_order(work: &Work) -> Vec<String> {
     order
 }
 
-/// Extract work URL slugs referenced in a document's remark headings.
-/// Returns unique slugs in order of first appearance.
-/// E.g. a heading `### [LW I](/w-lw-1/#...)` yields slug `"w-lw-1"`.
-pub fn parse_doc_work_slugs(path: &Path) -> Vec<String> {
-    let content = fs::read_to_string(path).expect("Failed to read doc file");
-    let work_ref_re = Regex::new(r"### \[[^\]]+\]\(/([^/)]+)/#[^)]+\)").unwrap();
+/// The work slugs a document's remarks link to, in order of first appearance.
+pub fn doc_work_slugs(doc: &SourceDoc) -> Vec<String> {
     let mut seen = std::collections::HashSet::new();
-    let mut order = Vec::new();
-    for line in content.lines() {
-        if let Some(cap) = work_ref_re.captures(line) {
-            let slug = cap[1].to_string();
-            if seen.insert(slug.clone()) {
-                order.push(slug);
-            }
-        }
-    }
-    order
+    doc.work_links
+        .iter()
+        .flatten()
+        .filter(|(slug, _)| seen.insert(slug.clone()))
+        .map(|(slug, _)| slug.clone())
+        .collect()
 }
 
-/// Build correspondences for a document visualization.
+/// Build correspondences for a document visualization, from the document's backlinks
+/// (so a remark whose work page shows another document's copy still connects).
 ///
 /// The returned correspondences have swapped semantics for use with `render_doc`:
 /// - `work_idx` = document remark index (single column, right side)
 /// - `doc_name` = work filename stem (multi column name, left side)
 /// - `source_idx` = work remark index (multi column position, left side)
-pub fn build_doc_correspondence(
-    doc_name: &str,
-    doc: &SourceDoc,
-    works: &HashMap<String, Work>,
-) -> Vec<Correspondence> {
-    // Build anchor lookup for the target document
-    let mut anchor_map: HashMap<&str, usize> = HashMap::new();
-    for (i, anchor) in doc.anchors.iter().enumerate() {
-        anchor_map.insert(anchor.as_str(), i);
+pub fn build_doc_correspondence(doc: &SourceDoc, works: &HashMap<String, Work>) -> Vec<Correspondence> {
+    // (work slug, work page anchor) → (work stem, work remark index). The anchor of a
+    // work remark is its source document and anchor there, as the parser writes it.
+    let mut work_anchors: HashMap<(String, String), (&str, usize)> = HashMap::new();
+    for (work_name, work) in works {
+        let slug = work_name.to_lowercase();
+        for (work_idx, remark) in work.remarks.iter().enumerate() {
+            let anchor = format!(
+                "{}-{}",
+                remark.source_doc.to_lowercase(),
+                remark.source_anchor
+            );
+            work_anchors
+                .entry((slug.clone(), anchor))
+                .or_insert((work_name.as_str(), work_idx));
+        }
     }
 
     let mut all_corrs = Vec::new();
-    for (work_name, work) in works {
-        for (work_idx, remark) in work.remarks.iter().enumerate() {
-            if remark.source_doc != doc_name {
-                continue;
-            }
-            if let Some(&doc_idx) = anchor_map.get(remark.source_anchor.as_str()) {
+    for (doc_idx, links) in doc.work_links.iter().enumerate() {
+        for link in links {
+            if let Some(&(work_name, work_idx)) = work_anchors.get(link) {
                 all_corrs.push(Correspondence {
-                    work_idx: doc_idx,           // document remark index
-                    doc_name: work_name.clone(), // work name
-                    source_idx: work_idx,        // work remark index
+                    work_idx: doc_idx,               // document remark index
+                    doc_name: work_name.to_string(), // work name
+                    source_idx: work_idx,            // work remark index
                 });
             }
         }
     }
-    // Sort by document remark index for detect_runs
-    all_corrs.sort_by_key(|c| c.work_idx);
     all_corrs
 }
 
@@ -287,7 +307,20 @@ pub fn work_as_source_doc(work: &Work) -> SourceDoc {
         anchors,
         sigla: vec![],
         breaks: vec![],
+        work_links: vec![],
     }
+}
+
+/// Minimum score of a similar pair shown anywhere on the site: similar/min-score.txt next
+/// to similar.tsv, shared with tools/add_versions.py (which writes the `<details>`
+/// summaries for the similarity visualizations and must agree on what is shown).
+pub fn load_min_score(similar_tsv: &Path) -> f64 {
+    let path = similar_tsv.with_file_name("min-score.txt");
+    fs::read_to_string(&path)
+        .unwrap_or_else(|e| panic!("Failed to read {}: {e}", path.display()))
+        .trim()
+        .parse()
+        .unwrap_or_else(|e| panic!("Invalid number in {}: {e}", path.display()))
 }
 
 /// Load the pairs of similar remarks at or above `min_score` from similar/similar.tsv

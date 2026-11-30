@@ -1,0 +1,69 @@
+{{/* Remarks with their document and page in the margin columns, shared by the German
+     (single.html) and German/English (bilingual.html) reading pages: wraps each remark
+     in a <section>, moves its facsimile labels and links to other versions into the
+     margin, and appends the facsimile and viz lightboxes.
+     Context: dict "c" (the rendered content, title already processed) and "page".
+     Returns an HTML string. */}}
+{{ $c := .c }}
+{{ $c = replaceRE `</h3>` `</h3><div>` $c }}
+{{ $c = replaceRE `<h3` `</div></section><section><h3` $c }}
+{{ $c = replace $c "</div></section><section>" "<section>" 1 }}
+{{ $c = replaceRE `</a>,<a` ` &amp;</a><br><a` $c }}
+{{ $c = replaceRE `<a href="([^"]*/)([^/"]+)/([^/"]+)(\.webp)">` `<a href="#fac-$2-$3">` $c }}
+{{ $c = replaceRE `<h3 id="([^"]+)"` `<h3 id="$1"><a class="fragment-link" href="#$1">§</a` $c }}
+{{/* Full facsimile label as a tooltip: long labels are truncated with an ellipsis. */}}
+{{ $c = replaceRE `<a href="(#fac-[^"]*)">([^<]*?)( &amp;)?</a>` `<a href="$1" title="$2">$2$3</a>` $c }}
+{{/* Move fac span from inside h3 to between h3 and content div */}}
+{{ $c = replaceRE `(<span class="fac">.*?</span>)(</h3>)<div>` `${2}${1}<div>` $c }}
+{{/* Move the links to other versions of a remark (tools/add_versions.py) from the
+     start of the remark body to the end of the heading, i.e. into the margin column
+     with the work references. Heading ids are already assigned at this point. */}}
+{{ $c = replaceRE `</h3>(<span class="fac">(?:[^<]|<a [^>]*>|</a>|<br>)*</span>)<div>\s*<nav class="(versions[^"]*)">(.*?)</nav>` `<nav class="${2}">${3}</nav></h3>${1}<div>` $c }}
+{{/* The page labels of documents without facsimiles (Ms-301, Ts-248, Ts-306 and W-NM) are
+     plain text ("2[1],3[1],4[1]"): one element each, like the facsimile links above (with
+     " &" and a line break between them and the label as tooltip), but not a link. */}}
+{{ range uniq (findRE `<span class="fac">[^<]+</span>` $c) }}
+  {{ $parts := split (strings.TrimSuffix "</span>" (strings.TrimPrefix `<span class="fac">` .)) "," }}
+  {{ $labels := slice }}
+  {{ range $i, $l := $parts }}
+    {{ $amp := cond (lt $i (sub (len $parts) 1)) " &amp;" "" }}
+    {{ $labels = $labels | append (printf `<span title="%s">%s%s</span>` $l $l $amp) }}
+  {{ end }}
+  {{ $c = replace $c . (printf `<span class="fac">%s</span>` (delimit $labels "<br>")) }}
+{{ end }}
+{{ $c = printf "%s</div></section>" $c }}
+{{/* Closing a facsimile (× or the backdrop) goes to the first remark on its page, i.e. to
+     the text of the page the arrows have led to, which shows the title bar (style.css);
+     a page no remark links to closes in place (#_). */}}
+{{ $first := newScratch }}
+{{ range split $c "<section>" }}
+  {{ $h := findRESubmatch `^<h3 id="([^"]+)"` . 1 }}
+  {{ $fac := findRESubmatch `</h3><span class="fac">(.*?)</span>` . 1 }}
+  {{ if and $h $fac }}
+    {{ $remark := index (index $h 0) 1 }}
+    {{ range findRESubmatch `href="#(fac-[^"]+)"` (index (index $fac 0) 1) }}
+      {{ if not ($first.Get (index . 1)) }}{{ $first.Set (index . 1) $remark }}{{ end }}
+    {{ end }}
+  {{ end }}
+{{ end }}
+{{ $facs := findRE `https?://[^"]+\.webp` .page.Content }}
+{{ $facs = uniq $facs }}
+{{ $len := len $facs }}
+{{ $lightboxes := "" }}
+{{ range $i, $url := $facs }}
+  {{ $id := replaceRE `^.*/([^/]+)/([^/]+)\.webp$` "$1-$2" $url }}
+  {{ $prev := `<span class="lightbox-prev"></span>` }}
+  {{ $next := `<span class="lightbox-next"></span>` }}
+  {{ if gt $i 0 }}
+    {{ $prevId := replaceRE `^.*/([^/]+)/([^/]+)\.webp$` "$1-$2" (index $facs (sub $i 1)) }}
+    {{ $prev = printf `<a class="lightbox-prev" href="#fac-%s">&lsaquo;</a>` $prevId }}
+  {{ end }}
+  {{ if lt $i (sub $len 1) }}
+    {{ $nextId := replaceRE `^.*/([^/]+)/([^/]+)\.webp$` "$1-$2" (index $facs (add $i 1)) }}
+    {{ $next = printf `<a class="lightbox-next" href="#fac-%s">&rsaquo;</a>` $nextId }}
+  {{ end }}
+  {{ $close := $first.Get (printf "fac-%s" $id) | default "_" }}
+  {{ $lightboxes = printf `%s<div id="fac-%s" class="lightbox"><a class="lightbox-backdrop" href="#%s"></a><a class="lightbox-close" href="#%s">&times;</a>%s<input type="checkbox" id="zoom-%s" class="lightbox-zoom-toggle"><label for="zoom-%s" class="lightbox-zoom"><img src="%s" loading="lazy"></label>%s</div>` $lightboxes $id $close $close $prev $id $id $url $next }}
+{{ end }}
+{{ $c = printf "%s%s" $c $lightboxes }}
+{{ return partial "viz-lightbox.html" $c }}

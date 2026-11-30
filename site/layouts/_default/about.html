@@ -1,8 +1,9 @@
 {{ define "main" }}
-<nav><a href="/">{{ .Site.Title }}</a></nav>
+<script src="/js/fragment-links.js" defer></script>
+<nav>{{ partial "theme-switch.html" . }}<a href="/">{{ .Site.Title }}</a></nav>
 <main class="about">
   <h1>{{ .Title }}</h1>
-  {{ .Content | safeHTML }}
+  {{ partial "heading-links.html" (partial "doc-format-links.html" .Content) | safeHTML }}
 </main>
 {{ partial "footer.html" }}
 {{ end }}

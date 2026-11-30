@@ -549,7 +549,7 @@ pub fn call_deepl(
     let mut body = serde_json::json!({
         "text": [text],
         "source_lang": "DE",
-        "target_lang": "EN-US",
+        "target_lang": "EN-GB",
         "tag_handling": "html",
     });
 
@@ -796,7 +796,7 @@ pub fn expand_work_parts(works: &[String], input_dir: &Path) -> Vec<String> {
 /// Work headings look like `### [Ms-172](/ms-172/#...): ...`
 pub fn work_source_docs(work_path: &Path) -> Vec<String> {
     let content = fs::read_to_string(work_path).expect("Failed to read work file");
-    let re = Regex::new(r"^### \[([A-Za-z]+-\d+[a-z]*)\]").unwrap();
+    let re = Regex::new(r"^### \[([A-Za-z]+-\d+[a-z0-9]*)\]").unwrap();
     let mut seen = std::collections::HashSet::new();
     let mut docs = Vec::new();
     for line in content.lines() {
@@ -854,8 +854,9 @@ pub fn anchor_from_doc_heading(heading: &str) -> String {
 
 /// Extract doc name and anchor from a work remark heading.
 /// E.g., `### [Ms-172](/ms-172/#1.1): ...` → `("Ms-172", "1.1")`
-fn parse_work_heading(heading: &str) -> Option<(String, String)> {
-    let re = Regex::new(r"^### \[([A-Za-z]+-\d+[a-z]*)\]\(/[^)]+/#([^)]+)\)").unwrap();
+pub fn parse_work_heading(heading: &str) -> Option<(String, String)> {
+    // Document names like Ms-139a, Ts-214a1 (letters and digits after the number).
+    let re = Regex::new(r"^### \[([A-Za-z]+-\d+[a-z0-9]*)\]\(/[^)]+/#([^)]+)\)").unwrap();
     re.captures(heading)
         .map(|cap| (cap[1].to_string(), cap[2].to_string()))
 }
@@ -989,8 +990,43 @@ pub fn assemble_work(
     base_titles: &[(String, String)],
 ) -> usize {
     let content = fs::read_to_string(work_german_path).expect("Failed to read work file");
-    let (preamble, remarks) = parse_document(&content);
     let stem = work_german_path.file_name().unwrap().to_string_lossy();
+    let assembled = assemble_work_text(&content, url_map, base_titles);
+    for heading in &assembled.missing {
+        eprintln!(
+            "  {} remark {}: no translated doc remark found, keeping German",
+            stem,
+            heading.chars().take(60).collect::<String>()
+        );
+    }
+    for heading in &assembled.series_dropped {
+        eprintln!(
+            "  {} remark {}: paragraphs differ from the German work, mid-remark series numbers dropped",
+            stem,
+            heading.chars().take(60).collect::<String>()
+        );
+    }
+    fs::write(output_path, &assembled.text).expect("Failed to write work output file");
+    assembled.missing.len()
+}
+
+/// A work assembled from the documents' translations (see `assemble_work_text`).
+pub struct AssembledWork {
+    pub text: String,
+    /// Headings of the work remarks with no translated document remark (kept in German).
+    pub missing: Vec<String>,
+    /// Headings of the work remarks whose mid-remark series numbers had to be dropped.
+    pub series_dropped: Vec<String>,
+}
+
+/// The English work for the German work `content`, without writing it: `assemble_work`
+/// writes it, `check` compares it with the work file and reports the missing remarks.
+pub fn assemble_work_text(
+    content: &str,
+    url_map: &HashMap<String, String>,
+    base_titles: &[(String, String)],
+) -> AssembledWork {
+    let (preamble, remarks) = parse_document(content);
 
     // Translate the preamble title to English (and, for overview pages, the part
     // links). The English title is resolved from this work's German `# H1` via the
@@ -1010,9 +1046,7 @@ pub fn assemble_work(
         preamble.push('\n');
     }
 
-    let mut missing = 0;
-    let mut file = fs::File::create(output_path).expect("Failed to create work output file");
-    write!(file, "{}", preamble).expect("Failed to write preamble");
+    let mut out = AssembledWork { text: preamble, missing: Vec::new(), series_dropped: Vec::new() };
 
     for remark in &remarks {
         let key = parse_work_heading(&remark.heading)
@@ -1020,43 +1054,59 @@ pub fn assemble_work(
             .unwrap_or_default();
 
         let translated_body = if let Some(doc_body) = url_map.get(&key) {
-            // The German work is authoritative for series numbers: take the leading
-            // series-number prefix from the work body, and strip *all* series numbers
-            // from the translated doc body. Docs carry source-local numbering the
-            // published work omits — both a leading prefix (e.g. Ms-144 `a*` paragraph
-            // numbers, PI section numbers the work renumbers) and occasionally a
-            // secondary mid-body number (e.g. Zettel 463 "Zur Mathematik" keeps a doc
-            // paragraph number the work drops). Work remarks never carry a mid-body
-            // series number, so stripping every span from the doc is safe.
-            let lead_re = Regex::new(
-                r#"^(<span class="series-number">[^<]+</span>\s*)+"#,
-            )
-            .unwrap();
-            let any_re = Regex::new(
-                r#"<span class="series-number">[^<]+</span>\s*"#,
-            )
-            .unwrap();
-            let work_prefix = lead_re
-                .find(&remark.body)
-                .map(|m| m.as_str())
-                .unwrap_or("");
-            let doc_content = any_re.replace_all(doc_body, "");
-            format!("{}{}", work_prefix, doc_content)
+            let (body, placed) = work_series_numbers(&remark.body, doc_body);
+            if !placed {
+                out.series_dropped.push(remark.heading.clone());
+            }
+            body
         } else {
-            missing += 1;
-            eprintln!(
-                "  {} remark {}: no translated doc remark found, keeping German",
-                stem,
-                remark.heading.chars().take(60).collect::<String>()
-            );
+            out.missing.push(remark.heading.clone());
             remark.body.clone()
         };
 
-        write!(file, "\n{}\n\n{}\n", remark.heading, translated_body)
-            .expect("Failed to write remark");
+        out.text.push_str(&format!("\n{}\n\n{}\n", remark.heading, translated_body));
     }
 
-    missing
+    out
+}
+
+/// The translated doc body with the German work's series numbers.
+///
+/// The German work is authoritative for series numbers: its leading prefix is used, and
+/// every series number is stripped from the doc body. Docs carry source-local numbering the
+/// published work omits — both a leading prefix (e.g. Ms-144 `a*` paragraph numbers, PI
+/// section numbers the work renumbers) and occasionally a secondary mid-body number (e.g.
+/// Zettel 463 "Zur Mathematik" keeps a doc paragraph number the work drops). A work remark
+/// may itself start a later paragraph with a number (TLP 3.142 within the remark of
+/// 3.141): that number is put at the start of the same paragraph of the translation.
+/// Returns false if that was impossible because the paragraphs don't correspond (the
+/// numbers are then left out).
+pub fn work_series_numbers(work_body: &str, doc_body: &str) -> (String, bool) {
+    let lead_re = Regex::new(r#"^(<span class="series-number">[^<]+</span>\s*)+"#).unwrap();
+    let any_re = Regex::new(r#"<span class="series-number">[^<]+</span>\s*"#).unwrap();
+    let work_prefix = lead_re.find(work_body).map(|m| m.as_str()).unwrap_or("");
+    let doc_content = any_re.replace_all(doc_body, "").into_owned();
+
+    // Numbers at the start of later paragraphs of the German work
+    let paragraph = |s: &str| -> Vec<String> { s.trim().split("\n\n").map(str::to_string).collect() };
+    let work_paragraphs = paragraph(work_body);
+    let mid: Vec<(usize, &str)> = work_paragraphs
+        .iter()
+        .enumerate()
+        .skip(1)
+        .filter_map(|(i, p)| lead_re.find(p).map(|m| (i, m.as_str())))
+        .collect();
+    if mid.is_empty() {
+        return (format!("{}{}", work_prefix, doc_content), true);
+    }
+    let mut doc_paragraphs = paragraph(&doc_content);
+    if doc_paragraphs.len() != work_paragraphs.len() {
+        return (format!("{}{}", work_prefix, doc_content), false);
+    }
+    for (i, spans) in mid {
+        doc_paragraphs[i] = format!("{}{}", spans, doc_paragraphs[i]);
+    }
+    (format!("{}{}", work_prefix, doc_paragraphs.join("\n\n")), true)
 }
 
 /// Write a single remark to a file (used by translate and fix).
@@ -1155,6 +1205,11 @@ pub fn try_auto_fix_remark(old_de: &str, new_de: &str, old_en: &str) -> Option<S
         let new_en = toggle_leading_gt_escape(old_en, escape_added);
         return (new_en != old_en).then_some(new_en);
     }
+    // Only formulas changed (re-rendered, or broken into pieces): the English copies them
+    // verbatim, so it gets the new ones.
+    if let Some(new_en) = math_only_change(old_de, new_de, old_en) {
+        return Some(new_en);
+    }
     // Try prefix fix: find longest common tail, check if head is non-word
     let tail_len = common_byte_suffix_len(old_de, new_de);
     if tail_len > 0 {
@@ -1185,6 +1240,53 @@ pub fn try_auto_fix_remark(old_de: &str, new_de: &str, old_en: &str) -> Option<S
         }
     }
     None
+}
+
+/// Split a body into its text and its runs of adjacent math blocks: `texts` has one more
+/// element than `runs`, and they interleave (text, run, text, …, text).
+fn math_runs(body: &str) -> (Vec<&str>, Vec<&str>) {
+    let re = Regex::new(&format!("(?:{MATH_PATTERN})+")).unwrap();
+    let mut texts = Vec::new();
+    let mut runs = Vec::new();
+    let mut last = 0;
+    for m in re.find_iter(body) {
+        texts.push(&body[last..m.start()]);
+        runs.push(m.as_str());
+        last = m.end();
+    }
+    texts.push(&body[last..]);
+    (texts, runs)
+}
+
+/// If the old and new German differ only in their math (the text between the runs of math
+/// blocks is the same), replace each changed run in the English with its new version. The
+/// English must contain every changed run exactly as often as the old German did, and a run
+/// must have changed the same way wherever it occurs; otherwise None.
+fn math_only_change(old_de: &str, new_de: &str, old_en: &str) -> Option<String> {
+    let (old_texts, old_runs) = math_runs(old_de);
+    let (new_texts, new_runs) = math_runs(new_de);
+    if old_texts != new_texts || old_runs == new_runs {
+        return None;
+    }
+    let mut changes: Vec<(&str, &str)> = Vec::new();
+    for (&old, &new) in old_runs.iter().zip(&new_runs) {
+        match changes.iter().find(|c| c.0 == old) {
+            Some(c) if c.1 != new => return None,
+            Some(_) => {}
+            None if old != new => changes.push((old, new)),
+            None => {}
+        }
+    }
+    // Longest first, in case a run also occurs inside another.
+    changes.sort_by_key(|c| std::cmp::Reverse(c.0.len()));
+    let mut new_en = old_en.to_string();
+    for (old, new) in changes {
+        if old_en.matches(old).count() != old_de.matches(old).count() {
+            return None;
+        }
+        new_en = new_en.replace(old, new);
+    }
+    Some(new_en)
 }
 
 /// Detect whether the only difference between two German bodies is the escaping of
@@ -1444,6 +1546,26 @@ mod tests {
     use super::*;
 
     #[test]
+    fn work_series_numbers_follow_the_german_work() {
+        let span = |n: &str| format!(r#"<span class="series-number">{n}</span> "#);
+        // Leading number from the work; the doc's own numbering is dropped.
+        let (body, placed) = work_series_numbers(&format!("{}Satz.", span("7")), &format!("{}Sentence.", span("a12")));
+        assert_eq!((body.as_str(), placed), (format!("{}Sentence.", span("7")).as_str(), true));
+        // A number starting a later paragraph of the work is kept (TLP 3.142).
+        let work = format!("{}Der Satz ist artikuliert.\n\n{}Nur Tatsachen.", span("3.141"), span("3.142"));
+        let doc = format!("{}The proposition is articulate.\n\n{}Only facts.", span("3.141"), span("3.142"));
+        let (body, placed) = work_series_numbers(&work, &doc);
+        assert!(placed);
+        assert_eq!(body, format!("{}The proposition is articulate.\n\n{}Only facts.", span("3.141"), span("3.142")));
+        // A mid-body doc number the work lacks is dropped (Zettel 463).
+        let (body, _) = work_series_numbers(&format!("{}Eins.\n\nZwei.", span("463")), &format!("{}One.\n\n{}Two.", span("1"), span("2")));
+        assert_eq!(body, format!("{}One.\n\nTwo.", span("463")));
+        // Paragraphs that don't correspond: the mid-body number can't be placed.
+        let (_, placed) = work_series_numbers(&work, "One paragraph only.");
+        assert!(!placed);
+    }
+
+    #[test]
     fn anchor_reads_linked_and_unlinked_labels() {
         let linked = r#"### [ROC III](/w-roc-3/#ms-173-74av.4+75r.1) <span class="fac">[74av\[4\]](https://cdn/74av.webp),[75r\[1\]](https://cdn/75r.webp)</span> {#74av-4--75r-1}"#;
         let mixed = r#"### [ROC III](/w-roc-3/#ms-173-74av.4+75r.1) <span class="fac">74av\[4\],[75r\[1\]](https://cdn/75r.webp)</span> {#74av-4--75r-1}"#;
@@ -1487,6 +1609,29 @@ mod tests {
             try_auto_fix_remark(old_de, new_de, old_en).as_deref(),
             Some("Text.\n\n> ref]")
         );
+    }
+
+    // A formula broken into pieces by the parser: the English gets the same pieces, wherever
+    // the translation put the formula.
+    #[test]
+    fn auto_fix_replaces_changed_math() {
+        let a = r#"<img class="math math-inline" src="../math/a.svg" alt="a=b">"#;
+        let a1 = r#"<img class="math math-inline" src="../math/a1.svg" alt="a=">"#;
+        let a2 = r#"<img class="math math-inline" src="../math/a2.svg" alt="b">"#;
+        let c = r#"<img class="math math-inline" src="../math/c.svg" alt="c">"#;
+        let old_de = format!("Also {a} und {c}, und wieder {a}.");
+        let new_de = format!("Also {a1}{a2} und {c}, und wieder {a1}{a2}.");
+        let old_en = format!("So {a} and {c}; again {a}.");
+        assert_eq!(
+            try_auto_fix_remark(&old_de, &new_de, &old_en),
+            Some(format!("So {a1}{a2} and {c}; again {a1}{a2}."))
+        );
+        // A text change as well: retranslate.
+        let new_de_text = format!("Also {a1}{a2} oder {c}, und wieder {a1}{a2}.");
+        assert_eq!(try_auto_fix_remark(&old_de, &new_de_text, &old_en), None);
+        // The English lost a formula: retranslate.
+        let old_en_short = format!("So {a} and {c}.");
+        assert_eq!(try_auto_fix_remark(&old_de, &new_de, &old_en_short), None);
     }
 
     // A change that is not purely leading-`>` escaping is not treated as one.

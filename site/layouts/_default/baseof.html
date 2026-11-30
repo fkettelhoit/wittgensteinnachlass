@@ -3,14 +3,23 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{{ if not .IsHome }}{{ .Title }} – {{ end }}{{ .Site.Title }}</title>
+  {{- /* The colour scheme inverted with the switch (js/theme.js), before the page is drawn. */}}
+  <script>try{if(localStorage.getItem("theme")==="inverted")document.documentElement.dataset.theme=matchMedia("(prefers-color-scheme: dark)").matches?"light":"dark"}catch(e){}</script>
+  <noscript><style>.theme-switch{display:none}</style></noscript>
+  {{- $home := or .IsHome (eq .RelPermalink "/en/") }}
+  <title>{{ if not $home }}{{ .Title }} – {{ end }}{{ .Site.Title }}</title>
   <link rel="stylesheet" href="/css/style.css">
+  {{ with resources.Get "css/doc-formats.css" | resources.ExecuteAsTemplate "css/doc-formats.css" . | minify | fingerprint }}<link rel="stylesheet" href="{{ .RelPermalink }}">{{ end }}
   <link rel="icon" type="image/png" sizes="any" href="/favicon.png" media="(prefers-color-scheme: light)">
   <link rel="icon" type="image/png" sizes="any" href="/favicon-dark.png" media="(prefers-color-scheme: dark)">
   <script data-goatcounter="https://fredkettelhoit.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </head>
-<body{{ if eq .Params.layout "bilingual" }}{{ if findRE `\.webp\)` .RawContent }} class="bilingual"{{ else }} class="overview"{{ end }}{{ end }}>
+{{- /* German/English pages: two columns where there is English (tools/merge_bilingual.py);
+  a document with nothing to translate is laid out like its German page. */}}
+<body{{ if eq .Params.layout "bilingual" }}{{ if findRE `<div class="en"` .RawContent 1 }} class="bilingual"{{ else if not (findRE `(?m)^### ` .RawContent 1) }} class="overview"{{ end }}{{ end }}>
   {{ block "main" . }}{{ end }}
+  {{ partial "dark-filters.html" . }}
+  <script src="/js/theme.js" defer></script>
   <script src="/js/tour.js" defer></script>
 </body>
 </html>
