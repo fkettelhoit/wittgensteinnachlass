@@ -4,6 +4,10 @@
 //! orphan-free rebuild. We build into a throwaway `<prefix>-build` index and then atomically
 //! `swap-indexes` it with the live `<prefix>` index, so searchers always hit a complete index
 //! and a half-finished build can never corrupt the live one.
+//!
+//! Transient failures (connection errors, timeouts, 429/502/503/504) are retried at two levels:
+//! requests that are safe to repeat are re-sent with backoff, and the whole build-then-swap run
+//! is retried, which is safe because every run rebuilds the build index from scratch.
 
 use crate::record::SearchRecord;
 use reqwest::blocking::Client;
@@ -14,6 +18,32 @@ use std::time::{Duration, Instant};
 
 const BATCH_SIZE: usize = 5_000;
 const TASK_TIMEOUT: Duration = Duration::from_secs(600);
+/// Backoff (seconds) between re-sends of a retryable request after a transient failure.
+/// About 2.5 minutes in total, enough to ride out a short Meilisearch restart.
+const REQUEST_RETRY_DELAYS: [u64; 9] = [1, 2, 4, 8, 16, 30, 30, 30, 30];
+/// Backoff (seconds) between full reindex runs, if a run still fails.
+const RUN_RETRY_DELAYS: [u64; 2] = [30, 60];
+
+/// Whether a request may be re-sent after a transient failure. Only requests whose repetition is
+/// harmless qualify: reads, settings updates, and document adds (which replace by primary key).
+/// Creating, deleting, and swapping indexes are not re-sent: if the first attempt reached the
+/// server, a repeat enqueues a duplicate task that fails (create/delete), or worse, swaps the
+/// indexes back (swap). Those are covered by retrying the whole run instead.
+#[derive(Clone, Copy, PartialEq)]
+enum Retry {
+    Yes,
+    No,
+}
+
+fn is_transient_status(status: StatusCode) -> bool {
+    matches!(
+        status,
+        StatusCode::TOO_MANY_REQUESTS
+            | StatusCode::BAD_GATEWAY
+            | StatusCode::SERVICE_UNAVAILABLE
+            | StatusCode::GATEWAY_TIMEOUT
+    )
+}
 
 struct Meili {
     client: Client,
@@ -40,11 +70,35 @@ impl Meili {
 
     /// Send a request, treat any non-2xx as an error (surfacing the response body), and parse
     /// the JSON body. `allow_404` lets callers distinguish "missing" from a real failure.
-    fn send(&self, builder: reqwest::blocking::RequestBuilder, allow_404: bool) -> Result<(StatusCode, Value), String> {
-        let resp = builder
-            .bearer_auth(&self.key)
-            .send()
-            .map_err(|e| format!("request failed: {e}"))?;
+    /// With `Retry::Yes`, transient failures are retried with backoff before giving up.
+    fn send(
+        &self,
+        builder: reqwest::blocking::RequestBuilder,
+        allow_404: bool,
+        retry: Retry,
+    ) -> Result<(StatusCode, Value), String> {
+        let builder = builder.bearer_auth(&self.key);
+        let mut delays = REQUEST_RETRY_DELAYS.iter();
+        let resp = loop {
+            // JSON bodies are buffered, so the builder can always be cloned for a re-send.
+            let attempt = builder.try_clone().expect("cloning a request with a buffered body");
+            let error = match attempt.send() {
+                Ok(resp) if !is_transient_status(resp.status()) => break resp,
+                Ok(resp) => {
+                    let status = resp.status();
+                    format!("Meilisearch returned {status}: {}", resp.text().unwrap_or_default())
+                }
+                Err(e) if e.is_timeout() || e.is_connect() => format!("request failed: {e}"),
+                Err(e) => return Err(format!("request failed: {e}")),
+            };
+            match delays.next() {
+                Some(&secs) if retry == Retry::Yes => {
+                    eprintln!("  transient error ({error}); retrying in {secs}s");
+                    sleep(Duration::from_secs(secs));
+                }
+                _ => return Err(error),
+            }
+        };
         let status = resp.status();
         if status == StatusCode::NOT_FOUND && allow_404 {
             return Ok((status, Value::Null));
@@ -62,7 +116,7 @@ impl Meili {
     }
 
     fn index_exists(&self, uid: &str) -> Result<bool, String> {
-        let (status, _) = self.send(self.client.get(self.url(&format!("/indexes/{uid}"))), true)?;
+        let (status, _) = self.send(self.client.get(self.url(&format!("/indexes/{uid}"))), true, Retry::Yes)?;
         Ok(status != StatusCode::NOT_FOUND)
     }
 
@@ -72,12 +126,13 @@ impl Meili {
                 .post(self.url("/indexes"))
                 .json(&json!({ "uid": uid, "primaryKey": "id" })),
             false,
+            Retry::No,
         )?;
         self.wait_task(task_uid(&v)?)
     }
 
     fn delete_index(&self, uid: &str) -> Result<(), String> {
-        let (_, v) = self.send(self.client.delete(self.url(&format!("/indexes/{uid}"))), false)?;
+        let (_, v) = self.send(self.client.delete(self.url(&format!("/indexes/{uid}"))), false, Retry::No)?;
         self.wait_task(task_uid(&v)?)
     }
 
@@ -105,6 +160,7 @@ impl Meili {
                 .patch(self.url(&format!("/indexes/{uid}/settings")))
                 .json(settings),
             false,
+            Retry::Yes,
         )?;
         self.wait_task(task_uid(&v)?)
     }
@@ -115,6 +171,7 @@ impl Meili {
                 .post(self.url(&format!("/indexes/{uid}/documents")))
                 .json(batch),
             false,
+            Retry::Yes,
         )?;
         task_uid(&v)
     }
@@ -125,6 +182,7 @@ impl Meili {
                 .post(self.url("/swap-indexes"))
                 .json(&json!([{ "indexes": [a, b] }])),
             false,
+            Retry::No,
         )?;
         self.wait_task(task_uid(&v)?)
     }
@@ -133,7 +191,7 @@ impl Meili {
     fn wait_task(&self, uid: u64) -> Result<(), String> {
         let start = Instant::now();
         loop {
-            let (_, v) = self.send(self.client.get(self.url(&format!("/tasks/{uid}"))), false)?;
+            let (_, v) = self.send(self.client.get(self.url(&format!("/tasks/{uid}"))), false, Retry::Yes)?;
             match v.get("status").and_then(Value::as_str) {
                 Some("succeeded") => return Ok(()),
                 Some("failed") | Some("canceled") => {
@@ -187,9 +245,32 @@ fn settings() -> Value {
     })
 }
 
-/// Full reindex: ensure the live index exists, rebuild into `<prefix>-build`, then swap.
+/// Full reindex, retrying the whole run if it fails. Safe to repeat: each run recreates the
+/// build index from scratch, and swapping a complete build in again just re-publishes it.
 pub fn reindex(host: &str, key: &str, prefix: &str, records: &[SearchRecord]) -> Result<(), String> {
     let meili = Meili::new(host, key);
+    let mut delays = RUN_RETRY_DELAYS.iter();
+    loop {
+        match reindex_once(&meili, prefix, records) {
+            Ok(()) => return Ok(()),
+            Err(e) => match delays.next() {
+                Some(&secs) => {
+                    eprintln!("Reindex failed ({e}); retrying the whole run in {secs}s");
+                    sleep(Duration::from_secs(secs));
+                }
+                None => {
+                    return Err(format!(
+                        "reindex failed after {} attempts: {e}",
+                        RUN_RETRY_DELAYS.len() + 1
+                    ))
+                }
+            },
+        }
+    }
+}
+
+/// One full reindex: ensure the live index exists, rebuild into `<prefix>-build`, then swap.
+fn reindex_once(meili: &Meili, prefix: &str, records: &[SearchRecord]) -> Result<(), String> {
     let live = prefix.to_string();
     let build = format!("{prefix}-build");
 
