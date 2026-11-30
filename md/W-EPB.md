@@ -376,7 +376,7 @@ Vergleiche mit (38) den folgenden Fall:
 
 <span class="series-number">39</span> Ein Brettspiel mit Spielfiguren verschiedener Gestalt, etwa ähnlich dem Schach. Die Art & Weise wie jede Figur ziehen darf ist durch Regeln festgelegt. So lautet für die eine Figur die Regel ‘a c’, für eine andre etwa ‘a c a a’, u.s.f.. Die erste darf also so ziehen:
 
-<img class="math math-inline math-drawing" src="../math/398a27b73efa520b.svg" alt="horizontal arrow to the right whose tip joins a vertical arrow pointing up" style="width:1.500em;height:1.300em;vertical-align:-0.050em;margin:-0.170em 0 -0.000em">; die andre so: <img class="math math-inline math-drawing" src="../math/42fc2b56fa849f77.svg" alt="horizontal arrow, then an upward line with no head, then a horizontal line with two arrowheads" style="width:3.200em;height:1.400em;vertical-align:-0.150em;margin:-0.170em 0 -0.000em">.
+<img class="math math-inline math-drawing" src="../math/8af4bb8cb0287c04.svg" alt="horizontal arrow to the right whose tip joins a vertical arrow pointing up" style="width:1.500em;height:1.300em;vertical-align:-0.050em;margin:-0.170em 0 -0.000em">; die andre so: <img class="math math-inline math-drawing" src="../math/94b92e3d8353e41d.svg" alt="connected path with one arrow right, one up, then two equal steps right" style="width:3.200em;height:1.400em;vertical-align:-0.150em;margin:-0.170em 0 -0.000em">.
 
 Hier könnte man sowohl die Sätze (‘a c’, ‘a c a a’, etc.) als auch die Diagramme, die ihnen entsprechen, Regeln nennen.
 
