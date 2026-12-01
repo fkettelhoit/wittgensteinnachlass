@@ -50,7 +50,7 @@ We say “making this gesture isn't all”. The first answer is: We are talking 
 
 ### [Ms-148](/ms-148/#1v.5) <span class="fac">[1v\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/1v.webp)</span>
 
-What is it like when one time one notices the particular timbre of a tone and another time only the sound as such?
+What is it like when on one occasion one notices the particular timbre of a tone and on another only the sound as such?
 
 ### [Ms-148](/ms-148/#2r.1) <span class="fac">[2r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/2r.webp)</span>
 

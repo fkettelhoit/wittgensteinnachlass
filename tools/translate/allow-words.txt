@@ -1038,3 +1038,24 @@ Ms-140.md:5r.5+6r.1 jabberwocky morgenstern
 Ms-155.md:62v.1 onus probandi
 Ms-117.md:49.2 arithm
 Ms-120.md:108r.2 tang
+
+# German example words discussed as words in the PI typescript.
+Ts-227a.md:24a.1 bescheiden
+Ts-227a.md:116.2+117.1 nichts
+Ts-227a.md:181.4+182.1 schmerz
+# The remark explicitly contrasts German wenn with English if.
+Ms-169.md:60r.2 wenn
+# Ts-227b: printed Augustine quotation and terms discussed or quoted as written.
+Ts-227b.md:4.2+5.1 actu affectionem aliquam animi aperiebatur autem ceterorumque corporis fiunt fugiendisve gentium habendis homines indicante ipsi majores membrorum motu naturalibus nutu oculorum omnium petendis quae rejiciendis sonitu tamquam velle verbis vocis vultu
+Ts-227b.md:116.2+117.1 nichts
+Ts-227b.md:145.2 privatim
+Ts-227b.md:181.4+182.1 schmerz
+# Wittgenstein's original English sentence, not a quotation to retranslate.
+Ms-117.md:151.4 conquered funk
+# Proper name and a quoted German construction discussed in the text.
+Ms-132.md:197.1 lenau
+Ms-137.md:43a.1 welcher
+# Coinage, polysemy, and morphology illustrated using the German forms.
+Ms-137.md:76a.6 fürchteln sich
+Ms-137.md:82b.5 eine
+Ms-137.md:108b.2 geht

@@ -4056,7 +4056,7 @@ Is an inequality not a perfectly intelligible rule for signs, just like an equat
 
 ### [Ts-209](/ts-209/#113.2) <span class="fac">[113\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/113.webp)</span>
 
-Perhaps the only essential thing is to see that what is expressed by inequalities is _essentially_ different from what is expressed by equations. And so one cannot directly compare a law that yields the places of a decimal fraction and works with inequalities with one that works with equations. Here we have quite different methods before us, and hence different kinds of arithmetical constructs.
+Perhaps the only essential thing is to see that what is expressed by inequalities is _essentially_ different from what is expressed by equations. And so one cannot directly compare a law that yields the digits of a decimal fraction and works with inequalities with one that works with equations. Here we have quite different methods before us, and hence different kinds of arithmetical constructs.
 
 ### [Ts-209](/ts-209/#113.3) <span class="fac">[113\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/113.webp)</span>
 

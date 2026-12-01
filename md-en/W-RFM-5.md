@@ -10,7 +10,7 @@
 
 ### [Ms-126](/ms-126/#28.3) <span class="fac">[28\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/28.webp)</span>
 
-<span class="series-number">1</span> It is, of course, clear that the mathematician, insofar as he really ‘plays a game,’ does not _draw conclusions_. For ‘playing’ here must mean: to _act_ in accordance with certain rules. And even that would be stepping outside the mere game; if he were to draw the conclusion that, in accordance with the general rule, he is allowed to _act_ in this way.
+<span class="series-number">1</span> It is, of course, clear that the mathematician, insofar as he really ‘plays a game’, does not _draw conclusions_. For ‘playing’ here must mean: to _act_ in accordance with certain rules. And even that would be stepping outside the mere game; if he were to draw the conclusion that here, in accordance with the general rule, he may act _in this way_.
 
 ### [Ms-126](/ms-126/#30.2) <span class="fac">[30\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/30.webp)</span>
 
@@ -32,17 +32,17 @@ Just as it is not a logical inference if I transform one structure into another 
 
 ### [Ms-126](/ms-126/#31.3+32.1) <span class="fac">[31\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/31.webp),[32\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/32.webp)</span>
 
-<span class="series-number">3</span> But is it not true that someone who has no idea of the meaning of Russell’s signs could _check_ Russell’s proofs? And thus, in an important sense, check whether they are correct or incorrect?
+<span class="series-number">3</span> But is it not true that someone who has no idea of the meaning of Russell’s signs could _work through_ Russell’s proofs for himself? And thus, in an important sense, check whether they are correct or incorrect?
 
 ### [Ms-126](/ms-126/#33.4+34.1) <span class="fac">[33\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/33.webp),[34\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/34.webp)</span>
 
 October 29, 1942
 
-One could train a human calculating machine in such a way that, if the rules of inference are shown to it & demonstrated in examples, it reads through the proofs of a mathematical system (e.g. Russell’s) & nods its head after each correct inference, but shakes its head & stops calculating if there is an error. One could imagine this being completely idiotic in other respects.
+One could train a human calculating machine in such a way that, if the rules of inference are shown to it & demonstrated, for example, by means of examples, it reads through the proofs of a mathematical system (e.g. Russell’s) & nods its head after each correct inference, but shakes its head & stops calculating if there is an error. One could imagine this creature as completely idiotic in other respects.
 
 ### [Ms-126](/ms-126/#34.2) <span class="fac">[34\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/34.webp)</span>
 
-We call a proof something that can be checked, but also copied.
+We call something a proof if it can be checked by working through it, and can also be copied.
 
 ### [Ms-126](/ms-126/#35.1) <span class="fac">[35\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/35.webp)</span>
 
@@ -50,7 +50,7 @@ We call a proof something that can be checked, but also copied.
 
 ### [Ms-126](/ms-126/#35.3+36.1) <span class="fac">[35\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/35.webp),[36\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/36.webp)</span>
 
-Imagine that calculating machines exist in nature, but their casings are impenetrable to humans. And these humans now use these devices in a way similar to how we use calculation, although they have no knowledge of it. They make predictions with the help of calculating machines, but for them, handling these strange objects is an experiment.
+Imagine that calculating machines exist in nature, but their casings are impenetrable to humans. And these humans now use these devices in a way similar to how we use calculation, although they have no knowledge of calculation. So, for example, they make predictions with the help of the calculating machines, but for them, handling these strange objects is a matter of experimenting.
 
 ### [Ms-126](/ms-126/#36.2) <span class="fac">[36\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/36.webp)</span>
 
@@ -60,11 +60,11 @@ These people lack concepts that we have; but what do they use in their place?
 
 ### [Ms-126](/ms-126/#36.3+37.1) <span class="fac">[36\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/36.webp),[37\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/37.webp)</span>
 
-Think of the mechanism whose movement we considered a geometrical (kinematic) proof: It is clear that this is not something that someone who turns the wheel would normally say, that he is proving something. Is it not the same with the one who arranges signs in a sequence for the game and changes these sequences; even if what he produces could be considered a proof?
+Think of the mechanism whose movement we considered a geometrical (kinematic) proof: It is clear that one would not normally say of someone turning the wheel that he is proving something. Is it not the same with someone who strings signs together in play and alters these sequences; even if what he produces could be considered a proof?
 
 ### [Ms-126](/ms-126/#37.2+38.1) <span class="fac">[37\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/37.webp),[38\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/38.webp)</span>
 
-To say that mathematics is a game means: when conducting a proof, we need not appeal anywhere to the meaning of the symbols, that is, to their non-mathematical application. But what does it even mean to appeal to them? How can such an appeal bear fruit?
+To say that mathematics is a game is meant to say this: when conducting a proof, we need not appeal anywhere to the meaning of the signs, that is, to their non-mathematical application. But what does it even mean to appeal to that application? How can such an appeal bear fruit?
 
 Does this mean stepping out of mathematics and returning to it, or does it mean moving from _one_ mathematical mode of reasoning to another?
 
@@ -94,19 +94,19 @@ Can one say of the person who applies a deciphering rule that he is performing m
 
 ### [Ms-126](/ms-126/#41.2) <span class="fac">[41\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/41.webp)</span>
 
-Imagine geometry of four-dimensional space being pursued for the purpose of understanding the living conditions of spirits. Is it not mathematics? And can I say that it defines concepts?
+Imagine the geometry of four-dimensional space being pursued for the purpose of understanding the living conditions of spirits. Does that mean it is not mathematics? And can I now say that it defines concepts?
 
 ### [Ms-126](/ms-126/#41.3+42.1) <span class="fac">[41\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/41.webp),[42\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/42.webp)</span>
 
-Would it not be odd to say of a child that he can already do thousands and thousands of multiplications – with the implication that he can already calculate in an unbounded number space. And this could even be considered a very modest expression, since he says ‘thousands and thousands’ instead of ‘infinitely many’.
+Would it not be odd to say of a child that he can already do thousands and thousands of multiplications – where this is meant to say that he can already calculate in an unbounded number space. And this could even be considered a very modest expression, since he says ‘thousands and thousands’ instead of ‘infinitely many’.
 
 ### [Ms-126](/ms-126/#42.2) <span class="fac">[42\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/42.webp)</span>
 
-Could one imagine people who in ordinary life only calculate up to 1000 and reserve calculations with higher numbers for mathematical investigations of the spirit world?
+Could one imagine people who in ordinary life calculate only up to, say, 1000 and reserve calculations with higher numbers for mathematical investigations of the spirit world?
 
 ### [Ms-126](/ms-126/#45.3+46.1) <span class="fac">[45\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/45.webp),[46\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/46.webp)</span>
 
-“Whether this applies to a _real_ spherical surface—it applies to the mathematical one”—this gives the impression that the mathematical proposition differs from an empirical proposition particularly in that, whereas the truth of the empirical proposition is fluctuating and approximate, the mathematical proposition describes _its_ object as exactly and absolutely true. As if the ‘mathematical sphere’ were actually a sphere. And one might ask, for example, whether there is only _one_ such sphere, or whether there are several (a Fregean question).
+“Whether this applies to a _real_ spherical surface—it applies to the mathematical one”—this gives the impression that the mathematical proposition differs from an empirical proposition particularly in that, whereas the truth of the empirical proposition is fluctuating and approximate, the mathematical proposition describes _its_ object exactly and with absolute truth. As if the ‘mathematical sphere’ were actually a sphere. And one might ask, for example, whether there is only _one_ such sphere, or whether there are several (a Fregean question).
 
 ### [Ms-126](/ms-126/#46.2+47.1) <span class="fac">[46\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/46.webp),[47\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/47.webp)</span>
 
@@ -126,7 +126,7 @@ Wouldn’t it be ridiculous to say that this person is not doing mathematics?
 
 ### [Ms-126](/ms-126/#48.3+49.1) <span class="fac">[48\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/48.webp),[49\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/49.webp)</span>
 
-One expands mathematics, gives new definitions, and discovers new theorems—and in _a certain_ sense, one might say that he does not know what he is doing. He has a vague notion of having _discovered_ something like a space (whereby he thinks of a room), of having opened up a realm, and, if asked about it, would talk a lot of nonsense.
+Someone expands mathematics, gives new definitions, and discovers new theorems – – and in _a certain_ respect one can say that he does not know what he is doing. – He has a vague notion of having _discovered_ something like a space (he has a room in mind), of having opened up a realm, and, if asked about it, would talk a lot of nonsense.
 
 ### [Ms-126](/ms-126/#49.2) <span class="fac">[49\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/49.webp)</span>
 
@@ -152,7 +152,7 @@ November 5, 1942
 
 ### [Ms-126](/ms-126/#52.2) <span class="fac">[52\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/52.webp)</span>
 
-The feeling of _strangeness_ here stems from a misunderstanding. The kind of misunderstanding that causes the mind to get stuck—which I want to put a stop to.
+The feeling of _strangeness_ here stems from a misunderstanding. The kind of misunderstanding that produces a thumb-trapping of the understanding – – which I want to put a stop to.
 
 ### [Ms-126](/ms-126/#52.3+53.1) <span class="fac">[52\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/52.webp),[53\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/53.webp)</span>
 
@@ -176,7 +176,7 @@ Imagine infinite numbers being used in a fairy tale. The dwarves have stacked as
 
 ### [Ms-126](/ms-126/#55.2) <span class="fac">[55\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/55.webp)</span>
 
-<span class="series-number">7</span> Imagine set theory was invented as a kind of parody of mathematics by a satirist. Later, one would then see a use for it and incorporate it into mathematics. (For if one person can see it as the paradise of mathematicians, why not another see it as a joke?)
+<span class="series-number">7</span> Imagine that set theory had been invented by a satirist as a kind of parody of mathematics. – Later, one would have seen a use for it and incorporated it into mathematics. (For if one person can see it as the paradise of mathematicians, why not another as a joke?)
 
 ### [Ms-126](/ms-126/#55.3+56.1) <span class="fac">[55\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/55.webp),[56\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/56.webp)</span>
 
@@ -188,17 +188,17 @@ And why is it obviously mathematics? – Because it is a game of signs according
 
 ### [Ms-126](/ms-126/#56.3) <span class="fac">[56\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/56.webp)</span>
 
-Are concepts not being formed here, even if one is not clear about their application? But how can one have a concept and not be clear about its application?
+Is it not clear, all the same, that concepts are being formed here – even if one is not clear about their application? But how can one have a concept and not be clear about its application?
 
 ### [Ms-126](/ms-126/#56.4+57.1) <span class="fac">[56\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/56.webp),[57\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/57.webp)</span>
 
 <span class="series-number">8</span> November 6, 1942
 
-Take the construction of the force polygon: isn’t that a piece of applied mathematics? & where is the theorem of _pure_ mathematics that is used in this graphical calculation? Isn’t this a case like that of the tribe, which has a computational technique for the purpose of certain predictions, but no theorems of pure mathematics?
+Take the construction of the force polygon: isn’t that a piece of applied mathematics? & where is the proposition of _pure_ mathematics that is used in this graphical calculation? Isn’t this a case like that of the tribe, which has a computational technique for the purpose of certain predictions, but no propositions of pure mathematics?
 
 ### [Ms-126](/ms-126/#57.2+58.1) <span class="fac">[57\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/57.webp),[58\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/58.webp)</span>
 
-The calculation that is used to perform a ceremony. For example, according to a certain technique, the number of words in a blessing formula to be applied to the family home is derived from the age of the father and mother and the number of their children. One could imagine calculation processes being described in a law such as the Mosaic law. And could one not imagine that the people who possess these ceremonial calculation rules never calculate in practical life?
+The calculation that is used to perform a ceremony. Suppose, for example, that the number of words in a blessing formula to be applied to the family home is derived, by a certain technique, from the ages of the father and mother and the number of their children. One could imagine calculation processes being described in a law such as the Mosaic law. And could one not imagine that the people who possess these ceremonial calculation rules never calculate in practical life?
 
 ### [Ms-126](/ms-126/#58.2) <span class="fac">[58\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/58.webp)</span>
 
@@ -214,19 +214,19 @@ Would it be a wonder if the technique of calculation had a family of application
 
 <span class="series-number">9</span> November 8, 1942
 
-How strange the question is as to whether the figure φ (a certain arrangement of digits, e.g., ‘770’) will appear in the infinite expansion of π—one sees this only when one tries to pose the question in a very down-to-earth way: People have been trained to assign symbols according to certain rules. They now proceed in accordance with this training, and we say it is a problem whether, following the given rule, they will _ever_ write down the figure φ.
+How strange the question is as to whether the figure φ (a certain arrangement of digits, e.g., ‘770’) will appear in the infinite expansion of π—one sees this only when one tries to pose the question in a very down-to-earth way: People have been trained to write down signs according to certain rules. They now proceed in accordance with this training, and we say it is a problem whether, following the given rule, they will _ever_ write down the figure φ.
 
 ### [Ms-126](/ms-126/#60.1) <span class="fac">[60\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/60.webp)</span>
 
-But what does the one who says, as Weyl does, that one thing is clear: one will or will not encounter φ in the endless development?
+But what is someone saying when, like Weyl, he says that one thing is clear: one will or will not encounter φ in the endless expansion?
 
 ### [Ms-126](/ms-126/#60.2) <span class="fac">[60\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/60.webp)</span>
 
-It seems to me that whoever says this is already setting a rule or a postulate.
+It seems to me that whoever says this is himself already laying down a rule or a postulate.
 
 ### [Ms-126](/ms-126/#60.3) <span class="fac">[60\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/60.webp)</span>
 
-As if one were to reply to a question: ‘There is no answer to this question yet.’
+What if one were to reply to a question: ‘There is no answer to this question yet’?
 
 ### [Ms-126](/ms-126/#60.4+61.1) <span class="fac">[60\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/60.webp),[61\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/61.webp)</span>
 
@@ -238,7 +238,7 @@ The question—I want to say—changes its status when it becomes decidable. For
 
 ### [Ms-126](/ms-126/#61.3+62.1) <span class="fac">[61\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/61.webp),[62\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/62.webp)</span>
 
-One can ask the trained person: ‘How _will_ he interpret the rule for this case?’, or also ‘How _should_ he interpret the rule for this case?’. But what if no decision has been made regarding this question? – Well, then the answer is not: ‘he should interpret it such that φ occurs in the development’ or: ‘he should interpret it such that it does not occur’, but rather: ‘nothing has yet been decided about this’.
+One can ask about the trained person: ‘How _will_ he interpret the rule for this case?’, or also ‘How _should_ he interpret the rule for this case?’. But what if no decision has been made regarding this question? – Well, then the answer is not: ‘he should interpret it such that φ occurs in the expansion’ or: ‘he should interpret it such that it does not occur’, but rather: ‘nothing has yet been decided about this’.
 
 ### [Ms-126](/ms-126/#133.3+134.1) <span class="fac">[133\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/133.webp),[134\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/134.webp)</span>
 
@@ -252,11 +252,11 @@ We use the concepts to mathematize. And we use some concepts more than others.
 
 November 10, 1942
 
-I want to say: It _seems_ as if a reason for the decision already existed; & it must first be invented.
+I want to say: It _seems_ as if a ground for deciding already existed; & it has yet to be invented.
 
 ### [Ms-126](/ms-126/#63.1) <span class="fac">[63\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/63.webp)</span>
 
-Would this amount to saying: one uses the wrong picture of a completed development when talking about the learned technique of developing it (what one usually calls a ‘series’), and is thereby forced to ask unanswerable questions.
+Would this amount to saying: in talking about the technique of expansion one has learnt, one uses the wrong picture of a completed expansion (of what one usually calls a ‘series’), and is thereby forced to ask unanswerable questions.
 
 ### [Ms-126](/ms-126/#63.2+64.1) <span class="fac">[63\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/63.webp),[64\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/64.webp)</span>
 
@@ -264,11 +264,11 @@ For ultimately, every question about the development of √2 would have to be re
 
 ### [Ms-126](/ms-126/#64.2) <span class="fac">[64\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/64.webp)</span>
 
-And here, of course, it is not only a matter of the case of developing a real number or even generating mathematical signs, but of any analogous process, be it a game, a dance, etc. etc.
+And here, of course, it is not only a matter of expanding a real number or of generating mathematical signs in general, but of any analogous process, be it a game, a dance, etc. etc.
 
 ### [Ms-126](/ms-126/#64.3+65.1) <span class="fac">[64\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/64.webp),[65\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/65.webp)</span>
 
-<span class="series-number">10</span> If someone insists that the law of excluded middle is the greatest truth, then it is clear that something is wrong with his question.
+<span class="series-number">10</span> If someone holds up the law of excluded middle to us as the greatest truth, then it is clear that something is wrong with his question.
 
 ### [Ms-126](/ms-126/#65.2) <span class="fac">[65\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/65.webp)</span>
 
@@ -276,11 +276,11 @@ If someone states the law of excluded middle, he is, as it were, presenting us w
 
 ### [Ms-126](/ms-126/#65.3+66.1) <span class="fac">[65\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/65.webp),[66\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/66.webp)</span>
 
-And whoever says that the infinite development must contain the figure φ or not contain it is, as it were, showing us the picture of an endless series stretching into the distance.
+And whoever says that the endless expansion must contain the figure φ or not contain it is, as it were, showing us the picture of an unsurveyable series stretching into the distance.
 
 ### [Ms-126](/ms-126/#66.2) <span class="fac">[66\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/66.webp)</span>
 
-But what if the picture begins to flicker in the distance?
+But what if the picture were to begin to flicker far off in the distance?
 
 ### [Ms-126](/ms-126/#66.3) <span class="fac">[66\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/66.webp)</span>
 
@@ -290,7 +290,7 @@ But what if the picture begins to flicker in the distance?
 
 November 11, 1942
 
-That is: one has given this statement meaning for certain cases.
+That is: one has given this sentence a sense for certain cases.
 
 ### [Ms-126](/ms-126/#66.5+67.1) <span class="fac">[66\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/66.webp),[67\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/67.webp)</span>
 
@@ -306,19 +306,19 @@ Approximately: It is in _the law_ of this series not to contain any figure … F
 
 ### [Ms-126](/ms-126/#69.2) <span class="fac">[69\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/69.webp)</span>
 
-If you want to know more about the series, you must, so to speak, move into another dimension (as if from the line into the plane). – But isn’t the plane, like the line, _there_ to _be explored_ only if one wants to know how things stand?
+If you want to know more about the series, you must, so to speak, move into another dimension (as if from the line into the plane). – But isn’t the plane _there_, like the line, and need it only _be explored_ if one wants to know how things stand?
 
 ### [Ms-126](/ms-126/#70.1) <span class="fac">[70\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/70.webp)</span>
 
-No, the mathematics of this further dimension must be invented just as well as any mathematics.
+No, the mathematics of this further dimension must be invented, just like any other mathematics.
 
 ### [Ms-126](/ms-126/#70.2) <span class="fac">[70\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/70.webp)</span>
 
-In an arithmetic where one does not count beyond 5, the question of how much 4 + 3 is makes no sense. However, the problem of giving this question meaning can certainly exist. That is to say: the question makes _as little_ sense as the law of the excluded middle in its application to it.
+In an arithmetic where one does not count beyond 5, the question of how much 4 + 3 is has no sense yet. However, the problem of giving this question a sense can certainly exist. That is to say: the question makes _as little_ sense as the law of the excluded middle applied to it.
 
 ### [Ms-126](/ms-126/#70.3+71.1) <span class="fac">[70\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/70.webp),[71\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/71.webp)</span>
 
-<span class="series-number">12</span> One thinks that one already has something solid in the law of excluded middle, which is in any case not to be doubted. Whereas in reality the meaning of this tautology (if one may say so) is just as fluctuating as that of the question of whether p or ~p is the case.
+<span class="series-number">12</span> One thinks that one already has something solid in the law of excluded middle, which is in any case not to be doubted. Whereas in reality the sense of this tautology (if one may say so) is just as fluctuating as that of the question of whether p or ~p is the case.
 
 ### [Ms-126](/ms-126/#71.2+72.1+73.1) <span class="fac">[71\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/71.webp),[72\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/72.webp),[73\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/73.webp)</span>
 
@@ -332,7 +332,7 @@ Imagine I asked: What is meant by “the figure … occurs in this development?�
 
 ### [Ms-126](/ms-126/#73.3) <span class="fac">[73\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/73.webp)</span>
 
-How do I know what it means: that the figure … appears in the development? Only through examples—which show me what it is like when … But these examples do not show me what it is like when the figure _does not_ appear in the development!
+How do I know what it means: that the figure … appears in the development? Through examples, of course—which show me what it is like when … But these examples do not show me what it is like when the figure _does not_ appear in the development!
 
 ### [Ms-126](/ms-126/#73.4+74.1) <span class="fac">[73\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/73.webp),[74\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/74.webp)</span>
 
@@ -362,7 +362,7 @@ The opposite of “there is a law that p” is not: “there is a law that ~p”
 
 <span class="series-number">14</span> 13.11.1942
 
-What if children are taught that the earth is an infinite plane; or God created an infinite series of stars; or a star flies in a straight line at a uniform speed, always further and further, without ever stopping. Strange: if one accepts something like this as self-evident, as if it were quite natural, then it loses all its paradoxical quality. It is as if someone said to me: Calm down, this series, or movement, goes on and on without ever stopping. We are, as it were, relieved of the effort (ever) to think about an end.
+What if children are taught that the earth is an infinite plane; or God created an infinite series of stars; or a star flies in a straight line at a uniform speed, always further and further, without ever stopping. Strange: if one accepts something like this as self-evident, quite calmly, as it were, then it loses all its paradoxical quality. It is as if someone said to me: Calm down, this series, or movement, goes on and on without ever stopping. We are, as it were, spared the trouble of (ever) thinking of an end.
 
 ### [Ms-126](/ms-126/#78.1) <span class="fac">[78\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/78.webp)</span>
 
@@ -380,19 +380,19 @@ One could also say: ‘for us, the series is endless’.
 
 <span class="series-number">15</span> November 14, 1942
 
-It should not be called ‘countable’—of the rational numbers, for example—but ‘capable of being counted.’ One cannot _count off_ the rational numbers because they cannot be counted, but one can count using the rational numbers—just as with cardinal numbers. This awkward phrasing is part of the whole system of pretense that, with the new apparatus, we treat infinite sets with the same certainty as, until then, only finite ones.
+It should not be called ‘countable’—of the rational numbers, for example—but ‘usable for counting’. One cannot _count off_ the rational numbers because they cannot be counted, but one can count using the rational numbers—just as with cardinal numbers. This awkward phrasing is part of the whole system of pretence that, with the new apparatus, we treat infinite sets with the same certainty as, until then, only finite ones.
 
 ### [Ms-126](/ms-126/#116.2+117.1) <span class="fac">[116\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/116.webp),[117\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/117.webp)</span>
 
 08.12.1942
 
-“Countable” should not be used; it would make sense to say “numerable” instead. And this expression also makes the application of the concept recognizable. Because one can, indeed, not want to count the rational numbers, but one can want to assign numbers to them.
+“Countable” should not be used; it would make sense to say “numberable” instead. And this expression also makes the application of the concept recognizable. For although one cannot aim to count off the rational numbers, one can aim to assign numbers to them.
 
 ### [Ms-126](/ms-126/#79.2+80.1) <span class="fac">[79\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/79.webp),[80\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/80.webp)</span>
 
 15.11.1942
 
-But where is the problem here? Why should I not say that what we call mathematics is a family of activities for a family of purposes. People could, for example, use calculations for the purpose of a kind of race. As children sometimes really do race to calculate; only that this use does not play a major role for us.
+But where is the problem here? Why should I not say that what we call mathematics is a family of activities for a family of purposes. People could, for example, use calculations for the purpose of a kind of race. As children sometimes really do compete with one another at arithmetic; only that this use does not play a major role for us.
 
 ### [Ms-126](/ms-126/#80.2+81.1) <span class="fac">[80\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/80.webp),[81\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/81.webp)</span>
 
@@ -408,7 +408,7 @@ If these people now believed that the numbers were spirits, and that through the
 
 ### [Ms-126](/ms-126/#83.2+84.1) <span class="fac">[83\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/83.webp),[84\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/84.webp)</span>
 
-Does the fact that mathematical sentences are regarded as statements about mathematical objects, thus making mathematics the exploration of these objects, already characterize the mathematical alchemy?
+Does it already characterize the mathematical alchemy that mathematical sentences are regarded as statements about mathematical objects—and hence that mathematics is regarded as the exploration of these objects?
 
 ### [Ms-126](/ms-126/#84.2) <span class="fac">[84\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/84.webp)</span>
 
@@ -424,11 +424,11 @@ All I can do is show a simple way out of this obscurity and the glittering of co
 
 ### [Ms-126](/ms-126/#85.3) <span class="fac">[85\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/85.webp)</span>
 
-One can strangely say that there is a kind of solid core in all these glittering formations of concepts. And I would like to say that it is this that makes them mathematical products.
+Strangely enough, one can say that there is a solid core, so to speak, in all these glittering formations of concepts. And I would like to say that it is this that makes them mathematical products.
 
 ### [Ms-126](/ms-126/#86.1) <span class="fac">[86\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/86.webp)</span>
 
-One could say: what you see does indeed look more like a glittering aerial phenomenon; but look at it from another angle, and you see a solid body, which, when seen from that direction, only looks glittering and incorporeal.
+One could say: what you see does indeed look more like a glittering aerial phenomenon; but look at it from another angle, and you see (a) solid body, which looks glittering and incorporeal only when seen from the original direction.
 
 ### [Ms-126](/ms-126/#87.3) <span class="fac">[87\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/87.webp)</span>
 
@@ -436,7 +436,7 @@ One could say: what you see does indeed look more like a glittering aerial pheno
 
 ### [Ms-126](/ms-126/#87.4+88.1) <span class="fac">[87\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/87.webp),[88\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/88.webp)</span>
 
-How does one know what the opposite of the sentence “φ occurs in the series”, or even of the sentence “φ does not occur in the series” means? This question sounds nonsensical, but it does have a meaning. Namely: how do I know that I understand the sentence “φ occurs in the series”? It is true, I can give examples of the occurrence and non-occurrence. And they are examples of the fact that there is a rule that prescribes the occurrence in a certain zone, or a series of zones, or determines that this occurrence is excluded.
+How does one know what the opposite of the sentence “φ occurs in the series”, or even of the sentence “φ does not occur in the series” means? This question sounds nonsensical, but it does have a sense. Namely: how do I know that I understand the sentence “φ occurs in the series”? It is true, I can give examples of the occurrence and non-occurrence. And they are examples of the fact that there is a rule that prescribes the occurrence in a certain zone, or a series of zones, or determines that this occurrence is excluded.
 
 ### [Ms-126](/ms-126/#88.2+89.1) <span class="fac">[88\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/88.webp),[89\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/89.webp)</span>
 
@@ -444,7 +444,7 @@ If “You do it” means: you must do it, and “You do not do it” means: you 
 
 ### [Ms-126](/ms-126/#89.2) <span class="fac">[89\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/89.webp)</span>
 
-Everyone feels uncomfortable with the thought that a sentence says that in the endless series, this and that do not occur – but there is nothing strange about a command saying that in this series, as far as it is extended, this must not occur.
+Everyone feels uncomfortable with the thought that a sentence says that such-and-such does not occur in the endless series – but there is nothing strange about a command saying that, however far this series is extended, this must not occur in it.
 
 ### [Ms-126](/ms-126/#89.3+90.1) <span class="fac">[89\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/89.webp),[90\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/90.webp)</span>
 
@@ -452,11 +452,11 @@ But what is the source of this difference between: “however far you go, you wi
 
 ### [Ms-126](/ms-126/#90.2) <span class="fac">[90\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/90.webp)</span>
 
-One can ask about that sentence: “how can one know this,” but nothing analogous applies to the command.
+In response to that sentence one can ask: “how can one know such a thing?”, but nothing analogous applies to the command.
 
 ### [Ms-126](/ms-126/#90.3) <span class="fac">[90\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/90.webp)</span>
 
-The statement seems to assert itself, but the command does not.
+The statement seems to overreach, but the command does not at all.
 
 ### [Ms-126](/ms-126/#90.4) <span class="fac">[90\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/90.webp)</span>
 
@@ -464,13 +464,13 @@ Could one imagine that all mathematical sentences were expressed in the imperati
 
 ### [Ms-126](/ms-126/#91.1) <span class="fac">[91\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/91.webp)</span>
 
-And whoever says: “It is so, or it is not so,” is not stating the law of excluded middle, but rather a _rule_. (As I mentioned earlier.)
+And whoever says: “Let it be so, or let it not be so”, is not stating the law of excluded middle – but rather a _rule_. (As I mentioned earlier.)
 
 ### [Ms-126](/ms-126/#91.2) <span class="fac">[91\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/91.webp)</span>
 
 <span class="series-number">18</span> 17.11.1942
 
-But is this really a way out of the difficulty? Because how does it relate to all other mathematical sentences, let's say 25² = 625? Does the law of excluded middle not apply _within_ mathematics for these?
+But is this really a way out of the difficulty? For what then of all the other mathematical sentences, say 25² = 625? Does the law of excluded middle not apply to these _within_ mathematics?
 
 ### [Ms-126](/ms-126/#91.3+92.1) <span class="fac">[91\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/91.webp),[92\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/92.webp)</span>
 
@@ -510,7 +510,7 @@ The strangeness in the alternative “φ occurs in the infinite series, or it do
 
 ### [Ms-126](/ms-126/#95.2) <span class="fac">[95\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/95.webp)</span>
 
-<span class="series-number">19</span> How do I know that the general sentence “There is…” has meaning here? Well, if it can be used as a communication about the technique of developing in a language-game.
+<span class="series-number">19</span> How do I know that the general sentence “There is …” makes sense here? Well, if it can be used to communicate something about the technique of expansion in a language-game.
 
 ### [Ms-126](/ms-126/#95.3+96.1+97.1) <span class="fac">[95\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/95.webp),[96\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/96.webp),[97\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/97.webp)</span>
 
@@ -536,11 +536,11 @@ _These_ are the facts. And what does it mean to say: “φ either occurs in the 
 
 ### [Ms-126](/ms-126/#99.2) <span class="fac">[99\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/99.webp)</span>
 
-Only within a, and a yet-to-be-established, mathematical structure does the question become mathematical.
+Only within a mathematical structure – one that has yet to be erected – does the question become mathematical.
 
 ### [Ms-126](/ms-126/#100.1) <span class="fac">[100\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/100.webp)</span>
 
-<span class="series-number">21</span> Isn't infinity really there – can I not say: “these two edges of the plate intersect in infinity”?
+<span class="series-number">21</span> Isn't the infinite real – can I not say: “these two edges of the plate intersect at infinity”?
 
 ### [Ms-126](/ms-126/#100.2) <span class="fac">[100\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/100.webp)</span>
 
@@ -558,19 +558,19 @@ It is essentially a perspective; & a rather far-fetched one. (Which does not imp
 
 <span class="series-number">23</span> 23.11.1942
 
-Can one make infinite predictions? – Well, why shouldn’t one, for example, call the law of inertia one such prediction? Or the statement that a comet describes a parabola? In a certain sense, of course, its infinity is not taken very seriously.
+Can one make infinite predictions? – Well, why shouldn’t one, for example, call the law of inertia one such prediction? Or the statement that a comet describes a parabola? In a certain sense, of course, their infinity is not taken very seriously.
 
 ### [Ms-126](/ms-126/#102.2) <span class="fac">[102\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/102.webp)</span>
 
-What about a _prediction_: that whoever develops π, however far he may go, will never come across the figure φ? – Well, one could say that this is either a _non-mathematical_ prediction, or (alternatively) a mathematical rule.
+What about a _prediction_: that whoever expands π, however far he may go, will never come across the figure φ? – Well, one could say that this is either a _non-mathematical_ prediction, or (alternatively) a mathematical rule.
 
 ### [Ms-126](/ms-126/#102.3+103.1) <span class="fac">[102\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/102.webp),[103\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/103.webp)</span>
 
-Someone who has learned to develop √2 goes to a fortune teller, and she predicts to him that however far he may develop √2, he will never come across a figure… – Is her prediction a mathematical statement? No. – Unless she says: “if you always develop it correctly, you will never come to that.” But is that still a prediction?
+Someone who has learned to expand √2 goes to a fortune teller, and she predicts that however far he may expand √2, he will never come to a figure … – Is her prediction a mathematical proposition? No. – Unless she says: “if you always expand it correctly, you will never come to that”. But is that still a prediction?
 
 ### [Ms-126](/ms-126/#103.2+104.1) <span class="fac">[103\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/103.webp),[104\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/104.webp)</span>
 
-It now seems that such a _prediction_ about the correctly developed is conceivable and differs from a mathematical law that it _must_ behave in such and such a way. So that in mathematical development there would be a difference between what actually results – as it were, randomly – and what must result.
+It now seems that such a _prediction_ of what a correct expansion yields would be conceivable and would differ from a mathematical law saying that things _must_ be thus and so. So that in the mathematical expansion there would be a difference between what actually comes out that way – as it were, by chance – and what must come out.
 
 ### [Ms-126](/ms-126/#104.2) <span class="fac">[104\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/104.webp)</span>
 
@@ -602,11 +602,11 @@ It is almost as if one wanted to say that carpentry consists in gluing.
 
 ### [Ms-126](/ms-126/#112.1) <span class="fac">[112\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/112.webp)</span>
 
-<span class="series-number">25</span> The proof convinces you that there is a root of the equation (without giving you any idea _where_)—how do you know that you have an understanding of the theorem, that there is a root? How do you know that you are truly convinced of something? You may be convinced that an application of the proven theorem can be found. But you do not have an understanding of it until you have found it.
+<span class="series-number">25</span> The proof convinces you that there is a root of the equation (without giving you any idea _where_) – – how do you know that you understand the proposition that there is a root? How do you know that you are truly convinced of something? You may be convinced that it will be possible to find the application of the proposition proved. But you do not understand it as long as you have not found that application.
 
 ### [Ms-126](/ms-126/#113.1) <span class="fac">[113\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/113.webp)</span>
 
-When a proof generally demonstrates that _there is_ a root, everything depends on the form in which it proves it. What it is that leads here to this verbal expression, which is a mere schema & conceals the _main point_. While it seems to conceal only the secondary point from the logicians.
+When a proof proves in general that _there is_ a root, everything depends on the form in which it proves it. What it is that leads here to this verbal expression, which is a mere shadow & conceals the _main point_. While it seems to conceal only the secondary point from the logicians.
 
 ### [Ms-126](/ms-126/#117.2) <span class="fac">[117\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/117.webp)</span>
 
@@ -626,7 +626,7 @@ When does one understand it? – I think: when one can apply it. One could perha
 
 ### [Ms-126](/ms-126/#119.2+120.1) <span class="fac">[119\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/119.webp),[120\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/120.webp)</span>
 
-But how does it come about that one cannot understand or misunderstand a sentence or proof in this way? And what is necessary to bring about understanding?
+But how does it come about that one can fail to understand, or misunderstand, a sentence or proof in this way? And what is needed then to bring about understanding?
 
 ### [Ms-126](/ms-126/#120.2) <span class="fac">[120\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/120.webp)</span>
 
@@ -634,13 +634,13 @@ I believe there are cases in which one can apply the sentence (or proof), but is
 
 ### [Ms-126](/ms-126/#120.3) <span class="fac">[120\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/120.webp)</span>
 
-What is the relationship with 0 × 0 = 0?
+How do things stand in this respect with 0 × 0 = 0?
 
 ### [Ms-126](/ms-126/#120.4+121.1) <span class="fac">[120\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/120.webp),[121\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/121.webp)</span>
 
 December 9, 1942
 
-One might say that the understanding of a mathematical proposition is not guaranteed by its verbal form, as is the case with most non-mathematical propositions. This means—so it seems—that the wording does not determine the _language-game_ in which the proposition functions.
+One might say that the verbal form does not guarantee understanding of a mathematical sentence, whereas it does for most non-mathematical sentences. This means—so it seems—that the wording does not determine the _language-game_ in which the proposition functions.
 
 ### [Ms-126](/ms-126/#121.2) <span class="fac">[121\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/121.webp)</span>
 
@@ -648,19 +648,19 @@ Logical notation obscures the structure.
 
 ### [Ms-126](/ms-126/#121.3+122.1) <span class="fac">[121\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/121.webp),[122\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/122.webp)</span>
 
-<span class="series-number">26</span> To see how one can call something an ‘existence proof’ without allowing for a construction of the existent, think of the different meanings of the word “where” (e.g. the topological & the metric one).
+<span class="series-number">26</span> To see how one can call something that does not allow for a construction of what exists an ‘existence proof’, think of the different meanings of the word “where” (e.g. the topological & the metric meanings).
 
 ### [Ms-126](/ms-126/#122.2) <span class="fac">[122\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/122.webp)</span>
 
 10.12.1942
 
-The existence proof may not only leave the location of the ‘existent’ undefined, but it does not even need to arrive at such a location. That is: if the proven sentence states “there is a number, for which…”, then it must not make sense to ask “and which is this number”, or to say “and this number is…”.
+The existence proof can not only leave the location of the ‘existent’ undetermined; such a location need not matter at all. That is: if the sentence proved reads “there is a number for which …”, then it need not make sense to ask “and which number is it?”, or to say “and this number is …”.
 
 ### [Ms-127](/ms-127/#47.4+48.1+49.1) <span class="fac">[47\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/47.webp),[48\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/48.webp),[49\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/49.webp)</span>
 
 <span class="series-number">27</span> 01.02.1943
 
-A proof that 777 occurs in the development of π, which does not show where, would have to view this development from a completely new point of view, so that it shows, for example, properties of regions of the development of which we only know that they lie very far away. I have in mind that one would have to assume a dark zone of indefinite length very far out in π, where our calculating aids are no longer reliable, & even further out then a zone where one can again see something in _another_ way.
+A proof that 777 occurs in the expansion of π without showing where would have to look at this expansion from a completely new point of view, so that it might, for example, show properties of regions of the expansion about which all we know is that they lie very far out. I have in mind that one would have to assume, so to speak, a dark zone of indefinite length very far out in π, where our calculating aids are no longer reliable, & even further out then a zone where one can again see something in _another_ way.
 
 ### [Ms-126](/ms-126/#122.3+123.1+124.1) <span class="fac">[122\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/122.webp),[123\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/123.webp),[124\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/124.webp)</span>
 
@@ -670,7 +670,7 @@ One can always imagine a proof by reductio ad absurdum being used in an argument
 
 ### [Ms-126](/ms-126/#124.2+125.1) <span class="fac">[124\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/124.webp),[125\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/125.webp)</span>
 
-The difficulty one encounters with the proof by reductio ad absurdum in mathematics is this: what happens in this proof? Something mathematically absurd, i.e. non-mathematical? How can one – one might ask – even assume the mathematically absurd? The fact that I can assume the physically false and lead it to absurdity does not cause me any difficulties. But how to think the so-called unthinkable?!
+The difficulty one encounters with the proof by reductio ad absurdum in mathematics is this: what happens in this proof? Something mathematically absurd, and hence non-mathematical? How can one – one might ask – even assume the mathematically absurd? The fact that I can assume the physically false and lead it to absurdity does not cause me any difficulties. But how to think what is, so to speak, unthinkable?!
 
 ### [Ms-126](/ms-126/#125.2+126.1) <span class="fac">[125\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/125.webp),[126\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/126.webp)</span>
 
@@ -684,7 +684,7 @@ The geometric illustration of mathematical analysis is admittedly immaterial, bu
 
 ### [Ms-126](/ms-126/#132.2) <span class="fac">[132\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/132.webp)</span>
 
-The idea of the ‘section’ is such a dangerous illustration.
+The idea of the ‘cut’ is just such a dangerous illustration.
 
 ### [Ms-126](/ms-126/#132.3) <span class="fac">[132\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/132.webp)</span>
 
@@ -692,7 +692,7 @@ Only insofar as the illustrations are also applications do they not create that 
 
 ### [Ms-126](/ms-126/#110.3+111.1) <span class="fac">[110\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/110.webp),[111\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/111.webp)</span>
 
-<span class="series-number">30</span> One could derive Dedekind’s theorem in this way if what we call irrational numbers were _completely unknown_, but if there were a technique for rolling dice to determine the digits of decimal numbers. And this theorem would then have its application even if the mathematics of irrational numbers did not exist. It is not as if Dedekind’s developments already anticipate all special real numbers. It only _seems_ that way once one combines Dedekind’s calculus with the calculi of the special real numbers.
+<span class="series-number">30</span> One could derive Dedekind’s theorem in this way if what we call irrational numbers were _completely unknown_, but if there were a technique for rolling dice to determine the digits of decimal numbers. And this theorem would then have its application even if the mathematics of irrational numbers did not exist. It is not as if Dedekind’s developments already anticipate all particular real numbers. It only _seems_ that way once one combines Dedekind’s calculus with the calculi of the particular real numbers.
 
 ### [Ms-126](/ms-126/#136.3+137.1) <span class="fac">[136\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/136.webp),[137\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/137.webp)</span>
 
@@ -708,7 +708,7 @@ Only insofar as the illustrations are also applications do they not create that 
 
 ![](../graphics/126,148.svg)
 
-two rational points P & Q. Then halve P – Q & decide in which half (if not at the point of division) the section should lie; if, for example, in the lower half, halve this & make a more precise decision; and so on. If you have a principle of unlimited continuation, then you can say that this principle carries out a division, since it decides for each number whether it lies to the right or left. – Now the question is, can I, through such a principle of division, get _everywhere_ or is another kind of decision still necessary; & one could ask whether _after_ the decision is completed by the principle or _before_ it is completed. Well, in any case, not before it is completed; for as long as the question remains in which finite section of the line the point should lie, the further division can decide. – But is there still room for a further decision _after_ the decision by a principle?
+two rational points P & Q. Then halve P – Q & decide in which half (if not at the point of division) the cut should lie; if, for example, in the lower half, halve this & make a more precise decision; and so on. If you have a principle of unlimited continuation, then you can say that this principle effects a cut, since it decides for each number whether it lies to the right or left. – Now the question is, can I, through such a principle of division, get _everywhere_ or is another kind of decision still necessary; & one could ask whether _after_ the decision is completed by the principle or _before_ it is completed. Well, in any case, not before it is completed; for as long as the question remains in which finite section of the line the point should lie, the further division can decide. – But is there still room for a further decision _after_ the decision by a principle?
 
 ### [Ms-126](/ms-126/#150.2) <span class="fac">[150\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/150.webp)</span>
 
@@ -732,7 +732,7 @@ The difficulty of the sometimes intensional, sometimes again extensional way of 
 
 ### [Ms-126](/ms-126/#157.2) <span class="fac">[157\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/157.webp)</span>
 
-The section is an extensive _image_.
+The cut is an extensive _image_.
 
 ### [Ms-126](/ms-126/#157.3+158.1) <span class="fac">[157\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/157.webp),[158\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/158.webp)</span>
 
@@ -744,13 +744,13 @@ With Dedekind, we make a cut not by cutting, i.e., by pointing to the location, 
 
 ### [Ms-126](/ms-126/#158.3+159.1) <span class="fac">[158\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/158.webp),[159\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/159.webp)</span>
 
-Now, it must be proven that no numbers other than real numbers can perform such a cut.
+Now it is to be proved that no numbers other than real numbers can effect such a cut.
 
 ### [Ms-126](/ms-126/#159.2) <span class="fac">[159\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/159.webp)</span>
 
 January 6, 1943
 
-Let us not forget that _originally_ the division of rational numbers into two classes made no sense until we drew attention to certain things that could be designated in this way. The concept _is taken from linguistic usage_ and therefore seems to have to make immediate sense for numbers as well.
+Let us not forget that _originally_ the division of rational numbers into two classes made no sense until we drew attention to certain things that could be designated in this way. The concept _is taken from everyday linguistic usage_ and therefore seems to have to make immediate sense for numbers as well.
 
 ### [Ms-126](/ms-126/#159.3+160.1+161.1) <span class="fac">[159\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/159.webp),[160\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/160.webp),[161\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/161.webp)</span>
 
@@ -760,7 +760,7 @@ If one now introduces the idea of a cut of the _real_ numbers by saying that the
 
 <span class="series-number">35</span> 08.01.1943
 
-The extensional explanations of functions, real numbers, etc., ignore everything intentional – although they presuppose it – and refer to the ever-recurring external form.
+The extensional explanations of functions, real numbers, etc., ignore everything intensional – although they presuppose it – and refer to the ever-recurring external form.
 
 ### [Ms-127](/ms-127/#12.2+13.1) <span class="fac">[12\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/12.webp),[13\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/13.webp)</span>
 
@@ -798,7 +798,7 @@ This is a terribly confusing picture.
 
 15.01.1943
 
-The irrational numbers are – one might say – isolated cases.
+The irrational numbers are – one might say – individual cases.
 
 ### [Ms-127](/ms-127/#24.1) <span class="fac">[24\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/24.webp)</span>
 
@@ -812,7 +812,7 @@ What is the _application_ of the concept of a line from which a point is missing
 
 ### [Ms-127](/ms-127/#31.4+32.1) <span class="fac">[31\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/31.webp),[32\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/32.webp)</span>
 
-<span class="series-number">39</span> If one conceives of general functional calculus without the existence of examples, then the vague explanations provided by truth tables and diagrams, as found in textbooks, are appropriate as _hints_ as to how one might wish to give a sense to this calculus.
+<span class="series-number">39</span> If one conceives of the general calculus of functions without the existence of examples, then the vague explanations provided by tables of values and diagrams, as found in textbooks, are appropriate as _hints_ as to how this calculus might one day be given a sense.
 
 ### [Ms-127](/ms-127/#32.2) <span class="fac">[32\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/32.webp)</span>
 
@@ -822,15 +822,15 @@ Imagine someone said: “I want to hear a composition that goes _like this_:”
 
 ### [Ms-127](/ms-127/#32.3+33.1) <span class="fac">[32\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/32.webp),[33\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/33.webp)</span>
 
-Would that be nonsensical? Could there not be a composition from which it could be shown that it, in some important sense, corresponds to this line?
+Would that have to be nonsensical? Could there not be a composition that could be shown to correspond, in some important sense, to this line?
 
 ### [Ms-127](/ms-127/#36.2+37.1) <span class="fac">[36\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/36.webp),[37\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/37.webp)</span>
 
-Or as if one were to regard finiteness as a property of the expression “x² + y² = z²”—of course, only if this equation and others were _habitually_ subjected to a certain kind of examination. ‘_Thus_ does this rule (equation) present itself to this particular examination.’ An examination that takes place with a glance at a kind of extension.
+Or what if one were to regard continuity as a property of the sign “x² + y² = z²”—of course, only if this equation and others were _habitually_ subjected to a certain kind of examination? ‘_Thus_ does this rule (equation) present itself to this particular examination.’ An examination that takes place with a glance at a kind of extension.
 
 ### [Ms-127](/ms-127/#37.2+38.1) <span class="fac">[37\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/37.webp),[38\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/38.webp)</span>
 
-In that examination of the equation, something is undertaken that is connected with certain extensions. But not as if it were an extension that would in some way be equivalent to the equation itself. It merely alludes, so to speak, to certain extensions. – It is not the extension that is the essential element here, which is described intensionally only faute de mieux; rather, the _intension_ is described—or represented—by means of certain extensions that arise from it here and there.
+In that examination of the equation, something is undertaken that is connected with certain extensions. But not as if it were an extension that would in some way be equivalent to the equation itself. Certain extensions are merely alluded to, so to speak. – It is not that the extension is what really matters here and is described intensionally only faute de mieux; rather, the _intension_ is described—or represented—by means of certain extensions that arise from it here and there.
 
 ### [Ms-127](/ms-127/#38.2+39.1) <span class="fac">[38\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/38.webp),[39\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/39.webp)</span>
 
@@ -844,15 +844,15 @@ This is not contradicted by the fact that those extensions would be the most imp
 
 January 25, 1943
 
-As if I were to say: The extensional considerations (e.g., the Heine-Borel theorem) show that _this is how_ intensions should be treated.
+What if I said: The extensional considerations (e.g., the Heine-Borel theorem) show that _this is how_ intensions should be treated?
 
 ### [Ms-127](/ms-127/#40.2) <span class="fac">[40\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/40.webp)</span>
 
-The theorem gives us, in broad strokes, a method for dealing with intensions. It says, roughly: ‘This is how it will have to look.’
+The theorem gives us, in broad strokes, a method for dealing with intensions. It says, roughly: ‘_This_ is how it will have to look.’
 
 ### [Ms-127](/ms-127/#40.3+41.1) <span class="fac">[40\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/40.webp),[41\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/41.webp)</span>
 
-And one will then perhaps be able to draw a particular illustration for a method with certain intensions. The illustration is a sign, a description, that is particularly clear and memorable.
+And one will then perhaps be able to draw a particular illustration of a procedure involving certain intensions. The illustration is a sign, a description that is particularly surveyable and memorable.
 
 ### [Ms-127](/ms-127/#41.2) <span class="fac">[41\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/41.webp)</span>
 
@@ -862,7 +862,7 @@ In this case, the illustration specifies a _procedure_.
 
 26.01.1943
 
-The teaching of how figures are to be _placed_ in a picture (painting) – from general aesthetic considerations – _apart from_ whether these figures are now fighting or caressing each other, etc.
+Instruction on how figures are to be _placed_ in a picture (painting) – on general aesthetic grounds, say – _regardless of_ whether these figures are fighting or caressing each other, etc.
 
 ### [Ms-127](/ms-127/#42.2) <span class="fac">[42\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/42.webp)</span>
 
@@ -870,7 +870,7 @@ The doctrine of functions as a (general) schema into which, on the one hand, a m
 
 ### [Ms-127](/ms-127/#42.3+43.1) <span class="fac">[42\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/42.webp),[43\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/43.webp)</span>
 
-The misleading aspect of the usual _representation_ consists in the fact that it seems as if the general case could be completely understood even without any examples, without a thought for _intentions_ (in the plural), since in principle everything could be settled extensionally if it were not impossible for external reasons.
+The misleading aspect of the usual representation consists in the fact that it seems as if the general representation could be completely understood even without any examples, without giving any thought to intension*s* (in the plural), since in principle everything could be settled extensionally if it were not impossible for external reasons.
 
 ### [Ms-127](/ms-127/#43.2) <span class="fac">[43\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/43.webp)</span>
 
@@ -886,11 +886,11 @@ _for every_ ε there is a δ‥‥”
 
 ### [Ms-127](/ms-127/#57.4+58.1+58.2+59.1) <span class="fac">[57\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/57.webp),[58\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/58.webp),[58\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/58.webp),[59\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/59.webp)</span>
 
-<span class="series-number">40</span> Dedekind gives a general scheme of expression; as it were, a logical form of reasoning. A general formulation of the process. The effect is similar to the introduction of the word “mapping” for the general explanation of functions. A general mode of expression is introduced, which is very useful for characterizing a mathematical process. (Similar to Aristotelian logic). But the danger is that one believes that one possesses the complete explanation of the individual cases with this general mode of expression (the same danger as in logic).
+<span class="series-number">40</span> Dedekind gives a general scheme of expression; as it were, a logical form of reasoning. A general formulation of the process. The effect is similar to that of introducing the word “mapping” for the general explanation of functions. A general mode of expression is introduced, which is very useful for characterizing a mathematical process. (Similar to Aristotelian logic). But the danger is that one believes that one possesses the complete explanation of the individual cases with this general mode of expression (the same danger as in logic).
 
 ### [Ms-127](/ms-127/#59.2+60.1) <span class="fac">[59\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/59.webp),[60\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/60.webp)</span>
 
-We are further and further determining the concept _of the rule_ for forming an infinite decimal fraction. But what about the content of the concept?! – Well, can we not expand the conceptual structure as a container for whatever application comes along? Can I not expand the _form_ (the form to which some content has provided the _stimulus_) & as it were prepare a linguistic form for possible use? For even if this form remains empty, it will help to determine the shape of mathematics.
+We keep refining the concept _of the rule_ for forming an infinite decimal fraction. But what about the content of the concept?! – Well, can we not expand the conceptual structure as a container for whatever application comes along? Can I not expand the _form_ (the form for which some content gave me the _stimulus_) & as it were prepare a linguistic form for possible use? For even if this form remains empty, it will help to determine the shape of mathematics.
 
 ### [Ms-127](/ms-127/#60.2) <span class="fac">[60\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/60.webp)</span>
 
@@ -900,7 +900,7 @@ Is not the subject-predicate form open in this way & waiting for the most divers
 
 ### [Ms-127](/ms-127/#60.3+61.1) <span class="fac">[60\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/60.webp),[61\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/61.webp)</span>
 
-That is to say: is it true that the entire difficulty concerning the generality of the mathematical concept of function already arises in Aristotelian logic, since the generality of sentences and predicates can be grasped by us no more than that of mathematical functions?
+That is to say: is it true that the entire difficulty concerning the generality of the mathematical concept of function already arises in Aristotelian logic, since we can no more survey the generality of sentences and predicates than we can that of mathematical functions?
 
 ### [Ms-127](/ms-127/#64.4+65.1) <span class="fac">[64\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/64.webp),[65\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/65.webp)</span>
 
@@ -914,7 +914,7 @@ Concepts that occur in ‘necessary’ sentences must also occur in non-necessar
 
 ### [Ms-127](/ms-127/#161.4) <span class="fac">[161\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/161.webp)</span>
 
-The problem of finding a mathematical proof of a theorem could rightly be called the problem of giving mathematical meaning to a formula.
+The problem of finding a mathematical decision on a theorem could with some justification be called the problem of giving a formula mathematical sense.
 
 ### [Ms-127](/ms-127/#162.1) <span class="fac">[162\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/162.webp)</span>
 
@@ -922,7 +922,7 @@ The equation couples (two) concepts, so that I can now go from one to the other.
 
 ### [Ms-127](/ms-127/#162.5+163.1) <span class="fac">[162\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/162.webp),[163\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/163.webp)</span>
 
-The equation forms a path of concepts. But is a path of concepts a concept? And if not, is there a sharp boundary between them?
+The equation forms a conceptual path. But is a conceptual path a concept?? And if not, is there a sharp boundary between them?
 
 ### [Ms-127](/ms-127/#163.2) <span class="fac">[163\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/163.webp)</span>
 
@@ -930,7 +930,7 @@ Suppose you have taught someone a technique of multiplying. He uses it in a lang
 
 ### [Ms-127](/ms-127/#164.2+165.1) <span class="fac">[164\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/164.webp),[165\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/165.webp)</span>
 
-Regarding the technique of multiplication, he says that it establishes connections between concepts. He will say the same about multiplication itself. And finally, he will say the same about the equation: For it is essential that the transition must also be able to be represented simply through the scheme of the equation. That is, the transition must _not_ have to be made anew each time. But will he now be inclined to say that the process of multiplying is a concept?
+Regarding the technique of multiplication, he says that it establishes connections between concepts. He will say the same about multiplication itself. And finally about the equation as well: For it is essential that it also be possible to represent the transition by the schema of the equation alone. So that the transition does _not_ have to be made anew each time. But will he now be inclined to say that the process of multiplying is a concept?
 
 ### [Ms-127](/ms-127/#165.2) <span class="fac">[165\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/165.webp)</span>
 
@@ -938,11 +938,11 @@ It is, after all, a _movement_. A movement, it seems, between two points of rest
 
 ### [Ms-127](/ms-127/#165.3+166.1) <span class="fac">[165\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/165.webp),[166\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/166.webp)</span>
 
-If I conceive of the proof as a _movement_ from one concept to another, then I will not want to say of it that it merely provides a new concept. But can I not regard the written multiplication as _an_ image comparable to a numerical sign, and can it not also function as a conceptual sign?
+If I conceive of the proof as a _movement_ from one concept to another, then I will not want also to say of it that it merely provides a new concept. But can I not regard the written multiplication as a _single_ image comparable to a numerical sign, & can it not also function as a sign for a concept?
 
 ### [Ms-127](/ms-127/#167.1) <span class="fac">[167\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/167.webp)</span>
 
-<span class="series-number">43</span> I would like to say: if we use one side or the other side of the equation, we are using two sides of the same concept.
+<span class="series-number">43</span> I would like to say: if we use now one side of the equation, now the other, we are using two sides of the same concept.
 
 ### [Ms-127](/ms-127/#168.1) <span class="fac">[168\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/168.webp)</span>
 
@@ -950,7 +950,7 @@ If I conceive of the proof as a _movement_ from one concept to another, then I w
 
 ### [Ms-127](/ms-127/#172.3) <span class="fac">[172\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/172.webp)</span>
 
-<span class="series-number">45</span> How does one show that he understands a mathematical sentence? In that he applies it, perhaps. So not also in that he proves it?
+<span class="series-number">45</span> How does one show that one understands a mathematical sentence? By applying it, perhaps. So not also by proving it?
 
 ### [Ms-127](/ms-127/#172.4) <span class="fac">[172\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/172.webp)</span>
 
@@ -966,7 +966,7 @@ Surely, once the proof has been provided, you can form a new judgment. Because n
 
 ### [Ms-127](/ms-127/#173.3+174.1) <span class="fac">[173\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/173.webp),[174\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/174.webp)</span>
 
-Yes, but is the proof, when considered and interpreted as _proof_, a figure? As _proof_, I might say, it is supposed to convince me of something. I am supposed, based on it, to do something, or refrain from doing something. And based on a new concept, I do nothing, or refrain from doing nothing. So I want to say: the proof is the image of proof used in a certain way. And what it can convince me of can now be of very different kinds. (Think of proofs of Russellian tautologies, proofs in geometry, and in algebra.)
+Yes, but is the proof, when considered and interpreted as _proof_, a figure? As _proof_, I might say, it is supposed to convince me of something. On the basis of it, I am supposed to do something, or refrain from doing something. And on the basis of a new concept, I neither do anything nor refrain from doing anything. So I want to say: the proof is the proof-picture used in a certain way. And what it convinces me of can be of very different kinds. (Think of proofs of Russellian tautologies, proofs in geometry, & in algebra.)
 
 ### [Ms-127](/ms-127/#174.2) <span class="fac">[174\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/174.webp)</span>
 
@@ -986,7 +986,7 @@ Why shouldn’t the (new) concept, once formed, allow me to immediately transiti
 
 ### [Ms-127](/ms-127/#185.2+186.1) <span class="fac">[185\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/185.webp),[186\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/186.webp)</span>
 
-Hence the dispute about whether an existence proof that is not a construction is a real existence proof. The question is: do I _understand_ the sentence “There exists…” if I have no way to find out where it exists. And there are two points of view: As a German sentence, I understand it in so far as I can explain it (and notice how far my explanation goes!). But what can I do with it? Well, not what I can do with a constructive proof. And as far as what I can do with the sentence is a criterion of its understanding, it is not _from the outset_ clear whether and how far I understand it. This is the curse of the intrusion of mathematical logic into mathematics, that now every sentence can be represented in mathematical notation and we therefore feel obligated to understand it. Although this notation is only the translation of the vague, ordinary prose.
+Hence the dispute about whether an existence proof that is not a construction is a real existence proof. The question is: do I _understand_ the sentence “There exists…” if I have no way to find out where it exists? And there are two points of view: As a German sentence, for example, I understand it in so far as I can explain it (and notice how far my explanation goes!). But what can I do with it? Well, not what I can do with a constructive proof. And in so far as what I can do with the sentence is the criterion for understanding it, it is not _from the outset_ clear whether and how far I understand it. This is the curse of the intrusion of mathematical logic into mathematics, that now every sentence can be represented in mathematical notation and we therefore feel obligated to understand it. Although this notation is only the translation of the vague, ordinary prose.
 
 ### [Ms-127](/ms-127/#187.3+188.1) <span class="fac">[187\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/187.webp),[188\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/188.webp)</span>
 
@@ -994,11 +994,11 @@ Hence the dispute about whether an existence proof that is not a construction is
 
 ### [Ms-127](/ms-127/#188.2) <span class="fac">[188\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/188.webp)</span>
 
-For example, there doesn't need to be a sentence like “this is a plate”; rather, it could be something like: “here is a plate.”
+For example, there need not be any sentence “this is a plate” at all; there might instead be only the sentence “here is a plate”.
 
 ### [Ms-127](/ms-127/#188.3+189.1) <span class="fac">[188\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/188.webp),[189\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/189.webp)</span>
 
-<span class="series-number">48</span> “Mathematical logic” has completely distorted the thinking of mathematicians & philosophers by presenting a superficial interpretation of the forms of our everyday language as an analysis of the structures of facts. It has, of course, only built on Aristotelian logic.
+<span class="series-number">48</span> “Mathematical logic” has completely distorted the thinking of mathematicians & philosophers by presenting a superficial interpretation of the forms of our everyday language as an analysis of the structures of facts. In this respect, of course, it has only built on Aristotelian logic.
 
 ### [Ms-127](/ms-127/#194.2+195.1) <span class="fac">[194\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/194.webp),[195\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/195.webp)</span>
 
@@ -1006,7 +1006,7 @@ For example, there doesn't need to be a sentence like “this is a plate”; rat
 
 ### [Ms-127](/ms-127/#204.1+205.1) <span class="fac">[204\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/204.webp),[205\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/205.webp)</span>
 
-<span class="series-number">50</span> If you look into this mouse’s mouth, you will see two long incisors. – How do you know that? – I know that all mice have them, so this one does too. (And one does not say: “& this thing is a mouse, so it too has …”) Why is this such an important step? Well, we study, for example, animals, plants, etc., form general judgments, and apply them to individual cases. – But it is still a fact that this mouse possesses the property _if all_ mice have it! This is a stipulation regarding the use of the word “all”: the actual universality lies elsewhere. Namely_, for example,_ in the general prevalence of that method of investigation and its application.
+<span class="series-number">50</span> If you look into this mouse’s mouth, you will see two long incisors. – How do you know that? – I know that all mice have them, so this one does too. (And one does not say: “& this thing is a mouse, so it too has …”) Why is this such an important step? Well, we study, for example, animals, plants, etc. etc., form general judgments, and apply them to individual cases. – But it is true, after all, that this mouse possesses the property _if all_ mice have it! This is a stipulation regarding the application of the word “all”: the actual universality lies elsewhere. Namely, _for example_, in the general prevalence of that method of investigation and its application.
 
 ### [Ms-127](/ms-127/#205.2) <span class="fac">[205\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/205.webp)</span>
 
@@ -1014,7 +1014,7 @@ Or: “This man is a student of mathematics.” How do you know that? – “All
 
 ### [Ms-127](/ms-127/#205.3+206.1) <span class="fac">[205\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/205.webp),[206\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/206.webp)</span>
 
-The interesting generality is that we often have a way of being convinced of the general sentence before we consider individual cases: and that we then use the general method to judge the particular case.
+The interesting generality is that we often have a way of satisfying ourselves that the general proposition holds before we consider particular cases: and that we then use the general method to judge the particular case.
 
 ### [Ms-127](/ms-127/#206.2) <span class="fac">[206\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/206.webp)</span>
 
@@ -1026,11 +1026,11 @@ The interesting generality in the logical sentence is not the fact that it seems
 
 ### [Ms-127](/ms-127/#229.4+230.1) <span class="fac">[229\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/229.webp),[230\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/230.webp)</span>
 
-<span class="series-number">51</span> If one says of the proof that it shows _how_ (e.g.) 25 × 25 equals 625, this is of course a strange way of speaking, since the arithmetic result is not a temporal process. But then again, the proof does not show a process either.
+<span class="series-number">51</span> If one says of the proof that it shows _how_ (e.g.) 25 × 25 yields 625, this is of course a strange way of speaking, since yielding a result in arithmetic is not a temporal process. But then again, the proof does not show a process either.
 
 ### [Ms-127](/ms-127/#230.2+231.1) <span class="fac">[230\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/230.webp),[231\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/231.webp)</span>
 
-Imagine a series of pictures. They show how two people fence with rapiers according to the rules. A series of pictures can indeed show that. Here, the picture refers to a reality. One cannot say that it shows _that_ this is how one fences, but rather _how_ one fences. In another sense, one can say that the images show how one can move from this position to that one in three movements. And now they also show _that_ one can reach this position in this way.
+Imagine a series of pictures. They show how two people fence with rapiers according to such-and-such rules. A series of pictures can indeed show that. Here, the picture refers to a reality. One cannot say that it shows _that_ this is how one fences, but rather _how_ one fences. In another sense, one can say that the images show how one can move from this position to that one in three movements. And now they also show _that_ one can reach this position in this way.
 
 ---
 
@@ -1048,7 +1048,7 @@ It is not a matter of erecting a new building or building a new bridge, but of d
 
 ### [Ms-127](/ms-127/#199.4) <span class="fac">[199\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/199.webp)</span>
 
-We see pieces of concepts, but not clearly the transitions that lead from one to another.
+We do see pieces of concepts, but not clearly the slopes by which one concept passes into others.
 
 ### [Ms-127](/ms-127/#200.1) <span class="fac">[200\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/200.webp)</span>
 
@@ -1056,7 +1056,7 @@ Therefore, it is of no use in the philosophy of mathematics to put proofs into n
 
 ### [Ms-127](/ms-127/#200.2) <span class="fac">[200\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/200.webp)</span>
 
-Even 500 years ago, there could have been a philosophy of mathematics based on what mathematics was at the time.
+Even 500 years ago, there could have been a philosophy of mathematics, of what mathematics was at the time.
 
 ### [Ms-127](/ms-127/#219.4+220.1) <span class="fac">[219\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/219.webp),[220\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/220.webp)</span>
 

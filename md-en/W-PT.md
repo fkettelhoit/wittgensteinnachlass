@@ -1502,7 +1502,7 @@ To be sure, one might now say that _only a_ stands in this relation to a, but to
 
 ### [Ms-104](/ms-104/#37.9) <span class="fac">[37\[9\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/37.webp)</span>
 
-<span class="series-number">5˙08</span> Contradiction is what propositions have in common, which _no_ proposition has in common with another. Tautology is what all propositions have in common that have nothing in common with one another.
+<span class="series-number">5˙08</span> Contradiction is that which propositions have in common and which _no_ proposition has in common with another. Tautology is what all propositions have in common that have nothing in common with one another.
 
 ### [Ms-104](/ms-104/#37.10) <span class="fac">[37\[10\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/37.webp)</span>
 

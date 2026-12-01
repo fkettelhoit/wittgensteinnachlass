@@ -24,7 +24,7 @@
 
 <span class="series-number">4</span> 26.03.1950
 
-But even pure yellow is lighter than pure, saturated red, or blue. And is this a sentence of experience? – I don't know, for example, whether red (i.e., the pure one) is lighter or darker than blue; I would have to see them in order to be able to say. And yet, if I had seen them, I would know it once and for all, like the result of a calculation. Where do logic & experience separate here?
+But even pure yellow is lighter than pure, saturated red, or blue. And is this an empirical sentence? – I don't know, for example, whether red (i.e., the pure one) is lighter or darker than blue; I would have to see them in order to be able to say. And yet, if I had seen them, I would know it once and for all, like the result of a calculation. Where do logic & experience separate here?
 
 ### [Ms-173](/ms-173/#1r.2+1v.1) <span class="fac">[1r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/1r.webp),[1v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/1v.webp)</span>
 
@@ -44,15 +44,15 @@ But even pure yellow is lighter than pure, saturated red, or blue. And is this a
 
 ### [Ms-173](/ms-173/#2r.2) <span class="fac">[2r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/2r.webp)</span>
 
-<span class="series-number">9</span> If we say that “saturated yellow is lighter than saturated blue” is not a sentence of psychology (for only _in this way_ could it be a natural history) – this means: we do _not use_ it as a natural history sentence – & the question then is: What does the other, atemporal, _use_ look like?
+<span class="series-number">9</span> If we say that “Saturated yellow is lighter than saturated blue” is not a sentence of psychology (for only _in this way_ could it belong to natural history) – this means: we do not _use_ it as a natural history sentence – & the question then is: What does the other, atemporal, _use_ look like?
 
 ### [Ms-173](/ms-173/#2r.3) <span class="fac">[2r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/2r.webp)</span>
 
-<span class="series-number">10</span> For only in this way can the ‘colour-mathematical’ sentence be distinguished from the natural-historical one.
+<span class="series-number">10</span> For only in this way could the ‘colour-mathematical’ sentence be distinguished from the natural-historical one.
 
 ### [Ms-173](/ms-173/#2v.1) <span class="fac">[2v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/2v.webp)</span>
 
-<span class="series-number">11</span> Or also: The question is: can one clearly distinguish two uses here?
+<span class="series-number">11</span> Or also: The question is: can one (clearly) distinguish two uses here?
 
 ### [Ms-173](/ms-173/#2v.2) <span class="fac">[2v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/2v.webp)</span>
 
@@ -60,7 +60,7 @@ But even pure yellow is lighter than pure, saturated red, or blue. And is this a
 
 ### [Ms-173](/ms-173/#2v.3+3r.1) <span class="fac">[2v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/2v.webp),[3r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/3r.webp)</span>
 
-<span class="series-number">13</span> The concept of ‘saturated’ colour is of such a nature that saturated X cannot be lighter or darker than saturated Y; that is, it makes no sense to say that it is sometimes lighter, and at other times darker. This is a definition & belongs again to logic. Whether such a defined concept is useful or not is not decided here.
+<span class="series-number">13</span> The concept of ‘saturated’ colour is of such a nature that saturated X cannot be lighter than saturated Y at one time and darker at another; that is, it makes no sense to say that it is sometimes lighter, and at other times darker. This is a definition of a concept & belongs again to logic. Whether a concept defined in this way is useful or not is not decided here.
 
 ### [Ms-173](/ms-173/#3r.2) <span class="fac">[3r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/3r.webp)</span>
 
@@ -86,7 +86,7 @@ But even pure yellow is lighter than pure, saturated red, or blue. And is this a
 
 ### [Ms-173](/ms-173/#3v.4+4r.1) <span class="fac">[3v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/3v.webp),[4r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/4r.webp)</span>
 
-<span class="series-number">19</span> And must I not admit that sentences are often used at the border of logic & empiricism, so that they switch back & forth across the border & are sometimes treated as an expression of a norm, sometimes as an expression of experience. For it is not the ‘thought’ (something that accompanies the sentence), but its use (something that surrounds it), that distinguishes the logical sentence from the empirical sentence.
+<span class="series-number">19</span> And must I not admit that sentences are often used at the border between logic & the empirical, so that they switch back & forth across the border & are sometimes treated (as) an expression of a norm, sometimes as an expression of experience. For it is not the ‘thought’ (something that accompanies the sentence), but its use (something that surrounds it), that distinguishes the logical sentence from the empirical sentence.
 
 ### [Ms-173](/ms-173/#4r.2) <span class="fac">[4r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/4r.webp)</span>
 
@@ -98,7 +98,7 @@ But even pure yellow is lighter than pure, saturated red, or blue. And is this a
 
 ### [Ms-173](/ms-173/#4v.2) <span class="fac">[4v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/4v.webp)</span>
 
-<span class="series-number">22</span> The ‘_glare_’, the ‘highlight’, cannot be black. If one were to replace the brightness of the highlights in a picture with darkness, they would not then be black highlights: & not simply because in nature the highlight arises only in this way & no other, but also because we react to a _light_ in that spot in a certain way. One flag may be yellow & black, another yellow & white.
+<span class="series-number">22</span> The ‘_shine_’, the ‘highlight’, cannot be black. If I were to replace the brightness of the highlights in a picture with darkness, they would not then be black highlights: & not simply because in nature the highlight arises only in this way & no other, but also because we react to a _light_ in that spot in a certain way. One flag may be yellow & black, another yellow & white.
 
 ### [Ms-173](/ms-173/#4v.3+5r.1) <span class="fac">[4v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/4v.webp),[5r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/5r.webp)</span>
 
@@ -128,7 +128,7 @@ Why is a saturated colour not simply: _this_, or _this_, or _this_, or _this_? �
 
 ### [Ms-173](/ms-173/#7r.2) <span class="fac">[7r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/7r.webp)</span>
 
-<span class="series-number">29</span> Or also: What would it be like for people for whom this concept is not natural?
+<span class="series-number">29</span> Or put it this way: What would people lack if this concept did not come naturally to them at all?
 
 ### [Ms-173](/ms-173/#7v.1+8r.1) <span class="fac">[7v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/7v.webp),[8r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/8r.webp)</span>
 
@@ -144,7 +144,7 @@ Why is a saturated colour not simply: _this_, or _this_, or _this_, or _this_? �
 
 ### [Ms-173](/ms-173/#8v.2) <span class="fac">[8v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/8v.webp)</span>
 
-<span class="series-number">33</span> Here, I would like to make a general remark about the nature of philosophical problems. Philosophical obscurity is agonizing. It is experienced as a disgrace, in any case as something shameful. One feels that one does not know one’s way around, when one _should_ know one’s way around. And yet, it _is_ not the case that it is so. We can very well live without these distinctions.
+<span class="series-number">33</span> Here, I would like to make a general remark about the nature of philosophical problems. Philosophical obscurity is agonizing. It is experienced as a disgrace, in any case as something shameful. One feels that one does not know one’s way around where one _should_ know one’s way around. And yet that _is_ not so. We can very well live without these distinctions.
 
 ### [Ms-173](/ms-173/#8v.3+9r.1) <span class="fac">[8v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/8v.webp),[9r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/9r.webp)</span>
 
@@ -156,7 +156,7 @@ Why is a saturated colour not simply: _this_, or _this_, or _this_, or _this_? �
 
 ### [Ms-173](/ms-173/#9v.2) <span class="fac">[9v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/9v.webp)</span>
 
-<span class="series-number">36</span> And indeed, such a constructed concept can enlighten us about the actual _use_ again. And it could also be that we, for example, for scientific purposes, introduce a new concept of ‘pure white’. (Such a new concept would then correspond approximately to the chemical concept of a ‘salt’.)
+<span class="series-number">36</span> And indeed, such a constructed one can in turn enlighten us about actual use. And it could also be that we, for example, for scientific purposes, _introduce_ a new concept of ‘pure white’. (Such a new concept would then correspond approximately to the chemical concept of a ‘salt’.)
 
 ### [Ms-173](/ms-173/#10r.1) <span class="fac">[10r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/10r.webp)</span>
 
@@ -172,7 +172,7 @@ Why is a saturated colour not simply: _this_, or _this_, or _this_, or _this_? �
 
 ### [Ms-173](/ms-173/#10v.2) <span class="fac">[10v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/10v.webp)</span>
 
-<span class="series-number">40</span> In a greenish yellow, I still notice _nothing_ blue. – Green is for me a new station on the colourful path from blue to yellow, and red is also one.
+<span class="series-number">40</span> In a greenish yellow, I still notice _nothing_ blue. – Green is for me a new station on the coloured path from blue to yellow, and red is also one.
 
 ### [Ms-173](/ms-173/#10v.3+11r.1) <span class="fac">[10v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/10v.webp),[11r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/11r.webp)</span>
 
@@ -186,7 +186,7 @@ Why is a saturated colour not simply: _this_, or _this_, or _this_, or _this_? �
 
 <span class="series-number">43</span> March 28, 1950
 
-In philosophy, one must not only learn in each case _what_ one can say about an object, but also _how_ one should talk about it. One must always repeatedly learn the method of how to approach it.
+In philosophy, one must learn in each case not only _what_ is to be said about a subject, but _how_ to talk about it. Each time, one must first learn how to approach it.
 
 ### [Ms-173](/ms-173/#11v.3) <span class="fac">[11v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/11v.webp)</span>
 
@@ -206,11 +206,11 @@ In philosophy, one must not only learn in each case _what_ one can say about an 
 
 ### [Ms-173](/ms-173/#12r.3) <span class="fac">[12r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/12r.webp)</span>
 
-<span class="series-number">48</span> Does it mean that I would understand the task of choosing a slightly brownish yellow without further ado? (Or a slightly yellowish brown.)
+<span class="series-number">48</span> Does it mean that I would understand the task of choosing a slightly brownish yellow without further ado? (Or a slightly yellower brown.)
 
 ### [Ms-173](/ms-173/#12r.4) <span class="fac">[12r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/12r.webp)</span>
 
-<span class="series-number">49</span> The colourful mediation between two colours.
+<span class="series-number">49</span> The coloured mediation between two colours.
 
 ### [Ms-173](/ms-173/#12r.5) <span class="fac">[12r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/12r.webp)</span>
 
@@ -264,7 +264,7 @@ In everyday life, we are almost surrounded by impure colours. It is all the more
 
 ### [Ms-173](/ms-173/#15r.4) <span class="fac">[15r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/15r.webp)</span>
 
-<span class="series-number">62</span> What does “brown contains black” mean? There is more and less blackish brown. Is there one that is no longer blackish at all? There certainly isn’t one that is ‘not _yellowish_ at all’.
+<span class="series-number">62</span> What does “brown contains black” mean? There are browns that are more blackish & browns that are less blackish. Is there one that is no longer blackish at all? There certainly isn’t one that is ‘not _yellowish_ at all’.
 
 ### [Ms-173](/ms-173/#15v.1) <span class="fac">[15v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/15v.webp)</span>
 
@@ -284,7 +284,7 @@ In everyday life, we are almost surrounded by impure colours. It is all the more
 
 ### [Ms-173](/ms-173/#16r.3) <span class="fac">[16r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/16r.webp)</span>
 
-<span class="series-number">67</span> Yes, the pure colours don’t even have particularly common names, so unimportant are they to us.
+<span class="series-number">67</span> Yes, the pure colours don’t even have distinct names in general use, so unimportant are they to us.
 
 ### [Ms-173](/ms-173/#16r.4+16v.1) <span class="fac">[16r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/16r.webp),[16v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/16v.webp)</span>
 
@@ -332,7 +332,7 @@ In everyday life, we are almost surrounded by impure colours. It is all the more
 
 ### [Ms-173](/ms-173/#18v.4) <span class="fac">[18v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/18v.webp)</span>
 
-<span class="series-number">79</span> There is gold colour, but Rembrandt did not depict a golden helmet with gold colour.
+<span class="series-number">79</span> There is gold paint, but Rembrandt did not depict a golden helmet with gold paint.
 
 ### [Ms-173](/ms-173/#19r.1) <span class="fac">[19r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/19r.webp)</span>
 
@@ -356,7 +356,7 @@ In everyday life, we are almost surrounded by impure colours. It is all the more
 
 ### [Ms-173](/ms-173/#19v.4) <span class="fac">[19v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/19v.webp)</span>
 
-<span class="series-number">85</span> In a colourful pattern, black and white could be next to red and green, etc., without separating themselves as different. Only in the colour circle would it stand out. Already because black and white mix with all other colours, especially also: each with its opposite.
+<span class="series-number">85</span> In a colourful pattern, black and white could be next to red and green, etc., without standing apart as different in kind. Only in the colour circle would it stand out. If only because black and white mix with all other colours, especially also: each with its opposite.
 
 ### [Ms-173](/ms-173/#20r.1) <span class="fac">[20r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/20r.webp)</span>
 
@@ -364,7 +364,7 @@ In everyday life, we are almost surrounded by impure colours. It is all the more
 
 ### [Ms-173](/ms-173/#20r.2+20v.1) <span class="fac">[20r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/20r.webp),[20v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/20v.webp)</span>
 
-<span class="series-number">87</span> The difficulty in imagining it (or picturing it) is actually to know when one has _imagined_ it. That is, the ambiguity of the request to imagine it.
+<span class="series-number">87</span> So the difficulty in imagining it (or picturing it) is really to know when one has pictured _that_. That is, the indeterminacy of the request to imagine it.
 
 ### [Ms-173](/ms-173/#20v.2) <span class="fac">[20v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/20v.webp)</span>
 
@@ -380,7 +380,7 @@ In everyday life, we are almost surrounded by impure colours. It is all the more
 
 ### [Ms-173](/ms-173/#21r.1) <span class="fac">[21r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/21r.webp)</span>
 
-<span class="series-number">91</span> If there were a harmony of colours, it would begin with a division of the colours into different groups & prohibit certain mixtures or adjacencies, allowing others; & it would, like the theory of harmony, not justify its rules.
+<span class="series-number">91</span> If there were a theory of colour harmony, it might begin by dividing the colours into different groups & prohibiting certain mixtures or adjacencies, allowing others; & like the theory of harmony, it would not justify its rules.
 
 ### [Ms-173](/ms-173/#21r.2) <span class="fac">[21r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/21r.webp)</span>
 
@@ -394,7 +394,7 @@ In everyday life, we are almost surrounded by impure colours. It is all the more
 
 ### [Ms-173](/ms-173/#21v.1) <span class="fac">[21v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/21v.webp)</span>
 
-<span class="series-number">94</span> Runge to Goethe: “If one wants to think of a bluish orange, a reddish green, or a yellowish violet, one feels as if one were experiencing a southwesterly north wind.” Ibid.: “White as well as black are both opaque or physical ‥‥․ One cannot imagine white water, just as one cannot imagine pure milk. If black only made things dark, it could well be clear; but since it dirties, it cannot be so.”
+<span class="series-number">94</span> Runge to Goethe: “If one wants to think of a bluish orange, a reddish green, or a yellowish violet, one feels as if one were experiencing a southwesterly north wind.” Ibid.: “White as well as black are both opaque or physical ‥‥․ One cannot imagine white water that is pure, any more than one can imagine clear milk. If black only made things dark, it could well be clear; but since it dirties, it cannot be so.”
 
 ### [Ms-173](/ms-173/#21v.2+22r.1) <span class="fac">[21v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/21v.webp),[22r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/22r.webp)</span>
 
@@ -404,17 +404,17 @@ In everyday life, we are almost surrounded by impure colours. It is all the more
 
 ### [Ms-173](/ms-173/#22r.2+22v.1) <span class="fac">[22r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/22r.webp),[22v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/22v.webp)</span>
 
-<span class="series-number">96</span> The fact that it seems to me – or to all of us – does not mean that it _is_ so. Thus: the fact that this table appears brown to all of us does not mean that it is brown. But what does it mean to say: “This table is, after all, not brown”? – Does it therefore follow from the fact that it appears brown to us that it is brown?
+<span class="series-number">96</span> It does not follow from the fact that it seems so to me – or to all of us – that it _is_ so. Thus: it does not follow from the fact that this table appears brown to all of us that it is brown. But what does it mean to say: “Perhaps this table is not brown after all”? – So does it follow after all from the fact that it appears brown to us that it is brown?
 
 ### [Ms-173](/ms-173/#22v.2) <span class="fac">[22v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/22v.webp)</span>
 
-<span class="series-number">97</span> Do we not simply call the table brown, which appears brown to the normal person under certain circumstances? We could, of course, imagine someone for whom things, independently of their colour, sometimes appear one way and sometimes another.
+<span class="series-number">97</span> Do we not simply _call_ a table brown if it appears brown to a person with normal vision under certain circumstances? We could, of course, imagine someone to whom things, independently of their colour, seemed to be one colour at one time and another at another.
 
 – – –
 
 ### [Ms-173](/ms-173/#22v.3) <span class="fac">[22v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/22v.webp)</span>
 
-<span class="series-number">98</span> The fact that it seems so to people is their criterion for the fact that it _is_ so.
+<span class="series-number">98</span> The fact that it seems so to people is their criterion for its _being_ so.
 
 ### [Ms-173](/ms-173/#23r.1) <span class="fac">[23r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/23r.webp)</span>
 
@@ -434,7 +434,7 @@ In everyday life, we are almost surrounded by impure colours. It is all the more
 
 ### [Ms-173](/ms-173/#23v.1) <span class="fac">[23v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/23v.webp)</span>
 
-<span class="series-number">103</span> Otherwise, we make no, or only a very crude & false, idea of them.
+<span class="series-number">103</span> Otherwise, we have no idea of them, or only a very crude & false one.
 
 ### [Ms-173](/ms-173/#23v.2) <span class="fac">[23v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/23v.webp)</span>
 
@@ -466,7 +466,7 @@ In everyday life, we are almost surrounded by impure colours. It is all the more
 
 ### [Ms-173](/ms-173/#25r.1+25v.1+26r.1.2) <span class="fac">[25r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/25r.webp),[25v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/25v.webp),[26r\[1\].2](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/26r.webp)</span>
 
-<span class="series-number">111</span> “_I_” say that green-blue contains _no_ yellow; if someone else says that it does contain yellow, who is right? How is it to be tested? Do the two differ only in their words? – Will not one recognize a pure green that neither tends towards blue nor towards yellow? And what is the use of this? In what language-games can it be used? – He will in any case be able to solve the task of distinguishing green things that have _nothing_ yellowish and those that contain _no_ blue. In this, the point of separation ‘green’ will consist, which the other does not know.
+<span class="series-number">111</span> _I_ say that green-blue contains _no_ yellow; if someone else says that it does contain yellow, who is right? How is it to be tested? Do the two differ only in their words? – Will not one of them recognize a pure green that neither tends towards blue nor towards yellow? And what is the use of this? In what language-games can it be used? – He will in any case be able to carry out the task of picking out green things that have _nothing_ yellowish about them, and those that contain _no_ blue. This is what will constitute the point of separation ‘green’, a point the other does not know.
 
 ### [Ms-173](/ms-173/#26r.2) <span class="fac">[26r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/26r.webp)</span>
 
@@ -490,7 +490,7 @@ In everyday life, we are almost surrounded by impure colours. It is all the more
 
 ### [Ms-173](/ms-173/#26v.5+27r.1) <span class="fac">[26v\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/26v.webp),[27r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/27r.webp)</span>
 
-<span class="series-number">117</span> I saw in a photograph a boy with smooth, combed-back blonde hair & a dirty, light-coloured jacket, and a man standing in front of a machine that consisted partly of black-painted cast parts and partly of machined, smooth shafts, gears, etc., and next to it a grid of light, galvanized wire. The machined iron looked iron-coloured; the boy’s hair was blonde, the cast parts were black, the grid was zinc-coloured, although all of this was only represented by lighter & darker tones of the photographic paper.
+<span class="series-number">117</span> I saw in a photograph a boy with blond hair combed smoothly back & a dirty, light-coloured jacket, and a man with dark hair, both standing in front of a machine that consisted partly of black-painted cast parts and partly of machined, smooth shafts, gears, etc., and next to it a grid of light, galvanized wire. The machined iron looked iron-coloured; the boy’s hair was blond, the cast parts were black, the grid was zinc-coloured, although all of this was only represented by lighter & darker tones of the photographic paper.
 
 ### [Ms-173](/ms-173/#27r.2+27v.1) <span class="fac">[27r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/27r.webp),[27v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/27v.webp)</span>
 
@@ -498,19 +498,19 @@ In everyday life, we are almost surrounded by impure colours. It is all the more
 
 ### [Ms-173](/ms-173/#27v.2) <span class="fac">[27v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/27v.webp)</span>
 
-<span class="series-number">119</span> To whom can I describe _what_ the mentally deficient person cannot learn? Not only to the one who has learned it himself? Can one not communicate to someone that so-and-so could not learn higher mathematics, even if that person does not master it? And yet: does the person who has learned higher mathematics not know it more precisely? Does not the one who has learned the game of chess understand the word “chess” differently than the one who cannot play it? What does one call “describing a technique”?
+<span class="series-number">119</span> To whom can I describe _what_ the mentally deficient person cannot learn? Not only to the one who has learned it himself? Can I not communicate to someone that so-and-so could not learn higher mathematics, even if the person I am telling has not mastered it? And yet: does the person who has learned higher mathematics not know it more precisely? Does not the one who has learned the game understand the word “chess” differently from the one who cannot play it? What does one call “describing a technique”?
 
 ### [Ms-173](/ms-173/#27v.3) <span class="fac">[27v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/27v.webp)</span>
 
-<span class="series-number">120</span> Or like this: Do the normal-sighted person & the colourblind person have the same conception of colour blindness? And yet the colourblind person understands the statement “I am colourblind” & also the opposite. Among the things that the colourblind person cannot learn is also: to determine the colour blindness of another.
+<span class="series-number">120</span> Or like this: Do the normal-sighted person & the colourblind person have the same conception of colour blindness? And yet the colourblind person understands the statement “I am colourblind” & also the opposite. Among the things that the colourblind person cannot learn is also: to establish that someone else is colourblind.
 
 ### [Ms-173](/ms-173/#27v.4+28r.1+28r.2) <span class="fac">[27v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/27v.webp),[28r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/28r.webp),[28r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/28r.webp)</span>
 
-<span class="series-number">121</span> And to whom can I describe what we, the ordinary people, can all learn? Even the understanding of the description already presupposes that one has learned something.
+<span class="series-number">121</span> And to whom can I describe all that _we_ normal people can learn? Even understanding the description already presupposes that the person I describe it to has learned something.
 
 ### [Ms-173](/ms-173/#27v.4+28r.1+28r.2.2) <span class="fac">[27v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/27v.webp),[28r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/28r.webp),[28r\[2\].2](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/28r.webp)</span>
 
-<span class="series-number">122</span> How can I describe to someone how we use the word “tomorrow”? I can _teach_ a child this; but that does not mean describing the _use_ to him. But can I not describe the practice of people who have a concept, e.g., ‘reddish-green’, that we do not have? – I can certainly not _teach_ this _practice_ to anyone.
+<span class="series-number">122</span> How can I describe to someone how we use the word “tomorrow”? I can _teach_ a child this; but that does not mean describing the use to him. But can I not describe the practice of people who have a concept, e.g., ‘reddish-green’, that we do not have? – I can certainly not _teach_ this practice to anyone.
 
 ### [Ms-173](/ms-173/#28r.3+28v.1) <span class="fac">[28r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/28r.webp),[28v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/28v.webp)</span>
 
@@ -538,11 +538,11 @@ Goethe’s doctrine of the origin of the spectrum is not a theory that has prove
 
 ### [Ms-173](/ms-173/#30r.2+30v.1) <span class="fac">[30r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/30r.webp),[30v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/30v.webp)</span>
 
-<span class="series-number">128</span> If there were _only_ colourblind people, they could certainly live; but one can doubt whether they would have formed the colour names corresponding to ours. And if not, what would their natural language look like? Do we know? Perhaps they would have three basic colours: blue, yellow, and a third that takes the place of red and green? – How if we encountered a tribe that had a colour nomenclature that deviated from ours in this way?
+<span class="series-number">128</span> If there were _only_ colourblind people, they could certainly live; but one can doubt whether they would have formed colour names corresponding to ours. And if not, what would the language natural to them look like in this case?? Do we know? Perhaps they would have three basic colours: blue, yellow, and a third that takes the place of red and green? – What if we encountered a tribe that had a colour nomenclature that deviated from ours in this way?
 
 ### [Ms-173](/ms-173/#30v.2+31r.1) <span class="fac">[30v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/30v.webp),[31r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/31r.webp)</span>
 
-<span class="series-number">129</span> Could there not be people who would not understand our way of saying that orange is a reddish yellow (etc.) and who would only be inclined to say something like that where an orange (e.g.) occurs in a real colour transition from red to yellow? And for such people, there could easily be a reddish green. They could therefore not ‘analyse the mixture colour’, not learn our use of x like y. (Similar to people without absolute pitch.)
+<span class="series-number">129</span> Could there not be people who would not understand our way of saying that orange is a reddish yellow (etc.) and who would only be inclined to say something like that where an orange (e.g.) occurs in a real colour transition from red to yellow? And for such people, there could easily be a reddish green. They could therefore not ‘analyse the mixed colour’, not learn our use of x-ish y. (Similar to people without absolute pitch.)
 
 ### [Ms-173](/ms-173/#31r.2+31v.1) <span class="fac">[31r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/31r.webp),[31v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/31v.webp)</span>
 
@@ -550,7 +550,7 @@ Goethe’s doctrine of the origin of the spectrum is not a theory that has prove
 
 ### [Ms-173](/ms-173/#47v.4+48r.1) <span class="fac">[47v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/47v.webp),[48r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/48r.webp)</span>
 
-<span class="series-number">131</span> A language-game: to report on the greater or lesser brightness of objects. – But now there exists one _related_ to it: to state the relationship of the brightness of certain _colours_. (For comparison: the relationship of the lengths of two rods – the relationship of two numbers.) The form of the sentences in both is the same (“x is brighter than y”). But in the first language-game, they are temporal; in the second, they are atemporal.
+<span class="series-number">131</span> A language-game: to report on the greater brightness or darkness of objects. – But now suppose there is one _related_ to it: to state the relationship between the brightnesses of certain _colours_. (For comparison: the relationship of the lengths of two rods – the relationship of two numbers.) The form of the sentences in both is the same. (“x brighter than y”). But in the first language-game, they are temporal; in the second, they are atemporal.
 
 ### [Ms-173](/ms-173/#48r.2+48v.1) <span class="fac">[48r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/48r.webp),[48v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/48v.webp)</span>
 
@@ -578,7 +578,7 @@ Goethe’s doctrine of the origin of the spectrum is not a theory that has prove
 
 ### [Ms-173](/ms-173/#49v.3+50r.1) <span class="fac">[49v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/49v.webp),[50r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/50r.webp)</span>
 
-<span class="series-number">138</span> The question is: Is the formation ‘a transparent white body’ like the ‘regular two-sided figure’?
+<span class="series-number">138</span> The question is: Is the formation ‘a transparent white body’ like the formation ‘regular two-sided figure’?
 
 ### [Ms-173](/ms-173/#50r.2+50v.1) <span class="fac">[50r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/50r.webp),[50v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/50v.webp)</span>
 
@@ -586,7 +586,7 @@ Goethe’s doctrine of the origin of the spectrum is not a theory that has prove
 
 ### [Ms-173](/ms-173/#50v.2) <span class="fac">[50v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/50v.webp)</span>
 
-<span class="series-number">140</span> And in the visual image of a transparent object, white can certainly occur, e.g. as a reflection, as a highlight. That is: If the _impression_ is perceived as transparent, then the white that we see is not interpreted as the white of the body.
+<span class="series-number">140</span> And in the visual image of a transparent object, white can presumably occur, e.g. as a reflection, as a highlight. That is: If the impression is experienced as transparent, then the white that we see is not _interpreted_ as the white of the body.
 
 ### [Ms-173](/ms-173/#50v.3+51r.1) <span class="fac">[50v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/50v.webp),[51r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/51r.webp)</span>
 
@@ -598,7 +598,7 @@ Goethe’s doctrine of the origin of the spectrum is not a theory that has prove
 
 ### [Ms-173](/ms-173/#51r.3) <span class="fac">[51r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/51r.webp)</span>
 
-<span class="series-number">143</span> And it is irrelevant whether one explains this by the experience we made at the time, or not.
+<span class="series-number">143</span> And it is irrelevant whether one explains this by the experience we had at the time, or not.
 
 ### [Ms-173](/ms-173/#51v.1) <span class="fac">[51v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/51v.webp)</span>
 
@@ -610,7 +610,7 @@ Goethe’s doctrine of the origin of the spectrum is not a theory that has prove
 
 ### [Ms-173](/ms-173/#51v.3) <span class="fac">[51v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/51v.webp)</span>
 
-<span class="series-number">146</span> Yes, it is possible for a body that is actually transparent to appear white to us; but it cannot appear to us as white & transparent.
+<span class="series-number">146</span> Yes, even a body that is actually transparent can appear white to us; but it cannot appear to us as white & transparent.
 
 ### [Ms-173](/ms-173/#51v.4) <span class="fac">[51v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/51v.webp)</span>
 
@@ -618,11 +618,11 @@ Goethe’s doctrine of the origin of the spectrum is not a theory that has prove
 
 ### [Ms-173](/ms-173/#52r.1) <span class="fac">[52r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/52r.webp)</span>
 
-<span class="series-number">148</span> ‘Transparent’ can be compared with ‘reflecting’.
+<span class="series-number">148</span> ‘Transparent’ could be compared with ‘reflecting’.
 
 ### [Ms-173](/ms-173/#52r.2) <span class="fac">[52r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/52r.webp)</span>
 
-<span class="series-number">149</span> An element of the field of vision can be white or red, but neither transparent nor opaque.
+<span class="series-number">149</span> An element of visual space can be white or red, but neither transparent nor opaque.
 
 ### [Ms-173](/ms-173/#52r.3) <span class="fac">[52r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/52r.webp)</span>
 
@@ -634,7 +634,7 @@ Goethe’s doctrine of the origin of the spectrum is not a theory that has prove
 
 ### [Ms-173](/ms-173/#52v.2) <span class="fac">[52v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/52v.webp)</span>
 
-<span class="series-number">152</span> Could glossy black & matte black also have different names?
+<span class="series-number">152</span> Couldn't glossy black & matt black also have different names?
 
 ### [Ms-173](/ms-173/#52v.3) <span class="fac">[52v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/52v.webp)</span>
 
@@ -696,7 +696,7 @@ Grey, however, does not become luminous. Now, it seems that black dulls a colour
 
 ### [Ms-173](/ms-173/#58r.2+58v.1+59r.1) <span class="fac">[58r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/58r.webp),[58v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/58v.webp),[59r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/59r.webp)</span>
 
-<span class="series-number">166</span> One could, for example, say: _Thus_ is how a person acts with a bandage over their eyes, & _thus_ is how the Seeing one acts without a bandage. With a bandage, they react in this way & that way; without a bandage, they quickly walk down the street, greet their acquaintances, nod to this person & that, lightly avoid cars & bicycles when crossing, etc., etc. Even a newborn can be recognized as Seeing by the fact that they follow movements with their eyes. Etc. etc. – The question is: from whom should the description be understood? Only from the Seeing one; or also from the blind one? It is, for example, meaningful to say “The Seeing one distinguishes, with their eyes, an unripe apple from a ripe one.” But _not_: “The Seeing one distinguishes a green apple from a red apple.” For what is ‘red’ & ‘green’? But can I not say “_I_ distinguish _this_ apple from _that_” (by pointing at a red & a green one)? But how, if someone were to point at two apples that look exactly the same to me & say that? On the other hand, they could say to me: “To you, these two look exactly alike; you could therefore confuse them; but I see a difference, I can recognize each one at any time.” _That_ can be confirmed by an experiment.
+<span class="series-number">166</span> One can, for example, say: _This_ is how a person acts with a bandage over their eyes, & _this_ is how a sighted person acts without a bandage. With a bandage, they react in such & such a way; without a bandage, they walk quickly down the street, greet their acquaintances, nod to this person & that, easily avoid cars & two-wheeled vehicles when crossing, etc., etc. Even a newborn can be recognized as sighted by the fact that they follow movements with their eyes. Etc. etc. – The question is: who is to understand the description? Only a sighted person; or a blind person as well? It is, for example, meaningful to say “A sighted person distinguishes an unripe apple from a ripe one with their eyes”. But _not_: “A sighted person distinguishes a green apple from a red one”. For what are ‘red’ & ‘green’? But can I not say “_I_ distinguish an apple _like this_ from one _like that_” (by pointing to a red & a green one)? But what if someone were to point to two apples that look exactly alike to me & say that? On the other hand, they could say to me: “To you these two look exactly alike, so you could confuse them; but I see a difference, I can recognize each one again at any time”. _That_ can be confirmed by an experiment.
 
 ### [Ms-173](/ms-173/#59r.2) <span class="fac">[59r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/59r.webp)</span>
 
@@ -720,7 +720,7 @@ Grey, however, does not become luminous. Now, it seems that black dulls a colour
 
 ### [Ms-173](/ms-173/#60r.2+60v.1+61r.1) <span class="fac">[60r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/60r.webp),[60v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/60v.webp),[61r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/61r.webp)</span>
 
-<span class="series-number">172</span> The impression of transparency is that something lies behind the medium. Therefore, complete uniformity of the visual image cannot be transparent.
+<span class="series-number">172</span> The impression of transparency is that something lies behind the medium. Complete single-colouredness of the visual image therefore cannot be transparent.
 
 ### [Ms-173](/ms-173/#60r.2+60v.1+61r.1.2) <span class="fac">[60r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/60r.webp),[60v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/60v.webp),[61r\[1\].2](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/61r.webp)</span>
 
@@ -780,7 +780,7 @@ Grey, however, does not become luminous. Now, it seems that black dulls a colour
 
 ### [Ms-173](/ms-173/#64r.3) <span class="fac">[64r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/64r.webp)</span>
 
-<span class="series-number">187</span> “One cannot imagine white water, what is pure, ...”. That is, one cannot describe what a white, clear thing would look like, & that means one does not know what description is required by these words.
+<span class="series-number">187</span> “One will not be able to imagine white water, which is pure, ‥‥”. That is, one cannot describe what a white, clear thing would look like, & that means one does not know what description is required of one by these words.
 
 ### [Ms-173](/ms-173/#64r.4+64v.1) <span class="fac">[64r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/64r.webp),[64v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/64v.webp)</span>
 
@@ -820,11 +820,11 @@ Grey, however, does not become luminous. Now, it seems that black dulls a colour
 
 ### [Ms-173](/ms-173/#66r.4+66v.1) <span class="fac">[66r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/66r.webp),[66v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/66v.webp)</span>
 
-<span class="series-number">197</span> What is the crucial difference here between white & the other colours? Does it lie in the different kind of kinship? & does this actually mean in the special position in the colour octahedron? Or is it rather the unequal position of the colours in relation to dark & light?
+<span class="series-number">197</span> What is the crucial difference here between white & the other colours? Does it lie in the different kind of kinship? & does that really mean that it lies in the special position in the colour octahedron? Or is it rather the unequal position of the colours in relation to dark & light?
 
 ### [Ms-173](/ms-173/#66v.2) <span class="fac">[66v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/66v.webp)</span>
 
-<span class="series-number">198</span> What should the painter paint who wants to reproduce the effect of a white, transparent glass? Should red & green (etc.) become whitish?
+<span class="series-number">198</span> What should a painter paint if they want to produce the effect of white-transparent glass? Should red & green (etc.) become whitish?
 
 ### [Ms-173](/ms-173/#66v.3) <span class="fac">[66v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/66v.webp)</span>
 
@@ -844,7 +844,7 @@ Grey, however, does not become luminous. Now, it seems that black dulls a colour
 
 ### [Ms-173](/ms-173/#67r.4+67v.1) <span class="fac">[67r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/67r.webp),[67v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/67v.webp)</span>
 
-<span class="series-number">203</span> If one looks at a white cube with differently illuminated surfaces through a yellow glass, it now appears yellow & its surfaces are again differently illuminated. How should it look through a white glass? & how should a yellow cube look through a white glass?
+<span class="series-number">203</span> If one looks at a white cube with faces lit to different degrees of brightness through a yellow glass, it now appears yellow & its faces are again lit to different degrees of brightness. How should it look through a white glass? & how should a yellow cube look through a white glass?
 
 ### [Ms-173](/ms-173/#67v.2) <span class="fac">[67v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/67v.webp)</span>
 
@@ -856,11 +856,11 @@ Grey, however, does not become luminous. Now, it seems that black dulls a colour
 
 ### [Ms-173](/ms-173/#68r.2) <span class="fac">[68r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/68r.webp)</span>
 
-<span class="series-number">206</span> I can understand that a physical theory (like Newton's) cannot solve the problems that Goethe was concerned with, even if he himself did not solve them.
+<span class="series-number">206</span> This much I can understand: that a physical theory (like Newton’s) cannot solve the problems that Goethe was concerned with, although he himself did not solve them.
 
 ### [Ms-173](/ms-173/#68r.3) <span class="fac">[68r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/68r.webp)</span>
 
-<span class="series-number">207</span> If I look at pure red through the glass & it looks grey, has the grey content of the colour really come through the glass? I.e.: does it only _seem_ so?
+<span class="series-number">207</span> If I look at pure red through the glass & it looks grey, has the grey content of the colour really come through the glass? I.e.: does it even _seem_ so?
 
 ### [Ms-173](/ms-173/#68r.4+68v.1) <span class="fac">[68r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/68r.webp),[68v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/68v.webp)</span>
 
@@ -884,7 +884,7 @@ Why, for example, does one call a whitish green or red “not _saturated_”? Wh
 
 ### [Ms-173](/ms-173/#69r.2) <span class="fac">[69r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/69r.webp)</span>
 
-<span class="series-number">212</span> Is this related to the fact that white _gradually_ cancels out all opposites, while red does not?
+<span class="series-number">212</span> Is this related to the fact that white gradually cancels out _all_ opposites, while red does not?
 
 ### [Ms-173](/ms-173/#69r.3+69v.1) <span class="fac">[69r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/69r.webp),[69v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/69v.webp)</span>
 
@@ -952,7 +952,7 @@ Why, for example, does one call a whitish green or red “not _saturated_”? Wh
 
 ### [Ms-173](/ms-173/#72r.2) <span class="fac">[72r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/72r.webp)</span>
 
-<span class="series-number">229</span> It is not the same to say that this impression comes about only under these & those circumstances (causally), & that it is an impression of a certain context (definition). (The first is Gestalt psychology, the second is logic.)
+<span class="series-number">229</span> It is not the same to say that this impression comes about only under such & such circumstances (causally), & that it is an impression of a certain context (definition). (The first is Gestalt psychology, the second is logic.)
 
 ### [Ms-173](/ms-173/#72r.3) <span class="fac">[72r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/72r.webp)</span>
 
@@ -972,23 +972,23 @@ Why, for example, does one call a whitish green or red “not _saturated_”? Wh
 
 ### [Ms-173](/ms-173/#72v.4+73r.1) <span class="fac">[72v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/72v.webp),[73r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/73r.webp)</span>
 
-<span class="series-number">234</span> Psychology connects the experienced with something physical, but we connect the experienced with the experienced.
+<span class="series-number">234</span> Psychology connects what is experienced with something physical, but we connect what is experienced with something experienced.
 
 ### [Ms-173](/ms-173/#73r.2) <span class="fac">[73r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/73r.webp)</span>
 
-<span class="series-number">235</span> One could paint twilight in twilight. And the ‘correct lighting’ of a picture could be twilight. (Stage painting.)
+<span class="series-number">235</span> One could paint semi-darkness in semi-darkness. And the ‘correct lighting’ of a picture could be semi-darkness. (Stage painting.)
 
 ### [Ms-173](/ms-173/#73r.3) <span class="fac">[73r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/73r.webp)</span>
 
-<span class="series-number">236</span> A smooth white surface can reflect: what if one were mistaken, & what appears reflected in such a surface were really behind it & seen through it? Would it then be white-transparent? Even then, what we see would not correspond to the coloured transparency.
+<span class="series-number">236</span> A smooth white surface can reflect: what if one were mistaken, & what appears reflected in such a surface were really behind it & seen through it? Would it then be white-transparent? Even then, what we see would not correspond to what is coloured and transparent.
 
 ### [Ms-173](/ms-173/#73r.4+73v.1) <span class="fac">[73r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/73r.webp),[73v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/73v.webp)</span>
 
-<span class="series-number">237</span> One speaks of a ‘black mirror’. But when it reflects, it _darkens_ it, although it does not look black & its blackness does not ‘dirty’.
+<span class="series-number">237</span> One speaks of a ‘black mirror’. But when it reflects, it does _darken_ what it reflects, yet it does not look black & its blackness does not ‘stain’.
 
 ### [Ms-173](/ms-173/#73v.2) <span class="fac">[73v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/73v.webp)</span>
 
-<span class="series-number">238</span> Why does green sink into black, & white not?
+<span class="series-number">238</span> Why does green drown in black, & white not?
 
 ### [Ms-173](/ms-173/#73v.3) <span class="fac">[73v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/73v.webp)</span>
 
@@ -1004,7 +1004,7 @@ Why, for example, does one call a whitish green or red “not _saturated_”? Wh
 
 ### [Ms-173](/ms-173/#74r.3+74v.1) <span class="fac">[74r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/74r.webp),[74v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/74v.webp)</span>
 
-<span class="series-number">242</span> Milk is not opaque because it is white—as if the whiteness were something opaque. If ‘white’ is already a concept that refers only to a visual surface, why is there not a concept related to ‘white’ that refers to something transparent?
+<span class="series-number">242</span> It is not because milk is white that it is opaque—as if the whiteness were something opaque. If indeed ‘white’ is a concept that refers only to a visual surface, why is there not a concept related to ‘white’ that refers to something transparent?
 
 ### [Ms-173](/ms-173/#74v.2) <span class="fac">[74v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/74v.webp)</span>
 
@@ -1024,7 +1024,7 @@ Why, for example, does one call a whitish green or red “not _saturated_”? Wh
 
 ### [Ms-173](/ms-173/#74ar.3) <span class="fac">74ar\[3\]</span>
 
-<span class="series-number">247</span> What is the colour of the bucket in _this_ instance? How am I supposed to decide?
+<span class="series-number">247</span> What is the colour of the bucket at _this_ spot? How am I supposed to decide?
 
 ### [Ms-173](/ms-173/#74av.1) <span class="fac">74av\[1\]</span>
 
@@ -1064,7 +1064,7 @@ Why, for example, does one call a whitish green or red “not _saturated_”? Wh
 
 ### [Ms-173](/ms-173/#76v.3+77r.1) <span class="fac">[76v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/76v.webp),[77r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/77r.webp)</span>
 
-<span class="series-number">257</span> Just imagine, what you see when you close your eyes! And yet, you can describe it _approximately_.
+<span class="series-number">257</span> Just try painting what you see when you close your eyes! And yet you can describe it _approximately_.
 
 ### [Ms-173](/ms-173/#77r.2) <span class="fac">[77r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/77r.webp)</span>
 
@@ -1096,7 +1096,7 @@ Why, for example, does one call a whitish green or red “not _saturated_”? Wh
 
 ### [Ms-173](/ms-173/#78v.4+79r.1+79v.1) <span class="fac">[78v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/78v.webp),[79r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/79r.webp),[79v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/79v.webp)</span>
 
-<span class="series-number">265</span> I paint the view from my window; a specific point, determined by its location in the architecture of a house, I paint with ochre. I say “I see this point in this colour.” This does not mean that I see the colour ochre at this point, because this pigment, when so surrounded, may appear much lighter or darker, or more reddish, (etc.), than ochre. I could say, for example: “As I have painted it here (with ochre), I see this point; but it seems very reddish to me.” But what if I were asked to specify the _exact_ colour tone that appears to me here? How should I specify it & how determine it? I could paint a piece of paper in this colour & I do not say that such a comparison would be without interest, but it shows that it is not clear from the outset how colour tones are to be compared, & therefore: what “colour identity” means here.
+<span class="series-number">265</span> I paint the view from my window; a specific point, determined by its location in the architecture of a house, I paint with ochre. I say “I see this point in this colour.” This does not mean that I see the colour ochre at this point, because this pigment, when so surrounded, may appear much lighter or darker, or more reddish, (etc.), than ochre. I could say, for example: “I see this point as I have painted it here (with ochre); but it seems very reddish to me.” But what if I were asked to specify the _exact_ colour tone that appears to me here? How should I specify it & how determine it? I could paint a piece of paper in this colour & I do not say that such a comparison would be without interest, but it shows that it is not clear from the outset how colour tones are to be compared, & therefore: what “colour identity” means here.
 
 ### [Ms-173](/ms-173/#79v.2) <span class="fac">[79v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/79v.webp)</span>
 
@@ -1104,7 +1104,7 @@ Why, for example, does one call a whitish green or red “not _saturated_”? Wh
 
 ### [Ms-173](/ms-173/#80r.1) <span class="fac">[80r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/80r.webp)</span>
 
-<span class="series-number">267</span> One could therefore say that this jigsaw puzzle shows the actual colours of the points in the picture.
+<span class="series-number">267</span> One could therefore say that this jigsaw puzzle shows the actual colours of the parts of the picture.
 
 ### [Ms-173](/ms-173/#80r.2) <span class="fac">[80r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/80r.webp)</span>
 
@@ -1124,7 +1124,7 @@ Why, for example, does one call a whitish green or red “not _saturated_”? Wh
 
 ### [Ms-173](/ms-173/#80v.4+81r.1) <span class="fac">[80v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/80v.webp),[81r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/81r.webp)</span>
 
-<span class="series-number">272</span> ‘Dark red’ & ‘black-red’ are not terms of the same kind. A ruby can appear dark red when viewed through, but, if it is clear, not black-red. The painter may depict it as a black-red patch, but in the picture this patch will not appear black-red. It is seen with _depth_, just as the flat appears three-dimensional.
+<span class="series-number">272</span> ‘Dark red’ & ‘black-red’ are not concepts of the same kind. A ruby can appear dark red when viewed by transmitted light, but, if it is clear, not black-red. The painter may depict it as a black-red patch, but in the picture this patch will not appear black-red. It is seen with _depth_, just as the flat appears three-dimensional.
 
 ### [Ms-173](/ms-173/#81r.2+81v.1) <span class="fac">[81r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/81r.webp),[81v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/81v.webp)</span>
 
@@ -1140,7 +1140,7 @@ Why, for example, does one call a whitish green or red “not _saturated_”? Wh
 
 ### [Ms-173](/ms-173/#81v.3+82r.1) <span class="fac">[81v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/81v.webp),[82r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/82r.webp)</span>
 
-<span class="series-number">276</span> Well, I would describe the photograph quite naturally with the words: “A man with dark hair & a boy with slicked-back blond hair are standing next to a machine.” That is how I would describe the _photograph_, & if someone said that this does not describe it, but rather the objects that were probably photographed, then I could only say that the _image_ looks as if the hair was of that colour.
+<span class="series-number">276</span> Well, I would describe the photograph quite naturally with the words: “A man with dark hair & a boy with combed-back blond hair are standing next to a machine.” That is how I would describe the _photograph_, & if someone said that this does not describe it, but rather the objects that were probably photographed, then I could only say that the image looks _as if_ the hair had been that colour.
 
 ### [Ms-173](/ms-173/#82r.2) <span class="fac">[82r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/82r.webp)</span>
 
@@ -1148,7 +1148,7 @@ Why, for example, does one call a whitish green or red “not _saturated_”? Wh
 
 ### [Ms-173](/ms-173/#82r.3) <span class="fac">[82r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/82r.webp)</span>
 
-<span class="series-number">278</span> The colourblind person understands the statement that he is colourblind. The blind person understands that he is blind. But they cannot make all the applications of these sentences that a normal person can. For just as he masters language-games with colour words, which the colourblind cannot learn, so too there are language-games with the words “colourblind” & “blind.”
+<span class="series-number">278</span> The colourblind person understands the statement that he is colourblind. The blind person understands the statement that he is blind. But they cannot make all the applications of these sentences that a normal person makes. For just as he masters language-games with colour words, for example, that they cannot learn, so too he masters language-games with the words “colourblind” & “blind”.
 
 ### [Ms-173](/ms-173/#82v.1+83r.1) <span class="fac">[82v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/82v.webp),[83r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/83r.webp)</span>
 
@@ -1164,7 +1164,7 @@ Why, for example, does one call a whitish green or red “not _saturated_”? Wh
 
 ### [Ms-173](/ms-173/#83v.2+84r.1) <span class="fac">[83v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/83v.webp),[84r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/84r.webp)</span>
 
-<span class="series-number">282</span> I tell B, who cannot play chess: “A cannot learn chess.” B can understand that. – But now I say to someone who is not capable of learning any game at all, that so-and-so cannot learn a game. What does that person know about the nature of a game? Can he not have a completely false conception of a game? Well, he may understand that one cannot invite him, or the other person, to a party, because they cannot play games.
+<span class="series-number">282</span> I tell B, who cannot play chess: “A cannot learn chess.” B can understand that. – But now I say to someone who is not capable of learning any game at all, that so-and-so cannot learn a game. What does that person know about the nature of a game? Can he not, for example, have a completely false conception of a game? Well, he may understand that one cannot invite either him or the other person to take part in a diversion, because they cannot play games.
 
 ### [Ms-173](/ms-173/#84r.2) <span class="fac">[84r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/84r.webp)</span>
 
@@ -1192,7 +1192,7 @@ Why, for example, does one call a whitish green or red “not _saturated_”? Wh
 
 ### [Ms-173](/ms-173/#85v.2+86r.1) <span class="fac">[85v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/85v.webp),[86r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/86r.webp)</span>
 
-<span class="series-number">289</span> I could (also) imitate someone who is doing a multiplication calculation, without being able to learn multiplication myself. And I could then not teach others to do multiplication, even though it would be conceivable that I could give them the impetus to learn it.
+<span class="series-number">289</span> I could (also) imitate exactly what someone does in carrying out a multiplication, without being able to learn to multiply myself. And I could then not teach others to multiply, even though it would be conceivable that I might prompt someone to learn to do it.
 
 ### [Ms-173](/ms-173/#86r.2) <span class="fac">[86r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/86r.webp)</span>
 
@@ -1200,7 +1200,7 @@ Why, for example, does one call a whitish green or red “not _saturated_”? Wh
 
 ### [Ms-173](/ms-173/#86r.3) <span class="fac">[86r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/86r.webp)</span>
 
-<span class="series-number">291</span> Can one describe higher mathematics to someone, except by teaching it to him? Or also: _Is_ this instruction a _description_ of the type of calculation? Describing a tennis match does _not_ mean teaching it. (and vice versa). On the other hand: someone who does not know what tennis is and then learns to play it, then knows it. (“Knowledge by description & knowledge by acquaintance.”)
+<span class="series-number">291</span> Can one describe higher mathematics to someone, except by teaching it to him? Or also: _Is_ this instruction a _description_ of the type of calculation? Describing the game of tennis to someone does _not_ mean teaching him to play it. (and vice versa) On the other hand: someone who did not know what tennis was & then learnt to play it would then know what it was. (“Knowledge by description & knowledge by acquaintance.”)
 
 ### [Ms-173](/ms-173/#86v.1) <span class="fac">[86v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/86v.webp)</span>
 
@@ -1208,35 +1208,35 @@ Why, for example, does one call a whitish green or red “not _saturated_”? Wh
 
 ### [Ms-173](/ms-173/#86v.2) <span class="fac">[86v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/86v.webp)</span>
 
-<span class="series-number">293</span> One could say that the concepts of people show what is important to them and what is not. But not as if these were _explicit_ statements about the particular concepts they have. It is only meant to exclude the idea that we have correct concepts and other people have false concepts. (There is a transition from one calculation error to another type of calculation.)
+<span class="series-number">293</span> One could say that people’s concepts show what is important to them and what is not. But not as though that _explained_ the particular concepts they have. It is only meant to exclude the idea that we have correct concepts and other people have false concepts. (There is a transition from an error in calculation to a different way of calculating.)
 
 ### [Ms-173](/ms-173/#86v.3+87r.1) <span class="fac">[86v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/86v.webp),[87r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/87r.webp)</span>
 
-<span class="series-number">294</span> When blind people, as they often do, talk about the blue sky and other specific visual phenomena, the sighted person often says: “Who knows what he imagines it to be.” But why doesn’t he say it about every other sighted person? Of course, this is a false expression in any case.
+<span class="series-number">294</span> When blind people, as they often do, talk about the blue sky and other specific visual phenomena, the sighted person often says: “Who knows what he pictures to himself in connection with those things.” But why doesn’t he say it about every other sighted person? Of course, this is a false expression in any case.
 
 ### [Ms-173](/ms-173/#87r.2) <span class="fac">[87r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/87r.webp)</span>
 
-<span class="series-number">295</span> What I have been writing about at such length may be self-evident to another person with a less troubled mind.
+<span class="series-number">295</span> What I have been writing about at such length may be self-evident to another person whose understanding is less corrupted.
 
 ### [Ms-173](/ms-173/#87r.3+87v.1) <span class="fac">[87r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/87r.webp),[87v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/87v.webp)</span>
 
-<span class="series-number">296</span> We say: “Let us imagine people who do _not_ know this language-game.” But that does not yet give us a clear idea of the lives of these people, of how it differs from our own. We do not yet know what we are to imagine, because the lives of those people are otherwise supposed to correspond to our own, and it remains to be determined what we would call a life corresponding to our own under the new circumstances. It is as if one said: There are people who play chess without a king. Questions immediately arise: who wins, who loses, etc. You have to make _further_ decisions that you did not foresee in that first determination. Just as you also do not foresee the original technique, except that it is familiar to you in each case.
+<span class="series-number">296</span> We say: “Let us imagine people who do not know _this_ language-game.” But that does not yet give us a clear idea of the life of these people where it differs from our own. We do not yet know what we are to imagine, because the life of those people is otherwise supposed to correspond to our own, and it remains to be determined what we would call a life corresponding to our own under the new circumstances. Is it not as if one said: There are people who play chess without the king? Questions immediately arise: who wins, who loses, etc. You have to make _further_ decisions that you do not yet foresee in that first determination. Just as you do not see the original technique as a whole either, except that it is familiar to you from case to case.
 
 ### [Ms-173](/ms-173/#87v.2+88r.1) <span class="fac">[87v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/87v.webp),[88r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/88r.webp)</span>
 
-<span class="series-number">297</span> Pretending also includes the idea that one thinks it is possible for the other person to pretend.
+<span class="series-number">297</span> Part of pretending is also taking it to be possible for the other person to pretend.
 
 ### [Ms-173](/ms-173/#88r.2) <span class="fac">[88r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/88r.webp)</span>
 
-<span class="series-number">298</span> If people behave in such a way that we might suspect them of pretending, but these people show no distrust of one another, then they do not give the image of people who are pretending.
+<span class="series-number">298</span> If people behave in such a way that we might suspect them of pretending, but these people show no distrust of one another, then they do not, after all, present the picture of people who are pretending.
 
 ### [Ms-173](/ms-173/#88r.3) <span class="fac">[88r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/88r.webp)</span>
 
-<span class="series-number">299</span> “We must always be surprised by these people.”
+<span class="series-number">299</span> “We must be surprised by these people again and again.”
 
 ### [Ms-173](/ms-173/#88r.4+88v.1) <span class="fac">[88r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/88r.webp),[88v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/88v.webp)</span>
 
-<span class="series-number">300</span> We could depict certain people on stage and give them asides that they would not, of course, utter in real life, but which would nevertheless correspond to their thoughts. However, we could not depict strange people in this way. Even if we could foresee their actions, we could not give them appropriate asides. And yet, there is something wrong with this way of thinking. For one could actually say something to oneself while acting, and this could simply be quite conventional.
+<span class="series-number">300</span> We could depict certain people on stage and put soliloquies (asides) into their mouths that they would not, of course, utter in real life, but which would nevertheless correspond to their thoughts. But we could not depict people alien to us in this way. Even if we could foresee their actions, we could not put suitable soliloquies into their mouths. And yet there is something wrong with this way of thinking. For someone could actually say something to himself in the course of his actions, and this could simply be quite conventional.
 
 ### [Ms-173](/ms-173/#88v.2) <span class="fac">[88v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/88v.webp)</span>
 
@@ -1244,7 +1244,7 @@ Why, for example, does one call a whitish green or red “not _saturated_”? Wh
 
 ### [Ms-173](/ms-173/#89r.1) <span class="fac">[89r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/89r.webp)</span>
 
-<span class="series-number">302</span> Would it be correct to say that our concepts reflect our lives? They are in the middle of it.
+<span class="series-number">302</span> Would it be correct to say that our concepts reflect our life? They stand in the midst of it.
 
 ### [Ms-173](/ms-173/#89r.2) <span class="fac">[89r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/89r.webp)</span>
 
@@ -1252,11 +1252,11 @@ Why, for example, does one call a whitish green or red “not _saturated_”? Wh
 
 ### [Ms-173](/ms-173/#89r.3+89v.1) <span class="fac">[89r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/89r.webp),[89v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/89v.webp)</span>
 
-<span class="series-number">304</span> Whose would we say is not our concept of pain? I could assume that he does not know pain, but I want to assume that he does know it; he thus gives forth manifestations of pain, & one could teach him the words “I am in pain.” Should he also be capable of remembering his pain? – Should he recognize the pain manifestations of others as such, & how would that show itself? Should he show compassion? – Should he understand feigned pain _as such_?
+<span class="series-number">304</span> Of whom would we say that he does not have our concept of pain? I could assume that he does not know pain, but I want to assume that he does know it; he thus gives expression to pain, & one could teach him the words “I am in pain.” Should he also be capable of remembering his pain? – Should he recognize the expressions of pain of others as such, & how would that show itself? Should he show compassion? – Should he understand feigned pain _as such_?
 
 ### [Ms-173](/ms-173/#89v.2) <span class="fac">[89v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/89v.webp)</span>
 
-<span class="series-number">305</span> “I don’t know _how_ annoyed he was.” “I don’t know if he was _really_ annoyed.” – Does he even know himself? Now, one asks him, & he says: “Yes, I was.”
+<span class="series-number">305</span> “I don’t know _how_ annoyed he was.” “I don’t know if he was _really_ annoyed.” – Does he himself know? Now one asks him, & he says: “Yes, I was.”
 
 ### [Ms-173](/ms-173/#89v.3+90r.1) <span class="fac">[89v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/89v.webp),[90r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/90r.webp)</span>
 
@@ -1284,15 +1284,15 @@ Why, for example, does one call a whitish green or red “not _saturated_”? Wh
 
 ### [Ms-173](/ms-173/#91r.1) <span class="fac">[91r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/91r.webp)</span>
 
-<span class="series-number">312</span> I know it every time, but always something different? _Indeed_, – but the language-games are far more different than the sentences that say what I know.
+<span class="series-number">312</span> In each case I know, only each time something different? _Indeed_, – but the language-games differ far more than do the sentences that say what I know.
 
 ### [Ms-173](/ms-173/#91r.2) <span class="fac">[91r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/91r.webp)</span>
 
-<span class="series-number">313</span> “The world of physical objects & the world of consciousness.” What do I know about _this_? What do my senses teach me? So, what it is like to see, hear, feel, etc. etc. – But do I really learn that? Or do I learn what it is like when _I now_ see, hear, etc. & _believe_ that it was also the case earlier?
+<span class="series-number">313</span> “The world of physical objects & the world of consciousness.” What do I know about _this_? What my senses teach me? So, what it is like when one sees, hears, feels, etc. etc. – But do I really learn that? Or do I learn what it is like when _I now_ see, hear, etc. & _believe_ that it was like that before too?
 
 ### [Ms-173](/ms-173/#91v.1) <span class="fac">[91v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/91v.webp)</span>
 
-<span class="series-number">314</span> What exactly is the ‘_world_’ of consciousness? I would like to say: “What is happening in my mind right now, what I see, hear, ‥‥‥.” Couldn’t we simplify that & say: “What I see right now.” –
+<span class="series-number">314</span> What exactly is the ‘_world_’ of consciousness? I would like to say: “What is happening in my mind, what is happening in it now, what I see, hear, ‥‥‥” Couldn’t we simplify that & say: “What I see right now.” –
 
 ### [Ms-173](/ms-173/#91v.2) <span class="fac">[91v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/91v.webp)</span>
 
@@ -1304,23 +1304,23 @@ Why, for example, does one call a whitish green or red “not _saturated_”? Wh
 
 ### [Ms-173](/ms-173/#92r.1+92v.1+93r.1) <span class="fac">[92r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/92r.webp),[92v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/92v.webp),[93r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/93r.webp)</span>
 
-<span class="series-number">317</span> When a person who believes in God looks around & asks “Where does everything I see come from?” “Where does all this come from?”, he does not want a (causal) explanation; & the point of his question is that it is the expression of this desire. He thus expresses an attitude towards all explanations. – But how does this manifest itself in his life? It is the attitude that takes a certain thing seriously, but then does not take it seriously at a certain point, & explains that something else is even more important. Thus, one can say that it is very serious that so-and-so died before he could complete a certain work; & in another sense, it does not matter at all. Here one uses the words “in a deeper sense.” Actually, I would like to say that even here it is not a matter of the _words_ that one utters or of what one thinks, but of the difference that they make in different places in life. How do I know that two people mean the same thing when each says that he believes in God? & exactly the same can be said with regard to 3 people. Theology, which insists on the _use_ of _certain_ words & phrases & prohibits others, does not make anything clearer. (Karl Barth) It, as it were, waves words around because it wants to say something & does not know how to express it. _Practice_ gives the words their sense.
+<span class="series-number">317</span> When a person who believes in God looks around & asks “Where does everything I see come from?” “Where does all this come from?”, he wants _no_ (causal) explanation; & the point of his question is that it is the expression of this desire. He thus expresses an attitude towards all explanations. – But how does this manifest itself in his life? It is the attitude that takes a certain thing seriously, but then at a certain point does not take it seriously after all, & declares that something else is even more serious. Thus, one can say that it is very serious that so-and-so died before he could complete a certain work; & in another sense, it does not matter at all. Here one uses the words “in a deeper sense.” Actually, I would like to say that even here it is not a matter of the _words_ that one utters or of what one thinks in doing so, but of the difference that they make in different places in life. How do I know that two people mean the same thing when each says that he believes in God? & exactly the same can be said with regard to the 3 Persons. Theology, which insists on the use of _certain_ words & phrases & prohibits others, does not make anything clearer. (Karl Barth) It, as it were, waves words around because it wants to say something & does not know how to express it. _Practice_ gives the words their sense.
 
 ### [Ms-173](/ms-173/#93r.2) <span class="fac">[93r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/93r.webp)</span>
 
-<span class="series-number">318</span> I am observing this spot. “Now it is _like this_” – and I might, for example, point to a picture. I might constantly observe the same _thing_, and in doing so, either remain the same or _change_. What I observe and what I see do not have the same (kind of) identity. For the words “this spot,” for example, do not reveal the (kind of) identity that I have in mind.
+<span class="series-number">318</span> I am observing this spot. “Now it is _like this_” – and I might, for example, point to a picture. I might be _observing_ the same thing all along, and it might stay the same or _itself_ change. What I observe and what I see do not have the same (kind of) identity. For the words “this spot”, for example, do not reveal the (kind of) identity that I have in mind.
 
 ### [Ms-173](/ms-173/#93r.3+93v.1+94r.1) <span class="fac">[93r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/93r.webp),[93v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/93v.webp),[94r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/94r.webp)</span>
 
-<span class="series-number">319</span> “Psychology describes the phenomena of colour blindness & also of normal seeing.” What are the ‘phenomena of colour blindness’? But the reactions of the colourblind person, through which he differs from the normal person. But not _all_ the reactions of the colourblind person, for example, also those through which he differs from the blind person. – Can I teach the blind person what seeing is, or can I teach the seeing person what it is? That means nothing. What does it mean to describe _seeing_? But I can teach people the meaning of the words “blind” & “seeing,” & in fact, the seeing person learns it, just like the blind person. Does the blind person know what it is like to see? But does the seeing person know it?! Does he also know what it is like to have consciousness? But can’t the psychologist observe the difference between the behaviour of the seeing person & the blind person? (The meteorologist observes the difference between rain & drought?) One could, for example, observe the difference in behaviour between rats whose whiskers have been removed & those that have not. And that might mean describing the role of this tactile apparatus. – The life of the blind is different from the life of the seeing.
+<span class="series-number">319</span> “Psychology describes the phenomena of colour blindness & also of normal seeing.” What are the ‘phenomena of colour blindness’? Surely the reactions of the colourblind person through which he differs from the normal-sighted person. But not _all_ the reactions of the colourblind person – not, for example, those through which he differs from the blind person. – Can I teach the blind person what seeing is, or can I teach the seeing person what it is? That means nothing. What does it mean to describe _seeing_? But I can teach people the meaning of the words “blind” & “seeing”, & in fact, the seeing person learns it, just like the blind person. Does the blind person know what it is like to see? But does the seeing person know it?! Does he also know what it is like to have consciousness? But can’t the psychologist observe the difference between the behaviour of the seeing person & the blind person? (The meteorologist the difference between rain & dry weather?) One could, for example, observe the difference in behaviour between rats whose whiskers have been removed & unmutilated rats. And that might mean describing the role of this tactile apparatus. – The life of the blind is different from the life of the seeing.
 
 ### [Ms-173](/ms-173/#94r.2+94v.1+95r.1) <span class="fac">[94r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/94r.webp),[94v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/94v.webp),[95r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/95r.webp)</span>
 
-<span class="series-number">320</span> The average person can, for example, learn to write by dictation. What is this? Well, one person speaks, & the other writes down what the first person says. If the first person says the sound _a_, the other writes the sign “a”, etc. – Must one who _understands_ this explanation not already have known the game, perhaps just not under that name, – or have learned it through the description? But Charlemagne certainly understood the principle of writing, & yet could not learn to write. Thus, one can also understand the description of the technique, even if one cannot learn it. But there are indeed two cases of not being able to learn. In one, we simply do not acquire a skill; in the other, we lack the understanding. One can _explain_ a game to someone: he may understand this explanation, but not be able to learn the game, or be unable to understand an explanation of the game. But the reverse is also conceivable.
+<span class="series-number">320</span> A normal person can, for example, learn to write from dictation. What is this? Well, one person speaks, & the other writes down what the first person says. If the first person says the sound _a_, the other writes the sign “a”, etc. – Must one who _understands_ this explanation not already have known the game, perhaps just not under that name, – or have learned it through the description? But Charlemagne certainly understood the principle of writing, & yet could not learn to write. Thus, one can also understand the description of the technique, even if one cannot learn it. But there are indeed two cases of not being able to learn. In one, we simply do not acquire a skill; in the other, we lack the understanding. One can _explain_ a game to someone: he may understand this explanation, but not be able to learn the game, or be unable to understand an explanation of the game. But the reverse is also conceivable.
 
 ### [Ms-173](/ms-173/#95r.2) <span class="fac">[95r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/95r.webp)</span>
 
-<span class="series-number">321</span> “You see the tree, the blind person does not see it.” That is what I would have to say to a seeing person. And so to a blind person: “You do not see the tree, we see it”? What would it be like if the blind person thought he could see, or if I thought I could not see?
+<span class="series-number">321</span> “You see the tree, the blind person does not see it.” That is what I would have to say to a seeing person. And so to a blind person: “You do not see the tree, we see it”? What would it be like if the blind person thought he was seeing, or if I thought I could not see?
 
 ### [Ms-173](/ms-173/#95r.3) <span class="fac">[95r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/95r.webp)</span>
 
@@ -1328,7 +1328,7 @@ Why, for example, does one call a whitish green or red “not _saturated_”? Wh
 
 ### [Ms-173](/ms-173/#95r.4+95v.1) <span class="fac">[95r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/95r.webp),[95v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/95v.webp)</span>
 
-<span class="series-number">323</span> “I see a tree” as an utterance of the visual impression – is it the description of a phenomenon? _Which_ phenomenon? How can one explain this? And isn’t it, after all, a phenomenon for the other person that _I_ have this visual impression? Because it is something that he observes, but not something that I observe. The words “I see a tree” are not the description of a phenomenon. (I could not, for example, say – “I see a tree! how remarkable!”, but probably: “I see a tree, even though there isn’t one. How remarkable!”)
+<span class="series-number">323</span> “I see a tree” as an utterance of the visual impression – is it the description of a phenomenon? _Which_ phenomenon? How can I explain this to someone? And isn’t it, after all, a phenomenon for the other person that _I_ have this visual impression? Because it is something that he observes, but not something that I observe. The words “I see a tree” are not the description of a phenomenon. (I could not, for example, say – “I see a tree! how remarkable!”, but I could say: “I see a tree, even though there isn’t one. How remarkable!”)
 
 ### [Ms-173](/ms-173/#95v.2) <span class="fac">[95v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/95v.webp)</span>
 
@@ -1336,7 +1336,7 @@ Why, for example, does one call a whitish green or red “not _saturated_”? Wh
 
 ### [Ms-173](/ms-173/#95v.3+96r.1) <span class="fac">[95v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/95v.webp),[96r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/96r.webp)</span>
 
-<span class="series-number">325</span> (One might imagine that someone speaks the impression to himself, as it were in a dream, without the pronoun of the first person.)
+<span class="series-number">325</span> (One might imagine that someone speaks the impression to himself, as one might a dream, without the first-person pronoun.)
 
 ### [Ms-173](/ms-173/#96r.2) <span class="fac">[96r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/96r.webp)</span>
 
@@ -1348,7 +1348,7 @@ Why, for example, does one call a whitish green or red “not _saturated_”? Wh
 
 ### [Ms-173](/ms-173/#96v.2) <span class="fac">[96v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/96v.webp)</span>
 
-<span class="series-number">328</span> Could a “psychology” contain the sentence: “There are people who _see_”? Well, would that be wrong? – But to whom is something being communicated here? (And I don’t just mean: what is being communicated is already well known.)
+<span class="series-number">328</span> Could a “psychology” contain the sentence: “There are people who _see_”? Well, would that be wrong? – But to whom is something being communicated here? (And I don’t just mean: what is being communicated has long been known.)
 
 ### [Ms-173](/ms-173/#96v.3) <span class="fac">[96v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/96v.webp)</span>
 
@@ -1356,7 +1356,7 @@ Why, for example, does one call a whitish green or red “not _saturated_”? Wh
 
 ### [Ms-173](/ms-173/#96v.4) <span class="fac">[96v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/96v.webp)</span>
 
-<span class="series-number">330</span> One might say: if such people did not exist, then neither would the concept of _Sehen_. – But could not Martians say something like that? Suppose they happened to first encounter a group of blind people here.
+<span class="series-number">330</span> One might want to say: if such people did not exist, then neither would the concept of _seeing_. – But could not Martians say something like that? Suppose that, by chance, everyone they met here at first was blind.
 
 ### [Ms-173](/ms-173/#97r.1) <span class="fac">[97r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/97r.webp)</span>
 
@@ -1368,7 +1368,7 @@ Why, for example, does one call a whitish green or red “not _saturated_”? Wh
 
 ### [Ms-173](/ms-173/#97r.3+97v.1) <span class="fac">[97r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/97r.webp),[97v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/97v.webp)</span>
 
-<span class="series-number">333</span> One says: “There are people who see.” This gives rise to the question: “And what _is_ ‘seeing’?” And how is one to answer it? By teaching the person asking the question the use of the word “seeing”?
+<span class="series-number">333</span> If one says: “There are people who see”, the question follows: “And what _is_ ‘seeing’?” And how is one to answer it? By teaching the person asking the question the use of the word “seeing”?
 
 ### [Ms-173](/ms-173/#97v.2) <span class="fac">[97v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/97v.webp)</span>
 
@@ -1376,7 +1376,7 @@ Why, for example, does one call a whitish green or red “not _saturated_”? Wh
 
 ### [Ms-173](/ms-173/#97v.3) <span class="fac">[97v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/97v.webp)</span>
 
-<span class="series-number">335</span> “One can, with one’s eyes open, cross the street without being run over, etc.” The logic of _communication_.
+<span class="series-number">335</span> “You can, with your eyes open, cross the street without being run over, etc.” The logic of _communication_.
 
 ### [Ms-173](/ms-173/#97v.4+98r.1) <span class="fac">[97v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/97v.webp),[98r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/98r.webp)</span>
 
@@ -1388,7 +1388,7 @@ Why, for example, does one call a whitish green or red “not _saturated_”? Wh
 
 ### [Ms-173](/ms-173/#98r.3) <span class="fac">[98r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/98r.webp)</span>
 
-<span class="series-number">338</span> If the psychologist says: “There are people who see,” then we can ask him: “And what do you call ‘people who see’?” The answer to this would be of the kind: “People who, under these and these circumstances, react in this and that way, behave in this and that way.” “Seeing” would be a technical term of the psychologist that he explains to us. Seeing is then something that he has observed in people.
+<span class="series-number">338</span> If the psychologist says: “There are people who see,” then we can ask him: “And what do you call ‘people who see’?” The answer to this would be of the kind: “People who, under these and these circumstances, react in this and that way, behave in this and that way.” “see” would be a technical term of the psychologist that he explains to us. Seeing is then something that he has observed in people.
 
 ### [Ms-173](/ms-173/#98v.1) <span class="fac">[98v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/98v.webp)</span>
 
@@ -1400,7 +1400,7 @@ Why, for example, does one call a whitish green or red “not _saturated_”? Wh
 
 ### [Ms-173](/ms-173/#98v.3) <span class="fac">[98v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/98v.webp)</span>
 
-<span class="series-number">341</span> There is, after all, an instruction about under what circumstances a certain sentence can be a communication. How should I call this instruction?
+<span class="series-number">341</span> There is, after all, instruction on the circumstances under which a certain sentence can be a communication. What should I call this instruction?
 
 ### [Ms-173](/ms-173/#98v.4+99r.1) <span class="fac">[98v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/98v.webp),[99r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/99r.webp)</span>
 
@@ -1428,7 +1428,7 @@ Why, for example, does one call a whitish green or red “not _saturated_”? Wh
 
 ### [Ms-173](/ms-173/#99v.4+BCr.1) <span class="fac">[99v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/99v.webp),[BCr\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/BCr.webp)</span>
 
-<span class="series-number">348</span> It seems there are sentences that have the character of sentences of experience, but whose truth is beyond dispute for me. That is, if I assume that they are false, I must distrust all my judgments.
+<span class="series-number">348</span> It seems there are sentences that have the character of empirical propositions, but whose truth is beyond dispute for me. That is, if I assume that they are false, I must distrust all my judgments.
 
 ### [Ms-173](/ms-173/#BCr.2) <span class="fac">[BCr\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/BCr.webp)</span>
 
@@ -1436,4 +1436,4 @@ Why, for example, does one call a whitish green or red “not _saturated_”? Wh
 
 ### [Ms-173](/ms-173/#BCr.3) <span class="fac">[BCr\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/BCr.webp)</span>
 
-<span class="series-number">350</span> If one introduces the concept of knowledge into this investigation, it doesn’t help, because knowledge is not a psychological state, and its peculiarities cannot explain everything. Rather, the specific logic of the concept of “knowing” is not that of the psychological state.
+<span class="series-number">350</span> If one introduces the concept of knowledge into this investigation, it doesn’t help, because knowledge is not a psychological state whose peculiarities would then explain all sorts of things. Rather, the specific logic of the concept of “knowing” is not that of the psychological state.

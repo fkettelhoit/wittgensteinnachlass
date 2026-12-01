@@ -3526,7 +3526,7 @@ When set theory appeals to the human impossibility of a direct symbolism of the 
 
 ### [Ts-213](/ts-213/#751r.1) <span class="fac">[751r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/751r.webp)</span>
 
-<span class="series-number">41</span> _**Extensional conception of the real numbers.**_
+<span class="series-number">41</span> _**Extensive conception of the real numbers.**_
 
 ### [Ts-213](/ts-213/#751r.2) <span class="fac">[751r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/751r.webp)</span>
 

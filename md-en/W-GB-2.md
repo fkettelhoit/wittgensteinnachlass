@@ -12,13 +12,13 @@
 
 168
 
-Of course, this is not the case that the people believe the ruler has these powers, but the ruler very well knows that he does not have them, or he only doesn't know it if he is a blockhead or fool. Rather, the notion of his power is naturally arranged in such a way that it can agree with the experience – of the people & his own. That some kind of hypocrisy plays a role in this is only true insofar as it is generally true of most of what people do.
+Of course, it is not that the people believe the ruler has these powers while the ruler knows full well that he does not have them, or fails to know it only if he is a blockhead or fool. Rather, the notion of his power is of course already framed in such a way that it can agree with the experience – of the people & his own. It is true that some sort of hypocrisy plays a role here only insofar as hypocrisy lies close at hand in most of what people do anyway.
 
 ### [Ms-143](/ms-143/#2.2) <span class="fac">[2\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-143/2.webp)</span>
 
 169
 
-When a person in our (or rather, my) society laughs too much, I involuntarily press my lips together, as if I thought I could hold his lips together in that way.
+When a person in our (or at least my) company laughs too much, I half involuntarily press my lips together, as if I thought I could hold his lips together in that way.
 
 ### [Ms-143](/ms-143/#3.1) <span class="fac">[3\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-143/3.webp)</span>
 
@@ -34,7 +34,7 @@ The nonsense here is that Frazer presents it as if these peoples had a completel
 
 ### [Ms-143](/ms-143/#4.2+5.1) <span class="fac">[4\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-143/4.webp),[5\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-143/5.webp)</span>
 
-As simple as it sounds: the difference between magic & science can be expressed in the fact that there is progress in science, but not in magic. Magic has no direction of development that lies within it.
+As simple as it sounds: the difference between magic & science can be expressed by saying that there is progress in science, but not in magic. Magic has no direction of development that lies within it.
 
 ### [Ms-143](/ms-143/#6.1) <span class="fac">[6\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-143/6.webp)</span>
 
@@ -46,17 +46,17 @@ Frazer does not notice that we have Plato's & Schopenhauer's teaching before us.
 
 ### [Ms-143](/ms-143/#7.1) <span class="fac">[7\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-143/7.webp)</span>
 
-All infantile theories are found again in today's philosophy; only not with the redeeming qualities of childhood.
+We find all childlike (infantile) theories again in today's philosophy; only without the charm of what is childlike.
 
 ### [Ms-143](/ms-143/#8.1) <span class="fac">[8\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-143/8.webp)</span>
 
 614
 
-What strikes me most, apart from the similarities, seems to be the difference of _all_ these rites. It is a diversity of forms with common features that appear here & there again & again. And what one would like to do is to draw lines that connect the common components. Then there is still a part of the consideration missing, & it is the one that connects this image with our own feelings & thoughts. This part gives the consideration its depth.
+The most striking thing to me, apart from the similarities, would seem to be the diversity of _all_ these rites. There is a multiplicity of faces with common features that appear here & there again & again. And what one would like to do is to draw lines that connect the common components. There is still one part of the examination missing, & it is the part that connects this picture with our own feelings & thoughts. This part gives the examination its depth.
 
 ### [Ms-143](/ms-143/#9.1) <span class="fac">[9\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-143/9.webp)</span>
 
-In all of these usages, one sees something that is _similar_ to the association of ideas & related to it. One could speak of an association of usages.
+In all of these customs, one sees something that is _similar_ to the association of ideas & related to it. One could speak of an association of customs.
 
 ### [Ms-143](/ms-143/#10.1) <span class="fac">[10\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-143/10.webp)</span>
 
@@ -82,25 +82,25 @@ The _environment_ of a way of acting.
 
 ### [Ms-143](/ms-143/#16.3) <span class="fac">[16\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-143/16.webp)</span>
 
-A conviction underlies the assumptions about the origin of the Beltane festival – e.g. – that such festivals are not invented by a person, as it were, at random, but need a much broader basis in order to be sustained. If I wanted to invent a festival, it would soon die out or be modified in such a way that it corresponds to a general tendency of people.
+In any case, a conviction underlies the assumptions about the origin of the Beltane festival – for example – namely, that such festivals are not invented by a single person, as it were, at random, but need an infinitely broader basis to survive. If I wanted to invent a festival, it would soon die out or else be modified in such a way as to accord with a general inclination among people.
 
 ### [Ms-143](/ms-143/#16.4+17.1) <span class="fac">[16\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-143/16.webp),[17\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-143/17.webp)</span>
 
-But what is the objection to assuming that the Beltane festival has always been celebrated in its present (or recent) form? One might say: it is too senseless to have been invented in this way. Is it not as if I see a ruin and say: this must once have been a house, because no one would erect such a pile of rough and irregular stones? And if one were to ask: how do you know that? then I could only say: my experience with people teaches me that. Yes, even where they really build ruins, they take the forms of collapsed houses.
+But what is the objection to assuming that the Beltane festival has always been celebrated in its present (or recent) form? One might say: it is too senseless to have been invented in this way. Is it not as if I see a ruin and say: this must once have been a house, because no one would erect such a pile of hewn and irregular stones? And if one were to ask: how do you know that? then I could only say: my experience with people teaches me that. Yes, even where they really build ruins, they take the forms of collapsed houses as their models.
 
 ### [Ms-143](/ms-143/#17.2+18.1+19.1+20.1) <span class="fac">[17\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-143/17.webp),[18\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-143/18.webp),[19\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-143/19.webp),[20\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-143/20.webp)</span>
 
-One could also say: if someone wanted to impress us with the account of the Beltane festival, they would certainly not need to express the hypothesis of its origin, but would only need to present us with the material (which leads to this hypothesis) and say nothing further about it. Now one might say: “Of course, because the listener or reader will draw the conclusion himself!” But must he draw this conclusion explicitly? Or draw it at all? And what is it, this conclusion? That this or that is _probably_ the case?! And if he can draw the conclusion himself, how is he to be impressed by it? What impresses him must be what _he_ has not done! Is he therefore impressed first by the expressed hypothesis (whether expressed by him or by others), or already by the material for it? But could I not just as well ask: if I see someone being killed, am I impressed simply by what I see, or only by the hypothesis that a person is being killed here? But it is not simply the thought of the possible origin of the Beltane festival that carries the impression with it, but rather what one might call the immense probability of this thought, as taken from the material. The Beltane festival, as it has come to us, is a spectacle, and similar to when children play robbers. But not quite. For even if it is predetermined that the party that saves the victim wins, what happens still has a certain element of temperament that the mere theatrical performance does not have. – But even if it were only a completely cool performance, would we not be uncomfortably asking ourselves: what is the purpose of this performance, what is its _sense_?! And it could, apart from any interpretation, disturb us through its peculiar senselessness. (Which shows what kind of thing can be the cause of such disturbance.) If a harmless interpretation were given: the lot is simply cast so that one has the pleasure of being able to threaten someone with being thrown into the fire, which is not pleasant, then the Beltane festival would indeed become much more like one of those amusements in which one of the company has to endure certain cruelties, and which, as they are, satisfy a need. And the Beltane festival would indeed lose all its mysteriousness through such an explanation, if it did not itself deviate in the action as in the mood from such ordinary robber games, etc. Similarly, if children burned a straw man on certain days, even if no explanation were given for it, it could disturb us. Strange that _a person_ should be festively burned by them! I mean: the solution is not more disturbing than the riddle. But why should it not really be (or at least partly) the _thought_ that gives me the impression? Are not images terrible? Can I not feel a shudder at the thought that the cake with the buttons was once used to draw lots for the sacrificial victim? Does not the _thought_ have something terrible about it? – Yes, but what I see in those stories, they gain it through the evidence, also through that which does not seem to be directly connected with it, through the thought of the human being and his past, through all the strange things that I have seen and heard in myself and in others.
+One could also say: if someone wanted to impress us with the account of the Beltane festival, they would certainly not need to express the hypothesis of its origin, but would only need to present us with the material (which leads to this hypothesis) and say nothing further about it. Now one might say: “Of course, because the listener or reader will draw the conclusion himself!” But must he draw this conclusion explicitly? Or draw it at all? And what is it, this conclusion? That this or that is _probably_ the case?! And if he can draw the conclusion himself, how is he to be impressed by it? What impresses him must be what _he_ has not done! Is he therefore impressed only by the hypothesis once it is expressed (whether by him or by others), or already by the material for it? But could I not just as well ask: if I see someone being killed, am I impressed simply by what I see, or only by the hypothesis that a person is being killed here? But it is not simply the thought of the possible origin of the Beltane festival that carries the impression with it, but rather what one might call the immense probability of this thought. As what is derived from the material. The Beltane festival, as it has come down to us, is a spectacle, rather like children playing robbers. But not quite like that. For even if it is arranged in advance that the party that saves the victim wins, what happens still has an element of temperament that the mere theatrical performance does not have. – But even if it were only an entirely detached performance, we would still ask ourselves uneasily: what is this performance for, what is its _sense_?! And it could, apart from any interpretation, disturb us through its peculiar senselessness. (Which shows what kind of thing can be the cause of such disturbance.) If, say, a harmless interpretation were given: the lot is simply cast so that one can have the pleasure of being able to threaten someone with being thrown into the fire, which is not pleasant, then the Beltane festival would indeed become much more like one of those amusements in which one of the company has to endure certain cruelties, and which, as they are, satisfy a need. And the Beltane festival would indeed lose all its mystery through such an explanation, if it did not itself differ from such ordinary games of playing robbers, etc., in both action and mood. Similarly, the fact that children burn a straw man on certain days could disturb us, even if no explanation were given for it. Strange that _a person_ should be festively burned by them! I mean: the solution is no more disturbing than the riddle. But why should it not really be the _thought_ alone that gives me the impression (or at least gives it to me in part)? Are not images terrible? Can I not shudder at the thought that the cake with the buttons was once used to choose by lot the victim who was to die? Does not the _thought_ have something terrible about it? – Yes, but what I see in those stories is something they gain through the evidence, including evidence that does not seem to be directly connected with it, through the thought of the human being & his past, through all the strangeness that I see, have seen & heard in myself & in the other.
 
 ### [Ms-143](/ms-143/#21.1) <span class="fac">[21\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-143/21.webp)</span>
 
 640
 
-One can easily imagine that – & a reason given for it might be that otherwise the patron saints would be at odds with each other & that only one could be in charge. But even that is probably just a (subsequent) interpretation of the instinct.
+One can easily imagine that – & a reason that might have been given is that otherwise the patron saints would march against one another & that only one could be in charge. But even that is probably just a (subsequent) interpretation of the instinct.
 
 ### [Ms-143](/ms-143/#21.2+22.1) <span class="fac">[21\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-143/21.webp),[22\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-143/22.webp)</span>
 
-All these _different_ uses show that it is not about the descent of one from the other, but about a common spirit. And one could invent (create) all these ceremonies oneself. And the spirit from which one invented them would be their common spirit.
+All these _different_ customs show that it is not about the descent of one from the other, but about a common spirit. And one could invent (make up) all these ceremonies oneself. And the spirit from which one invented them would be their common spirit.
 
 ### [Ms-143](/ms-143/#22.2) <span class="fac">[22\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-143/22.webp)</span>
 
@@ -110,11 +110,11 @@ The connection between illness & dirt. “To cleanse from an illness.”
 
 ### [Ms-143](/ms-143/#22.3) <span class="fac">[22\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-143/22.webp)</span>
 
-It provides a simple, childish theory of illness that it is dirt that can be washed away.
+It provides a simple, childlike theory of illness: that it is dirt that can be washed away.
 
 ### [Ms-143](/ms-143/#22.4+23.1) <span class="fac">[22\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-143/22.webp),[23\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-143/23.webp)</span>
 
-Just as there are “infantile sexual theories,” so too are there infantile theories in general. However, this does not mean that everything a child does originates from an infantile theory as its basis.
+Just as there are “infantile sexual theories,” so too are there infantile theories in general. However, this does not mean that everything a child does originates _from_ an infantile theory as its basis.
 
 ### [Ms-143](/ms-143/#23.2) <span class="fac">[23\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-143/23.webp)</span>
 
@@ -124,7 +124,7 @@ The right & interesting thing is not to say that it originated from that, but: i
 
 643
 
-That fire was used for cleansing is clear. But nothing is more likely than that thinking people also associated cleansing ceremonies with the sun later, even where they were originally only thought of as such. If a thought occurs to a person (fire-cleansing) (fire-sun), what could be more likely than that both thoughts will occur to a person. The scholars who always want _one_ theory!!!
+That fire was used for cleansing is clear. But nothing is more likely than that thinking people later associated cleansing ceremonies with the sun even where they might originally have been intended merely as cleansing ceremonies. If a thought forces itself upon a person (fire-cleansing) (fire-sun), what could be more likely than that both thoughts will force themselves upon a person. The scholars who always want _one_ theory!!!
 
 ### [Ms-143](/ms-143/#25.2) <span class="fac">[25\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-143/25.webp)</span>
 
@@ -132,7 +132,9 @@ The _complete_ destruction by fire, as opposed to smashing, tearing, etc., must 
 
 ### [Ms-143](/ms-143/#25.3) <span class="fac">[25\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-143/25.webp)</span>
 
-Even if one knows nothing of such a connection between the ideas of cleansing & the sun, one can assume that it has occurred somewhere.
+Even if one
+
+knew nothing of such a connection between the ideas of cleansing & the sun, one could assume that it will have occurred somewhere.
 
 ### [Ms-143](/ms-143/#26.1) <span class="fac">[26\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-143/26.webp)</span>
 
@@ -146,6 +148,6 @@ This shows how such a hypothesis works.
 
 681
 
-This would suggest that there is a truth underlying this & not just superstition. (Of course, it is easy to fall into a spirit of contradiction with the stupid scientist.) But it is very possible that a completely hairless body leads us to lose self-respect in some sense. (The Brothers Karamazov)
+This would suggest that there is a truth underlying this & not superstition. (Of course, it is easy to fall into a spirit of contradiction when faced with the stupid scientist.) But it may very well be that a body stripped of all its hair leads us in some sense to lose our self-respect. (The Brothers Karamazov)
 
 There is no doubt that a mutilation that makes us look unworthy, ridiculous in our own eyes can rob us of all will to defend ourselves. How embarrassed we are sometimes – or at least many people (I) – by our physical or aesthetic inferiority.

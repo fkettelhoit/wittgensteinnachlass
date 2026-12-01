@@ -1118,7 +1118,7 @@ If it is said: “Thinking is a mental process”, that is probably correct only
 
 ### [Ms-114](/ms-114/#126r.1) <span class="fac">[126r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/126r.webp)</span>
 
-One could say: in all cases, when one speaks of a “thought”, one means the _living_ aspect of the sentence. That without which it is dead, a mere sequence of sounds or sequence of written figures. But if I were to speak in the same way of something which gives meaning to a configuration of chess pieces, i.e., distinguishes it from an arbitrary arrangement of wooden blocks, what could I not mean by it! The rules that make the chess configuration a situation in a game, the particular experiences that we associate with such game positions, the use of the game. Or if we were to speak of something which distinguishes paper money from mere printed slips of paper & gives it its meaning, its life!
+One could say: in all cases, when one speaks of a “thought”, one means the _living_ aspect of the sentence. That without which it is dead, a mere sequence of sounds or sequence of written figures. But if I were to speak in the same way of something which gives meaning to a configuration of chess pieces, i.e., distinguishes it from an arbitrary arrangement of wooden blocks, what could I not mean by it! The rules that make the chess configuration a situation in a game, the particular experiences that we associate with such game positions, the usefulness of the game. Or if we were to speak of something which distinguishes paper money from mere printed slips of paper & gives it its meaning, its life!
 
 ### [Ms-114](/ms-114/#77r.3) <span class="fac">[77r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/77r.webp)</span>
 
@@ -2261,7 +2261,7 @@ This is connected with the contrast between _saying_ & _meaning_. “Every expre
 
 ### [Ms-115](/ms-115/#24.1) <span class="fac">[24\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-115/24.webp)</span>
 
-It is a related case (although it may perhaps not seem so) when, for example, we are surprised that the French do not simply say “the man is good” but put an attributive adjective where a predicative one should stand; and when we then solve the problem by saying that they meant “the man is _a_ good one”.
+It is a related case (although it may perhaps not seem so) when, for example, we are surprised that the French do not simply say “the man is good” but put an attributive adjective where a predicative one should stand; and when we then solve the problem by saying that they meant “the person is _a_ good one”.
 
 ### [Ms-115](/ms-115/#24.2+25.1) <span class="fac">[24\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-115/24.webp),[25\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-115/25.webp)</span>
 
