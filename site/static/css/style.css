@@ -453,10 +453,13 @@ details.similar details[open] {
   margin-bottom: 1rem;
 }
 
-/* --- Reading pages: remarks with their document and page in two margin columns --- */
+/* --- Reading pages: remarks with their document and page in two margin columns ---
+   The search results (js/search.js) have the same margins: the rules for a remark's
+   <section> are also those of a .search-result. */
 
 @media (width < 68rem) {
   section > h3,
+  .search-result > h3,
   .fac {
     display: inline;
     font-style: italic;
@@ -508,7 +511,8 @@ details.similar details[open] {
     align-self: baseline;
   }
 
-  :not(.index, .gallery) > section {
+  :not(.index, .gallery) > section,
+  .search-result {
     /* Room on the left (the empty body padding) for the widest collapsed versions. */
     & > h3 {
       position: relative;
@@ -594,6 +598,7 @@ section > .fac a:hover,
 
 /* The document's link, and the versions: a link grey, underlined only on hover. */
 section > h3 a:not(.fragment-link),
+.search-result > h3 a,
 .versions details summary {
   color: var(--color-margin-link);
   text-decoration: underline 0.1rem transparent;
@@ -605,12 +610,13 @@ section > h3 a:not(.fragment-link),
   }
 }
 
-section > .fac a {
+section > .fac a,
+.search-result > .fac a[href^="#fac-"] {
   cursor: zoom-in;
 }
 
 .fragment-link {
-  color: var(--color-margin);
+  color: var(--color-margin-link);
 
   &,
   &:hover {
@@ -621,7 +627,8 @@ section > .fac a {
     color: var(--color-link);
   }
 
-  section:hover > h3 > & {
+  /* Shown while the margin is hovered (js/fragment-links.js), not the remark's text. */
+  section:is(.margin-hover, :has(> h3:hover, > .fac:hover)) > h3 > & {
     opacity: 1;
   }
 }
@@ -719,7 +726,8 @@ section > h3 > .versions a {
 }
 
 @media (width < 68rem) {
-  section > h3:has(> a:not(.fragment-link), > .versions) + .fac::before {
+  section > h3:has(> a:not(.fragment-link), > .versions) + .fac::before,
+  .search-result > h3 + .fac::before {
     content: "· ";
   }
 }
@@ -1455,15 +1463,9 @@ body:has(.search-map:not([hidden])) {
   overflow-x: clip;
 }
 
-/* A result: the reading layout (see the margin columns above) with the cropped text. */
+/* A result: the reading layout (the margin columns above, shared with the remarks) with the
+   cropped text. */
 .search-result {
-  margin-bottom: 2rem;
-
-  & > h3,
-  & > div > p {
-    margin: 0;
-  }
-
   & > div.en > p {
     color: var(--color-translation);
   }
@@ -1475,17 +1477,6 @@ body:has(.search-map:not([hidden])) {
     padding-block: 0.2em;
     -webkit-box-decoration-break: clone;
     box-decoration-break: clone;
-  }
-
-  @media (width < 68rem) {
-    & > h3,
-    & > .fac {
-      display: inline;
-    }
-
-    & > h3::after {
-      content: " ";
-    }
   }
 }
 
