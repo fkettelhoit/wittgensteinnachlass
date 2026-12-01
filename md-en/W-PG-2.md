@@ -1670,7 +1670,7 @@ If we set aside the functions constructed by means of “ = ” (x = a ⌵ x = b
 
 ### [Ts-213](/ts-213/#598r.2) <span class="fac">[598r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/598r.webp)</span>
 
-A sentence, “non (∃f):(Еx)․fx”, if we give it any sense at all, must be of the same kind as _this_ one: “there is no circle on this surface that contains only _one_ black spot”. (I mean: it must have a similarly _definite_ sense; and not remain vague, as it would in Russell’s logic and in mine in the treatise.) If it now follows from the sentences “non (∃f):(Еx)․fx” …R)
+A sentence, “non (∃f):(Еx)․fx”, if we give it any sense at all, must be of the same kind as _this_ one: “there is no circle on this surface that contains only _one_ black spot”. (I mean: it must have a similarly _definite_ sense; and not remain vague, as it would in Russell’s logic and in my Tractatus.) If it now follows from the sentences “non (∃f):(Еx)․fx” …R)
 
 and “non (∃f) :(Еx,y)․ fx & fy … S)
 

@@ -848,7 +848,7 @@ A hypothesis for which everything speaks in favour, against which nothing speaks
 
 ### [Ms-175](/ms-175/#4v.1) <span class="fac">[4v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/4v.webp)</span>
 
-What is this agreement, if not that what is evidence in this language-game speaks in favour of our sentence? (Log. Phil. Abh.)
+What is this agreement, if not that what is evidence in this language-game speaks in favour of our sentence? (Tractatus)
 
 ### [Ms-175](/ms-175/#4v.2+5r.1) <span class="fac">[4v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/4v.webp),[5r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/5r.webp)</span>
 
@@ -1356,7 +1356,7 @@ And isn't it an empirical fact that _this_ word is used _in this way_?
 
 <span class="series-number">321</span> I say: Every empirical proposition can be transformed into a postulate – and then becomes a norm of representation. But I have my doubts about that too. The sentence is too general.
 
-One might almost say “Every empirical proposition can, in theory, be transformed…”, but what does “in theory” mean here? It just sounds too much like the Log. Phil. Abh.
+One might almost say “Every empirical proposition can, in theory, be transformed…”, but what does “in theory” mean here? It just sounds too much like the Tractatus.
 
 ### [Ms-175](/ms-175/#41v.2) <span class="fac">[41v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/41v.webp)</span>
 

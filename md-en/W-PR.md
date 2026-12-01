@@ -1256,7 +1256,7 @@ But what about all the seemingly similar statements, such as: A material point c
 
 ### [Ts-209](/ts-209/#34.5) <span class="fac">[34\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/34.webp)</span>
 
-<span class="series-number">82</span> The point is this: the grammatical rules for “and”, “not”, “or”, etc. are not exhausted by what I said in the treatise; there are rules for the truth-functions that also have to do with the elementary part of the sentence.
+<span class="series-number">82</span> The point is this: the grammatical rules for “and”, “not”, “or”, etc. are not exhausted by what I said in the Tractatus; there are rules for the truth-functions that also have to do with the elementary part of the sentence.
 
 ### [Ts-209](/ts-209/#34.6) <span class="fac">[34\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/34.webp)</span>
 

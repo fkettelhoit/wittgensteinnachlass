@@ -238,9 +238,12 @@ Methode = method
 Therapie = therapy
 Übersichtlichkeit = surveyability
 Tiefe = depth
+Logisch-philosophische Abhandlung = Tractatus Logico-Philosophicus (title of Wittgenstein’s first book; never “Logical-Philosophical Treatise”)
+Log. Phil. Abh. = Tractatus (abbreviated title of Wittgenstein’s first book; never leave it untranslated or render it as “Treatise”)
 
 ## General Principles
 
 - "man" is rendered as "one", not "you". Wittgenstein's choice of the impersonal pronoun is respected throughout.
 - "wohl" is rendered as "probably", "presumably", "no doubt", not as a categorical assertion.
+- Wittgenstein’s first book is called the Tractatus in English. Render the full title “Logisch-philosophische Abhandlung” as “Tractatus Logico-Philosophicus”, and abbreviations such as “Log. Phil. Abh.”, “L. Ph. Abh.” or “L.P.A.”, as well as “die Abhandlung” when it refers to that book, as “Tractatus”. Never translate it as “Treatise”.
 - Use British spelling in translated prose: "colour", "behaviour", "centre", "grey", "analyse", "recognize". Use British -ize where accepted, but retain -yse in words such as "analyse". Preserve the spelling of original English, verbatim quotations and proper names. Apply the house spelling when reusing translated prose, not when copying original English.
