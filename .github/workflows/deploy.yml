@@ -194,15 +194,16 @@ jobs:
             -H "AccessKey: ${BUNNY_API_KEY}"
           echo "Purged Bunny pull zone ${BUNNY_PULLZONE_ID}."
 
-      # Push every remark to Meilisearch so the site is searchable. Runs after the deploy and
-      # is non-blocking: search is an enhancement, so a Meilisearch hiccup marks this step red
-      # but never fails an otherwise-good content deploy. The host and key are shared repo
+      # Push every remark to Meilisearch so the site is searchable. Runs after the deploy, so a
+      # Meilisearch outage never blocks a content deploy, but it does fail the job: a stale
+      # search index must not go unnoticed behind a green run. The indexer already retries
+      # transient errors (per request, then the whole rebuild), so a failure here means
+      # Meilisearch stayed unavailable for several minutes. The host and key are shared repo
       # secrets; the target index is derived from the branch (main -> remarks-production, every
       # other branch -> remarks-staging), mirroring the `environment:` expression above. The
       # indexer builds a fresh index and atomically swaps it in, so searchers never see a
-      # half-built index.
+      # half-built index (and a failed run leaves the previous index live).
       - name: Index remarks into Meilisearch
-        continue-on-error: true
         env:
           MEILI_HOST: ${{ secrets.MEILI_HOST }}
           MEILI_ADMIN_KEY: ${{ secrets.MEILI_ADMIN_KEY }}
