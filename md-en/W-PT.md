@@ -300,9 +300,7 @@ We call the propositional signs constructed in this way according to §4˙43 pro
 
 <span class="series-number">4˙441</span> If we write this column as a row, the sign in 4˙432 becomes:
 
-“(WWFW) (p,q)” or “(W,W, ,W) (p,q)”
-
-.
+“(WWFW) (p,q)” or “(W,W, ,W) (p,q)”.
 
 ### [Ms-104](/ms-104/#7.6) <span class="fac">[7\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/7.webp)</span>
 
