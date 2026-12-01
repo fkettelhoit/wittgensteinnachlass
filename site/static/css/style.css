@@ -437,7 +437,7 @@ summary.linked {
   cursor: auto;
   font-style: normal;
 
-  & > span {
+  & > span:not(.doc-link) {
     font-style: italic;
     cursor: pointer;
   }
@@ -1095,6 +1095,12 @@ body.bilingual .bilingual-notes {
 .doc-info {
   font-weight: normal;
   color: var(--color-text);
+}
+
+/* A link to a document and its format icon (partials/doc-format-links.html): never on two
+   lines (the links are sigla, "Ms-101", without spaces of their own). */
+.doc-link {
+  white-space: nowrap;
 }
 
 /* A document's format as a page outline, centred on the line (assets/css/doc-formats.css). */
