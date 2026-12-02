@@ -10,7 +10,7 @@
 
 ### [Ms-174](/ms-174/#1r.1) <span class="fac">[1r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/1r.webp)</span>
 
-The utterance of pain is not equally connected with pain & with pretending.
+The manifestation of pain is not equally connected with pain & with pretending.
 
 ### [Ms-174](/ms-174/#1r.2) <span class="fac">[1r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/1r.webp)</span>
 
@@ -18,11 +18,11 @@ Pretending is not such a simple concept as having pain.
 
 ### [Ms-174](/ms-174/#1r.3) <span class="fac">[1r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/1r.webp)</span>
 
-<s>It doesn't seem remarkable to us that evidence only makes the experience of another ‘probable,’ but rather that this difficult-to-describe thing is an important piece of evidence for us.</s>
+<s>What seems remarkable to us is not that the evidence ‘only makes probable’ the experience of another, but that this difficult-to-describe thing is an important piece of evidence for us.</s>
 
 ### [Ms-174](/ms-174/#1r.4) <span class="fac">[1r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/1r.webp)</span>
 
-Consider that you must teach the child the _concept_. So you must teach it the game of evidence.
+Consider that you must _teach_ the child the _concept_. So you must teach it the game of evidence.
 
 ### [Ms-174](/ms-174/#2r.3) <span class="fac">[2r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/2r.webp)</span>
 
@@ -32,23 +32,23 @@ The fact that our evidence only makes the experience of another probable does no
 
 ### [Ms-174](/ms-174/#2r.4+2v.1) <span class="fac">[2r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/2r.webp),[2v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/2v.webp)</span>
 
-The fact that this fluctuating thing is an important part of our lives. But how can one even say that something is _fluctuating_? What do I measure its fluctuation against? Well, there are countless forms of smiling, for example. And smiling, which is a smile, & smiling, which is not a smile.
+The fact that this fluctuating thing is an important part of our lives. But how can one even say that it is something _fluctuating_? What do I measure its fluctuation against? Well, there are countless forms of smiling, for example. And smiling, which is a smile, & smiling, which is not a smile.
 
 ### [Ms-174](/ms-174/#2v.2) <span class="fac">[2v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/2v.webp)</span>
 
-What do we take note of in life? – “...He smiled.” – that can be infinitely important. But _must_ a slight contortion of the face be important? And must it be so because of the probable practical consequences?
+What do we take note of in life? – “‥‥Then he smiled.” – that can be infinitely important. But _must_ a slight contortion of the face be important? And must it be important to us because of the probable practical consequences?
 
 ### [Ms-174](/ms-174/#2v.3) <span class="fac">[2v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/2v.webp)</span>
 
-“What is going on in him, he _cannot_ know.” But he can still suspect it. – So he can only not _know_ it. So we are only making a distinction in the use of the word “know.”
+“What is going on in me, he _cannot_ know.” But he can still suspect it. – So it is only that he cannot _know_ it. So we are only making a distinction in the use of the word “know.”
 
 ### [Ms-174](/ms-174/#3r.1) <span class="fac">[3r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/3r.webp)</span>
 
-But does the astronomer, who calculates a lunar eclipse, say that one cannot naturally _know_ the future? We say it when we feel uncertain about the future. The farmer says it with regard to the weather; but the carpenter does not say that one cannot know whether his chairs will break.
+But does the astronomer who calculates a lunar eclipse say that of course one cannot _know_ the future? We say it when we feel uncertain about the future. The farmer says it with regard to the weather; but the carpenter does not (say) that one cannot know whether his chairs might not collapse.
 
 ### [Ms-174](/ms-174/#3r.2+3v.1) <span class="fac">[3r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/3r.webp),[3v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/3v.webp)</span>
 
-“I know that he was pleased to see me.” _What_ do I know? What are the consequences of this fact? I feel secure in my relationship with him. But is that knowledge? What is the difference between suspecting & knowing that he was pleased? If I know it, I will assert it without any signs of doubt; & others will understand this statement. Well, it does have certain practical consequences; something can be inferred from it, but that seems to be only its shadow. What is the interest of his inner state of joy?
+“I know that he was pleased to see me.” _What_ do I know? What are the consequences of this fact? I feel secure in my relationship with him. But is that knowledge? What is the difference between suspecting & knowing that he was pleased? If I know it, I will assert it without any signs of doubt; & others will understand this statement. Well, it does have certain practical consequences; something can be inferred from it if need be, but that seems to be only its shadow. What is the interest of his inner state of joy?
 
 ### [Ms-174](/ms-174/#3v.2) <span class="fac">[3v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/3v.webp)</span>
 
@@ -60,7 +60,7 @@ What difference does it make if I first believe that he was pleased & then reali
 
 ### [Ms-174](/ms-174/#3v.4) <span class="fac">[3v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/3v.webp)</span>
 
-We would like to project everything into his inner being. _This_ is what it is all about. For in this way we avoid the difficulty of describing the _field_ of the sentence.
+We would like to project everything into what is inner in him. _This_, we would say, is what it is all about. For in this way we avoid the difficulty of describing the _field_ of the sentence.
 
 ### [Ms-174](/ms-174/#3v.5) <span class="fac">[3v\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/3v.webp)</span>
 
@@ -72,11 +72,11 @@ means: the atoms are arranged _so_.
 
 ### [Ms-174](/ms-174/#4r.1) <span class="fac">[4r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/4r.webp)</span>
 
-But why do I say that I ‘project’ everything into the inner being? Is it not already in the inner being? No. It does _not_ lie in the inner being; it _is_ the inner being. And this is only a _superficial_ logical classification & not the description that we need.
+But why do I say that I ‘project’ everything into the inner? Does it not lie in the inner? No. It does not _lie_ in the inner; it _is_ the inner. And this is only a _superficial_ logical classification & not the description that we need.
 
 ### [Ms-174](/ms-174/#4r.2) <span class="fac">[4r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/4r.webp)</span>
 
-We do not “project” anything into his _inner_ world; we simply offer an explanation that does not take us any further.
+We do not _‘project’_ anything into what is inner in him; we simply offer an explanation that does not take us any further.
 
 ### [Ms-174](/ms-174/#4r.3) <span class="fac">[4r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/4r.webp)</span>
 
@@ -88,7 +88,7 @@ Yes, this could even be our usual expression: “His inner face smiled when he s
 
 ### [Ms-174](/ms-174/#4v.2) <span class="fac">[4v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/4v.webp)</span>
 
-First question: how does one know, how does one judge whether one’s inner face is smiling? Second question: what importance does it have? – But the two are connected. And one could pose a _different_, albeit related, question in this way: what importance does one’s – _outer_ – smile have? For if the inner is of importance, then the outer must also be of importance – in a (somewhat) different way.
+First question: how does one know, how does one judge whether his inner face is smiling? Second question: what importance does it have? – But the two are connected. And one could pose a _different_, albeit related, question in this way: what importance does his – _outer_ – smile have? For if the inner is of importance, then the outer must also be of importance – in a (somewhat) different way.
 
 ### [Ms-174](/ms-174/#4v.3) <span class="fac">[4v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/4v.webp)</span>
 
@@ -96,7 +96,7 @@ First question: how does one know, how does one judge whether one’s inner face
 
 ### [Ms-174](/ms-174/#4v.4) <span class="fac">[4v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/4v.webp)</span>
 
-But if “I know that he was pleased” does _certainly not_ mean: I know that he smiled, then it is something else that I know & that is what matters here.
+But if “I know that he was pleased” _certainly does not_ mean: I know that he smiled, then what I know & what matters here is something else.
 
 ### [Ms-174](/ms-174/#5r.3) <span class="fac">[5r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/5r.webp)</span>
 
@@ -104,19 +104,19 @@ For indeed, if necessary, one could even replace the inner smile with an outer o
 
 ### [Ms-174](/ms-174/#5v.1) <span class="fac">[5v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/5v.webp)</span>
 
-“I am sure that he was pleased to see me,” this could be said in a courtroom. The possible ‘practical’ consequences are clear here. And so too if the statement were, “I am sure he was not pleased, but pretended to be.” Different things are to be expected from someone who is pleased and from someone who feigns pleasure.
+“I am sure that he was pleased to see me” – this could be given as testimony in a courtroom. The possible ‘practical’ consequences are clear here. And so too if the statement were, “I am sure he was not pleased, but pretended to be.” Different things are to be expected from someone who is pleased and from someone who feigns pleasure.
 
 ### [Ms-174](/ms-174/#5v.3+6r.1) <span class="fac">[5v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/5v.webp),[6r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/6r.webp)</span>
 
-But is it really important to me that the other person is happy to see me, because it has other consequences? I feel good because _this_ person (with _this_ past, etc.) behaves _in this way_. And that ‘_in this way_’ is, of course, a very complicated pattern.
+But is it because it has different consequences that it matters to me that the other person is genuinely pleased to see me? I feel good because _this_ person (with _this_ past, etc.) behaves _in this way_. And that ‘_in this way_’ is, of course, a very complicated pattern.
 
 ### [Ms-174](/ms-174/#6r.2) <span class="fac">[6r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/6r.webp)</span>
 
-If one does not want to _solve_ philosophical problems, why not give up trying to deal with them? For to solve them means to change one’s point of view, the old way of thinking. And if you do not want to do that, then you should call the problems unsolvable.
+If one does not want to _solve_ philosophical problems, why not stop occupying oneself with them? For to solve them means to change one’s point of view, the old way of thinking. And if you do not want to do that, then you should call the problems unsolvable.
 
 ### [Ms-174](/ms-174/#6r.3+6v.1) <span class="fac">[6r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/6r.webp),[6v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/6v.webp)</span>
 
-It is always assumed that the one who is smiling is a human being, not just that what is smiling is a human body. Certain circumstances & connections of the smile with other forms of behaviour are also assumed. But if all of that is assumed, then the smile of the other person is pleasing to me. If I ask someone on the street for directions, I prefer a friendly answer to an unfriendly one. I react immediately to the behaviour of the other person. I assume the _inner_ aspect insofar as I assume a _human being_.
+It is always presupposed that the one who is smiling _is_ a human being, not just that what is smiling is a human body. Certain circumstances & connections of the smile with other forms of behaviour are also presupposed. But if all of that is presupposed, then the smile of the other person is pleasing to me. If I ask someone on the street for directions, I prefer a friendly answer to an unfriendly one. I react immediately to the behaviour of the other person. I presuppose what is _inner_ insofar as I presuppose a _human being_.
 
 ### [Ms-174](/ms-174/#6v.2) <span class="fac">[6v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/6v.webp)</span>
 
@@ -148,11 +148,11 @@ But isn't mathematical certainty greater than any physical certainty, and all th
 
 ### [Ms-174](/ms-174/#8v.1) <span class="fac">[8v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/8v.webp)</span>
 
-And can’t one express the greater certainty of mathematics in the same way: that there is knowledge in mathematics?
+And can’t one express the greater certainty of mathematics in just this way: there would be knowledge in mathematics?
 
 ### [Ms-174](/ms-174/#8v.2) <span class="fac">[8v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/8v.webp)</span>
 
-In mathematics, a certain, clearly identifiable evidence leaves no room for doubt. This is not the case when we know that someone was pleased. Whether a calculation yields this or that can quickly lead to a dispute in the courtroom; but whether someone was angry or not. But does it follow that one can know one thing, but not the other? Rather, it is that in one case one knows the outcome almost always, in the other case one _often_ does not know it.
+In mathematics, a specific, clearly specifiable body of evidence leaves no room for doubt. This is not the case when we know that someone was pleased. There cannot be a prolonged dispute in the courtroom over whether a calculation yields this or that; but there can be over whether someone was angry or not. But does it follow that one can know one thing, but not the other? Rather, what follows is that in one case one almost always knows the outcome, while in the other one _often_ does not.
 
 ### [Ms-174](/ms-174/#8v.3+9r.1) <span class="fac">[8v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/8v.webp),[9r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/9r.webp)</span>
 
@@ -160,7 +160,7 @@ If one says that one never knows whether the other person actually felt that way
 
 ### [Ms-174](/ms-174/#9r.2+9v.1) <span class="fac">[9r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/9r.webp),[9v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/9v.webp)</span>
 
-For example, I am convinced that my friend was pleased to see me. But now, while philosophizing, I tell myself that it might be different; perhaps he was only pretending. But immediately I tell myself that, even if he admitted this himself, I would not necessarily be sure that he is not mistaken, that he knows himself. So in the whole game there is an uncertainty. One could say: in a game in which the rules are uncertain, one _cannot_ know who has won and who has lost.
+For example, I am convinced that my friend was pleased to see me. But now, while philosophizing, I tell myself that it might be different; perhaps he was only pretending. But immediately I tell myself that, even if he admitted this himself, I would not be at all sure that he is not mistaken, that he knows himself. So there is an indeterminacy in the whole game. One could say: in a game in which the rules are indeterminate, one _cannot_ know who has won & who has lost.
 
 ### [Ms-174](/ms-174/#9v.2) <span class="fac">[9v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/9v.webp)</span>
 
@@ -168,43 +168,43 @@ There is a ‘why’ for which the answer does not allow predictions. This is th
 
 ### [Ms-174](/ms-174/#9v.3+10r.1) <span class="fac">[9v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/9v.webp),[10r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/10r.webp)</span>
 
-When someone ‘pretends to be friendly and finally shows or confesses his true feelings’, we usually don’t think about doubting this confession and saying that we can’t know what is really going on in him. Rather, _certainty_ now seems to have been achieved.
+When someone ‘feigns friendship and finally shows or confesses his true feelings’, we usually don’t think of doubting this confession and saying, here too, that we can’t know what is really going on in him. Rather, _certainty_ now seems to have been achieved.
 
 ### [Ms-174](/ms-174/#10r.2) <span class="fac">[10r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/10r.webp)</span>
 
-This is important: I may know, from certain signs and my knowledge of a person, that he is pleased, etc. But I cannot describe my observations to a third person, and if he trusts him, convince him of the authenticity of that joy, etc.
+This is important: I may know, from certain signs and my knowledge of a person, that he is pleased, etc. But I cannot describe my observations to a third person and, if he trusts them, thereby convince him of the genuineness of that pleasure, etc.
 
 ### [Ms-174](/ms-174/#10r.3) <span class="fac">[10r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/10r.webp)</span>
 
-One says of an emotional expression, “It looks genuine.” And what would be the point of that if there were not _convincing_ criteria for authenticity? One cannot say, “It seems genuine,” if one cannot also say, “It _is_ genuine.”
+One says of an emotional expression, “It looks genuine.” And what sense would that have if there were not _convincing_ criteria for authenticity? One cannot say, “It seems genuine,” if one cannot also say, “It _is_ genuine.”
 
 ### [Ms-174](/ms-174/#10v.2) <span class="fac">[10v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/10v.webp)</span>
 
-“This crying makes a real impression” – so there is a _real_ crying. So there is a criterion for it. “But not a certain one!”
+“This crying gives the impression of being genuine” – so there is such a thing as _genuine_ crying. So there is a criterion for it. “But not a conclusive one!”
 
 ### [Ms-174](/ms-174/#10v.3) <span class="fac">[10v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/10v.webp)</span>
 
-How does one who acknowledges a certain criterion differ from one who does not?
+How does one who acknowledges a conclusive criterion differ from one who does not?
 
 ### [Ms-174](/ms-174/#10v.4+11r.1) <span class="fac">[10v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/10v.webp),[11r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/11r.webp)</span>
 
-But does not acknowledging no certain criterion mean: never being certain that the other feels so & so? Can I not be quite certain, & yet not acknowledge a certain criterion? I am (behave) certain & perhaps do not know _why_ I am.
+But does acknowledging no conclusive criterion mean: never being certain that the other person feels so &? Can I not be quite certain, & yet not acknowledge a conclusive criterion? I am certain (behave with certainty) & perhaps do not know _why_ I am.
 
 ### [Ms-174](/ms-174/#11r.2) <span class="fac">[11r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/11r.webp)</span>
 
-What would it look like if all people were always uncertain about the feelings of others? They would apparently always be somewhat doubtful, always making some doubtful facial expression or gesture while pitying others, etc. – But if we now leave out this _constant_ gesture, _because_ it is constant, what behaviour remains? Perhaps just a cool, or indifferent, superficially interested one? But then we don't need to interpret their behaviour again as an expression of doubt. – So it means nothing that _all are always_‥‥
+What would it look like if all people were always uncertain about the feelings of others? They would apparently always be somewhat doubtful, always making some doubtful facial expression or gesture while pitying others, etc. – But if we now leave out this _constant_ gesture, _because_ it is constant, what behaviour remains? Perhaps cool behaviour, or indifferent behaviour showing only superficial interest? But then, once again, we don't need to interpret their behaviour as an expression of doubt. – So it means nothing that _all are always_‥‥
 
 ### [Ms-174](/ms-174/#11r.3) <span class="fac">[11r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/11r.webp)</span>
 
-There is uncertainty & there is certainty; but it does not follow that there are certain criteria.
+There is uncertainty & there is certainty; but it does not follow that there are conclusive criteria.
 
 ### [Ms-174](/ms-174/#11v.1) <span class="fac">[11v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/11v.webp)</span>
 
-How if someone now says: “I know that he is happy” means nothing other than: I am certain of his happiness, so again: _I_ react to him in this way & that, without uncertainty. It would then be approximately the same as: “I know that everything is for the best” – the expression of my own statement about whatever it is. And here there would be reason to say that this is not really knowledge. But even in the courtroom, no one would be convinced by the latter statement that everything is for the best.
+What if someone now said that “I know that he is happy” means nothing other than: I am certain of his happiness, so again: _I_ react to him in such-and-such a way, & do so without uncertainty. It would then be rather like “I know that everything is for the best” – the expression of my own stance towards whatever comes. And here there would be reason to say that this is not really knowledge. But even in the courtroom, no one would be convinced by the latter statement that everything is for the best.
 
 ### [Ms-174](/ms-174/#11v.2+12r.1) <span class="fac">[11v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/11v.webp),[12r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/12r.webp)</span>
 
-And here lies something important: the statement “I know that he is happy” would not be regarded as more than: “I have the certain impression that he is happy” even in the courtroom. The case would not be the same as when a physicist testifies that he made this experiment & it gave _this_ result; or as when a mathematician makes a statement about a calculation. – If I have known the other person for a long time, the court will probably also accept my statement, give it weight. But my absolute certainty will not mean _knowledge_ to him. Because he must be able to draw quite specific conclusions from knowledge.
+And here lies something important: even in the courtroom, the statement “I know that he is happy” would not count as more than “I have the firm impression that he is happy”. The case would not be the same as if a physicist testified that he had carried out this experiment & it had yielded _this_ result; or as if a mathematician testified about a calculation. – If I have known the other person for a long time, the court will probably also accept my statement, give it weight. But the court will not take my absolute certainty to amount to _knowledge_. For it would have to be able to draw quite specific conclusions from knowledge.
 
 ### [Ms-174](/ms-174/#12r.2) <span class="fac">[12r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/12r.webp)</span>
 
@@ -212,7 +212,7 @@ And one cannot object: “_I_ draw certain conclusions from my knowledge, even i
 
 ### [Ms-174](/ms-174/#12r.3+12v.1) <span class="fac">[12r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/12r.webp),[12v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/12v.webp)</span>
 
-The connection between the evidence & that for which it is evidence is not necessarily the case here. & I mean _not_: “the connection of the external with the internal”.
+The connection between the evidence & that for which it is evidence is not a necessary one here. & I mean _not_: “the connection between what is outer and what is inner”.
 
 ### [Ms-174](/ms-174/#12v.2) <span class="fac">[12v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/12v.webp)</span>
 
@@ -220,7 +220,7 @@ One could even say: the uncertainty about the inner is an uncertainty about some
 
 ### [Ms-174](/ms-174/#12v.3) <span class="fac">[12v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/12v.webp)</span>
 
-If “I know…” means: I can convince the other person if he believes the evidence, then one can say: I may be as certain about his mood as about the truth of a mathematical proposition, but it is still wrong to say that I _know_ his mood. (But it is still wrong to say: knowledge is a different state of mind than being certain. (I am a different person than L.W.))
+If “I know …” means: I can convince the other person if he takes my word for the evidence, then one can say: I may be as certain about his mood as about the truth of a mathematical proposition, but it is still wrong to say that I _know_ his mood. (But it is still wrong to say: knowledge is a different state of mind from being certain. (‘I’ is a different person from L.W.))
 
 ### [Ms-174](/ms-174/#12v.4+13r.1) <span class="fac">[12v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/12v.webp),[13r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/13r.webp)</span>
 
@@ -228,11 +228,11 @@ That is: ‘knowing’ is a psychological concept of a different kind than ‘be
 
 ### [Ms-174](/ms-174/#13r.2) <span class="fac">[13r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/13r.webp)</span>
 
-Russell's example: “I know that the current Prime Minister is bald”; the one who says it is certain, because he wrongly believes that X is Prime Minister; but also the current one is bald & so his _statement_ is true & yet he does not _know_ that it is.
+Russell's example: “I know that the current Prime Minister is bald”; the one who says it is certain, because he wrongly believes that X is Prime Minister; but the current one is bald too & so his _assertion_ is true & yet he does not _know_ that it is.
 
 ### [Ms-174](/ms-174/#13r.3) <span class="fac">[13r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/13r.webp)</span>
 
-“I _know_ that it is so” is indeed an expression of my complete certainty, but it still follows that something else follows from it than my certainty.
+“I _know_ that it is so” is indeed an expression of my complete certainty, but something besides my certainty follows from it.
 
 ### [Ms-174](/ms-174/#13r.4) <span class="fac">[13r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/13r.webp)</span>
 
@@ -244,21 +244,21 @@ Statement: “I know that the bottle stood there.” – “How do you know that
 
 ### [Ms-174](/ms-174/#14r.1) <span class="fac">[14r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/14r.webp)</span>
 
-We are not focusing on the fact that one cannot _know_ what another experiences, that an experience is in some sense the secret of the one who has it, but on the rules of evidence in general, which relate to experiences.
+We are not focusing on the fact that one cannot _know_ what another experiences, that an experience is in some sense the secret of the one who has it, but on the rules of evidence concerning experiences in general.
 
 ### [Ms-174](/ms-174/#14r.2) <span class="fac">[14r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/14r.webp)</span>
 
-It is important, for example, that one must ‘_know_’ a person in order to be able to judge what meaning should be assigned to an expression of feeling from him, & that one cannot describe what one knows about him. Equally important is that one cannot say in what the essential observable consequences of an inner state consist. If he was really happy, for example, what is to be expected of him, & what is not? There are, of course, such characteristic consequences, but they cannot be described in the same way as the reactions that characterize the state of a physical object.
+It is important, for example, that one must ‘_know_’ a person in order to be able to judge what meaning should be assigned to an expression of feeling from him, & that one nevertheless cannot describe what it is about him that one knows. Equally important is that one cannot say in what the essential observable consequences of an inner state consist. If he was really happy, for example, what is to be expected of him, & what is not? There are, of course, such characteristic consequences, but they cannot be described in the same way as the reactions that characterize the state of a physical object.
 
 ### [Ms-174](/ms-174/#14v.1) <span class="fac">[14v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/14v.webp)</span>
 
 One must also consider this: Authenticity & inauthenticity are not the only essential characteristics of an expression of feeling.
 
-For example, one cannot say whether a cat that purrs & then scratches is being insincere. It could be that a person gives signs of joy & then behaves in a completely unexpected way, & that we still cannot say that the first expression was not genuine.
+For example, one cannot say whether a cat that purrs & scratches immediately afterwards was pretending. It could be that a person gives signs of joy & then behaves in a completely unexpected way, & that we still cannot say that the first expression was not genuine.
 
 ### [Ms-174](/ms-174/#14v.2) <span class="fac">[14v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/14v.webp)</span>
 
-It seems to me that it is as uncertain that there can only be genuine or feigned expressions of feeling, as it is that there can only be major or minor keys.
+It seems to me no more firmly established that expressions of feeling can only be genuine or feigned than that keys can only be major or minor.
 
 ---
 

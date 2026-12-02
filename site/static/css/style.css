@@ -186,8 +186,7 @@ h3,
 blockquote,
 .fac,
 details,
-.disclaimer-note,
-.disclaimer-warning {
+.disclaimer-note {
   line-height: 2rem;
 }
 
@@ -437,7 +436,7 @@ summary.linked {
   cursor: auto;
   font-style: normal;
 
-  & > span {
+  & > span:not(.doc-link) {
     font-style: italic;
     cursor: pointer;
   }
@@ -453,10 +452,13 @@ details.similar details[open] {
   margin-bottom: 1rem;
 }
 
-/* --- Reading pages: remarks with their document and page in two margin columns --- */
+/* --- Reading pages: remarks with their document and page in two margin columns ---
+   The search results (js/search.js) have the same margins: the rules for a remark's
+   <section> are also those of a .search-result. */
 
 @media (width < 68rem) {
   section > h3,
+  .search-result > h3,
   .fac {
     display: inline;
     font-style: italic;
@@ -508,7 +510,8 @@ details.similar details[open] {
     align-self: baseline;
   }
 
-  :not(.index, .gallery) > section {
+  :not(.index, .gallery) > section,
+  .search-result {
     /* Room on the left (the empty body padding) for the widest collapsed versions. */
     & > h3 {
       position: relative;
@@ -594,6 +597,7 @@ section > .fac a:hover,
 
 /* The document's link, and the versions: a link grey, underlined only on hover. */
 section > h3 a:not(.fragment-link),
+.search-result > h3 a,
 .versions details summary {
   color: var(--color-margin-link);
   text-decoration: underline 0.1rem transparent;
@@ -605,12 +609,13 @@ section > h3 a:not(.fragment-link),
   }
 }
 
-section > .fac a {
+section > .fac a,
+.search-result > .fac a[href^="#fac-"] {
   cursor: zoom-in;
 }
 
 .fragment-link {
-  color: var(--color-margin);
+  color: var(--color-margin-link);
 
   &,
   &:hover {
@@ -621,7 +626,8 @@ section > .fac a {
     color: var(--color-link);
   }
 
-  section:hover > h3 > & {
+  /* Shown while the margin is hovered (js/fragment-links.js), not the remark's text. */
+  section:is(.margin-hover, :has(> h3:hover, > .fac:hover)) > h3 > & {
     opacity: 1;
   }
 }
@@ -719,7 +725,8 @@ section > h3 > .versions a {
 }
 
 @media (width < 68rem) {
-  section > h3:has(> a:not(.fragment-link), > .versions) + .fac::before {
+  section > h3:has(> a:not(.fragment-link), > .versions) + .fac::before,
+  .search-result > h3 + .fac::before {
     content: "· ";
   }
 }
@@ -734,7 +741,6 @@ section > div > p:first-child > .series-number:first-child,
 section > div > .de > p:first-child > .series-number:first-child,
 section > div > .en > p:first-child > .series-number:first-child {
   padding: 0.2em 0.35em 0px 0.35em;
-  border-radius: 4px;
   margin-right: 0.2em;
 }
 
@@ -777,12 +783,27 @@ span.gap-filled {
   text-underline-offset: 0.2em;
 }
 
+/* A dot over a digit (a recurring decimal, 0˙3 with a dot over the 3). Pagella's digits have
+   no anchor for a combining dot, which would land inside the digit, so it is drawn above. */
+span.dot-over {
+  position: relative;
+}
+
+span.dot-over::after {
+  content: "\02D9";
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: -0.34em;
+  text-align: center;
+  line-height: 1;
+}
+
 /* --- Bilingual reading pages (German | English) --- */
 
 body.bilingual {
   & section > div,
   & .title-row,
-  & .disclaimer,
   & .preamble,
   & footer {
     display: grid;
@@ -888,19 +909,90 @@ body.bilingual {
   color: var(--color-translation);
 }
 
-.disclaimer {
-  color: var(--color-link);
-  font-weight: bold;
-  font-style: italic;
-  margin: 0 0 2rem 0;
+/* German/English pages: the notes before the remarks. For the German text, the work's edition
+   note and, below it, the overview; for the English, beside the edition note, the
+   translation's disclaimer. A document has no edition note: the disclaimer is beside the
+   overview. Where there is one column, they follow each other in that order. */
+body.bilingual .bilingual-notes {
+  /* Right above the text, as the overview is on the German page (its details' 1rem). */
+  margin: 0 0 1rem 0;
 
-  & strong {
-    border-radius: 4px;
-    padding: 0.3em;
-    background-color: var(--color-link);
-    color: var(--color-bg);
-    font-style: normal;
+  & > .edition-note {
+    margin: 0 0 3rem 0;
+    max-width: none;
   }
+
+  & > .preamble {
+    display: block;
+  }
+
+  @media (width < 68rem) {
+    /* As close to the switcher as the edition note on the German page. */
+    &:has(> .edition-note) {
+      margin-top: -1.5rem;
+    }
+  }
+
+  @media (width >= 68rem) {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    grid-template-areas:
+      "edition disclaimer"
+      "overview .";
+    gap: 4rem 2rem;
+    align-items: start;
+
+    /* The first row as close to the switcher as the edition note on the German page. */
+    &:has(> .edition-note) {
+      margin-top: -4rem;
+    }
+
+    /* Without one, the overview where it is on the German page, the disclaimer beside it. */
+    &:not(:has(> .edition-note)) {
+      grid-template-areas: "overview disclaimer";
+    }
+
+    & > .edition-note {
+      grid-area: edition;
+      margin: 0;
+    }
+
+    /* Its last margin is the block's (1rem, as on the German page). */
+    & > .preamble {
+      grid-area: overview;
+
+      & > :last-child {
+        margin-bottom: 0;
+      }
+    }
+
+    & > .disclaimer-note {
+      grid-area: disclaimer;
+    }
+  }
+}
+
+/* In the grey of the English column (body.bilingual .en). */
+.disclaimer-note {
+  color: var(--color-translation);
+
+  & a {
+    color: var(--color-translation);
+
+    &:hover {
+      color: var(--color-text);
+    }
+  }
+}
+
+/* Its first sentence, the warning, on the covers' peach (as the current switch). */
+.translation-warning {
+  font-style: italic;
+  background: var(--color-highlight);
+  color: var(--color-current);
+  padding-block: 0.2em;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
 }
 
 /* Work pages: the published edition's editors, between the switcher and the count. */
@@ -992,6 +1084,12 @@ body.bilingual {
 .doc-info {
   font-weight: normal;
   color: var(--color-text);
+}
+
+/* A link to a document and its format icon (partials/doc-format-links.html): never on two
+   lines (the links are sigla, "Ms-101", without spaces of their own). */
+.doc-link {
+  white-space: nowrap;
 }
 
 /* A document's format as a page outline, centred on the line (assets/css/doc-formats.css). */
@@ -1439,15 +1537,9 @@ body:has(.search-map:not([hidden])) {
   overflow-x: clip;
 }
 
-/* A result: the reading layout (see the margin columns above) with the cropped text. */
+/* A result: the reading layout (the margin columns above, shared with the remarks) with the
+   cropped text. */
 .search-result {
-  margin-bottom: 2rem;
-
-  & > h3,
-  & > div > p {
-    margin: 0;
-  }
-
   & > div.en > p {
     color: var(--color-translation);
   }
@@ -1459,17 +1551,6 @@ body:has(.search-map:not([hidden])) {
     padding-block: 0.2em;
     -webkit-box-decoration-break: clone;
     box-decoration-break: clone;
-  }
-
-  @media (width < 68rem) {
-    & > h3,
-    & > .fac {
-      display: inline;
-    }
-
-    & > h3::after {
-      content: " ";
-    }
   }
 }
 

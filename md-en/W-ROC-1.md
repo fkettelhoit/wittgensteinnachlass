@@ -22,7 +22,7 @@
 
 ### [Ms-176](/ms-176/#1v.3+2r.1) <span class="fac">[1v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/1v.webp),[2r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/2r.webp)</span>
 
-<span class="series-number">4</span> And of course, such a constructed one can also inform us about the actual use.
+<span class="series-number">4</span> And of course, one constructed in this way can in turn inform us about the actual use.
 
 ### [Ms-176](/ms-176/#2r.2) <span class="fac">[2r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/2r.webp)</span>
 
@@ -30,7 +30,7 @@
 
 ### [Ms-176](/ms-176/#2r.3+2v.1) <span class="fac">[2r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/2r.webp),[2v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/2v.webp)</span>
 
-<span class="series-number">6</span> What can be said in favour of the fact that green is a primary colour, not a mixed colour of blue & yellow? Would it be correct to say: “One can only recognize this directly by looking at the colours?” But how do I know that I mean the same thing by the words “primary colour” as someone else, who is also inclined to call green a primary colour? No – language-games decide here.
+<span class="series-number">6</span> What can be said in support of the view that green is a primary colour, not a mixture of blue & yellow? Would it be correct to say: “One can only recognize this directly by looking at the colours? But how do I know that I mean the same thing by the words ‘primary colour’ as someone else who is also inclined to call green a primary colour?” No – language-games decide here.
 
 ### [Ms-176](/ms-176/#2v.2+3r.1) <span class="fac">[2v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/2v.webp),[3r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/3r.webp)</span>
 
@@ -62,7 +62,7 @@
 
 ### [Ms-176](/ms-176/#5r.2) <span class="fac">[5r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/5r.webp)</span>
 
-<span class="series-number">14</span> If, however, there were also people for whom it would be natural to use the word “reddish-green” or “yellowish-blue” in a consistent way, and who might also reveal abilities that we do not have, we would still not be compelled to acknowledge that they _see colours_ that we do not see. After all, there is no generally accepted criterion for what a colour is, unless it is one of our colours.
+<span class="series-number">14</span> But even if there were people for whom it would be natural to use the word “reddish-green” or “yellowish-blue” in a consistent way, and who in doing so might also reveal abilities that we do not have, we would still not be compelled to acknowledge that they see _colours_ that we do not see. After all, there is no generally accepted criterion for what a colour is, unless it is one of our colours.
 
 ### [Ms-176](/ms-176/#5v.1) <span class="fac">[5v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/5v.webp)</span>
 
@@ -90,7 +90,7 @@
 
 ### [Ms-176](/ms-176/#7r.2) <span class="fac">[7r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/7r.webp)</span>
 
-<span class="series-number">21</span> Runge: “If one wants to think of a bluish orange, a reddish green, or a yellowish violet, one feels as if one were experiencing a southwestern north wind… White as well as black are both opaque or physical… One cannot imagine white water, just as one cannot imagine clear milk.”
+<span class="series-number">21</span> Runge: “If one wants to think of a bluish orange, a reddish green, or a yellowish violet, one feels as if one were experiencing a southwestern north wind … White as well as black are both opaque or corporeal … One cannot imagine white water that is pure, any more than one can imagine clear milk.”
 
 ### [Ms-176](/ms-176/#7r.3+7v.1) <span class="fac">[7r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/7r.webp),[7v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/7v.webp)</span>
 
@@ -112,7 +112,7 @@
 
 ### [Ms-176](/ms-176/#8v.2) <span class="fac">[8v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/8v.webp)</span>
 
-<span class="series-number">26</span> We might say of a green panel that it gives the things behind it a green tint; primarily, something _white_.
+<span class="series-number">26</span> We might say of a green panel that it gives the things behind it a green tint; so above all to something _white_.
 
 ### [Ms-176](/ms-176/#8v.3) <span class="fac">[8v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/8v.webp)</span>
 
@@ -136,7 +136,7 @@
 
 ### [Ms-176](/ms-176/#9v.2) <span class="fac">[9v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/9v.webp)</span>
 
-<span class="series-number">32</span> Sentences are often used at the boundary of logic and empiricism, so that their sense shifts back and forth across the boundary, and they are sometimes regarded as an expression of a norm, and sometimes as an expression of an experience. (For it is not a psychological concomitant – that is how one imagines ‘thought’ – but the use that distinguishes the logical sentence from the empirical proposition.)
+<span class="series-number">32</span> Sentences are often used at the boundary between logic & the empirical, (so) that their sense shifts back & forth across the boundary, & they are sometimes regarded as an expression of a norm, and sometimes as an expression of an experience. (For it is not a psychological concomitant – that is how one imagines ‘thought’ – but the use that distinguishes the logical sentence from the empirical proposition.)
 
 ### [Ms-176](/ms-176/#10r.1) <span class="fac">[10r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/10r.webp)</span>
 
@@ -184,7 +184,7 @@
 
 ### [Ms-176](/ms-176/#11r.4+11v.1) <span class="fac">[11r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/11r.webp),[11v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/11v.webp)</span>
 
-<span class="series-number">44</span> One speaks of a ‘black’ mirror. But when it reflects, it darkens, but it does not look black, and what is seen through it does not appear ‘dirty’, but ‘deep’.
+<span class="series-number">44</span> One speaks of a ‘black’ mirror. But when it reflects, it does make things look darker, though it does not itself look black, and what is seen through it does not appear ‘dirty’, but ‘deep’.
 
 ### [Ms-176](/ms-176/#11v.2) <span class="fac">[11v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/11v.webp)</span>
 
@@ -268,11 +268,11 @@ In the first & second sentence, x does not stand for the same concept, even if p
 
 ### [Ms-176](/ms-176/#16r.2+16v.1) <span class="fac">[16r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/16r.webp),[16v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/16v.webp)</span>
 
-<span class="series-number">64</span> But do I really see the hair in the photograph as blond? And what speaks for it? What reaction of the viewing shows that he _sees_ it as blond, and not just infers from the tones of the photograph that it is blond? – If I were asked to describe that photograph, I would do so most directly with those words. If this kind of description were not accepted, then I would first have to look for another.
+<span class="series-number">64</span> But do I really see the hair in the photograph as blond? And what speaks for it? What reaction on the viewer’s part shows that he _sees_ it as blond, and not just infers from the tones of the photograph that it is blond? – If I were asked to describe that photograph, I would do so most directly with those words. If this kind of description were not accepted, then I would first have to look for another.
 
 ### [Ms-176](/ms-176/#16v.2) <span class="fac">[16v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/16v.webp)</span>
 
-<span class="series-number">65</span> If even the word “blond” can sound blond, how much more likely is it that the photographed hair will look blond!
+<span class="series-number">65</span> If even the word “blond” can sound blond, how much more readily the photographed hair can look blond!
 
 ### [Ms-176](/ms-176/#16v.3+17r.1) <span class="fac">[16v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/16v.webp),[17r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/17r.webp)</span>
 
@@ -300,7 +300,7 @@ In the first & second sentence, x does not stand for the same concept, even if p
 
 ### [Ms-176](/ms-176/#18r.3+18v.1) <span class="fac">[18r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/18r.webp),[18v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/18v.webp)</span>
 
-<span class="series-number">72</span> It was unequivocally clear to Goethe: no brightness can emerge from darkness – just as no light can come from more & more shadow. – And this could be expressed as follows: if one calls purple a whitish-reddish-blue, or brown a blackish-reddish-yellow, then one cannot call white a yellowish-reddish-greenish-blue, or the like. White is not an _intermediate colour_ between other colours. And attempts with the spectrum can neither confirm nor refute _this_. But it would also be wrong to say, “Just look at the colours in nature, & you will _see_ that it is so.” For one is not enlightened about the concepts of colours by looking at them.
+<span class="series-number">72</span> One thing was unshakeably clear to Goethe: nothing bright can be made up of darknesses – just as no light can come from more & more shadow. – And this could be expressed as follows: if one calls purple a whitish-reddish-blue, or brown a blackish-reddish-yellow, then one can call white _no_ yellowish-reddish-greenish-blue, or the like. White is not an _intermediate colour_ between other colours. And experiments with the spectrum can neither confirm nor refute _this_. But it would also be wrong to say, “Just look at the colours in nature, & you will see that it is so.” For one is not enlightened about the concepts of colours by looking at them.
 
 ### [Ms-176](/ms-176/#18v.2+19r.1) <span class="fac">[18v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/18v.webp),[19r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/19r.webp)</span>
 
@@ -312,7 +312,7 @@ In the first & second sentence, x does not stand for the same concept, even if p
 
 ### [Ms-176](/ms-176/#19r.3+19v.1) <span class="fac">[19r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/19r.webp),[19v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/19v.webp)</span>
 
-<span class="series-number">75</span> There may be mentally deficient individuals to whom one cannot teach the concept of ‘tomorrow’, or the concept of ‘I’, or how to read the time on a clock. They would not learn the use of the word ‘tomorrow’, etc. To whom can one describe _what_ these individuals cannot learn? Not only to someone who has learned it? Can one not communicate to A that B cannot learn higher mathematics, even if A does not master it? Does not the one who has learned the game understand the word “chess” differently from the one who has not learned it? There are differences between the use that the former makes of the word, & the use that the latter has learned.
+<span class="series-number">75</span> There may be mentally deficient individuals to whom one cannot teach the concept of ‘tomorrow’, or the concept of ‘I’, or how to read the time on a clock. They would not learn the use of the word ‘tomorrow’, etc. To whom can I now describe _what_ these individuals cannot learn? Not only to someone who has learned it? Can I not communicate to A that B cannot learn higher mathematics, even if A has no command of it? Does not the one who has learned the game understand the word “chess” differently from the one who has not learned it? There are differences between the use that the former can make of the word, & the use that the latter has learned.
 
 ### [Ms-176](/ms-176/#19v.2) <span class="fac">[19v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/19v.webp)</span>
 
@@ -320,7 +320,7 @@ In the first & second sentence, x does not stand for the same concept, even if p
 
 ### [Ms-176](/ms-176/#19v.3+20r.1) <span class="fac">[19v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/19v.webp),[20r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/20r.webp)</span>
 
-<span class="series-number">77</span> Do the normally sighted and the colourblind have the same concept of colour blindness? A colourblind person can not only learn to use our colour words, but also the word “colourblind” not in the same way as a normal person. For example, he cannot determine colour blindness in the same way.
+<span class="series-number">77</span> Do the normally sighted and the colourblind have the same concept of colour blindness? It is not only our colour words but also the word “colourblind” that a colourblind person cannot learn to use in the same way as a normally sighted person. For example, he cannot determine colour blindness in the same way as a normally sighted person can.
 
 ### [Ms-176](/ms-176/#20r.2) <span class="fac">[20r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/20r.webp)</span>
 
@@ -348,7 +348,7 @@ In the first & second sentence, x does not stand for the same concept, even if p
 
 ### [Ms-176](/ms-176/#21r.3+21v.1) <span class="fac">[21r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/21r.webp),[21v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/21v.webp)</span>
 
-<span class="series-number">84</span> The statement “I see a red circle” & the statement “I see (am not blind)” are not logically equivalent. How does one verify the truth of the first, & how does one verify the truth of the second?
+<span class="series-number">84</span> The statement “I see a red circle” & the statement “I see (am not blind)” are not of the same logical kind. How does one test the truth of the first, & how does one test the truth of the second?
 
 ### [Ms-176](/ms-176/#21r.3+21v.1.2) <span class="fac">[21r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/21r.webp),[21v\[1\].2](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/21v.webp)</span>
 
@@ -360,7 +360,7 @@ In the first & second sentence, x does not stand for the same concept, even if p
 
 ### [Ms-176](/ms-176/#21v.3+22r.1) <span class="fac">[21v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/21v.webp),[22r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/22r.webp)</span>
 
-<span class="series-number">87</span> How can it be nonsensical to say “There are people who see,” if it is not nonsensical to say “There are people who are blind”? But suppose I had never heard of the existence of blind people & one day I am told “There are people who do not see”; would I have to understand this sentence so easily? If I am not blind myself, must I be conscious that I have the ability to see, & that there are therefore people who do not have it?
+<span class="series-number">87</span> How can it be nonsensical to say “There are people who see”, if it is not nonsensical to say “There are people who are blind”? But suppose I had never heard of the existence of blind people & one day I am told “There are people who do not see”; would I have to understand this sentence just like that? If I am not blind myself, must I be conscious that I have the ability to see, & that there can therefore be people who do not have it?
 
 ### [Ms-176](/ms-176/#22r.2) <span class="fac">[22r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/22r.webp)</span>
 

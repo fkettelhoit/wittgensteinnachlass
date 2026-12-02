@@ -93,18 +93,19 @@
     return m ? m[1] + "-" + m[2] : null;
   }
 
-  // Left margin only: the works (if any) and the document name, comma-separated, linked to the
-  // remark on the document page; the page reference opens the facsimile lightbox on THIS page.
+  // The margin columns, as on the reading pages: the document and the works (if any), linked to
+  // the remark, then its page, which opens the facsimile lightbox on THIS page.
   function resultHtml(hit) {
     var url = esc(hit.url);
     // Separate links: the document (→ the remark on its page), then each work it was published
     // in (→ the remark within that work, e.g. /w-rfm-3/#…). Label and URL come from the index
-    // exactly as the document pages show them (e.g. "RFM III"). Joined with " &<nbsp>": the
-    // break can only happen before the "&" (normal space), so "& RFM III" wraps together.
+    // exactly as the document pages show them (e.g. "RFM III"). One per line, each work's "&"
+    // at the start of its line and part of its link, never apart from it: "Ms-114",
+    // "& RFM III" (the line breaks are hidden where the margin runs inline).
     var parts = ['<a href="' + url + '">' + esc(hit.doc) + "</a>"];
     (hit.works || []).forEach(function (w) {
       if (!w || !w.url) return; // tolerate the pre-reindex format
-      parts.push('<a href="' + esc(w.url) + '">' + esc(w.label || w.code || "") + "</a>");
+      parts.push('<a href="' + esc(w.url) + '">&amp;&nbsp;' + esc(w.label || w.code || "") + "</a>");
     });
     var refs = esc((hit.page_refs || [])[0] || "");
     var fid = facId(hit);
@@ -115,8 +116,8 @@
     var langClass = currentLang() === "en" ? ' class="en"' : "";
     return (
       '<article class="search-result">' +
-      "<h3>" + parts.join(" &amp;&nbsp;") + "</h3>" +
-      '<span class="fac"><a href="' + facHref + '">' + refs + "</a></span>" +
+      "<h3>" + parts.join("<br>") + "</h3>" +
+      '<span class="fac"><a href="' + facHref + '" title="' + refs + '">' + refs + "</a></span>" +
       "<div" + langClass + "><p>" + snippet + "</p></div>" +
       "</article>"
     );

@@ -6,7 +6,6 @@
   background-color: #444;
   color: #fff;
   padding: 0.2em 0.35em 0 0.35em;
-  border-radius: 4px;
   margin-right: 0.2em;
 }
 
@@ -81,4 +80,20 @@ span.gap-filled {
   text-decoration: underline dotted;
   text-decoration-thickness: 1px;
   text-underline-offset: 0.2em;
+}
+
+/* A dot over a digit (a recurring decimal, 0˙3 with a dot over the 3). Pagella's digits have
+   no anchor for a combining dot, which would land inside the digit, so it is drawn above. */
+span.dot-over {
+  position: relative;
+}
+
+span.dot-over::after {
+  content: "\02D9";
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: -0.34em;
+  text-align: center;
+  line-height: 1;
 }

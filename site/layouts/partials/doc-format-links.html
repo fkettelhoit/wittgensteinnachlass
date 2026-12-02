@@ -1,5 +1,6 @@
 {{- /* Rendered HTML with each link to a whole document (`<a href="/ms-101/">`, also under
-  /en/) followed by the document's format icon (doc-format.html). Links into a document
+  /en/) followed by the document's format icon (doc-format.html), the two in a
+  <span class="doc-link"> so that no line breaks between them (style.css). Links into a document
   (`/ms-101/#1r-1`: the remark headings, the links to other versions) get none. Likewise,
   links to a whole work by its sigil are followed by a "?" linking to the explanation of
   the sigil (sigil-help.html, which says which). Returns the HTML as a string. */ -}}
@@ -14,7 +15,7 @@
   {{- range . -}}
     {{- with index $stems . -}}
       {{- $icon := partial "doc-format.html" . -}}
-      {{- $c = replaceRE (printf `(<a href="(?:/en)?/%s/"[^>]*>[^<]*</a>)` (lower .)) (printf "${1}%s" $icon) $c -}}
+      {{- $c = replaceRE (printf `(<a href="(?:/en)?/%s/"[^>]*>[^<]*</a>)` (lower .)) (printf `<span class="doc-link">${1}%s</span>` $icon) $c -}}
     {{- end -}}
   {{- end -}}
 {{- end -}}

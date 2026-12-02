@@ -3546,7 +3546,7 @@ To believe in a God means to see that the facts of the world are not all there i
 
 ### [Ms-103](/ms-103/#15r.3) <span class="fac">[15r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/15r.webp)</span>
 
-To believe in God means to see that life has a sense.
+To believe in God means to see that there is a sense to life.
 
 ### [Ms-103](/ms-103/#15r.4) <span class="fac">[15r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/15r.webp)</span>
 

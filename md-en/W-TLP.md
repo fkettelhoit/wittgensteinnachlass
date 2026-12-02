@@ -1276,7 +1276,7 @@ The question arises here, how the propositional connexion comes to be.
 
 <span class="series-number">4.24</span> The names are the simple symbols, I indicate them by single letters (x,y,z).
 
-The elementary proposition I write as function of the names, in the form “f(x)”, “g(x,y)”, etc.
+The elementary proposition I write as a function of the names, in the form “f(x)”, “g(x,y)”, etc.
 
 Or I indicate it by the letters p, q, r.
 

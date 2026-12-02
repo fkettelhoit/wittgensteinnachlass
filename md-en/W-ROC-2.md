@@ -10,7 +10,7 @@
 
 ### [Ms-172](/ms-172/#21.1) <span class="fac">[21\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-172/21.webp)</span>
 
-<span class="series-number">1</span> One could talk about the colour impression of a surface, which does not mean the colour, but the colour tones and their distribution, if, for example, one wants to create the impression of a brown surface.
+<span class="series-number">1</span> One could talk about the colour impression of a surface, by which one would mean not the colour but the colour tones & their distribution if, for example, the impression of a brown surface is to result.
 
 ### [Ms-172](/ms-172/#21.2) <span class="fac">[21\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-172/21.webp)</span>
 
@@ -22,11 +22,11 @@
 
 ### [Ms-172](/ms-172/#21.4) <span class="fac">[21\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-172/21.webp)</span>
 
-<span class="series-number">4</span> What, then, is the essence of _turbidity_? For red, yellow transparent things are not turbid, white things are turbid.
+<span class="series-number">4</span> What, then, is the essence of _turbidity_? For red, yellow transparent things are not turbid, white ones are turbid.
 
 ### [Ms-172](/ms-172/#21.5+22.1) <span class="fac">[21\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-172/21.webp),[22\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-172/22.webp)</span>
 
-<span class="series-number">5</span> Is turbidity what obscures the forms, and does it obscure the forms because it blurs light and shadow?
+<span class="series-number">5</span> Is it what obscures the forms that is turbid, & does it obscure the forms because it blurs light & shadow?
 
 ### [Ms-172](/ms-172/#22.2) <span class="fac">[22\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-172/22.webp)</span>
 
@@ -56,7 +56,7 @@
 
 ### [Ms-172](/ms-172/#23.2) <span class="fac">[23\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-172/23.webp)</span>
 
-<span class="series-number">12</span> For here (when I consider the colours, for example), there is only an inability to create any kind of order. We stand there, like the ox in front of the newly (re)painted stable door.
+<span class="series-number">12</span> For here (when I consider the colours, for example), at first there is only an inability to create any kind of order. We stand there, like the ox in front of the newly painted stable door.
 
 ### [Ms-172](/ms-172/#23.3) <span class="fac">[23\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-172/23.webp)</span>
 
@@ -68,11 +68,11 @@
 
 ### [Ms-172](/ms-172/#24.1) <span class="fac">[24\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-172/24.webp)</span>
 
-<span class="series-number">15</span> If, with a certain illumination, everything looked whitish, we would not conclude that the luminous must look white.
+<span class="series-number">15</span> If, with a certain illumination, everything looked whitish, we would not conclude that what was shining must look white.
 
 ### [Ms-172](/ms-172/#24.2) <span class="fac">[24\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-172/24.webp)</span>
 
-<span class="series-number">16</span> The phenomenological analysis (as, for example, Goethe wanted) is an analysis of concepts & can neither agree with nor contradict physics.
+<span class="series-number">16</span> The phenomenological analysis (of the kind Goethe, for example, wanted) is an analysis of concepts & can neither agree with nor contradict physics.
 
 ### [Ms-172](/ms-172/#24.3) <span class="fac">[24\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-172/24.webp)</span>
 

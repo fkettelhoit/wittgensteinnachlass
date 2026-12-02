@@ -10,7 +10,7 @@
 
 ### [Ms-104](/ms-104/#V.1) <span class="fac">[V\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/V.webp)</span>
 
-## Logical-Philosophical Treatise
+## Tractatus Logico-Philosophicus
 
 Ludwig Wittgenstein
 
@@ -300,9 +300,7 @@ We call the propositional signs constructed in this way according to §4˙43 pro
 
 <span class="series-number">4˙441</span> If we write this column as a row, the sign in 4˙432 becomes:
 
-“(WWFW) (p,q)” or “(W,W, ,W) (p,q)”
-
-.
+“(WWFW) (p,q)” or “(W,W, ,W) (p,q)”.
 
 ### [Ms-104](/ms-104/#7.6) <span class="fac">[7\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/7.webp)</span>
 
@@ -1502,7 +1500,7 @@ To be sure, one might now say that _only a_ stands in this relation to a, but to
 
 ### [Ms-104](/ms-104/#37.9) <span class="fac">[37\[9\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/37.webp)</span>
 
-<span class="series-number">5˙08</span> Contradiction is what propositions have in common, which _no_ proposition has in common with another. Tautology is what all propositions have in common that have nothing in common with one another.
+<span class="series-number">5˙08</span> Contradiction is that which propositions have in common and which _no_ proposition has in common with another. Tautology is what all propositions have in common that have nothing in common with one another.
 
 ### [Ms-104](/ms-104/#37.10) <span class="fac">[37\[10\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/37.webp)</span>
 

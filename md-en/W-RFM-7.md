@@ -12,7 +12,7 @@
 
 <span class="series-number">1</span> 08.06.1941
 
-The role of the sentences that deal with measures and are not ‘experiential propositions’. – Someone says to me: ‘This length is 240 inches long’. I say: ‘That is 20 feet, so approximately 7 steps’ and I have now obtained a concept of the length. – The transformation is based on arithmetical sentences and on the sentence that 12 inches = 1 foot.
+The role of the sentences that deal with measures and are not ‘experiential propositions’. – Someone says to me: ‘This stretch is 240 inches long’. I say: ‘That is 20 feet, so approximately 7 steps’ and I now have an idea of the length. – The transformation is based on arithmetical sentences and on the sentence that 12 inches = 1 foot.
 
 ### [Ms-124](/ms-124/#8.2) <span class="fac">[8\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/8.webp)</span>
 
@@ -24,11 +24,11 @@ Must I therefore say that the sentence “12 inches = 1 foot” expresses all th
 
 ### [Ms-124](/ms-124/#9.1) <span class="fac">[9\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/9.webp)</span>
 
-No. The sentence _rests in_ a technique. And, if you want, in the physical and psychological facts that make this technique possible. But that does not mean that its sense is to express these conditions. The opposite of that sentence, ‘12 inches ≠ 1 foot’ does not say that the scales are not rigid enough, or that we all do not count and calculate in the same way. The sentence _rests_ in a technique, but does not describe it.
+No. The sentence _rests in_ a technique. And, if you want, in the physical and psychological facts that make this technique possible. But that does not mean that its sense is to express these conditions. The opposite of that sentence, ‘12 inches ≠ 1 foot’ does not say that the measuring rods are not rigid enough, or that not all of us count and calculate in the same way. The sentence _rests_ in a technique, but does not describe it.
 
 ### [Ms-124](/ms-124/#9.2) <span class="fac">[9\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/9.webp)</span>
 
-<span class="series-number">2</span> The sentence plays the typical (but not _simple_) role of the rule.
+<span class="series-number">2</span> The sentence plays the typical (but not thereby _simple_) role of the rule.
 
 ### [Ms-124](/ms-124/#9.3+10.1) <span class="fac">[9\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/9.webp),[10\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/10.webp)</span>
 
@@ -36,11 +36,11 @@ By means of the sentence 12 inches = 1 foot, I can make a prediction; namely tha
 
 ### [Ms-124](/ms-124/#10.2) <span class="fac">[10\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/10.webp)</span>
 
-Why can one make that prediction? Well, – all scales are made in the same way; they do not change their lengths considerably; pieces of wood that are cut to an inch or a foot do not do so either; our memory is good enough so that we do not take the digits twice or leave them out when counting to ‘12’, etc.
+Why can one make that prediction? Well, – all measuring rods are made in the same way; they do not change their lengths considerably; pieces of wood that are cut to an inch or a foot do not do so either; our memory is good enough for us neither to repeat nor to omit any digits when counting to ‘12’, etc.
 
 ### [Ms-124](/ms-124/#10.3+11.1) <span class="fac">[10\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/10.webp),[11\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/11.webp)</span>
 
-But can one not now replace the rule with an experiential proposition that says that scales are made in this way and that people handle them _so_? One would give, for example, an ethnological description of measuring.
+But can one not now replace the rule with an experiential proposition that says that measuring rods are made in such and such a way and that people handle them _so_? One would give, for example, an ethnological description of measuring.
 
 ### [Ms-124](/ms-124/#11.2) <span class="fac">[11\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/11.webp)</span>
 
@@ -56,17 +56,17 @@ Whoever knows a mathematical sentence should not know anything yet. If there is 
 
 ### [Ms-124](/ms-124/#12.3+13.1) <span class="fac">[12\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/12.webp),[13\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/13.webp)</span>
 
-The fact that I have 25 × 25 nuts can be verified by counting 625 nuts, but it can also be determined in other ways that are more closely related to the numerical statement ‘25 × 25’. And it is, of course, the connection of these two types of number _determination_, in which a purpose of multiplication lies.
+The fact that I have 25 × 25 nuts can be verified by counting 625 nuts, but it can also be determined in another way that is more closely related to the numerical statement ‘25 × 25’. And it is, of course, in the connection between these two ways of *determining* a number that a purpose of multiplication lies.
 
 ### [Ms-124](/ms-124/#13.2) <span class="fac">[13\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/13.webp)</span>
 
 09.06.1941
 
-The rule is, as a rule, detached, and stands, as it were, on its own; although what gives it importance are the facts of daily experience.
+The rule is, as a rule, detached, and stands, as it were, on its own authority; although what gives it importance are the facts of daily experience.
 
 ### [Ms-124](/ms-124/#13.3+14.1) <span class="fac">[13\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/13.webp),[14\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/14.webp)</span>
 
-What I have to do is, as it were, to describe the office of a king: whereby I must not fall into the error of explaining his office by its usefulness, nor ignore the usefulness.
+What I have to do is, as it were, to describe the office of a king: in doing so I must not fall into the error of explaining his office by its usefulness, nor ignore the usefulness.
 
 ### [Ms-124](/ms-124/#14.2) <span class="fac">[14\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/14.webp)</span>
 
@@ -78,7 +78,7 @@ How can I then still say that it means the same thing, whether I say “here are
 
 ### [Ms-124](/ms-124/#14.4) <span class="fac">[14\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/14.webp)</span>
 
-Whoever verifies the sentence “here are 625…” thereby also verifies “here are 25 × 25…”; perhaps. But one form is closer to one kind of verification, the other to another.
+Whoever verifies the sentence “here are 625 …” thereby also verifies “here are 25 × 25 …”; and conversely. But one form is closer to one kind of verification, the other to another.
 
 ### [Ms-124](/ms-124/#14.5+15.1) <span class="fac">[14\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/14.webp),[15\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/15.webp)</span>
 
@@ -86,7 +86,7 @@ How can you say that “… 625 …” & “…25 × 25 …” say the same thin
 
 ### [Ms-124](/ms-124/#15.3) <span class="fac">[15\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/15.webp)</span>
 
-I can obtain one type of description, for example by counting, or the other. That is, I can obtain each of the two forms in any way; but by a different method.
+I can obtain, for example by counting, now one kind of description, now the other. That is, I can obtain each of the two forms in each way, but by a different route.
 
 ### [Ms-124](/ms-124/#15.4+16.1) <span class="fac">[15\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/15.webp),[16\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/16.webp)</span>
 
@@ -106,21 +106,21 @@ That arithmetic equates the two expressions is, one could say, a grammatical tri
 
 ### [Ms-124](/ms-124/#18.2) <span class="fac">[18\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/18.webp)</span>
 
-‘The solution to this problem is…’ – If I read that before I have calculated the problem, what is that sentence?
+‘The solution to this problem is…’ – If I read that before I have worked out the problem, – what kind of sentence is that?
 
 ### [Ms-124](/ms-124/#18.4+19.1) <span class="fac">[18\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/18.webp),[19\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/19.webp)</span>
 
-“If you do with these numbers what I showed you with the others, you will get…” – that is, ‘The result of this calculation is…’, and that is not a prediction, but a mathematical sentence. But it is still a prediction! – A prediction of a special kind. How the one who finds at the end that the addition of the column really results in this and that, can really be surprised; for example, can exclaim: yes, by God, it comes out! Just imagine this process of prediction and confirmation as a special language-game – I mean: isolated from the rest of arithmetic and its application.
+“If you do with these numbers what I showed you with the others, you will get…” – that is, ‘The result of this calculation is…’, and that is not a prediction, but a mathematical sentence. And yet it is also a prediction! – A prediction of a special kind. How someone who finds at the end that adding up the column really does give this and that can really be surprised; can, for example, exclaim: yes, by God, it comes out! Just imagine this process of prediction and confirmation as a special language-game – I mean: isolated from the rest of arithmetic and its application.
 
 ### [Ms-124](/ms-124/#24.2+25.1) <span class="fac">[24\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/24.webp),[25\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/25.webp)</span>
 
 11.06.1941
 
-What is so special about this prediction game? What seems strange to me would be eliminated if the prediction were: “If you believe that you have followed my example, then you will _have_ brought that about.”, or: “If everything seems right to you, then that will be the result.” This game could be thought of as being (e.g.) connected with the administration of a certain poison, and the prediction would be that the injection will affect our abilities, our memory, etc., in such and such a way. – But, if we can think of the game as involving the administration of a poison, why not with the administration of a cure? But even then, the emphasis of the prediction can still be that the _healthy_ person sees _that_ as the result. Or perhaps: that the healthy person is satisfied by _that_.
+What is so strange about this prediction game? What seems strange to me would be eliminated if the prediction were: “If you believe that you have followed my example, then you will have obtained _that_ result”, or: “If everything seems right to you, then that will be the result.” This game could be thought of as being connected, for example, with the administration of a certain poison, and the prediction would be that the injection will affect our abilities, our memory for example, in such and such a way. – But if we can think of the game as involving the administration of a poison, why not the administration of a remedy? But even then, the emphasis of the prediction can still be on the fact that the _healthy_ person sees _that_ as the result. Or perhaps: that the healthy person is satisfied by _that_.
 
 ### [Ms-124](/ms-124/#25.3) <span class="fac">[25\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/25.webp)</span>
 
-“Follow me, and you will bring that about” naturally does not mean: “Follow me, and then you will follow me” – nor: “Calculate _like this_, then you will calculate _like this_.” – But what does “Follow me” mean? In the language-game, it can simply be a command: “Follow me now!”
+“Follow me, and you will get that result” naturally does not mean: “Follow me, and then you will follow me” – nor: “Calculate _like this_, then you will calculate _like this_.” – But what does “Follow me” mean? In the language-game, it can simply be a command: “Follow me now!”
 
 ### [Ms-124](/ms-124/#26.1) <span class="fac">[26\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/26.webp)</span>
 
@@ -128,23 +128,23 @@ What is the difference between the predictions: “If you calculate correctly, y
 
 ### [Ms-124](/ms-124/#26.2) <span class="fac">[26\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/26.webp)</span>
 
-Whoever predicts to me that I will arrive at _this_ _result_ is not precisely predicting that I will consider this result to be correct? – “But,” you might say, “precisely because it really _is_ correct!” – But what does that mean: “I consider the calculation to be correct because it is correct”?
+If someone predicts to me that I will get _that_ result, aren’t they predicting precisely that I will consider this result to be correct? – “But,” you might say, “precisely because it really _is_ correct!” – But what does that mean: “I consider the calculation to be correct because it is correct”?
 
 ### [Ms-124](/ms-124/#26.3+27.1) <span class="fac">[26\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/26.webp),[27\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/27.webp)</span>
 
-And yet, one can say: in my language-game, the calculator does not think about the fact that the fact that he brings _this_ about is a peculiarity of _his_ nature; the fact does not appear to him as a psychological one. Rather, I imagine him as merely having followed an already existing path. And he takes the way of following as self-evident; and knows only _one_ explanation of his action, namely: the course of the path.
+And yet, one can say: in my language-game, the person doing the calculation does not think that the fact that he gets _this_ result is a peculiarity of _his_ nature; the fact does not appear to him as a psychological one. Rather, I imagine him under the impression that he has merely followed a thread that was already there. And that he takes the way of following for granted; and knows only _one_ explanation of his action, namely: the course of the thread.
 
 ### [Ms-124](/ms-124/#27.2+28.1) <span class="fac">[27\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/27.webp),[28\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/28.webp)</span>
 
-He does, of course, let it run its course by following the rule, or the examples, but he now does not regard what he does as a peculiarity of _his_ course; he does not say: “so _that's_ how I ran the course”, but: “so _that's_ how it runs”.
+He does, of course, let himself run by following the rule, or the examples, but he now does not regard what he does as a peculiarity of _his_ own running; he does not say: “so _that's_ how I ran”, but: “so _that's_ how it runs”.
 
 ### [Ms-124](/ms-124/#28.2) <span class="fac">[28\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/28.webp)</span>
 
-But if someone, at the end of the calculation in our language-game, says: “so _that's_ how I ran the course!” – or: “so _this_ process satisfies me!” – can I then say that he has misunderstood the (whole) language-game? But certainly not! Unless he makes some other unwanted application of it.
+But if someone, at the end of the calculation in our language-game, were nevertheless to say: “so _that's_ how I ran!” – or: “so _this_ process satisfies me!” – can I then say that he has misunderstood the (whole) language-game? But certainly not! Unless he makes some other unwanted application of it.
 
 ### [Ms-124](/ms-124/#28.3) <span class="fac">[28\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/28.webp)</span>
 
-<span class="series-number">5</span> Isn’t it the _application_ of the calculation that gives rise to the perception that the calculation runs, and not us?
+<span class="series-number">5</span> Isn’t it the _application_ of the calculation that gives rise to the view that it is the calculation that runs, not we ourselves?
 
 ### [Ms-124](/ms-124/#29.1) <span class="fac">[29\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/29.webp)</span>
 
@@ -152,23 +152,23 @@ The different ‘conceptions’ must correspond to different applications.
 
 ### [Ms-124](/ms-124/#29.3) <span class="fac">[29\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/29.webp)</span>
 
-For there is indeed a difference between: being surprised that I am satisfied with _it_; being surprised that the figures on the paper seem to behave _like that_; and being surprised that _that_ comes out. But in any case, I see the calculation in a different context.
+For there is indeed a difference between: being surprised that I am satisfied with _it_; being surprised that the figures on the paper seem to behave _like that_; and being surprised that _that_ comes out. But in each case I see the calculation in a different context.
 
 ### [Ms-124](/ms-124/#29.4+30.1) <span class="fac">[29\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/29.webp),[30\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/30.webp)</span>
 
-I am talking about the feeling of ‘getting it out’ when we add a longer column of numbers of different shapes and thus get a number like 1000000, as we had been told before. “Yes, by God, another zero –” we say. “One wouldn’t know it from the numbers –”, I could also say.
+I am talking about the feeling of ‘getting the result’ when we add a longer column of numbers of different shapes and thus get a number like 1000000, as we had been told before. “Yes, by God, another zero –” we say. “One wouldn’t know it from the numbers –”, I could also say.
 
 ### [Ms-124](/ms-124/#30.2) <span class="fac">[30\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/30.webp)</span>
 
-What if we said – instead of: ‘6 × 6 equals 36’ – : ‘The yielding of the number 36 by 6 × 6’? – Replace the _sentence_ with a substantive expression. (The proof shows _the yielding_.)
+What if we said – instead of: ‘6 × 6 yields 36’ – : ‘The yielding of the number 36 by 6 × 6’? – Replace the _sentence_ with a substantive expression. (The proof shows _the yielding_.)
 
 ### [Ms-124](/ms-124/#30.4) <span class="fac">[30\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/30.webp)</span>
 
-Why do you always want to consider mathematics from the aspect of finding and not of doing?
+Why do you always want to view mathematics under the aspect of finding and not of doing?
 
 ### [Ms-124](/ms-124/#30.5) <span class="fac">[30\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/30.webp)</span>
 
-It must be of great influence that we use the words “correct” & “true” & “false” & the form of the statement in calculation. (Shaking head & nodding)
+The fact that we use the words “correct” & “true” & “false” & the form of the statement in calculation must have a great influence. (Shaking one's head & nodding)
 
 ### [Ms-124](/ms-124/#31.1) <span class="fac">[31\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/31.webp)</span>
 
@@ -176,7 +176,7 @@ Why should I say that the knowledge that all people who have learned to calculat
 
 ### [Ms-124](/ms-124/#31.3) <span class="fac">[31\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/31.webp)</span>
 
-So, is calculating what one will get out by means of a calculation already applied mathematics? – and thus also: calculating what I myself will get out?
+So, is calculating what result one will get by means of a calculation already applied mathematics? – and thus also: calculating what result I myself will get?
 
 ### [Ms-124](/ms-124/#34.1) <span class="fac">[34\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/34.webp)</span>
 
@@ -214,29 +214,29 @@ For the fact that a person _calculates_ the result, in the sense: that he does n
 
 ### [Ms-124](/ms-124/#38.3+39.1) <span class="fac">[38\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/38.webp),[39\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/39.webp)</span>
 
-I must therefore say: The proven sentence is not: that sequence of signs that the human being, trained in this and that way, produces under these and those circumstances.
+I would therefore have to say: The proven sentence is not: that sequence of signs that the human being, trained in this and that way, produces under these and those circumstances.
 
 ### [Ms-124](/ms-124/#39.2) <span class="fac">[39\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/39.webp)</span>
 
 14.06.1941
 
-If we consider the proof in this way, what we perceive changes completely. The intermediate steps become an uninteresting byproduct. (Like a noise in the interior of the automaton before it throws us the goods.)
+If we consider the proof in this way, what we see changes completely. The intermediate steps become an uninteresting byproduct. (Like a noise inside the vending machine before it tosses us the goods.)
 
 ### [Ms-124](/ms-124/#39.5+40.1) <span class="fac">[39\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/39.webp),[40\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/40.webp)</span>
 
-<span class="series-number">9</span> We say: the proof is a picture. But this picture requires the approval that we give it (namely) by checking it.
+<span class="series-number">9</span> We say: the proof is a picture. But this picture requires the approval that we give it (namely) when we check it by recalculating. –
 
 ### [Ms-124](/ms-124/#40.2) <span class="fac">[40\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/40.webp)</span>
 
-Probably true; but if one of them approved it and the other did not, and they could not _agree_ – would we then have a calculation? Thus, it is not the approval alone that makes it a calculation, but the sameness of the approvals.
+True enough; but if one of them approved it and the other did not, and they could not _come to an understanding_ – would we then be calculating? Thus, it is not the approval alone that makes it a calculation, but the sameness of the approvals.
 
 ### [Ms-124](/ms-124/#40.3) <span class="fac">[40\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/40.webp)</span>
 
-For one could also imagine a game in which people are prompted by expressions, perhaps similar to general rules, to come up with sequences of signs for specific practical tasks, i.e., ad hoc, and that this even proves successful. And here the ‘calculations’, if one wanted to call them that, do not have to agree with each other. (One could speak of ‘intuition’ here.)
+For one could also imagine a game in which people are prompted by expressions, perhaps similar to those of general rules, to come up with sequences of signs for specific practical tasks, i.e., ad hoc, and that this even proves successful. And here the ‘calculations’, if one wanted to call them that, do not have to agree with each other. (One could speak of ‘intuition’ here.)
 
 ### [Ms-124](/ms-124/#41.1) <span class="fac">[41\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/41.webp)</span>
 
-The agreement of the approvals is the prerequisite for our language-game; it is not established within it.
+The agreement of the approvals is the prerequisite for our language-game; it is not ascertained within it.
 
 ### [Ms-124](/ms-124/#44.3+45.1) <span class="fac">[44\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/44.webp),[45\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/45.webp)</span>
 
@@ -244,11 +244,11 @@ If the calculation is an experiment & _the conditions are fulfilled_, then we mu
 
 ### [Ms-124](/ms-124/#46.1) <span class="fac">[46\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/46.webp)</span>
 
-What does it mean to _agree_ on a difference in the result of a calculation? It means, after all, to arrive at a state of uniformity in how one calculates. And can’t one say—well, one cannot say—that the other person is also calculating; just with different results.
+What does it mean to _come to an understanding_ about a difference in the result of a calculation? It means, after all, to arrive at uniformity in how one calculates. And if one cannot do that, then one person cannot say that the other is also calculating; just with different results.
 
 ### [Ms-124](/ms-124/#46.2) <span class="fac">[46\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/46.webp)</span>
 
-<span class="series-number">10</span> So how is it—shall I say: The same sense can have only _one_ proof? Or: if a proof is found, does the sense change? Of course, some would object, saying: ‘So one can never find the proof of a proposition, for once it has been found, it is no longer proof _of that_ proposition.’ But that says nothing at all.—
+<span class="series-number">10</span> So how is it—shall I say: The same sense can have only _one_ proof? Or: if a proof is found, the sense changes? Of course, some would object, saying: ‘So one can never find the proof of a proposition, for once it has been found, it is no longer proof of _that_ proposition.’ But that still says nothing at all.—
 
 ### [Ms-124](/ms-124/#47.1) <span class="fac">[47\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/47.webp)</span>
 
@@ -258,7 +258,7 @@ It all depends on _what_ determines the sense of the sentence. What we want to s
 
 16.06.1941
 
-The proofs prove the same sentence, which means: both prove it for us as a useful instrument for the same purpose.
+The proofs prove the same sentence, which means roughly: both show it to be an instrument we can use for the same purpose.
 
 ### [Ms-124](/ms-124/#47.3) <span class="fac">[47\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/47.webp)</span>
 
@@ -274,13 +274,13 @@ The Russellian “~f(f)” lacks, above all, the application, and therefore the 
 
 ### [Ms-124](/ms-124/#48.3+49.1) <span class="fac">[48\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/48.webp),[49\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/49.webp)</span>
 
-When we say of various series of images that they demonstrate, for example, that 25 × 25 = 625, it is easy enough to see what fixes the _place_ of this proposition, which both paths reach.
+When we say of various series of images that they demonstrate, for example, that 25 × 25 = 625, it is easy enough to see what fixes this proposition’s _place_, the place reached by both paths.
 
 ### [Ms-124](/ms-124/#49.3+50.1) <span class="fac">[49\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/49.webp),[50\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/50.webp)</span>
 
-The other proof places the sentence in a new order; often, this involves translating one kind of operation into a completely different one. As when we transfer equations into curves. And then we see something for the curves and thereby for the equations.
+The other proof places the sentence in a new order; often, this involves translating one kind of operation into a completely different one. As when we translate equations into curves. And then we come to see something about the curves and thereby about the equations.
 
-But with what right do we convince ourselves through a line of thought that seems completely heterogeneous to the object of our thoughts? Well, our operations are not so far removed from that object as, for example, dividing in the decimal system is from distributing nuts. Especially if one imagines (which is easy to do) that that operation was originally invented for a purpose other than that of dividing and so on.
+But with what right do we convince ourselves through a line of thought that seems completely heterogeneous to the object of our thoughts? Well, our operations are no further removed from that object than, for example, dividing in the decimal system is from distributing nuts. Especially if one imagines (which is easy to do) that that operation had originally been invented for a purpose other than that of sharing things out and the like.
 
 ### [Ms-124](/ms-124/#50.2+51.1) <span class="fac">[50\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/50.webp),[51\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/51.webp)</span>
 
@@ -290,7 +290,7 @@ If you ask, “By what right?” the answer is: Perhaps by no right at all. – 
 
 17.06.1941
 
-If two proofs prove the same sentence, then one can indeed imagine circumstances in which the entire environment connecting these proofs would disappear, so that they would stand alone and naked, and there would be no reason to say that they have a common point, that they prove the same sentence. One only has to imagine that the proofs stand alone and bare, without the organism of applications that encompasses and connects them. (Like two bones taken out of the immensely complex context of the organism; in which alone we are accustomed to think of them.)
+If two proofs prove the same sentence, then one can indeed imagine circumstances in which the entire environment connecting these proofs would disappear, so that they would stand alone and naked, and there would be no reason to say that they have a common point, that they prove the same sentence. One only has to imagine that the proofs stand, so to speak, naked and bare, without the organism of applications that encompasses and connects them. (Like two bones taken out of the immensely complex context of the organism; in which alone we are accustomed to think of them.)
 
 ### [Ms-124](/ms-124/#52.2+53.1) <span class="fac">[52\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/52.webp),[53\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/53.webp)</span>
 
@@ -306,7 +306,7 @@ Let’s say we obtain some of our calculation results through a hidden contradic
 
 ### [Ms-124](/ms-124/#54.2) <span class="fac">[54\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/54.webp)</span>
 
-The R-contradiction is not, because it is a contradiction, disturbing, but because the entire growth, of which it is the end, is a cancerous growth that seems to grow out of the normal body in a purposeless and senseless way.
+The R-contradiction is disturbing not because it is a contradiction but because the entire growth, of which it is the end, is a cancerous growth that seems to grow out of the normal body in a purposeless and senseless way.
 
 ### [Ms-124](/ms-124/#54.3) <span class="fac">[54\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/54.webp)</span>
 
@@ -316,11 +316,11 @@ Can one say: “We want a calculus that tells us the truth more reliably”?
 
 18.06.1941
 
-But you can’t allow a contradiction to stand! – Why not? We do use it sometimes in our speech, admittedly rarely – but one could imagine a language technique in which it is a constant element. One could, for example, say of an object in motion that it exists and does not exist at that place; change could be expressed through the contradiction.
+But you can’t allow a contradiction to stand! – Why not? We do use it sometimes in our speech, admittedly rarely – but one could imagine a language technique in which it is a tool in constant use. One could, for example, say of an object in motion that it exists and does not exist at that place; change could be expressed through the contradiction.
 
 ### [Ms-124](/ms-124/#55.2) <span class="fac">[55\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/55.webp)</span>
 
-Take a theme, like Haydn’s (Chorale St. Antoni), take the part of Brahms’s variations that corresponds to the first part of the theme, and set the task of constructing the second part of the variation in the style of its first part. This is a problem (very) similar to mathematical problems. If the solution is found, as Brahms gives it, then one does not doubt that this is the solution.
+Take a theme, like Haydn’s (Chorale St. Antoni), take the part of Brahms’s variations that corresponds to the first part of the theme, and set the task of constructing the second part of the variation in the style of its first part. This is a problem (very) similar to mathematical problems. If the solution is found, say, in the form Brahms gives it, then one does not doubt that this is the solution.
 
 ### [Ms-124](/ms-124/#55.3+56.1) <span class="fac">[55\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/55.webp),[56\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/56.webp)</span>
 
@@ -338,11 +338,11 @@ We agree with this way. And yet it is clear here that there may easily be differ
 
 19.06.1941
 
-Suppose I wanted to define an irrational number in such a way that the figure ‘777’ does not appear in its development. I could take π and determine: if that figure arises, we replace it with ‘000’. Now I am told: that is not enough, because the one who calculates the digits is prevented from looking back at the preceding ones. Now I need a different calculus; one in which I can be certain in advance that it cannot produce ‘777’. A mathematical problem.
+Suppose I wanted to define an irrational number in such a way that the figure ‘777’ does not appear in its expansion. I could take π and stipulate: if that figure arises, we replace it with ‘000’. Now I am told: that is not enough, because the one who calculates the digits is prevented from looking back at the preceding ones. Now I need a different calculus; one in which I can assure myself in advance that it cannot produce ‘777’. A mathematical problem.
 
 ### [Ms-124](/ms-124/#58.2+59.1) <span class="fac">[58\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/58.webp),[59\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/59.webp)</span>
 
-‘As long as there is no proof of consistency, I can never be entirely certain that someone who calculates thoughtlessly, but according to the rules, will not arrive at something incorrect.’ So as long as that foresight has not been gained, the calculus is unreliable. – But think, I asked: “_How_ unreliable?”– If we spoke of degrees of unreliability, could we not thereby remove its metaphysical sting? Were the first rules of the calculus not good? Well, we gave them only _because_ they were good. – If a contradiction arises later, – have they _not_ done their duty? No, they were not given for this application.
+‘As long as there is no proof of consistency, I can never be entirely certain that someone who calculates thoughtlessly, but according to the rules, will not arrive at something incorrect.’ So as long as that foresight has not been gained, the calculus is unreliable. – But imagine I asked: “_How_ unreliable?”– If we spoke of degrees of unreliability, could we not thereby remove its metaphysical sting? Were the first rules of the calculus not good? Well, we gave them only _because_ they were good. – If a contradiction arises later, – have they _not_ done their duty? Of course they have; they were not given for this application.
 
 ### [Ms-124](/ms-124/#59.2) <span class="fac">[59\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/59.webp)</span>
 
@@ -372,7 +372,7 @@ Suppose I had established the rules for the game ‘Fox and Hunter’, imagined 
 
 <span class="series-number">14</span> 20.06.1941
 
-‘N. noticed that in calculations, expressions of the form ‘(n ‒ n)’ were often shortened. He pointed out the resulting discrepancy in the results and showed how human lives had been lost through this type of calculation.’
+‘N. discovered that in the calculations one had often cancelled common factors of the form ‘(n ‒ n)’. He demonstrated the resulting discrepancy between the results and showed how human lives had been lost through this type of calculation.’
 
 ### [Ms-124](/ms-124/#62.3+63.1) <span class="fac">[62\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/62.webp),[63\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/63.webp)</span>
 
@@ -396,7 +396,7 @@ I may, of course, now declare all these calculations to be invalid—I simply no
 
 ### [Ms-124](/ms-124/#65.3) <span class="fac">[65\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/65.webp)</span>
 
-I once made a deduction based on a contradiction without knowing it. Is my result now false, or was it obtained improperly?
+I (once) made a deduction based on a contradiction without knowing it. Is my result now false, or was it at least obtained improperly?
 
 ### [Ms-124](/ms-124/#65.4) <span class="fac">[65\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/65.webp)</span>
 
@@ -410,11 +410,11 @@ We say that the contradiction would _destroy_ the calculus. But if it were to ap
 
 21.06.1941
 
-Imagine that people had imagined that (a + b)² must be equal to a² + b². (Is this an illusion of the kind that there must be a trisection of the angle with ruler and compass?) Can one imagine that two methods of calculation must yield the same result, if this is not the case?
+Imagine that people had imagined that (a + b)² must be equal to a² + b². (Is this an illusion of the following kind: there must be a trisection of the angle with ruler and compass?) Can one, then, imagine in this way that two methods of calculation must yield the same result when they do not?
 
 ### [Ms-124](/ms-124/#66.3+67.1) <span class="fac">[66\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/66.webp),[67\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/67.webp)</span>
 
-I add a column, I add it in different ways, for example, I take the numbers in different orders, and I always get something different, randomly. – I might say: “I am completely confused; I am either making random calculation errors, or I am making certain calculation errors in certain combinations: for example, I always say ‘6 + 3 = 9’ when it should be ‘7 + 7 = 15’. Or I might think that I suddenly subtract instead of adding in the calculation, but I do not think that I am doing something different.
+I add a column, I add it in different ways, for example, I take the numbers in different orders, and time and again I get a different result, without any rule. – I might say: “I am completely confused; either I make calculation errors without any rule, or I make certain calculation errors in certain combinations: for example, in response to ‘6 + 3 = 9’ I always say ‘7 + 7 = 15’. Or I could imagine that at some point in the calculation I suddenly subtract instead of adding, but do not think I am doing anything different.
 
 ### [Ms-124](/ms-124/#67.2) <span class="fac">[67\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/67.webp)</span>
 
@@ -430,11 +430,11 @@ In order to solve these philosophical problems, one must compare things that no 
 
 ### [Ms-124](/ms-124/#68.2) <span class="fac">[68\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/68.webp)</span>
 
-One can ask all sorts of questions in this area, which are relevant, but do not lead to the heart of the matter. A certain series of questions leads to the heart of the matter, to the open. The others are answered incidentally. Finding the way through the middle is extremely difficult.
+One can ask all sorts of questions in this area that are relevant but do not lead through the middle of the matter. A certain series of questions leads through the middle, out into the open. The others are answered incidentally. Finding the way through the middle is extremely difficult.
 
 ### [Ms-124](/ms-124/#68.3) <span class="fac">[68\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/68.webp)</span>
 
-He moves on to _new_ examples and comparisons. The worn-out ones do not reveal it to him.
+The way leads via _new_ examples and comparisons. The worn-out ones do not show it.
 
 ### [Ms-124](/ms-124/#69.1) <span class="fac">[69\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/69.webp)</span>
 
@@ -464,11 +464,11 @@ Couldn’t one easily imagine reasons why a certain flexibility of the standards
 
 ### [Ms-124](/ms-124/#71.2) <span class="fac">[71\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/71.webp)</span>
 
-“So, are you defending contradiction?!” Not at all; no more than I am defending flexible standards.
+“So, are you defending contradiction?!” Not at all; no more than I am defending soft yardsticks.
 
 ### [Ms-124](/ms-124/#71.3) <span class="fac">[71\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/71.webp)</span>
 
-_One_ mistake must be avoided: One thinks that contradiction _must_ be senseless: i.e., if, for example, one _consistently_ uses the symbols ‘p’, ‘~’, ‘ ∙ ’, then ‘p ∙ ~p’ cannot mean anything. – But consider: what does it mean to “consistently continue” the use of these symbols? (“Consistently continue this section of the curve.”)
+_One_ mistake must be avoided: One thinks that contradiction _must_ be senseless: i.e., if, for example, one _consistently_ uses the signs ‘p’, ‘~’, ‘ ∙ ’, then ‘p ∙ ~p’ cannot say anything. – But consider: what does it mean to “consistently continue” such-and-such a use? (“Consistently continue this section of the curve.”)
 
 ### [Ms-124](/ms-124/#71.4+72.1) <span class="fac">[71\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/71.webp),[72\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/72.webp)</span>
 
@@ -486,7 +486,7 @@ The _mathematical_ problems of the so-called foundations are as little foundatio
 
 24.06.1941
 
-One could even imagine that Frege’s logic was given to a savage as an instrument to derive arithmetic sentences. He derived the contradiction without noticing that it was one, & from it he derived arbitrary true & false sentences.
+One could even imagine that Frege’s logic had been given to a savage as an instrument to derive arithmetic sentences. Suppose he derived the contradiction without noticing that it was one, & then derived arbitrary true & false sentences from it.
 
 ### [Ms-124](/ms-124/#73.2) <span class="fac">[73\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/73.webp)</span>
 
@@ -498,7 +498,7 @@ One could even imagine that Frege’s logic was given to a savage as an instrume
 
 ### [Ms-124](/ms-124/#74.2) <span class="fac">[74\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/74.webp)</span>
 
-“The limits of empiricism” – (Do we live because it is practical to live? Do we think because thinking is practical?)
+“The limits of empirical inquiry” – (Do we live because it is practical to live? Do we think because thinking is practical?)
 
 ### [Ms-124](/ms-124/#74.3) <span class="fac">[74\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/74.webp)</span>
 
@@ -512,7 +512,7 @@ Our experimental actions certainly have a characteristic appearance. If I see so
 
 ### [Ms-124](/ms-124/#74.5+75.1) <span class="fac">[74\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/74.webp),[75\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/75.webp)</span>
 
-Suppose that people who can count want – as we do – to determine numbers for various practical purposes. And to do this, they ask certain people, who, when the practical problem has been explained to them, close their eyes and let the number corresponding to the purpose come to them – – then this would not be calculation, however reliable the number given may be. Yes, this determination of numbers could be much more reliable in practice than any calculation.
+Suppose that people who can count want – as we do – to find out what the numbers are for various practical purposes. And to do this, they ask certain people who, when the practical problem has been explained to them, close their eyes and let the number corresponding to the purpose come to them – – then this would not be calculation, however reliable the number given may be. Yes, this determination of numbers could be much more reliable in practice than any calculation.
 
 ### [Ms-124](/ms-124/#75.2) <span class="fac">[75\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/75.webp)</span>
 
@@ -522,7 +522,7 @@ One could say that a calculation is something like part of the technique of an e
 
 27.06.1941
 
-Does one forget that a certain _application_ of the process belongs to the experiment? And calculation provides the application.
+Does one forget that a certain _application_ of the process belongs to the experiment? And calculation mediates the application.
 
 ### [Ms-124](/ms-124/#76.1) <span class="fac">[76\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/76.webp)</span>
 
@@ -530,11 +530,11 @@ Would anyone _think_ of calling the translation of a cipher using a key an exper
 
 ### [Ms-124](/ms-124/#76.3) <span class="fac">[76\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/76.webp)</span>
 
-If I doubt whether the numbers n and m multiplied will yield 𝓁, then I am not _in doubt_ about whether a confusion will break out in our calculation and perhaps half of the people will consider one thing to be correct, and the other half something else.
+If I doubt whether the numbers n and m multiplied will yield 𝓁, then my doubt is not _about_ whether confusion will break out in our calculating and perhaps half the people will declare one thing correct – and the other half something else.
 
 ### [Ms-124](/ms-124/#76.4+77.1) <span class="fac">[76\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/76.webp),[77\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/77.webp)</span>
 
-‘Experiment’ is an action only when seen from a certain perspective. And it is _clear_ that the act of calculation can also be an experiment. For example, I might want to check what this person calculates under such circumstances, given this problem. – But isn’t that exactly what you’re asking when you want to know how much 52 × 63 is! I might well ask that—my question might even be expressed in those very words. (Compare this with: Is the sentence “Listen, she’s moaning!” a statement about her behaviour, or about her suffering?) But what if I were _to check_ his calculation? – “Well, then I’m conducting another experiment to make absolutely certain that all normal people react this way.” – And if they _don’t_ exhibit uniformity—what is the mathematical result?
+An action is an ‘experiment’ only when seen from a certain perspective. And it is _clear_ that the act of calculation can also be an experiment. For example, I might want to check what this person calculates under such circumstances, given this problem. – But isn’t that exactly what you’re asking when you want to know how much 52 × 63 is! I might well ask that—my question might even be expressed in those very words. (Compare this with: Is the sentence “Listen, she’s moaning!” a sentence about her behaviour, or about her suffering?) But what if I were perhaps _to redo_ his calculation to check it? – ‘Well, then I’m conducting another experiment to make absolutely certain that all normal people react this way.’ – And if they do _not_ react uniformly—what is the mathematical result?
 
 ### [Ms-124](/ms-124/#77.2+78.1) <span class="fac">[77\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/77.webp),[78\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/78.webp)</span>
 
@@ -562,7 +562,7 @@ Can we say that mathematics teaches us experimental _methods_ of research? Or th
 
 ### [Ms-124](/ms-124/#79.4+80.1) <span class="fac">[79\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/79.webp),[80\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/80.webp)</span>
 
-“Yes, but our calculation must be based on empirical facts!” Certainly. The connection consists (precisely) in the fact that calculation is a picture of an experiment; and it shows the course that it takes almost always. It gets its point, its physiognomy from the others: but that does not at all say that the _sentences_ of mathematics have the functions of empirical sentences. (That would be almost as if someone believed: because only the actors appear in the play, no other people could be usefully employed on the stage of the theatre.)
+“Yes, but our calculation must be based on empirical facts!” Certainly. The connection consists (precisely) in the fact that calculation is a picture of an experiment; specifically, it shows the course the experiment almost always takes. The experiment gets its point, its physiognomy from the others: but that does not at all say that the _sentences_ of mathematics have the functions of empirical sentences. (That would be almost as if someone believed: because only the actors appear in the play, no other people could be usefully employed on the stage of the theatre.)
 
 ### [Ms-124](/ms-124/#80.2) <span class="fac">[80\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/80.webp)</span>
 
@@ -570,7 +570,7 @@ In calculation, there are _no_ causal connections, only the connections of the p
 
 ### [Ms-124](/ms-124/#81.1) <span class="fac">[81\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/81.webp)</span>
 
-And it does not change anything that we recalculate the proof figure in order to acknowledge it. That we are therefore tempted to say that we let it come about through a psychological experiment. Because the psychological process is not psychologically investigated during calculation.
+And it makes no difference to this that we check the proof figure by going through the calculation in order to acknowledge it. That we are therefore tempted to say that we let it come about through a psychological experiment. Because the mental process is not investigated psychologically during calculation.
 
 ### [Ms-124](/ms-124/#82.4+85.1) <span class="fac">[82\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/82.webp),[85\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/85.webp)</span>
 
@@ -588,7 +588,7 @@ Consider: ‘Our mathematics transforms experiments into definitions.’
 
 ### [Ms-124](/ms-124/#81.2) <span class="fac">[81\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/81.webp)</span>
 
-<span class="series-number">19</span> But can we not imagine a human society in which there is neither calculation, in our sense, nor measurement, in our sense? – Yes. – But why should I then strive to work out what mathematics is? Because we have mathematics and a particular understanding of it, an ideal, as it were, of its position and function – and this must be made clear.
+<span class="series-number">19</span> But can we not imagine a human society in which there is neither calculation in exactly our sense nor measurement in exactly our sense? – Yes. – But why should I then strive to work out what mathematics is? Because we have mathematics and a particular understanding of it, an ideal, as it were, of its position and function – and this must be worked out clearly.
 
 ### [Ms-124](/ms-124/#82.1) <span class="fac">[82\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/82.webp)</span>
 
@@ -608,19 +608,19 @@ My task is not to talk about Gödel’s proof (for example); but to talk past it
 
 ### [Ms-124](/ms-124/#84.4+84.5+85.1) <span class="fac">[84\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/84.webp),[84\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/84.webp),[85\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/85.webp)</span>
 
-<span class="series-number">20</span> The task of finding the number of ways in which one can trace the joints of these walls without stopping & without repetition is recognized
+<span class="series-number">20</span> The task of finding the number of ways in which one can trace the joints of these walls without lifting off & without repetition is recognized
 
 ![](../graphics/124,84.svg)
 
-as a _mathematical_ problem. – If the drawing were much more complicated and larger, impossible to take in at a glance, one might assume it changes without our noticing, and then the task of finding that number (which perhaps changes according to some law) would no longer be a mathematical one. But even if it remains the same, the task is still not mathematical. – But even if the wall can be taken in at a glance, that does not mean the problem is a mathematical one—as if one were to say: _this_ problem is now one of embryology. Rather: _here_ we need a mathematical solution. (As in: here is what we need, a _template_.)
+by everyone as a _mathematical_ problem. – If the drawing were much more complicated and larger, impossible to take in at a glance, one might assume it changes without our noticing, and then the task of finding that number (which perhaps changes according to some law) would no longer be a mathematical one. But even if it remains the same, the task is still not mathematical. – But even if the wall can be taken in at a glance, that does not mean the problem is a mathematical one—as if one were to say: _this_ problem is now one of embryology. Rather: _here_ we need a mathematical solution. (As in: here is what we need, a _template_.)
 
 ### [Ms-124](/ms-124/#85.2) <span class="fac">[85\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/85.webp)</span>
 
-Did we recognize the problem as mathematical because mathematics deals with tracing drawings?
+Did we ‘recognize’ the problem as mathematical because mathematics deals with tracing drawings?
 
 ### [Ms-124](/ms-124/#85.3+86.1) <span class="fac">[85\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/85.webp),[86\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/86.webp)</span>
 
-Why, then, are we inclined to call _this_ problem simply a ‘mathematical’ one? Because we immediately see that answering a _mathematical_ question is _practically_ all we need here. Although one could easily see the problem, for example, as a psychological one. Something similar applies to the task of folding this and that out of a sheet of paper.
+Why, then, are we inclined to call _this_ problem simply a ‘mathematical’ one? Because we immediately see that answering a _mathematical_ question is _practically_ all we need here. Although one could easily see the problem, for example, as a psychological one. Something similar applies to the task of folding such-and-such a thing out of a sheet of paper.
 
 ### [Ms-124](/ms-124/#86.2+87.1) <span class="fac">[86\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/86.webp),[87\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/87.webp)</span>
 
@@ -636,7 +636,7 @@ Do the principles of dynamics, for example, become sentences of pure mathematics
 
 ### [Ms-124](/ms-124/#87.4+88.1) <span class="fac">[87\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/87.webp),[88\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/88.webp)</span>
 
-<span class="series-number">21</span> Don’t forget: the statement that states of itself that it is unprovable is to be understood as a _mathematical_ statement – – for that is not _self-evident_. It is not self-evident that the statement that the structure cannot be constructed in such-and-such a way is to be understood as a mathematical statement.
+<span class="series-number">21</span> Don’t forget: the sentence that says of itself that it is unprovable is to be understood as a _mathematical_ statement – – for that is not _self-evident_. It is not self-evident that the sentence saying that such-and-such a structure cannot be constructed in such-and-such a way is to be understood as a mathematical sentence.
 
 ### [Ms-124](/ms-124/#88.2) <span class="fac">[88\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/88.webp)</span>
 
@@ -652,15 +652,15 @@ Gödel’s sentence, which says something about itself, does not _mention_ itsel
 
 ### [Ms-124](/ms-124/#89.2) <span class="fac">[89\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/89.webp)</span>
 
-‘The sentence says that this number cannot be obtained from these numbers in this way.’ – But are you also sure that you have translated it correctly into German? Yes, of course, it seems so. – But is it not possible to make a mistake here?
+‘The sentence says that this number cannot be obtained from these numbers in this way.’ – But are you quite sure that you have translated it correctly into German? Yes, of course, it seems so. – But is it not possible to make a mistake here?
 
 ### [Ms-124](/ms-124/#89.4+90.1) <span class="fac">[89\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/89.webp),[90\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/90.webp)</span>
 
-Could one say: Gödel says that one must also be able to trust a mathematical proof, if one wants to practically consider it as the proof of the constructibility of the sentence figure according to the rules of proof? Or: a mathematical sentence must be able to be understood as a sentence of a geometry that can truly be applied to itself. And if one does this, it turns out that one cannot rely on a proof in certain cases.
+Could one say: Gödel says that one must also be able to trust a mathematical proof, if one wants, in practice, to regard it as the proof of the constructibility of the sentence figure according to the rules of proof? Or: a mathematical sentence must be capable of being understood as a sentence of a geometry that can truly be applied to itself. And if one does this, it turns out that one cannot rely on a proof in certain cases.
 
 ### [Ms-124](/ms-124/#90.3) <span class="fac">[90\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/90.webp)</span>
 
-The limits of empiricism are not unsupported assumptions, or intuitively recognized as true; but rather types and ways of comparison and action.
+The limits of empirical inquiry are not unsupported assumptions, or assumptions intuitively recognized as correct; rather, they are ways and modes of comparison and action.
 
 ### [Ms-124](/ms-124/#90.4+91.1+92.1) <span class="fac">[90\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/90.webp),[91\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/91.webp),[92\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/92.webp)</span>
 
@@ -670,7 +670,7 @@ The limits of empiricism are not unsupported assumptions, or intuitively recogni
 
 ### [Ms-124](/ms-124/#92.2) <span class="fac">[92\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/92.webp)</span>
 
-But, of course, it must be said that that sign does not need to be regarded as a sentence sign or as a digit sign. – Ask yourself: what makes it the one, what makes it the other?
+But, of course, it must be said that that sign need not be regarded either as a sentence sign or as a numeral. – Ask yourself: what makes it the one, what makes it the other?
 
 ### [Ms-124](/ms-124/#92.3+93.1) <span class="fac">[92\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/92.webp),[93\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/93.webp)</span>
 
@@ -682,7 +682,7 @@ If someone were to object that we cannot make such _assumptions_, since they wou
 
 ### [Ms-124](/ms-124/#94.1) <span class="fac">[94\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/94.webp)</span>
 
-Here we return to the expression “the proof convinces us.” And what interests us here about conviction is neither its expression through voice or gesture, nor the feeling of satisfaction or the like; but rather its operation in the use of what has been proven.
+Here we return to the expression “the proof convinces us.” And what interests us here about conviction is neither its expression through voice or gesture, nor the feeling of satisfaction or the like; but rather its exercise in the use of what has been proved.
 
 ### [Ms-124](/ms-124/#94.2) <span class="fac">[94\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/94.webp)</span>
 
@@ -690,25 +690,25 @@ One could rightly ask what importance Gödel's proof has for our work. For a pie
 
 ### [Ms-124](/ms-124/#95.2) <span class="fac">[95\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/95.webp)</span>
 
-As strange as it sounds, my task regarding Gödel’s Theorem seems to consist (merely) in clarifying the meaning of a statement such as “assuming one could provide a proof for this”.
+As strange as it sounds, my task regarding Gödel’s Theorem seems to consist (merely) in clarifying what a sentence such as “suppose one could prove this” means in mathematics.
 
 ### [Ms-124](/ms-124/#95.1) <span class="fac">[95\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/95.webp)</span>
 
-<span class="series-number">23</span> 07/04/1941
+<span class="series-number">23</span> 04.07.1941
 
-It seems too obvious to us that we ask ‘how many?’ & then count & calculate!
+It seems far too obvious to us that we ask ‘how many?’ & then count & calculate!
 
 ### [Ms-124](/ms-124/#95.3) <span class="fac">[95\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/95.webp)</span>
 
-Do we count because it is practical to count? We count! – And so we also calculate.
+Do we count because it is practical to count? We count! – And it is the same with calculating.
 
 ### [Ms-124](/ms-124/#95.5) <span class="fac">[95\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/95.webp)</span>
 
-On the basis of an experiment – or whatever else one wants to call it – one can sometimes determine the measure of the measured, but sometimes also the appropriate measure.
+On the basis of an experiment – or whatever else one wants to call it – one can sometimes determine the numerical value of what is measured, but sometimes also the appropriate measure.
 
 ### [Ms-124](/ms-124/#96.1) <span class="fac">[96\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/96.webp)</span>
 
-So is the unit of measurement the result of measurements? Yes & no. Not the result of the measurement, but perhaps the _sequence_ of measurements.
+So is the unit of measurement the result of measurements? Yes & no. Not the measurement result, but perhaps the _consequence_ of measurements.
 
 ### [Ms-124](/ms-124/#96.2) <span class="fac">[96\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/96.webp)</span>
 
@@ -718,15 +718,15 @@ So _one_ question would be: “Has experience taught us to calculate _in_ _this 
 
 <span class="series-number">24</span> March 5, 1944
 
-But can’t everything be derived from everything else according to some rule—indeed, according to _any_ rule that corresponds to the appropriate interpretation? What does it mean when I say, for example: This number can be obtained by multiplying those two? Ask yourself: when is this statement used? Well, it is not, for example, a psychological statement intended to say what people will do under certain conditions, what will satisfy them; nor is it a physical one concerning the behaviour of symbols on paper. For it is applied in a different context than a psychological or physical one.
+But can’t everything be derived from everything else according to some rule—indeed, according to _every_ rule, given a suitable interpretation? What does it mean when I say, for example: This number can be obtained by multiplying those two? Ask yourself: when does one use this sentence? Well, it is not, for example, a psychological sentence intended to say what people will do under certain conditions, what will satisfy them; nor is it a physical one concerning the behaviour of signs on paper. For it is applied in a different context from that in which a psychological or physical sentence is applied.
 
 ### [Ms-124](/ms-124/#97.2) <span class="fac">[97\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/97.webp)</span>
 
-Suppose people learn arithmetic roughly as they actually do; but now imagine various ‘environments’ that turn arithmetic into a psychological experiment in one instance, a physical one involving arithmetic symbols in another, and something else entirely in yet another! We assume that children learn to count and perform simple arithmetic through imitation, encouragement, and correction. But from a certain point on, the discrepancies in the calculations (i.e., calculation errors) are no longer treated as something bad, but as something psychologically interesting. “So you thought that was correct back then?” they say, “the rest of us all did it _that way_.”
+Suppose people learn arithmetic roughly as they actually do; but now imagine various ‘environments’ that turn arithmetic into a psychological experiment in one instance, a physical one involving arithmetic signs in another, and something else in yet another! We assume that children learn to count and perform simple arithmetic through imitation, encouragement, and correction. But from a certain point on, the lack of agreement among those doing the calculations (as in calculation errors, for example) is no longer treated as something bad, but as something psychologically interesting. “So you thought that was correct back then?” they say, “the rest of us all did it _that way_.”
 
 ### [Ms-124](/ms-124/#98.1) <span class="fac">[98\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/98.webp)</span>
 
-I want to say: that what we call mathematics—the _mathematical_ conception of the equation 13 × 14 = 182—is connected to the special position we assign to the activity of calculation. Or, the special position that calculation … holds in our lives, in our other activities. The language-game in which it stands.
+I want to say: that what we call mathematics—the _mathematical_ understanding of the sentence 13 × 14 = 182—is connected to the particular stance we take towards the activity of calculation. Or, the particular position that calculation … holds in our lives, in our other activities. The language-game in which it stands.
 
 ### [Ms-124](/ms-124/#98.2) <span class="fac">[98\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/98.webp)</span>
 
@@ -734,7 +734,7 @@ One can memorize a piece of music in order to be able to play it correctly; but 
 
 ### [Ms-124](/ms-124/#98.3+99.1) <span class="fac">[98\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/98.webp),[99\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/99.webp)</span>
 
-<span class="series-number">25</span> A language-game: I do calculations and say to the other person: if you calculate correctly, this and that will be the result; whereupon he performs the calculation and is pleased with the correctness, and sometimes with the incorrectness, of my prediction. What does this language-game presuppose? That ‘calculation errors’ are easy to find and that agreement on the correctness or incorrectness of the calculation is quickly achieved.
+<span class="series-number">25</span> A language-game: I do multiplications & say to the other person: if you calculate correctly, such and such will be the result; whereupon he performs the calculation and is pleased with the correctness, and sometimes with the incorrectness, of my prediction. What does this language-game presuppose? That ‘calculation errors’ are easy to find & that agreement on the correctness or incorrectness of the calculation is always reached quickly.
 
 ### [Ms-124](/ms-124/#99.2) <span class="fac">[99\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/99.webp)</span>
 
@@ -758,11 +758,11 @@ The prediction is actually: If you consider your actions to be correct, you will
 
 ### [Ms-124](/ms-124/#100.3) <span class="fac">[100\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/100.webp)</span>
 
-A _logical_ conclusion is reached when no experience can contradict the conclusion, unless it contradicts the premises. That is, when the conclusion is merely a shift in the representation.
+One infers _logically_ when no experience can contradict the conclusion, unless it contradicts the premises. That is, when the inference is merely a move in the representation.
 
 ### [Ms-124](/ms-124/#100.4+101.1) <span class="fac">[100\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/100.webp),[101\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/101.webp)</span>
 
-<span class="series-number">26</span> In a language-game, sentences are used; statements, commands, and the like. And now, calculation sentences are also used by the people. They say them, perhaps, to themselves, between the commands and statements.
+<span class="series-number">26</span> In a language-game, sentences are used; reports, commands, and the like. And now, calculation sentences are also used by the people. They say them, for example, to themselves, between the commands and reports.
 
 ### [Ms-124](/ms-124/#101.2+102.1) <span class="fac">[101\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/101.webp),[102\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/102.webp)</span>
 
@@ -772,29 +772,29 @@ A language-game in which one person calculates according to a rule and places st
 
 ### [Ms-124](/ms-124/#102.2) <span class="fac">[102\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/102.webp)</span>
 
-As I said, what it means to follow a rule (correctly) cannot be described _in more detail_ than by describing what is involved in _learning_ ‘to proceed according to the rule.’ And this description is, of course, an everyday one, like that of cooking or sewing, for example. It presupposes just as much as those do. It distinguishes one thing from another; thus, it informs a person who does not know something very specific. (Cf. notice: philosophy does not use preparatory language, etc.)
+As I said, what it means to follow a rule (correctly) cannot be described _in more detail_ than by describing what is involved in _learning_ ‘to proceed according to the rule.’ And this description is, of course, an everyday one, like that of cooking or sewing, for example. It presupposes just as much as those do. It distinguishes one thing from another; thus, it informs a person who does not know something very specific. (Cf. the remark: philosophy does not use preparatory language, etc.)
 
 ### [Ms-124](/ms-124/#102.3+103.1) <span class="fac">[102\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/102.webp),[103\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/103.webp)</span>
 
 07.03.1944
 
-For whoever describes to me how people are trained to follow a rule and how they react correctly, will himself use a rule in the description and presuppose my understanding of it.
+For whoever describes to me how people are trained to follow a rule and how they respond to it correctly will himself use a rule in the description and presuppose my understanding of it.
 
 ### [Ms-124](/ms-124/#103.2) <span class="fac">[103\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/103.webp)</span>
 
-So we have taught someone the technique of multiplication. In doing so, we use words of encouragement and of rejection. We will also sometimes tell him the _goal_ of the multiplication. “You must get this if it is to be correct,” we can say to him.
+So we have taught someone the technique of multiplication. In doing so, we use words of encouragement and of rejection. We will also sometimes write down the _goal_ of the multiplication for him. “You must get this if it is to be correct,” we can say to him.
 
 ### [Ms-124](/ms-124/#103.3+104.1) <span class="fac">[103\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/103.webp),[104\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/104.webp)</span>
 
-But can the student now object and say: ‘How do you know that? And is it that you want me to follow the rule, or that I should obtain this result? For the two need not necessarily coincide.’ Well, we do not assume that the student can say that; we assume that he accepts the rule as valid from both sides. That he regards the individual step _and_ the calculation process—and thus the result of the calculation—as criteria of correctness, and that, if these do not agree, he believes there is a confusion of the senses.
+But can the student now object and say: ‘How do you know that? And is it that you want me to follow the rule, or that I should obtain this result? For the two need not necessarily coincide.’ Well, we do not assume that the student can say that; we assume that he accepts the rule as valid from both sides. That he regards the individual step _and_ the picture of the calculation—and thus the result of the calculation—as criteria of correctness, and that, if these do not agree, he believes there is a confusion of the senses.
 
 ### [Ms-124](/ms-124/#104.2) <span class="fac">[104\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/104.webp)</span>
 
-<span class="series-number">27</span> Is it conceivable, then, that someone might follow the rule correctly and yet, on different occasions when multiplying 15 × 13, arrive at different results? That depends on _which criteria_ he accepts as valid for correct application of the rule. In mathematics, the result itself is also a criterion of correct calculation. Viewed in this way, it is therefore inconceivable to follow the rule correctly and obtain different results.
+<span class="series-number">27</span> Is it conceivable, then, that someone might follow the rule correctly and yet, on different occasions when multiplying 15 × 13, arrive at different results? That depends on _which criteria_ he accepts for following the rule correctly. In mathematics, the result itself is also a criterion of correct calculation. Viewed in this way, it is therefore inconceivable to follow the rule correctly and obtain different pictures of the calculation.
 
 ### [Ms-124](/ms-124/#104.3+105.1) <span class="fac">[104\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/104.webp),[105\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/105.webp)</span>
 
-The fact that one does not allow the contradiction to stand characterizes the technique of using truth functions. If one allows the contradiction to stand, that means that one changes the use of truth functions; for example, one no longer takes a double negation as affirmation. And this change would be significant, since the technique of our logic is, by its nature, connected with – – –
+The fact that one does not allow the contradiction to stand characterizes the technique of using truth functions. If one allows the contradiction to stand, that means that one changes the use of truth functions; as if, for example, we no longer took a double negation as affirmation. And this change would be significant, since the technique of our logic is, by its nature, connected with – – –
 
 ### [Ms-124](/ms-124/#105.2) <span class="fac">[105\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/105.webp)</span>
 
@@ -812,11 +812,11 @@ I am now forced to admit that this is not really a game.
 
 ### [Ms-124](/ms-124/#106.2+107.1) <span class="fac">[106\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/106.webp),[107\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/107.webp)</span>
 
-‘How do we count in the decimal system?’ – “We write 1, 2, then 2, 3 … then 13, 14 … then 123, 124, _etc._” – This is an explanation for someone who did not know something, but understood the ‘etc.’ And understanding it means not understanding it as an abbreviation; it means _not_ that he now sees a much longer sequence in his mind than the ones in my examples. That he understands it is shown by the fact that he can now make certain applications, in certain cases says _this_ & acts _so_.
+‘How do we count in the decimal system?’ – “After 1 we write 2, after 2, 3 … – after 13, 14 … after 123, 124, _etc._” – This is an explanation for someone who did not know something, but understood the ‘etc.’ And understanding it means not understanding it as an abbreviation; it means _not_ that he now sees in his mind a much longer sequence than the one in my examples. That he understands it is shown by the fact that he now makes certain applications and in certain cases says _this_ & acts _so_.
 
 ### [Ms-124](/ms-124/#107.2) <span class="fac">[107\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/107.webp)</span>
 
-“How do we count in the decimal system?” – … – Well, isn’t that an answer? – But not for someone who doesn’t understand the “etc.” – But can’t our explanation make it comprehensible to him? Can’t he obtain the idea of the rule through it? – Ask yourself, what are the criteria for the fact that he has now obtained this idea.
+“How do we count in the decimal system?” – … – Well, isn’t that an answer? – But not for someone who doesn’t understand the “etc.” – But couldn’t our explanation have made it comprehensible to him? Couldn’t he have obtained the idea of the rule through it? – Ask yourself what the criteria are for his having now obtained this idea.
 
 ### [Ms-124](/ms-124/#107.3) <span class="fac">[107\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/107.webp)</span>
 
@@ -830,7 +830,7 @@ What forces me? – The expression of the rule? – Yes; if I have been brought 
 
 ### [Ms-124](/ms-124/#108.2) <span class="fac">[108\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/108.webp)</span>
 
-“‘Disyllabic’ is heteronomous,” or “trisyllabic is not heteronomous” are experiential sentences. It might be important in some context to find out whether adjectives have the properties that they designate, or not. One then uses the word “heteronomous” in a language-game. But should the sentence “‘h’ ∊ h” be an experiential sentence? It is obviously not, and we would not allow it as a sentence in our language-game, even if we had not found the contradiction.
+“‘Disyllabic’ is heteronomous,” or “trisyllabic is not heteronomous” are empirical propositions. It might be important in some context to find out whether adjectives have the properties that they designate, or not. One then uses the word “heteronomous” in a language-game. But should the sentence “‘h’ ∊ h” be an empirical proposition? It is obviously not, and we would not allow it as a sentence in our language-game, even if we had not found the contradiction.
 
 ### [Ms-124](/ms-124/#108.3+109.1) <span class="fac">[108\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/108.webp),[109\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/109.webp)</span>
 
@@ -860,23 +860,23 @@ One gives someone instructions on how to act in a certain situation, and later t
 
 ### [Ms-124](/ms-124/#111.3) <span class="fac">[111\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/111.webp)</span>
 
-<span class="series-number">30</span> Logical reasoning is part of a language-game. And, in fact, the person who carries out logical inferences in the language-game follows certain instructions that were given when learning the language-game itself. If, for example, the assistant builds a house according to certain instructions, he sometimes has to interrupt the task of bringing in building materials, etc., and carry out certain operations with signs on a piece of paper; after which, according to the result, he returns to his building work.
+<span class="series-number">30</span> Drawing logical inferences is part of a language-game. And, in fact, the person who draws logical inferences in the language-game follows certain instructions that were given when learning the language-game itself. If, for example, the assistant builds a house according to certain commands, he has to interrupt the task of bringing in building materials, etc., from time to time and carry out certain operations with signs on a piece of paper; after which, according to the result, he returns to his building work.
 
 ### [Ms-124](/ms-124/#112.1) <span class="fac">[112\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/112.webp)</span>
 
-Imagine a situation in which someone who is pushing a cart realizes that he has to clean the axle if the cart is too difficult to push. I do not mean that he says to himself: “Whenever the cart is difficult to push, …”. Rather, he simply _acts_ that way. And now he comes to call out to another: “The cart won’t go; clean the axle,” or: “The cart won’t go. Therefore, the axle must be cleaned.” Now that is an inference. Not a logical one, of course.
+Imagine a situation in which someone who is pushing a cart realizes that he has to clean the axle if the cart is too difficult to push. I do not mean that he says to himself: “Whenever the cart won’t go, …”. Rather, he simply _acts_ that way. And now it occurs to him to call out to another: “The cart won’t go; clean the axle,” or: “The cart won’t go. Therefore, the axle must be cleaned.” Now that is an inference. Not a logical one, of course.
 
 ### [Ms-124](/ms-124/#112.2) <span class="fac">[112\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/112.webp)</span>
 
-Can I now say: “The non-logical inference can turn out to be false; the logical one cannot”?
+Can I now say: “The non-logical inference can turn out to be incorrect; the logical one cannot”?
 
 ### [Ms-124](/ms-124/#112.3+113.1) <span class="fac">[112\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/112.webp),[113\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/113.webp)</span>
 
-Is the logical inference correct if it is drawn according to the rules; or, if it is drawn according to _correct_ rules? Would it be wrong, for example, if one said that ~p should always lead to p? But why should we not rather say: such a rule would not give the signs “~p” and “p” their usual meaning?
+Is the logical inference correct if it is drawn according to the rules; or, if it is drawn according to _correct_ rules? Would it be wrong, for example, if one said that p should always be inferred from ~p? But why should one not rather say: such a rule would not give the signs “~p” and “p” their usual meaning?
 
 ### [Ms-124](/ms-124/#113.2) <span class="fac">[113\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/113.webp)</span>
 
-One can see it this way – that is, I want to say – that the rules of inference give the signs their meaning, because they are rules for the use of these signs. That the rules of inference belong to the determination of the meaning of the signs. In this sense, the rules of inference cannot be false or correct.
+One can see it this way – I want to say – that the rules of inference give the signs their meaning, because they are rules for the use of these signs. That the rules of inference are part of what determines the meaning of the signs. In this sense, the rules of inference cannot be incorrect or correct.
 
 ### [Ms-124](/ms-124/#113.3) <span class="fac">[113\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/113.webp)</span>
 
@@ -884,7 +884,7 @@ A measures the length and width of an area during construction and gives B the c
 
 ### [Ms-124](/ms-124/#113.4+114.1) <span class="fac">[113\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/113.webp),[114\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/114.webp)</span>
 
-The sentence “15 × 18 = 270” does not naturally have to be uttered.
+The sentence “15 × 18 = 270” need of course never be uttered.
 
 ### [Ms-124](/ms-124/#114.2) <span class="fac">[114\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/114.webp)</span>
 
@@ -894,7 +894,7 @@ One could say: Experiment and calculation are poles between which human actions 
 
 ### [Ms-124](/ms-124/#114.3) <span class="fac">[114\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/114.webp)</span>
 
-<span class="series-number">31</span> We condition a person in this way or that; then we influence him with a question; and we obtain a numerical sign. We use this further for our purposes, and it turns out to be practical. That is calculation. – Not yet! This could be a very _useful_ process – but it does not have to be what we call ‘calculation’. One could imagine that, for the purposes to which our language now serves, sounds are uttered that, however, do not form a language. For calculation, it is essential that everyone who calculates correctly produces the same calculation picture. And ‘calculating correctly’ does not mean: calculating with a clear head or undisturbedly, but _like this_.
+<span class="series-number">31</span> We condition a person in such-and-such a way; then we influence him with a question; and we obtain a numerical sign. We use this further for our purposes, and it turns out to be practical. That is calculation. – Not yet! This could be a very _useful_ process – but it need not be what we call ‘calculating’. Just as one could imagine sounds being uttered for purposes that our language now serves, without those sounds forming a language. For calculation, it is essential that everyone who calculates correctly produces the same calculation picture. And ‘calculating correctly’ does not mean: calculating with a clear head or without disturbance, but _like this_.
 
 ### [Ms-124](/ms-124/#115.2) <span class="fac">[115\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/115.webp)</span>
 
@@ -902,15 +902,15 @@ Every mathematical proof puts the mathematical system of rules on a new footing.
 
 ### [Ms-124](/ms-124/#115.3) <span class="fac">[115\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/115.webp)</span>
 
-<span class="series-number">32</span> I asked myself: Isn’t mathematics with purely fantastical applications also real mathematics? – But the question arises: Do we not call it ‘mathematics’ simply because there are transitions, bridges, from fantastical to non-fantastical applications? That is to say: would we say that people possess a mathematics that uses calculation and operations with symbols _solely_ for occult purposes?
+<span class="series-number">32</span> I asked myself: Isn’t mathematics with purely fantastical applications also real mathematics? – But the question arises: Do we not call it ‘mathematics’ simply because there are transitions, bridges, from fantastical to non-fantastical applications? That is to say: would we say that people who used calculation, operating with signs, _solely_ for occult purposes possessed a mathematics?
 
 ### [Ms-124](/ms-124/#115.4+116.1) <span class="fac">[115\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/115.webp),[116\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/116.webp)</span>
 
-<span class="series-number">33</span> But is it not incorrect, then, to say that the _essential nature_ of mathematics is that it forms concepts? – For mathematics is, after all, an anthropological phenomenon. We can thus recognize this as the essential aspect of a large part of mathematics (of what is called ‘mathematics’) & yet say that it plays no role in other areas. This insight alone will, of course, not be without influence on those who now learn to see mathematics in this way. Mathematics is thus a family; but that does not mean that we will be indifferent to everything that is included in it.
+<span class="series-number">33</span> But is it not incorrect, then, to say that what is _essential_ to mathematics is that it forms concepts? – For mathematics is, after all, an anthropological phenomenon. We can thus recognize this as the essential aspect of a large part of mathematics (of what is called ‘mathematics’) & yet say that it plays no role in other areas. This insight alone will, of course, not be without influence on those who now learn to see mathematics in this way. Mathematics is thus a family; but that does not mean that it will make no difference to us what gets included in it.
 
 ### [Ms-124](/ms-124/#116.2) <span class="fac">[116\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/116.webp)</span>
 
-One might say: if you _do not_ have a better understanding of a mathematical theorem than you have of the Multiplicative Axiom, then you _do not_ understand mathematics.
+One might say: if you understood _no_ mathematical proposition better than you understand the Multiplicative Axiom, then you would _not_ understand mathematics.
 
 ### [Ms-124](/ms-124/#117.4+118.1) <span class="fac">[117\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/117.webp),[118\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/118.webp)</span>
 
@@ -958,7 +958,7 @@ Of course, to say, in this sense, that the class of lions is not a lion, etc., i
 
 ### [Ms-124](/ms-124/#123.2) <span class="fac">[123\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/123.webp)</span>
 
-The sudden change in the conception of the image of a cube and the impossibility of seeing “lion” and “class” as comparable terms.
+The sudden change in the conception of the image of a cube and the impossibility of seeing “lion” and “class” as comparable concepts.
 
 ### [Ms-124](/ms-124/#123.3) <span class="fac">[123\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/123.webp)</span>
 
@@ -966,7 +966,7 @@ The contradiction says: “Beware…”
 
 ### [Ms-124](/ms-124/#123.4) <span class="fac">[123\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/123.webp)</span>
 
-But what if one gives a particular lion (the Lion King, for example) the name “Lion”? Now you will say: but it is clear that in the sentence “Lion is a Lion,” the word “Lion” is used in two different ways. (Log. Phil. Abh.) But can I not count them as _one_ kind of use?
+But what if one gives a particular lion (the king of the lions, for example) the name “Lion”? Now you will say: but it is clear that in the sentence “Lion is a lion”, the word “Lion” is used in two different ways. (Tractatus) But can I not count them as _one_ kind of use?
 
 ### [Ms-124](/ms-124/#123.5+124.1) <span class="fac">[123\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/123.webp),[124\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/124.webp)</span>
 
@@ -978,7 +978,7 @@ One can examine an animal to see if it is a cat. But one cannot examine the conc
 
 ### [Ms-124](/ms-124/#124.3) <span class="fac">[124\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/124.webp)</span>
 
-Even if “the class of lions is not a lion” seems nonsensical, and one can only attribute a sense to it out of politeness, I do not want to interpret this sentence in that way, but rather as (a) true sentence, provided it is interpreted correctly. (That is, not as in the Logical-Philosophical Treatise.) My interpretation here is, so to speak, different. But that means that I am saying: there is also a language-game associated with _this_ sentence.
+Even if “the class of lions is not a lion” seems like nonsense to which one could attribute a sense only out of politeness, I do not want to interpret this sentence in that way, but rather as (a) proper sentence, provided it is interpreted correctly. (That is, not as in the Tractatus.) My interpretation here is, so to speak, different. But that means that I am saying: there is also a language-game with _this_ sentence.
 
 ### [Ms-124](/ms-124/#124.4) <span class="fac">[124\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/124.webp)</span>
 
@@ -988,7 +988,7 @@ Even if “the class of lions is not a lion” seems nonsensical, and one can on
 
 March 13, 1944
 
-In the animal fable, it says: “The lion went for a walk with the fox,” not _a_ lion with a fox; nor the lion such-and-such with the fox such-and-such. And here it really is as if the genus lion were being seen as a lion. (It is not, as Lessing says, as if a specific lion were substituted for any lion. “Grimmbart the badger” does not mean: a badger with the name “Grimmbart”.)
+In the animal fable, it says: “The lion went for a walk with the fox,” not _a_ lion with a fox; nor the lion such-and-such with the fox such-and-such. And here it really is as if the genus lion were being seen as a lion. (It is not as though a particular lion were substituted for just any lion, as Lessing says. “Grimmbart the badger” does not mean: a badger with the name “Grimmbart”.)
 
 ### [Ms-124](/ms-124/#126.1) <span class="fac">[126\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/126.webp)</span>
 
@@ -1020,7 +1020,7 @@ Yes, but isn’t a rule something arbitrary? Something I _lay down_? And could I
 
 <span class="series-number">39</span> 15.03.1944
 
-The words “right” and “wrong” are used in instruction in following a rule. The word “right” lets the student proceed, the word “wrong” holds him back. Could one explain these words to the student by substituting: “that agrees with the rule – that does not”? Well, if he has a concept of agreement. But what if this concept must first be formed? (It depends on how he reacts to the word “agreement”.)
+The words “right” and “wrong” are used in instruction in following a rule. The word “right” lets the student proceed, the word “wrong” holds him back. Could one explain these words to the student by substituting: “that agrees with the rule – that does not”? Well, if he has a concept of agreeing. But what if this concept must first be formed? (It depends on how he reacts to the word “agree”.)
 
 ### [Ms-124](/ms-124/#130.2) <span class="fac">[130\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/130.webp)</span>
 
@@ -1028,7 +1028,7 @@ One does not learn to follow a rule by first learning the use of the word “agr
 
 ### [Ms-124](/ms-124/#130.3) <span class="fac">[130\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/130.webp)</span>
 
-Rather, one learns the meaning of “agreement” by learning to follow a rule.
+Rather, one learns the meaning of “agreeing” by learning to follow a rule.
 
 ### [Ms-124](/ms-124/#130.4) <span class="fac">[130\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/130.webp)</span>
 
@@ -1056,7 +1056,7 @@ The problem of the previous language-game [№ …] also exists in this: bring m
 
 ### [Ms-124](/ms-124/#135.2) <span class="fac">[135\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/135.webp)</span>
 
-An undecidable sentence of mathematics is something that is recognized neither as a rule, nor as the opposite of a rule, and which has the form of a mathematical statement. – But is this form a clearly defined concept?
+An undecided sentence of mathematics is something that is recognized neither as a rule nor as the opposite of a rule, and which has the form of a mathematical statement. – But is this form a clearly defined concept?
 
 ### [Ms-124](/ms-124/#135.3) <span class="fac">[135\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/135.webp)</span>
 
@@ -1064,11 +1064,11 @@ Imagine <img class="math math-inline math-stacked" src="../math/3c47eeb31a95a6ca
 
 ### [Ms-124](/ms-124/#137.2) <span class="fac">[137\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/137.webp)</span>
 
-Imagine equations used as ornaments (wallpaper patterns); and now a test of these ornaments to see what kind of curves they correspond to. The test would be analogous to the contrapuntal properties of a piece of music.
+Imagine equations used as ornaments (wallpaper patterns); and now a test of these ornaments to see what kind of curves they correspond to. The test would be analogous to an examination of the contrapuntal properties of a piece of music.
 
 ### [Ms-124](/ms-124/#138.3+139.1) <span class="fac">[138\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/138.webp),[139\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/139.webp)</span>
 
-<span class="series-number">41</span> A proof showing that the figure “777” occurs in the extension of π but does not show _where_. Now, even if proven, this ‘existence theorem’ would _not_ be_ a rule_ for certain purposes. But could it not, for example, serve as a means of classifying development rules? It could be proven in a similar way that “777” does not occur in π², but does occur in π ∙ e, etc. The question would now be: Is it reasonable to say of the proof in question that it proves the existence of “777” in this expansion? This can simply be misleading. That is precisely the curse of prose—and especially of Russellian prose—in mathematics.
+<span class="series-number">41</span> A proof showing that the figure “777” occurs in the expansion of π but does not show _where_. Now, proved in this way, this ‘existence theorem’ would be _no rule_ for certain purposes. But could it not, for example, serve as a means of classifying rules for expansion? It could be proved in a similar way that “777” does not occur in π², but does occur in π ∙ e, etc. The question would now be: Is it reasonable to say of the proof in question that it proves the existence of “777” in this expansion? This can simply be misleading. That is precisely the curse of prose—and especially of Russellian prose—in mathematics.
 
 ### [Ms-124](/ms-124/#139.2) <span class="fac">[139\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/139.webp)</span>
 
@@ -1118,7 +1118,7 @@ If I have proven that 18 × 15 = 270, then I have also proven the geometric prop
 
 ### [Ms-124](/ms-124/#142.2+143.1) <span class="fac">[142\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/142.webp),[143\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/143.webp)</span>
 
-On the other hand, it is not clear that the general agreement of those who calculate is a characteristic feature of everything that one calls “calculating.” I could imagine that people who have learned to calculate, under certain circumstances, for example, under the influence of opium, began to calculate differently from one another, & to make use of these calculations; & that one did not say that they were not calculating at all & were incapable of calculating, but that one accepted their calculations as a valid procedure. But must they not at least be trained to calculate in the same way? Does _that_ belong to the concept of calculating? I think one could also imagine deviations there.
+On the other hand, it is not clear that the general agreement of those who calculate is a characteristic feature of everything that one calls “calculating.” I could imagine that, under certain circumstances, for example, under the influence of opium, people who had learned to calculate began to calculate differently from one another, & to make use of these calculations; & that one did not say that they were not calculating at all & were not responsible for their actions, but that one accepted their calculations as a valid procedure. But must they not at least be trained to calculate in the same way? Does _that_ not belong to the concept of calculating? I think one could also imagine deviations there.
 
 ### [Ms-124](/ms-124/#144.3+145.1) <span class="fac">[144\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/144.webp),[145\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/145.webp)</span>
 
@@ -1170,7 +1170,7 @@ Mathematics teaches us to operate with concepts in a new way. And one can theref
 
 ### [Ms-124](/ms-124/#148.2) <span class="fac">[148\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/148.webp)</span>
 
-But it is the proven, or assumed as a postulate, mathematical proposition that does this, not the problematic one.
+But only a mathematical proposition that has been proved or adopted as a postulate does this, not one that is still in question.
 
 ---
 
@@ -1198,23 +1198,23 @@ But the fact that everything (also) can be _interpreted_ as following does not m
 
 ### [Ms-124](/ms-124/#150.3) <span class="fac">[150\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/150.webp)</span>
 
-But how, then, does the teacher teach the student the rule? (For surely he must give it a specific interpretation.) – Well, how else but through words & training? And the student has grasped the rule (interpreted _in this way_) when he reacts to it in such and such a way. But _it_ is important that this reaction, which guarantees our understanding, presupposes certain circumstances, certain forms of life & language as its environment. (Just as there is no facial expression without a face.) This is an important train of thought.)
+But how, then, does the teacher interpret the rule for the student? (For surely the student is to give it a specific interpretation.) – Well, how else but through words & training? And the student has grasped the rule (interpreted _in this way_) when he reacts to it in such and such a way. But what is important is _this_: this reaction, which assures us of the student's understanding, presupposes certain circumstances, certain forms of life & language as its environment. (Just as there is no facial expression without a face.) This is an important move in the reasoning.)
 
 ### [Ms-124](/ms-124/#151.3+152.1) <span class="fac">[151\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/151.webp),[152\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/152.webp)</span>
 
-<span class="series-number">48</span> Does a line compel me to follow it? – No; but if I have decided to use it as a guide, then it compels me. – No; then _I_ compel myself to use it that way. I cling to it, as it were. – But what is important here is that I can, so to speak, make and hold the decision regarding the (general) interpretation once and for all, and not _interpret_ anew at every step.
+<span class="series-number">48</span> Does a line compel me to follow it? – No; but if I have decided to use it _in this way_ as a guide, then it compels me. – No; then _I_ compel myself to use it that way. I cling to it, as it were. – But what is important here is that I can, so to speak, make the decision together with the (general) interpretation once and for all & stick to it, rather than _interpret_ anew at every step.
 
 ### [Ms-124](/ms-124/#152.2) <span class="fac">[152\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/152.webp)</span>
 
-The line, one might say, tells me how to walk. But this is of course only a picture. And if it gave me something different each time, then I would not follow it _as_ a rule. And what “different” and what “the same” means can only be decided by life.
+The line, one might say, suggests to me how I should walk. But this is of course only a picture. And if it suggested something different to me each time, then I would _not_ follow it as a rule. And what “different” & “the same” mean can only be decided by life.
 
 ### [Ms-124](/ms-124/#152.3) <span class="fac">[152\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/152.webp)</span>
 
-“The line tells me how to walk”: this only paraphrases that it is my _ultimate_ authority for how I should walk.
+“The line suggests to me how I should walk”: this is only another way of saying that it is my _ultimate_ authority for how I should walk.
 
 ### [Ms-124](/ms-124/#152.4+153.1) <span class="fac">[152\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/152.webp),[153\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/153.webp)</span>
 
-<span class="series-number">49</span> Imagine someone following a line as a rule in this way: He holds a compass, guiding one point along the rule while the other point draws _the_ line that follows the rule. And as he walks along the rule-line in this way, he opens and closes the compass, apparently with great precision, always looking at the rule as if _it_ were determining his actions. We, however, who are watching him, do not see any regularity whatsoever in this opening and closing. We cannot, therefore, learn from him how to follow the line. Yet we believe that the line itself dictated to him what he did.
+<span class="series-number">49</span> Imagine someone following a line as a rule in this way: He holds a compass, guiding one point along the rule while the other point draws _the_ line that follows the rule. And as he walks along the rule-line in this way, he opens & closes the compass, apparently with great precision, always looking at the rule as if _it_ were determining his actions. We, however, who are watching him, do not see any regularity whatsoever in this opening & closing. We cannot, therefore, learn his way of following the line from him. Yet we take his word for it that the line suggested to him what he did.
 
 ### [Ms-124](/ms-124/#153.2) <span class="fac">[153\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/153.webp)</span>
 
@@ -1222,19 +1222,19 @@ Here we would (perhaps) truly say: “The template seems _to tell_ him how he sh
 
 ### [Ms-124](/ms-124/#153.3) <span class="fac">[153\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/153.webp)</span>
 
-<span class="series-number">50</span> Suppose one follows the sequence x = 1, 3, 5, 7, … by writing down the sequence of x² + 1; & he asks himself: “but am I always doing the same thing, or something different each time?” Someone who promises from one day to the next: “tomorrow I will stop smoking,” says the same thing every day; or does he say something different every day?
+<span class="series-number">50</span> Suppose one follows the sequence x = 1, 3, 5, 7, … by writing down the sequence of x² + 1; & he asked himself: “but am I always doing the same thing, or something different each time?” Does someone who promises from one day to the next: “tomorrow I will stop smoking” say the same thing every day; or does he say something different every day?
 
 ### [Ms-124](/ms-124/#153.4+154.1) <span class="fac">[153\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/153.webp),[154\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/154.webp)</span>
 
-How is one to decide whether he is always doing the same thing if the line communicates to him how he should walk?
+How is one to decide whether he is always doing the same thing if the line suggests to him how he should walk?
 
 ### [Ms-124](/ms-124/#154.2) <span class="fac">[154\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/154.webp)</span>
 
-<span class="series-number">51</span> Wouldn't I say: Only the complete picture of the use of the word “same” in its interweaving with the uses of the other words can decide whether he uses the word as we do?
+<span class="series-number">51</span> Didn't I mean to say: Only the complete picture of the use of the word “same” in its interweaving with the uses of the other words can decide whether he uses the word as we do?
 
 ### [Ms-124](/ms-124/#154.3) <span class="fac">[154\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/154.webp)</span>
 
-Does he not always do the same thing, namely, allow the line to dictate how he should walk? But what if he says that the line sometimes dictates this to him, sometimes that? Could he not then say: in _a_ sense, he always does the same thing, but he does not follow a rule? And can’t even the one who follows a rule say that, in a certain sense, he does something different every time? Thus, what determines whether he does the same thing or always something different is not whether he follows a rule.
+Does he not always do the same thing, namely, allow the line to dictate how he should walk? But what if he says that the line sometimes dictates this to him, sometimes that? Could he not then say: in _a_ sense, he always does the same thing, but he does not follow a rule? And can’t even the one who follows a rule say that, in a certain sense, he does something different every time? Thus, whether he does the same thing or always does something different does not determine whether he follows a rule.
 
 ### [Ms-124](/ms-124/#154.4+155.1) <span class="fac">[154\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/154.webp),[155\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/155.webp)</span>
 
@@ -1242,11 +1242,11 @@ Only _in this way_ can one describe the process of following a rule—by describ
 
 ### [Ms-124](/ms-124/#155.2) <span class="fac">[155\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/155.webp)</span>
 
-Would it make sense to say: “If he did something _different_ every time, wouldn’t we say: he follows a rule”? That makes _no_ sense.
+Would it make sense to say: “If he did something _different_ every time, we would not say: he follows a rule”? That makes _no_ sense.
 
 ### [Ms-124](/ms-124/#155.3+156.1) <span class="fac">[155\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/155.webp),[156\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/156.webp)</span>
 
-<span class="series-number">52</span> Following a rule is a particular language-game. How can one describe it? When do we say that he has understood the description? – We do this & that; if he now reacts in such & such a way, he has understood the game. And this ‘this & that’ & ‘so & so’ does not contain a “and so on.” – Or: if I used a “and so on” in the description & I were asked what that means, I would have to explain it again through an enumeration of examples; or perhaps through a gesture. And I would then regard it as a sign of understanding if he repeated the gesture with an understanding facial expression, & acted in specific cases in such & such a way.
+<span class="series-number">52</span> Following a rule is a particular language-game. How can one describe it? When do we say that he has understood the description? – We do this & that; if he now reacts so & so, he has understood the game. And this ‘this & that’ & ‘so & so’ does not contain an “and so on”. – Or: if I used an “and so on” in the description & I were asked what that means, I would have to explain it again through an enumeration of examples; or perhaps through a gesture. And I would then regard it as a sign of understanding if he repeated the gesture with, say, an understanding facial expression, & acted so & so in specific cases.
 
 ### [Ms-124](/ms-124/#156.2) <span class="fac">[156\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/156.webp)</span>
 
@@ -1270,7 +1270,7 @@ If we replace the expression with a gesture, then it could be that people would 
 
 ### [Ms-124](/ms-124/#157.3+158.1) <span class="fac">[157\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/157.webp),[158\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/158.webp)</span>
 
-One could imagine a kind of instruction in arithmetic. The children can then calculate in their own way, as long as they only listen to the inner voice & follow it. – This calculating would be like composing.
+One could also imagine teaching a kind of calculation in this way. The children can then calculate, each in their own way, as long as they only listen to the inner voice & follow it. – This calculating would be like composing.
 
 ### [Ms-124](/ms-124/#158.2) <span class="fac">[158\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/158.webp)</span>
 
@@ -1282,7 +1282,7 @@ For doesn’t following a rule include the _possibility_ of training someone els
 
 ### [Ms-124](/ms-124/#158.4) <span class="fac">[158\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/158.webp)</span>
 
-“I wouldn’t say that it always gives me something different when I follow it as a rule.” Can one say that?
+“I wouldn’t say that it would always dictate something different to me if I followed it as a rule.” Can one say that?
 
 ### [Ms-124](/ms-124/#159.2) <span class="fac">[159\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/159.webp)</span>
 
@@ -1298,7 +1298,7 @@ But can I play the language-game if I don’t react in that way?
 
 <span class="series-number">56</span> 20.03.1944
 
-One doesn’t feel that one always has to be prepared for the wink (the prompting) of the rule. On the contrary. We are not anxious about what it will tell us now, but it always tells us the same thing, & we do what it tells us. One could say: we see what we do when following the rule, from the point of view of the _always same_.
+One doesn’t feel that one always has to be ready for the cue (the prompting) from the rule. On the contrary. We are not waiting in suspense to hear what it will tell us now, but it always tells us the same thing, & we do what it tells us. One could say: we see what we do when following the rule from the point of view of what is _always the same_.
 
 ### [Ms-124](/ms-124/#160.2) <span class="fac">[160\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/160.webp)</span>
 
@@ -1306,11 +1306,11 @@ One could say to the person one begins to train: “See, I always do the same th
 
 ### [Ms-124](/ms-124/#160.3) <span class="fac">[160\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/160.webp)</span>
 
-<span class="series-number">57</span> When do we say: “The line gives me this _as a rule_ – always the same thing.” And on the other hand: “It always gives me what I have to do – it is not a rule.” In the first case, it means: I have no further instance for what I have to do. The rule does it all alone; I only have to follow it (& following it is just _one_). I don’t feel, for example, that it is strange that the line always tells me something. – The other sentence says: I don’t know what I will do; the line will tell me.
+<span class="series-number">57</span> When do we say: “The line suggests this to me _as a rule_ – always the same thing.” And on the other hand: “It keeps suggesting to me what I have to do – it is not a rule.” In the first case, it means: I have no further authority to appeal to about what I have to do. The rule does it all alone; I only have to follow it (& following it is just _one_). I don’t feel, for example, that it is strange that the line always tells me something. – The other sentence says: I don’t know what I will do; the line will tell me.
 
 ### [Ms-124](/ms-124/#160.4+161.1) <span class="fac">[160\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/160.webp),[161\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/161.webp)</span>
 
-The artistic calculators who arrive at the correct result, but cannot say how. Should we say: they don’t calculate? (A family of cases.)
+The calculating prodigies who arrive at the correct result, but cannot say how. Should we say: they don’t calculate? (A family of cases.)
 
 ### [Ms-124](/ms-124/#161.2) <span class="fac">[161\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/161.webp)</span>
 
@@ -1334,7 +1334,7 @@ The use of the word “rule” is interwoven with the use of the word “same”
 
 ### [Ms-124](/ms-124/#162.4) <span class="fac">[162\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/162.webp)</span>
 
-Consider: under what circumstances will the explorer say: the word “…” of this tribe means as much as our “and so on”? Imagine details of their life & language that would entitle him to do so.
+Consider: under what circumstances will the explorer say: the word “…” of this tribe means the same as our “and so on”? Imagine details of their life & language that would entitle him to do so.
 
 ### [Ms-124](/ms-124/#162.5) <span class="fac">[162\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/162.webp)</span>
 
@@ -1342,7 +1342,7 @@ Consider: under what circumstances will the explorer say: the word “…” of 
 
 ### [Ms-124](/ms-124/#162.6+163.1) <span class="fac">[162\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/162.webp),[163\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/163.webp)</span>
 
-<span class="series-number">60</span> “The line gives it to me…” Here, the tone is on the _elusive_ nature of this giving. Precisely on the fact that _nothing_ separates my action from the rule, that nothing stands between it & the action.
+<span class="series-number">60</span> “The line suggests it to me …” Here the emphasis is on what is _intangible_ about this suggestion. Precisely on the fact that _nothing_ separates my action from the rule, that nothing stands between it & the action.
 
 ### [Ms-124](/ms-124/#163.3) <span class="fac">[163\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/163.webp)</span>
 
@@ -1350,19 +1350,19 @@ One might, however, imagine that someone, with such feelings, multiplies, correc
 
 ### [Ms-124](/ms-124/#163.4+164.1) <span class="fac">[163\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/163.webp),[164\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/164.webp)</span>
 
-Following a rule: this can be contrasted with various things. The explorer will, among other things, also be able to describe the circumstances under which a member of this group does not say of himself that he is following a rule. Namely, even when in some respects it looks like it.
+Following a rule: this can be contrasted with various things. The explorer will, among other things, also (be able to) describe the circumstances under which a member of this group does not say of himself that he is following a rule. Namely, even when in some respects it looks like it.
 
 ### [Ms-124](/ms-124/#164.2) <span class="fac">[164\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/164.webp)</span>
 
-But couldn’t we also calculate how we calculate (all in agreement, etc.) & yet, at each step, have the feeling that we are being guided by the rules as if by magic; perhaps being surprised that we agree? (Perhaps thanking the deity for this agreement.)
+But couldn’t we also calculate the way we do (all in agreement, etc.) & yet, at each step, have the feeling that we are being guided by the rules as if by magic; perhaps being surprised that we agree? (Perhaps thanking the deity for this agreement.)
 
 ### [Ms-124](/ms-124/#164.3) <span class="fac">[164\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/164.webp)</span>
 
-From this you can see how much belongs to the physiognomy of what we call “following a rule” in everyday life!
+From this you can see only how much belongs to the physiognomy of what we call “following a rule” in everyday life!
 
 ### [Ms-124](/ms-124/#164.4) <span class="fac">[164\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/164.webp)</span>
 
-One follows the rule ‘_mechanically_’. One compares oneself to a mechanism.
+One follows the rule ‘_mechanically_’. So one compares oneself to a mechanism.
 
 ### [Ms-124](/ms-124/#164.5) <span class="fac">[164\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/164.webp)</span>
 
@@ -1374,7 +1374,7 @@ The researcher could say: “They follow rules, but it looks quite different fro
 
 ### [Ms-124](/ms-124/#165.2) <span class="fac">[165\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/165.webp)</span>
 
-“It gives me, irresponsibly, this or that” means: I cannot teach you _how_ I follow the line. I do not assume that you will follow it as I do, even if you follow it.
+“It suggests to me, irresponsibly, this or that” means: I cannot teach you _how_ I follow the line. I do not assume that you will follow it as I do, even if you follow it.
 
 ### [Ms-124](/ms-124/#165.3) <span class="fac">[165\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/165.webp)</span>
 
@@ -1388,15 +1388,15 @@ But if this were an _important_ operation, then perhaps we would have another fa
 
 ### [Ms-124](/ms-124/#165.4+166.1) <span class="fac">[165\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/165.webp),[166\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/166.webp)</span>
 
-That one can fold a boat, a hat, etc. from a square piece of paper (according to certain rules) is, of course, to be regarded as a geometrical fact, not a physical one. But isn’t geometry, understood in this way, a part of physics? No; we separate geometry from physics. The geometrical possibility from the physical one. But what if one left them together? If one simply said: “If you do this & that & that with the piece of paper, _this_ will come out”? What needs to be done could be given in a rhyme. Is it not possible that someone does not distinguish between the two possibilities at all? Like a child who is learning this technique. He does not know, & does not think about it, whether these results of folding are only possible because the paper stretches, distorts in this or that way, or because it does _not_ distort.
+That one can fold a boat, a hat, etc. from a square piece of paper (according to certain rules) is, of course, for us to regard as a geometrical fact, not a physical one. But isn’t geometry, understood in this way, a part of physics? No; we separate geometry from physics. The geometrical possibility from the physical one. But what if one left them together? If one simply said: “If you do this & that & that with the piece of paper, _this_ will come out”? What needs to be done could be given in a rhyme. Is it not possible that someone does not distinguish between the two possibilities at all? Like a child who is learning this technique. He does not know, & does not consider, whether these results of folding are only possible because the paper stretches, distorts in this or that way, or because it does _not_ distort.
 
 ### [Ms-124](/ms-124/#166.2+167.1) <span class="fac">[166\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/166.webp),[167\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/167.webp)</span>
 
-And isn’t it the case in arithmetic too? Why shouldn’t people be able to learn to calculate without a concept of a mathematical & a physical fact. They only know that this is what comes out when they pay close attention & do what they have been taught. Let us imagine that the digits change abruptly on the paper while we are calculating. A one would suddenly become a 6, then a 5, then back to a 1, and so on. And I will assume that this does not change the calculation at all, because, as soon as I read a digit in order to calculate with it, or apply it, it returns to the one that we have in front of us in _our_ calculation. While this is happening, one would of course see how the digits change; but we are instructed not to pay any more attention to it. This calculation could, of course, even if we do not make the above assumption, lead to usable results. We calculate strictly according to rules, & yet this result does _not_ have to come out. – I assume that we see no regularity in the change of the digits.
+And isn’t it the case in arithmetic too? Why shouldn’t people be able to learn to calculate without a concept of a mathematical & a physical fact. They only know that this is what always comes out when they pay close attention & do what they have been taught. Let us imagine that the digits change abruptly on the paper while we are calculating. A one would suddenly become a 6, then a 5, then back to a 1, and so on. And I will assume that this does not change the calculation at all, because, as soon as I read a digit in order to calculate with it, or apply it, it returns to the one that we have in front of us in _our_ calculation. One would presumably see the digits changing while calculating; but we are instructed not to pay any further attention to it. This calculation could, of course, even if we do not make the above assumption, lead to usable results. We calculate strictly according to rules, & yet this result _need_ not come out. – I assume that we see no regularity in the change of the digits.
 
 ### [Ms-124](/ms-124/#167.2+168.1) <span class="fac">[167\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/167.webp),[168\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/168.webp)</span>
 
-I want to say: One could really conceive of this calculation as an experiment, & for example, say: “Let us try what comes out now if I apply this rule.”
+I want to say: One could really conceive of this calculation as an experiment, & for example, say: “Let us try and see what comes out now if I apply this rule.”
 
 ### [Ms-124](/ms-124/#168.2) <span class="fac">[168\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/168.webp)</span>
 
@@ -1404,7 +1404,7 @@ Or also: “Let us do this experiment: write the digits with ink of this composi
 
 ### [Ms-124](/ms-124/#168.3) <span class="fac">[168\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/168.webp)</span>
 
-Now, of course, one could say: “This manipulation of digits according to rules is (now) not calculation.”
+Now, of course, you could say: “This manipulation of digits according to rules is (now) not calculation.
 
 ### [Ms-124](/ms-124/#168.4) <span class="fac">[168\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/168.webp)</span>
 
@@ -1444,7 +1444,7 @@ I imagine that observation takes place through a psychological sieve that, for e
 
 ### [Ms-124](/ms-124/#172.2) <span class="fac">[172\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/172.webp)</span>
 
-Now, is it a special observation that the area is partly red; how can this logically follow from the above? Logic cannot tell us what we have to observe.
+Now, if it is a special observation that the area is partly red, how can this follow logically from what precedes? Logic cannot tell us what we have to observe.
 
 ### [Ms-124](/ms-124/#172.3) <span class="fac">[172\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/172.webp)</span>
 
@@ -1488,7 +1488,7 @@ If these are three observations, then it must also be possible that the third ob
 
 24.03.1944
 
-[→ ←] Is it then conceivable that someone, when observing an area, sees the combination of red & black (for example, as a flag), but, when he now sets out to _see_ one of the two halves, instead of red, sees blue? Well, you have just described it. – It would be something like when someone looks at a group of apples & they always appear to him as two groups of two apples, but as he tries to combine them in his gaze, they appear to him as 5. This would be a very remarkable phenomenon. And it is not one of which we take note.
+[→ ←] Is it then conceivable that someone, when observing an area, sees the combination red-&-black (for example, as a flag), but, when he (now) sets himself to see _one_ of the two halves, sees blue instead of red? Well, you have just described it. – It would be something like when someone looks at a group of apples & they always appear to him as two groups of two apples, but as soon as he tries to take them in together at a glance, they appear to him as 5. This would be a very remarkable phenomenon. And it is not a phenomenon whose possibility we take note of.
 
 ### [Ms-124](/ms-124/#176.3+177.1) <span class="fac">[176\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/176.webp),[177\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/177.webp)</span>
 
@@ -1516,13 +1516,13 @@ Asked whether he sees a red pentagon, he would say ‘yes’; asked whether he s
 
 ### [Ms-124](/ms-124/#177.4+178.1) <span class="fac">[177\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/177.webp),[178\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/178.webp)</span>
 
-The person who moves through a landscape so slowly that he forgets one section when he arrives at another cannot learn to overlook the geography of the landscape.
+The person who moves through a landscape so slowly that he has forgotten one section by the time he arrives at another cannot learn to survey the geography of the landscape.
 
 ### [Ms-124](/ms-124/#178.3+179.1) <span class="fac">[178\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/178.webp),[179\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/179.webp)</span>
 
 <span class="series-number">66</span> March 29, 1944
 
-Why do I always speak of the compulsion imposed by the rule; why not of the fact that I _want_ to follow it? For that is just as important. But I also do not want to say that the rule compels me to act in such and such a way, but rather that it makes it possible for me to adhere to it and allow myself to be compelled by it.
+Why do I always speak of the compulsion imposed by the rule; why not of the fact that I can _want_ to follow it? For that is just as important. But I also do not want to say that the rule compels me to act in such and such a way, but rather that it makes it possible for me to adhere to it and allow myself to be compelled by it.
 
 ### [Ms-124](/ms-124/#179.2) <span class="fac">[179\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/179.webp)</span>
 
@@ -1530,7 +1530,7 @@ And whoever, for example, plays a game, adheres to its rules. And it is an inter
 
 ### [Ms-124](/ms-124/#179.3+180.1) <span class="fac">[179\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/179.webp),[180\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/180.webp)</span>
 
-My question was actually: “how can one adhere to a _rule_?” And the image that might float before one here would be that of a short piece of railing, by which I should let myself be further guided than the railing extends. [But there _is_ nothing there; but there isn't _nothing_ there!] For if I ask “how _can_ one adhere to…”, it means that something seems _paradoxical_ to me here; so an image confuses me.
+My question was actually: “how can one _adhere_ to a rule?” And the image that might float before one here would be that of a short piece of railing, by which I am to let myself be guided farther than the railing extends. [But there _is_ nothing there; but there isn't _nothing_ there!] For if I ask “how _can_ one …”, it means that something seems _paradoxical_ to me here; so an image confuses me.
 
 ### [Ms-124](/ms-124/#180.2) <span class="fac">[180\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/180.webp)</span>
 
@@ -1538,15 +1538,15 @@ My question was actually: “how can one adhere to a _rule_?” And the image th
 
 ### [Ms-124](/ms-124/#180.3) <span class="fac">[180\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/180.webp)</span>
 
-A logical deduction is a transition that is justified if it follows a certain paradigm & its legitimacy depends on nothing else.
+A logical deduction is a transition that is justified if it follows a certain paradigm & whose legitimacy depends on nothing else.
 
 ### [Ms-124](/ms-124/#180.4) <span class="fac">[180\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/180.webp)</span>
 
-<span class="series-number">67</span> We say: “If you really follow the rule when multiplying, the same thing _must_ come out.” Well, if this is only the somewhat hysterical expression of university language, then we don't need to be very interested in it. But it is the expression of an attitude towards the technique of calculation, which is evident everywhere in our lives. The emphasis on ‘must’ only corresponds to the implacability of this attitude both towards the technique of calculation and towards countless related techniques.
+<span class="series-number">67</span> We say: “If you really follow the rule when multiplying, the same thing _must_ come out.” Well, if this is only the somewhat hysterical way of speaking found in university language, then we don't need to be very interested in it. But it is the expression of an attitude towards the technique of calculation, which is evident everywhere in our lives. The emphasis on ‘must’ only corresponds to the implacability of this attitude both towards the technique of calculation and towards countless related techniques.
 
 ### [Ms-124](/ms-124/#181.1) <span class="fac">[181\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/181.webp)</span>
 
-Mathematical necessity is only another expression of the fact that mathematics forms concepts. And concepts serve to grasp. They correspond to a certain treatment of the situations.
+The mathematical ‘must’ is only another expression of the fact that mathematics forms concepts. And concepts are for grasping. They correspond to a certain treatment of the situations.
 
 ### [Ms-124](/ms-124/#181.2) <span class="fac">[181\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/181.webp)</span>
 
@@ -1554,15 +1554,15 @@ Mathematics forms a network of norms.
 
 ### [Ms-124](/ms-124/#181.5+182.1) <span class="fac">[181\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/181.webp),[182\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/182.webp)</span>
 
-<span class="series-number">68</span> It is possible to see the complex of A & B without seeing A or B. It is also possible to call the complex a “complex of A & B” & to think that this name only indicates a kind of kinship of this whole with A & with B. It is therefore possible to say that one sees the complex of A & B, but neither A nor B. It is as if one could say that there is a reddish-yellow colour here, but neither red nor yellow.
+<span class="series-number">68</span> It is possible to see the complex of A & B without seeing A or B. It is also possible to call the complex a “complex of A & B” & to think that this name only indicates a kind of kinship of this whole with A & with B. It is therefore possible to say that one sees the complex of A & B, but neither A nor B. Rather as one might say that there is a reddish-yellow colour here, but neither red nor yellow.
 
 ### [Ms-124](/ms-124/#182.2) <span class="fac">[182\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/182.webp)</span>
 
-Can I now have A & B in front of me & also see both, but only observe A⌵B? Well, in a certain sense, that is possible. And I imagined it like this, that the observer is taken by a certain aspect; that he has a certain kind of paradigm in front of him, is engaged in a certain routine of application. – And just as he can be set on A⌵B, so also (indeed) on A ∙ B. He is only aware of A ∙ B & not, for example, A. To be set on A⌵B means, one could say, to react to the situation with the concept ‘A⌵B’. And one can of course do the same with A ∙ B.
+Can I now have A & B in front of me & also see both, but only observe A⌵B? Well, in a certain sense, that is possible. And I imagined it like this, that the observer is taken by a certain aspect; that he might, for example, have a certain kind of paradigm in front of him and be engaged in a certain routine of application. – And just as he can be attuned to A⌵B, so also (indeed) to A ∙ B. So only A ∙ B strikes him, & not, for example, A. To be attuned to A⌵B would mean, one could say, reacting to such-and-such a situation with the concept ‘A⌵B’. And one can of course do the same with A ∙ B.
 
 ### [Ms-124](/ms-124/#182.3+183.1) <span class="fac">[182\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/182.webp),[183\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/183.webp)</span>
 
-Let us say: one is only interested in A ∙ B, & thus judges, whatever happens, only “A ∙ B” or “~ (A ∙ B)”; then I can imagine that he judges “A ∙ B” & when asked “do you see B?” says “no, I see A ∙ B”. It is as if some people who see A ∙ B will not admit that they see A⌵B.
+Let us say: one is only interested in A ∙ B, & thus judges, whatever happens, only “A ∙ B” or “~ (A ∙ B)”; then I can imagine that he judges “A ∙ B” & when asked “do you see B?” says “no, I see A ∙ B”. Rather like someone who sees A ∙ B but will not admit that he sees A⌵B.
 
 ### [Ms-124](/ms-124/#183.2) <span class="fac">[183\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/183.webp)</span>
 
@@ -1580,7 +1580,7 @@ The sentence “1 foot = … cm” is timeless with us. But one could also imagi
 
 ### [Ms-124](/ms-124/#183.5) <span class="fac">[183\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/183.webp)</span>
 
-But isn’t the relationship between the lengths of the metre and the foot also experimentally determined with us? Yes; but the result was stamped as a rule.
+But wasn’t the relationship between the lengths of the metre and the foot determined experimentally in our case too? Yes; but the result was given the stamp of a rule.
 
 ### [Ms-124](/ms-124/#189.2) <span class="fac">[189\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/189.webp)</span>
 
@@ -1620,7 +1620,7 @@ Are there concepts in language-game (2)? But one could easily extend it so that 
 
 ![](../graphics/124,193.svg)
 
-While point A describes a circle, B describes a figure-eight. We now write this as a kinematic proposition. By operating the mechanism, its movement provides me with a proof of the proposition; just as a construction on paper would do. The proposition corresponds roughly to an image of the mechanism with the paths of points A & B drawn in. It is thus, in a certain sense, an image of that movement. It captures what the _proof_ convinces me of. Or—what it persuades me to believe.
+While point A describes a circle, B describes a figure-eight. We now write this as a kinematic proposition. As I operate the mechanism, its movement proves the proposition to me, just as a construction on paper would do. The proposition corresponds roughly to an image of the mechanism with the paths of points A & B drawn in. It is thus, in a certain sense, an image of that movement. It captures what the _proof_ convinces me of. Or—what it persuades me to believe.
 
 ### [Ms-124](/ms-124/#194.3) <span class="fac">[194\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/194.webp)</span>
 
@@ -1632,7 +1632,7 @@ By creating a new concept, it convinces me of something. For this conviction, it
 
 ### [Ms-124](/ms-124/#195.2) <span class="fac">[195\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/195.webp)</span>
 
-This is connected to the fact that one can say that the proof must demonstrate the existence of an internal relation. For the internal relation is the operation that generates one structure from the other, considered as equivalent to the picture of this transition itself—so that now the transition of this series of pictures is, eo ipso, a transition according to those rules.
+This is connected to the fact that one can say that the proof must demonstrate the existence of an internal relation. For the internal relation is the operation that generates one structure from the other, considered as equivalent to the picture of this transition itself—so that now a transition in accordance with this series of pictures is eo ipso a transition in accordance with those rules.
 
 ### [Ms-124](/ms-124/#195.3) <span class="fac">[195\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/195.webp)</span>
 
@@ -1658,11 +1658,11 @@ It is clear that one can also apply the unproven mathematical sentence; yes, eve
 
 ### [Ms-124](/ms-124/#196.5) <span class="fac">[196\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/196.webp)</span>
 
-<span class="series-number">73</span> “If the proof convinces us, then we must also be convinced of the axioms.” Not as of empirical sentences; that is not their role. They are excluded from the language-game of verification through experience. They are not empirical sentences but principles of judgment.
+<span class="series-number">73</span> “If the proof convinces us, then we must also be convinced of the axioms.” Not as of empirical sentences; that is not their role. In the language-game they are excluded from verification through experience. Not empirical sentences but principles of judgement.
 
 ### [Ms-124](/ms-124/#197.2) <span class="fac">[197\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/197.webp)</span>
 
-A language-game: How can one imagine one in which axioms, proofs, & proven sentences occur?
+A language-game: How am I to imagine one in which axioms, proofs, & proven sentences occur?
 
 ### [Ms-124](/ms-124/#197.3+198.1) <span class="fac">[197\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/197.webp),[198\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/198.webp)</span>
 
@@ -1674,7 +1674,7 @@ The proof convinces him that he must adhere to the sentence, to the technique th
 
 ### [Ms-124](/ms-124/#198.4) <span class="fac">[198\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/198.webp)</span>
 
-<span class="series-number">74</span> Every proof in applied mathematics can be understood as a proof in pure mathematics, which demonstrates that _this_ proposition follows from _these_ propositions, or can be derived from them through the relevant operations; etc.
+<span class="series-number">74</span> Every proof in applied mathematics can be understood as a proof in pure mathematics, which demonstrates that _this_ proposition follows from _these_ propositions, or can be derived from them through such-and-such operations; etc.
 
 ### [Ms-124](/ms-124/#198.5) <span class="fac">[198\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/198.webp)</span>
 
@@ -1694,7 +1694,7 @@ The proof belongs to the background of the sentence. To the system in which the 
 
 ### [Ms-124](/ms-124/#199.4) <span class="fac">[199\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/199.webp)</span>
 
-See, 3 and 2 make 5. Remember this process!
+See, _this is how_ 3 and 2 make 5. Remember this process!
 
 ### [Ms-124](/ms-124/#199.5+200.1) <span class="fac">[199\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/199.webp),[200\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/200.webp)</span>
 

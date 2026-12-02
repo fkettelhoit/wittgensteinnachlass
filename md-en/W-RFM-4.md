@@ -14,13 +14,13 @@
 
 ### [Ms-125](/ms-125/#6r.1) <span class="fac">[6r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/6r.webp)</span>
 
-As when I say: _this_ is the easiest way for me to imagine it. And here, imagining is not a specific mental process in which one mostly closes one's eyes or covers one's face with one's hands.
+As when I say: _this_ is the easiest way for me to imagine it. And here, imagining is not a specific mental process in which one usually closes one’s eyes or covers them with one’s hands.
 
 ### [Ms-125](/ms-125/#6r.2+6v.1) <span class="fac">[6r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/6r.webp),[6v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/6v.webp)</span>
 
 <span class="series-number">2</span> What do we say when such an axiom is presented to us, e.g., the parallel axiom? Has experience shown us that it is the case?
 
-Well, perhaps; but _which_ experience? I mean: experience plays a role; but not the one one might immediately expect. Because, after all, one has not conducted experiments and found that in reality only _one_ straight line does not intersect the other straight line at the point. And yet the sentence is clear. – If now I said: it is completely irrelevant why it is clear. Enough: we accept it. What is important is only how we use it.
+Well, perhaps; but _which_ experience? I mean: experience plays a role; but not the one one might immediately expect. For after all, one has not conducted experiments and found that in fact only _one_ straight line through the point does not intersect the other straight line. And yet the sentence seems evident. – If I now said: it is completely irrelevant why it seems evident. Enough: we accept it. What is important is only how we use it.
 
 ### [Ms-125](/ms-125/#6v.2) <span class="fac">[6v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/6v.webp)</span>
 
@@ -38,7 +38,7 @@ This picture is acceptable to us, just as it is acceptable to us to indicate an 
 
 ### [Ms-125](/ms-125/#7r.3+7v.1) <span class="fac">[7r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/7r.webp),[7v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/7v.webp)</span>
 
-<span class="series-number">3</span> I want to say: if the wording of the parallel axiom, for example, is given (& we understand the language), then the type of use of this sentence, and thus its sense, is not yet determined. And if we say that it is clear to us, then we have already chosen a certain type of use of the sentence, without knowing it. The sentence is not a mathematical axiom if we do not use it _for that_.
+<span class="series-number">3</span> I want to say: if the wording of the parallel axiom, for example, is given (& we understand the language), then the type of use of this sentence, and thus its sense, is still not at all determined. And if we say that it seems self-evident to us, then we have already chosen a certain type of use of the sentence, without knowing it. The sentence is not a mathematical axiom unless we use it precisely _as an axiom_.
 
 ### [Ms-125](/ms-125/#7v.2+8r.1) <span class="fac">[7v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/7v.webp),[8r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/8r.webp)</span>
 
@@ -58,17 +58,17 @@ _Before_ the sentence, the concept is still flexible.
 
 ### [Ms-125](/ms-125/#8v.3) <span class="fac">[8v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/8v.webp)</span>
 
-But could not experiences determine us to reject the axiom?!
+But could not experiences lead us to reject the axiom?!
 
-Yes. And yet it does not play the role of the empirical proposition.
+Yes. And yet it does not play the role of an empirical proposition.
 
 ### [Ms-125](/ms-125/#8v.4+9r.1) <span class="fac">[8v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/8v.webp),[9r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/9r.webp)</span>
 
-Why are Newton's laws not axioms of mathematics? Because one could very well imagine that things could be different. But – I want to say – this only assigns a certain role to those sentences in contrast to another. That is: to say of a sentence: ‘one could also imagine it differently’ or ‘one can also imagine the opposite of it’, assigns it the role of the empirical proposition.
+Why are Newton's laws not axioms of mathematics? Because one could very well imagine things being otherwise. But – I want to say – this only assigns a certain role to those sentences in contrast to another. That is: to say of a sentence: ‘one could also imagine it differently’ or ‘one can also imagine the opposite of it’, assigns it the role of an empirical proposition.
 
 ### [Ms-125](/ms-125/#9r.2+9v.1) <span class="fac">[9r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/9r.webp),[9v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/9v.webp)</span>
 
-The sentence that one is not supposed to be able to imagine anything other than true has a different _function_ than the one for which this is not the case.
+The sentence that one is supposed to be able to imagine only as true has a different _function_ from the one for which this is not the case.
 
 ### [Ms-125](/ms-125/#9v.2) <span class="fac">[9v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/9v.webp)</span>
 
@@ -84,7 +84,7 @@ An axiom is not an axiom _because_ we recognize it as highly probable, indeed as
 
 ### [Ms-125](/ms-125/#10r.2) <span class="fac">[10r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/10r.webp)</span>
 
-We give the axiom a different kind of recognition than the empirical proposition. And I do not mean by this that the ‘psychic act of recognition’ is different.
+We accept the axiom in a different way from the empirical proposition. And I do not mean by this that the ‘mental act of acceptance’ is different.
 
 ### [Ms-125](/ms-125/#10v.1) <span class="fac">[10v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/10v.webp)</span>
 
@@ -92,15 +92,15 @@ The axiom is, I would say, a different part of speech.
 
 ### [Ms-125](/ms-125/#10v.2) <span class="fac">[10v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/10v.webp)</span>
 
-<span class="series-number">6</span> One assumes, when one hears that the mathematical axiom, this and that, is possible, without further ado, that one knows what ‘being possible’ means here; because the sentence form is naturally familiar to us.
+<span class="series-number">6</span> When one hears the mathematical axiom that such & such is possible, one assumes without further ado that one knows what ‘being possible’ means here; because the sentential form is naturally familiar to us.
 
 ### [Ms-125](/ms-125/#10v.3+11r.1) <span class="fac">[10v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/10v.webp),[11r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/11r.webp)</span>
 
-One does not realize how different the use of the statement, something is possible, is, and does not think to ask about the special use in this case.
+One does not realize how many different uses there are for the statement that something is possible, and does not think to ask about its particular use in this case.
 
 ### [Ms-125](/ms-125/#11r.2) <span class="fac">[11r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/11r.webp)</span>
 
-Without overlooking the use in the slightest, we cannot doubt that we understand the sentence.
+Without having the slightest overview of the use, we cannot doubt here that we understand the sentence.
 
 ### [Ms-125](/ms-125/#11r.3+11v.1) <span class="fac">[11r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/11r.webp),[11v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/11v.webp)</span>
 
@@ -120,11 +120,11 @@ Just as one does not ask what a sentence of the form “There is no…” (e.g.,
 
 ### [Ms-125](/ms-125/#12v.2) <span class="fac">[12v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/12v.webp)</span>
 
-<span class="series-number">8</span> If we describe a person’s action, e.g., by means of a rule, we want the person to whom we give the description to know, by applying the rule, what happens in the particular case. Does giving him the rule provide an indirect description?
+<span class="series-number">8</span> If we describe what a person does, e.g., by means of a rule, we want the person to whom we give the description to know, by applying the rule, what happens in the particular case. Am I then giving him an indirect description by means of the rule?
 
 ### [Ms-125](/ms-125/#12v.3+13r.1) <span class="fac">[12v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/12v.webp),[13r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/13r.webp)</span>
 
-There is, of course, a sentence that says: if someone tries to multiply the numbers … according to the rules, then he obtains ….
+There is, of course, a sentence that says: if someone tries to multiply the numbers … according to such & such rules, then he obtains ‥‥․.
 
 ### [Ms-125](/ms-125/#13r.2) <span class="fac">[13r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/13r.webp)</span>
 
@@ -156,7 +156,7 @@ It is not a contradiction that it is a rule and not simply stipulated, but is ge
 
 ### [Ms-125](/ms-125/#14v.2) <span class="fac">[14v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/14v.webp)</span>
 
-Whoever describes with a rule does not know more than he says. That is, he does not foresee the application that he will make of the rule in the particular case. Whoever says “etc.” does not know more than “etc.”.
+Whoever describes with a rule does not himself know any more than he says. That is, he does not foresee either what application he will make of the rule in the particular case. Whoever says “etc.” does not himself know any more than “etc.”.
 
 ### [Ms-125](/ms-125/#14v.3+15r.1) <span class="fac">[14v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/14v.webp),[15r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/15r.webp)</span>
 
@@ -168,7 +168,7 @@ One is tempted to explain: first of all, do the _simplest_ thing (if the rule is
 
 ### [Ms-125](/ms-125/#15v.2+16r.1) <span class="fac">[15v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/15v.webp),[16r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/16r.webp)</span>
 
-<span class="series-number">10</span> Isn’t it premature to apply a sentence that one has tested on sticks and beans to the wavelengths of light? I mean: that 2 × 5000 = 10000. Does one really assume that what has proven true in so many cases must also be true for these? Or is it not rather that we are not yet _at all_ committed to the arithmetic assumption?
+<span class="series-number">10</span> Isn’t it premature to apply a sentence that one has tested on sticks and beans to the wavelengths of light? I mean: that 2 × 5000 = 10000. Does one really count on what has proved true in so many cases having to hold in these cases too? Or is it not rather that in making the arithmetical assumption we have not yet committed ourselves _at all_?
 
 ### [Ms-125](/ms-125/#16r.2) <span class="fac">[16r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/16r.webp)</span>
 
@@ -176,7 +176,7 @@ One is tempted to explain: first of all, do the _simplest_ thing (if the rule is
 
 ### [Ms-125](/ms-125/#16r.3+16v.1+17r.1) <span class="fac">[16r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/16r.webp),[16v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/16v.webp),[17r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/17r.webp)</span>
 
-The numbers are shapes (I do not mean the number signs), and arithmetic tells us about the properties of these shapes. But the difficulty is that the properties of the shapes are _possibilities_; not the shape-like properties of things that have the shape. And these possibilities turn out to be physical or psychological possibilities (of decomposition, composition, etc.). The shapes, however, play (only) the role of images that are used in such and such a way. It is not properties of shapes that we give, but transformations of shapes, presented as paradigms.
+The numbers are shapes (I do not mean the number signs), and arithmetic tells us about the properties of these shapes. But the difficulty is that the properties of the shapes are _possibilities_; not the properties of things that have the shape insofar as those properties concern their shape. And these possibilities in turn turn out to be physical or psychological possibilities (of decomposition, composition, etc.). The shapes, however, play (only) the role of images that one uses in such and such a way. It is not properties of shapes that we give, but transformations of shapes, presented as paradigms of some kind.
 
 ### [Ms-125](/ms-125/#17r.2+17r.3) <span class="fac">[17r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/17r.webp),[17r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/17r.webp)</span>
 
@@ -188,11 +188,11 @@ You lead him to the decision to adopt this image. And that is done through proof
 
 ### [Ms-125](/ms-125/#17v.2) <span class="fac">[17v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/17v.webp)</span>
 
-The image of composition _is_ not composition; the image of decomposition _is_ not decomposition; the image of fitting is not fitting. But these images are of the utmost meaning. _This is what it looks like_ when something is composed; when something is decomposed; and so on.
+The image of composition _is_ not composition; the image of decomposition is not decomposition; the image of fitting is not fitting. But these images are of the utmost importance. _This is what it looks like_ when something is composed; when something is decomposed; and so on.
 
 ### [Ms-125](/ms-125/#18r.1) <span class="fac">[18r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/18r.webp)</span>
 
-<span class="series-number">13</span> What if animals or crystals had such beautiful properties as numbers? There would be, for example, a series of shapes, each one larger than the other by one unit.
+<span class="series-number">13</span> What if animals or crystals had such beautiful properties as numbers? There would be, for example, a series of shapes, each one a unit larger than the preceding one.
 
 ### [Ms-125](/ms-125/#18r.2+18v.1) <span class="fac">[18r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/18r.webp),[18v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/18v.webp)</span>
 
@@ -200,7 +200,7 @@ I would like to be able to show how it is that mathematics now appears to us as 
 
 ### [Ms-125](/ms-125/#18v.2) <span class="fac">[18v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/18v.webp)</span>
 
-But could one not study transformations of animal shapes (for example)? But how ‘study’? I mean: could it not be useful to demonstrate transformations of animal shapes? And yet this would not be a branch of zoology.
+But could one not study transformations of animal shapes (for example)? But how ‘study’? I mean: could it not be useful to show oneself transformations of animal shapes? And yet this would not be a branch of zoology. –
 
 ### [Ms-125](/ms-125/#18v.3+19r.1) <span class="fac">[18v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/18v.webp),[19r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/19r.webp)</span>
 
@@ -230,7 +230,7 @@ The idea of a theorem in pure mathematics may be completely foreign to them. The
 
 ### [Ms-125](/ms-125/#29r.2+29v.1) <span class="fac">[29r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/29r.webp),[29v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/29v.webp)</span>
 
-But if they now multiply, for example, will they not arrive at a theorem stating that the result of the multiplication is the same no matter how the factors are swapped? This will not be a primary symbolic rule, nor will it be a theorem of their physics. Well, they do not _need_ to arrive at such a theorem—even if they allow the factors to be swapped.
+But if they now multiply, for example, will they not arrive at a sentence stating that the result of the multiplication is the same no matter how one swaps the factors? This will not be a primary rule for signs, nor will it be a sentence of their physics. Well, they do not _need_ to arrive at such a sentence—even if they allow the factors to be swapped.
 
 ### [Ms-125](/ms-125/#29v.2+30r.1) <span class="fac">[29v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/29v.webp),[30r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/30r.webp)</span>
 
@@ -242,7 +242,7 @@ For these people, the focus of mathematics lies _entirely_ in _action_.
 
 ### [Ms-125](/ms-125/#30r.3) <span class="fac">[30r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/30r.webp)</span>
 
-<span class="series-number">16</span> But is that possible? Is it possible that they do not address the commutative law (for example) as _a proposition_?
+<span class="series-number">16</span> But is that possible? Is it possible that they do not speak of the commutative law (for example) as a _sentence_?
 
 ### [Ms-125](/ms-125/#30r.4+30v.1) <span class="fac">[30r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/30r.webp),[30v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/30v.webp)</span>
 
@@ -250,7 +250,7 @@ I want to say: These people should not come to the conclusion that they are maki
 
 ### [Ms-125](/ms-125/#30v.2+31r.1) <span class="fac">[30v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/30v.webp),[31r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/31r.webp)</span>
 
-Question: Must they make mathematical discoveries as discoveries? What are they missing if they do not make them? Could they (e.g.) use the proof of the commutative law, but without the notion that it culminates in a _theorem_, that it thus has a result somehow comparable to their physical theorems?
+Question: Must they make mathematical discoveries as discoveries? What are they missing if they do not make any? Could they (e.g.) use the proof of the commutative law, but without the notion that it culminates in a _sentence_, that it thus has a result somehow comparable to the sentences of their physics?
 
 ### [Ms-125](/ms-125/#31r.2+31v.1) <span class="fac">[31r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/31r.webp),[31v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/31v.webp)</span>
 
@@ -264,11 +264,11 @@ considered once as 4 rows of 5 points, once as 5 columns of 4 points, could conv
 
 April 6, 1942
 
-A glance at the template and the stones convinces him that he will be able to lay out the figure with them; that is, he _sets_ about laying them out.
+A glance at the template and the stones convinces him that he will be able to lay out the figure with them; that is, he then _sets about_ laying it out.
 
 ### [Ms-125](/ms-125/#31v.4+32r.1+32r.2+32v.1) <span class="fac">[31v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/31v.webp),[32r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/32r.webp),[32r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/32r.webp),[32v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/32v.webp)</span>
 
-‘Yes, but only if the stones do not change? – If they do not change and if we do not make an incomprehensible mistake, or stones disappear unnoticed or are added.’ But it is essential that the figure can always be laid out with the stones! What would happen if it could not be laid out?’ – Perhaps we would then consider ourselves insane. But – what then? – Perhaps we would also accept the matter as it is. And then Frege would say: “Here we have a new kind of madness.”
+‘Yes, but only if the stones do not change? – If they do not change and if we make no incomprehensible mistake and no stones disappear or are added unnoticed. ‘But it is essential that the figure can in fact always be laid out with the stones! What would happen if it could not be laid out?’ – Perhaps we would then consider ourselves insane. But – what then? – Perhaps we would also accept the matter as it is. And then Frege would say: “Here we have a new kind of madness.”
 
 ### [Ms-125](/ms-125/#32v.2) <span class="fac">[32v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/32v.webp)</span>
 
@@ -276,7 +276,7 @@ A glance at the template and the stones convinces him that he will be able to la
 
 ### [Ms-125](/ms-125/#32v.3+33r.1) <span class="fac">[32v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/32v.webp),[33r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/33r.webp)</span>
 
-<span class="series-number">19</span> Those people whose mathematics is only such a technique should also recognize proofs that convince them of the usability of a sign technique.
+<span class="series-number">19</span> (Those) people whose mathematics is only such a technique should also recognize proofs that convince them of the usability of a sign technique.
 
 ### [Ms-125](/ms-125/#33r.2+33v.1) <span class="fac">[33r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/33r.webp),[33v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/33v.webp)</span>
 
@@ -284,15 +284,15 @@ A glance at the template and the stones convinces him that he will be able to la
 
 ### [Ms-125](/ms-125/#33v.2) <span class="fac">[33v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/33v.webp)</span>
 
-The calculation would then be like a diagram that the machine writes down.
+The calculation would then be like a diagram that a part of the machine writes down.
 
 ### [Ms-125](/ms-125/#33v.3) <span class="fac">[33v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/33v.webp)</span>
 
-<span class="series-number">21</span> And that brings me to the fact that a picture can very well convince us that a certain part of a mechanism will move in a certain way when the mechanism is set in motion.
+<span class="series-number">21</span> And that prompts the thought that a picture can very well convince us that a certain part of a mechanism will move in such and such a way when one sets the mechanism in motion.
 
 ### [Ms-125](/ms-125/#34r.1) <span class="fac">[34r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/34r.webp)</span>
 
-Such an image (or a series of images) acts as proof. For example, I could illustrate how point _x_ of the mechanism
+Such an image (or a series of images) has the effect of a proof. For example, I could show by construction how point _x_ of the mechanism
 
 ![](../graphics/125,34r.svg)
 
@@ -300,7 +300,7 @@ will move.
 
 ### [Ms-125](/ms-125/#34r.2) <span class="fac">[34r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/34r.webp)</span>
 
-Isn’t it _strange_ that it is not immediately clear _how_ the image of the period in division convinces us of the recurrence of the sequence of numbers?
+Isn’t it _strange_ that it is not immediately clear _how_ the image of the repeating block in division convinces us that the sequence of digits will recur?
 
 ### [Ms-125](/ms-125/#34v.3) <span class="fac">[34v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/34v.webp)</span>
 
@@ -324,15 +324,15 @@ The dual nature of the mathematical proposition—as _a law_ and as _a rule_.
 
 ### [Ms-125](/ms-125/#39v.4+40r.1) <span class="fac">[39v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/39v.webp),[40r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/40r.webp)</span>
 
-<span class="series-number">24</span> Yes – it seems: if our memory functioned differently, then we could not calculate as we do. But could we then give definitions as we do; speak and write as we do? How, however, can we express the foundation of our language through sentences of experience?
+<span class="series-number">24</span> Yes – it seems: if our memory functioned differently, then we could not calculate as we do. But could we then give definitions as we do; speak and write as we do? How, however, can we express the foundation of our language through empirical propositions?!
 
 ### [Ms-125](/ms-125/#40r.2+40v.1) <span class="fac">[40r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/40r.webp),[40v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/40v.webp)</span>
 
-<span class="series-number">25</span> Suppose that a division, if carried out completely, would not lead to the same result as copying the period. This could be due, for example, to the fact that we alter the rules of calculation without being conscious of it. (But it could also be due to the fact that we copy differently.)
+<span class="series-number">25</span> Suppose that a division, if carried out completely, would not lead to the same result as copying the period. This could be due, for example, to the fact that we alter the little rules of calculation without being conscious of it. (But it could also be due to the fact that we copy differently.)
 
 ### [Ms-125](/ms-125/#40v.2+41r.1) <span class="fac">[40v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/40v.webp),[41r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/41r.webp)</span>
 
-<span class="series-number">26</span> What is the difference between _not_ calculating and calculating _incorrectly_? – Or: is there a _clear_ distinction between _not_ measuring time and measuring it _incorrectly_? Between not knowing how to measure time and doing so incorrectly?
+<span class="series-number">26</span> What is the difference between _not_ calculating and calculating _incorrectly_? – Or: is there a _sharp_ boundary between _not_ measuring time and measuring it _incorrectly_? Between knowing no way of measuring time and knowing an incorrect one?
 
 ### [Ms-125](/ms-125/#41r.2) <span class="fac">[41r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/41r.webp)</span>
 
@@ -344,15 +344,15 @@ The dual nature of the mathematical proposition—as _a law_ and as _a rule_.
 
 ### [Ms-125](/ms-125/#41v.2) <span class="fac">[41v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/41v.webp)</span>
 
-<span class="series-number">29</span> The limit of empiricism is _conceptualization_.
+<span class="series-number">29</span> The limit of empirical inquiry – is _concept formation_.
 
 ### [Ms-125](/ms-125/#41v.3+42r.1) <span class="fac">[41v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/41v.webp),[42r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/42r.webp)</span>
 
-What transition do I make from “it will be so” to “it _must_ be so”? I form a different concept. One that includes what was not there before. When I say: “If these derivations are equal, then …”, I thus reformulate my concept of equality.
+What transition do I make from “it will be so” to “it _must_ be so”? I form a different concept. One that includes what was not included before. When I say: “If these derivations are equal, then _must_ …”, I thus reshape my concept of equality.
 
 ### [Ms-125](/ms-125/#42r.2+42v.1) <span class="fac">[42r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/42r.webp),[42v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/42v.webp)</span>
 
-But what if someone now says: “I am not conscious of these _two_ processes; I am only conscious of empiricism, not of concept formation and concept transformation independent of it; everything seems to me to be in the service of empiricism.”? In other words: we do not seem to become more or less rational, or to change the form of our thinking, so that _what we call “thinking”_ changes as a result. We seem only to adapt it constantly to experience.
+But what if someone now says: “I am not conscious of these _two_ processes; I am only conscious of empirical inquiry, not of concept formation and concept transformation independent of it; everything seems to me to be in the service of empirical inquiry.”? In other words: we do not seem to become more rational at one time and less rational at another, or to change the form of our thinking, so that _what we call “thinking”_ changes as a result. We seem only to adapt it constantly to experience.
 
 ### [Ms-125](/ms-125/#42v.2+43r.1) <span class="fac">[42v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/42v.webp),[43r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/43r.webp)</span>
 
@@ -376,7 +376,7 @@ Yes, even if I have moved from one concept formation to another, the old concept
 
 ### [Ms-125](/ms-125/#44v.2) <span class="fac">[44v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/44v.webp)</span>
 
-Can I say: “A proof brings us to a certain decision, namely to accept a certain concept formation”?
+Can I say: “A proof brings us to a certain decision, namely to adopt a particular way of forming concepts”??
 
 ### [Ms-125](/ms-125/#45r.2) <span class="fac">[45r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/45r.webp)</span>
 
@@ -384,7 +384,7 @@ Do not see the proof as a process that _compels_ you, but rather one that _guide
 
 ### [Ms-125](/ms-125/#45v.1) <span class="fac">[45v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/45v.webp)</span>
 
-But how is it that he guides _each_ of us in such a way that we are uniformly influenced by him? Well, how is it that we _count_ in unison? ‘We are simply trained that way,’ one might say, ‘and the uniformity thus produced is perpetuated by the proofs.’
+But how is it that he guides _each_ of us in such a way that we are influenced by him alike? Well, how is it that we _count_ in agreement? ‘We are simply trained that way,’ one might say, ‘and the agreement thus produced continues through the proofs.’
 
 ### [Ms-125](/ms-125/#45v.2+46r.1) <span class="fac">[45v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/45v.webp),[46r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/46r.webp)</span>
 
@@ -396,7 +396,7 @@ By recognizing a sentence as self-evident, we also free it from all responsibili
 
 ### [Ms-125](/ms-125/#46v.2) <span class="fac">[46v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/46v.webp)</span>
 
-During the proof, our view is changed – and the fact that this is connected with experiences does not matter.
+During the proof, our view is changed – and the fact that this is connected with experiences does not detract from that.
 
 ### [Ms-125](/ms-125/#46v.3) <span class="fac">[46v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/46v.webp)</span>
 
@@ -408,15 +408,15 @@ Our view is remodeled.
 
 ### [Ms-125](/ms-125/#47r.2) <span class="fac">[47r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/47r.webp)</span>
 
-The proof, as it were, channels our experiences in certain ways. Whoever has tried this again and again gives up the attempt after seeing the proof.
+The proof, as it were, channels our experiences in certain ways. Someone who has tried such and such again and again gives up the attempt on the strength of the proof.
 
 ### [Ms-125](/ms-125/#47r.3+47v.1) <span class="fac">[47r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/47r.webp),[47v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/47v.webp)</span>
 
-Someone attempts to assemble a certain picture out of stones. He now sees a model in which a _part_ of that picture appears to have been assembled from all his stones, and he gives up his attempt. The model was the _proof_ that his undertaking is impossible.
+Someone attempts to assemble a certain picture out of stones. He now sees a model in which a _part_ of that picture is shown assembled from all his stones, and he gives up his attempt. The model was the _proof_ that his undertaking is impossible.
 
 ### [Ms-125](/ms-125/#47v.2+48r.1) <span class="fac">[47v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/47v.webp),[48r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/48r.webp)</span>
 
-Even the model, as well as the one that shows him that he will be able to assemble a picture from these stones, changes his _conception_. For, one might say, he has never before viewed the assembly of this picture from these stones in this way.
+This model too, like the one that shows him that he will be able to assemble a picture from these stones, changes his _conception_. For, one might say, he has never before viewed the assembly of this picture from these stones in this way.
 
 ### [Ms-125](/ms-125/#48r.2+48v.1) <span class="fac">[48r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/48r.webp),[48v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/48v.webp)</span>
 
@@ -428,11 +428,11 @@ Must one not distinguish here between thought and the practical success of thoug
 
 ### [Ms-125](/ms-125/#48v.3+49r.1) <span class="fac">[48v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/48v.webp),[49r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/49r.webp)</span>
 
-<span class="series-number">32</span> “… those who do not, like us, immediately grasp certain truths, but perhaps rely on the lengthy path of induction,” says Frege. But what interests me is the immediate grasping, whether it is of a truth or of a falsehood. I ask: what is the characteristic behaviour of people who ‘immediately grasp’ something – whatever the practical success of this grasping may be?
+<span class="series-number">32</span> “… those who do not, like us, immediately grasp certain truths, but perhaps have to take the lengthy path of induction,” says Frege. But what interests me is the immediate grasping, whether it is of a truth or of a falsehood. I ask: what is the characteristic behaviour of people who ‘immediately grasp’ something – whatever the practical success of this grasping may be?
 
 ### [Ms-125](/ms-125/#49v.1) <span class="fac">[49v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/49v.webp)</span>
 
-I am not interested in the immediate grasping of a truth, but in the phenomenon of immediate grasping. Not (exactly) as a particular mental phenomenon, but as a phenomenon in the actions of people.
+I am not interested in the immediate grasping of a truth, but in the phenomenon of immediate grasping. Not (to be sure) as a particular mental phenomenon, but as a phenomenon in the actions of people.
 
 ### [Ms-125](/ms-125/#49v.2+50r.1) <span class="fac">[49v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/49v.webp),[50r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/50r.webp)</span>
 
@@ -440,7 +440,7 @@ I am not interested in the immediate grasping of a truth, but in the phenomenon 
 
 ### [Ms-125](/ms-125/#50r.2) <span class="fac">[50r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/50r.webp)</span>
 
-Imagine that the proof were a poem, or a play. Can seeing such a thing not bring me anything?
+Imagine that the proof were a work of imaginative literature, indeed a play. Can watching such a thing lead me to nothing at all?
 
 ### [Ms-125](/ms-125/#50r.3+50v.1) <span class="fac">[50r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/50r.webp),[50v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/50v.webp)</span>
 
@@ -508,7 +508,7 @@ Is the proof not a flimsy reason to give up the search for a construction of the
 
 ### [Ms-125](/ms-125/#55v.2) <span class="fac">[55v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/55v.webp)</span>
 
-The effect of the proof is that one plunges into the new rule.
+Let the effect of the proof be that [one] plunges into the new rule.
 
 ### [Ms-125](/ms-125/#56r.1+56v.1) <span class="fac">[56r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/56r.webp),[56v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/56v.webp)</span>
 
@@ -530,17 +530,17 @@ A person is _trapped_ in a room if the door is unlocked and opens inward, but he
 
 ### [Ms-125](/ms-125/#59v.2+60r.1) <span class="fac">[59v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/59v.webp),[60r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/60r.webp)</span>
 
-<span class="series-number">39</span> The sentences “a = a”, “p ⊃ p”, “The word ‘Bismarck’ has 8 letters”, “There is no reddish-green”, are all self-evident & sentences about the essence: what do they have in common? They are obviously each of a different kind & of different use. The penultimate one is most similar to an empirical sentence. And it is understandable that one can call it an a priori synthetic sentence. One can say: if one does not _keep_ the number series together with the letter series, one cannot know how many letters the word has.
+<span class="series-number">39</span> The sentences “a = a”, “p ⊃ p”, “The word ‘Bismarck’ has 8 letters”, “There is no reddish-green”, are all self-evident & sentences about the essence: what do they have in common? They are obviously each of a different kind & of different use. The penultimate one is most similar to an empirical sentence. And it is understandable that one can call it an a priori synthetic sentence. One can say: if one does not _match up_ the number series with the letter series, one cannot know how many letters the word has.
 
 ### [Ms-125](/ms-125/#60v.2) <span class="fac">[60v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/60v.webp)</span>
 
 <span class="series-number">40</span> September 15, 1942
 
-A figure derived from another according to a rule. (Approximately the reversal of the theme.)
+A figure derived from another according to a rule. (For instance, the inversion of the theme.)
 
 ### [Ms-125](/ms-125/#60v.3) <span class="fac">[60v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/60v.webp)</span>
 
-Then the result is set as equivalent to the operation.
+Then the result posited as the equivalent of the operation.
 
 ### [Ms-125](/ms-125/#60v.4) <span class="fac">[60v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/60v.webp)</span>
 
@@ -560,7 +560,7 @@ But because they are synthetic (in this sense), they are no less a priori. One c
 
 ### [Ms-127](/ms-127/#13.2) <span class="fac">[13\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/13.webp)</span>
 
-The distribution of prime numbers would be an ideal example of what one might call synthetic a priori, because one can say that it can in any case not be found through an analysis of the concept of prime number.
+The distribution of prime numbers would be an ideal example of what one might call synthetic a priori, because one can say that, in any case, it cannot be found by analysing the concept of a prime number.
 
 ### [Ms-125](/ms-125/#62v.1+63r.1+63v.1) <span class="fac">[62v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/62v.webp),[63r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/63r.webp),[63v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/63v.webp)</span>
 
@@ -580,7 +580,7 @@ But according to what principle is something recognized as a new proof? Or rathe
 
 ### [Ms-125](/ms-125/#65v.2) <span class="fac">[65v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/65v.webp)</span>
 
-We are, of _course_, also convinced that when repeatedly calculating, we will reproduce the image of the calculation. –
+We are, of _course_, also convinced that when we repeat the calculation, we will reproduce the image of the calculation. –
 
 ### [Ms-125](/ms-125/#69r.2+69v.1) <span class="fac">[69r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/69r.webp),[69v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/69v.webp)</span>
 
@@ -594,9 +594,9 @@ You _find_ a new physiognomy. You can, for example, _remember_ it now or copy it
 
 ### [Ms-125](/ms-125/#69v.3+70r.1) <span class="fac">[69v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/69v.webp),[70r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/70r.webp)</span>
 
-A _new_ form has been found, constructed. But it is used to give a new concept together with the old one:
+A _new_ form has been found, constructed. But it is used together with the old form to give a new concept:
 
-One changes the concept so that this _must_ come out.
+One changes the concept so that this _must_ have come out.
 
 ### [Ms-125](/ms-125/#70r.3+70v.1) <span class="fac">[70r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/70r.webp),[70v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/70v.webp)</span>
 
@@ -604,11 +604,11 @@ I do not find the result; rather, I find that I arrive at it.
 
 ### [Ms-125](/ms-125/#70v.2) <span class="fac">[70v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/70v.webp)</span>
 
-And it is not an empirical fact that _this_ path begins and ends there; rather, that I have gone this path, or a path to this end.
+And what is an empirical fact is not that _this_ path begins here and ends there, but that I have taken this path, or a path to this end.
 
 ### [Ms-125](/ms-125/#70v.3) <span class="fac">[70v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/70v.webp)</span>
 
-<span class="series-number">48</span> But could one not say that the _rules_ lead this way, even if no one goes it?
+<span class="series-number">48</span> But could one not say that the _rules_ lead along this path, even if no one were to follow it?
 
 ### [Ms-125](/ms-125/#71r.1+71v.1) <span class="fac">[71r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/71r.webp),[71v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/71v.webp)</span>
 
@@ -620,7 +620,7 @@ I want to say: the working of the mathematical machine is only the _image_ of th
 
 ### [Ms-125](/ms-125/#72r.2) <span class="fac">[72r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/72r.webp)</span>
 
-The _rule_ does not work, because whatever happens according to the rule is an interpretation of the rule.
+The rule does not _work_, because whatever happens according to the rule is an interpretation of the rule.
 
 ### [Ms-125](/ms-125/#72r.3+72v.1) <span class="fac">[72r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/72r.webp),[72v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/72v.webp)</span>
 
@@ -636,11 +636,11 @@ It is strange that I am supposed to be able to read a sentence from an _image_.
 
 ### [Ms-125](/ms-125/#72v.3) <span class="fac">[72v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/72v.webp)</span>
 
-But the sentence is not about the image I see. It does not say that this and that can be seen in this image. Nor does it say what the reality of the mechanism will be, although it implies this.
+But the sentence is not about the image I see. It does not say that this and that can be seen in this image. Nor does it say what the actual mechanism will do, although it hints at this.
 
 ### [Ms-125](/ms-125/#73r.1) <span class="fac">[73r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/73r.webp)</span>
 
-But could I also produce other drawings of the movement of the mechanism if its parts do not change? That is to say, am I not _compelled_ to accept precisely this as a picture of the movement, _under these conditions_?
+But could I also produce other drawings of the movement of the mechanism if the parts of the movement do not change? That is to say, am I not _compelled_ to accept precisely this as a picture of the movement, _under these conditions_?
 
 ### [Ms-125](/ms-125/#73r.2+73v.1) <span class="fac">[73r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/73r.webp),[73v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/73v.webp)</span>
 
@@ -656,11 +656,11 @@ What if one said: Whoever reverses the sequence 1 2 3, _learns_ about it, that w
 
 ### [Ms-126](/ms-126/#13.1) <span class="fac">[13\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/13.webp)</span>
 
-Now, does the person who learns this have _two_ impressions? One of them is that the sequence is _reversed_, the other is that 3 2 1 emerges? And could he not have the experience, the impression, that 1 2 3 is reversed, and yet still not have the impression that 3 2 1 emerges? Perhaps one would say: “only through some strange illusion.” –
+Now, does the person who learns this have _two_ impressions? One that the sequence is _reversed_, the other that 3 2 1 emerges? And could he fail to have the experience, the impression, that 1 2 3 is reversed, and yet not have the one that 3 2 1 emerges? Perhaps one would say: “only through some strange illusion”. –
 
 ### [Ms-126](/ms-126/#13.2+14.1) <span class="fac">[13\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/13.webp),[14\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/14.webp)</span>
 
-Why can't one say that one learns that formal sentence from experience – because one only calls it experience when this process leads to this result. The experience that one has in mind already consists of this process with this result.
+Why one cannot really say that one learns that formal sentence from experience – because one only calls it this experience when this process leads to this result. The experience that one has in mind already consists of this process with this result.
 
 ### [Ms-126](/ms-126/#14.2) <span class="fac">[14\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/14.webp)</span>
 
@@ -668,15 +668,15 @@ Therefore, it is more like the experience: seeing a picture.
 
 ### [Ms-126](/ms-126/#14.3+15.1+16.1) <span class="fac">[14\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/14.webp),[15\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/15.webp),[16\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/16.webp)</span>
 
-Can a sequence of letters have two reversals? For example, one acoustic and one optical reversal. Suppose I explain to someone what the reversal of a word on paper is, what is called. And now it turns out that he has an acoustic reversal of the word, i.e., something that he would like to call, but that does not quite correspond to the written sequence of letters. So that one can say: he hears _that_ as the reversal of the word. As if the word were distorted when reversed. And this could happen, for example, if he pronounces the word and its reversal fluently, as opposed to the case when he spells it out. Or the reversal might seem different if he pronounces the word in _one_ go, both forward and backward.
+Can a sequence of letters have two reversals? For example, one acoustic and one optical reversal. Suppose I explain to someone what the reversal of a word on paper is, what one calls the reversal. And now it turns out that he has an acoustic reversal of the word, i.e., something that he would like to call the reversal, but that does not quite agree with the written sequence of letters. So that one can say: he hears _that_ as the reversal of the word. As if the word became distorted for him as he reversed it. And this could happen, for example, if he pronounces the word and its reversal fluently, as opposed to the case when he spells it out. Or the reversal might seem different if he pronounces the word in _one_ go, both forward and backward.
 
 ### [Ms-126](/ms-126/#16.2) <span class="fac">[16\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/16.webp)</span>
 
-It would be possible that one does not immediately recognize the exact mirror image of a profile after seeing it as being the same and only rotated in the other direction, but that, in order to create the impression of the exact reversal, the profile would have to be somewhat altered in its dimensions.
+It might be that, on seeing the exact mirror image of a profile immediately after seeing the profile itself, one would never judge it to be the same profile merely turned to face the other way, but that, in order to create the impression of the exact reversal, the profile would have to be somewhat altered in its dimensions.
 
 ### [Ms-126](/ms-126/#17.1) <span class="fac">[17\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/17.webp)</span>
 
-I want to say that one cannot say: we may doubt the correct reversal of a long word, for example, but we _know_ that the word has only _one_ reversal.
+I want to say that one cannot say: we may be unsure what the correct reversal of, for example, a long word is, but we _know_ that the word has only _one_ reversal.
 
 ### [Ms-126](/ms-126/#17.2) <span class="fac">[17\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/17.webp)</span>
 
@@ -684,7 +684,7 @@ I want to say that one cannot say: we may doubt the correct reversal of a long w
 
 ### [Ms-125](/ms-125/#75r.2) <span class="fac">[75r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/75r.webp)</span>
 
-<span class="series-number">51</span> Imagine a machine that is ‘constructed’ to reverse a sequence of letters. And now the statement that the result in the case of
+<span class="series-number">51</span> Imagine a machine that ‘is so constructed’ that it reverses a sequence of letters. And now the sentence that the result in the case of
 
 ABER
 
@@ -692,19 +692,19 @@ is REBA. –
 
 ### [Ms-125](/ms-125/#76r.2+76v.1) <span class="fac">[76r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/76r.webp),[76v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/76v.webp)</span>
 
-The rule, as it is truly intended, seems to be a driving force that reverses an ideal series—whatever a person might do with a real series. This, then, is the mechanism that must serve as the standard, as the ideal, for reality.
+The rule, as it is truly intended, seems to be a driving force that reverses an ideal series _in this way_—whatever a person might do with a real series. This, then, is the mechanism that must serve as the standard, as the ideal, for the real mechanism.
 
 ### [Ms-125](/ms-125/#76v.2+77r.1) <span class="fac">[76v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/76v.webp),[77r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/77r.webp)</span>
 
-And that is understandable. For if the result of the reversal becomes the criterion for whether the series was really reversed, & we express this in such a way that we imitate it with an ideal machine, then this machine must _infallibly_ produce this result.
+And that is understandable. For if the result of the reversal becomes the criterion for whether the series was really reversed, & we express this by doing it as an ideal machine does, then this machine must _infallibly_ produce this result.
 
 ### [Ms-125](/ms-125/#77r.2) <span class="fac">[77r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/77r.webp)</span>
 
-<span class="series-number">52</span> Can one say that the concepts which mathematics creates are a convenience, that it would essentially be possible without them?
+<span class="series-number">52</span> Can one now say that the concepts which mathematics creates are a convenience, that one could, in essentials, manage without them too?
 
 ### [Ms-125](/ms-125/#77r.3) <span class="fac">[77r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/77r.webp)</span>
 
-First of all, the assumption of these concepts expresses the _certain_ expectation of certain experiences.
+First of all, the adoption of these concepts expresses a _confident_ expectation of certain experiences.
 
 ### [Ms-125](/ms-125/#77v.1) <span class="fac">[77v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/77v.webp)</span>
 
@@ -716,11 +716,11 @@ And what we expect with certainty is essential for our whole life.
 
 ### [Ms-125](/ms-125/#77v.3+78r.1) <span class="fac">[77v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/77v.webp),[78r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/78r.webp)</span>
 
-<span class="series-number">53</span> Why then shouldn’t I say that mathematical sentences express precisely those specific expectations, i.e., those experiences? Just because they don’t. The assumption of a concept is a measure I might not take if I didn’t expect certain facts to occur with certainty; but that doesn’t mean that establishing this measure is equivalent to expressing the expectations.
+<span class="series-number">53</span> Why then shouldn’t I say that mathematical sentences express precisely those specific expectations, i.e., those experiences? Just because they don’t. Adopting a concept is a step I might not take if I did not expect with certainty that certain facts would occur; but it does not follow that fixing this standard is equivalent to expressing the expectations.
 
 ### [Ms-125](/ms-125/#78r.2+78v.1+79r.1) <span class="fac">[78r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/78r.webp),[78v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/78v.webp),[79r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/79r.webp)</span>
 
-<span class="series-number">54</span> It is difficult to place the body of facts on the correct plane: to consider the given as given. It is difficult to arrange the body differently than one is accustomed to seeing it. A table in a cluttered room may always lie on its tabletop, for reasons of saving space, for example. I have always seen the body of facts arranged _this way_, for various reasons; and now I am supposed to look at something other than its beginning and something other than its end. That is difficult. It, as it were, does not want to stand like that, unless one supports it in this position with other devices.
+<span class="series-number">54</span> It is difficult to place the body of facts on the right face: to consider the given as given. It is difficult to set the body up differently from the way one is accustomed to seeing it. A table in a storage room may always lie on its tabletop, to save space, for example. So I have always seen the body of facts set up _this way_, for various reasons; and now I am supposed to regard something else as its beginning and something else as its end. That is difficult. It does not, as it were, want to stand like that unless one supports it in this position with other devices.
 
 ![](../graphics/125,79r.svg)
 
@@ -730,11 +730,11 @@ And what we expect with certainty is essential for our whole life.
 
 ### [Ms-127](/ms-127/#83.2) <span class="fac">[83\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/83.webp)</span>
 
-<span class="series-number">56</span> The contradiction. Why precisely _this_ one ghost? That is very suspicious.
+<span class="series-number">56</span> The contradiction. Why precisely this _one_ ghost? That is very suspicious.
 
 ### [Ms-127](/ms-127/#83.3) <span class="fac">[83\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/83.webp)</span>
 
-Why should a calculation carried out for a practical purpose, which yields a contradiction, not say to me: “Do as you please; the calculation does not decide that.”?
+Why should a calculation that is carried out for a practical purpose and yields a contradiction not say to me: “Do as you please; I, the calculation, do not decide that.”?
 
 ### [Ms-127](/ms-127/#83.4) <span class="fac">[83\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/83.webp)</span>
 
@@ -744,7 +744,7 @@ The contradiction could be understood as a hint from the gods that I should act 
 
 <span class="series-number">57</span> 04.03.1944
 
-“Why shouldn't there be a contradiction in mathematics?” – Well, why shouldn't there be one in our simple language-games? (Surely there is a connection.) Is this then a fundamental law that governs all conceivable language-games?
+“Why shouldn’t a contradiction be allowed in mathematics?” – Well, why isn’t one allowed in our simple language-games? (Surely there is a connection.) Is this then a fundamental law that governs all conceivable language-games?
 
 ### [Ms-127](/ms-127/#81.2) <span class="fac">[81\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/81.webp)</span>
 
@@ -768,7 +768,7 @@ So one can say: “If he did not utter that sentence without thinking, – then 
 
 ### [Ms-125](/ms-125/#67r.2+67v.1) <span class="fac">[67r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/67r.webp),[67v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/67v.webp)</span>
 
-<span class="series-number">59</span> Why should one not regard the Russellian contradiction as something super-propositional, something that towers above the sentences and looks at both sides (like a Janus head). N.B.: the sentence F(F) – in which F(ξ) = ~ξ(ξ) – contains no variables and could therefore be regarded as something super-logical, as something untouchable, whose negation simply asserts itself again. Yes, could one not even begin logic with this contradiction? And, as it were, descend from it to the sentences.
+<span class="series-number">59</span> Why should one not regard the Russellian contradiction as something super-propositional, something that towers above the sentences and looks both ways (like a Janus head). N.B.: the sentence F(F) – in which F(ξ) = ~ξ(ξ) – contains no variables and could therefore be regarded as something super-logical, as something untouchable, whose negation simply asserts that very thing again. Yes, could one not even begin logic with this contradiction? And, as it were, descend from it to the sentences.
 
 ### [Ms-125](/ms-125/#68r.1) <span class="fac">[68r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/68r.webp)</span>
 
