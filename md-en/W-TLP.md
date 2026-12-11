@@ -750,13 +750,13 @@ Accidental are the features which are due to a particular way of producing the p
 
 ### [Ts-204](/ts-204/#10ar.2) <span class="fac">[10ar\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/10ar.webp)</span>
 
-<span class="series-number">3.341̇</span> The essential in a proposition is therefore that which is common to all propositions which can express the same sense.
+<span class="series-number">3.341</span> The essential in a proposition is therefore that which is common to all propositions which can express the same sense.
 
 And in the same way in general the essential in a symbol is that which all symbols which can fulfil the same purpose have in common.
 
 ### [Ts-204](/ts-204/#10ar.3) <span class="fac">[10ar\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/10ar.webp)</span>
 
-<span class="series-number">3.341̇1̇</span> One could therefore say the real name is that which all symbols, which signify an object, have in common. It would then follow, step by step, that no sort of composition was essential for a name.
+<span class="series-number">3.3411</span> One could therefore say the real name is that which all symbols, which signify an object, have in common. It would then follow, step by step, that no sort of composition was essential for a name.
 
 ### [Ts-204](/ts-204/#10ar.4) <span class="fac">[10ar\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/10ar.webp)</span>
 
@@ -764,7 +764,7 @@ And in the same way in general the essential in a symbol is that which all symbo
 
 ### [Ts-204](/ts-204/#10ar.5) <span class="fac">[10ar\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/10ar.webp)</span>
 
-<span class="series-number">3.3421̇</span> A particular method of symbolizing may be unimportant, but it is always important that this is a _possible_ method of symbolizing. And this happens as a rule in philosophy: The single thing proves over and over again to be unimportant, but the possibility of every single thing reveals something about the nature of the world.
+<span class="series-number">3.3421</span> A particular method of symbolizing may be unimportant, but it is always important that this is a _possible_ method of symbolizing. And this happens as a rule in philosophy: The single thing proves over and over again to be unimportant, but the possibility of every single thing reveals something about the nature of the world.
 
 ### [Ts-204](/ts-204/#10ar.6) <span class="fac">[10ar\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/10ar.webp)</span>
 
@@ -776,7 +776,7 @@ And in the same way in general the essential in a symbol is that which all symbo
 
 ### [Ts-204](/ts-204/#10ar.8+10av.1) <span class="fac">[10ar\[8\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/10ar.webp),[10av\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/10av.webp)</span>
 
-<span class="series-number">3.3441̇</span> We can, for example, express what is common to all notations for the truth-functions as follows: It is common to them that they all, for example, _can be replaced_ by the notations of “~p” (not p) and “pvq” (p or q). (Herewith is indicated the way in which a special possible notation can give us general information.)
+<span class="series-number">3.3441</span> We can, for example, express what is common to all notations for the truth-functions as follows: It is common to them that they all, for example, _can be replaced_ by the notations of “~p” (not p) and “pvq” (p or q). (Herewith is indicated the way in which a special possible notation can give us general information.)
 
 ### [Ts-204](/ts-204/#10av.2) <span class="fac">[10av\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/10av.webp)</span>
 
@@ -788,11 +788,11 @@ And in the same way in general the essential in a symbol is that which all symbo
 
 ### [Ts-204](/ts-204/#10av.4) <span class="fac">[10av\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/10av.webp)</span>
 
-<span class="series-number">3.41̇</span> The propositional sign and the logical co-ordinates: that is the logical place.
+<span class="series-number">3.41</span> The propositional sign and the logical co-ordinates: that is the logical place.
 
 ### [Ts-204](/ts-204/#10av.5) <span class="fac">[10av\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/10av.webp)</span>
 
-<span class="series-number">3.41̇1̇</span> The geometrical and the logical place agree in that each is the possibility of an existence.
+<span class="series-number">3.411</span> The geometrical and the logical place agree in that each is the possibility of an existence.
 
 ### [Ts-204](/ts-204/#11r.1) <span class="fac">[11r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/11r.webp)</span>
 

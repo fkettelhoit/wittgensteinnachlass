@@ -750,13 +750,13 @@ Zufällig sind die Züge, die von der besonderen Art der Hervorbringung des Satz
 
 ### [Ts-204](/ts-204/#10ar.2) <span class="fac">[10ar\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/10ar.webp)</span>
 
-<span class="series-number">3.341̇</span> Das Wesentliche am Satz ist also das, was allen Sätzen, welche den gleichen Sinn ausdrücken können, gemeinsam ist.
+<span class="series-number">3.341</span> Das Wesentliche am Satz ist also das, was allen Sätzen, welche den gleichen Sinn ausdrücken können, gemeinsam ist.
 
 Und ebenso ist allgemein das Wesentliche am Symbol das, was alle Symbole, die denselben Zweck erfüllen können, gemeinsam haben.
 
 ### [Ts-204](/ts-204/#10ar.3) <span class="fac">[10ar\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/10ar.webp)</span>
 
-<span class="series-number">3.341̇1̇</span> Man könnte also sagen: Der eigentliche Name ist das, was alle Symbole, die den Gegenstand bezeichnen, gemeinsam haben. Es würde sich so sukzessive ergeben, daß keinerlei Zusammensetzung für den Namen wesentlich ist.
+<span class="series-number">3.3411</span> Man könnte also sagen: Der eigentliche Name ist das, was alle Symbole, die den Gegenstand bezeichnen, gemeinsam haben. Es würde sich so sukzessive ergeben, daß keinerlei Zusammensetzung für den Namen wesentlich ist.
 
 ### [Ts-204](/ts-204/#10ar.4) <span class="fac">[10ar\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/10ar.webp)</span>
 
@@ -764,7 +764,7 @@ Und ebenso ist allgemein das Wesentliche am Symbol das, was alle Symbole, die de
 
 ### [Ts-204](/ts-204/#10ar.5) <span class="fac">[10ar\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/10ar.webp)</span>
 
-<span class="series-number">3.3421̇</span> Eine besondere Bezeichnungsweise mag unwichtig sein, aber wichtig ist es immer, daß diese eine _mögliche_ Bezeichnungsweise ist. Und so verhält es sich in der Philosophie überhaupt: Das Einzelne erweist sich immer wieder als unwichtig, aber die Möglichkeit jedes Einzelnen gibt uns einen Aufschluß über das Wesen der Welt.
+<span class="series-number">3.3421</span> Eine besondere Bezeichnungsweise mag unwichtig sein, aber wichtig ist es immer, daß diese eine _mögliche_ Bezeichnungsweise ist. Und so verhält es sich in der Philosophie überhaupt: Das Einzelne erweist sich immer wieder als unwichtig, aber die Möglichkeit jedes Einzelnen gibt uns einen Aufschluß über das Wesen der Welt.
 
 ### [Ts-204](/ts-204/#10ar.6) <span class="fac">[10ar\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/10ar.webp)</span>
 
@@ -776,7 +776,7 @@ Und ebenso ist allgemein das Wesentliche am Symbol das, was alle Symbole, die de
 
 ### [Ts-204](/ts-204/#10ar.8+10av.1) <span class="fac">[10ar\[8\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/10ar.webp),[10av\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/10av.webp)</span>
 
-<span class="series-number">3.3441̇</span> Man kann z.B. das Gemeinsame aller Notationen für die Wahrheitsfunktionen so ausdrücken: Es ist ihnen gemeinsam, daß sich alle, z.B., durch die Notation von „~p” (nicht p) und „pvq” (p oder q) _ersetzen lassen_. (Hiermit ist die Art und Weise gekennzeichnet, wie eine spezielle mögliche Notation uns allgemeine Aufschlüsse geben kann.)
+<span class="series-number">3.3441</span> Man kann z.B. das Gemeinsame aller Notationen für die Wahrheitsfunktionen so ausdrücken: Es ist ihnen gemeinsam, daß sich alle, z.B., durch die Notation von „~p” (nicht p) und „pvq” (p oder q) _ersetzen lassen_. (Hiermit ist die Art und Weise gekennzeichnet, wie eine spezielle mögliche Notation uns allgemeine Aufschlüsse geben kann.)
 
 ### [Ts-204](/ts-204/#10av.2) <span class="fac">[10av\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/10av.webp)</span>
 
@@ -788,11 +788,11 @@ Und ebenso ist allgemein das Wesentliche am Symbol das, was alle Symbole, die de
 
 ### [Ts-204](/ts-204/#10av.4) <span class="fac">[10av\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/10av.webp)</span>
 
-<span class="series-number">3.41̇</span> Das Satzzeichen und die logischen Koordinaten: das ist der logische Ort.
+<span class="series-number">3.41</span> Das Satzzeichen und die logischen Koordinaten: das ist der logische Ort.
 
 ### [Ts-204](/ts-204/#10av.5) <span class="fac">[10av\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/10av.webp)</span>
 
-<span class="series-number">3.41̇1̇</span> Der geometrische und der logische Ort stimmen darin überein, daß beide die Möglichkeit einer Existenz sind.
+<span class="series-number">3.411</span> Der geometrische und der logische Ort stimmen darin überein, daß beide die Möglichkeit einer Existenz sind.
 
 ### [Ts-204](/ts-204/#11r.1) <span class="fac">[11r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/11r.webp)</span>
 
