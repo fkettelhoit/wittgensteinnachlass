@@ -122,7 +122,41 @@ pub fn prepare_body(raw: &str) -> String {
         content.push_str(&line.replace("../graphics/", "../graphics-cropped/"));
         content.push('\n');
     }
-    content
+    close_void_tags(&content)
+}
+
+/// EPUB content documents are XHTML, but pandoc copies the raw HTML of the sources into them
+/// as-is, so an HTML-style void tag makes a chapter malformed XML, which strict readers (e.g.
+/// Apple Books) refuse to open.
+///
+/// Void tags: `<img …>` / `<br>` must be written `<… />`. An `<img>` with an empty `alt`
+/// becomes a pandoc image instead, because pandoc re-serializes raw `<img>` tags (to
+/// rewrite their `src` into the EPUB) and minimizes `alt=""` to a bare `alt`, which is
+/// not XML either. Pandoc writes its own images with a proper `alt=""`.
+fn close_void_tags(content: &str) -> String {
+    let void_re = Regex::new(r"<(img|br|hr|wbr)\b([^>]*?)\s*/?>").unwrap();
+    let attr_re = Regex::new(r#"([\w-]+)="([^"]*)""#).unwrap();
+    void_re
+        .replace_all(content, |caps: &regex::Captures| {
+            let (tag, attrs) = (&caps[1], &caps[2]);
+            if tag == "img" && attrs.contains(r#"alt="""#) {
+                let mut src = "";
+                let mut pandoc_attrs: Vec<String> = Vec::new();
+                for a in attr_re.captures_iter(attrs) {
+                    let (key, value) = (a.get(1).unwrap().as_str(), a.get(2).unwrap().as_str());
+                    match key {
+                        "src" => src = value,
+                        "alt" => {}
+                        "class" => pandoc_attrs.extend(value.split_whitespace().map(|c| format!(".{c}"))),
+                        _ => pandoc_attrs.push(format!(r#"{key}="{value}""#)),
+                    }
+                }
+                format!("![](<{}>){{{}}}", src, pandoc_attrs.join(" "))
+            } else {
+                format!("<{tag}{attrs} />")
+            }
+        })
+        .into_owned()
 }
 
 /// Prepare a merged multi-part work for pandoc EPUB conversion.

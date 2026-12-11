@@ -53,7 +53,7 @@ Translations require [Ollama](https://ollama.com/) running locally. The translat
 - **`make fix`** -- applies mechanical fixes to existing translations (e.g. updated series number formatting, changed prefixes/suffixes) without calling the LLM. Run this first after parser changes that only affect markup, then commit separately from LLM translations.
 - **`make translate`** -- translates new and changed remarks to English. Automatically applies mechanical fixes first, then sends remaining changes to the LLM. Output goes to `md-en/`.
 - **`make verify`** -- checks existing translations for structural issues (mismatched emphasis, math blocks, paragraph counts, etc.) without modifying any files.
-- **`make check`** -- read-only build-broken gate (no LLM, used by CI): fails if any English translation is missing, stale (the German source changed since the translation was last committed), or fails `verify`. Requires full git history.
+- **`make check`** -- read-only build-broken gate (no LLM, used by CI): fails if the raw HTML in `md/` or `md-en/` isn't in `tools/html-whitelist.txt` or isn't well-formed (`make check-html`), or if any English translation is missing, stale (the German source changed since the translation was last committed), or fails `verify`. Requires full git history.
 
 Hand-authored overrides for individual remarks live in `overrides/de/` (German, applied by the parser) and `overrides/en/` (English, applied by the translate tool). See `overrides/README.md`. Overrides are not exempt from `make check`.
 
@@ -68,7 +68,7 @@ The `tools/` directory contains tools for processing and publishing the Nachlass
 - **[pdfs](tools/pdfs/)** -- generates PDF files from markdown files using Pandoc and WeasyPrint, with embedded TeX Gyre Pagella and SangBleu Empire fonts.
 - **[map](tools/map/)** -- generates the Nachlass Map at `/map/`: every remark as a small block, highlighting published remarks, the remarks of each major work, or the remarks on a theme (run by `tools/build_site.sh`, which keeps it in `site/.map-cache/` and only makes it anew when `md/`, `similar/similar.tsv` or the map's scripts changed).
 - **[similar](tools/similar/)** -- finds textually similar remarks (mostly other versions of the same remark) across all manuscripts and typescripts. Output goes to `similar/similar.tsv`, which the site build shows as links to other versions in the margin of each remark.
-- **[translate](tools/translate/)** -- translates German markdown files to English using Ollama (local LLM) or the DeepL API, with glossary support, automatic verification, and sibling document reuse. Output goes to `md-en/`.
+- **[translate](tools/translate/)** -- translates German markdown files to English using Ollama (local LLM), with glossary support, automatic verification, and sibling document reuse. Output goes to `md-en/`.
 
 ## Format reference
 
@@ -88,18 +88,22 @@ Mathematical expressions are written in LaTeX and pre-rendered to SVG by the par
 
 Blank lines separate paragraphs. Backslash escapes are used for literal brackets in headings: `\[` and `\]`.
 
-The following HTML elements appear inline within paragraph text:
+The HTML that may appear is closed: `tools/html-whitelist.txt` lists every allowed tag, class and attribute, and `make check` fails on anything else (no new HTML is added to it; formulas are LaTeX and drawings are images). Inline tags open and close within one paragraph. The elements used in remarks are:
 
+- `<span class="fac">` — the facsimile link(s) in a remark heading.
 - `<span class="series-number">N</span>` — remark or section numbers. The first one in a remark typically marks the remark's position in a numbered series or published work.
-- `<math display="inline">...</math>` — inline mathematical expressions in MathML. Uses standard MathML elements: `<mrow>`, `<mi>`, `<mn>`, `<mo>`, `<mtext>`, `<mfrac>`, `<msup>`, `<msub>`, `<msqrt>`, `<mover>`, `<munder>`, `<menclose>`, `<mspace>`, `<mtable>`, `<mtr>`, `<mtd>`. Of these, `<menclose>` is not part of MathML Core and may not render correctly in all browsers. Some expressions carry `class="stacked"` for vertically stacked layouts (e.g. limits).
-- `<math display="block">...</math>` — block-level mathematical expressions, on their own line separated by blank lines.
-- `<sup>text</sup>` and `<sub>text</sub>` — superscripts and subscripts outside of MathML.
-- `<s>text</s>` — strikethrough, representing Wittgenstein's deletions that remain legible.
-- `<span class="barover">text</span>` — overline, used for certain notational conventions.
+- `<img class="math …">` — formulas (see above): `math-inline` (optionally `math-stacked` or `math-drawing`), `math-block` (optionally `math-display` or `math-drawing`), and `math-block-part` for the pieces of a long formula broken over several lines.
+- `<img class="graphic graphic-inline">` — a drawing within a line of text (drawings on their own line are Markdown images).
+- `<sup>text</sup>` and `<sub>text</sub>` — superscripts and subscripts.
+- `<s>text</s>` — strikethrough, representing Wittgenstein's deletions that remain legible. A deletion spanning several paragraphs is struck in each paragraph separately.
+- `<span class="gap"></span>` — a gap the typist left for a handwritten addition.
+- `<span class="barover">text</span>` and `<span class="dot-over">text</span>` — an overline or a dot over letters, used for certain notational conventions.
 - `<span class="pre-block-punct">text</span>` and `<span class="post-block-punct">text</span>` — punctuation marks that appear immediately before or after a block-level element (image or math block).
-- `<table>...</table>` — HTML tables with `<tr>`, `<td>`, and `<th>` elements (rare, used for correspondence tables).
-- `<details>` and `<summary>` — collapsible sections in work files, containing metadata and the SVG visualization.
-- `<img class="viz" src="...">` — embedded SVG visualizations in work files, referencing files in `viz/`.
+- `<table class="correspondence-table">` — the correspondence table of Ts-231, with `<tr>`, `<td>`, and `<th>` elements.
+- `<details>` and `<summary>` — collapsible sections at the start of a document, containing metadata and the SVG visualization.
+- `<img class="viz" src="...">` — embedded SVG visualizations, referencing files in `viz/`.
+
+The generated home page (`index.md`) and list of documents (`all.md`) additionally use some page markup (links, `<div>`, `<section>`, …), allowed only in those two files.
 
 ## Attribution
 

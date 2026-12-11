@@ -13,7 +13,7 @@ COVERS_FLAGS ?=
 # visible); set ENV=production to check the production layouts (translations hidden).
 ENV ?= staging
 
-.PHONY: all production staging quick serve deploy content check-fonts viz covers epub pdf graphics fix translate verify check check-render index similar clean
+.PHONY: all production staging quick serve deploy content check-fonts viz covers epub pdf graphics fix translate verify check check-html check-render check-epub index similar clean
 
 # --- Full site builds -------------------------------------------------------
 # Identical asset+content pipeline; only the Hugo environment differs. Production
@@ -108,10 +108,11 @@ translate:
 verify:
 	cd tools/translate && cargo run --release -- verify
 
-# Build-broken gate: fail if English translations are missing, stale (German changed
-# since the translation was last committed), or fail quality verification. Read-only,
-# no LLM. Requires full git history. Docs with no md-en/ file at all are skipped.
-check:
+# Build-broken gate: fail if the raw HTML in md/ or md-en/ isn't whitelisted or well-formed
+# (check-html), or if English translations are missing, stale (German changed since the
+# translation was last committed), or fail quality verification. Read-only, no LLM. Requires
+# full git history. Docs with no md-en/ file at all are skipped.
+check: check-html
 	cd tools/translate && cargo run --release -- check
 
 # --- Misc -------------------------------------------------------------------
@@ -128,6 +129,22 @@ similar:
 # production` / `make staging`.
 check-render:
 	python3 tools/verify_render.py
+
+# Fail the build on raw HTML in md/ or md-en/ that isn't in tools/html-whitelist.txt, or that
+# isn't well-formed enough to be copied into the EPUBs' XHTML. Part of `make check`.
+check-html:
+	python3 tools/check_html.py
+
+# Fail the build on any invalid EPUB. pandoc copies the raw HTML of the sources into the
+# EPUB's XHTML unchecked, so HTML-isms there (unclosed <img>, paragraph-spanning <s>, …)
+# yield books that strict readers refuse to open while `make epub` still succeeds. Runs
+# the official validator over every generated EPUB in parallel; set EPUBCHECK to how to
+# invoke it (e.g. `java -jar path/to/epubcheck.jar`; `brew install epubcheck` locally).
+EPUBCHECK ?= epubcheck
+check-epub:
+	@ls epub/*.epub >/dev/null || { echo "No EPUBs in epub/ (run make epub first)"; exit 1; }
+	@ls epub/*.epub | xargs -P "$$(getconf _NPROCESSORS_ONLN)" -I{} \
+		sh -c 'out=$$($(EPUBCHECK) --quiet "{}" 2>&1) || { echo "INVALID: {}"; echo "$$out"; exit 1; }'
 
 # Push every remark to Meilisearch (full atomic reindex via index swap). Reads
 # MEILI_HOST / MEILI_ADMIN_KEY / MEILI_INDEX_PREFIX from the environment or the git-ignored

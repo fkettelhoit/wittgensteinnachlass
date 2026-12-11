@@ -1152,11 +1152,9 @@ I can say “I assume …”, but if I sent them all to the doctor although they
 
 ### [Ms-149](/ms-149/#16r.3) <span class="fac">[16r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/16r.webp)</span>
 
-<s> The ‘private definition’ is not **binding**.
+<s> The ‘private definition’ is not **binding**.</s>
 
 ---
-
-</s>
 
 ### [Ms-149](/ms-149/#16r.4+16v.1) <span class="fac">[16r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/16r.webp),[16v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/16v.webp)</span>
 

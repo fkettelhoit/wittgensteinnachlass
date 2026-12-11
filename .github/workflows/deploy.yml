@@ -4,9 +4,11 @@ name: Build and deploy
 # Bunny CDN. Generated artifacts (covers/, viz/, epub/, pdf/, graphics-cropped/,
 # site/content, site/public) are NOT committed — they are regenerated here on every run.
 #
-# The build is gated by `make check`: if any English translation is missing, stale
-# (the German source changed since the translation was last committed), or fails quality
-# verification, the job fails and nothing is deployed.
+# The build is gated by `make check`: if the raw HTML in md/ or md-en/ isn't in
+# tools/html-whitelist.txt or isn't well-formed, or if any English translation is missing,
+# stale (the German source changed since the translation was last committed), or fails
+# quality verification, the job fails and nothing is deployed. The generated EPUBs are
+# validated with epubcheck before the deploy as well.
 #
 # Pushes to main deploy to the production Bunny zone; pushes to any other branch deploy to
 # a single shared staging zone. The target is chosen via the job's `environment`
@@ -67,9 +69,10 @@ jobs:
             tools/translate
             tools/search-index
 
-      # Build-broken gate. Run before installing the heavier toolchain so a broken
-      # translation set fails fast and never reaches a build or deploy.
-      - name: Check translations
+      # Build-broken gate. Run before installing the heavier toolchain so non-whitelisted or
+      # malformed HTML in the sources, or a broken translation set, fails fast and never
+      # reaches a build or deploy.
+      - name: Check sources and translations
         run: make check
 
       - name: Install Hugo (extended)
@@ -151,6 +154,22 @@ jobs:
           # `viz` first regenerates similar/similar.tsv from md/ (`make similar`), which is
           # generated rather than committed; `make content` below regenerates it again.
           xvfb-run -a make -j"$(nproc)" viz covers epub pdf
+
+      # pandoc copies raw HTML from the sources into the EPUBs' XHTML without checking it, so
+      # `make epub` succeeding says nothing about whether readers can open the books.
+      - name: Install Java (for epubcheck)
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+
+      - name: Validate EPUBs
+        run: |
+          set -euo pipefail
+          curl -fsSL -o "$RUNNER_TEMP/epubcheck.zip" \
+            https://github.com/w3c/epubcheck/releases/download/v5.2.1/epubcheck-5.2.1.zip
+          unzip -q "$RUNNER_TEMP/epubcheck.zip" -d "$RUNNER_TEMP"
+          make check-epub EPUBCHECK="java -jar $RUNNER_TEMP/epubcheck-5.2.1/epubcheck.jar"
 
       - name: Build content and Hugo site
         # Bake the per-environment search config into the build. Hugo maps HUGO_PARAMS_* env

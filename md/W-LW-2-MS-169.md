@@ -726,13 +726,13 @@ Warum will ich sagen, “2 × 2 = 4” ist objektiv sicher “Dieser Mensch hat 
 
 ### [Ms-169](/ms-169/#35v.2+36r.1) <span class="fac">[35v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/35v.webp),[36r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/36r.webp)</span>
 
-<s> Es kann ein Streit über das richtige Resultat einer Rechnung ausbrechen. Aber so ein Streit
+<s> Es kann ein Streit über das richtige Resultat einer Rechnung ausbrechen. Aber so ein Streit</s>
 
-ist selten & dann bald
+<s>ist selten & dann bald</s>
 
-entschieden
+<s>entschieden</s>
 
-Das ist ein Faktum, das für den Zweck der Mathematik wesentlich ist. [Physiker, Papier & Tinte, Zuverlässigkeit]. Es kommt zwischen Mathematikern im allgemeinen nicht zum Streit über das Resultat einer Rechnung. </s>
+<s>Das ist ein Faktum, das für den Zweck der Mathematik wesentlich ist. [Physiker, Papier & Tinte, Zuverlässigkeit]. Es kommt zwischen Mathematikern im allgemeinen nicht zum Streit über das Resultat einer Rechnung. </s>
 
 ### [Ms-169](/ms-169/#36r.2) <span class="fac">[36r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/36r.webp)</span>
 
@@ -1514,13 +1514,13 @@ Wir malen ein gelbes, grünes, blaues, rotes klar durchsichtiges Glas mit versch
 
 ### [Ms-169](/ms-169/#77v.3+78r.1+78v.1) <span class="fac">[77v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/77v.webp),[78r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/78r.webp),[78v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/78v.webp)</span>
 
-Wir können uns hier physikalisch ausdrücken, obwohl uns das Physikalische nicht interessiert. Es ist ein gutes Bild dessen, was wir beschreiben wollen. – Ein klares gelbes Glas reflektiert kein gelbes Licht in's Auge, also scheint uns das Gelb nicht im Glas lokalisiert. Mattes Schwarz durch gelbes Glas gesehen ist schwarz, Weiß ist gelb. Also muß, nach Analogie, Schwarz durch klares Weiß schwarz erscheinen, weiß weiß, also ganz so wie durch ein farbloses Glas. – Soll nun Rot weißlich erscheinen? also rosa? Aber wie wird dann ein dunkles Rot, das sich gegen das Schwarze zuneigt, erscheinen? Es sollte ein schwärzliches Rosa also ein Graurot werden, aber dann dürfte Schwarz nicht schwarz bleiben. <s>
+Wir können uns hier physikalisch ausdrücken, obwohl uns das Physikalische nicht interessiert. Es ist ein gutes Bild dessen, was wir beschreiben wollen. – Ein klares gelbes Glas reflektiert kein gelbes Licht in's Auge, also scheint uns das Gelb nicht im Glas lokalisiert. Mattes Schwarz durch gelbes Glas gesehen ist schwarz, Weiß ist gelb. Also muß, nach Analogie, Schwarz durch klares Weiß schwarz erscheinen, weiß weiß, also ganz so wie durch ein farbloses Glas. – Soll nun Rot weißlich erscheinen? also rosa? Aber wie wird dann ein dunkles Rot, das sich gegen das Schwarze zuneigt, erscheinen? Es sollte ein schwärzliches Rosa also ein Graurot werden, aber dann dürfte Schwarz nicht schwarz bleiben.
 
-3rd middle July
+<s>3rd middle July</s>
 
-2nd end May
+<s>2nd end May</s>
 
-**Consul [unreadable] Brit Ren** 30 [unreadable]</s>
+<s>**Consul [unreadable] Brit Ren** 30 [unreadable]</s>
 
 ### [Ms-169](/ms-169/#78v.2) <span class="fac">[78v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/78v.webp)</span>
 
@@ -1528,19 +1528,19 @@ Mit ‘reinem Weiß’ meint man oft die hellste der Farben, mit Schwarz die dun
 
 ### [Ms-169](/ms-169/#78v.3+79r.1) <span class="fac">[78v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/78v.webp),[79r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/79r.webp)</span>
 
-Weiß durch Gelb gesehen würde nicht gelblichweiß, sondern _Gelb_. Gelb durch Weiß gesehen, soll es weißlichgelb oder Weiß werden? <s> To Ithaca
+Weiß durch Gelb gesehen würde nicht gelblichweiß, sondern _Gelb_. Gelb durch Weiß gesehen, soll es weißlichgelb oder Weiß werden? <s> To Ithaca</s>
 
-3rd booked till July
+<s>3rd booked till July</s>
 
-2nd booked till end April
+<s>2nd booked till end April</s>
 
-From N.Y.
+<s>From N.Y.</s>
 
-3rd class min. £40
+<s>3rd class min. £40</s>
 
-2nd class min. £55
+<s>2nd class min. £55</s>
 
-</s> Im ersten Fall wirkt das ‘weiße’ Glas wie farbloses, im zweiten wie undurchsichtiges.
+Im ersten Fall wirkt das ‘weiße’ Glas wie farbloses, im zweiten wie undurchsichtiges.
 
 ### [Ms-169](/ms-169/#79r.2+79v.1) <span class="fac">[79r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/79r.webp),[79v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/79v.webp)</span>
 

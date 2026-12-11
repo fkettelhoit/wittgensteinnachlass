@@ -674,11 +674,9 @@ Man wird oft sagen können: frage nach den Gründen warum Du etwas gut oder sch�
 
 ### [Ms-146](/ms-146/#25v.1) <span class="fac">[25v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-146/25v.webp)</span>
 
-<s> Ich glaube meine Stellung zur Philosophie dadurch zusammengefaßt zu haben indem ich sagte: Philosophie dürfte man eigentlich nur **dichten**. Daraus muß sich, scheint mir, ergeben, wie weit mein Denken der Gegenwart Zukunft oder der Vergangenheit angehört. Denn ich habe mich damit auch als einen bekannt, der nicht ganz kann was er zu können wünscht.
+<s> Ich glaube meine Stellung zur Philosophie dadurch zusammengefaßt zu haben indem ich sagte: Philosophie dürfte man eigentlich nur **dichten**. Daraus muß sich, scheint mir, ergeben, wie weit mein Denken der Gegenwart Zukunft oder der Vergangenheit angehört. Denn ich habe mich damit auch als einen bekannt, der nicht ganz kann was er zu können wünscht.</s>
 
 ---
-
-</s>
 
 ### [Ms-146](/ms-146/#35v.2) <span class="fac">[35v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-146/35v.webp)</span>
 

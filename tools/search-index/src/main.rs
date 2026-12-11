@@ -224,7 +224,6 @@ fn indexable_files(dir: &Path) -> Result<Vec<PathBuf>, String> {
     let skip = [
         "index.md",
         "all.md",
-        "deepl-remarks.md",
         "about.md",
     ];
     let mut files: Vec<PathBuf> = fs::read_dir(dir)

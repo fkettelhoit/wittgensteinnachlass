@@ -1,0 +1,76 @@
+# HTML whitelist for md/ and md-en/ (checked by tools/check_html.py, part of `make check`).
+#
+# THIS LIST IS CLOSED. Do not add entries to it. The markdown may contain raw HTML only in
+# the forms listed here, and the goal is to have less of it over time, not more: write
+# formulas as LaTeX (rendered to SVG by the parser) and drawings as images. A new tag, a new
+# class or a new attribute is never the right fix just because it is the quickest way to get
+# some formatting. If something genuinely cannot be expressed without new HTML, stop and ask
+# the maintainer instead of editing this file. Entries are only ever removed, once the HTML
+# they allow has been phased out.
+#
+# Format: one entry per line, `tag` or `tag.class1.class2` (exactly this set of classes, in
+# any order), followed by the attributes it may have besides `class`. Entries under a
+# `[file.md, …]` heading are allowed only in those files.
+
+# The facsimile link(s) in a remark's heading, and the series number Wittgenstein gave it.
+span.fac
+span.series-number
+
+# Text-critical markup: deletions, sub- and superscripts, a typist's gap left for a
+# handwritten addition, overlines and dots over letters.
+s
+sub
+sup
+span.gap
+span.barover
+span.dot-over
+
+# Formulas, rendered from LaTeX to SVG by the parser.
+img.math.math-inline                 src alt style
+img.math.math-inline.math-stacked    src alt style
+img.math.math-inline.math-drawing    src alt style
+img.math.math-block                  src alt style
+img.math.math-block.math-display     src alt style
+img.math.math-block.math-drawing     src alt style
+img.math.math-block-part             src alt style
+
+# Drawings inside a line of text (drawings on their own line are markdown images).
+img.graphic.graphic-inline           src alt style
+
+# Punctuation next to a block formula or drawing, placed beside it by CSS.
+span.pre-block-punct
+span.post-block-punct
+
+# A document's collapsible header with its visualization.
+details
+summary
+img.viz                              src
+
+# The correspondence table of Ts-231.
+table.correspondence-table
+tr
+th
+td
+
+# The generated home page and list of documents.
+[index.md, all.md]
+a                                    href title hreflang
+a.cover                              href
+a.by-name                            href
+a.by-date                            href
+a.by-format                          href
+br
+details.shorter-works
+div                                  id
+div.published-works
+div.index.doc-list.by-name
+div.index.doc-list.by-date
+div.index.doc-list.by-format
+em
+img                                  src alt data-alt-en
+p.section-note
+p.published-note
+p.view-switcher
+section
+span.doc-info
+span.published-line                  aria-hidden

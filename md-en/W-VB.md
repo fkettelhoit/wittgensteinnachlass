@@ -674,11 +674,9 @@ One will often be able to say: ask for the reasons why you call something good o
 
 ### [Ms-146](/ms-146/#25v.1) <span class="fac">[25v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-146/25v.webp)</span>
 
-<s> I believe I summed up my attitude to philosophy when I said: philosophy ought really only to be **composed as poetry**. From this, it seems to me, it must follow how far my thinking belongs to the present, the future or the past. For in saying this I also acknowledged myself to be someone who cannot quite do what he wishes he could do.
+<s> I believe I summed up my attitude to philosophy when I said: philosophy ought really only to be **composed as poetry**. From this, it seems to me, it must follow how far my thinking belongs to the present, the future or the past. For in saying this I also acknowledged myself to be someone who cannot quite do what he wishes he could do.</s>
 
 ---
-
-</s>
 
 ### [Ms-146](/ms-146/#35v.2) <span class="fac">[35v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-146/35v.webp)</span>
 

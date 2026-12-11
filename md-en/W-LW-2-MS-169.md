@@ -722,13 +722,13 @@ Why do I want to say that “2 × 2 = 4” is objectively certain, but “This p
 
 ### [Ms-169](/ms-169/#35v.2+36r.1) <span class="fac">[35v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/35v.webp),[36r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/36r.webp)</span>
 
-<s> A dispute can break out about the correct result of a calculation. But such a dispute
+<s> A dispute can break out about the correct result of a calculation. But such a dispute</s>
 
-is rare & soon
+<s>is rare & soon</s>
 
-decided
+<s>decided</s>
 
-This is a fact that is essential for the purpose of mathematics. [Physicist, paper & ink, reliability]. Mathematicians do not generally argue about the result of a calculation. </s>
+<s>This is a fact that is essential for the purpose of mathematics. [Physicist, paper & ink, reliability]. Mathematicians do not generally argue about the result of a calculation. </s>
 
 ### [Ms-169](/ms-169/#36r.2) <span class="fac">[36r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/36r.webp)</span>
 
@@ -1504,13 +1504,13 @@ Let us paint a yellow, green, blue, red, clearly transparent glass with differen
 
 ### [Ms-169](/ms-169/#77v.3+78r.1+78v.1) <span class="fac">[77v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/77v.webp),[78r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/78r.webp),[78v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/78v.webp)</span>
 
-We can express ourselves here physically, although we are not interested in the physical. It is a good _picture_ of what we want to describe. – A clear yellow glass does not reflect yellow light into the eye, so the yellow does not seem to be located in the glass. Matte black seen through yellow glass is black, white is yellow. Therefore, by analogy, black should appear black through clear white, white white, so just as through a colourless glass. – Should red now appear whitish? i.e., pink? But how will a dark red, which tends towards black, appear? It should become a greyish pink, i.e., a grey-red, but then black should not remain black. <s>
+We can express ourselves here physically, although we are not interested in the physical. It is a good _picture_ of what we want to describe. – A clear yellow glass does not reflect yellow light into the eye, so the yellow does not seem to be located in the glass. Matte black seen through yellow glass is black, white is yellow. Therefore, by analogy, black should appear black through clear white, white white, so just as through a colourless glass. – Should red now appear whitish? i.e., pink? But how will a dark red, which tends towards black, appear? It should become a greyish pink, i.e., a grey-red, but then black should not remain black.
 
-3rd middle July
+<s>3rd middle July</s>
 
-2nd end May
+<s>2nd end May</s>
 
-**Consul [unreadable] Brit Ren** 30 [unreadable]</s>
+<s>**Consul [unreadable] Brit Ren** 30 [unreadable]</s>
 
 ### [Ms-169](/ms-169/#78v.2) <span class="fac">[78v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/78v.webp)</span>
 
@@ -1518,19 +1518,19 @@ By ‘pure white’ one often means the brightest of the colours, with black the
 
 ### [Ms-169](/ms-169/#78v.3+79r.1) <span class="fac">[78v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/78v.webp),[79r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/79r.webp)</span>
 
-White, when seen through yellow, would not appear yellowish-white, but rather _yellow_. Yellow, when seen through white, is it supposed to appear whitish-yellow or white? <s>To Ithaca
+White, when seen through yellow, would not appear yellowish-white, but rather _yellow_. Yellow, when seen through white, is it supposed to appear whitish-yellow or white? <s>To Ithaca</s>
 
-3rd booked until July
+<s>3rd booked until July</s>
 
-2nd booked until the end of April
+<s>2nd booked until the end of April</s>
 
-From N.Y.
+<s>From N.Y.</s>
 
-3rd class min. £40
+<s>3rd class min. £40</s>
 
-2nd class min. £55
+<s>2nd class min. £55</s>
 
-</s> In the first case, the ‘white’ glass acts like a colourless one; in the second, like an opaque one.
+In the first case, the ‘white’ glass acts like a colourless one; in the second, like an opaque one.
 
 ### [Ms-169](/ms-169/#79r.2+79v.1) <span class="fac">[79r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/79r.webp),[79v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/79v.webp)</span>
 

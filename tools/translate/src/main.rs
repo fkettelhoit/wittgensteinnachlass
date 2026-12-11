@@ -1,16 +1,10 @@
 mod check;
 mod common;
-mod fix_deepl;
 mod translate;
 mod verify;
 
 use clap::{Parser, Subcommand};
 use std::path::PathBuf;
-
-fn load_dotenv() {
-    // Silently load .env if present; ignore if missing
-    let _ = dotenvy::dotenv();
-}
 
 /// Resolve glossary: error if not provided and not explicitly disabled.
 fn resolve_glossary(glossary: Option<PathBuf>, no_glossary: bool) -> Option<PathBuf> {
@@ -108,37 +102,6 @@ enum Command {
         emphasis_tolerance: usize,
     },
 
-    /// Fix broken remarks using the DeepL API
-    FixDeepl {
-        /// Input directory containing German markdown files
-        #[arg(long, default_value = "../../md")]
-        input: PathBuf,
-
-        /// Directory containing translated English markdown files
-        #[arg(long, default_value = "../../md-en")]
-        translated: PathBuf,
-
-        /// DeepL API key (or set DEEPL_API_KEY env var)
-        #[arg(long, env = "DEEPL_API_KEY", hide_env_values = true)]
-        deepl_key: String,
-
-        /// Path to a glossary file (defaults to glossary.md)
-        #[arg(long)]
-        glossary: Option<PathBuf>,
-
-        /// Proceed without a glossary
-        #[arg(long)]
-        no_glossary: bool,
-
-        /// Log prompts and responses to stderr
-        #[arg(long)]
-        verbose: bool,
-
-        /// Allowed emphasis mismatch (number of underscores/asterisks, default 4)
-        #[arg(long, default_value_t = 4)]
-        emphasis_tolerance: usize,
-    },
-
     /// Migrate headings from German originals to English translations
     Migrate {
         /// Input directory containing German markdown files
@@ -168,7 +131,6 @@ enum Command {
 }
 
 fn main() {
-    load_dotenv();
     let cli = Cli::parse();
 
     match cli.command {
@@ -206,24 +168,6 @@ fn main() {
                 std::process::exit(1);
             }
         }
-        Command::FixDeepl {
-            input,
-            translated,
-            deepl_key,
-            glossary,
-            no_glossary,
-            verbose,
-            emphasis_tolerance,
-        } => {
-            fix_deepl::run(&fix_deepl::FixDeeplArgs {
-                input,
-                translated,
-                deepl_key,
-                glossary: resolve_glossary(glossary, no_glossary),
-                verbose,
-                emphasis_tolerance,
-            });
-        }
         Command::Migrate { input, translated } => {
             migrate_headings(&input, &translated);
         }
@@ -244,7 +188,7 @@ fn migrate_headings(input: &std::path::Path, translated: &std::path::Path) {
         .filter_map(|e| e.ok())
         .filter(|e| {
             let name = e.file_name().to_string_lossy().to_string();
-            name.ends_with(".md") && !name.starts_with("W-") && name != "index.md" && name != "deepl-remarks.md"
+            name.ends_with(".md") && !name.starts_with("W-") && name != "index.md"
         })
         .collect();
 
@@ -319,33 +263,4 @@ fn migrate_headings(input: &std::path::Path, translated: &std::path::Path) {
         "\nDone. Updated {} heading(s) across {} file(s).",
         headings_updated, files_updated
     );
-}
-
-#[cfg(test)]
-mod help_tests {
-    use super::Cli;
-    use clap::CommandFactory;
-
-    /// `--help` must never print values taken from the environment: `.env` (loaded with
-    /// dotenvy) holds API keys, and clap shows an `env = …` argument's current value in
-    /// its help unless `hide_env_values` is set.
-    #[test]
-    fn help_never_shows_env_values() {
-        fn check(cmd: &clap::Command) {
-            for arg in cmd.get_arguments() {
-                if arg.get_env().is_some() {
-                    assert!(
-                        arg.is_hide_env_values_set(),
-                        "{} {}: set hide_env_values = true",
-                        cmd.get_name(),
-                        arg.get_id()
-                    );
-                }
-            }
-            for sub in cmd.get_subcommands() {
-                check(sub);
-            }
-        }
-        check(&Cli::command());
-    }
 }

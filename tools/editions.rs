@@ -97,7 +97,7 @@ pub fn note(stem: &str, editions: &Path) -> Option<String> {
     let revision = key.and_then(|k| works[k].get("revision"));
     let mut md = String::new();
     match (credit, revision) {
-        (Some(c), Some(r)) => md.push_str(&format!("<p><em>{c}</em><br><em>{r}</em></p>\n\n")),
+        (Some(c), Some(r)) => md.push_str(&format!("<p><em>{c}</em><br /><em>{r}</em></p>\n\n")),
         (Some(c), None) => md.push_str(&format!("<p><em>{c}</em></p>\n\n")),
         _ => {}
     }
