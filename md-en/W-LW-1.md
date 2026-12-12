@@ -730,11 +730,11 @@ One could express it like this: It’s not the case, but I _must_ believe it.
 
 ### [Ms-137](/ms-137/#94a.4) <span class="fac">[94a\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/94a.webp)</span>
 
-The sentence is timeless if I cannot substitute for “They saw a similarity” the sentence “They have a similarity now.”
+<span class="series-number">162</span> The sentence is timeless if I cannot substitute for “They saw a similarity” the sentence “They have a similarity now.”
 
 ### [Ms-137](/ms-137/#94a.6) <span class="fac">[94a\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/94a.webp)</span>
 
-<span class="series-number">162</span> But when I utter it on a specific occasion, is it always clear whether I wanted to allow the substitution or not? Must I have thought about it?
+But when I utter it on a specific occasion, is it always clear whether I wanted to allow the substitution or not? Must I have thought about it?
 
 ### [Ms-137](/ms-137/#94a.5) <span class="fac">[94a\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/94a.webp)</span>
 

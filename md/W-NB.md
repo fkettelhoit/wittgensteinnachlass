@@ -2,7 +2,7 @@
 
 <details>
 
-<summary>1914–1917, 1000 remarks, Ms-101, Ms-102, Ms-103</summary>
+<summary>1914–1917, 999 remarks, Ms-101, Ms-102, Ms-103</summary>
 
 <img class="viz" src="/viz/W-NB.svg">
 
@@ -2927,10 +2927,6 @@ Es hat also den Anschein, daß sich die Existenz der einfachen Gegenstände zu d
 ### [Ms-102](/ms-102/#144r.3) <span class="fac">[144r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/144r.webp)</span>
 
 (Eine der schwersten Aufgaben des Philosophen ist es zu finden wo ihn der Schuh drückt.)
-
-### [Ms-102](/ms-102/#145r.1) <span class="fac">[145r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/145r.webp)</span>
-
-Ich empfinde die Möglichkeit dieser Uhr wie sie vor mir liegt einen Namen einfach zuzuordnen. Ich empfinde daß dieser Name auch außerhalb eines Satzes seine Bedeutung haben wird insoweit ich dies _überhaupt je_ empfinde. Und ich empfinde daß jener Name in einem Satze allen Anforderungen an den Namen des einfachen Gegenstandes entsprechen wird.
 
 ### [Ms-102](/ms-102/#145r.2+146r.1) <span class="fac">[145r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/145r.webp),[146r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/146r.webp)</span>
 

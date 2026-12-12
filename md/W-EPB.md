@@ -1238,10 +1238,6 @@ Was aber haben lichtrot & dunkelrot miteinander gemeinsam? Beim ersten Blick sch
 
 Denke Dir etwa, Menschen nähmen in der sie umgebenden Natur ein ständiges Übergehen von roten Färbungen in grüne & von grünen in rote wahr, & zwar so wie wir es im Herbst an manchen Blättern sehen, die nicht zuerst gelb & dann rot werden, sondern die durch einen dunkel schillernden Ton vom Grünen ins Rote übergehen. <s> Ähnlich geschieht es auch mit Blauem & Gelbem was sie um sich sehen. (Wie etwa der Abendhimmel manchmal im Osten blau ist & nach Westen hin über ein helles Grau in gelb übergeht) </s> Für diese Menschen gehören rot & grün immer zusammen. Es sind zwei Pole des Gleichen. Wollen sie in ihrer Sprache rot & grün unterscheiden, so fügen sie dem gemeinsamen Wort eines von zwei Adverben bei, wie wir dem Wort ‘Rot’ die Worte ‘hell’ oder ‘dunkel’. Auf die Frage, ob diese beiden Färbungen (eine rote & eine grüne) etwas mit einander gemeinsam haben, sind sie geneigt zu antworten: ja, beide seien …
 
-### [Ms-115](/ms-115/#239.5) <span class="fac">[239\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-115/239.webp)</span>
-
-Sollen wir sagen, geistige & körperliche Anstrengung seien ‘Anstrengungen’ _im gleichen Sinn des Worts_, oder in verschiedenem Sinn? –
-
 ### [Ms-115](/ms-115/#239.1) <span class="fac">[239\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-115/239.webp)</span>
 
 <span class="series-number">108</span> Umgekehrt könnte ich mir auch eine Sprache (& das heißt wieder eine Lebensform) denken, die zwischen Dunkelrot & Hellrot eine Kluft befestigt. etc.
@@ -1269,6 +1265,10 @@ Vergleiche (106) & (102): in beiden konnte die Frage lauten: “Welches ist die 
 Manche Menschen, wenn sie einen Ton nachsingen sollen, den man auf dem Klavier anschlägt, singen regelmäßig die Quint des Tons.
 
 <span class="series-number">110</span> Man könnte sich daher eine Sprache denken, die den gleichen Namen für Grundton & Quint hat. – Denke nun es fragte jemand: “Was haben Grundton & Quint mit einander gemein?” – Zu sagen, sie haben eine gewisse Affinität, ist natürlich keine Erklärung. (Erklärung der Affinität des ersten & zweiten Gedankens eines Sonatensatzes)
+
+### [Ms-115](/ms-115/#239.5) <span class="fac">[239\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-115/239.webp)</span>
+
+Sollen wir sagen, geistige & körperliche Anstrengung seien ‘Anstrengungen’ _im gleichen Sinn des Worts_, oder in verschiedenem Sinn? –
 
 ### [Ms-115](/ms-115/#239.6) <span class="fac">[239\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-115/239.webp)</span>
 

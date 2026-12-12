@@ -2,7 +2,7 @@
 
 <details>
 
-<summary>1914–1917, 1000 remarks, Ms-101, Ms-102, Ms-103</summary>
+<summary>1914–1917, 999 remarks, Ms-101, Ms-102, Ms-103</summary>
 
 <img class="viz" src="/viz/W-NB.svg">
 
@@ -2927,10 +2927,6 @@ So it appears that the existence of simple objects stands to that of complex obj
 ### [Ms-102](/ms-102/#144r.3) <span class="fac">[144r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/144r.webp)</span>
 
 (One of the philosopher’s hardest tasks is to find where the shoe pinches.)
-
-### [Ms-102](/ms-102/#145r.1) <span class="fac">[145r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/145r.webp)</span>
-
-I feel that it is possible simply to assign a name to this watch as it lies before me. I feel that this name will have its meaning even outside a sentence, insofar as I _ever_ feel this _at all_. And I feel that in a sentence that name will meet all the requirements for the name of a simple object.
 
 ### [Ms-102](/ms-102/#145r.2+146r.1) <span class="fac">[145r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/145r.webp),[146r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/146r.webp)</span>
 

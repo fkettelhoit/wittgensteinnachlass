@@ -50,10 +50,10 @@ Pushing to `main` triggers `.github/workflows/deploy.yml`, which regenerates eve
 
 Translations require [Ollama](https://ollama.com/) running locally. The translate tool uses git history to detect which German remarks changed since the last translation.
 
-- **`make fix`** -- applies mechanical fixes to existing translations (e.g. updated series number formatting, changed prefixes/suffixes) without calling the LLM. Run this first after parser changes that only affect markup, then commit separately from LLM translations.
+- **`make fix`** -- applies mechanical fixes to existing translations (e.g. updated series number formatting, changed prefixes/suffixes) without calling the LLM, copies the documents' preambles and remark headings (published counts, links to the works) from the German, and reassembles the English works. Run this first after parser changes that only affect markup, then commit separately from LLM translations.
 - **`make translate`** -- translates new and changed remarks to English. Automatically applies mechanical fixes first, then sends remaining changes to the LLM. Output goes to `md-en/`.
 - **`make verify`** -- checks existing translations for structural issues (mismatched emphasis, math blocks, paragraph counts, etc.) without modifying any files.
-- **`make check`** -- read-only build-broken gate (no LLM, used by CI): fails if the raw HTML in `md/` or `md-en/` isn't in `tools/html-whitelist.txt` or isn't well-formed (`make check-html`), or if any English translation is missing, stale (the German source changed since the translation was last committed), or fails `verify`. Requires full git history.
+- **`make check`** -- read-only build-broken gate (no LLM, used by CI): fails if the raw HTML in `md/` or `md-en/` isn't in `tools/html-whitelist.txt` or isn't well-formed (`make check-html`), or if any English translation is missing, stale (the German source changed since the translation was last committed), or fails `verify`, if an English document's preamble or remark headings differ from the German's (fixed by `make fix`), or if an English document has a remark that its German document no longer has. Requires full git history.
 
 Hand-authored overrides for individual remarks live in `overrides/de/` (German, applied by the parser) and `overrides/en/` (English, applied by the translate tool). See `overrides/README.md`. Overrides are not exempt from `make check`.
 

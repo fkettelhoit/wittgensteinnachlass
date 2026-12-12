@@ -732,11 +732,11 @@ Man könnte das so ausdrücken: Es ist nicht so, aber ich _muß_ es glauben.
 
 ### [Ms-137](/ms-137/#94a.4) <span class="fac">[94a\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/94a.webp)</span>
 
-Der Satz ist unzeitlich, wenn ich für “Sie sahen ein Ähnlichkeit” nicht setzen darf “Sie haben jetzt eine Ähnlichkeit”.
+<span class="series-number">162</span> Der Satz ist unzeitlich, wenn ich für “Sie sahen ein Ähnlichkeit” nicht setzen darf “Sie haben jetzt eine Ähnlichkeit”.
 
 ### [Ms-137](/ms-137/#94a.6) <span class="fac">[94a\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/94a.webp)</span>
 
-<span class="series-number">162</span> Aber wenn ich ihn bei einer bestimmten Gelegenheit ausspreche, ist da immer klar, ob ich die Ersetzung zulassen wollte, oder nicht? Muß ich mir's überlegt haben?
+Aber wenn ich ihn bei einer bestimmten Gelegenheit ausspreche, ist da immer klar, ob ich die Ersetzung zulassen wollte, oder nicht? Muß ich mir's überlegt haben?
 
 ### [Ms-137](/ms-137/#94a.5) <span class="fac">[94a\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/94a.webp)</span>
 

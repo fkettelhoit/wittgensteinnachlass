@@ -8,6 +8,10 @@
 
 </details>
 
+### [Ts-213](/ts-213/#113r.1) <span class="fac">[113r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/113r.webp)</span>
+
+_Is time essential to sentences? Comparison of: time and truth-functions._
+
 ### [Ts-213](/ts-213/#113r.3) <span class="fac">[113r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/113r.webp)</span>
 
 If grammar lay before us in the form of a book, it would not consist of a series of articles merely set side by side, but would exhibit a different structure. And in this structure one would – if I am right – also have to see the difference between the phenomenological and the non-phenomenological. There would, for example, be a chapter on colours, in which the use of colour words would be regulated; but what grammar would say about the words “not”, “or”, etc. (the “logical constants”) would not be comparable to that. For example, it would follow from the rules that these latter words were to be applied in every sentence (but not the colour words). And this “every” would not have the character of empirical generality, but of the _unappealable_ generality of a supreme rule of the game. It seems to me rather like the way one can presumably play chess (or at least continue playing it) without certain pieces, but never without the chessboard. [That is not true; one could get along perfectly well with part of the board.]
@@ -41,10 +45,6 @@ At the very least, a question seems warranted: if I had written out the grammar 
 ### [Ts-213](/ts-213/#115r.2) <span class="fac">[115r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/115r.webp)</span>
 
 Since time and truth-functions taste so different, and since they reveal their essence solely and entirely in grammar, grammar must explain the difference in taste. One tastes of content, the other of form of representation. They taste as different as the plan and the line drawn through the plan.
-
-### [Ts-213](/ts-213/#113r.1) <span class="fac">[113r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/113r.webp)</span>
-
-_Is time essential to sentences? Comparison of: time and truth-functions._
 
 ### [Ts-213](/ts-213/#115r.3) <span class="fac">[115r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/115r.webp)</span>
 

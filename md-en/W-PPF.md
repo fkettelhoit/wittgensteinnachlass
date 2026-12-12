@@ -2,7 +2,7 @@
 
 <details>
 
-<summary>1949, 384 remarks, Ms-144</summary>
+<summary>1949, 383 remarks, Ms-144</summary>
 
 <img class="viz" src="/viz/W-PPF.svg">
 
@@ -423,10 +423,6 @@ I think as follows: Belief is a state of mind. It endures; & independently of th
 I have a completely different attitude towards my own words than others do.
 
 ### [Ms-144](/ms-144/#23r.4) <span class="fac">[23r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-144/23r.webp)</span>
-
-I could find that continuation if I could only say “I seem to believe”.
-
-### [Ms-144](/ms-144/#23r.5) <span class="fac">[23r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-144/23r.webp)</span>
 
 I could find that continuation if I could only say “I seem to believe”.
 

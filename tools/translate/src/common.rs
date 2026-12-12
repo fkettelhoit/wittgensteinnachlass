@@ -1,7 +1,7 @@
 use regex::Regex;
 use serde_json::json;
 use std::collections::HashMap;
-use std::path::Path;
+use std::path::{Path, PathBuf};
 use std::{fs, io::Write};
 
 /// Parsed glossary split into term entries and general sections.
@@ -124,6 +124,121 @@ pub fn parse_document(content: &str) -> (String, Vec<Remark>) {
     }
 
     (preamble, remarks)
+}
+
+/// The English document `en` with its preamble (title and published-remarks summary)
+/// and remark headings (remark id, facsimile links, links to the works) taken from its
+/// German original `de`, which the parser regenerates; neither is translated. Also
+/// returns what differed: "preamble" and/or the anchors of the remarks whose heading
+/// differed. Only those lines are replaced, so the remark texts stay byte-identical.
+/// Remarks are matched by position when both documents list the same remarks, else by
+/// anchor (anchors that occur more than once are then left alone).
+pub fn sync_doc_headings(de: &str, en: &str) -> (String, Vec<String>) {
+    let (de_preamble, de_remarks) = parse_document(de);
+    let (en_preamble, en_remarks) = parse_document(en);
+    let anchor = |r: &Remark| dedup_anchor(&anchor_from_doc_heading(&r.heading));
+
+    let aligned = de_remarks.len() == en_remarks.len()
+        && de_remarks.iter().zip(&en_remarks).all(|(d, e)| anchor(d) == anchor(e));
+    let mut de_by_anchor: HashMap<String, Option<&str>> = HashMap::new();
+    if !aligned {
+        for d in &de_remarks {
+            de_by_anchor
+                .entry(anchor(d))
+                .and_modify(|h| *h = None)
+                .or_insert(Some(d.heading.as_str()));
+        }
+    }
+    let mut drift = Vec::new();
+    let preamble_differs = de_preamble != en_preamble;
+    if preamble_differs {
+        drift.push("preamble".to_string());
+    }
+    let new_headings: Vec<Option<&str>> = en_remarks
+        .iter()
+        .enumerate()
+        .map(|(i, e)| {
+            let de_heading = if aligned {
+                Some(de_remarks[i].heading.as_str())
+            } else {
+                de_by_anchor.get(&anchor(e)).copied().flatten()
+            };
+            de_heading.filter(|h| *h != e.heading)
+        })
+        .collect();
+    for (e, h) in en_remarks.iter().zip(&new_headings) {
+        if h.is_some() {
+            drift.push(anchor_from_doc_heading(&e.heading));
+        }
+    }
+    if drift.is_empty() {
+        return (en.to_string(), drift);
+    }
+
+    // Rewrite line by line: the preamble is everything before the first heading.
+    let mut out: Vec<&str> = Vec::new();
+    let mut in_preamble = true;
+    let mut remark_idx = 0;
+    for line in en.lines() {
+        if line.starts_with("### ") {
+            if in_preamble {
+                in_preamble = false;
+                if preamble_differs {
+                    out.push(&de_preamble);
+                }
+            }
+            out.push(new_headings[remark_idx].unwrap_or(line));
+            remark_idx += 1;
+        } else if !in_preamble || !preamble_differs {
+            out.push(line);
+        }
+    }
+    if in_preamble && preamble_differs {
+        out.push(&de_preamble);
+    }
+    let mut synced = out.join("\n");
+    if en.ends_with('\n') {
+        synced.push('\n');
+    }
+    (synced, drift)
+}
+
+/// The English documents (not the works) in `translated` that have a German original in
+/// `input`, as (file name, German path, English path).
+pub fn translated_docs(input: &Path, translated: &Path) -> Vec<(String, PathBuf, PathBuf)> {
+    let mut docs: Vec<(String, PathBuf, PathBuf)> = fs::read_dir(translated)
+        .map(|entries| entries.filter_map(|e| e.ok()).collect::<Vec<_>>())
+        .unwrap_or_default()
+        .into_iter()
+        .map(|e| e.file_name().to_string_lossy().to_string())
+        .filter(|name| {
+            name.ends_with(".md") && !name.starts_with("W-") && name != "index.md" && name != "all.md"
+        })
+        .filter_map(|name| {
+            let de_path = input.join(&name);
+            let en_path = translated.join(&name);
+            de_path.exists().then(|| (name, de_path, en_path))
+        })
+        .collect();
+    docs.sort();
+    docs
+}
+
+/// Sync the preamble and remark headings of every English document with its German
+/// original (see `sync_doc_headings`). Returns the number of documents changed.
+pub fn sync_all_doc_headings(input: &Path, translated: &Path) -> usize {
+    let mut changed = 0;
+    for (name, de_path, en_path) in translated_docs(input, translated) {
+        let de = fs::read_to_string(&de_path).expect("Failed to read German file");
+        let en = fs::read_to_string(&en_path).expect("Failed to read English file");
+        let (synced, drift) = sync_doc_headings(&de, &en);
+        if !drift.is_empty() {
+            fs::write(&en_path, synced).expect("Failed to write English file");
+            eprintln!("  {}: synced {} heading(s)/preamble from the German", name, drift.len());
+            changed += 1;
+        }
+    }
+    changed
 }
 
 /// A math block: legacy inline MathML (`<math>…</math>`), a rendered LaTeX formula

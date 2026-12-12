@@ -6,7 +6,7 @@
 
 ### [Last Writings on the Philosophy of Psychology](W-LW.md)
 
-- 1948–1951, 1601 remarks
+- 1948–1951, 1600 remarks
 
 ### [Remarks on Colour](W-ROC.md)
 
@@ -22,7 +22,7 @@
 
 ### [Philosophy of Psychology – A Fragment](W-PPF.md)
 
-- 1949, 384 remarks
+- 1949, 383 remarks
 
 ### [Zettel](W-Z.md)
 
@@ -34,7 +34,7 @@
 
 ### [Philosophical Investigations](W-PI.md)
 
-- 1944–1946, 717 remarks
+- 1944–1946, 713 remarks
 
 ### [Philosophical Grammar](W-PG.md)
 
@@ -70,7 +70,7 @@
 
 ### [Philosophical Remarks](W-PR.md)
 
-- 1930–1933, 1161 remarks
+- 1930–1933, 1159 remarks
 
 ### [Philosophy](W-PH.md)
 
@@ -90,7 +90,7 @@
 
 ### [Tractatus Logico-Philosophicus](W-TLP.md)
 
-- 1918–1919, 545 remarks
+- 1918–1919, 538 remarks
 
 ### [Prototractatus](W-PT.md)
 
@@ -102,7 +102,7 @@
 
 ### [Notebooks 1914–1916](W-NB.md)
 
-- 1914–1917, 1000 remarks
+- 1914–1917, 999 remarks
 
 ### [Notes Dictated to G.E. Moore in Norway](W-NM.md)
 
@@ -368,7 +368,7 @@
 
 ## 1940
 
-### [Ms-122](Ms-122.md) <span class="doc-info">(<a href="/w-rfm/" title="Remarks on the Foundations of Mathematics">RFM</a>) – 495 remarks, 'XVIII. Philosophische Bemerkungen'; 1939–40</span>
+### [Ms-122](Ms-122.md) <span class="doc-info">(<a href="/w-rfm/" title="Remarks on the Foundations of Mathematics">RFM</a>) – 494 remarks, 'XVIII. Philosophische Bemerkungen'; 1939–40</span>
 
 ### [Ms-117](Ms-117.md) <span class="doc-info">(<a href="/w-rfm/" title="Remarks on the Foundations of Mathematics">RFM</a>) – 563 remarks, 'XIII. Philosophische Bemerkungen'; 1937–38 and 1940</span>
 
@@ -406,11 +406,11 @@
 
 ### [Ms-180a](Ms-180a.md) <span class="doc-info">– 112 remarks, so-called Notebooks 1944/45 no.2; 1944</span>
 
-### [Ms-129](Ms-129.md) <span class="doc-info">– 374 remarks, 1944</span>
+### [Ms-129](Ms-129.md) <span class="doc-info">– 373 remarks, 1944</span>
 
 ### [Ts-241a](Ts-241a.md) <span class="doc-info">– 114 remarks, based on Ms-129; 1944–45?</span>
 
-### [Ts-241b](Ts-241b.md) <span class="doc-info">– 116 remarks, based on Ms-129; 1944–45?</span>
+### [Ts-241b](Ts-241b.md) <span class="doc-info">– 115 remarks, based on Ms-129; 1944–45?</span>
 
 ### [Ms-128](Ms-128.md) <span class="doc-info">– 196 remarks, 1944</span>
 
@@ -501,7 +501,7 @@
 
 ### [Ms-138](Ms-138.md) <span class="doc-info">(<a href="/w-lw/" title="Last Writings on the Philosophy of Psychology">LW</a>) – 336 remarks, 'S'; 1949</span>
 
-### [Ms-144](Ms-144.md) <span class="doc-info">(<a href="/w-ppf/" title="Philosophy of Psychology – A Fragment">PPF</a>) – 391 remarks, the former Part II of the Investigations; 1949</span>
+### [Ms-144](Ms-144.md) <span class="doc-info">(<a href="/w-ppf/" title="Philosophy of Psychology – A Fragment">PPF</a>) – 390 remarks, the former Part II of the Investigations; 1949</span>
 
 ### [Ms-170](Ms-170.md) <span class="doc-info">(<a href="/w-lw/" title="Last Writings on the Philosophy of Psychology">LW</a>) – 13 remarks, so-called Notebook no.3; 1949?</span>
 

@@ -11,7 +11,10 @@ pub struct CheckArgs {
 
 /// Read-only build-broken gate (no LLM). Reports English translations that are
 /// missing, stale (the German source changed since the translation was last
-/// committed), or fail quality verification, and exits non-zero if any are found.
+/// committed), or fail quality verification, English remarks whose German remark no
+/// longer exists, and English documents whose preamble or remark headings (copied from
+/// the German, not translated) differ from the German's, and exits non-zero if any are
+/// found.
 /// Docs with no English file at all (`md-en/<doc>` absent) are skipped entirely: only
 /// docs that have been translated are held to completeness.
 ///
@@ -65,6 +68,8 @@ pub fn run(args: &CheckArgs) {
     let mut stale: Vec<String> = Vec::new();
     let mut issues: Vec<Issue> = Vec::new();
     let mut untranslated_docs: Vec<&str> = Vec::new();
+    let mut headings_outdated: Vec<String> = Vec::new();
+    let mut extra: Vec<String> = Vec::new();
 
     for filename in &docs {
         let de_path = args.input.join(filename);
@@ -85,11 +90,27 @@ pub fn run(args: &CheckArgs) {
         }
 
         let en_content = std::fs::read_to_string(&en_path).expect("Failed to read English file");
+        // Preamble and headings are copied from the German, not translated: any
+        // difference means the German was regenerated and the English not synced.
+        let (_, drift) = sync_doc_headings(&de_content, &en_content);
+        headings_outdated.extend(drift.into_iter().map(|d| format!("{}:{}", filename, d)));
         let (_, en_remarks) = parse_document(&en_content);
         let en_by_anchor: HashMap<String, &Remark> = en_remarks
             .iter()
             .map(|r| (anchor_from_doc_heading(&r.heading), r))
             .collect();
+        // English remarks whose German remark is gone (the parser no longer emits it):
+        // they would shift every positional match after them.
+        let de_anchors: std::collections::HashSet<String> = de_remarks
+            .iter()
+            .map(|r| dedup_anchor(&anchor_from_doc_heading(&r.heading)))
+            .collect();
+        for r in &en_remarks {
+            let rid = anchor_from_doc_heading(&r.heading);
+            if !rid.is_empty() && !de_anchors.contains(&dedup_anchor(&rid)) {
+                extra.push(format!("{}:{}", filename, rid));
+            }
+        }
         // Duplicate anchors occur in the corpus. When headings align exactly, use document
         // order rather than the last remark stored in the anchor map.
         let aligned = de_remarks.len() == en_remarks.len()
@@ -156,7 +177,9 @@ pub fn run(args: &CheckArgs) {
         || !issues.is_empty()
         || !formulas.is_empty()
         || !work_missing.is_empty()
-        || !works_outdated.is_empty();
+        || !works_outdated.is_empty()
+        || !headings_outdated.is_empty()
+        || !extra.is_empty();
     if !missing.is_empty() {
         eprintln!("\nMissing translations ({}):", missing.len());
         for m in &missing {
@@ -210,17 +233,40 @@ pub fn run(args: &CheckArgs) {
             println!("WORK-OUTDATED {}", w);
         }
     }
+    if !extra.is_empty() {
+        eprintln!(
+            "\nEnglish remarks whose German remark no longer exists (remove them from md-en/, or \
+             move their translation to the remark's new id) ({}):",
+            extra.len()
+        );
+        for e in &extra {
+            println!("EXTRA {}", e);
+        }
+    }
+    if !headings_outdated.is_empty() {
+        eprintln!(
+            "\nDocument preambles/headings that differ from the German (work links, published \
+             counts; run `make fix`) ({}):",
+            headings_outdated.len()
+        );
+        for h in &headings_outdated {
+            println!("HEADING-OUTDATED {}", h);
+        }
+    }
 
     if broken {
         eprintln!(
             "\nBuild is broken: {} missing, {} stale, {} quality issue(s), {} outdated formula(s), \
-             {} work remark(s) not assembled, {} outdated work(s).",
+             {} work remark(s) not assembled, {} outdated work(s), {} outdated heading(s), \
+             {} English remark(s) without German.",
             missing.len(),
             stale.len(),
             issues.len(),
             formulas.len(),
             work_missing.len(),
-            works_outdated.len()
+            works_outdated.len(),
+            headings_outdated.len(),
+            extra.len()
         );
         std::process::exit(1);
     }

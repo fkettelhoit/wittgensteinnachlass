@@ -2,7 +2,7 @@
 
 <details>
 
-<summary>1950, 61 remarks, Ms-174</summary>
+<summary>1950, 60 remarks, Ms-174</summary>
 
 <img class="viz" src="/viz/W-LW-2-MS-174.svg">
 
@@ -15,10 +15,6 @@ Die Schmerzäußerung ist nicht gleichermaßen mit dem Schmerz & mit der Verstel
 ### [Ms-174](/ms-174/#1r.2) <span class="fac">[1r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/1r.webp)</span>
 
 Sich verstellen ist nicht ein so einfacher Begriff wie Schmerzen haben.
-
-### [Ms-174](/ms-174/#1r.3) <span class="fac">[1r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/1r.webp)</span>
-
-<s> Nicht das scheint uns bemerkenswert, daß die Evidenz das Erlebnis des Andern ‘nur wahrscheinlich macht’, sondern, daß dies schwer beschreibbare uns eine wichtige Evidenz ist. </s>
 
 ### [Ms-174](/ms-174/#1r.4) <span class="fac">[1r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/1r.webp)</span>
 

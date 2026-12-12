@@ -18,15 +18,15 @@
 
 It must be easy to write down _exactly_ this proof again. This is the advantage of the written proof over the drawn proof. The latter has often been misunderstood in its essence. The drawing of a Euclidean proof can be inaccurate in the sense that the lines are not straight, the circular arcs are not exactly circular, etc. etc. & yet the drawing is an exact proof & this shows that this drawing does not – for example – demonstrate that such a construction results in a polygon with 5 sides of equal length, that it proves a theorem of geometry, not one about the properties of paper, compass, ruler & pencil.
 
-### [Ms-122](/ms-122/#7r.2) <span class="fac">[7r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/7r.webp)</span>
-
-Let us now imagine a Russellian proof consisting of a few thousand signs for an addition theorem of the kind a + b = c. You will say: To see whether this proof is correct or not is a purely external difficulty, which is of no mathematical interest. (“One person can easily take in what another can take in only with difficulty or not at all”– etc. etc.)
-
 ### [Ms-122](/ms-122/#6v.3+7r.1) <span class="fac">[6v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/6v.webp),[7r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/7r.webp)</span>
 
 <span class="series-number">2</span> 27.10.1939
 
 I want to say: If one makes a non-surveyable proof figure surveyable by changing the notation, then one creates a proof where there was none before.
+
+### [Ms-122](/ms-122/#7r.2) <span class="fac">[7r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/7r.webp)</span>
+
+Let us now imagine a Russellian proof consisting of a few thousand signs for an addition theorem of the kind a + b = c. You will say: To see whether this proof is correct or not is a purely external difficulty, which is of no mathematical interest. (“One person can easily take in what another can take in only with difficulty or not at all”– etc. etc.)
 
 ### [Ms-122](/ms-122/#7v.2) <span class="fac">[7v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/7v.webp)</span>
 

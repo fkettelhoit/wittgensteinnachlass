@@ -2,7 +2,7 @@
 
 <details>
 
-<summary>1918–1919, 545 remarks, Ts-204, Ts-202</summary>
+<summary>1918–1919, 538 remarks, Ts-204, Ts-202</summary>
 
 <img class="viz" src="/viz/W-TLP.svg">
 
@@ -2313,56 +2313,6 @@ Es gibt keine Ordnung der Dinge a priori.
 <span class="series-number">5.641</span> Es gibt also wirklich einen Sinn, in welchem in der Philosophie nicht-psychologisch vom Ich die Rede sein kann.
 
 Das Ich tritt in die Philosophie dadurch ein, daß “die Welt meine Welt ist.” Das philosophische Ich ist nicht der Mensch, nicht der menschliche Körper, oder die menschliche Seele von der die Psychologie handelt, sondern das metaphysische Subjekt, die Grenze (nicht ein Teil) der Welt.
-
-### [Ts-204](/ts-204/#42r.2) <span class="fac">[42r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/42r.webp)</span>
-
-<span class="series-number">6</span> Die allgemeine Form der Wahrheitsfunktion ist:
-
-<img class="math math-block" src="../math/85592e52974042b1.svg" alt="[\overline{p}&#95;{o},\ \overline{\xi},\ N(\overline{\xi})]" style="display:block;width:5.782em;height:1.370em">
-
-Dies ist die allgemeine Form des Satzes.
-
-### [Ts-204](/ts-204/#42r.3) <span class="fac">[42r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/42r.webp)</span>
-
-<span class="series-number">6.01</span> Die allgemeine Form der Operation ist:
-
-<img class="math math-block-part" src="../math/1d24fc8627742be6.svg" alt="[\pi,\overline{\xi},\;" style="width:2.766em;height:1.277em;vertical-align:-0.226em"><img class="math math-block-part" src="../math/f33b70ec0df45fc7.svg" alt="N(\overline{\xi})]\text{'}\pi=" style="width:4.901em;height:1.277em;vertical-align:-0.226em"><img class="math math-block-part" src="../math/0b6159cc75e890d6.svg" alt="O\text{'}\pi\text{Def}." style="width:3.597em;height:0.748em;vertical-align:-0.020em">
-
-### [Ts-204](/ts-204/#42r.4) <span class="fac">[42r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/42r.webp)</span>
-
-<span class="series-number">6.011</span> Ich definiere nun:
-
-<img class="math math-block" src="../math/95994ae0423a31a8.svg" alt="\begin{array}{l}x=O^{0}\text{'}x\ \text{Def.}\\ O\text{'}O^{\nu}\text{'}x=O^{\nu+1}\text{'}x\ \text{Def.}\end{array}" style="display:block;width:10.358em;height:2.854em">
-
-Also schreibe ich statt: „O'x” „<img class="math math-inline math-stacked" src="../math/49dd14fe90591e7e.svg" alt="O\text{'}{O}^{0}\text{'}x" style="width:3.049em;height:0.868em;vertical-align:-0.018em">” oder „<img class="math math-inline math-stacked" src="../math/4e30ef1ebe862acb.svg" alt="{O}^{0+1}\text{'}x" style="width:2.884em;height:0.872em;vertical-align:-0.018em">”
-
-statt „O'O'x” <img class="math math-inline math-stacked" src="../math/0cf5f04bda9143e1.svg" alt="\text{„}{O}^{1+1}\text{'}x{\text{”}}^{0+1=1\text{Def}.}" style="width:7.400em;height:1.104em;vertical-align:-0.153em"> 1 + 1 = 2 Def.
-
-statt „O'O'O'x” „<img class="math math-inline math-stacked" src="../math/53070bb4aacd704c.svg" alt="{O}^{1+1+1}\text{'}x" style="width:3.775em;height:0.872em;vertical-align:-0.018em">” 1 + 1 + 1 = 3 Def. u.s.w.
-
-### [Ts-204](/ts-204/#42r.5) <span class="fac">[42r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/42r.webp)</span>
-
-<span class="series-number">6.022</span> Der Zahlbegriff ist nichts anderes, als das Gemeinsame aller Zahlen, die allgemeine Form der Zahl.
-
-Der Zahlbegriff ist die variable Zahl.
-
-Und der Begriff der Zahlengleichheit ist die allgemeine Form aller speziellen Zahlengleichheiten.
-
-### [Ts-204](/ts-204/#42r.6) <span class="fac">[42r\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/42r.webp)</span>
-
-<span class="series-number">6.02</span> Die allgemeine Form der ganzen Zahl ist:
-
-[0, ξ, ξ + 1]
-
-### [Ts-204](/ts-204/#42r.7) <span class="fac">[42r\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/42r.webp)</span>
-
-<span class="series-number">6.021</span> Die Theorie der Klassen ist in der Mathematik ganz überflüssig.
-
-Dies hängt damit zusammen, daß die Allgemeinheit, die wir in der Mathematik brauchen, nicht die _zufällige_ ist.
-
-### [Ts-204](/ts-204/#42r.8) <span class="fac">[42r\[8\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/42r.webp)</span>
-
-<span class="series-number">6.1</span> Die Sätze der Logik sind Tautologien.
 
 ### [Ts-204](/ts-204/#42ar.2) <span class="fac">[42ar\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/42ar.webp)</span>
 

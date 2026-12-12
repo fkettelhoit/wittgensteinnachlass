@@ -581,9 +581,22 @@ pub fn run(args: &TranslateArgs) {
                 let mut changed = false;
                 for (i, de_r) in de_remarks.iter().enumerate() {
                     let rid = anchor_from_doc_heading(&de_r.heading);
-                    if rid == remark_id && i < en_remarks.len() && en_remarks[i].body != de_r.body {
-                        en_remarks[i] = Remark {
-                            heading: en_remarks[i].heading.clone(),
+                    if rid != remark_id {
+                        continue;
+                    }
+                    // The English remark with the same id: by position when the documents
+                    // line up there, else the first with that id (the English can still
+                    // hold remarks the German no longer has, which shifts the positions).
+                    let same_id = |j: &usize| anchor_from_doc_heading(&en_remarks[*j].heading) == rid;
+                    let Some(j) = Some(i)
+                        .filter(|j| *j < en_remarks.len() && same_id(j))
+                        .or_else(|| (0..en_remarks.len()).find(same_id))
+                    else {
+                        continue;
+                    };
+                    if en_remarks[j].body != de_r.body {
+                        en_remarks[j] = Remark {
+                            heading: en_remarks[j].heading.clone(),
                             body: de_r.body.clone(),
                         };
                         changed = true;
@@ -909,6 +922,14 @@ pub fn run(args: &TranslateArgs) {
     // Apply English overrides verbatim before any work assembly, so both the auto-fix
     // and full-translate paths emit them and assembled works inherit the override bodies.
     apply_en_overrides(&args.output, &en_overrides);
+
+    // Preambles and remark headings (work links, published counts) are the German's: the
+    // parser can change them without changing any remark text, which the change detection
+    // above does not see, so copy them over for every document.
+    let synced = sync_all_doc_headings(&args.input, &args.output);
+    if synced > 0 {
+        eprintln!("Synced preambles/headings of {} document(s) from the German.\n", synced);
+    }
 
     // Assemble works from current translations
     if !work_files.is_empty() {

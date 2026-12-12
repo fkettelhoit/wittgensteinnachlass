@@ -2,35 +2,11 @@
 
 <details>
 
-<summary>1931–1933, 795 remarks, Ms-112, Ts-213, Ms-113, Ts-211</summary>
+<summary>1931–1933, 795 remarks, Ts-213, Ms-113, Ts-211, Ms-112</summary>
 
 <img class="viz" src="/viz/W-PG-2.svg">
 
 </details>
-
-### [Ms-112](/ms-112/#47v.6+48r.1) <span class="fac">[47v\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-112/47v.webp),[48r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-112/48r.webp)</span>
-
-It is a very important observation that the c in A is not the same variable as the c in β & γ. So I have not written down the proof quite correctly, and in a respect that is very important for us. In A we could put n in place of c, whereas the c’s in β & γ are identical. But there is also this to ask: can I now derive from A that i + (k + c) = (i + k) + c? and, if so, why not straight from B? So are a & b in A not identical with a & b in α, β & γ either?
-
-### [Ms-112](/ms-112/#48r.5+48v.1) <span class="fac">[48r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-112/48r.webp),[48v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-112/48v.webp)</span>
-
-That the variable c in B is not identical with c in A is clear when one substitutes a number for it. B then reads, for example:
-
-<img class="math math-block" src="../math/a10d0ec523d3c55a.svg" alt="\left.\begin{array}{ll}\alpha &amp; 4+(5+1)=(4+5)+11\\ \beta &amp; 4+(5+(6+1))=(4+(5+6))+1\\ \gamma &amp; (4+5)+(6+1)=(4+5)+(6+1)\end{array}\right\}\;W)" style="display:block;width:21.081em;height:4.077em">
-
-but it is not the equation A<sub>W</sub>: 4 + (5 + 6) = (4 + 5) + 6 that corresponds to this!
-
-### [Ms-112](/ms-112/#49v.6+50r.1) <span class="fac">[49v\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-112/49v.webp),[50r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-112/50r.webp)</span>
-
-In the fact that the c in B is not identical with the c in A, or: in the fact that one can fill the two places with different letters, what distinguishes the proof by induction from a proof of A is, I think, expressed.
-
-### [Ms-112](/ms-112/#50v.4) <span class="fac">[50v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-112/50v.webp)</span>
-
-Does what I have written above mean anything other than that the appearance of an algebraic proof of A arises because we think we find the same variables a, b, c in the equations A as in α, β, γ, & therefore take A to be the result of a transformation of those equations? (Whereas in reality I give the written sign α β γ a quite new interpretation, which involves c in β & γ not being used as a variable in the same way as a & b. So the fact that c does not occur in A is an expression of this different interpretation of B.)
-
-### [Ms-112](/ms-112/#50v.5+51r.1) <span class="fac">[50v\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-112/50v.webp),[51r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-112/51r.webp)</span>
-
-What I said about the change in how we understand α β γ I could now put this way: β & γ arise with the aid of α just as, for example, (a + b)² = a² + 2ab + b² arises with the aid of the basic algebraic equations. But once they have been derived in this way, we consider the complex α β γ in a new way, by giving the variable c a different function from a and b. (c becomes the hole through which the stream of numbers has to flow.)
 
 ### [Ts-213](/ts-213/#293r.1) <span class="fac">[293r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/293r.webp)</span>
 
@@ -1756,19 +1732,19 @@ Just as I can prove 4 × 3 = 12 by means of the schema: <img class="math math-bl
 
 The sentence “the relation R connects two objects with one another”, if this is meant to say as much as “R is a two-place relation”, is a sentence of grammar.
 
+### [Ts-213](/ts-213/#604r.1) <span class="fac">[604r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/604r.webp)</span>
+
+<span class="series-number">21</span> _**Equality of number.**_
+
+_**Equality of length.**_
+
 ### [Ts-213](/ts-213/#604r.2+605r.1+606r.1) <span class="fac">[604r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/604r.webp),[605r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/605r.webp),[606r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/606r.webp)</span>
 
-<span class="series-number">21</span> How then is one to understand the sentence “these hats are the same size”, or “these rods are the same length”, or “these spots are the same colour”? Should one write these in the form “(∃L)․ La & Lb”? But if that is meant in the usual way, hence used with the usual rules, then it would surely make sense to write “(∃L)․ La”, that is, “spot a has a colour”, “the rod has a length”. I can of course write “(∃L)․ La & Lb” for “a and b are the same length”, so long as I know and bear in mind that “(∃L)․ La” is senseless; but then the notation becomes misleading and confusing. (“to have a length”, “to have a father”.) – Here we have the case that we often express in ordinary language like this: “If a has length L, then b also has L”; but here the sentence “a has length L” would have no sense at all, or at any rate not as a statement about a; and the sentence is more correctly put “if we call the length of a ‘L’, then the length of b is also L”, and ‘L’ here is essentially a variable. The sentence, incidentally, has the form of an example, of a sentence that can serve as an example of the general sentence, and one might go on: “if, e.g., a is 5 m long, then b is also 5 m long, and so on”. – For saying “the rods a and b have the same length” says nothing at all about the length of either rod; for it does not say either “that each of them has a length”. The case therefore bears no resemblance at all to “A and B have the same father” and “the name of the father of A and B is ‘N’”, where I simply substitute the proper name for the general designation. But ‘5 m’ is not the name of the length _in question_, about which all that was said at first was that a and b both had it. When it is a matter of lengths in the visual field, we can indeed say that the two lengths are equal, but we cannot in general “name” them with a number. – The sentence “if L is the length of a, then b too has length L” merely sets down its form as one derived from the form of an example. And one could actually express the general sentence by _giving_ examples followed by an “and so on”. And it is a repetition of the same sentence when I say: “a and b are the same length; if the length of a is L, then the length of b is also L; if a is 5 m long, then b is also 5 m long; if a is 7 m, then b is 7 m, and so on”. The third version already shows that the “and” in the sentence does not stand between two forms, as in “(∃x). fx & Fx”, where one would also be entitled to write “(∃x). fx” and “(∃x). Fx”. Let us _also_ take as an example the sentence “there are as many apples in one box as in the other”. If one writes this sentence in the form “there is a number that is the number of apples in both boxes”, here too one cannot construct the form: “there is a number that is the number of apples in this box”, or “the apples in this box have a number”. If I write:
+How then is one to understand the sentence “these hats are the same size”, or “these rods are the same length”, or “these spots are the same colour”? Should one write these in the form “(∃L)․ La & Lb”? But if that is meant in the usual way, hence used with the usual rules, then it would surely make sense to write “(∃L)․ La”, that is, “spot a has a colour”, “the rod has a length”. I can of course write “(∃L)․ La & Lb” for “a and b are the same length”, so long as I know and bear in mind that “(∃L)․ La” is senseless; but then the notation becomes misleading and confusing. (“to have a length”, “to have a father”.) – Here we have the case that we often express in ordinary language like this: “If a has length L, then b also has L”; but here the sentence “a has length L” would have no sense at all, or at any rate not as a statement about a; and the sentence is more correctly put “if we call the length of a ‘L’, then the length of b is also L”, and ‘L’ here is essentially a variable. The sentence, incidentally, has the form of an example, of a sentence that can serve as an example of the general sentence, and one might go on: “if, e.g., a is 5 m long, then b is also 5 m long, and so on”. – For saying “the rods a and b have the same length” says nothing at all about the length of either rod; for it does not say either “that each of them has a length”. The case therefore bears no resemblance at all to “A and B have the same father” and “the name of the father of A and B is ‘N’”, where I simply substitute the proper name for the general designation. But ‘5 m’ is not the name of the length _in question_, about which all that was said at first was that a and b both had it. When it is a matter of lengths in the visual field, we can indeed say that the two lengths are equal, but we cannot in general “name” them with a number. – The sentence “if L is the length of a, then b too has length L” merely sets down its form as one derived from the form of an example. And one could actually express the general sentence by _giving_ examples followed by an “and so on”. And it is a repetition of the same sentence when I say: “a and b are the same length; if the length of a is L, then the length of b is also L; if a is 5 m long, then b is also 5 m long; if a is 7 m, then b is 7 m, and so on”. The third version already shows that the “and” in the sentence does not stand between two forms, as in “(∃x). fx & Fx”, where one would also be entitled to write “(∃x). fx” and “(∃x). Fx”. Let us _also_ take as an example the sentence “there are as many apples in one box as in the other”. If one writes this sentence in the form “there is a number that is the number of apples in both boxes”, here too one cannot construct the form: “there is a number that is the number of apples in this box”, or “the apples in this box have a number”. If I write:
 
 <img class="math math-inline math-stacked" src="../math/15585ab4687fbc63.svg" alt="(∃x).\;fx.\;\&amp;\;.\;\text{non}\;(∃x,y).\;fx\;\&amp;\;" style="width:13.875em;height:1.009em;vertical-align:-0.276em"><img class="math math-inline math-stacked" src="../math/a83d3b9b7c4b6710.svg" alt="fy\;.=.\;" style="width:3.062em;height:1.009em;vertical-align:-0.276em"><img class="math math-inline math-stacked" src="../math/db2e60914e58cf8b.svg" alt="({∃}&#95;{n}1x).fx\;.=.\;" style="width:6.443em;height:1.009em;vertical-align:-0.276em"><img class="math math-inline math-stacked" src="../math/afcb6f784de15bed.svg" alt="f1" style="width:0.913em;height:1.009em;vertical-align:-0.276em"> etc., then one could write the sentence “the number of apples in the two boxes is the same” as:
 
 “(∃n)․ fn & Fn”. But “(∃n)․ fn” would not be a sentence.
-
-### [Ts-213](/ts-213/#604r.1) <span class="fac">[604r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/604r.webp)</span>
-
-_**Equality of number.**_
-
-_**Equality of length.**_
 
 ### [Ts-213](/ts-213/#606r.2+607r.1) <span class="fac">[606r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/606r.webp),[607r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/607r.webp)</span>
 
@@ -2584,17 +2560,17 @@ What I want to say is: here everything has already been dealt with by the induct
 
 The proposition that A holds for all cardinal numbers is really the complex B. And its proof, the proof of v and w. But this also shows that this proposition is a proposition in a different sense from an equation, and its proof is the proof of a proposition in a different sense. Do not forget here that we do not first have the concept of a proposition, then know that equations are mathematical propositions, and then discover that there are other kinds of mathematical proposition!
 
+### [Ts-213](/ts-213/#677r.1) <span class="fac">[677r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/677r.webp)</span>
+
+<span class="series-number">33</span> _In what respect does the proof by recursion deserve the name ‘proof’. In what respect is the transition according to paradigm A justified by the proof of B?_
+
 ### [Ts-211](/ts-211/#92.2) <span class="fac">[92\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-211/92.webp)</span>
 
-<span class="series-number">33</span> A step-by-step examination of these proofs would be very instructive. The first transition in I a + (b + (c + 1)) = a + ((b + c) + 1), if it is to proceed according to R, shows that the variables in R are meant differently from those in the equations of I, for otherwise R would allow only a + (b + 1) to be replaced by (a + b) + 1, but not b + (c + 1) by (b + c) + 1. The other transitions in this proof show the same thing. Now if I said that the two lines of the proof entitle me to infer the rule a + (b + c) = (a + b) + c, that would mean nothing at all unless I had drawn the inference according to a previously established rule. But this rule could presumably only be:
+A step-by-step examination of these proofs would be very instructive. The first transition in I a + (b + (c + 1)) = a + ((b + c) + 1), if it is to proceed according to R, shows that the variables in R are meant differently from those in the equations of I, for otherwise R would allow only a + (b + 1) to be replaced by (a + b) + 1, but not b + (c + 1) by (b + c) + 1. The other transitions in this proof show the same thing. Now if I said that the two lines of the proof entitle me to infer the rule a + (b + c) = (a + b) + c, that would mean nothing at all unless I had drawn the inference according to a previously established rule. But this rule could presumably only be:
 
 <img class="math math-block-part" src="../math/c632aa9958c44023.svg" alt="\left.\begin{array}{ll} F&#95;1(1)=F&#95;2(1), &amp; F&#95;1(x+1)=f(F&#95;1(x)) \\ &amp; F&#95;2(x+1)=f(F&#95;2(x)) \end{array}\right\}\; F&#95;1(x)=" style="width:22.018em;height:2.702em;vertical-align:-1.101em"><img class="math math-block-part" src="../math/2668da4005042d05.svg" alt="F&#95;2(x)\;\ldots\;(r)" style="width:5.327em;height:0.856em;vertical-align:-0.164em">
 
 But this rule is vague with respect to F1, F2 and f.
-
-### [Ts-213](/ts-213/#677r.1) <span class="fac">[677r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/677r.webp)</span>
-
-_In what respect does the proof by recursion deserve the name ‘proof’. In what respect is the transition according to paradigm A justified by the proof of B?_
 
 ### [Ts-213](/ts-213/#677r.2) <span class="fac">[677r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/677r.webp)</span>
 
@@ -3197,6 +3173,30 @@ Whoever discovers periodicity invents a new calculus. The question is, how does 
 ### [Ts-213](/ts-213/#721r.3) <span class="fac">[721r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/721r.webp)</span>
 
 (We could have _carried on_ a calculus with cubes without ever thinking of joining them one after another to form prisms.)
+
+### [Ms-112](/ms-112/#47v.6+48r.1) <span class="fac">[47v\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-112/47v.webp),[48r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-112/48r.webp)</span>
+
+It is a very important observation that the c in A is not the same variable as the c in β & γ. So I have not written down the proof quite correctly, and in a respect that is very important for us. In A we could put n in place of c, whereas the c’s in β & γ are identical. But there is also this to ask: can I now derive from A that i + (k + c) = (i + k) + c? and, if so, why not straight from B? So are a & b in A not identical with a & b in α, β & γ either?
+
+### [Ms-112](/ms-112/#48r.5+48v.1) <span class="fac">[48r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-112/48r.webp),[48v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-112/48v.webp)</span>
+
+That the variable c in B is not identical with c in A is clear when one substitutes a number for it. B then reads, for example:
+
+<img class="math math-block" src="../math/a10d0ec523d3c55a.svg" alt="\left.\begin{array}{ll}\alpha &amp; 4+(5+1)=(4+5)+11\\ \beta &amp; 4+(5+(6+1))=(4+(5+6))+1\\ \gamma &amp; (4+5)+(6+1)=(4+5)+(6+1)\end{array}\right\}\;W)" style="display:block;width:21.081em;height:4.077em">
+
+but it is not the equation A<sub>W</sub>: 4 + (5 + 6) = (4 + 5) + 6 that corresponds to this!
+
+### [Ms-112](/ms-112/#49v.6+50r.1) <span class="fac">[49v\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-112/49v.webp),[50r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-112/50r.webp)</span>
+
+In the fact that the c in B is not identical with the c in A, or: in the fact that one can fill the two places with different letters, what distinguishes the proof by induction from a proof of A is, I think, expressed.
+
+### [Ms-112](/ms-112/#50v.4) <span class="fac">[50v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-112/50v.webp)</span>
+
+Does what I have written above mean anything other than that the appearance of an algebraic proof of A arises because we think we find the same variables a, b, c in the equations A as in α, β, γ, & therefore take A to be the result of a transformation of those equations? (Whereas in reality I give the written sign α β γ a quite new interpretation, which involves c in β & γ not being used as a variable in the same way as a & b. So the fact that c does not occur in A is an expression of this different interpretation of B.)
+
+### [Ms-112](/ms-112/#50v.5+51r.1) <span class="fac">[50v\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-112/50v.webp),[51r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-112/51r.webp)</span>
+
+What I said about the change in how we understand α β γ I could now put this way: β & γ arise with the aid of α just as, for example, (a + b)² = a² + 2ab + b² arises with the aid of the basic algebraic equations. But once they have been derived in this way, we consider the complex α β γ in a new way, by giving the variable c a different function from a and b. (c becomes the hole through which the stream of numbers has to flow.)
 
 ### [Ts-213](/ts-213/#722r.1) <span class="fac">[722r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/722r.webp)</span>
 

@@ -2,35 +2,11 @@
 
 <details>
 
-<summary>1931–1933, 795 remarks, Ms-112, Ts-213, Ms-113, Ts-211</summary>
+<summary>1931–1933, 795 remarks, Ts-213, Ms-113, Ts-211, Ms-112</summary>
 
 <img class="viz" src="/viz/W-PG-2.svg">
 
 </details>
-
-### [Ms-112](/ms-112/#47v.6+48r.1) <span class="fac">[47v\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-112/47v.webp),[48r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-112/48r.webp)</span>
-
-Es ist eine sehr wichtige Bemerkung daß das c in A nicht dieselbe Variable ist wie das c in β & γ. Ich habe also den Beweis nicht ganz richtig hingeschrieben, und zwar in einer für uns sehr wichtigen Beziehung. In A könnten wir statt c n setzen, dagegen sind die c in β & γ identisch. Es ist aber auch noch das zu fragen: kann ich nun aus A ableiten, daß i + (k + c) = (i + k) + c? und wenn ja, warum dann nicht gleich aus B? Also ist auch a & b in A nicht identisch mit a & b in α, β & γ?
-
-### [Ms-112](/ms-112/#48r.5+48v.1) <span class="fac">[48r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-112/48r.webp),[48v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-112/48v.webp)</span>
-
-Daß die Variable c in B nicht identisch mit c in A ist sieht man klar wenn man statt ihrer eine Zahl einsetzt. Dann lautet B etwa:
-
-<img class="math math-block" src="../math/a10d0ec523d3c55a.svg" alt="\left.\begin{array}{ll}\alpha &amp; 4+(5+1)=(4+5)+11\\ \beta &amp; 4+(5+(6+1))=(4+(5+6))+1\\ \gamma &amp; (4+5)+(6+1)=(4+5)+(6+1)\end{array}\right\}\;W)" style="display:block;width:21.081em;height:4.077em">
-
-aber dem entspricht nun nicht etwa die Gleichung A<sub>W</sub>: 4 + (5 + 6) = (4 + 5) + 6!
-
-### [Ms-112](/ms-112/#49v.6+50r.1) <span class="fac">[49v\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-112/49v.webp),[50r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-112/50r.webp)</span>
-
-Darin daß das c in B nicht identisch ist mit dem c in A oder: darin daß man die beiden Stellen mit verschiedenen Buchstaben besetzen kann, ist – glaube ich – ausgedrückt, was den Induktionsbeweis von einem Beweis von A unterscheidet.
-
-### [Ms-112](/ms-112/#50v.4) <span class="fac">[50v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-112/50v.webp)</span>
-
-Heißt was ich oben geschrieben habe etwas anderes als das der Schein des algebraischen Beweises von A dadurch entsteht, daß wir in den Gleichungen A die gleichen Variablen a, b, c wiederzufinden meinen wie in α, β, γ & daher A für das Resultat einer Transformation jener Gleichungen ansehen. (Während ich ja in Wirklichkeit dem Schriftzeichen α β γ eine ganz neue Auffassung gebe, worin es liegt, daß das c in β & γ nicht in derselben Weise als Variable gebraucht wird, wie a & b. So daß es also ein Ausdruck dieser andern Auffassung von B ist, daß in A das c nicht vorkommt.)
-
-### [Ms-112](/ms-112/#50v.5+51r.1) <span class="fac">[50v\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-112/50v.webp),[51r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-112/51r.webp)</span>
-
-Was ich von dem Wechsel in der Auffassung von α β γ gesagt habe könnte ich jetzt so sagen: β & γ entstehen mit Hilfe von α genau so wie etwa (a + b)² = a² + 2ab + b² mit Hilfe der algebraischen Grundgleichungen. Sind sie aber so abgeleitet so betrachten wir den Komplex α β γ auf eine neue Weise, indem wir der Variablen c eine andere Funktion geben als a und b. (c wird das Loch durch das der Zahlenstrom fließen muß.)
 
 ### [Ts-213](/ts-213/#293r.1) <span class="fac">[293r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/293r.webp)</span>
 
@@ -1756,19 +1732,19 @@ Wie ich 4 × 3 = 12 durch das Schema beweisen kann: <img class="math math-block 
 
 Der Satz “die Relation R verbindet zwei Gegenstände miteinander”, wenn das soviel heißen soll, wie “R ist eine zweistellige Relation” ist ein Satz der Grammatik.
 
+### [Ts-213](/ts-213/#604r.1) <span class="fac">[604r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/604r.webp)</span>
+
+<span class="series-number">21</span> _**Zahlengleichheit.**_
+
+_**Längengleichheit.**_
+
 ### [Ts-213](/ts-213/#604r.2+605r.1+606r.1) <span class="fac">[604r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/604r.webp),[605r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/605r.webp),[606r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/606r.webp)</span>
 
-<span class="series-number">21</span> Wie soll man nun den Satz auffassen “diese Hüte haben die gleiche Größe”, oder “diese Stäbe haben die gleiche Länge”, oder “diese Flecke haben die gleiche Farbe”? Soll man sie in der Form schreiben: “(∃L)․ La & Lb”? Aber wenn das in der gewöhnlichen Weise gemeint wird, also mit den gewöhnlichen Regeln gebraucht wird, so müßte es ja dann Sinn haben zu schreiben “(∃L)․ La” also “der Fleck a hat eine Farbe”, “der Stab hat eine Länge”. Ich kann freilich “(∃L)․ La & Lb” für “a und b sind gleichlang” schreiben, wenn ich nur weiß und berücksichtige, daß “(∃L)․ La” sinnlos ist; aber dann wird die Notation irreführend und verwirrend. (“eine Länge haben”, “einen Vater haben”.) – Wir haben hier den Fall, den wir in der gewöhnlichen Sprache oft so ausdrücken: “Wenn a die Länge L hat, so hat b auch L”; aber hier hätte der Satz “a hat die Länge L” gar keinen Sinn, oder doch nicht als Aussage über a; und der Satz lautet richtiger “nennen wir die Länge von a ‘L’, so ist die Länge von b auch L” und ‘L’ ist eben hier wesentlich eine Variable. Der Satz hat übrigens die Form eines Beispiels, eines Satzes, der als Beispiel zum allgemeinen Satz dienen kann und man würde etwa auch fortfahren: “wenn z.B. a 5 m lang ist, so hat b auch 5 m, u.s.w.”. – Zu sagen “die Stäbe a und b haben die gleiche Länge” sagt nämlich gar nichts über die Länge jedes Stabes; denn es sagt auch nicht, “daß jeder der beiden eine Länge hat”. Der Fall hat also gar keine Ähnlichkeit mit dem: “A und B haben den gleichen Vater” und “der Name des Vaters von A und B ist ‘N’”, wo ich einfach für die allgemeine Bezeichnung den Eigennamen einsetze. ‘5 m’ ist aber nicht der Name der _betreffenden_ Länge, von der zuerst nur gesagt wurde, daß a und b sie beide besäßen. Wenn es sich um Längen im Gesichtsfeld handelt, können wir zwar sagen, die beiden Längen seien gleich, aber wir können sie im allgemeinen nicht mit einer Zahl “benennen”. – Der Satz “ist L die Länge von a, so hat auch b die Länge L” schreibt seine Form nur als eine von der Form eines Beispiels derivierte hin. Und man könnte den allgemeinen Satz auch wirklich durch eine _Anführung_ von Beispielen mit einem “u.s.w.” ausdrücken. Und es ist eine Wiederholung desselben Satzes, wenn ich sage: “a und b sind gleichlang; ist die Länge von a L, so ist die Länge von b auch L; ist a 5 m lang, so ist auch b 5 m lang, ist a 7 m, so ist b 7 m, u.s.w.”. Die dritte Fassung zeigt schon, daß in dem Satz nicht das “und” zwischen zwei Formen steht, wie in “(∃x). fx & Fx”, so daß man auch (∃x). fx” und (∃x). Fx” schreiben dürfte. Nehmen wir als Beispiel _auch_ den Satz “in den beiden Kisten sind gleichviel Äpfel”. Wenn man diesen Satz in der Form schreibt” es gibt eine Zahl, die die Zahl der Äpfel in beiden Kisten ist”, so kann man auch hier nicht die Form bilden: “es gibt eine Zahl, die die Zahl der Äpfel in dieser Kiste ist”, oder “die Äpfel in dieser Kiste haben eine Zahl”. Schreibe ich:
+Wie soll man nun den Satz auffassen “diese Hüte haben die gleiche Größe”, oder “diese Stäbe haben die gleiche Länge”, oder “diese Flecke haben die gleiche Farbe”? Soll man sie in der Form schreiben: “(∃L)․ La & Lb”? Aber wenn das in der gewöhnlichen Weise gemeint wird, also mit den gewöhnlichen Regeln gebraucht wird, so müßte es ja dann Sinn haben zu schreiben “(∃L)․ La” also “der Fleck a hat eine Farbe”, “der Stab hat eine Länge”. Ich kann freilich “(∃L)․ La & Lb” für “a und b sind gleichlang” schreiben, wenn ich nur weiß und berücksichtige, daß “(∃L)․ La” sinnlos ist; aber dann wird die Notation irreführend und verwirrend. (“eine Länge haben”, “einen Vater haben”.) – Wir haben hier den Fall, den wir in der gewöhnlichen Sprache oft so ausdrücken: “Wenn a die Länge L hat, so hat b auch L”; aber hier hätte der Satz “a hat die Länge L” gar keinen Sinn, oder doch nicht als Aussage über a; und der Satz lautet richtiger “nennen wir die Länge von a ‘L’, so ist die Länge von b auch L” und ‘L’ ist eben hier wesentlich eine Variable. Der Satz hat übrigens die Form eines Beispiels, eines Satzes, der als Beispiel zum allgemeinen Satz dienen kann und man würde etwa auch fortfahren: “wenn z.B. a 5 m lang ist, so hat b auch 5 m, u.s.w.”. – Zu sagen “die Stäbe a und b haben die gleiche Länge” sagt nämlich gar nichts über die Länge jedes Stabes; denn es sagt auch nicht, “daß jeder der beiden eine Länge hat”. Der Fall hat also gar keine Ähnlichkeit mit dem: “A und B haben den gleichen Vater” und “der Name des Vaters von A und B ist ‘N’”, wo ich einfach für die allgemeine Bezeichnung den Eigennamen einsetze. ‘5 m’ ist aber nicht der Name der _betreffenden_ Länge, von der zuerst nur gesagt wurde, daß a und b sie beide besäßen. Wenn es sich um Längen im Gesichtsfeld handelt, können wir zwar sagen, die beiden Längen seien gleich, aber wir können sie im allgemeinen nicht mit einer Zahl “benennen”. – Der Satz “ist L die Länge von a, so hat auch b die Länge L” schreibt seine Form nur als eine von der Form eines Beispiels derivierte hin. Und man könnte den allgemeinen Satz auch wirklich durch eine _Anführung_ von Beispielen mit einem “u.s.w.” ausdrücken. Und es ist eine Wiederholung desselben Satzes, wenn ich sage: “a und b sind gleichlang; ist die Länge von a L, so ist die Länge von b auch L; ist a 5 m lang, so ist auch b 5 m lang, ist a 7 m, so ist b 7 m, u.s.w.”. Die dritte Fassung zeigt schon, daß in dem Satz nicht das “und” zwischen zwei Formen steht, wie in “(∃x). fx & Fx”, so daß man auch (∃x). fx” und (∃x). Fx” schreiben dürfte. Nehmen wir als Beispiel _auch_ den Satz “in den beiden Kisten sind gleichviel Äpfel”. Wenn man diesen Satz in der Form schreibt” es gibt eine Zahl, die die Zahl der Äpfel in beiden Kisten ist”, so kann man auch hier nicht die Form bilden: “es gibt eine Zahl, die die Zahl der Äpfel in dieser Kiste ist”, oder “die Äpfel in dieser Kiste haben eine Zahl”. Schreibe ich:
 
 <img class="math math-inline math-stacked" src="../math/15585ab4687fbc63.svg" alt="(∃x).\;fx.\;\&amp;\;.\;\text{non}\;(∃x,y).\;fx\;\&amp;\;" style="width:13.875em;height:1.009em;vertical-align:-0.276em"><img class="math math-inline math-stacked" src="../math/a83d3b9b7c4b6710.svg" alt="fy\;.=.\;" style="width:3.062em;height:1.009em;vertical-align:-0.276em"><img class="math math-inline math-stacked" src="../math/db2e60914e58cf8b.svg" alt="({∃}&#95;{n}1x).fx\;.=.\;" style="width:6.443em;height:1.009em;vertical-align:-0.276em"><img class="math math-inline math-stacked" src="../math/afcb6f784de15bed.svg" alt="f1" style="width:0.913em;height:1.009em;vertical-align:-0.276em"> etc., so könnte man den Satz “die Anzahl der Äpfel in den beiden Kisten ist die gleiche” schreiben:
 
 “(∃n)․ fn & Fn”. “(∃n)․ fn” aber wäre kein Satz.
-
-### [Ts-213](/ts-213/#604r.1) <span class="fac">[604r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/604r.webp)</span>
-
-_**Zahlengleichheit.**_
-
-_**Längengleichheit.**_
 
 ### [Ts-213](/ts-213/#606r.2+607r.1) <span class="fac">[606r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/606r.webp),[607r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/607r.webp)</span>
 
@@ -2584,17 +2560,17 @@ Ich will sagen: hier ist doch mit der Induktion alles erledigt.
 
 Der Satz, daß A für alle Kardinalzahlen gilt, ist eigentlich der Komplex B. Und sein Beweis, der Beweis von v und w. Aber das zeigt auch, daß dieser Satz in einem andern Sinne Satz ist, als eine Gleichung, und sein Beweis in anderm Sinne Beweis eines Satzes. Vergiß hier nicht, daß wir nicht erst den Begriff des Satzes haben, dann wissen, daß die Gleichungen mathematische Sätze sind, und dann erkennen, daß es noch andere Arten von mathematischen Sätzen gibt!
 
+### [Ts-213](/ts-213/#677r.1) <span class="fac">[677r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/677r.webp)</span>
+
+<span class="series-number">33</span> _Inwiefern verdient der Rekursionsbeweis den Namen eines ‘Beweises’. Inwiefern ist der Übergang nach dem Paradigma A durch den Beweis von B gerechtfertigt?_
+
 ### [Ts-211](/ts-211/#92.2) <span class="fac">[92\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-211/92.webp)</span>
 
-<span class="series-number">33</span> Eine Untersuchung Schritt für Schritt dieser Beweise wäre sehr lehrreich. Der erste Übergang in I a + (b + (c + 1)) = a + ((b + c) + 1) wenn er nach R vorsichgehen soll, zeigt, daß die Variablen in R anders gemeint sind, als die in den Gleichungen von I, denn sonst erlaubte R nur a + (b + 1) durch (a + b) + 1 zu ersetzen, aber nicht b + (c + 1) durch (b + c) + 1. Dasselbe zeigen auch die anderen Übergänge dieses Beweises. Wenn ich nun sagte, die beiden Zeilen des Beweises berechtigen mich die Regel a + (b + c) = (a + b) + c zu folgern, so hieße das gar nichts, es sei denn, ich hätte nach einer vorher aufgestellten Regel so geschlossen. Diese Regel aber könnte wohl nur sein:
+Eine Untersuchung Schritt für Schritt dieser Beweise wäre sehr lehrreich. Der erste Übergang in I a + (b + (c + 1)) = a + ((b + c) + 1) wenn er nach R vorsichgehen soll, zeigt, daß die Variablen in R anders gemeint sind, als die in den Gleichungen von I, denn sonst erlaubte R nur a + (b + 1) durch (a + b) + 1 zu ersetzen, aber nicht b + (c + 1) durch (b + c) + 1. Dasselbe zeigen auch die anderen Übergänge dieses Beweises. Wenn ich nun sagte, die beiden Zeilen des Beweises berechtigen mich die Regel a + (b + c) = (a + b) + c zu folgern, so hieße das gar nichts, es sei denn, ich hätte nach einer vorher aufgestellten Regel so geschlossen. Diese Regel aber könnte wohl nur sein:
 
 <img class="math math-block-part" src="../math/c632aa9958c44023.svg" alt="\left.\begin{array}{ll} F&#95;1(1)=F&#95;2(1), &amp; F&#95;1(x+1)=f(F&#95;1(x)) \\ &amp; F&#95;2(x+1)=f(F&#95;2(x)) \end{array}\right\}\; F&#95;1(x)=" style="width:22.018em;height:2.702em;vertical-align:-1.101em"><img class="math math-block-part" src="../math/2668da4005042d05.svg" alt="F&#95;2(x)\;\ldots\;(r)" style="width:5.327em;height:0.856em;vertical-align:-0.164em">
 
 Aber diese Regel ist vague in bezug auf F1, F2 und f.
-
-### [Ts-213](/ts-213/#677r.1) <span class="fac">[677r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/677r.webp)</span>
-
-_Inwiefern verdient der Rekursionsbeweis den Namen eines ‘Beweises’. Inwiefern ist der Übergang nach dem Paradigma A durch den Beweis von B gerechtfertigt?_
 
 ### [Ts-213](/ts-213/#677r.2) <span class="fac">[677r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/677r.webp)</span>
 
@@ -3199,6 +3175,30 @@ Der, welcher die Periodizität entdeckt, erfindet einen neuen Kalkül. Die Frage
 ### [Ts-213](/ts-213/#721r.3) <span class="fac">[721r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/721r.webp)</span>
 
 (Wir hätten einen Kalkül mit Würfeln _betreiben_ können, ohne je auf die Idee zu kommen, sie zu Prismen aneinanderzureihen.)
+
+### [Ms-112](/ms-112/#47v.6+48r.1) <span class="fac">[47v\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-112/47v.webp),[48r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-112/48r.webp)</span>
+
+Es ist eine sehr wichtige Bemerkung daß das c in A nicht dieselbe Variable ist wie das c in β & γ. Ich habe also den Beweis nicht ganz richtig hingeschrieben, und zwar in einer für uns sehr wichtigen Beziehung. In A könnten wir statt c n setzen, dagegen sind die c in β & γ identisch. Es ist aber auch noch das zu fragen: kann ich nun aus A ableiten, daß i + (k + c) = (i + k) + c? und wenn ja, warum dann nicht gleich aus B? Also ist auch a & b in A nicht identisch mit a & b in α, β & γ?
+
+### [Ms-112](/ms-112/#48r.5+48v.1) <span class="fac">[48r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-112/48r.webp),[48v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-112/48v.webp)</span>
+
+Daß die Variable c in B nicht identisch mit c in A ist sieht man klar wenn man statt ihrer eine Zahl einsetzt. Dann lautet B etwa:
+
+<img class="math math-block" src="../math/a10d0ec523d3c55a.svg" alt="\left.\begin{array}{ll}\alpha &amp; 4+(5+1)=(4+5)+11\\ \beta &amp; 4+(5+(6+1))=(4+(5+6))+1\\ \gamma &amp; (4+5)+(6+1)=(4+5)+(6+1)\end{array}\right\}\;W)" style="display:block;width:21.081em;height:4.077em">
+
+aber dem entspricht nun nicht etwa die Gleichung A<sub>W</sub>: 4 + (5 + 6) = (4 + 5) + 6!
+
+### [Ms-112](/ms-112/#49v.6+50r.1) <span class="fac">[49v\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-112/49v.webp),[50r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-112/50r.webp)</span>
+
+Darin daß das c in B nicht identisch ist mit dem c in A oder: darin daß man die beiden Stellen mit verschiedenen Buchstaben besetzen kann, ist – glaube ich – ausgedrückt, was den Induktionsbeweis von einem Beweis von A unterscheidet.
+
+### [Ms-112](/ms-112/#50v.4) <span class="fac">[50v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-112/50v.webp)</span>
+
+Heißt was ich oben geschrieben habe etwas anderes als das der Schein des algebraischen Beweises von A dadurch entsteht, daß wir in den Gleichungen A die gleichen Variablen a, b, c wiederzufinden meinen wie in α, β, γ & daher A für das Resultat einer Transformation jener Gleichungen ansehen. (Während ich ja in Wirklichkeit dem Schriftzeichen α β γ eine ganz neue Auffassung gebe, worin es liegt, daß das c in β & γ nicht in derselben Weise als Variable gebraucht wird, wie a & b. So daß es also ein Ausdruck dieser andern Auffassung von B ist, daß in A das c nicht vorkommt.)
+
+### [Ms-112](/ms-112/#50v.5+51r.1) <span class="fac">[50v\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-112/50v.webp),[51r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-112/51r.webp)</span>
+
+Was ich von dem Wechsel in der Auffassung von α β γ gesagt habe könnte ich jetzt so sagen: β & γ entstehen mit Hilfe von α genau so wie etwa (a + b)² = a² + 2ab + b² mit Hilfe der algebraischen Grundgleichungen. Sind sie aber so abgeleitet so betrachten wir den Komplex α β γ auf eine neue Weise, indem wir der Variablen c eine andere Funktion geben als a und b. (c wird das Loch durch das der Zahlenstrom fließen muß.)
 
 ### [Ts-213](/ts-213/#722r.1) <span class="fac">[722r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/722r.webp)</span>
 

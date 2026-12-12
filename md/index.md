@@ -107,7 +107,7 @@
 
 ### [Ms-121](Ms-121.md) <span class="doc-info">(<a href="/w-rfm/" title="Remarks on the Foundations of Mathematics">RFM</a>) – 361 remarks, 'XVII. Philosophische Bemerkungen'; 1938–39</span>
 
-### [Ms-122](Ms-122.md) <span class="doc-info">(<a href="/w-rfm/" title="Remarks on the Foundations of Mathematics">RFM</a>) – 495 remarks, 'XVIII. Philosophische Bemerkungen'; 1939–40</span>
+### [Ms-122](Ms-122.md) <span class="doc-info">(<a href="/w-rfm/" title="Remarks on the Foundations of Mathematics">RFM</a>) – 494 remarks, 'XVIII. Philosophische Bemerkungen'; 1939–40</span>
 
 ### [Ms-123](Ms-123.md) <span class="doc-info">– 264 remarks, 'Philosophische Bemerkungen'; 1940–41</span>
 
@@ -121,7 +121,7 @@
 
 ### [Ms-128](Ms-128.md) <span class="doc-info">– 196 remarks, 1944</span>
 
-### [Ms-129](Ms-129.md) <span class="doc-info">– 374 remarks, 1944</span>
+### [Ms-129](Ms-129.md) <span class="doc-info">– 373 remarks, 1944</span>
 
 ### [Ms-130](Ms-130.md) <span class="doc-info">– 680 remarks, 1944? and 1946</span>
 
@@ -153,7 +153,7 @@
 
 ### [Ms-143](Ms-143.md) <span class="doc-info">(<a href="/w-gb/" title="Remarks on Frazer's Golden Bough">GB</a>) – 27 remarks, notes on Frazer's Golden Bough, second set; 1948?–50?</span>
 
-### [Ms-144](Ms-144.md) <span class="doc-info">(<a href="/w-ppf/" title="Philosophy of Psychology – A Fragment">PPF</a>) – 391 remarks, the former Part II of the Investigations; 1949</span>
+### [Ms-144](Ms-144.md) <span class="doc-info">(<a href="/w-ppf/" title="Philosophy of Psychology – A Fragment">PPF</a>) – 390 remarks, the former Part II of the Investigations; 1949</span>
 
 ### [Ms-145](Ms-145.md) <span class="doc-info">– 245 remarks, so-called C1; 1933</span>
 
@@ -371,7 +371,7 @@
 
 ### [Ts-241a](Ts-241a.md) <span class="doc-info">– 114 remarks, based on Ms-129; 1944–45?</span>
 
-### [Ts-241b](Ts-241b.md) <span class="doc-info">– 116 remarks, based on Ms-129; 1944–45?</span>
+### [Ts-241b](Ts-241b.md) <span class="doc-info">– 115 remarks, based on Ms-129; 1944–45?</span>
 
 ### [Ts-242a](Ts-242a.md) <span class="doc-info">– 54 remarks, pp. 149–195 of Investigations intermediate version; 1944–45?</span>
 
@@ -795,7 +795,7 @@
 
 <div>
 
-### [Ms-122](Ms-122.md) <span class="doc-info">(<a href="/w-rfm/" title="Remarks on the Foundations of Mathematics">RFM</a>) – 495 remarks, 'XVIII. Philosophische Bemerkungen'; 1939–40</span>
+### [Ms-122](Ms-122.md) <span class="doc-info">(<a href="/w-rfm/" title="Remarks on the Foundations of Mathematics">RFM</a>) – 494 remarks, 'XVIII. Philosophische Bemerkungen'; 1939–40</span>
 
 ### [Ms-117](Ms-117.md) <span class="doc-info">(<a href="/w-rfm/" title="Remarks on the Foundations of Mathematics">RFM</a>) – 563 remarks, 'XIII. Philosophische Bemerkungen'; 1937–38 and 1940</span>
 
@@ -861,11 +861,11 @@
 
 ### [Ms-180a](Ms-180a.md) <span class="doc-info">– 112 remarks, so-called Notebooks 1944/45 no.2; 1944</span>
 
-### [Ms-129](Ms-129.md) <span class="doc-info">– 374 remarks, 1944</span>
+### [Ms-129](Ms-129.md) <span class="doc-info">– 373 remarks, 1944</span>
 
 ### [Ts-241a](Ts-241a.md) <span class="doc-info">– 114 remarks, based on Ms-129; 1944–45?</span>
 
-### [Ts-241b](Ts-241b.md) <span class="doc-info">– 116 remarks, based on Ms-129; 1944–45?</span>
+### [Ts-241b](Ts-241b.md) <span class="doc-info">– 115 remarks, based on Ms-129; 1944–45?</span>
 
 ### [Ms-128](Ms-128.md) <span class="doc-info">– 196 remarks, 1944</span>
 
@@ -991,7 +991,7 @@
 
 ### [Ms-138](Ms-138.md) <span class="doc-info">(<a href="/w-lw/" title="Last Writings on the Philosophy of Psychology">LW</a>) – 336 remarks, 'S'; 1949</span>
 
-### [Ms-144](Ms-144.md) <span class="doc-info">(<a href="/w-ppf/" title="Philosophy of Psychology – A Fragment">PPF</a>) – 391 remarks, the former Part II of the Investigations; 1949</span>
+### [Ms-144](Ms-144.md) <span class="doc-info">(<a href="/w-ppf/" title="Philosophy of Psychology – A Fragment">PPF</a>) – 390 remarks, the former Part II of the Investigations; 1949</span>
 
 ### [Ms-170](Ms-170.md) <span class="doc-info">(<a href="/w-lw/" title="Last Writings on the Philosophy of Psychology">LW</a>) – 13 remarks, so-called Notebook no.3; 1949?</span>
 
@@ -1117,7 +1117,7 @@
 
 ### [Ms-121](Ms-121.md) <span class="doc-info">(<a href="/w-rfm/" title="Remarks on the Foundations of Mathematics">RFM</a>) – 361 remarks, 'XVII. Philosophische Bemerkungen'; 1938–39</span>
 
-### [Ms-122](Ms-122.md) <span class="doc-info">(<a href="/w-rfm/" title="Remarks on the Foundations of Mathematics">RFM</a>) – 495 remarks, 'XVIII. Philosophische Bemerkungen'; 1939–40</span>
+### [Ms-122](Ms-122.md) <span class="doc-info">(<a href="/w-rfm/" title="Remarks on the Foundations of Mathematics">RFM</a>) – 494 remarks, 'XVIII. Philosophische Bemerkungen'; 1939–40</span>
 
 ### [Ms-123](Ms-123.md) <span class="doc-info">– 264 remarks, 'Philosophische Bemerkungen'; 1940–41</span>
 
@@ -1169,7 +1169,7 @@
 
 ### [Ms-124](Ms-124.md) <span class="doc-info">(<a href="/w-rfm/" title="Remarks on the Foundations of Mathematics">RFM</a>) – 692 remarks, 1941 and 1944</span>
 
-### [Ms-129](Ms-129.md) <span class="doc-info">– 374 remarks, 1944</span>
+### [Ms-129](Ms-129.md) <span class="doc-info">– 373 remarks, 1944</span>
 
 ### [Ms-133](Ms-133.md) <span class="doc-info">– 446 remarks, 1946–47</span>
 
@@ -1179,7 +1179,7 @@
 
 ### [Ms-136](Ms-136.md) <span class="doc-info">– 781 remarks, 'Q'; 1947–48</span>
 
-### [Ms-144](Ms-144.md) <span class="doc-info">(<a href="/w-ppf/" title="Philosophy of Psychology – A Fragment">PPF</a>) – 391 remarks, the former Part II of the Investigations; 1949</span>
+### [Ms-144](Ms-144.md) <span class="doc-info">(<a href="/w-ppf/" title="Philosophy of Psychology – A Fragment">PPF</a>) – 390 remarks, the former Part II of the Investigations; 1949</span>
 
 ### [Ms-145](Ms-145.md) <span class="doc-info">– 245 remarks, so-called C1; 1933</span>
 
@@ -1377,7 +1377,7 @@
 
 ### [Ts-241a](Ts-241a.md) <span class="doc-info">– 114 remarks, based on Ms-129; 1944–45?</span>
 
-### [Ts-241b](Ts-241b.md) <span class="doc-info">– 116 remarks, based on Ms-129; 1944–45?</span>
+### [Ts-241b](Ts-241b.md) <span class="doc-info">– 115 remarks, based on Ms-129; 1944–45?</span>
 
 ### [Ts-242a](Ts-242a.md) <span class="doc-info">– 54 remarks, pp. 149–195 of Investigations intermediate version; 1944–45?</span>
 

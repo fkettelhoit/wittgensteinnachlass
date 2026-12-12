@@ -2,7 +2,7 @@
 
 <details>
 
-<summary>1950, 61 remarks, Ms-174</summary>
+<summary>1950, 60 remarks, Ms-174</summary>
 
 <img class="viz" src="/viz/W-LW-2-MS-174.svg">
 
@@ -15,10 +15,6 @@ The manifestation of pain is not equally connected with pain & with pretending.
 ### [Ms-174](/ms-174/#1r.2) <span class="fac">[1r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/1r.webp)</span>
 
 Pretending is not such a simple concept as having pain.
-
-### [Ms-174](/ms-174/#1r.3) <span class="fac">[1r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/1r.webp)</span>
-
-<s>What seems remarkable to us is not that the evidence ‘only makes probable’ the experience of another, but that this difficult-to-describe thing is an important piece of evidence for us.</s>
 
 ### [Ms-174](/ms-174/#1r.4) <span class="fac">[1r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/1r.webp)</span>
 

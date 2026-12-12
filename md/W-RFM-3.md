@@ -18,15 +18,15 @@
 
 Es muß leicht sein _genau_ diesen Beweis wieder anzuschreiben. Hierin liegt der Vorteil des Geschriebenen im Vergleich zum gezeichneten Beweis. Dieser ist oft seinem Wesen nach mißverstanden worden. Die Zeichnung eines Euklidischen Beweises kann ungenau sein, in dem Sinne, daß die Geraden nicht gerade sind die Kreisbögen nicht genau kreisförmig etc. etc. & dabei ist die Zeichnung doch ein exakter Beweis & dies zeigt daß diese Zeichnung nicht – z.B. – demonstriert daß eine solche Konstruktion ein Vieleck mit 5 gleichlangen Seiten ergibt, daß sie einen Satz der Geometrie, nicht einen über die Eigenschaften von Papier, Zirkel, Lineal & Bleistift beweist.
 
-### [Ms-122](/ms-122/#7r.2) <span class="fac">[7r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/7r.webp)</span>
-
-Denken wir uns nun einen Russellschen Beweis für einen Additionssatz der Art a + b = c der aus ein paar tausend Zeichen bestünde. Du wirst sagen: Zu sehen, ob dieser Beweis stimmt, oder nicht, ist eine rein äußerliche Schwierigkeit, die von keinem mathematischen Interesse ist. (“Ein Mensch übersieht leicht, was ein anderer schwer oder garnicht übersieht”– etc. etc.)
-
 ### [Ms-122](/ms-122/#6v.3+7r.1) <span class="fac">[6v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/6v.webp),[7r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/7r.webp)</span>
 
 <span class="series-number">2</span> 27.10.1939
 
 Ich will sagen: Wenn man eine nicht übersichtliche Beweisfigur durch Veränderung der Notation übersehbar macht, dann schafft man erst einen Beweis, wo früher keiner war.
+
+### [Ms-122](/ms-122/#7r.2) <span class="fac">[7r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/7r.webp)</span>
+
+Denken wir uns nun einen Russellschen Beweis für einen Additionssatz der Art a + b = c der aus ein paar tausend Zeichen bestünde. Du wirst sagen: Zu sehen, ob dieser Beweis stimmt, oder nicht, ist eine rein äußerliche Schwierigkeit, die von keinem mathematischen Interesse ist. (“Ein Mensch übersieht leicht, was ein anderer schwer oder garnicht übersieht”– etc. etc.)
 
 ### [Ms-122](/ms-122/#7v.2) <span class="fac">[7v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/7v.webp)</span>
 

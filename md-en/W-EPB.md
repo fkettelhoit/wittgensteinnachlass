@@ -1238,10 +1238,6 @@ But what do light red & dark red have in common? At first glance the answer seem
 
 Imagine, say, that people perceived in the nature surrounding them a continuous transition from red colourings into green & from green into red, in the way we see it in autumn in some leaves, which do not first become yellow & then red, but pass from green into red through a dark iridescent tone. <s> Something similar happens with blue & yellow as they see them around them. (For instance, the evening sky is sometimes blue in the east & passes through a light grey into yellow towards the west) </s> For these people red & green always belong together. They are two poles of the same thing. If they want to distinguish red & green in their language, they add one of two adverbs to the common word, as we add the words ‘light’ or ‘dark’ to the word ‘red’. Asked whether these two colourings (one red & one green) have anything in common, they are inclined to answer: yes, both are …
 
-### [Ms-115](/ms-115/#239.5) <span class="fac">[239\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-115/239.webp)</span>
-
-Are we to say that mental & physical exertion are ‘exertions’ _in the same sense of the word_, or in different senses? –
-
 ### [Ms-115](/ms-115/#239.1) <span class="fac">[239\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-115/239.webp)</span>
 
 <span class="series-number">108</span> Conversely, I could also imagine a language (& that once again means a form of life) which establishes a gulf between dark red & light red. etc.
@@ -1269,6 +1265,10 @@ Compare (106) & (102): in both the question could be: “What is the common colo
 Some people, when they are supposed to sing back a note played on the piano, regularly sing the fifth of the note.
 
 <span class="series-number">110</span> One could therefore imagine a language which has the same name for the fundamental note & the fifth. – Now imagine someone asked: “What do the fundamental note & the fifth have in common?” – To say that they have a certain affinity is of course no explanation. (Explanation of the affinity of the first & second thoughts of a sonata movement)
+
+### [Ms-115](/ms-115/#239.5) <span class="fac">[239\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-115/239.webp)</span>
+
+Are we to say that mental & physical exertion are ‘exertions’ _in the same sense of the word_, or in different senses? –
 
 ### [Ms-115](/ms-115/#239.6) <span class="fac">[239\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-115/239.webp)</span>
 

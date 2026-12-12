@@ -2,7 +2,7 @@
 
 <details>
 
-<summary>1949, 384 remarks, Ms-144</summary>
+<summary>1949, 383 remarks, Ms-144</summary>
 
 <img class="viz" src="/viz/W-PPF.svg">
 
@@ -423,10 +423,6 @@ Ich denke so: Glauben ist ein Zustand der Seele. Er dauert an; & unabhängig vom
 Ich habe zu meinen eigenen Worten eine ganz andre Einstellung als die Andern.
 
 ### [Ms-144](/ms-144/#23r.4) <span class="fac">[23r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-144/23r.webp)</span>
-
-Jene Fortsetzung könnte ich finden, wenn ich nur sagen könnte “Ich scheine zu glauben”.
-
-### [Ms-144](/ms-144/#23r.5) <span class="fac">[23r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-144/23r.webp)</span>
 
 Jene Fortsetzung könnte ich finden, wenn ich nur sagen könnte “Ich scheine zu glauben”.
 
