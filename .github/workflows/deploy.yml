@@ -132,10 +132,10 @@ jobs:
           fc-list | grep -i sangbleu || echo "WARNING: no SangBleu family registered in fontconfig"
           fc-list | grep -i pagella || echo "WARNING: no Pagella family registered in fontconfig"
 
-      # Inkscape (covers + graphics) needs a display on headless Linux → run under xvfb.
-      # Generation is parallelized (bounded to the vCPU count) to keep the build fast.
+      # Parallelized (bounded to the vCPU count) to keep the build fast. Inkscape's command-line
+      # export needs no display, so no xvfb here.
       - name: Generate cropped graphics
-        run: JOBS="$(nproc)" xvfb-run -a make graphics
+        run: JOBS="$(nproc)" make graphics
 
       - name: Generate assets (viz, covers, epub, pdf)
         env:
@@ -167,9 +167,9 @@ jobs:
         run: |
           set -euo pipefail
           curl -fsSL -o "$RUNNER_TEMP/epubcheck.zip" \
-            https://github.com/w3c/epubcheck/releases/download/v5.2.1/epubcheck-5.2.1.zip
+            https://github.com/w3c/epubcheck/releases/download/v5.4.0/epubcheck-5.4.0.zip
           unzip -q "$RUNNER_TEMP/epubcheck.zip" -d "$RUNNER_TEMP"
-          make check-epub EPUBCHECK="java -jar $RUNNER_TEMP/epubcheck-5.2.1/epubcheck.jar"
+          make check-epub EPUBCHECK="java -jar $RUNNER_TEMP/epubcheck-5.4.0/epubcheck.jar"
 
       - name: Build content and Hugo site
         # Bake the per-environment search config into the build. Hugo maps HUGO_PARAMS_* env

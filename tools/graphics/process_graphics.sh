@@ -47,6 +47,12 @@ cat > "$FONTCONFIG_FILE" <<FONTS
 </fontconfig>
 FONTS
 
+# Build the font cache once, up front: otherwise each of the parallel Inkscape processes
+# below finds the cache empty and builds (and writes) it at the same time.
+if command -v fc-cache &>/dev/null; then
+  fc-cache -f
+fi
+
 rm -rf "$DEST_DIR"
 mkdir -p "$DEST_DIR"
 mkdir -p "$PREP_DIR/svg"
@@ -65,13 +71,29 @@ process_svg() {
   filename="$(basename "$src")"
   local dst="$DEST_DIR/$filename"
 
-  inkscape "$src" \
-    --export-area-drawing \
-    --export-text-to-path \
-    --export-plain-svg \
-    --export-filename="$dst" 2>/dev/null
-
-  echo "  $filename"
+  # On CI, Inkscape has occasionally aborted (core dump) on a few SVGs per run, which used
+  # to drop those drawings from the EPUBs and PDFs. Retry, and show what Inkscape said.
+  # It exits 0 on some failures too (e.g. an unreadable file), so check for the output.
+  local log="$dst.log"
+  local attempt
+  for attempt in 1 2 3; do
+    rm -f "$dst"
+    if inkscape "$src" \
+        --export-area-drawing \
+        --export-text-to-path \
+        --export-plain-svg \
+        --export-filename="$dst" 2>"$log" && [ -s "$dst" ]; then
+      rm -f "$log"
+      echo "  $filename"
+      return 0
+    fi
+    {
+      echo "  $filename: Inkscape failed (attempt $attempt):"
+      sed 's/^/    /' "$log"
+    } >&2
+  done
+  rm -f "$dst" "$log"
+  echo "  $filename: giving up" >&2
 }
 
 export -f process_svg
@@ -86,5 +108,16 @@ find "$PREP_DIR/svg" -name '*.svg' -print0 \
 # Clean up
 rm -rf "$PREP_DIR"
 
+# Raster graphics need no cropping, but the EPUBs and PDFs reference every graphic under
+# graphics-cropped/, so copy them along.
+for src in "$INPUT_DIR"/*.png "$INPUT_DIR"/*.jpg; do
+  [ -f "$src" ] || continue
+  cp "$src" "$DEST_DIR/"
+done
+
 svg_count=$(ls "$DEST_DIR"/*.svg 2>/dev/null | wc -l | tr -d ' ')
 echo "Done: $svg_count SVGs in $DEST_DIR/"
+if [ "$svg_count" -ne "$svg_total" ]; then
+  echo "Error: only $svg_count of $svg_total SVGs were processed" >&2
+  exit 1
+fi

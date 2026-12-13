@@ -205,6 +205,25 @@ pub fn prepare(raw: &str, author: &str) -> PreparedMarkdown {
     PreparedMarkdown { title, content }
 }
 
+/// Make the title heading that pandoc's EPUB writer would insert explicit. When the body
+/// (after the YAML front matter) doesn't start with a heading, as when an edition note comes
+/// first, pandoc inserts an h1 with the title, but gives it the title's identifier without
+/// deduplicating it against the document's own: in W-PR, whose first section is also called
+/// "Philosophische Bemerkungen", both get id="philosophische-bemerkungen" (invalid EPUB).
+/// Written out, it's an ordinary heading whose identifier the markdown reader deduplicates.
+pub fn with_title_heading(content: &str, title: &str) -> String {
+    let split = content
+        .strip_prefix("---\n")
+        .and_then(|rest| rest.find("\n---\n"))
+        .map_or(0, |end| 4 + end + "\n---\n".len());
+    let (front, body) = content.split_at(split);
+    let body = body.trim_start_matches('\n');
+    if body.starts_with('#') {
+        return content.to_string();
+    }
+    format!("{front}\n# {title} {{.unnumbered}}\n\n{body}")
+}
+
 fn yaml_escape(s: &str) -> String {
     s.replace('\\', "\\\\").replace('"', "\\\"")
 }
