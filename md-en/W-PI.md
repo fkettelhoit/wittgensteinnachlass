@@ -52,7 +52,7 @@ Augustine does not speak of a difference between the parts of speech. Whoever de
 
 ### [Ts-227a](/ts-227a/#8.2) <span class="fac">[8\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-227a/8.webp)</span>
 
-<span class="series-number">5</span> If one considers the example in §1, one might suspect to what extent the general concept of the meaning of words shrouds the functioning of language in a mist that makes clear seeing impossible. – This mist dissipates if we study the phenomena of language in primitive forms of its use, in which one can clearly grasp the purpose and functioning of the words. Such primitive forms of language are used by the child when it learns to speak. The teaching of language here is not explaining, but training.
+<span class="series-number">5</span> If one considers the example in §1, one might suspect to what extent the general concept of the meaning of words shrouds the functioning of language in a mist that makes clear seeing impossible. – This mist dissipates if we study the phenomena of language in primitive forms of its use, in which one can clearly survey the purpose and functioning of the words. Such primitive forms of language are used by the child when it learns to speak. The teaching of language here is not explaining, but training.
 
 ### [Ts-227a](/ts-227a/#8.3+9.1+10.1) <span class="fac">[8\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-227a/8.webp),[9\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-227a/9.webp),[10\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-227a/10.webp)</span>
 

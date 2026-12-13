@@ -612,7 +612,7 @@ My task is not to talk about Gödel’s proof (for example); but to talk past it
 
 ![](../graphics/124,84.svg)
 
-by everyone as a _mathematical_ problem. – If the drawing were much more complicated and larger, impossible to take in at a glance, one might assume it changes without our noticing, and then the task of finding that number (which perhaps changes according to some law) would no longer be a mathematical one. But even if it remains the same, the task is still not mathematical. – But even if the wall can be taken in at a glance, that does not mean the problem is a mathematical one—as if one were to say: _this_ problem is now one of embryology. Rather: _here_ we need a mathematical solution. (As in: here is what we need, a _template_.)
+by everyone as a _mathematical_ problem. – If the drawing were much more complicated and larger and impossible to survey, one might assume it changes without our noticing, and then the task of finding that number (which perhaps changes according to some law) would no longer be a mathematical one. But even if it remains the same, the task is still not mathematical. – But even if the wall can be surveyed, that does not mean the problem is a mathematical one—as if one were to say: _this_ problem is now one of embryology. Rather: _here_ we need a mathematical solution. (As in: here is what we need, a _template_.)
 
 ### [Ms-124](/ms-124/#85.2) <span class="fac">[85\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/85.webp)</span>
 
@@ -852,7 +852,7 @@ What forces me? – The expression of the rule? – Yes; if I have been brought 
 
 ### [Ms-124](/ms-124/#110.2+111.1) <span class="fac">[110\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/110.webp),[111\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/111.webp)</span>
 
-The various, somewhat humorous, ways of presenting the logical paradox are only interesting insofar as they remind us that a serious presentation of the paradox is necessary in order to actually understand its function. The question is: What role can such a ‘logical mistake’ play in a language-game?
+The various half-joking guises of the logical paradox are of interest only insofar as they remind us that the paradox needs a serious guise if we are to understand its function properly. The question is: What role can such a ‘logical mistake’ play in a language-game?
 
 ### [Ms-124](/ms-124/#111.2) <span class="fac">[111\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/111.webp)</span>
 
