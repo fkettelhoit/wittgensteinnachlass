@@ -186,7 +186,7 @@ jobs:
           hugo -s site -e ${{ github.ref == 'refs/heads/main' && 'production' || 'staging' }}
 
       # Gate the deploy on rendering quality: fail before publishing if any page
-      # shows truncation, emphasis leaking into <math>, or a stray <blockquote>.
+      # shows truncation, mangled or missing formula images, or a stray <blockquote>.
       - name: Verify rendering
         run: make check-render
 

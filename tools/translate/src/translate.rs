@@ -192,7 +192,7 @@ fn fix_instructions(issues: &[&verify::Issue], de_body: &str) -> String {
                     let re = regex::Regex::new(crate::common::MATH_PATTERN).unwrap();
                     let blocks: Vec<&str> = re.find_iter(de_body).map(|m| m.as_str()).collect();
                     if blocks.is_empty() {
-                        "Copy all math blocks (<math>...</math> or <img class=\"math\" ...>) from the original verbatim.".to_string()
+                        "Copy all math blocks (<img class=\"math\" ...>) from the original verbatim.".to_string()
                     } else {
                         format!(
                             "Your translation MUST contain these exact math blocks, \

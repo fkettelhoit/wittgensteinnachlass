@@ -1996,7 +1996,7 @@ Jede dieser Fragen hat praktische (unphilosophische) Anwendungen. Zu 2): Denk an
 
 ### [Ts-227a](/ts-227a/#248.2) <span class="fac">[248\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-227a/248.webp)</span>
 
-<span class="series-number">454</span> “Es liegt alles schon in …” Wie kommt es, daß der ? Pfeil <img class="math math-inline" src="../math/7cce3dcab18556a0.svg" alt="🖵" style="width:0.600em;height:0.950em;vertical-align:-0.200em"> _zeigt_? Scheint er nicht schon etwas außerhalb seiner selbst in sich zu tragen? – “Nein, es ist nicht der tote Strich; nur das Psychische, die Bedeutung, kann dies.” – Das ist wahr und falsch. Der Pfeil zeigt nur in der Anwendung, die das Lebewesen von ihm macht. Dieses zeigen ist _nicht_ ein Hokuspokus, welches nur die Seele vollziehen kann.
+<span class="series-number">454</span> “Es liegt alles schon in …” Wie kommt es, daß der ? Pfeil <span class="gap"></span> _zeigt_? Scheint er nicht schon etwas außerhalb seiner selbst in sich zu tragen? – “Nein, es ist nicht der tote Strich; nur das Psychische, die Bedeutung, kann dies.” – Das ist wahr und falsch. Der Pfeil zeigt nur in der Anwendung, die das Lebewesen von ihm macht. Dieses zeigen ist _nicht_ ein Hokuspokus, welches nur die Seele vollziehen kann.
 
 ### [Ts-227a](/ts-227a/#248.3) <span class="fac">[248\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-227a/248.webp)</span>
 

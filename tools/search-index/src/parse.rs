@@ -54,8 +54,8 @@ impl Res {
             date: Regex::new(r"^(\d{2})\.(\d{2})\.(\d{4})$").unwrap(),
             // Published series number, e.g. `<span class="series-number">1˙1</span>`.
             series: Regex::new(r#"<span class="series-number">(.*?)</span>"#).unwrap(),
-            // Inline math: legacy MathML or a rendered LaTeX formula image.
-            math_inline: Regex::new(r#"(?s)<math\b.*?</math>|<img class="math[^"]*"[^>]*>"#).unwrap(),
+            // Inline math: a rendered LaTeX formula image.
+            math_inline: Regex::new(r#"<img class="math[^"]*"[^>]*>"#).unwrap(),
             // Markdown emphasis `_word_` (Wittgenstein's underlinings).
             em: Regex::new(r"_([^_]+)_").unwrap(),
             // Emphasis inside a word, `Empfindungs*begriff*` / `*Bewegungs*möglichkeit`
@@ -179,23 +179,10 @@ fn parse_body(lines: &[&str], res: &Res) -> (Option<String>, Option<u64>, Option
     let mut date = None;
     let mut date_sort = None;
     let mut series = None;
-    let mut in_math_block = false;
     let mut buf = String::new();
 
     for &raw in lines {
         let t = raw.trim();
-
-        // Skip multi-line `<math display="block"> … </math>`.
-        if in_math_block {
-            if t.contains("</math>") {
-                in_math_block = false;
-            }
-            continue;
-        }
-        if t.contains("<math") && t.contains(r#"display="block""#) && !t.contains("</math>") {
-            in_math_block = true;
-            continue;
-        }
 
         if t.is_empty() || t.starts_with('#') || is_horizontal_rule(t) {
             continue;

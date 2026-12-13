@@ -5,8 +5,7 @@ Scans site/public/**/index.html against the md/ sources for three signatures of
 transcription notation colliding with Markdown (see tools/sanitize_content.py):
   1. truncation     — rendered <h3> count != source '### ' count (a stray code
                       fence / construct swallowed the rest of the doc)
-  2. math corruption — emphasis/code tags leaked inside a <math>...</math> span,
-                      a math <img> whose tag got mangled by Markdown, or a math
+  2. math corruption — a math <img> whose tag got mangled by Markdown, or a math
                       image whose SVG is missing from math/
   3. blockquote      — a literal '>' line rendered as <blockquote>
 
@@ -27,8 +26,6 @@ NON_DOC = {"index", "all"}
 # Layout-only docs with zero '### ' remarks but a single layout <h3>.
 H3_ALLOWLIST = {"ts-309-stonborough", "ts-310-redpath"}
 
-MATH_SPAN = re.compile(r"<math\b[^>]*>(.*?)</math>", re.DOTALL)
-LEAK_TAGS = ("<em>", "<strong>", "<code>", "<del>")
 # A well-formed rendered formula; anything else mentioning a math SVG is mangled.
 MATH_IMG = re.compile(r'<img class="math[^"<>]*" src="/math/([0-9a-f]{16})\.svg" alt="[^"<>]*" style="[^"<>]*">')
 MATH_SRC = re.compile(r'/math/[0-9a-f]{16}\.svg')
@@ -52,9 +49,6 @@ def check_page(path, slug, src_h3):
         rendered = html.count("<h3")
         if rendered != src_h3[slug]:
             problems.append(f"truncation: rendered <h3>={rendered} vs source ###={src_h3[slug]}")
-    bad_spans = sum(1 for m in MATH_SPAN.finditer(html) if any(t in m.group(1) for t in LEAK_TAGS))
-    if bad_spans:
-        problems.append(f"math corruption: {bad_spans} <math> span(s) with leaked emphasis/code")
     imgs = MATH_IMG.findall(html)
     mangled = len(MATH_SRC.findall(html)) - len(imgs)
     if mangled:

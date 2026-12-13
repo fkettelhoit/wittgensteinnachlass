@@ -1996,7 +1996,7 @@ Each of these questions has practical (non-philosophical) applications. Regardin
 
 ### [Ts-227a](/ts-227a/#248.2) <span class="fac">[248\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-227a/248.webp)</span>
 
-<span class="series-number">454</span> “It is all already contained in…” How does it come about that the ? arrow <img class="math math-inline" src="../math/7cce3dcab18556a0.svg" alt="🖵" style="width:0.600em;height:0.950em;vertical-align:-0.200em"> points? Does it not already seem to carry something outside of itself within itself? – “No, it is not the dead line; only the mental, the meaning, can do this.” – That is both true and false. The arrow only points in the application that the living being makes of it. This pointing is not some hocus-pocus that only the mind can perform.
+<span class="series-number">454</span> “It is all already contained in…” How does it come about that the ? arrow <span class="gap"></span> points? Does it not already seem to carry something outside of itself within itself? – “No, it is not the dead line; only the mental, the meaning, can do this.” – That is both true and false. The arrow only points in the application that the living being makes of it. This pointing is not some hocus-pocus that only the mind can perform.
 
 ### [Ts-227a](/ts-227a/#248.3) <span class="fac">[248\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-227a/248.webp)</span>
 

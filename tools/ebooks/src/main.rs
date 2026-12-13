@@ -193,7 +193,7 @@ fn run_pandoc(
 ) -> Result<(), String> {
     let mut cmd = Command::new(pandoc);
     cmd.arg(input);
-    cmd.args(["--mathml", "-o"]);
+    cmd.arg("-o");
     cmd.arg(output);
     cmd.arg(format!("--resource-path={}", resource_path.display()));
 

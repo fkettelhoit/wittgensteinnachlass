@@ -2870,7 +2870,11 @@ Wenn man mich fragt: “Weißt du das ABC?” und ich jetzt im Geist das ABC dur
 
 ### [Ts-233b](/ts-233b/#61.2) <span class="fac">[61\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233b/61.webp)</span>
 
-<span class="series-number">694</span> Eine Variante des Cantor'schen Diagonalbeweises: N = F (k,n) sei die Form der Gesetze für die Entwicklung von Dezimalbrüchen. _N_ ist die n-te Dezimalstelle der k-ten Entwicklung. Das Gesetz der Diagonale ist dann: N = F (n,n) ≝ F'(n). Zu beweisen ist, daß F'n nicht eine der Regeln F(k,n) sein kann. Angenommen, es sei die 100ste. Dann lautet die Regel zur Bildung von F'(1) F(1,1) von F'(2) F(2,2) etc.
+<span class="series-number">694</span> Eine Variante des Cantor'schen Diagonalbeweises:
+
+N = F (k,n) sei die Form der Gesetze für die Entwicklung von Dezimalbrüchen. _N_ ist die n-te Dezimalstelle der k-ten Entwicklung. Das Gesetz der Diagonale ist dann: <img class="math math-inline" src="../math/907dfed93bc5602d.svg" alt="N =" style="width:2.120em;height:0.703em;vertical-align:-0.011em"><img class="math math-inline" src="../math/4f00348e34410026.svg" alt="F\,(n,n) \overset{\text{Def.}}{=}" style="width:4.954em;height:1.369em;vertical-align:-0.164em"><img class="math math-inline" src="../math/94f03f184fb4a8d4.svg" alt="F'(n)" style="width:2.288em;height:0.893em;vertical-align:-0.164em">. Zu beweisen ist, daß F'n nicht eine der Regeln F(k,n) sein kann. Angenommen, es sei die 100ste. Dann lautet die Regel zur Bildung
+
+<img class="math math-block" src="../math/25668126a80d59ab.svg" alt="\begin{array}{l@{\quad}l@{\qquad\quad}l@{\quad}l} \text{von} &amp; F'(1) &amp; F(1,1) &amp; \\ \text{von} &amp; F'(2) &amp; F(2,2) &amp; \text{etc.} \end{array}" style="display:block;width:14.245em;height:2.650em">
 
 aber die Regel zur Bildung der 100sten Stelle von F'(n) wird F(100,100); D.h., sie sagt uns nur, daß die 100ste Stelle sich selber gleich sein soll, ist also für n = 100 _keine_ Regel. Die Spielregel lautet “Tu das Gleiche, wie …!” – und im besondern Fall wird sie nun “Tu das Gleiche, wie das, was Du tust!”
 

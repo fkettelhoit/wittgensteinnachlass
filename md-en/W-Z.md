@@ -2868,7 +2868,11 @@ If someone asks me, “Do you know the ABCs?” and I now run through the ABCs i
 
 ### [Ts-233b](/ts-233b/#61.2) <span class="fac">[61\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233b/61.webp)</span>
 
-<span class="series-number">694</span> A variant of Cantor’s diagonal proof: let N = F(k,n) be the form of the laws for the development of decimal fractions. _N_ is the n-th decimal place of the k-th development. The law of the diagonal is then: N = F(n,n) ≝ F'(n). It is to be proved that F'n cannot be one of the rules F(k,n). Suppose it is the 100th. Then the rule for the formation of F'(1) is F(1,1), of F'(2) is F(2,2), etc.
+<span class="series-number">694</span> A variant of Cantor’s diagonal proof:
+
+Let N = F(k,n) be the form of the laws for the development of decimal fractions. _N_ is the n-th decimal place of the k-th development. The law of the diagonal is then: <img class="math math-inline" src="../math/907dfed93bc5602d.svg" alt="N =" style="width:2.120em;height:0.703em;vertical-align:-0.011em"><img class="math math-inline" src="../math/4f00348e34410026.svg" alt="F\,(n,n) \overset{\text{Def.}}{=}" style="width:4.954em;height:1.369em;vertical-align:-0.164em"><img class="math math-inline" src="../math/94f03f184fb4a8d4.svg" alt="F'(n)" style="width:2.288em;height:0.893em;vertical-align:-0.164em">. It is to be proved that F'n cannot be one of the rules F(k,n). Suppose it is the 100th. Then the rule for the formation of
+
+<img class="math math-block" src="../math/25668126a80d59ab.svg" alt="\begin{array}{l@{\quad}l@{\qquad\quad}l@{\quad}l} \text{von} &amp; F'(1) &amp; F(1,1) &amp; \\ \text{von} &amp; F'(2) &amp; F(2,2) &amp; \text{etc.} \end{array}" style="display:block;width:14.245em;height:2.650em">
 
 but the rule for the formation of the 100th place of F'(n) is F(100,100); that is, it only tells us that the 100th place should be equal to itself, so for n = 100 it is _no_ rule. The rule of the game is “Do the same as…!” – and in the particular case it now becomes “Do the same as what you do!”
 

@@ -11,8 +11,8 @@ macro_rules! re {
 
 // Whole lines that carry no remark text: section titles, rules, dates.
 re!(SKIP_LINE, r"^(##\s.*|\s*(-{3,}|(–\s*){3,})\s*|\s*\d{1,2}\.\d{1,2}\.\d{2,4}\.?\s*)$");
-// Math: legacy MathML or a rendered LaTeX formula image (`<img class="math …">`).
-re!(MATH, r#"(?s)<math\b.*?</math>|<img class="math[^"]*"[^>]*>"#);
+// Math: a rendered LaTeX formula image (`<img class="math …">`).
+re!(MATH, r#"<img class="math[^"]*"[^>]*>"#);
 re!(IMAGE, r"!\[[^\]]*\]\([^)]*\)");
 re!(SERIES_NUMBER, r#"(?s)<span class="series-number">.*?</span>"#);
 // A deletion; an unclosed `<s>` runs to the end of the remark.
@@ -95,7 +95,7 @@ mod tests {
     #[test]
     fn markup() {
         assert_eq!(
-            t("<span class=\"series-number\">12</span> Das **ist** _so_ ![](x.svg) <math display=\"inline\"><mi>p</mi></math> Satz-Zeichen"),
+            t("<span class=\"series-number\">12</span> Das **ist** _so_ ![](x.svg) <img class=\"math math-inline\" src=\"../math/a.svg\" alt=\"p\"> Satz-Zeichen"),
             "das ist so satzzeichen"
         );
     }

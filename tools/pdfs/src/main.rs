@@ -220,7 +220,7 @@ fn run_pandoc_weasyprint(
 ) -> Result<(), String> {
     let mut cmd = Command::new(pandoc);
     cmd.arg(input);
-    cmd.args(["--mathml", "--pdf-engine=weasyprint"]);
+    cmd.arg("--pdf-engine=weasyprint");
     cmd.arg(format!("--template={}", template.display()));
     // Pass CSS directly to weasyprint (not pandoc's --css, which only sets the $css$ variable)
     cmd.arg(format!("--pdf-engine-opt=-s={}", css.display()));

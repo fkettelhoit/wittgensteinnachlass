@@ -241,12 +241,12 @@ pub fn sync_all_doc_headings(input: &Path, translated: &Path) -> usize {
     changed
 }
 
-/// A math block: legacy inline MathML (`<math>…</math>`), a rendered LaTeX formula
-/// (`<img class="math …">` pointing at an SVG in `math/`), or a graphic set inline in
+/// A math block: a rendered LaTeX formula (`<img class="math …">` pointing at an SVG in
+/// `math/`), or a graphic set inline in
 /// the text (`<img class="graphic graphic-inline" …>`). All are opaque to translation
 /// and must be copied verbatim.
 pub const MATH_PATTERN: &str =
-    r#"(?s)<math[\s>].*?</math>|<img class="(?:math|graphic)[^"]*"[^>]*>"#;
+    r#"<img class="(?:math|graphic)[^"]*"[^>]*>"#;
 
 /// Extract math blocks and replace with placeholders.
 pub fn extract_math(text: &str) -> (String, Vec<String>) {
@@ -1140,9 +1140,11 @@ pub fn try_auto_fix_remark(old_de: &str, new_de: &str, old_en: &str) -> Option<S
 }
 
 /// Split a body into its text and its runs of adjacent math blocks: `texts` has one more
-/// element than `runs`, and they interleave (text, run, text, …, text).
+/// element than `runs`, and they interleave (text, run, text, …, text). Gaps (the empty
+/// `<span class="gap">`, or the transcription's raw 🖵) count as math here: the English
+/// copies them verbatim too, and a gap the parser used to set as a formula is one now.
 fn math_runs(body: &str) -> (Vec<&str>, Vec<&str>) {
-    let re = Regex::new(&format!("(?:{MATH_PATTERN})+")).unwrap();
+    let re = Regex::new(&format!(r#"(?:{MATH_PATTERN}|<span class="gap"></span>|🖵)+"#)).unwrap();
     let mut texts = Vec::new();
     let mut runs = Vec::new();
     let mut last = 0;
@@ -1529,6 +1531,21 @@ mod tests {
         // The English lost a formula: retranslate.
         let old_en_short = format!("So {a} and {c}.");
         assert_eq!(try_auto_fix_remark(&old_de, &new_de, &old_en_short), None);
+    }
+
+    // A gap the parser set as a formula (or left as the raw 🖵) is now the gap span.
+    #[test]
+    fn auto_fix_replaces_gap_formula() {
+        let g = r#"<img class="math math-inline" src="../math/g.svg" alt="🖵">"#;
+        let gap = r#"<span class="gap"></span>"#;
+        assert_eq!(
+            try_auto_fix_remark(&format!("Die Zeichnung {g} als"), &format!("Die Zeichnung {gap} als"), &format!("The drawing {g} as")),
+            Some(format!("The drawing {gap} as"))
+        );
+        assert_eq!(
+            try_auto_fix_remark("F'(1)🖵 F(1,1)", &format!("F'(1){gap} F(1,1)"), "F'(1)🖵 F(1,1)"),
+            Some(format!("F'(1){gap} F(1,1)"))
+        );
     }
 
     // A change that is not purely leading-`>` escaping is not treated as one.

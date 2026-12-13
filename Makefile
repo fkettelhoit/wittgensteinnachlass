@@ -124,8 +124,8 @@ similar:
 	cd tools/similar && cargo run --release
 
 
-# Fail the build on any rendering defect (truncation, emphasis leaking into <math>,
-# stray <blockquote>). Reads the built site/public; run after `make quick` / `make
+# Fail the build on any rendering defect (truncation, mangled or missing formula
+# images, stray <blockquote>). Reads the built site/public; run after `make quick` / `make
 # production` / `make staging`.
 check-render:
 	python3 tools/verify_render.py

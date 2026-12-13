@@ -310,7 +310,7 @@ fn check_works(input: &Path, translated: &Path) -> (Vec<String>, Vec<String>) {
     (missing, outdated)
 }
 
-/// Formulas (math blocks: rendered LaTeX images, inline graphics, legacy MathML) that an
+/// Formulas (math blocks: rendered LaTeX images, inline graphics) that an
 /// English file has but its German file doesn't, as `file:remark alt`. The English copies
 /// them verbatim, so any such block is an outdated copy: the formula was re-rendered, laid
 /// out anew or broken into pieces since, and the English wasn't updated. Unlike the

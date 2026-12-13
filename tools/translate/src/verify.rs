@@ -90,7 +90,7 @@ pub struct Issue {
     pub description: String,
 }
 
-/// Extract all math blocks (MathML or rendered LaTeX images) from text.
+/// Extract all math blocks (rendered LaTeX images, inline graphics) from text.
 fn extract_math_blocks(text: &str) -> Vec<String> {
     let re = regex::Regex::new(crate::common::MATH_PATTERN).unwrap();
     re.find_iter(text).map(|m| m.as_str().to_string()).collect()
