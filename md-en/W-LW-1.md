@@ -2634,7 +2634,7 @@ this: <img class="math math-inline math-drawing" src="../math/9c1a4e6379858db4.s
 
 ### [Ms-137](/ms-137/#135a.3) <span class="fac">[135a\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/135a.webp)</span>
 
-<span class="series-number">599</span> The figure a) <span class="gap"></span> is the reversal of the figure b) <span class="gap"></span>, as the figure c <span class="gap"></span> is of d)<span class="gap"></span>. But there is a further difference between my impression of c & d – I would like to say – that is not there between a & b, (d, for example, looks neat, c messy. Cf. Lewis Carroll ‘Looking glass’) d is easy to copy, c difficult.
+<span class="series-number">599</span> The figure a) ␣ is the reversal of the figure b) ␣, as the figure c ␣ is of d)␣. But there is a further difference between my impression of c & d – I would like to say – that is not there between a & b, (d, for example, looks neat, c messy. Cf. Lewis Carroll ‘Looking glass’) d is easy to copy, c difficult.
 
 ### [Ms-137](/ms-137/#135a.5) <span class="fac">[135a\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/135a.webp)</span>
 

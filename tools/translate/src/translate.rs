@@ -212,6 +212,10 @@ fn fix_instructions(issues: &[&verify::Issue], de_body: &str) -> String {
                          copied verbatim: {}",
                         tags.join(", ")
                     )
+                } else if issue.description.contains("Gap") {
+                    "Copy every ␣ (a gap the typist left in the typescript) from the original \
+                     verbatim, at the same place."
+                        .to_string()
                 } else if issue.description.contains("Image") {
                     "Copy all image references (![](path)) from the original verbatim.".to_string()
                 } else {

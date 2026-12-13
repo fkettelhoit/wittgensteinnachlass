@@ -2148,7 +2148,7 @@ Eine zusammengesetzte Seele wäre nämlich keine Seele mehr.
 
 <span class="series-number">5.5423</span> Einen Komplex wahrnehmen, heißt, wahrnehmen, daß sich seine Bestandteile so und so zu einander verhalten.
 
-Dies erklärt wohl auch, daß man die Figur <span class="gap"></span>
+Dies erklärt wohl auch, daß man die Figur ␣
 
 auf zweierlei Art als Würfel sehen kann; und alle ähnlichen Erscheinungen. Denn wir sehen eben wirklich zwei verschiedene Tatsachen.
 
@@ -2700,7 +2700,7 @@ Ganz Analoges gilt für den Raum. Wo man z.B. sagt, es könnte keines von zwei E
 
 ### [Ts-204](/ts-204/#50r.2) <span class="fac">[50r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/50r.webp)</span>
 
-<span class="series-number">6.36111</span> Das Kant'sche Problem von der rechten und linken Hand die man nicht zur Deckung bringen kann, besteht schon in der Ebene, ja im eindimensionalen Raum, <span class="gap"></span>
+<span class="series-number">6.36111</span> Das Kant'sche Problem von der rechten und linken Hand die man nicht zur Deckung bringen kann, besteht schon in der Ebene, ja im eindimensionalen Raum, ␣
 
 wo die beiden kongruenten Figuren a und b auch nicht zur Deckung gebracht werden können, ohne aus diesem Raum herausbewegt zu werden. Rechte und linke Hand sind tatsächlich vollkommen kongruent. Und daß man sie nicht zur Deckung bringen kann, hat damit nichts zu tun.
 

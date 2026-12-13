@@ -170,11 +170,11 @@
 
 ### [Ts-232](/ts-232/#610.4) <span class="fac">[610\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/610.webp)</span>
 
-<span class="series-number">41</span> But what if one were to give _this_ child the task of finding the shape 4 in the figure <span class="gap"></span>? (This could be a task in the children's first instruction.) Might it not solve the task (or the task of finding a series of different shapes in that figure) even if it does not become conscious of a change of aspect and does not want to say that the figure changes in some way, becomes another formation, or something like that?
+<span class="series-number">41</span> But what if one were to give _this_ child the task of finding the shape 4 in the figure ␣? (This could be a task in the children's first instruction.) Might it not solve the task (or the task of finding a series of different shapes in that figure) even if it does not become conscious of a change of aspect and does not want to say that the figure changes in some way, becomes another formation, or something like that?
 
 ### [Ts-232](/ts-232/#610.5+611.1) <span class="fac">[610\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/610.webp),[611\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/611.webp)</span>
 
-<span class="series-number">42</span> You say that the normal person would see the figure <span class="gap"></span> as two circles intersected by a straight line. But how does that manifest itself? If he copies the figure, should I say that it shows itself in _how_ he does it? If he describes the figure with words, does it show itself in which description he chooses? This choice could be _determined_ by the convenience of the representation. Yes, if the child were to come up with different ways of graphically representing it (sequence of strokes), would _that_ be our criterion for the change in aspect? – But if it says “Now it is … – now …,” if it speaks as if it _sees_ a different object each time, then we will say that it sees the figure in _different ways_.
+<span class="series-number">42</span> You say that the normal person would see the figure ␣ as two circles intersected by a straight line. But how does that manifest itself? If he copies the figure, should I say that it shows itself in _how_ he does it? If he describes the figure with words, does it show itself in which description he chooses? This choice could be _determined_ by the convenience of the representation. Yes, if the child were to come up with different ways of graphically representing it (sequence of strokes), would _that_ be our criterion for the change in aspect? – But if it says “Now it is … – now …,” if it speaks as if it _sees_ a different object each time, then we will say that it sees the figure in _different ways_.
 
 ### [Ts-232](/ts-232/#611.2) <span class="fac">[611\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/611.webp)</span>
 
@@ -890,7 +890,7 @@ One does not say of the table and chair that they think, nor of the plant, nor o
 
 ### [Ts-232](/ts-232/#660.2) <span class="fac">[660\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/660.webp)</span>
 
-<span class="series-number">219</span> It is very curious that one has no difficulty in seeing a face in a figure like this <span class="gap"></span>, although the dissimilarity of one angle to a nose, of the other to a forehead, etc., is incredibly great, or there is hardly any similarity. As I said, one has no difficulty in seeing a human face in these lines; one would say: “Such a face _exists_”. Or also: “It is true that this is a caricature of a human face, but it is still one that is possible in reality.” – Just as one has no difficulty in seeing the human face in the grey and white of a photograph. – – And what does that mean? Well, we _watch_ a film, for example, and follow all the events with interest, as if we had real people in front of us.
+<span class="series-number">219</span> It is very curious that one has no difficulty in seeing a face in a figure like this ␣, although the dissimilarity of one angle to a nose, of the other to a forehead, etc., is incredibly great, or there is hardly any similarity. As I said, one has no difficulty in seeing a human face in these lines; one would say: “Such a face _exists_”. Or also: “It is true that this is a caricature of a human face, but it is still one that is possible in reality.” – Just as one has no difficulty in seeing the human face in the grey and white of a photograph. – – And what does that mean? Well, we _watch_ a film, for example, and follow all the events with interest, as if we had real people in front of us.
 
 ### [Ts-232](/ts-232/#660.3) <span class="fac">[660\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/660.webp)</span>
 
@@ -1438,7 +1438,7 @@ Writing is certainly a voluntary movement, and yet it is automatic. And of cours
 
 ### [Ts-232](/ts-232/#696.2) <span class="fac">[696\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/696.webp)</span>
 
-<span class="series-number">355</span> Now let us suppose I have seen someone’s F, which he writes like this: <span class="gap"></span>, & have always _taken_ it for a mirror-F; i.e., I have assumed a _certain_ connection between his letter & the correctly written one. Now you draw my attention to the fact that this connection does _not_ exist, but rather a different one (that of the displaced strokes). I understand this, & now say: “Then, of course, it also looks different.” When asked “_How_ different?” I might say: “Before, it looked clumsy, but now it looks bold & energetic.”
+<span class="series-number">355</span> Now let us suppose I have seen someone’s F, which he writes like this: ␣, & have always _taken_ it for a mirror-F; i.e., I have assumed a _certain_ connection between his letter & the correctly written one. Now you draw my attention to the fact that this connection does _not_ exist, but rather a different one (that of the displaced strokes). I understand this, & now say: “Then, of course, it also looks different.” When asked “_How_ different?” I might say: “Before, it looked clumsy, but now it looks bold & energetic.”
 
 ### [Ts-232](/ts-232/#696.3) <span class="fac">[696\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/696.webp)</span>
 
@@ -1542,7 +1542,7 @@ Writing is certainly a voluntary movement, and yet it is automatic. And of cours
 
 ### [Ts-232](/ts-232/#702.3) <span class="fac">[702\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/702.webp)</span>
 
-<span class="series-number">381</span> On the one hand, these two representations are copies of what is seen, and on the other hand, a conceptual explanation is also required. – If, for example, I see the cross figure <span class="gap"></span> once as a lying cross, once as a standing cross, once as an oblique diagonal cross, – what are the corresponding copies? A lying cross is one that has been laid down and should be standing. The copy will therefore be something that has a cross shape and of which we know whether it is lying or standing. It would therefore also be possible to use as a copy a picture in which the cross shape appears and plays such-and-such a role. That is, there is a picture that expresses what I see as an aspect. And this gives the aspect a similarity to something perceived by seeing.
+<span class="series-number">381</span> On the one hand, these two representations are copies of what is seen, and on the other hand, a conceptual explanation is also required. – If, for example, I see the cross figure ␣ once as a lying cross, once as a standing cross, once as an oblique diagonal cross, – what are the corresponding copies? A lying cross is one that has been laid down and should be standing. The copy will therefore be something that has a cross shape and of which we know whether it is lying or standing. It would therefore also be possible to use as a copy a picture in which the cross shape appears and plays such-and-such a role. That is, there is a picture that expresses what I see as an aspect. And this gives the aspect a similarity to something perceived by seeing.
 
 ### [Ts-232](/ts-232/#702.4) <span class="fac">[702\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/702.webp)</span>
 
@@ -1614,7 +1614,7 @@ it is a seeing only insofar as …
 
 ### [Ts-232](/ts-232/#706.5+707.1) <span class="fac">[706\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/706.webp),[707\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/707.webp)</span>
 
-<span class="series-number">398</span> I once said that there could be a concept that, to the left of a certain important line, would correspond to our ‘red’, and to the right of it, to our ‘green’. And it seemed to me then, and still seems to me, that I could think myself into this world of concepts; as if I might be inclined to call red on one side the same as green on the other. (And I find this especially so with a rather dark red and a rather dark green.) As if I were not averse to calling green merely an aspect of red; as if what I call “colour” were to continue unchanged, and only the ‘shade’ were to change. There is therefore a tendency here towards a way of speaking that, under certain circumstances, uses the same adjective for green and for red, with a modifier such as “shaded” or “unshaded”. “But do you really want to say that there are not two different colours here?” I want to say: I see enough similarity between the way of speaking I have described and one or another that we actually use that I could very well accept the unusual one under certain circumstances. – But wouldn’t those people see the similarity or sameness that we see: namely, between green on the left and (according to our way of speaking) green on the right? – What if they said that these were ‘externally the same’? I imagine the situation to be similar to that in the drawing <span class="gap"></span>, where I can call the angles equal to each other, although externally unequal; the angles … unequal, but externally equal.
+<span class="series-number">398</span> I once said that there could be a concept that, to the left of a certain important line, would correspond to our ‘red’, and to the right of it, to our ‘green’. And it seemed to me then, and still seems to me, that I could think myself into this world of concepts; as if I might be inclined to call red on one side the same as green on the other. (And I find this especially so with a rather dark red and a rather dark green.) As if I were not averse to calling green merely an aspect of red; as if what I call “colour” were to continue unchanged, and only the ‘shade’ were to change. There is therefore a tendency here towards a way of speaking that, under certain circumstances, uses the same adjective for green and for red, with a modifier such as “shaded” or “unshaded”. “But do you really want to say that there are not two different colours here?” I want to say: I see enough similarity between the way of speaking I have described and one or another that we actually use that I could very well accept the unusual one under certain circumstances. – But wouldn’t those people see the similarity or sameness that we see: namely, between green on the left and (according to our way of speaking) green on the right? – What if they said that these were ‘externally the same’? I imagine the situation to be similar to that in the drawing ␣, where I can call the angles equal to each other, although externally unequal; the angles … unequal, but externally equal.
 
 ### [Ts-232](/ts-232/#707.2) <span class="fac">[707\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/707.webp)</span>
 
@@ -1866,7 +1866,7 @@ d) that I am now seeing the drawing in this aspect. Each of these communications
 
 ### [Ts-232](/ts-232/#720.2) <span class="fac">[720\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/720.webp)</span>
 
-<span class="series-number">459</span> ((Regarding No. 685, p. 191)). There is the answer: “I have never looked at a <span class="gap"></span> with that in mind.”
+<span class="series-number">459</span> ((Regarding No. 685, p. 191)). There is the answer: “I have never looked at a ␣ with that in mind.”
 
 ### [Ts-232](/ts-232/#720.3) <span class="fac">[720\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/720.webp)</span>
 
@@ -2074,7 +2074,7 @@ It is clear that for the student who has only just become acquainted with the co
 
 ### [Ts-232](/ts-232/#732.2) <span class="fac">[732\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/732.webp)</span>
 
-<span class="series-number">510</span> One could not understand “See F as <span class="gap"></span>” unless something quite different had also been said. For would I understand “See this triangle as that triangle”? A conceptual connection must first exist.
+<span class="series-number">510</span> One could not understand “See F as ␣” unless something quite different had also been said. For would I understand “See this triangle as that triangle”? A conceptual connection must first exist.
 
 ### [Ts-232](/ts-232/#732.3) <span class="fac">[732\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/732.webp)</span>
 
@@ -2174,7 +2174,7 @@ It is clear that for the student who has only just become acquainted with the co
 
 ### [Ts-232](/ts-232/#735.6) <span class="fac">[735\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/735.webp)</span>
 
-<span class="series-number">535</span> How does one play the game “It could also be _that_”? _That_ which the figure could also be – and this is what it can be seen as – is not simply another figure. It therefore made no sense to say: F could also be a <span class="gap"></span>. Or also: – this could mean quite different things. But one could play that game, for example, with a child. Together we look at a figure; or at any object (a piece of furniture) – and now one says: “This is to be a house now” – and now one reports on it and tells stories about it, and one relates to it as if it were a house, and it is interpreted entirely as such. Then the same thing represents something else, a different invention is woven around it.
+<span class="series-number">535</span> How does one play the game “It could also be _that_”? _That_ which the figure could also be – and this is what it can be seen as – is not simply another figure. It therefore made no sense to say: F could also be a ␣. Or also: – this could mean quite different things. But one could play that game, for example, with a child. Together we look at a figure; or at any object (a piece of furniture) – and now one says: “This is to be a house now” – and now one reports on it and tells stories about it, and one relates to it as if it were a house, and it is interpreted entirely as such. Then the same thing represents something else, a different invention is woven around it.
 
 ### [Ts-232](/ts-232/#735.7+736.1) <span class="fac">[735\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/735.webp),[736\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/736.webp)</span>
 

@@ -16,12 +16,10 @@
 span.fac
 span.series-number
 
-# Text-critical markup: deletions, sub- and superscripts, a typist's gap left for a
-# handwritten addition, overlines and dots over letters.
+# Text-critical markup: deletions, sub- and superscripts, overlines and dots over letters.
 s
 sub
 sup
-span.gap
 span.barover
 span.dot-over
 

@@ -96,7 +96,6 @@ The HTML that may appear is closed: `tools/html-whitelist.txt` lists every allow
 - `<img class="graphic graphic-inline">` — a drawing within a line of text (drawings on their own line are Markdown images).
 - `<sup>text</sup>` and `<sub>text</sub>` — superscripts and subscripts.
 - `<s>text</s>` — strikethrough, representing Wittgenstein's deletions that remain legible. A deletion spanning several paragraphs is struck in each paragraph separately.
-- `<span class="gap"></span>` — a gap the typist left for a handwritten addition.
 - `<span class="barover">text</span>` and `<span class="dot-over">text</span>` — an overline or a dot over letters, used for certain notational conventions.
 - `<span class="pre-block-punct">text</span>` and `<span class="post-block-punct">text</span>` — punctuation marks that appear immediately before or after a block-level element (image or math block).
 - `<table class="correspondence-table">` — the correspondence table of Ts-231, with `<tr>`, `<td>`, and `<th>` elements.

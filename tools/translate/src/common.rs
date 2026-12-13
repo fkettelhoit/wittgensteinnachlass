@@ -1140,11 +1140,11 @@ pub fn try_auto_fix_remark(old_de: &str, new_de: &str, old_en: &str) -> Option<S
 }
 
 /// Split a body into its text and its runs of adjacent math blocks: `texts` has one more
-/// element than `runs`, and they interleave (text, run, text, …, text). Gaps (the empty
-/// `<span class="gap">`, or the transcription's raw 🖵) count as math here: the English
-/// copies them verbatim too, and a gap the parser used to set as a formula is one now.
+/// element than `runs`, and they interleave (text, run, text, …, text). Gaps (␣, or the
+/// transcription's raw 🖵) count as math here: the English copies them verbatim too, and a
+/// gap can be filled with a formula or drawing.
 fn math_runs(body: &str) -> (Vec<&str>, Vec<&str>) {
-    let re = Regex::new(&format!(r#"(?:{MATH_PATTERN}|<span class="gap"></span>|🖵)+"#)).unwrap();
+    let re = Regex::new(&format!(r#"(?:{MATH_PATTERN}|␣|🖵)+"#)).unwrap();
     let mut texts = Vec::new();
     let mut runs = Vec::new();
     let mut last = 0;
@@ -1533,11 +1533,11 @@ mod tests {
         assert_eq!(try_auto_fix_remark(&old_de, &new_de, &old_en_short), None);
     }
 
-    // A gap the parser set as a formula (or left as the raw 🖵) is now the gap span.
+    // A gap the parser set as a formula (or left as the raw 🖵) is now ␣.
     #[test]
     fn auto_fix_replaces_gap_formula() {
         let g = r#"<img class="math math-inline" src="../math/g.svg" alt="🖵">"#;
-        let gap = r#"<span class="gap"></span>"#;
+        let gap = "␣";
         assert_eq!(
             try_auto_fix_remark(&format!("Die Zeichnung {g} als"), &format!("Die Zeichnung {gap} als"), &format!("The drawing {g} as")),
             Some(format!("The drawing {gap} as"))

@@ -768,21 +768,6 @@ img.math-block {
   }
 }
 
-/* A typist's gap left for a handwritten addition (🖵), and one filled from the facsimile. */
-span.gap {
-  display: inline-block;
-  width: 1.6em;
-  height: 0.8em;
-  border-bottom: 1px dotted currentColor;
-  vertical-align: baseline;
-}
-
-span.gap-filled {
-  text-decoration: underline dotted;
-  text-decoration-thickness: 1px;
-  text-underline-offset: 0.2em;
-}
-
 /* --- Bilingual reading pages (German | English) --- */
 
 body.bilingual {

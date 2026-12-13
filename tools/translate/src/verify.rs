@@ -207,6 +207,17 @@ pub fn verify_remark(
         });
     }
 
+    // Structural check — gaps the typist left for handwritten additions (␣) are copied
+    let (de_gaps, en_gaps) = (de_body.matches('␣').count(), en_body.matches('␣').count());
+    if de_gaps != en_gaps {
+        issues.push(Issue {
+            file: file_name.to_string(),
+            remark_id: remark_id.to_string(),
+            check: "structure",
+            description: format!("Gap (␣) count mismatch: DE has {de_gaps}, EN has {en_gaps}"),
+        });
+    }
+
     // Structural check — image references must be identical
     let de_imgs = extract_images(de_body);
     let en_imgs = extract_images(en_body);
