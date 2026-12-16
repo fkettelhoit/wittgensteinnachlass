@@ -43,7 +43,7 @@ fn translate_remark(
     verbose: bool,
     num_ctx: usize,
     emphasis_tolerance: usize,
-    ignore_words: &std::collections::HashSet<String>,
+    ignore_words: &verify::WordExceptions,
 ) -> String {
     let mut best_body = de_remark.body.clone();
     let use_em_tags = text_with_placeholders.contains('_') || text_with_placeholders.contains("**");
@@ -284,7 +284,7 @@ fn verify_and_fix_doc(
     num_ctx: usize,
     emphasis_tolerance: usize,
     skip_remarks: &std::collections::HashSet<String>,
-    ignore_words: &std::collections::HashSet<String>,
+    ignore_words: &verify::WordExceptions,
 ) {
     let de_content = fs::read_to_string(de_path).expect("Failed to read German file");
     let (_, de_remarks) = parse_document(&de_content);
@@ -552,7 +552,7 @@ pub fn run(args: &TranslateArgs) {
 
     // Load skip list and ignore-words list from the tool directory
     let skip_remarks = load_skip_remarks(Path::new("."));
-    let ignore_words = crate::verify::load_ignore_words(Path::new("."));
+    let ignore_words = verify::WordExceptions::load(Path::new("."));
 
     // Load hand-authored English overrides (overrides/en/<DocName>_<anchor>.md), keyed by
     // (filename, anchor). These replace the generated translation verbatim and must never

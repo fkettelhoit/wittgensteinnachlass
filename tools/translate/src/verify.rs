@@ -1,11 +1,10 @@
 use crate::common::*;
-use std::borrow::Cow;
 use std::collections::{HashMap, HashSet};
 use std::fs;
 use std::path::{Path, PathBuf};
 
 /// Load the ignore-words list (one word per line, # comments, blank lines ok).
-pub fn load_ignore_words(tool_dir: &Path) -> HashSet<String> {
+fn load_ignore_words(tool_dir: &Path) -> HashSet<String> {
     let path = tool_dir.join("ignore-words.txt");
     let mut set = HashSet::new();
     if let Ok(content) = fs::read_to_string(&path) {
@@ -22,7 +21,7 @@ pub fn load_ignore_words(tool_dir: &Path) -> HashSet<String> {
 /// Load the per-remark allowed words (`allow-words.txt`): German words that may stay in the
 /// English of one specific remark, e.g. a German word the remark discusses. One remark per
 /// line, `<file>:<remark id> word word …`; # comments and blank lines ok.
-pub fn load_allow_words(tool_dir: &Path) -> HashMap<String, HashSet<String>> {
+fn load_allow_words(tool_dir: &Path) -> HashMap<String, HashSet<String>> {
     let path = tool_dir.join("allow-words.txt");
     let mut map: HashMap<String, HashSet<String>> = HashMap::new();
     if let Ok(content) = fs::read_to_string(&path) {
@@ -42,16 +41,19 @@ pub fn load_allow_words(tool_dir: &Path) -> HashMap<String, HashSet<String>> {
     map
 }
 
-/// The ignore set for one remark: the global ignore words plus the remark's allowed words.
-pub fn ignore_words_for<'a>(
-    global: &'a HashSet<String>,
-    allow: &HashMap<String, HashSet<String>>,
-    file_name: &str,
-    remark_id: &str,
-) -> Cow<'a, HashSet<String>> {
-    match allow.get(&format!("{}:{}", file_name, remark_id)) {
-        Some(words) => Cow::Owned(global.union(words).cloned().collect()),
-        None => Cow::Borrowed(global),
+/// Keep the global word list separate: only explicit per-remark exceptions
+/// also exempt German characters from the untranslated-text check.
+pub struct WordExceptions {
+    global: HashSet<String>,
+    by_remark: HashMap<String, HashSet<String>>,
+}
+
+impl WordExceptions {
+    pub fn load(tool_dir: &Path) -> Self {
+        Self {
+            global: load_ignore_words(tool_dir),
+            by_remark: load_allow_words(tool_dir),
+        }
     }
 }
 
@@ -65,12 +67,17 @@ fn extract_words(text: &str) -> HashSet<String> {
 }
 
 /// Check if any words from the German original appear in the English translation.
-fn check_german_words(de_text: &str, en_text: &str, ignored: &HashSet<String>) -> Vec<String> {
+fn check_german_words(
+    de_text: &str,
+    en_text: &str,
+    ignored: &HashSet<String>,
+    allowed: Option<&HashSet<String>>,
+) -> Vec<String> {
     let de_words = extract_words(de_text);
     let en_words = extract_words(en_text);
     let mut found: Vec<String> = de_words
         .intersection(&en_words)
-        .filter(|w| !ignored.contains(w.as_str()))
+        .filter(|w| !ignored.contains(w.as_str()) && !allowed.is_some_and(|set| set.contains(w.as_str())))
         .cloned()
         .collect();
     found.sort();
@@ -149,8 +156,11 @@ fn check_quotes(text: &str) -> Vec<String> {
 }
 
 /// Count German-specific characters.
-fn german_char_count(text: &str) -> usize {
-    text.chars()
+fn german_char_count(text: &str, allowed: Option<&HashSet<String>>) -> usize {
+    // Include even one-letter examples such as ß, unlike extract_words.
+    text.split(|c: char| !c.is_alphabetic())
+        .filter(|word| !allowed.is_some_and(|set| set.contains(&word.to_lowercase())))
+        .flat_map(str::chars)
         .filter(|c| matches!(*c, 'ä' | 'ö' | 'ü' | 'Ä' | 'Ö' | 'Ü' | 'ß'))
         .count()
 }
@@ -163,7 +173,7 @@ pub fn verify_remark(
     english: &Remark,
     issues: &mut Vec<Issue>,
     emphasis_tolerance: usize,
-    ignore_words: &HashSet<String>,
+    exceptions: &WordExceptions,
 ) {
     let de_body = &german.body;
     let en_body = &english.body;
@@ -303,7 +313,8 @@ pub fn verify_remark(
 
     // 6. Untranslated detection
     // Already-verified markup can contain source-language labels in alt text.
-    let gc = german_char_count(&en_plain);
+    let allowed = exceptions.by_remark.get(&format!("{file_name}:{remark_id}"));
+    let gc = german_char_count(&en_plain, allowed);
     if gc > 3 {
         issues.push(Issue {
             file: file_name.to_string(),
@@ -317,7 +328,7 @@ pub fn verify_remark(
     }
 
     // 7. German words in English — flag any German words that appear verbatim
-    let german_words = check_german_words(&de_plain, &en_plain, ignore_words);
+    let german_words = check_german_words(&de_plain, &en_plain, &exceptions.global, allowed);
     if !german_words.is_empty() {
         issues.push(Issue {
             file: file_name.to_string(),
@@ -364,6 +375,7 @@ pub fn run(args: &VerifyArgs) -> Vec<Issue> {
     files.sort_by(|a, b| a.0.cmp(&b.0));
 
     let mut all_issues: Vec<Issue> = Vec::new();
+    let exceptions = WordExceptions::load(Path::new("."));
 
     for (base_name, en_path) in &files {
         let de_path = args.input.join(base_name);
@@ -389,8 +401,6 @@ pub fn run(args: &VerifyArgs) -> Vec<Issue> {
         eprintln!("Checking {}{}", base_name, suffix);
 
         let skip_remarks = load_skip_remarks(std::path::Path::new("."));
-        let ignore_words = load_ignore_words(Path::new("."));
-        let allow_words = load_allow_words(Path::new("."));
         // Some source remarks share an anchor. Exact heading alignment lets us verify them
         // in order instead of comparing each with the last English remark at that anchor.
         let aligned = de_remarks.len() == en_remarks.len()
@@ -408,8 +418,7 @@ pub fn run(args: &VerifyArgs) -> Vec<Issue> {
             let Some(en) = translated else {
                 continue; // New remark not yet translated
             };
-            let ignore = ignore_words_for(&ignore_words, &allow_words, base_name, &remark_id);
-            verify_remark(base_name, i, &remark_id, de, en, &mut all_issues, args.emphasis_tolerance, &ignore);
+            verify_remark(base_name, i, &remark_id, de, en, &mut all_issues, args.emphasis_tolerance, &exceptions);
         }
     }
 
@@ -435,4 +444,33 @@ pub fn run(args: &VerifyArgs) -> Vec<Issue> {
     }
 
     all_issues
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn only_words_allowed_for_this_remark_exempt_german_characters() {
+        let exceptions = WordExceptions {
+            global: HashSet::from(["für".to_string()]),
+            by_remark: HashMap::from([(
+                "Ts-205.md:5.2".to_string(),
+                HashSet::from(["außen".to_string()]),
+            )]),
+        };
+        let checks = |file, id, text: &str| {
+            let remark = Remark { heading: String::new(), body: text.to_string() };
+            let mut issues = Vec::new();
+            verify_remark(file, 0, id, &remark, &remark, &mut issues, 0, &exceptions);
+            issues.into_iter().map(|issue| issue.check).collect::<Vec<_>>()
+        };
+        let text = "“Außen”, ß, -sß- and -ß-";
+        assert!(checks("Ts-205.md", "5.2", text).is_empty());
+        for (file, id) in [("Ts-205.md", "5.3"), ("Ts-206.md", "5.2")] {
+            assert_eq!(checks(file, id, text), ["untranslated", "german_words"]);
+        }
+        assert_eq!(checks("Ts-205.md", "5.2", "außen für für für für"), ["untranslated"]);
+        assert_eq!(checks("Ts-205.md", "5.2", "außen außenher ß ß ß"), ["untranslated", "german_words"]);
+    }
 }

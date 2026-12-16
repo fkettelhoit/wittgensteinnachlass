@@ -34,7 +34,7 @@ Suppose you tried to separate the feeling which music gives you from hearing mus
 
 ### [Ms-148](/ms-148/#1v.1) <span class="fac">[1v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/1v.webp)</span>
 
-Say & mean “long, long ago–”, “long ago–”& now put instead of these words new ones with many more syllables & try if you can put the same meaning into the words. Put instead of the copula a very long word say “Kalamazoo”.
+Say & mean “long, long ago–”, “lang ist es her–” [“it was long ago–”] & now put instead of these words new ones with many more syllables & try if you can put the same meaning into the words. Put instead of the copula a very long word say “Kalamazoo”.
 
 ### [Ms-148](/ms-148/#1v.2) <span class="fac">[1v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/1v.webp)</span>
 
@@ -54,7 +54,7 @@ What is it like when on one occasion one notices the particular timbre of a tone
 
 ### [Ms-148](/ms-148/#2r.1) <span class="fac">[2r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/2r.webp)</span>
 
-[unreadable] “I call this impression ‘blue’”.
+[two faint lines in the upper margin] “I call this impression ‘blue’”.
 
 ### [Ms-148](/ms-148/#2r.2) <span class="fac">[2r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/2r.webp)</span>
 
@@ -76,7 +76,7 @@ The masculine _a_ & the feminine _a_.
 
 ### [Ms-148](/ms-148/#2r.6) <span class="fac">[2r\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/2r.webp)</span>
 
-One can say something about the particular experience & besides there seems to be something, and indeed the most essential thing, which cannot be described.
+One can say something about the particular experience & in addition there seems to be something, & indeed the most essential thing, which cannot be described.
 
 ### [Ms-148](/ms-148/#2r.6+2v.1) <span class="fac">[2r\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/2r.webp),[2v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/2v.webp)</span>
 
@@ -84,7 +84,7 @@ Here one says that a particular impression is named. And there is something odd 
 
 ### [Ms-148](/ms-148/#2v.2) <span class="fac">[2v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/2v.webp)</span>
 
-You say you have an intangible impression. I do not doubt what you say but I ask whether you have said anything by it. I.e. what was the use of your uttering these words, in which game.
+You say you have an intangible impression. I do not doubt what you say but I ask whether you have said anything by it. I.e. what did you utter these words for, in which game.
 
 ### [Ms-148](/ms-148/#2v.3) <span class="fac">[2v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/2v.webp)</span>
 
@@ -154,7 +154,7 @@ My right hand selling to my left hand.
 
 ### [Ms-148](/ms-148/#5r.4) <span class="fac">[5r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/5r.webp)</span>
 
-Transmission of feeling (thought).
+Feeling- (thought-) transference.
 
 ### [Ms-148](/ms-148/#5r.5) <span class="fac">[5r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/5r.webp)</span>
 
@@ -190,7 +190,7 @@ Or, that the pain is the bearer of the name? It is the substantive ‘pain’ wh
 
 ### [Ms-148](/ms-148/#6r.2) <span class="fac">[6r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/6r.webp)</span>
 
-It is very useful to consider: How would I express in a sign language: “I had no pain, but pretended as if I had some”?
+It is very useful to consider: How would I express in a sign language: “I was not in pain, but pretended I was”?
 
 ### [Ms-148](/ms-148/#6r.3) <span class="fac">[6r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/6r.webp)</span>
 
@@ -216,7 +216,7 @@ It is very useful to consider: How would I express in a sign language: “I had 
 
 ### [Ms-148](/ms-148/#6v.3) <span class="fac">[6v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/6v.webp)</span>
 
-Als negation: “The deuce he is ….”
+As a negation: “The deuce he is ….”
 
 ### [Ms-148](/ms-148/#6v.4) <span class="fac">[6v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/6v.webp)</span>
 
@@ -240,11 +240,11 @@ Feeling of pastness. “The experiences bound up with the gesture etc. aren't th
 
 ### [Ms-148](/ms-148/#31r.3) <span class="fac">[31r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/31r.webp)</span>
 
-Also this: The words “long ago–” sometimes awaken a particular feeling in me. Sometimes they do not. But when they awaken it they are, their [unreadable] part of the characteristic experience.
+Or like this: The words “lang ist es her –” [“it was long ago –”] sometimes awaken a particular feeling in me. Sometimes they do not. But when they awaken it they, their sound, are part of the characteristic experience.
 
 ### [Ms-148](/ms-148/#31r.4) <span class="fac">[31r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/31r.webp)</span>
 
-Speaking with Others & with myself: “When I have a certain experience, I give (only) the sign + ….”
+Speaking with others & with myself: “When I have a certain experience, I give (only) the sign + ….”
 
 ### [Ms-148](/ms-148/#31v.1) <span class="fac">[31v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/31v.webp)</span>
 
@@ -268,7 +268,7 @@ How can I give an experience (say a pain) a name? Is it not as if I wanted, say,
 
 ### [Ms-148](/ms-148/#31v.6+32r.1) <span class="fac">[31v\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/31v.webp),[32r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/32r.webp)</span>
 
-Let us suppose one said: “One can only put a hat on it indirectly” then I would ask: Do you believe one would ever have thought of speaking of this if one had not thought that one can put a hat on the person who is in pain? To say that one could only put a hat on the pain indirectly makes it appear as if there were nevertheless a direct way which merely could not in fact be taken. [unreadable]
+Suppose one said: “One can only put a hat on it indirectly”. Then I would ask: Do you believe one would ever have thought of talking about this if one had not thought that one can put a hat on the person who is in pain? To say that one could only put a hat on the pain indirectly makes it appear as if there were nevertheless a direct route, only one which in fact cannot be taken. [faint marks]
 
 ### [Ms-148](/ms-148/#32r.2) <span class="fac">[32r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/32r.webp)</span>
 
@@ -292,11 +292,11 @@ What sense does it make to say this experience is indescribable? We want to say:
 
 ### [Ms-148](/ms-148/#33r.1) <span class="fac">[33r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/33r.webp)</span>
 
-“There is the experience, & the description of the experience. – Hence it cannot be a matter of indifference whether the Other has the same experience as I do, or not; – & hence, when I speak with myself, it must come down to this experience. It must play a decisive role here that I know this experience (whereas I am not directly acquainted with the Other’s).”
+“There is the experience, & the description of the experience. – Hence it cannot be a matter of indifference whether the other person has the same experience as I do, or not; – & hence, when I speak with myself, it must be this experience that matters. It must play a decisive role here that I know this experience (whereas I am not directly acquainted with the other person’s).”
 
 ### [Ms-148](/ms-148/#33r.2) <span class="fac">[33r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/33r.webp)</span>
 
-Can one say: “In what I say about the Other’s experience, his experience (itself) does not enter into it. In what I say about my experience this experience itself enters into it.”? “I speak about my experience, so to speak, in its presence”.
+Can one say: “His experience (itself) does not enter into what I say about the other person’s experience. This experience itself enters into what I say about my experience.”? “I speak about my experience, so to speak, in its presence”.
 
 ### [Ms-148](/ms-148/#33r.3) <span class="fac">[33r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/33r.webp)</span>
 
@@ -304,23 +304,23 @@ What if someone were to say: “There is not only the description of the table b
 
 ### [Ms-148](/ms-148/#33r.4) <span class="fac">[33r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/33r.webp)</span>
 
-“There is not only the word ‘Zahnschmerz’, there is also such a thing as the toothache itself.”
+“There is not only the word ‘toothache’, there is also such a thing as toothache itself.”
 
 ### [Ms-148](/ms-148/#33v.1) <span class="fac">[33v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/33v.webp)</span>
 
-It seems that, since I cannot describe an experience, but have it, I can therefore _know_ it more precisely than anyone else. But what does it mean to know the experience, if it does not mean describing it and does not mean having it. Is there a _knowledge_ of the experience which we cannot communicate?
+It seems that, since I cannot, say, describe an experience, but do have it, it seems that I can therefore _know_ it more precisely than anyone else. But what does it mean to know the experience, if it does not mean describing it & does not mean having it. Is there a _knowledge_ of the experience which we cannot communicate?
 
 ### [Ms-148](/ms-148/#33v.2) <span class="fac">[33v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/33v.webp)</span>
 
-Does it make sense to say “I know this experience better than anyone else can know it”? Are there experiences which the Other can know just as well as I can & others which he cannot know as well? Does that mean: he cannot have this same complicated experience? – It probably means: “He can have it, but we can never know that he had precisely this one”. E.g. it seems as if we could say: “In one sense we can know that he sees precisely this uniformly coloured, smooth, red surface, but not that he sees precisely this _flicker_. Because the precise visual image in flickering cannot be described.
+Does it make sense to say “I know this experience better than anyone else can know it”? Are there experiences which the other person can know just as well as I can & others which he cannot know as well? Does that mean: he cannot have this same complicated experience? – It probably means: “He can have it, but we can never know that he had precisely this one”. E.g. it seems as if we could say: “In one sense we can know that he sees precisely this uniformly coloured, smooth, red surface, but not that he sees precisely this _flicker_.” Because the exact visual image when something flickers cannot be described.
 
 ### [Ms-148](/ms-148/#33v.3+34r.1) <span class="fac">[33v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/33v.webp),[34r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/34r.webp)</span>
 
-There is also the case in which we can describe a visual image more precisely through a painted picture than through words.
+There is also the case in which we can describe a visual image more precisely by means of a painted picture than in words.
 
 ### [Ms-148](/ms-148/#34r.2) <span class="fac">[34r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/34r.webp)</span>
 
-What about this: “One can describe a figure more precisely with the help of measures than without them”.
+What about this: “One can describe a figure more precisely with the help of numerical measurements than without them”.
 
 ### [Ms-148](/ms-148/#34r.3) <span class="fac">[34r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/34r.webp)</span>
 
@@ -332,15 +332,15 @@ Are we not mixing up two things here: the composite nature of the experience &, 
 
 ### [Ms-148](/ms-148/#34r.5) <span class="fac">[34r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/34r.webp)</span>
 
-It is the view that of the original experience only a part is retained in communication, & something else is lost from it. Namely precisely ‘its timbre’, or whatever one might call it. It seems to one here as if one could, so to speak, communicate only the colourless drawing & the Other put _his_ colours into it. But that is of course a deception.
+It is the view that of the original experience only a part is retained in communication, & something else is lost from it. Namely precisely ‘its timbre’, or whatever one might call it. It seems to one here as if one could, so to speak, communicate only the colourless drawing & the other person put _his_ colours into it. But that is of course (an) illusion.
 
 ### [Ms-148](/ms-148/#34r.6+34v.1) <span class="fac">[34r\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/34r.webp),[34v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/34v.webp)</span>
 
-But can we not really say that through our description we have produced an image in the Other but we cannot know whether this image is now exactly the same as ours? Let us think here of the use of the word “same” in such sentences as: “These circles are quite the same to all appearances.”
+But can we not really say that through our description we have produced an image in the other person but we cannot know whether this image is now exactly the same as ours? Let us think here of the use of the word “same” in such sentences as: “To all appearances these circles are exactly the same.”
 
 ### [Ms-148](/ms-148/#34v.2) <span class="fac">[34v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/34v.webp)</span>
 
-This also belongs here, that we do not ordinarily feel our visual image as something in us, as, say, a pain in the eye, but that when we philosophize we are inclined to think in accordance with this image.
+Another point that belongs here is that we do not ordinarily experience our visual image as something inside us, as we do, say, a pain in the eye, but that when we philosophize we are inclined to think in accordance with this picture.
 
 ### [Ms-148](/ms-148/#34v.3) <span class="fac">[34v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/34v.webp)</span>
 
@@ -454,7 +454,7 @@ Use of: “He knows what colour he sees”. “I knew what colour I saw” etc.
 
 ### [Ms-148](/ms-148/#41v.3) <span class="fac">[41v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/41v.webp)</span>
 
-“Nachdunkeln der Erinnerung” does this expression make sense & in what cases.
+“Nachdunkeln der Erinnerung” [“the darkening of a memory over time”] does this expression make sense & in what cases.
 
 And isn't on the other hand the picture which we use quite clear in all cases?
 
@@ -710,7 +710,7 @@ If it is absurd to say that I only know that _I_ see but not that the others do,
 
 ### [Ms-148](/ms-148/#48r.6) <span class="fac">[48r\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/48r.webp)</span>
 
-Is a philosophy inconceivable which is the diametrical opposite of solipsism?
+Is a philosophy diametrically opposed to solipsism inconceivable?
 
 ![](../graphics/148,48r.svg)
 
@@ -720,7 +720,7 @@ The idea of the constituent of a fact: “Is my person (or a person) a constitue
 
 ### [Ms-148](/ms-148/#48v.2) <span class="fac">[48v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/48v.webp)</span>
 
-“‘It thinks’.” Is this sentence true & “I think” false?
+“It thinks”. Is this sentence true & “I think” false?
 
 ### [Ms-148](/ms-148/#48v.3) <span class="fac">[48v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/48v.webp)</span>
 
@@ -762,7 +762,7 @@ I can for what I see use the impersonal form of description & the fact that I sa
 
 ### [Ms-149](/ms-149/#1v.1) <span class="fac">[1v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/1v.webp)</span>
 
-Is a cube an extremely regular, symmetrical body, or the irregular thing I see when I see it from one corner? What am I to emphasise? Should I say that it is primarily irregular but that one can represent it as something regular projected irregularly, or that it is primarily regular but seen projected irregularly?
+Is a cube an extremely regular, symmetrical body, or the irregular thing I see when I see it from one corner? What am I to emphasize? Should I say that it is primarily irregular but that one can represent it as something regular in an irregular projection, or that it is primarily regular but seen in an irregular projection?
 
 ![](../graphics/149,1v.svg)
 
@@ -776,7 +776,7 @@ If I wish to write down my experiences the two experiences that I am angry & tha
 
 ### [Ms-149](/ms-149/#2r.1) <span class="fac">[2r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/2r.webp)</span>
 
-“Ein Würfel hat 9 reelle Kanten & 3 imaginäre.”
+“A cube has 9 real edges & 3 imaginary ones.”
 
 ### [Ms-149](/ms-149/#2r.2) <span class="fac">[2r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/2r.webp)</span>
 
@@ -800,11 +800,11 @@ I'll start with a description of what ‘I see’ but in impersonal form.
 
 ### [Ms-149](/ms-149/#2r.7+2v.1) <span class="fac">[2r\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/2r.webp),[2v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/2v.webp)</span>
 
-‘“I am speaking” & “The Other is speaking” are two totally different experiences.’
+‘I am speaking’ & ‘the other person is speaking’ are two totally different experiences.
 
 ### [Ms-149](/ms-149/#2v.2) <span class="fac">[2v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/2v.webp)</span>
 
-I say “It is beautiful”, then I say “I spoke that”. Thus I have neither _told_ myself nor the Other who spoke it. I have shown one.
+I say “It is beautiful”, then I say “_I_ spoke those words”. In doing this I have not _told_ either myself or the other person who spoke them. I have pointed someone out.
 
 ### [Ms-149](/ms-149/#2v.3) <span class="fac">[2v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/2v.webp)</span>
 
@@ -812,7 +812,7 @@ I say “It is beautiful”, then I say “I spoke that”. Thus I have neither 
 
 ### [Ms-149](/ms-149/#2v.4) <span class="fac">[2v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/2v.webp)</span>
 
-The word ‘I’ refers to no person.
+The word ‘I’ does not designate a person.
 
 ### [Ms-149](/ms-149/#2v.5) <span class="fac">[2v\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/2v.webp)</span>
 
@@ -846,7 +846,7 @@ How is it that the Auszeichnung I might propose for those sentences which descri
 
 ### [Ms-149](/ms-149/#3v.4) <span class="fac">[3v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/3v.webp)</span>
 
-Partly because of what we call “imagining that the other person sees (feels pain etc.)”. That is, we are inclined to use the same image for [unreadable] processes.
+Partly because of what we call “imagining that the other person sees (feels pain etc.)”. That is, we are inclined to use the same picture for both processes.
 
 ---
 
@@ -884,11 +884,11 @@ This hangs together with the idea that the child remembers before it says it doe
 
 ### [Ms-149](/ms-149/#4v.1) <span class="fac">[4v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/4v.webp)</span>
 
-Circle & ellipse. Should I say: “he saw the circle as an ellipse yesterday”, or “in this way he represents a circle the following day”.
+Circle & ellipse. Should I say: “he saw the circle as an ellipse yesterday”, or “this is how he represents a circle the next day”.
 
 ### [Ms-149](/ms-149/#4v.2) <span class="fac">[4v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/4v.webp)</span>
 
-[Remembering having thought this and that. “I don’t remember him but I know that he made a foolish impression on me.”]
+[Remembering having thought this & that. “I don’t remember him but I know that he struck me as rather stupid.”]
 
 ### [Ms-149](/ms-149/#4v.3+5r.1) <span class="fac">[4v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/4v.webp),[5r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/5r.webp)</span>
 
@@ -1212,7 +1212,7 @@ My criteria for having toothache are the same as for the others saying I have to
 
 Examine: ‘These two operations bring about the same pain’. The pain which they all bring about I shall call toothache. What does this shew?? Now I might explain. Did I give the name ‘toothache’ to a behaviour? Did I call a _behaviour_ “having toothache”? Did I call a behaviour “having the same pain”? But showing toothache can never be saying …
 
-I believe I wanted to show that ‘toothache’ here is not given as a name of a behaviour & that one is not pointing to an experience behind the behaviour either.
+I believe I wanted to show that ‘toothache’ here is not given as a name for a way of behaving & that one is not pointing to an experience behind the behaviour either.
 
 I must assume an expression which is _not_ lying.
 
@@ -1368,27 +1368,27 @@ What makes lying “I see red” into lying? The private experience of not seein
 
 ### [Ms-149](/ms-149/#23v.4+24r.1) <span class="fac">[23v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/23v.webp),[24r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/24r.webp)</span>
 
-Is it wrong to say that lying in such & such cases consists in saying so & so & feeling a tension? One could quite well say that sometimes lying is characterised by my being conscious that things are otherwise, & sometimes not so, but rather by my feeling the tension of a bad conscience; etc..
+Is it wrong to say that lying in such & such cases consists in saying so & so & feeling a tension? One could quite well say that sometimes lying is characterized by my being conscious that things are otherwise, & sometimes not so, but rather by my feeling the tension of a bad conscience; etc..
 
 ### [Ms-149](/ms-149/#24r.2) <span class="fac">[24r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/24r.webp)</span>
 
-If I now say “the one who lies is the one who says ‘I see red’ & knows (or believes) he sees green”, that is not right, for I had to say “the one who lies is the one who says ‘I see red’ & knows (or believes) he sees green”.
+If I now say “the one who lies is the one who says ‘I see red’ & sees green”, that is not right, for I had to say “the one who lies is the one who says ‘I see red’ & knows (or believes) he sees green”.
 
 ### [Ms-149](/ms-149/#24r.3) <span class="fac">[24r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/24r.webp)</span>
 
-“The one who lies is the one who says “I see red” & sees the colour which he himself _would designate_ with the word green.” But that means that he would designate it _truthfully_ that way after all. Or can we say, “would designate it that way _for himself_”? Hence the idea that one can lie by saying one thing aloud & the other quietly, & what one says aloud is the lie here.
+“The one who lies is the one who says ‘I see red’ & sees the colour which he himself _would designate_ with the word green.” But that _does_ mean that he would _truthfully_ designate it that way. Or can we say, “would designate it that way _for himself_”? Hence the idea that one can lie by saying one thing aloud & the other quietly, & what one says aloud is the lie here.
 
 ### [Ms-149](/ms-149/#24r.4) <span class="fac">[24r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/24r.webp)</span>
 
-“The one who knows which colour he sees is the one who could _express it somehow_.” What is the criterion for his _being able_ to do so?
+“The one who knows which colour he sees is the one who _could express_ it somehow.” What is the criterion for his _being able_ to do so?
 
 ### [Ms-149](/ms-149/#24r.5) <span class="fac">[24r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/24r.webp)</span>
 
-What is it then to mean: to designate a colour impression truthfully with ‘red’? Does the word fit one impression better than the other?
+What, then, is meant by designating a colour impression truthfully with ‘red’? Does the word fit one impression better than the other?
 
 ### [Ms-149](/ms-149/#24v.1) <span class="fac">[24v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/24v.webp)</span>
 
-One could also say here that one should not speak at all of subjective truth of colours. The truth of the sentence “I have toothache” is only to be judged objectively.
+One could also say here that one should not speak of the subjective truth of colours at all. The truth of the sentence “I have toothache” is only to be judged objectively.
 
 ### [Ms-149](/ms-149/#24v.2) <span class="fac">[24v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/24v.webp)</span>
 
@@ -1400,15 +1400,15 @@ One can say: “All these words came in the same way.”
 
 ### [Ms-149](/ms-149/#24v.4) <span class="fac">[24v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/24v.webp)</span>
 
-The word which you speak is a reaction. _The_ reaction which we overlook in the sentence “he sees …”. – But is it not true that the Other need not know that my reaction takes place in this and this way? He thinks I am telling him _straight out_ what I see & it is not so, but I am inventing a lie.
+The word which you speak is a reaction. _The_ reaction which we overlook in the sentence “he sees …”. – But is it not true that the other person need not know that my reaction takes place in such & such a way? He thinks I am telling him _straight out_ what I see & that is not so, I am making up a lie.
 
 ### [Ms-149](/ms-149/#24v.5) <span class="fac">[24v\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/24v.webp)</span>
 
-“He does not know what I see until I tell him; I already know it beforehand _before_ he learns it.” Could it also be the other way round?
+“He does not know what I see until I tell him; I already know it beforehand, _before_ he learns it.” Could it also be the other way round?
 
 ### [Ms-149](/ms-149/#25r.1) <span class="fac">[25r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/25r.webp)</span>
 
-I have now been writing with a pencil for a long time: did I know in this sentence that the writing is grey & the paper white? Did I know that, or did I merely know that it is as it is?
+I have now been writing with a pencil for a long time: did I know as I wrote this sentence that the writing is grey & the paper white? Did I know that, or did I merely know that it is as it is?
 
 ### [Ms-149](/ms-149/#25r.2) <span class="fac">[25r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/25r.webp)</span>
 
@@ -1638,7 +1638,7 @@ I want to say: “the visual world is like this …”,– but why say anything?
 
 ### [Ms-149](/ms-149/#34r.2) <span class="fac">[34r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/34r.webp)</span>
 
-The conception of solipsism does not extend to games. The Other can play chess just as well as I can.
+The solipsistic conception does not extend to games. The other person can play chess just as well as I can.
 
 I.e., when we play a language game we are on the same level.
 
@@ -1654,7 +1654,7 @@ But the point is that I don't establish a relation between a person & what is se
 
 But what I now see, this room, plays a unique role, it is the visual world!
 
-(The solipsist flutters & flutters in the fly-bell, strikes himself against the walls, flutters on. How is he to be brought to rest?)
+(The solipsist flutters & flutters in the bell-shaped fly-trap, bumps against the sides, flutters on. How is he to be brought to rest?)
 
 ### [Ms-149](/ms-149/#34v.2) <span class="fac">[34v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/34v.webp)</span>
 
@@ -1876,7 +1876,7 @@ The situation in which we are inclined to say “I must have gone mad!”
 
 ### [Ms-149](/ms-149/#44r.3) <span class="fac">[44r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/44r.webp)</span>
 
-The atmosphere surrounding this problem is dreadful. Dense mists of language are gathered around the problematic point. It is almost impossible to penetrate to it.
+The atmosphere surrounding this problem is dreadful. Dense mists of language surround the point at issue. It is almost impossible to get through to it.
 
 ### [Ms-149](/ms-149/#44r.4) <span class="fac">[44r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/44r.webp)</span>
 
@@ -1932,11 +1932,11 @@ Ask yourself: Can only _I_ see this ↗), or can someone else see it too? Why on
 
 ### [Ms-149](/ms-149/#46r.2) <span class="fac">[46r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/46r.webp)</span>
 
-For me there is no difference between _I_ & _the ↗_; & the word “I” is for me no signal which highlights a place or a person.
+For me there is no difference between _I_ & _this↗_; & the word “I” is for me no signal that singles out a place or a person.
 
 ### [Ms-149](/ms-149/#46r.3) <span class="fac">[46r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/46r.webp)</span>
 
-I am trying to reduce the whole problem to not understanding [unreadable] the function of the words ‘I’ & ‘↗’.
+I am trying to reduce the whole problem to a failure to understand the function of the word ‘I’ & of ‘↗’.
 
 ### [Ms-149](/ms-149/#46r.4) <span class="fac">[46r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/46r.webp)</span>
 
@@ -2096,7 +2096,7 @@ If I say “_I_ see this→” I am liable to tap my chest to show which person 
 
 ### [Ms-151](/ms-151/#5.3+6.1) <span class="fac">[5\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-151/5.webp),[6\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-151/6.webp)</span>
 
-The, if I may put it so, pathological character of solipsism shows itself when we try to draw the consequence that only I _N.N._ really see, since we immediately recoil from this consequence. We immediately see that we did not want to say that at all.
+The pathological character of solipsism, if I may put it so, shows itself when we try to draw the conclusion that only I, _N.N._, really see, since we immediately recoil from this conclusion. We immediately see that we did not want to say that at all.
 
 ### [Ms-151](/ms-151/#6.2) <span class="fac">[6\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-151/6.webp)</span>
 
@@ -2164,7 +2164,7 @@ A faked moan of pain isn't necessarily a moan without something & a real moan of
 
 ### [Ms-151](/ms-151/#13.6) <span class="fac">[13\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-151/13.webp)</span>
 
-But we would like to say: “the accompanying circumstances are different”. But there is something incorrect in that.
+But we would like to say: “the accompanying circumstances are different”. But there is something wrong with that.
 
 ### [Ms-151](/ms-151/#13.7+14.1) <span class="fac">[13\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-151/13.webp),[14\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-151/14.webp)</span>
 

@@ -14,7 +14,7 @@ The inner, in which it either looks like this or like that; we do not see it. Wi
 
 ### [Ms-171](/ms-171/#1.2) <span class="fac">[1\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-171/1.webp)</span>
 
-If pretending were not such a complicated pattern, then it would be conceivable that a newborn child pretends.
+If pretending were not such a complicated pattern, then it would be conceivable that a newborn child should pretend.
 
 ### [Ms-171](/ms-171/#1.3) <span class="fac">[1\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-171/1.webp)</span>
 
@@ -30,7 +30,7 @@ The important aspect for us is not that the evidence ‘merely makes probable’
 
 ### [Ms-171](/ms-171/#3.1) <span class="fac">[3\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-171/3.webp)</span>
 
-But suppose the child comes into the world already able to pretend, indeed in such a way that its first expression of pain is pretending. – We could imagine a distrustful attitude towards the newborn child: but how would we teach it the word “pain” (or “boo-boo”)? Perhaps in a questioning tone. We would then take, say, consistent behaviour as proof of genuineness.
+But suppose the child comes into the world already able to pretend, indeed in such a way that its first expression of pain is a pretence. – We could imagine a distrustful attitude towards the newborn child: but how would we teach it the word “pain” (or “boo-boo”)? Perhaps in a questioning tone. We would then take, say, consistent behaviour as proof of genuineness.
 
 ### [Ms-171](/ms-171/#3.2) <span class="fac">[3\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-171/3.webp)</span>
 
@@ -38,11 +38,11 @@ Consider that you must _teach_ the child the _concept_. Therefore, you must teac
 
 ### [Ms-171](/ms-171/#3.3+4.1) <span class="fac">[3\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-171/3.webp),[4\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-171/4.webp)</span>
 
-Remarkable is the concept to which this game of evidence belongs.
+What is remarkable is the concept to which this game of evidence belongs.
 
 ### [Ms-171](/ms-171/#4.2) <span class="fac">[4\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-171/4.webp)</span>
 
-<s>Our concepts, judgments, and reactions never appear merely in connection with a single action, but rather with the whole teeming mass of human actions.</s>
+<s>Our concepts, judgements, reactions never appear merely in connection with a single action, but rather with the whole swarm of human actions.</s>
 
 ### [Ms-171](/ms-171/#4.3) <span class="fac">[4\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-171/4.webp)</span>
 
@@ -58,7 +58,7 @@ Whoever could not pretend could not play a role.
 
 ### [Ms-171](/ms-171/#5.3) <span class="fac">[5\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-171/5.webp)</span>
 
-Isn’t the difficulty that the _pretending_ lies in the _intention_? After all, we could precisely _imitate_ pain-behaviour without pretending.
+Isn’t the difficulty that the pretending lies in the _intention_? After all, we could precisely _imitate_ pain-behaviour without pretending.
 
 ### [Ms-171](/ms-171/#5.4+6.1) <span class="fac">[5\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-171/5.webp),[6\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-171/6.webp)</span>
 
@@ -80,7 +80,7 @@ It is not the remark that is important to us … but the remark that this comple
 
 ### [Ms-171](/ms-171/#7.4+8.1) <span class="fac">[7\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-171/7.webp),[8\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-171/8.webp)</span>
 
-Someone groans under anaesthesia or in sleep. I am asked, “Is he in pain?” I shrug my shoulders or say “I don't know if he is in pain.” Sometimes I recognize something as a criterion for this, but sometimes not. Well, do I mean nothing by that? I do: I am making a move in an existing game. But there would be no such game if there were no criteria in other cases. The doubt in the different cases has, as it were, different colours. One could say “different truth values”.
+Someone groans under anaesthesia or in sleep. I am asked, “Is he in pain?” I shrug my shoulders or say “I don't know if he is in pain.” Sometimes I recognize something as a criterion for this, but sometimes not. Well, do I mean nothing by that? I do: I am making a move in an existing game. But there would be no such game if there were no criteria in other cases. The doubt in the different cases has, as it were, different colours. One could say “a different truth-value”.
 
 ---
 
@@ -92,7 +92,7 @@ Someone groans under anaesthesia or in sleep. I am asked, “Is he in pain?” I
 
 ### [Ms-171](/ms-171/#8.3+9.1) <span class="fac">[8\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-171/8.webp),[9\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-171/9.webp)</span>
 
-Something turns out to be pain or pretending. And that is essential to the concepts ‘pain’ & ‘pretending’, even if it does not turn out that way in every application of those concepts.
+Something turns out to be pain or pretending. And that is essential to the concepts ‘pain’ & ‘pretending’, even if it does not become clear which it is in every application of those concepts.
 
 ### [Ms-171](/ms-171/#9.2) <span class="fac">[9\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-171/9.webp)</span>
 
@@ -124,15 +124,15 @@ What is the purpose of the statement “He knows” & “I know”? How does it 
 
 ### [Ms-171](/ms-171/#10.3) <span class="fac">[10\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-171/10.webp)</span>
 
-If someone says, “Yes, now I know that it is a tree,” and even if he says it on the right occasion, that alone is not yet a sign that he uses the word “know” as we do.
+If someone says, “Yes, now I know that it is a tree,” & even if he says it on the right occasion, that alone is not yet a sign that he uses the word “know” as we do.
 
 ### [Ms-171](/ms-171/#11.1+12.1) <span class="fac">[11\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-171/11.webp),[12\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-171/12.webp)</span>
 
-“I know that there is a tree here.” One might say this, for example, when one wants to repeat one’s own words for some reason (as when one is reciting a passage from a book from memory). How do we now know what use you have made of the sentence? You can tell us. It might be this: I am thinking of people who say that it is uncertain that … & now I say “No, it is not uncertain: I _know_ that …”. (As in “I _know_ that he is not deceiving me”.) Whoever says “I know that that is a tree” in this way means: a tree _& not_ that & that.
+“I know that there is a tree here.” One might say this, for example, when one wants to repeat one’s own words for some reason (as when one is reciting a passage from a book from memory). How do we now know what use you have made of the sentence? You can tell us. It might be this: I am thinking of people who say that it is uncertain that … & now I say “No, it is not uncertain: I _know_ that …”. (As in “I _know_ that he is not deceiving me”.) Whoever says “I know that that is a tree” in this way means: a tree _& not_ such & such.
 
 ### [Ms-171](/ms-171/#12.2) <span class="fac">[12\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-171/12.webp)</span>
 
-It is true that M. knows that this is a tree; this is shown in his entire behaviour. It does not follow that he does not misunderstand the words “I know…” when philosophizing. He demonstrated his misunderstanding by looking at his hands and saying, “I know that these are hands,” instead of simply stating, “I know a great many facts about physical objects.” And these facts are so certain to me that nothing can strengthen or destroy this certainty.
+It is true that M. knows that this is a tree; this is shown in his entire behaviour. It does not follow that he does not misunderstand the words “I know…” when philosophizing. He demonstrated his misunderstanding by looking at his hands & saying, “I know that these are hands,” instead of simply stating, “I know a great many facts about physical objects.” And these facts are so certain to me that nothing can strengthen or destroy this certainty.
 
 ### [Ms-171](/ms-171/#13.1) <span class="fac">[13\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-171/13.webp)</span>
 
@@ -148,7 +148,7 @@ What seems very significant to us is not that …, but rather that this is evide
 
 ### [Ms-171](/ms-171/#14.2) <span class="fac">[14\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-171/14.webp)</span>
 
-“Nothing is more common than the colour reddish-green, for nothing is more common than the transition from the green of the leaf to red.”
+“Nothing is as common as the colour reddish-green, for nothing is more common than the transition from the green of the leaf to red.”
 
 ---
 

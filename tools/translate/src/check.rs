@@ -1,5 +1,5 @@
 use crate::common::*;
-use crate::verify::{ignore_words_for, load_allow_words, load_ignore_words, verify_remark, Issue};
+use crate::verify::{verify_remark, Issue, WordExceptions};
 use std::collections::HashMap;
 use std::path::{Path, PathBuf};
 
@@ -41,8 +41,7 @@ pub fn run(args: &CheckArgs) {
     let de_rel = args.input.strip_prefix(repo_dir).unwrap_or(&args.input);
 
     let skip_remarks = load_skip_remarks(Path::new("."));
-    let ignore_words = load_ignore_words(Path::new("."));
-    let allow_words = load_allow_words(Path::new("."));
+    let exceptions = WordExceptions::load(Path::new("."));
 
     // Document order from all.md (works are assembled from these docs, so checking the
     // docs covers the works' content too, provided the works are assembled from them:
@@ -137,7 +136,7 @@ pub fn run(args: &CheckArgs) {
                     en,
                     &mut issues,
                     args.emphasis_tolerance,
-                    &ignore_words_for(&ignore_words, &allow_words, filename, &rid),
+                    &exceptions,
                 ),
             }
         }

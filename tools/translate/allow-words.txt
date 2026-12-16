@@ -1,12 +1,12 @@
 # German (or other non-English) words that may stay in the English of one specific remark,
 # e.g. a German word the remark discusses, or a made-up word. Unlike ignore-words.txt, which
-# applies everywhere, an entry here only exempts its own remark from the german_words check.
+# applies everywhere, these words and their German characters are allowed only in that remark.
 # Format: <file>:<remark id> word word …   (remark id as in the verify output)
 Ms-156a.md:26v.2 vielleicht
-Ms-156a.md:33v.2 dieu
+Ms-156a.md:33v.2 dieu grüß gott
 Ms-156a.md:39v.2 haha
 Ms-156a.md:40r.1 hehe
-Ms-156a.md:43v.1+44r.1 kauken hehe
+Ms-156a.md:43v.1+44r.1 kauken hehe hallo
 # Verbatim English phrase in the German source: “for all practical purposes”.
 Ts-215a.md:9.3+10.1+11.1 purposes
 # Interjections discussed as words, retained as written.
@@ -62,7 +62,7 @@ Ts-213.md:526r.4 business
 Ts-213.md:540r.2 whitehead
 Ts-213.md:540r.5 hilbert
 Ts-213.md:562r.3 dirichlet
-Ts-213.md:562r.4+563r.1+564r.1+565r.1 analyse cont humbug kontradiktion tautologie
+Ts-213.md:562r.4+563r.1+564r.1+565r.1 analyse cont humbug
 Ts-213.md:567r.4 syntax
 Ts-213.md:569r.5+570r.1 infinity
 Ts-213.md:585r.3+586r.1+587r.1 arxrb aryrb
@@ -73,7 +73,6 @@ Ts-213.md:618r.3 scheffer
 Ts-213.md:618r.4+619r.1 fermat riemann
 Ts-213.md:619r.3 fermat
 Ts-213.md:619r.4 fermat
-Ts-213.md:632r.3+633r.1+634r.1 sinus
 Ts-213.md:635r.6+636r.1 syntax
 Ts-213.md:640r.3 klamank volksmärchen
 Ts-213.md:645r.2 euler
@@ -100,15 +99,15 @@ Ts-302.md:24.2+25.1 west
 Ts-219.md:6.6 keller heinrich
 Ts-236.md:75.1 ambulo
 Ms-115.md:118.2 aliquam
-Ms-101.md:1r.1 krakau regiment trenkler wien
+Ms-101.md:1r.1 krakau regiment trenkler
 Ms-101.md:20r.3+21r.1 syntax
-Ms-101.md:20v.2 lemberg tolstoi
+Ms-101.md:20v.2 lemberg
 Ms-101.md:20v.4 amen
 Ms-101.md:22v.2 dunajec goplana
 Ms-101.md:24v.2 krakau
 Ms-101.md:24v.3 alarm krakau
 Ms-101.md:26v.2 krakau
-Ms-101.md:27v.2 krakau mama wien
+Ms-101.md:27v.2 krakau mama
 Ms-101.md:28v.2 ficker jolles
 Ms-101.md:29v.5 krakau
 Ms-101.md:2r.3+3r.1 bucked
@@ -409,7 +408,6 @@ Ms-110.md:224.2 bedeutung deuten
 Ms-110.md:225.4 synopsis
 Ms-110.md:237.3 tonus
 Ms-110.md:242.6+243.1 intervention
-Ms-110.md:249.5 besteht bilden daß diesem drei tatsache vasen zimmer
 Ms-110.md:252.7+253.1 accidens splendidum vitium
 Ms-110.md:260.1 juni junitag
 Ms-110.md:270.6+271.1 definiendum
@@ -479,7 +477,7 @@ Ms-113.md:68v.1 xyzu
 Ms-113.md:86r.2+86v.1 syntax
 Ms-113.md:89r.3+89v.1 type
 Ms-113.md:8r.2+8v.1+9r.1 arxrb aryrb
-Ms-113.md:93v.2+94r.1+94v.1+95r.1 baron
+Ms-113.md:93v.2+94r.1+94v.1+95r.1 baron endlos unendlich
 Ms-113.md:95r.3+95v.1+96r.1 purposes
 Ms-145.md:20.2 intervention
 Ms-145.md:30.2+31.1 langer puff
@@ -492,19 +490,18 @@ Ms-146.md:12v.4+13r.1 envelopes
 Ms-146.md:13r.3+13v.1 veranda
 Ms-146.md:17v.4+18r.1 format
 Ms-146.md:9v.2+10r.1 rauchen
-Ms-147.md:11v.3 essen fressen
+Ms-147.md:11v.3 essen fressen frißt ißt
 Ms-147.md:12r.2 bankinstitut essen fressen sitzbank
 Ms-147.md:16r.4+16v.1+17r.1 penny unnecessary
 Ms-147.md:21r.3 birds starlings unfinished
 Ms-147.md:22r.5+22v.1 unconscious
-Ms-147.md:34r.1+34v.1+35r.1+35v.1+36r.1+36v.1+37r.1+37v.1 achieved adopting benefit conceivable creatures exceptional fellow fühle habe inhabits raising schmerzen temporarily took weil
+Ms-147.md:34r.1+34v.1+35r.1+35v.1+36r.1+36v.1+37r.1+37v.1 achieved adopting benefit conceivable creatures exceptional fellow inhabits raising temporarily took
 Ms-147.md:37v.3+38r.1 concerned
 Ms-149.md:13r.5 bodies
 Ms-149.md:19v.3+20r.1 operations shew toothache
 Ms-149.md:22v.2 conviction
 Ms-149.md:23r.2 arrive falsifying
 Ms-149.md:23v.4+24r.1 tension
-Ms-149.md:2r.1 imaginäre kanten reelle würfel
 Ms-149.md:33r.2 geometrical
 Ms-149.md:3v.4 partly
 Ms-149.md:42r.3 chequered
@@ -541,11 +538,10 @@ Ms-153a.md:137r.3+137v.1 frida golden schanz
 Ms-153a.md:142v.3 vert
 Ms-153a.md:144v.2+145r.1 whitehead
 Ms-153a.md:153r.3 definiendum
-Ms-153a.md:155r.2+155v.1 tolstoj
 Ms-153a.md:165v.1 abbc
 Ms-153a.md:2v.2+2v.3 bedeutung deuten
 Ms-153a.md:83r.1 johnson
-Ms-153a.md:91v.2+92r.1 concerned dank gott
+Ms-153a.md:91v.2+92r.1 concerned
 Ms-153b.md:10r.1+10v.1+11r.1+11v.1+12r.1+12v.1+13r.1+13v.1 patterns
 Ms-153b.md:2v.3 effunderis erigis iaces pervade underlie
 Ms-153b.md:30r.1-relocated novelty safe secondary solution startling synoptizing turbine unlock unlocking
@@ -742,11 +738,12 @@ Ts-209.md:98.3 type
 Ts-209.md:TP.2 aerumnosas agentes ante augustinus cogebamur dolore filiis istam labore multi multiplicato praestruxerant quas transire vias vitam
 Ts-210.md:14.2 scheffer
 Ts-210.md:19.3 scheffer
+Ts-210.md:20.2 dirichlet
 Ts-210.md:26.3 dirichlet
 Ts-210.md:32.2 dirichlet
 Ts-210.md:35.3 effigie
 Ts-210.md:42.6 euler
-Ts-210.md:42.7+43.1+44.1 summation
+Ts-210.md:42.7+43.1+44.1 summation symptoms
 Ts-210.md:71.4+72.1 milder
 Ts-210.md:74.9+75.1 ambulo
 Ts-211.md:108.3 concerned
@@ -807,14 +804,12 @@ Ts-211.md:496.3 intervention
 Ts-211.md:499.3 whitehead
 Ts-211.md:501.4+502.1+503.1+503.2+504.1+505.1 definiendum revolver
 Ts-211.md:51.3 dogmas
-Ts-211.md:511.2+512.1 tolstoi
 Ts-211.md:514.2+515.1 abbc
 Ts-211.md:525.2+526.1 minima visibilia
 Ts-211.md:528.2+529.1 ffaa
 Ts-211.md:534.2+535.1 minimum visibile
 Ts-211.md:544.3 dirichlet
 Ts-211.md:545.3+546.1+547.1 cont humbug
-Ts-211.md:545.3+546.1+547.1 kontradiktion tautologie
 Ts-211.md:547.2+548.1 analyse
 Ts-211.md:553.3+554.1 arxrb aryrb
 Ts-211.md:561.2+562.1 cont
@@ -831,7 +826,6 @@ Ts-211.md:660.1+661.1+662.1 baron endlos unendlich
 Ts-211.md:662.3+663.1+664.1 purposes
 Ts-211.md:678.1 fermat
 Ts-211.md:679.3+680.1 syntax
-Ts-211.md:682.3+683.1 sinus
 Ts-211.md:685.2+686.1 negfn
 Ts-211.md:689.2+690.1 klamank volksmärchen
 Ts-211.md:701.3 suite
@@ -852,7 +846,6 @@ Ts-211.md:89.4 johnson
 Ts-211.md:9.2 baron münchhausen
 Ts-212.md:XI-78-7.2 foreshadowing
 Ts-212.md:XI-80-7.1 bridge crossed
-Ts-212.md:XII-86-2.1+XII-86-3.1 tolstoi
 Ts-212.md:XII-89-33.1+XII-89-34.1 hertz
 Ts-212.md:XIII-94-4.1+XIII-94-5.1+XIII-94-6.1 kreis
 Ts-212.md:XIII-96-12.1+XIII-96-13.1 minima visibilia
@@ -870,7 +863,6 @@ Ts-212.md:XIV-106-9.5 business
 Ts-212.md:XV-109-5.1 whitehead
 Ts-212.md:XV-109-8.1 hilbert
 Ts-212.md:XV-113-2.1 dirichlet
-Ts-212.md:XV-113-3.1 kontradiktion tautologie
 Ts-212.md:XV-113-4.1 analyse
 Ts-212.md:XV-114-5.1 syntax
 Ts-212.md:XVI-115-3.1 infinity
@@ -882,7 +874,6 @@ Ts-212.md:XVII-119-8.1+XVII-119-9.1 fermat riemann
 Ts-212.md:XVII-119-9.3 fermat
 Ts-212.md:XVII-119-9.4 fermat
 Ts-212.md:XVII-121-2.1+XVII-121-3.1 dicta
-Ts-212.md:XVII-121-13.2+XVII-121-14.1 sinus
 Ts-212.md:XVII-121-23.1+XVII-121-24.1 syntax
 Ts-212.md:XVII-122-3.1 fermat
 Ts-212.md:XVII-122-8.1+XVII-122-9.1 klamank volksmärchen
@@ -903,7 +894,6 @@ Ts-212.md:XIX-138-8.1 type
 Ts-212.md:XIX-139-11.1 fermat
 Ts-212.md:XIX-142-7.1 type
 Ts-212.md:XIX-146-1.1 chasse malheurs
-Ts-212.md:XIX-147-12.2+XIX-147-13.1 groß klein
 Ts-212.md:III-19-5r.1 atlas
 Ts-212.md:III-21-12.1 bccbad bccbda
 Ts-212.md:III-33-10.1 galton
@@ -923,7 +913,6 @@ Ts-212.md:VII-60-15r.1 syntax
 Ts-212.md:VIII-62-10.1 psychischer vorgang
 Ts-212.md:I-6-5.1 bdca cdab fhge
 Ts-212.md:II-7-5.1 bedeutung deuten
-Ts-212.md:XIX-141-4.2 besteht bilden daß diesem drei tatsache vasen zimmer
 Ts-212.md:XVIII-129-3.4 iteration
 Ts-213.md:223r.5 philebos
 Ts-213.md:36r.5 schwach woche
@@ -933,7 +922,6 @@ Ts-214b1.md:11.3 type
 Ts-214b1.md:5.2+6.1+7.1 kohinoor
 Ts-215b.md:14.1+15.1+16.1 baron endlos unendlich
 Ts-215c.md:1.2 chasse malheurs
-Ts-216.md:5.2+6.1 groß klein
 Ms-115.md:142.2+143.1 pack
 Ms-115.md:150.3+151a.1 synonym
 Ms-115.md:161.2+162.1+163.1 übe
@@ -947,13 +935,12 @@ Ms-115.md:224.5+225.1 hygrometer
 Ms-115.md:226.2 hygrometer
 Ms-115.md:256.2 dominant
 Ms-115.md:258.2+259.1 fledermaus
-Ms-115.md:273.2 croit regnen wird
+Ms-115.md:273.2 croit glaube regnen wird
 Ms-115.md:274.4+275.1 profile
 Ms-115.md:280.1 abrupto
 Ms-115.md:283.6+284.1 zarathustra
 Ms-115.md:40.1 contrat
 Ms-115.md:95.6 confound
-Ms-155.md:1v.1+2r.1 blanco
 Ms-155.md:21r.1 sweeping
 Ms-155.md:21r.2+21v.1 simplicissimus
 Ms-155.md:38v.2 ambiguity
@@ -971,7 +958,7 @@ Ms-155.md:94v.1+95r.1 komisch
 Ms-112.md:103v.3+104r.1+104v.1+105r.1 definiendum revolver
 Ms-112.md:130r.2+130v.1 minimum visibile
 Ms-112.md:136r.4 dirichlet
-Ms-148.md:1v.1 kalamazoo syllables
+Ms-148.md:1v.1 kalamazoo lang syllables
 Ms-148.md:1v.2 feminine masculine poeta
 Ms-148.md:2r.2 poeta
 Ms-148.md:5r.3 selling
@@ -979,8 +966,7 @@ Ms-148.md:6v.4 damned
 Ms-148.md:6v.5 beau
 Ms-148.md:16r.3 deduced pythagorean
 Ms-148.md:21v.2 algebraically
-Ms-148.md:29r.4 rösselsprung
-Ms-148.md:33r.4 zahnschmerz
+Ms-148.md:31r.3 lang
 Ms-148.md:34r.5 timbre
 Ms-148.md:43r.3 inside
 Ms-148.md:47r.2 imaginings
@@ -1024,14 +1010,12 @@ Ms-114.md:31v.1 format
 Ms-114.md:36r.1 jabberwocky morgenstern
 Ms-114.md:45r.3 format
 Ms-114.md:46v.2 magnet
-Ms-114.md:48v.4 deuten
+Ms-114.md:48v.4 bedeutung deuten
 Ms-114.md:50r.3+50v.1 grün tisch
 Ms-114.md:52v.2 papa
-Ms-114.md:53r.3+53v.1 kein
 Ms-114.md:54r.1 hallo hehe
 Ms-114.md:57v.2+58r.1+58v.1 blau
 Ms-114.md:71r.3 psyche
-Ms-114.md:97r.3 dann
 Ms-114.md:IV.1 skinner
 Ms-140.md:39v.1 aliquam
 Ms-140.md:5r.5+6r.1 jabberwocky morgenstern
@@ -1039,9 +1023,13 @@ Ms-155.md:62v.1 onus probandi
 Ms-117.md:49.2 arithm
 Ms-120.md:108r.2 tang
 
-# German example words discussed as words in the PI typescript.
+# Ts-227a preserves the same printed Augustine quotation as Ts-227b.
+Ts-227a.md:4.2+5.1 actu affectionem aliquam animi aperiebatur autem ceterorumque corporis fiunt fugiendisve gentium habendis homines indicante ipsi majores membrorum motu naturalibus nutu oculorum omnium petendis quae rejiciendis sonitu tamquam velle verbis vocis vultu
+# Quoted terms and German example words in the PI typescript.
 Ts-227a.md:24a.1 bescheiden
+Ms-114.md:100r.2+100v.1 bescheiden
 Ts-227a.md:116.2+117.1 nichts
+Ts-227a.md:145.2 privatim
 Ts-227a.md:181.4+182.1 schmerz
 # The remark explicitly contrasts German wenn with English if.
 Ms-169.md:60r.2 wenn
@@ -1059,3 +1047,244 @@ Ms-137.md:43a.1 welcher
 Ms-137.md:76a.6 fürchteln sich
 Ms-137.md:82b.5 eine
 Ms-137.md:108b.2 geht
+# German names of the pieces discussed in the comparison with chess.
+Ms-121.md:64v.3+65r.1+65v.1 könig
+Ts-213.md:651r.4+652r.1 könig
+# German name of the colour explicitly quoted as such.
+Ms-117.md:185.1 grün
+Ms-176.md:77v.3+78r.1 grün
+Ms-176.md:78r.2 grün
+Ms-176.md:78v.1 grün
+# The manuscript gives the English gloss in brackets.
+Ms-177.md:3v.2 ulme
+# The contrast depends on the case of the initial letter in habe and Habe.
+Ts-229.md:265.7+266.1 habe
+# The name of the pentagram explains the abbreviation D. in the proof.
+Ts-222.md:25.3+26.1 drudenfuß
+# The sounds of the German word Dädalus are being counted.
+Ms-164.md:109.2+110.1 dädalus
+Ms-164.md:111.2 dädalus
+Ms-164.md:111.3+112.1 dädalus
+# The adjectives must have the syllable counts of their German forms.
+Ms-124.md:108.2 dreisilbig zweisilbig
+# The name Kobaldblau is glossed and abbreviated to K. in the example.
+Ms-173.md:77r.3+77v.1 kobaldblau
+# Both quoted forms, “loss of problems” and “Problemverlust”, occur together.
+Ts-233b.md:19.4 problemverlust
+# Dirichlet’s name in the discussion of functions.
+Ts-233b.md:63.3 dirichlet
+# The hyphen in be-greifen draws attention to the verb greifen.
+Ms-114.md:123r.2 greifen
+# The example contrasts the German word blau with the English word blue.
+Ms-140.md:36r.2+37r.1 blau
+Ms-140.md:37r.2 blau
+Ms-140.md:37r.3+38r.1 blau
+# Both German examples are quoted to illustrate the sound of a German sentence.
+Ms-114.md:86r.3+86v.1 schmeckt zucker
+# German words explain the calls Zu and Mi and the shared stem of Tat and Tatsache.
+Ms-114.md:113r.2+113v.1 milch zucker
+Ts-214a1.md:1.2 tatsache
+# German homophones mahlt (grinds) and malt (paints).
+Ms-113.md:103v.2+104r.1 mahlt malt
+Ms-130.md:133.4+134.1 mahlt malt
+Ts-211.md:675.2 mahlt malt
+Ts-213.md:544r.2 mahlt malt
+Ts-229.md:207.6 mahlt malt
+# The two German plurals of Bank are compared as words and glossed in English.
+Ts-229.md:211.2 banken bänke
+# German words compared with French pas and the two sample sentences to be pronounced with the other sense of sondern.
+Ts-229.md:264.3 bißchen
+Ts-229.md:266.5+267.1 beiden dinge schwer
+Ts-229.md:267.2 besser geworden schlechter
+# The assertion that one cannot say a German sentence, and its hypothetical counterpart, are quoted in German with English glosses.
+Ts-229.md:304.2 angenommen deutschen einzigen keinen könnte sagen satz
+# Wittgenstein’s crossed-out notes in English use “till” twice.
+Ms-169.md:78v.3+79r.1 till
+# German examples alongside their English glosses.
+Ms-115.md:161.2+162.1+163.1 vielleicht wohl
+# Sound and printed word in the early draft of PI §165.
+Ms-115.md:206.2+207.1+208.1 nichts
+# In the remarks on Frazer, Wittgenstein quotes the German words and supplies ‘spirit’ himself.
+Ts-213.md:434r.2 geist seele
+# Latin per analogiam retained in the comparison between Copernicus and Einstein.
+Ms-183.md:22.3+23.1+24.1 analogiam
+# Quoted French maxim followed by an English gloss.
+Ms-183.md:131.4+132.1 donc fache tort
+# Diary reference to Mama, as in the wartime notebooks.
+Ms-183.md:223.2+224.1+225.1+226.1 mama
+# Quoted English ‘deuce’ and the German expression glossed in the personal experience notes.
+Ms-148.md:6v.3 deuce
+Ms-148.md:41v.3 erinnerung nachdunkeln
+# Trigonometric notation and a sentence already written in English.
+Ms-116.md:200.5+201.1 tang
+Ms-148.md:25v.4+25v.5 divisibility possessed
+# Quoted names for draughts and chess pieces, and words discussed in the linked examples.
+Ms-113.md:100v.3+101r.1 dame
+Ms-113.md:106r.4+106v.1 könig
+Ms-131.md:142.2 habe
+Ts-211.md:593.2 problemverlust
+Ts-211.md:671.2 dame
+Ts-211.md:679.3+680.1 könig
+# Quoted German adjective in the parallel example about explaining “modest”.
+Ts-227b.md:24a.1 bescheiden
+# German word under discussion, glossed ‘in the process’.
+Ms-137.md:13a.7+13b.1 dabei
+# English ‘psyche’ in the three parallels to Ms-114, 71r[3].
+Ms-110.md:18.6 psyche
+Ts-211.md:128.8+129.1 psyche
+Ts-213.md:283r.2 psyche
+# Quoted German alongside Wittgenstein’s own “Spirit”, and the shared stem of Tat and Tatsache.
+Ms-110.md:205.4 geist seele
+Ms-110.md:236.5+237.1 tatsache
+Ms-110.md:238.2 tatsache
+# The same verb (“tritt ein”) is used for a person entering and an event occurring.
+Ms-110.md:249.3 tritt
+Ms-110.md:273.5 tritt
+Ms-114.md:98v.3+99r.1 tritt
+Ms-153a.md:35r.3 tritt
+Ts-211.md:278.4 tritt
+Ts-212.md:XI-78-10.4 tritt
+Ts-213.md:366r.4 tritt
+Ts-233a.md:9.5 tritt
+# Different German names for an animal’s legs in the example contrasting dogs and hares.
+Ms-116.md:71.2 beine läufe
+# Quoted German sentence about descent with its English gloss.
+Ms-116.md:283.2+284.1 stammen
+# German name of the pentagram to explain the letter D. in the parallel proofs.
+Ms-117.md:36.4+37.1+38.1 drudenfuß
+Ms-118.md:28r.3 drudenfuß
+Ts-221a.md:164.3+165.1 drudenfuß
+# French ‘tant bien que mal’, followed by an English gloss.
+Ms-118.md:90r.2+90v.1 bien tant
+# Quoted French ‘Il me semble que c'est une tragédie!’, with translation.
+Ms-119.md:130.2+131.1+132.1 semble trag
+# The rebus uses kann/Kanne and wollen/Wolle. The nouns are glossed next to the drawings and words they explain.
+Ms-124.md:43.3+44.1 kanne wolle
+# The dream contrasts the remembered “Feura Eisen Krieg” with “Feuer & Eisen Krieg”.
+Ms-127.md:74.2 eisen feuer feura krieg
+# Keep the Latin adverb in the manuscript parallel to Investigations §202.
+Ms-129.md:121.2 privatim
+# Wittgenstein supplies the English synonym ‘confounded’ in parentheses after verwirrt.
+Ms-130.md:81.3 confounded
+# Different plurals of Bank (financial institution or bench), both glossed.
+Ms-130.md:147.2+148.1 banken bänke
+# The German verb and the inflections being explained are given with English glosses.
+Ms-131.md:63.2+64.1 scheiden sondere sonderst
+# The bracketed English is in the manuscript. The German diminutive is glossed in the comparison with bit and thing.
+Ms-131.md:120.2+121.1 took
+Ms-131.md:136.2+137.1 bißchen
+# German wenn is compared with English if. Two quoted sentences are to be pronounced with the other sense of sondern.
+Ms-131.md:145.2 wenn
+Ms-131.md:145.3+146.1 beiden dinge schwer
+Ms-131.md:146.2 besser geworden schlechter
+# Quoted German examples about being unable to say a German sentence, with English glosses.
+Ms-132.md:134.2+135.1 angenommen deutschen einzigen keinen könnte sagen satz
+# The English loanword “hinterland” in the linked images of a face and a word.
+Ms-132.md:138.2 hinterland
+Ms-132.md:138.3 hinterland
+# Quoted Nuß with its gloss for the sound of the ending of Venus.
+Ms-132.md:176.2+177.1 nuß
+# Quoted Vor-Liebe, glossed to retain the play on preference and love.
+Ms-133.md:7r.3+7v.1+8r.1 liebe
+# Quoted Eier with a gloss for the second reading of Weiche.
+Ms-133.md:47v.3+48r.1 eier
+# Preserve Wittgenstein’s English spelling in the sentence on English civilisation.
+Ms-134.md:152.1 civilisation
+# Preserve the German echo in Venus and the ambiguity between noun and command.
+Ms-135.md:18r.1 wallnuß
+Ms-135.md:22r.4+22v.1 faß
+# The German first and third person endings matter in the comparison between “I am afraid” and “he is afraid”.
+Ms-136.md:31b.2 fürchte fürchtet mich sich
+# Austrian usage of klug and both senses of Stimmung, with English glosses.
+Ms-136.md:49b.4+50a.1 klug
+Ms-136.md:50a.2+50b.1 stimmung
+# Fictional family name in the first sentence of a novella.
+Ms-136.md:65b.2 blidders
+# Title of Wilhelm Busch’s Hernach with an English gloss.
+Ms-137.md:16b.5 hernach
+# Cheques is also the English spelling in the example about the word Bank.
+Ms-137.md:23a.4 cheques
+# Wittgenstein’s English example “plane, plain” in the German manuscript.
+Ms-137.md:44a.5+44b.1 plain
+# Quoted French comme in the example of a heart truly moved, with a translation.
+Ms-137.md:67b.5+68a.1 comme
+# Ms-146 contrasts the inflected masculine adjective with the uninflected predicate.
+Ms-146.md:41v.3+42r.1 guter
+# Wittgenstein’s own English wording “the puzzlement has glided off your mind”.
+Ms-157b.md:31r.1+31v.1 glided
+# Quoted and parenthetical words explicitly marked as English in the transcription of Ms-162.
+Ms-162a.md:19.3 referrent
+Ms-162b.md:68r.2 consequent inconsequent
+# Mann and Mast share “Ma”, leaving the two pairs of letters the author compares.
+Ms-162b.md:54r.2 mann
+# The German word being explained is Regel. The English gloss follows it.
+Ms-165.md:37.2+38.1+39.1 regel
+# Schopenhauer’s expression “als welcher”, as in Ms-137.md:43a.1.
+Ms-168.md:1v.3+2r.1 welcher
+# Frazer’s “ghost” and “shade” are compared with the German words for soul and spirit.
+Ts-211.md:251.2 geist seele
+Ts-212.md:XII-93-4.2 geist seele
+# The opening contrasts Tatsache (fact) with Tat (deed).
+Ts-211.md:269.5+270.1 tatsache
+Ts-212.md:XIX-141-1.1+XIX-141-2.1 tatsache
+# Original English in remarks that switch languages in Ms-150.
+Ms-150.md:56.3 consisted govern letting
+Ms-150.md:88.2 everyone
+# Same words and glossed examples as in the corresponding passages in Ts-213, Ts-227a, Ts-229 and Ts-233a.
+Ts-212.md:VIII-64-1.1+VIII-64-2.1 psyche
+Ts-228.md:78.2 privatim
+Ts-228.md:144.4 tritt
+Ts-245.md:196.7+197.1 habe
+Ts-245.md:197.5 beiden dinge schwer
+Ts-245.md:197.6 besser geworden schlechter
+# Quoted formula ‘Es verhält sich so und so’ with English gloss, where the pronoun and verb are discussed.
+Ms-142.md:121.2+122.1 sich verhält
+Ts-220.md:94.1+95.1 sich verhält
+Ts-239.md:94.1+95.1 sich verhält
+# Printed word ‘nichts’ compared to the sound ‘nichts’, glossed ‘nothing’.
+Ms-142.md:148.2+149.1 nichts
+# Preserve the German example word “nichts” as in Ms-142.
+Ts-220.md:120.2+121.1 nichts
+Ts-239.md:120.2+121.1 nichts
+# Original English surrounding “Ausdruck” in Ms-150.
+Ms-150.md:41.3 accompanied melody modulation tempted vocal
+# Original English following the German heading in the lecture notes.
+Ms-139a.md:9v.1+10r.2 ethical goodness implies judged judgements judgment judgments realm tempted valuable wondering
+# Preserve the reading of the name in the question about Julia Lestrange.
+Ms-158.md:1v.3 sinclairs
+# Keep Kanne and Wolle beside the English glosses in the rebus, as in Ms-124.
+Ms-161.md:54v.2+55r.1 kanne wolle
+# The checker splits the name Bùlbül at its accented u in the song to Filù.
+Ms-312.md:1r.1+1r.2+1r.3+1r.4+1r.5+1r.6 lbül
+# German piece names compared in the trisection and arithmetic examples.
+Ts-208.md:52v.4+53v.1+53r.2 könig
+Ts-212.md:XVII-124-7.1+XVII-124-8.1 könig
+Ts-212.md:XIX-136-7.1 dame
+# Augustine’s Latin in the earlier drafts of §1, with each draft’s own wording.
+Ts-220.md:II.1 actu affectionem aliquam animi aperiebatur autem ceterorumque corporis faciendisve fiunt gentium habendis homines indicante majores membrorum motu naturalibus nutu oculorum omnium petendis quae rejiciendis sonitu tamquam velle verbis vocis vultu
+Ts-239.md:1.1+2.1 actu affectionem animi aperiebatur autem ceterorumque corporis fiunt fugiendisve gentium habendis homines indicante ipsi majores membrorum motu naturalibus nutu oculorum omnium petendis quae rejiciendis sonitu tamquam velle verbis vocis vultu
+# Preserve the German example with a gloss, as in Ts-227a:24a.1.
+Ts-228.md:145.5+146.1 bescheiden
+# Mann and Mast in the example about the letters nn and st. See Ms-162b:772.
+Ts-228.md:177.3 mann
+# Printed examples where the German word or the repeated verb matters. See Ts-233a:216 and Ts-228:2113.
+Ts-230a.md:62.2 tritt
+Ts-230a.md:63.3 bescheiden
+# The contrast between Mann (man) and Mast (mast) turns on the letters nn and st.
+Ts-230a.md:104.2 mann
+# The other two copies quote tritt ein, bescheiden and the pair Mann and Mast for their wording, with English glosses.
+Ts-230b.md:62.2 tritt
+Ts-230b.md:63.3 bescheiden
+Ts-230b.md:104.2 mann
+Ts-230c.md:62.2 tritt
+Ts-230c.md:63.3 bescheiden
+Ts-230c.md:104.2 mann
+# This version names the German word for pain explicitly, as in Investigations §288.
+Ts-241b.md:16.4+17.1 schmerz
+# Quoted German homophones and the two plurals of Bank, as in Ts-229.
+Ts-245.md:145.2 mahlt malt
+Ts-245.md:148.2 banken bänke
+# Quoted word compared with the English bit and thing, as in Ts-229.
+Ts-245.md:195.3 bißchen
+# The German assertion contradicts itself when spoken in German. Both quotations have English glosses.
+Ts-245.md:227.2 angenommen deutschen einzigen keinen könnte sagen satz

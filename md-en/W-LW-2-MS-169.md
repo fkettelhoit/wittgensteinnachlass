@@ -36,7 +36,7 @@ The psychologist reports the subject’s utterances. But these utterances, “I 
 
 ### [Ms-169](/ms-169/#2v.4+3r.1) <span class="fac">[2v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/2v.webp),[3r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/3r.webp)</span>
 
-But couldn’t he have just as good a command of the use of “if” & “that” as we do? Wouldn’t he understand these words? & mean as we do.
+But couldn’t he have just as good a command of the use of “if” & “that” as we do? Wouldn’t he understand these words? & mean them as we do.
 
 ### [Ms-169](/ms-169/#3r.2) <span class="fac">[3r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/3r.webp)</span>
 
@@ -44,7 +44,7 @@ Wouldn’t I believe (of him) that he understands the words “that” & “if�
 
 ### [Ms-169](/ms-169/#3r.3) <span class="fac">[3r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/3r.webp)</span>
 
-And wouldn’t we believe of this [unreadable] that he understands “that” & “if” as we understand them, if he uses them just as we do?
+And wouldn’t we believe of this person that he understands “that” & “if” as we understand them, if he uses them just as we do?
 
 ### [Ms-169](/ms-169/#3r.4) <span class="fac">[3r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/3r.webp)</span>
 
@@ -60,7 +60,7 @@ It would be rather like someone associating, instead of a different colour with 
 
 ### [Ms-169](/ms-169/#3v.3) <span class="fac">[3v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/3v.webp)</span>
 
-Does the word “Beethoven” have a Beethoven feeling?
+Does the word “Beethoven”, then, have a Beethoven feeling?
 
 ### [Ms-169](/ms-169/#3v.4) <span class="fac">[3v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/3v.webp)</span>
 
@@ -68,15 +68,15 @@ It is the look with which _this_ word looks at me.
 
 ### [Ms-169](/ms-169/#3v.5+4r.1) <span class="fac">[3v\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/3v.webp),[4r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/4r.webp)</span>
 
-But one cannot separate the look from the face. – – – with a very special expression. This expression is not something that can be separated from the passage. (Not necessarily.) It is a different concept. (A different game.)
+But one cannot separate the look from the face. – – – with a very special expression. This expression is not something that one can separate from the passage. (Not necessarily.) It is a different concept. (A different game.)
 
 ### [Ms-169](/ms-169/#4r.2) <span class="fac">[4r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/4r.webp)</span>
 
-“You have now played this passage with a different expression” – “– now with the same one,” and one can also characterize it by a word, a gesture, a simile; but nevertheless, what one does with _this_ expression is not something that can occur in another context.
+“You have now played this passage with a different expression” – “– now with the same one,” & one can also characterize it by a word, a gesture, a simile; but nevertheless, what one does with _this_ expression is not something that can occur in another context.
 
 ### [Ms-169](/ms-169/#4v.1) <span class="fac">[4v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/4v.webp)</span>
 
-The experience is this passage, so played (_so_, as I might demonstrate it; a description could only _indicate_ it).
+The experience is this passage, played like this (_like this_, as I might demonstrate it; a description could only _hint_ at it.)
 
 ### [Ms-169](/ms-169/#4v.2) <span class="fac">[4v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/4v.webp)</span>
 
@@ -96,7 +96,7 @@ The name “S.”, at least when we are talking about the composer, is surrounde
 
 ### [Ms-169](/ms-169/#5r.2) <span class="fac">[5r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/5r.webp)</span>
 
-– – – Think, I hear, someone must have a picture….
+– – – Imagine I hear that someone must have a picture ….
 
 ### [Ms-169](/ms-169/#5r.3) <span class="fac">[5r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/5r.webp)</span>
 
@@ -130,11 +130,11 @@ A sensation _can_ inform us about the movement or position of a limb. The charac
 
 ### [Ms-169](/ms-169/#6v.2) <span class="fac">[6v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/6v.webp)</span>
 
-How do I know that the blind person’s sense of touch informs him about the shape & position of things, and the seeing person’s sight does the same?
+How do I know that the blind person’s sense of touch & the sighted person’s sense of sight inform them about the shape & position of things?
 
 ### [Ms-169](/ms-169/#6v.3+7r.1) <span class="fac">[6v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/6v.webp),[7r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/7r.webp)</span>
 
-Do I only _know_ it from my own experience & only suspect it in others?
+Do I _know_ it only from my own experience & merely surmise it in the case of others?
 
 ### [Ms-169](/ms-169/#7r.2) <span class="fac">[7r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/7r.webp)</span>
 
@@ -142,13 +142,13 @@ There is here, besides that description, another description of the sensation (t
 
 ### [Ms-169](/ms-169/#7r.3) <span class="fac">[7r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/7r.webp)</span>
 
-What is the criterion for the fact that a sense impression informs me about the shape & colour?
+What is the criterion for saying that a sense impression informs me about the shape & colour?
 
 ### [Ms-169](/ms-169/#7r.4+7v.1) <span class="fac">[7r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/7r.webp),[7v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/7v.webp)</span>
 
 _Which_ sense impression? Well, _this one_. I can describe it by saying “It is the same as the …” or show it using a sample. And now: what do you feel when your fingers are in this position?
 
-“How is one to explain a feeling? Everyone can only know it in themselves.” But surely one can teach the use of the words!
+“How is one to explain a feeling? Everyone can only know it in themselves.” But one must be able to teach the use of the words!
 
 ### [Ms-169](/ms-169/#7v.2) <span class="fac">[7v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/7v.webp)</span>
 
@@ -160,11 +160,11 @@ The words “rough” & “smooth”, “cold” & “warm”. “sweet”, “s
 
 ### [Ms-169](/ms-169/#8r.1) <span class="fac">[8r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/8r.webp)</span>
 
-– – – Can there not be a doubt? Must there not be one when a feeling is meant?
+– – – Can there not be a doubt? Must there not be one, if a feeling is meant?
 
 ### [Ms-169](/ms-169/#8r.2) <span class="fac">[8r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/8r.webp)</span>
 
-What would we say if someone told us that he saw a colour on a certain thing, which he could not further describe? Must he express himself correctly? Must he mean a colour?
+What would we say if someone told us that on a certain thing he saw a colour which he could not describe any further? Must he express himself correctly? Must he mean a colour?
 
 ### [Ms-169](/ms-169/#8r.3) <span class="fac">[8r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/8r.webp)</span>
 
@@ -172,11 +172,11 @@ _That_ looks _like this_; _that_ tastes _like this_, _that_ feels _like this_. �
 
 ### [Ms-169](/ms-169/#8v.1) <span class="fac">[8v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/8v.webp)</span>
 
-I can observe the state of my depression, I then observe what I, for example, describe.
+I can observe the state of my depression. I then observe what I, for example, describe.
 
 ### [Ms-169](/ms-169/#8v.2) <span class="fac">[8v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/8v.webp)</span>
 
-A thought which was still unbearable to me a month ago, is no longer so today. (A touch which was painful yesterday, is not so today.) That is the result of an observation.
+A thought which was still unbearable to me a month ago is no longer so today. (A touch which was painful yesterday is not so today.) This is the result of an observation.
 
 ### [Ms-169](/ms-169/#8v.3) <span class="fac">[8v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/8v.webp)</span>
 
@@ -188,7 +188,7 @@ What does one call “observing”? Approximately this: putting oneself in the m
 
 ### [Ms-169](/ms-169/#9r.2) <span class="fac">[9r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/9r.webp)</span>
 
-When does one say that someone is observing? Casually: When he puts himself in a favourable position to receive certain impressions, e.g. with the intention of describing what they teach him.
+When does one say that someone is observing? Roughly speaking: When he puts himself in a favourable position to receive certain impressions, e.g. with the intention of describing what they teach him.
 
 ### [Ms-169](/ms-169/#9r.3+9v.1) <span class="fac">[9r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/9r.webp),[9v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/9v.webp)</span>
 
@@ -202,15 +202,15 @@ Basically I am still afraid. – I am afraid, I cannot bear this fear. – I am 
 
 It is in a drama that one can best find depicted the contexts in which a word occurs; hence the best example of a sentence used with a particular meaning is a quotation from a drama.
 
-And who asks the person in the drama what he is experiencing while speaking?
+And who asks the character in the drama what he experiences while speaking?
 
 ### [Ms-169](/ms-169/#10r.3+10v.1) <span class="fac">[10r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/10r.webp),[10v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/10v.webp)</span>
 
-The best example of an expression used with a quite specific meaning is a passage in a drama.
+The best example of an expression used with a quite specific meaning is a passage in a play.
 
 ### [Ms-169](/ms-169/#10v.2) <span class="fac">[10v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/10v.webp)</span>
 
-– – – Well, we presuppose some things. E.g. that they hear their own voices and sometimes feel something when making their gestures & whatever else would be part of human life.
+– – – Well, we presuppose some things. E.g. that they hear their own voices and also sometimes feel something when making their gestures & whatever else would be part of human life.
 
 ### [Ms-169](/ms-169/#10v.3) <span class="fac">[10v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/10v.webp)</span>
 
@@ -218,9 +218,9 @@ Poking into a philosophical hornet’s nest. Moore.
 
 ### [Ms-169](/ms-169/#10v.4) <span class="fac">[10v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/10v.webp)</span>
 
-The language-game of reporting can be turned so that the report gives the questioner information about the reporter and not about the object of the report.
+The language-game of reporting can be turned in such a way that the questioner takes the report as information about the person making it and not about its subject matter
 
-(Measuring in order to test the standard.)
+(Measuring in order to test the measuring rod.)
 
 ### [Ms-169](/ms-169/#11r.1) <span class="fac">[11r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/11r.webp)</span>
 
@@ -228,15 +228,15 @@ The movement at an instant.
 
 ### [Ms-169](/ms-169/#11r.2) <span class="fac">[11r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/11r.webp)</span>
 
-Whoever sees a movement, does not see the position at a point in time at all. He could not depict it.
+Whoever sees a movement does not see the position at a point in time at all. He could not depict it.
 
 ### [Ms-169](/ms-169/#11r.3) <span class="fac">[11r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/11r.webp)</span>
 
-_To splice together_.
+_To attach a piece_.
 
 ### [Ms-169](/ms-169/#11r.4) <span class="fac">[11r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/11r.webp)</span>
 
-I believed at that time that the earth was a disc. – Just like that? –
+Back then I believed that the Earth was a disc. – Just like that? –
 
 ### [Ms-169](/ms-169/#11r.5) <span class="fac">[11r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/11r.webp)</span>
 
@@ -244,13 +244,13 @@ I believed at that time that the earth was a disc. – Just like that? –
 
 ### [Ms-169](/ms-169/#11r.6+11v.1) <span class="fac">[11r\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/11r.webp),[11v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/11v.webp)</span>
 
-The line extends into the darkness.
+The line runs into the darkness.
 
-It has no real point for … Even if one wants to extend it by adding a piece in a different way, one must do so according to a different _principle_.
+It has no real point for … Even if one wants to attach a piece differently, one must do so according to a different _principle_.
 
 ### [Ms-169](/ms-169/#11v.2) <span class="fac">[11v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/11v.webp)</span>
 
-One might well ask: Is the state I recognize by the way it is expressed really the same as the one he does not recognize in this way? And the answer is a decision.
+One might well ask: Is the state I recognize from his utterances really the same as the one he does not recognize in this way? And the answer is a decision.
 
 ### [Ms-169](/ms-169/#11v.3) <span class="fac">[11v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/11v.webp)</span>
 
@@ -258,23 +258,23 @@ The curve “being in error”.
 
 ### [Ms-169](/ms-169/#11v.4+12r.1) <span class="fac">[11v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/11v.webp),[12r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/12r.webp)</span>
 
-“To seem to believe”, a verb. The first-person indicative present tense is senseless, because I know my intentions. But that would be _one_ continuation of “He believes”.
+“To seem to believe”, a verb. The first person of the present indicative is senseless, because I know my intentions. But that would be _one_ continuation of “He believes”.
 
 ### [Ms-169](/ms-169/#12r.2+12v.1) <span class="fac">[12r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/12r.webp),[12v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/12v.webp)</span>
 
-Or: If belief is a state of mind, then it has duration. It doesn’t only last during the time that I say, “I believe.” So it is a disposition. Why can’t I say of myself that I have it? How do others recognize my state? They observe me, they ask me: My answer is not necessarily “I believe…” but perhaps “That is so,” from which they recognize my disposition. And how do I recognize it? Through spot checks? – My disposition is something like “This and that can be expected of me.” _Does it not interest me?_
+Or: If belief is a state of mind, then it has duration. It doesn’t only last during the time that I say, “I believe.” So it is a disposition. Why can’t I say of myself that I have it? How do others recognize my state? They observe me, they ask me: My answer is not necessarily “I believe…” but perhaps “That is so,” from which they recognize my disposition. And how do I recognize it? Through spot checks? – My disposition is something like “This & that can be expected of me.” _Does it not interest me?_
 
 ### [Ms-169](/ms-169/#12v.2) <span class="fac">[12v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/12v.webp)</span>
 
-I have a completely different attitude toward my own words than others do.
+I have a completely different attitude towards my own words than others do.
 
 ### [Ms-169](/ms-169/#12v.3+13r.1) <span class="fac">[12v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/12v.webp),[13r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/13r.webp)</span>
 
-I don’t listen to them and learn something about myself from them. They have a completely different relationship to my actions than to the actions of others.
+I don’t listen to them & learn something about myself from them. They have a completely different relationship to my actions than to the actions of others.
 
 ### [Ms-169](/ms-169/#13r.2) <span class="fac">[13r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/13r.webp)</span>
 
-If I listened to the speech of my mouth, I could say that another is speaking from my mouth.
+If I listened to the words coming out of my mouth, I would be able to say that another person is speaking from my mouth.
 
 ### [Ms-169](/ms-169/#13r.3) <span class="fac">[13r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/13r.webp)</span>
 
@@ -290,11 +290,11 @@ He does not express his belief any better by saying “I believe…” than by t
 
 ### [Ms-169](/ms-169/#13v.2) <span class="fac">[13v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/13v.webp)</span>
 
-My words and my actions interest me in quite a different way from how they interest the other person. (Also, for example, my tone of voice.) I don’t take the stance of an observer towards them.
+My words & my actions interest me in quite a different way from how they interest the other person. (Also, for example, my tone of voice.) I don’t take the stance of an observer towards them.
 
 ### [Ms-169](/ms-169/#13v.3) <span class="fac">[13v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/13v.webp)</span>
 
-I _can_ not observe myself as the other person does, ask myself, “What will this one probably do now?” etc.
+I _can_ not observe myself as the other person does, ask myself, “What is he likely to do now?” etc.
 
 ### [Ms-169](/ms-169/#13v.4+14r.1) <span class="fac">[13v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/13v.webp),[14r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/14r.webp)</span>
 
@@ -352,7 +352,7 @@ It seems as if the assertion “I believe” is not the assertion of the person 
 
 ### [Ms-169](/ms-169/#16r.2+16v.1) <span class="fac">[16r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/16r.webp),[16v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/16v.webp)</span>
 
-I think like this: Belief is a state of mind. It exists for a period of time; it is not tied to the time of its expression. It is therefore a _kind_ of disposition. What reveals it to me in the other person is his behaviour, his words. Both his expression “I believe” and the sole assertion. What about me? Do I study my disposition in order to make the assertion or the utterance ‘I believe’? – But _could_ I not, after all, make a judgement about this disposition as the other person does? Then I would have to pay attention to myself as the other person does, listen to my words! etc.
+I think as follows: Belief is a state of mind. It exists for a period of time; it is not tied to the time of its expression. It is therefore a _kind_ of disposition. What reveals it to me in the other person is his behaviour, his words. Both his expression “I believe” and the assertion alone. What about me? Do I study my disposition in order to make the assertion or the utterance ‘I believe’? – But _could_ I not, after all, make a judgement about this disposition as the other person does? Then I would have to pay attention to myself as the other person does, listen to my words! etc.
 
 ### [Ms-169](/ms-169/#16v.2) <span class="fac">[16v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/16v.webp)</span>
 
@@ -360,15 +360,15 @@ That continuation would be easily found if I could only say, “I seem to believ
 
 ### [Ms-169](/ms-169/#16v.3+17r.1) <span class="fac">[16v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/16v.webp),[17r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/17r.webp)</span>
 
-A mottled wall; and I am occupied with seeing faces in it; but not in order to study the nature of the aspect, but because I am interested in those shapes and in the desire that leads me from one to the other.
+A mottled wall; & I am occupied with seeing faces in it; but not in order to study the nature of the aspect, but because those shapes interest me & the desire that leads me from one to the other.
 
 ### [Ms-169](/ms-169/#17r.2) <span class="fac">[17r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/17r.webp)</span>
 
-Aspects keep lighting up before me, others vanish, sometimes I ‘stare as if blind’ at the wall.
+Aspects keep lighting up before me, others fade away, sometimes I ‘stare at the wall as if blind’.
 
 ### [Ms-169](/ms-169/#17r.3+17v.1) <span class="fac">[17r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/17r.webp),[17v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/17v.webp)</span>
 
-The double cross and the duck-rabbit head could also be under the blotch, and they could, like the others and with them, be seen sometimes one way and sometimes the other.
+Under the patch there might also be the double cross & the duck-rabbit, & like the others & together with them they could be seen now one way, now another.
 
 ### [Ms-169](/ms-169/#17v.2) <span class="fac">[17v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/17v.webp)</span>
 
@@ -376,7 +376,7 @@ The lighting up of aspects is related to the lighting up of mental images.
 
 ### [Ms-169](/ms-169/#17v.3) <span class="fac">[17v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/17v.webp)</span>
 
-If I have always used it as an ef, that does not mean I have _seen_ it as an ef.
+If I have always used it as an eff, that does not mean I have _seen_ it as an eff.
 
 ### [Ms-169](/ms-169/#17v.4) <span class="fac">[17v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/17v.webp)</span>
 
@@ -392,15 +392,15 @@ We learn language-games. We learn to arrange objects according to their colours,
 
 ### [Ms-169](/ms-169/#18r.2) <span class="fac">[18r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/18r.webp)</span>
 
-There is a language-game called “Name the colour…”, but not “Name _this_ colour here.”
+There is a language-game “Report the colour …” but not “Report _this_ colour here.”
 
 ### [Ms-169](/ms-169/#18r.3+18v.1) <span class="fac">[18r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/18r.webp),[18v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/18v.webp)</span>
 
-There is a language-game “Report whether this figure appears in that one.” (Also “how many times” or “where”.) What you report is a perception.
+There is a language-game “Report whether this figure occurs in that one.” (Also “how often” or “where”.) What you report is a perception.
 
 ### [Ms-169](/ms-169/#18v.2) <span class="fac">[18v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/18v.webp)</span>
 
-One could also say: “Report whether a mirror-ef appears here,” and it may suddenly strike one. This could be of the utmost importance.
+One could also say, “Report whether a mirror-image eff occurs here”, & it can suddenly strike one. This could be of the utmost importance.
 
 ### [Ms-169](/ms-169/#18v.3) <span class="fac">[18v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/18v.webp)</span>
 
@@ -412,11 +412,11 @@ You can think about it one way or another; then you'll see it sometimes one way,
 
 ### [Ms-169](/ms-169/#19r.1) <span class="fac">[19r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/19r.webp)</span>
 
-You can therefore think of _that_ on one occasion and of _that_ on another, view it once as _that_, once as that & then you will see it once _like this_, once _like that_. _How_ indeed?! There is no further determination.
+You can therefore think of _that_ on one occasion, of _that_ on another, regard it as _that_ on one occasion, as that on another & then you’ll see it _like this_ on one occasion, _like that_ on another. _How_ then?! There is no further determination.
 
 ### [Ms-169](/ms-169/#19r.2) <span class="fac">[19r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/19r.webp)</span>
 
-Indeed, if you look at it _in this way_, for example by furrowing your brow, then you see it as green, but otherwise as red. In this way, the colour could perhaps tell me something about the object. The rule would simply be that one must look at it _in this way_.
+Indeed, if you look at it _in this way_, for example by furrowing your brow, then you see it green, but otherwise red. In this way, the colour could after all tell me something about the object. The instruction would simply be: You must look _in this way_.
 
 ### [Ms-169](/ms-169/#19v.1) <span class="fac">[19v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/19v.webp)</span>
 
@@ -434,11 +434,11 @@ Seeing & thinking in the aspect.
 
 ### [Ms-169](/ms-169/#19v.4+20r.1) <span class="fac">[19v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/19v.webp),[20r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/20r.webp)</span>
 
-I look at an animal. I am asked, “What do you see there?” I answer, “A hare.” – I look at the landscape; suddenly a hare runs past. I exclaim: “A hare!” Both the report and the exclamation can be called (an) expression of perception & the experience of seeing. But the exclamation is such an expression in a different sense from the report; it bursts forth from us. It stands in much the same relation to the experience as a scream does to pain.
+I look at an animal. Someone asks me “What do you see there?” I reply “A rabbit.” – I look out over the landscape; suddenly a rabbit runs by. I exclaim: “A rabbit!” Both the report & the exclamation can be called (an) expression of perception & of the visual experience. But the exclamation is such an expression in a different sense from the report; it bursts forth from us. It stands in much the same relation to the experience as a cry does to pain.
 
 ### [Ms-169](/ms-169/#20r.2+20v.1) <span class="fac">[20r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/20r.webp),[20v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/20v.webp)</span>
 
-But since it is the description of a perception, one can also call it the expression of a thought. And one can therefore say that whoever looked at the animal did not have to think about the animal; but whoever has the experience of seeing, the expression of which is the exclamation, also thinks about what he sees.
+But since it is a description of a perception, one can also call it an expression of a thought. And one can therefore say that whoever looked at the animal did not have to think about the animal; but whoever has the visual experience expressed by the exclamation also thinks about what he sees.
 
 ### [Ms-169](/ms-169/#20v.2) <span class="fac">[20v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/20v.webp)</span>
 
@@ -446,7 +446,7 @@ And therefore the experience of the change of aspect seems to be half an experie
 
 ### [Ms-169](/ms-169/#20v.3+21r.1) <span class="fac">[20v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/20v.webp),[21r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/21r.webp)</span>
 
-In seeing the change of aspect, I _engage_ with the object.
+In seeing the change of aspect, I am _occupied_ with the object.
 
 ### [Ms-169](/ms-169/#21r.2) <span class="fac">[21r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/21r.webp)</span>
 
@@ -460,13 +460,13 @@ _It is an act of paying attention._
 
 ### [Ms-169](/ms-169/#21r.4) <span class="fac">[21r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/21r.webp)</span>
 
-What is the criterion of the experience of seeing? What should the criterion be? The representation of “what is seen.”
+What is the criterion of the visual experience? What should the criterion be? The representation of “what is seen.”
 
 ---
 
 ### [Ms-169](/ms-169/#21r.5+21v.1) <span class="fac">[21r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/21r.webp),[21v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/21v.webp)</span>
 
-Can I now separate this lighting up of the aspect as an experience of seeing from a thinking experience? If you separate it, then the aspect is lost.
+Can I now, when the aspect lights up like this, separate an experience of seeing from an experience of thought? If you separate them, then the aspect is lost.
 
 ### [Ms-169](/ms-169/#21v.2) <span class="fac">[21v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/21v.webp)</span>
 
@@ -476,13 +476,13 @@ How does the double cross work here? It is once again seeing in accordance with 
 
 ### [Ms-169](/ms-169/#21v.3+22r.1+22v.1) <span class="fac">[21v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/21v.webp),[22r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/22r.webp),[22v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/22v.webp)</span>
 
-If I now recognize this person in the crowd, after perhaps having looked in their direction for some time, – is it seeing? Is it thinking? The expression of the experience is “Look, there’s the …!” – but it could, of course, also be a sketch. That I recognize this person might also be expressed in the sketch & in the sketching. (But the sudden recognition is not expressed in it.)
+When I now recognize this person in the crowd, after perhaps looking that way for some time, – is it seeing? Is it thinking? The expression of the experience is “Look, there’s …!” – but it could, of course, also be a sketch. The fact that I recognize him might also be expressed in the sketch & in the sketching. (But the sudden recognition is not expressed in it.)
 
-The question is: _why_ does one want to say that? Well, if one asks _in this way_, it is not very difficult to answer. Suppose the child suddenly recognizes a person. Let’s say it is the first time that it suddenly recognizes someone. – It is as if its eyes have suddenly opened. One can, for example, ask: if it suddenly recognizes such-and-such, – could it have the same sudden experience of seeing, but without the recognition? Well, it could, for example, recognize them _incorrectly_.
+The question is: _why_ does one want to say that? Well, if one asks _in this way_, it is not very difficult to answer. Suppose a child suddenly recognizes a person. Let it be the first time that it suddenly recognizes someone. – It is as if its eyes had suddenly opened. One could, for example, ask: If it suddenly recognizes such & such a thing, – could it have the same sudden visual experience, but without the recognition? Well, it could, for example, recognize him _incorrectly_.
 
 ### [Ms-169](/ms-169/#23r.2) <span class="fac">[23r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/23r.webp)</span>
 
-Imagine someone asking: “Do I do this with my eyes?”
+Imagine someone asked: “Am I doing this with my eyes?”
 
 ### [Ms-169](/ms-169/#23r.3) <span class="fac">[23r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/23r.webp)</span>
 
@@ -490,7 +490,7 @@ The same expression that was previously a report of what was seen is _now_ an ex
 
 ### [Ms-169](/ms-169/#23r.4+23v.1) <span class="fac">[23r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/23r.webp),[23v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/23v.webp)</span>
 
-A hare runs across the path. He doesn’t know what it is & says: “Something strange has just passed by” & now describes the phenomenon. The other person says “A hare!” & he can’t describe it quite as accurately. And why do I then want to say that the person who recognizes it sees it differently than the person who doesn’t recognize it?
+A rabbit runs across the path. He is unfamiliar with it & says: “Something strange has just gone past” & now describes the phenomenon. The other person says “A rabbit!” & he cannot describe it so precisely. And why do I then want to say on that account that the one who recognizes it sees it differently from the one who does not recognize it?
 
 ### [Ms-169](/ms-169/#23v.2) <span class="fac">[23v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/23v.webp)</span>
 
@@ -498,19 +498,19 @@ It is the well-known impression.
 
 ### [Ms-169](/ms-169/#23v.3) <span class="fac">[23v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/23v.webp)</span>
 
-Does he see the smile that he doesn’t recognize as such differently from the person who recognizes it as a smile? He reacts differently to it.
+Does someone who does not recognize the smile as such see it differently from someone who recognizes it as a smile? He reacts differently to it.
 
 ### [Ms-169](/ms-169/#23v.4+24r.1) <span class="fac">[23v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/23v.webp),[24r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/24r.webp)</span>
 
-_What can be said in its defence_, that he sees it differently? “If one knows what it is, it looks different” – Why?
+_What can be said in favour_ of the view that he sees it differently? “When one knows what it is, it looks different” – Why?
 
 ### [Ms-169](/ms-169/#24r.2) <span class="fac">[24r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/24r.webp)</span>
 
-What if someone doesn’t know it, but knows his way around in it straight away? Does he then see it like the person who knows it? What should I say?
+What if someone doesn’t know it, but knows his way around in it straight away? Does he then see it like the one who knows it? What should I say?
 
 ### [Ms-169](/ms-169/#24r.3) <span class="fac">[24r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/24r.webp)</span>
 
-It is a question of definition.
+It is a question of how to define the concept.
 
 ### [Ms-169](/ms-169/#24r.4) <span class="fac">[24r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/24r.webp)</span>
 
@@ -524,7 +524,7 @@ There are many related phenomena & concepts here.
 
 Sometimes the conceptual is predominant. (What does that mean?)
 
-It means: Sometimes the expression of the experience of the aspect is only possible through a conceptual explanation. And this can again be of very different kinds.
+Surely that means: Sometimes one can express the experience of an aspect only through a conceptual explanation. And this can in turn take very different forms.
 
 ### [Ms-169](/ms-169/#24v.3+25r.1) <span class="fac">[24v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/24v.webp),[25r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/25r.webp)</span>
 
@@ -534,7 +534,9 @@ It is important to keep in mind that there are many related phenomena & concepts
 
 Just think of the words that lovers speak to one another! They are ‘charged’ with feeling. And they certainly cannot be replaced, by agreement, with just any other sequences of sounds. Isn’t this because they are _gestures_?
 
-And a gesture doesn’t have to be innate; it is inculcated, but it is precisely _assimilated_. – But isn’t this a myth?! – No. Because the characteristics of assimilation are precisely that I want to use _this_ word & would rather use none than use one imposed on me, & similar reactions.
+And a gesture does not have to be innate; it is learned, but precisely _assimilated_. – But isn’t that a myth?! – No. For the characteristics of assimilation are precisely that I want to use _this_ word & would rather use none than use one imposed on me, & similar reactions.
+
+---
 
 ### [Ms-169](/ms-169/#25v.2) <span class="fac">[25v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/25v.webp)</span>
 
@@ -544,17 +546,17 @@ And a gesture doesn’t have to be innate; it is inculcated, but it is precisely
 
 ### [Ms-169](/ms-169/#25v.3) <span class="fac">[25v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/25v.webp)</span>
 
-… “I noticed the similarity for perhaps 5 minutes, then not anymore”.
+… “I noticed the similarity for perhaps 5 minutes, then no longer”.
 
 ### [Ms-169](/ms-169/#25v.4+26r.1) <span class="fac">[25v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/25v.webp),[26r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/26r.webp)</span>
 
-“It no longer strikes me” – but what happens when it does strike me? Well, I look at the face this way & that, say this & that, to myself or to the other person, this & that. But is this & that my _being struck_ by the similarity? No, these are the _phenomena_ of being struck, but these _are_ ‘what happens’.
+“It no longer strikes me” – but what happens when it strikes me? Well, I look at the face this way & that, say this & that, to myself or to the other person, this & that. But is this & that my _being struck_ by the similarity? No, these are the _phenomena_ of being struck, but these _are_ ‘what happens’.
 
-‘Being struck’ is a different (and related) kind of concept from ‘phenomenon of being struck’.
+‘Being struck’ is a different (& related) kind of concept from ‘phenomenon of being struck’.
 
 ### [Ms-169](/ms-169/#26r.2) <span class="fac">[26r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/26r.webp)</span>
 
-But aren’t thinking & saying different in _kind_! & isn’t thinking the being struck?
+But aren’t thinking & saying different in _kind_! & isn’t thinking being struck by something?
 
 ### [Ms-169](/ms-169/#26r.3+26v.1) <span class="fac">[26r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/26r.webp),[26v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/26v.webp)</span>
 
@@ -570,7 +572,7 @@ Is being struck by something: looking & thinking? No. Many concepts _intersect_ 
 
 ### [Ms-169](/ms-169/#27r.2+27v.1) <span class="fac">[27r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/27r.webp),[27v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/27v.webp)</span>
 
-How does the chemist know that a Na atom sits at _this_ spot in the structure? Question about the criterion, not a psychological question.
+How does the chemist know that a Na atom is located at _this_ point in the structure. Question about the criterion, not a psychological question.
 
 ### [Ms-169](/ms-169/#27v.3) <span class="fac">[27v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/27v.webp)</span>
 
@@ -578,15 +580,15 @@ The child learns a specific way of writing the letters, but it does not know tha
 
 ### [Ms-169](/ms-169/#28r.1) <span class="fac">[28r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/28r.webp)</span>
 
-– – – If not, then one probably cannot call that blindness.
+– – – If not, then one can hardly call that blindness.
 
 ### [Ms-169](/ms-169/#28r.2) <span class="fac">[28r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/28r.webp)</span>
 
-– – Only its defect will perhaps be related to this.
+– – Only his defect will perhaps be related to this.
 
 ### [Ms-169](/ms-169/#28r.3) <span class="fac">[28r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/28r.webp)</span>
 
-If I want to say “This word (in the poem) stood there like a picture”.
+But if I want to say “This word (in the poem) stood there like a picture”.
 
 “The word (in the poem) is no different from a picture of what it means” – – –.
 
@@ -604,19 +606,19 @@ _Experience of direction._
 
 ### [Ms-169](/ms-169/#28v.3+29r.1) <span class="fac">[28v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/28v.webp),[29r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/29r.webp)</span>
 
-Think here of a particular kind of deception, which sheds light on these things. In what respect _is_ an image, a word, etc., a seed? It is the beginning of an interpretation. I could see a piece of a line & then say it was the shoulder of N. & then that it is N. who…, etc. But I did not gather from the line that it is the shoulder, etc.
+Think here of a particular kind of illusion that sheds light on these things. In what respect _is_ an image, a word, etc., a seed? It is the beginning of an interpretation. I could see a piece of a line & then say it was the shoulder of N. & then that it is N. who…, etc. But I did not gather from the line that it is the shoulder, etc.
 
 ### [Ms-169](/ms-169/#29r.2+29v.1) <span class="fac">[29r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/29r.webp),[29v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/29v.webp)</span>
 
-What does it mean to say that, when searching for a name or word, one feels, experiences a gap into which only one thing fits, etc.? But these words could, after all, be the primary expression instead of the expression “the word is on the tip of my tongue.” James’ expression is actually just a paraphrase of the ordinary one.
+What does it mean to say that, when searching for a name or word, one feels, experiences a gap into which only one thing fits, etc.? Only these words could be the primary expression instead of the expression “the word is on the tip of my tongue.” James’ expression is actually just a paraphrase of the ordinary one.
 
 ### [Ms-169](/ms-169/#29v.2) <span class="fac">[29v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/29v.webp)</span>
 
-James actually wants to say: What a strange experience! The word is not there and yet it is already there, or something is there that can only grow into this word. But that is not an experience at all. The words “It is on the tip of my tongue” do not express an experience, and James only interprets them as a description of an experiential content.
+What James really wants to say is: What a remarkable experience! The word is not there & yet it is already there, or something is there that can grow only into this word. But that is not an experience at all. The words “It is on the tip of my tongue” do not express an experience & James merely interprets them as a description of the content of an experience.
 
 ### [Ms-169](/ms-169/#30r.1) <span class="fac">[30r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/30r.webp)</span>
 
-“It is on the tip of my tongue” expresses an experience as little as “Now I have it!” It is an expression that we use in certain situations, and it is surrounded by a certain behaviour, as well as by some characteristic experiences.
+“It is on the tip of my tongue” no more expresses an experience than “Now I’ve got it!” It is an expression that we use in certain situations, & it is surrounded by a certain kind of behaviour, as well as by some characteristic experiences.
 
 ### [Ms-169](/ms-169/#30r.2+30v.1) <span class="fac">[30r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/30r.webp),[30v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/30v.webp)</span>
 
@@ -628,7 +630,7 @@ And how can I even listen closely to _that_ while philosophizing? And yet I can 
 
 ### [Ms-169](/ms-169/#30v.3+31r.1) <span class="fac">[30v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/30v.webp),[31r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/31r.webp)</span>
 
-Could one imagine that people considered lying to be a kind of madness? – They say, “It isn’t true, how can one say it then?!” They would be unable to make sense of lying. He wouldn’t say that he has pain if he doesn’t have any! – If he does say it, then he is mad. Now one tries to make the temptation to lie comprehensible to them, but they say: “Yes, it would indeed be more pleasant if he believed …, but it isn’t _true!_” – They don’t condemn lying so much as they find it absurd & repulsive. As if one of us were to start walking on all fours.
+Could one imagine that people considered lying to be a kind of madness? – They say, “It isn’t true, how can one say it then?!” They would be unable to make sense of lying. He wouldn’t say that he is in pain if he isn’t! – If he does say it, then he is mad. Now one tries to make the temptation to lie comprehensible to them, but they say: “Yes, it would indeed be more pleasant if he believed …, but it isn’t _true!_” – They don’t condemn lying so much as they find it absurd & repulsive. As if one of us were to start walking on all fours.
 
 ---
 
@@ -650,11 +652,11 @@ If you consider the possibility of being certain that the other is in pain, then
 
 ### [Ms-169](/ms-169/#32r.3+32v.1) <span class="fac">[32r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/32r.webp),[32v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/32v.webp)</span>
 
-Don’t ask “What is happening in us when we are certain…?” but “How does it show itself?”
+Do not ask “What is going on within us when we are certain…?” but “How does it show itself?”
 
 ### [Ms-169](/ms-169/#32v.2) <span class="fac">[32v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/32v.webp)</span>
 
-Human thinking takes place inside consciousness in an enclosure compared with which any physical enclosure would be openness.
+Human thinking takes place inside consciousness in a seclusion compared with which any physical seclusion would be openness.
 
 ### [Ms-169](/ms-169/#32v.3) <span class="fac">[32v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/32v.webp)</span>
 
@@ -662,7 +664,9 @@ The future is hidden from us. But does the astronomer feel this when he calculat
 
 ### [Ms-169](/ms-169/#32v.4) <span class="fac">[32v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/32v.webp)</span>
 
-The inner is hidden. – The future is hidden.
+What is inner is hidden. – The future is hidden.
+
+---
 
 ### [Ms-169](/ms-169/#32v.5+33r.1) <span class="fac">[32v\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/32v.webp),[33r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/33r.webp)</span>
 
@@ -678,19 +682,19 @@ The logical & the psychological impossibility.
 
 ### [Ms-169](/ms-169/#33v.1) <span class="fac">[33v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/33v.webp)</span>
 
-When I see someone writhing in pain from an obvious cause, I don’t think that their feelings are hidden from me all the same.
+When I see someone writhing in pain from an obvious cause, I do not think that his feelings are hidden from me all the same.
 
 ### [Ms-169](/ms-169/#33v.2+34r.1) <span class="fac">[33v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/33v.webp),[34r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/34r.webp)</span>
 
-“Things are thus & so”.
+“Such & such is the case”.
 
-On the one hand, it has the sound of a sentence, on the other hand, the striding character of the sentence. It is a _movement_ that begins & comes to an end. Not _a_ sign that means something, but something that has _sense_, that presents a sense which exists independently of truth or falsity. It is the arrow & not the point.
+On the one hand, it has the sound of a sentence, on the other hand, the striding character of the sentence. It is a _movement_ that begins & comes to an end. Not _one_ sign that means something, but something that has _sense_, that presents a sense which exists independently of truth or falsity. It is the arrow & not the point.
 
 (But where is the mistake?)
 
 ### [Ms-169](/ms-169/#34r.2) <span class="fac">[34r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/34r.webp)</span>
 
-“Things are …” is indeed a sentence. But I wouldn’t have used just any other meaningful sentence instead.
+“Such & such …” is indeed a sentence. But I wouldn’t have used just any other meaningful sentence instead.
 
 ---
 
@@ -724,11 +728,11 @@ Why do I want to say that “2 × 2 = 4” is objectively certain, but “This p
 
 <s> A dispute can break out about the correct result of a calculation. But such a dispute</s>
 
-<s>is rare & soon</s>
+<s>is rare & then soon</s>
 
 <s>decided</s>
 
-<s>This is a fact that is essential for the purpose of mathematics. [Physicist, paper & ink, reliability]. Mathematicians do not generally argue about the result of a calculation. </s>
+<s>This is a fact that is essential for the purpose of mathematics. [Physicist, paper & ink, reliability]. There is generally no dispute among mathematicians about the result of a calculation. </s>
 
 ### [Ms-169](/ms-169/#36r.2) <span class="fac">[36r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/36r.webp)</span>
 
@@ -746,13 +750,13 @@ _Why_ not? – What do you want to know? Suppose you say: “_This_ person distr
 
 ### [Ms-169](/ms-169/#36v.2) <span class="fac">[36v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/36v.webp)</span>
 
-I want to call the consideration of mathematics that belongs to these Philosophical Investigations “Beginnings of Mathematics”.
+I want to call the reflections on mathematics that belong to these Philosophical Investigations “Beginnings of Mathematics”.
 
 ---
 
 ### [Ms-169](/ms-169/#36v.3+37r.1) <span class="fac">[36v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/36v.webp),[37r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/37r.webp)</span>
 
-The question is, how can the disposition of the person making the judgment play an important role here, when it does not otherwise? Or also: How can such a judgment then be _important_? How can one still speak of a judgment here?
+The question is, how can the disposition of the person making the judgement play an important role here, when it does not otherwise? Or also: How can such a judgement then be _important_? How can one still speak of a judgement here?
 
 ### [Ms-169](/ms-169/#37r.2) <span class="fac">[37r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/37r.webp)</span>
 
@@ -764,7 +768,7 @@ But why do we not use more determinate concepts instead of this vague one?
 
 ### [Ms-169](/ms-169/#37r.4+37v.1) <span class="fac">[37r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/37r.webp),[37v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/37v.webp)</span>
 
-But _not_: objective certainty does not exist, _because_ we cannot see into the other's soul. This expression means that.
+But _not_: objective certainty does not exist, _because_ we cannot see into the other person’s mind. The latter expression means the former.
 
 ### [Ms-169](/ms-169/#37v.2+38r.1) <span class="fac">[37v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/37v.webp),[38r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/38r.webp)</span>
 
@@ -772,7 +776,7 @@ If mathematicians constantly had disputes about the correctness of calculations,
 
 ### [Ms-169](/ms-169/#38r.2) <span class="fac">[38r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/38r.webp)</span>
 
-It would then be something like this: “We can never be sure what the result of a calculation is, but it always has a very specific result, which God knows”. It is of the highest certainty, even if we only have a rough copy of it.
+It would then be something like this: “We can never be sure what the result of a calculation is, but it always has a quite definite result, which God knows”. It is of the highest certainty, even if we only have a rough copy of it.
 
 ### [Ms-169](/ms-169/#38r.3+38v.1) <span class="fac">[38r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/38r.webp),[38v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/38v.webp)</span>
 
@@ -788,13 +792,13 @@ When ‘mathematical certainty’ falls, so does ‘mathematics’.
 
 ### [Ms-169](/ms-169/#38v.4+39r.1) <span class="fac">[38v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/38v.webp),[39r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/39r.webp)</span>
 
-Think of the _learning_ of mathematics & the role of formulas.
+Think of the _learning_ of mathematics & the role of formulae.
 
 ---
 
 ### [Ms-169](/ms-169/#39r.2) <span class="fac">[39r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/39r.webp)</span>
 
-Show what it’s like to be in pain. – Show what it’s like to pretend to be in pain.
+Show what it’s like to be in pain. – Show what it’s like to feign pain.
 
 ### [Ms-169](/ms-169/#39r.3) <span class="fac">[39r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/39r.webp)</span>
 
@@ -812,11 +816,11 @@ In a play, one can see both depicted. But now the difference!
 
 ### [Ms-169](/ms-169/#39v.2) <span class="fac">[39v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/39v.webp)</span>
 
-There is colour blindness & ways of detecting it. Among those who are not colourblind, there is, in general, no dispute about their judgments of colour. This is a remark about the concept of colour judgments.
+There is colour blindness & there are ways of detecting it. Among those who are not colour-blind there is generally no dispute about (their) colour judgements. This is a remark about the concept of colour judgements.
 
 ### [Ms-169](/ms-169/#39v.3+40r.1) <span class="fac">[39v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/39v.webp),[40r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/40r.webp)</span>
 
-And yet, I am not happy with this expression. Why? Is it only because the child doesn't actually _learn_ to dissemble? Yes, it would have to be the case that it did not _learn_ the surroundings of dissembling either. Imagine a child being born with adult behaviour. Of course, it cannot yet speak, but, for example, it already has distinct likes and dislikes & expresses joy, disgust, gratitude, etc., clearly through facial expressions & gestures. Does it therefore already have to be able to nod its head? Or use certain inflections of sounds?
+And yet, I am not happy with this expression. Why? Is it only because the child doesn’t actually _learn_ to feign? Yes, it would not have to _learn_ the circumstances surrounding feigning either. Imagine a child being born with adult behaviour. Of course, it cannot yet speak, but, for example, it already has distinct likes and dislikes & expresses joy, disgust, gratitude, etc., clearly through facial expressions & gestures. Does it therefore already have to be able to nod its head? Or use certain inflections of sounds?
 
 ### [Ms-169](/ms-169/#40r.2+40v.1) <span class="fac">[40r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/40r.webp),[40v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/40v.webp)</span>
 
@@ -836,7 +840,7 @@ Yes, if one advised one of them to pretend, would he behave something like one o
 
 ### [Ms-169](/ms-169/#41r.2+41v.1) <span class="fac">[41r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/41r.webp),[41v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/41v.webp)</span>
 
-From the errors of pretending it does not yet follow that everyone knows how the other person feels. But even that could be thought. – If he looks _so_, then he is sad. But that does not mean: “If he looks so, then _this_ is what is happening inside him,” but rather approximately “If he looks so, then we can with certainty draw the conclusions that _we_ often only draw with uncertainty; if he does not look so, then we know that these conclusions should not be drawn”.
+It does not yet follow from the absence of pretence that everyone knows how the other person feels. But one could imagine even that. – If he looks _like this_, he is sad. But that does not mean: “If he looks like this, then _this_ is what is happening inside him”, but roughly “If he looks like this, then we can draw with certainty the conclusions that _we_ can often draw only with uncertainty; if he does not look like this, then we know that these conclusions are not to be drawn”.
 
 ### [Ms-169](/ms-169/#41v.2+42r.1) <span class="fac">[41v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/41v.webp),[42r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/42r.webp)</span>
 
@@ -852,7 +856,7 @@ Life is simply _different_ there.
 
 ### [Ms-169](/ms-169/#42v.2) <span class="fac">[42v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/42v.webp)</span>
 
-One often says: I do not _understand_ these people. One also says: I do not understand the joy & the sorrow of this person. And what does that mean? Not that he is not actually sad & not joyful in my sense? And what does it mean to say: Perhaps exactly the same thing is going on inside him as in me, only with a different expression?
+One often says: I do not _understand_ these people. One also says: I do not understand the joy & the sadness of this person. And what does that mean? Doesn’t it mean that in my sense he is really neither sad nor joyful? And what does it mean to say: Perhaps exactly the same thing is going on inside him as in me, only with a different expression?
 
 ### [Ms-169](/ms-169/#42v.3+43r.1) <span class="fac">[42v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/42v.webp),[43r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/43r.webp)</span>
 
@@ -872,7 +876,7 @@ When I say, “I do not know with certainty what he wishes for,” this does not
 
 ### [Ms-169](/ms-169/#43v.3+44r.1) <span class="fac">[43v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/43v.webp),[44r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/44r.webp)</span>
 
-I can only guess what he is calculating in his head. If it were otherwise, I could communicate this to someone and receive confirmation from the one doing the calculation. But would I then know what _everyone_ doing a calculation is calculating? How do I establish a connection with him? Well, one can assume one thing or the other here.
+I can only guess what he is calculating in his head. If it were otherwise, I could communicate this to someone & receive confirmation from the one doing the calculation. But would I then know what _everyone_ doing a calculation is calculating? How do I establish a connection with him? Well, one can assume one thing or the other here.
 
 ### [Ms-169](/ms-169/#44r.2+44v.1) <span class="fac">[44r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/44r.webp),[44v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/44v.webp)</span>
 
@@ -880,7 +884,7 @@ What do I know when I know that someone is sad? Or: What can I do with this know
 
 ### [Ms-169](/ms-169/#44v.2) <span class="fac">[44v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/44v.webp)</span>
 
-Even if I were to hear everything he says to himself now, I would know no more about what his words refer to than if I were reading _one_ sentence from the middle of a story. Even if I were to see everything that is happening in him now, I would still not know to whom, for example, the names and images in his thoughts refer.
+Even if I were to hear everything he says to himself now, I would know no more about what his words refer to than if I were reading _one_ sentence from the middle of a story. Even if I were to see everything that is happening in him now, I would still not know to whom, for example, the names & images in his thoughts refer.
 
 ### [Ms-169](/ms-169/#44v.3+45r.1) <span class="fac">[44v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/44v.webp),[45r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/45r.webp)</span>
 
@@ -896,23 +900,23 @@ Tennis without a ball – silent speech & reading lip movements.
 
 ### [Ms-169](/ms-169/#45r.4+45v.1+46r.1) <span class="fac">[45r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/45r.webp),[45v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/45v.webp),[46r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/46r.webp)</span>
 
-“It is not the case that whenever someone cries out, he is in pain; but when he cries out under certain, difficult-to-describe circumstances and behaves in a difficult-to-describe way, we say that he has … pain or probably has pain.” – And what _are_ pains? – Because I must be able to explain this word. Now, I might prick him with a needle and say _this_ is pain. But it cannot be explained so simply, according to what was said above. The whole concept of pain is therefore complicated. The way in which we learn to use the word, and hence the way in which it is used, is complicated and difficult to describe. It is first taught, for example, under certain circumstances where there is no doubt, i.e., where doubt is not an issue.
+“It is not the case that whenever someone cries out, he is in pain; but when he cries out under certain, difficult-to-describe circumstances & behaves in a difficult-to-describe way, we say that he is … in pain or is probably in pain.” – And what _is_ pain? – Because I must be able to explain this word. Now, I might prick him with a needle & say _this_ is pain. But it cannot be explained so simply, according to what was said above. The whole concept of pain is therefore complicated. The way in which we learn to use the word, and hence the way in which it is used, is complicated & difficult to describe. It is first taught, for example, under certain circumstances where there is no doubt, i.e., where doubt is not an issue.
 
 ### [Ms-169](/ms-169/#46r.2+46v.1) <span class="fac">[46r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/46r.webp),[46v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/46v.webp)</span>
 
-The uncertainty that always exists is not whether he is perhaps pretending (because he could even imagine that he was pretending), but the complicated connection of the word ‘having pain’ with human behaviour. Why such a concept is useful is another question.
+The uncertainty that always exists is not whether he is perhaps feigning (because he could even imagine that he was feigning), but the complicated connection of the word ‘being in pain’ with human behaviour. Why such a concept is useful is another question.
 
 ---
 
 ### [Ms-169](/ms-169/#46v.2) <span class="fac">[46v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/46v.webp)</span>
 
-How can I learn to describe these circumstances? Was I taught how?
+How can I learn to describe these circumstances? Was I taught this?
 
-Or what would I have to observe in order to learn how?
+Or what would I have to observe for this?
 
 ### [Ms-169](/ms-169/#46v.3+47r.1) <span class="fac">[46v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/46v.webp),[47r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/47r.webp)</span>
 
-And just as little can I describe the circumstances – in which one says that someone is feigning, pretending to be in pain. Is such a description of interest? Some of it is sometimes of interest.
+And just as little can I describe the circumstances – in which one says that someone is pretending, feigning pain. Is such a description of interest? Some of it is sometimes of interest.
 
 ### [Ms-169](/ms-169/#47r.2+47v.1) <span class="fac">[47r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/47r.webp),[47v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/47v.webp)</span>
 
@@ -920,7 +924,7 @@ Why can’t you be sure that someone isn’t pretending? – “Because one cann
 
 ### [Ms-169](/ms-169/#47v.2) <span class="fac">[47v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/47v.webp)</span>
 
-Even what is going on inside has meaning only in the flow of life.
+Even what is going on inside has meaning only in the stream of life.
 
 ### [Ms-169](/ms-169/#47v.3) <span class="fac">[47v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/47v.webp)</span>
 
@@ -928,7 +932,7 @@ Even what is going on inside has meaning only in the flow of life.
 
 ### [Ms-169](/ms-169/#47v.4+48r.1) <span class="fac">[47v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/47v.webp),[48r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/48r.webp)</span>
 
-How about this: Neither I nor he can know whether he is pretending. He may confess it, and in that case, there is of course no mistake. I may assume it with full certainty and with good reason, and the outcome may bear me out.
+How about this: Neither I nor he can know whether he is pretending. He may confess it, & in that case, there is of course no mistake. I may assume it with full certainty & with good reason, & the outcome may bear me out.
 
 ### [Ms-169](/ms-169/#48r.2) <span class="fac">[48r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/48r.webp)</span>
 
@@ -936,7 +940,7 @@ Or: I can know that he is in pain, or that he is pretending; but it is not by �
 
 ### [Ms-169](/ms-169/#48r.3+48v.1) <span class="fac">[48r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/48r.webp),[48v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/48v.webp)</span>
 
-But if a way were found to see his nerves functioning, would that not really be a way to find out whether he is in pain? Well, it could be a new directive for our behaviour and also more or less agree with the old directives. And could you ask for more than to see the nervous system functioning?
+But if a way were found to see his nerves functioning, would that not really be a way to find out whether he is in pain? Well, it could be a new directive for our behaviour & also more or less agree with the old directives. And could you ask for more than to see the nervous system functioning?
 
 ### [Ms-169](/ms-169/#48v.2+49r.1) <span class="fac">[48v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/48v.webp),[49r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/49r.webp)</span>
 
@@ -954,11 +958,11 @@ That is to say: even what goes on in him is a game, & the pretending is _present
 
 ### [Ms-169](/ms-169/#49v.2) <span class="fac">[49v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/49v.webp)</span>
 
-For even when he speaks to himself, his words have meaning only as elements of a language-game.
+For even when he speaks to himself, his words (still) have meaning only as elements of a language-game.
 
 ### [Ms-169](/ms-169/#49v.3+50r.1) <span class="fac">[49v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/49v.webp),[50r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/50r.webp)</span>
 
-I cannot know whether he is pretending, partly because our concept of pretending, and thus of certainty about pretending, is what it is – and partly because, even assuming a somewhat different concept of pretending, certain facts are what they are. For one could presumably imagine that criteria for pretending would be accessible to us that are not actually accessible, and that if they became accessible to us, we really would take them as criteria.
+I cannot know whether he is pretending, partly because our concept of pretending, & thus of certainty about pretending, is what it is – and partly because, even assuming a somewhat different concept of pretending, certain facts are what they are. For one could presumably imagine that criteria for pretending would be accessible to us that are not actually accessible, & that if they became accessible to us, we really would take them as criteria.
 
 ### [Ms-169](/ms-169/#50r.2) <span class="fac">[50r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/50r.webp)</span>
 
@@ -970,11 +974,11 @@ Physically hidden – logically hidden.
 
 ### [Ms-169](/ms-169/#50r.4+50v.1) <span class="fac">[50r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/50r.webp),[50v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/50v.webp)</span>
 
-I say “This person conceals what is inner in him”. How does one know that he is concealing it? So there are signs for it, and also signs for the opposite.
+I say “This person conceals what is inner in him”. How does one know that he is concealing it? So there are signs for it, & also signs for the opposite.
 
 ### [Ms-169](/ms-169/#50v.2) <span class="fac">[50v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/50v.webp)</span>
 
-There is the _unmistakable_ expression of joy and its opposite.
+There is the _unmistakable_ expression of joy & its opposite.
 
 ### [Ms-169](/ms-169/#50v.3) <span class="fac">[50v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/50v.webp)</span>
 
@@ -1004,15 +1008,15 @@ What I want to say is that it doesn’t matter at all what happens in me ‘_in 
 
 ### [Ms-169](/ms-169/#52r.2) <span class="fac">[52r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/52r.webp)</span>
 
-If I lie to him and he guesses it from my face and tells me, – do I still feel that what is inside me is in no way accessible to him – that it is hidden from him? Do I not feel instead that he sees right through me?
+If I lie to him & he guesses it from my face & tells me, – do I still feel that what is inside me is in no way accessible to him – that it is hidden from him? Do I not feel instead that he sees right through me?
 
 ### [Ms-169](/ms-169/#52r.3+52v.1) <span class="fac">[52r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/52r.webp),[52v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/52v.webp)</span>
 
-For me, the cases in which what is inner is hidden from me are special cases, and so it is not because it is inner that it is hidden.
+For me, the cases in which what is inner is hidden from me are special cases, & so it is not because it is inner that it is hidden.
 
 ### [Ms-169](/ms-169/#52v.2) <span class="fac">[52v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/52v.webp)</span>
 
-Let us imagine that we have a kind of snail shell, and if our head is outside, then our thinking, etc., would not be private, but it would be if we drew it in.
+Imagine we had a kind of snail shell & when our head was out our thinking etc. would not be private, though it would be when we drew it in.
 
 ### [Ms-169](/ms-169/#52v.3) <span class="fac">[52v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/52v.webp)</span>
 
@@ -1024,7 +1028,7 @@ My thoughts are not hidden from him when I involuntarily express them & he hears
 
 ### [Ms-169](/ms-169/#53r.2+53v.1) <span class="fac">[53r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/53r.webp),[53v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/53v.webp)</span>
 
-What if my honest confession were less reliable than the other person's judgment? Or also: what sort of fact is it that things are _not_ like that? If one could not base on my confession of my motive the consequences that one can generally base on it, then the whole language-game would not exist.
+What if my honest confession were less reliable than the other person's judgement? Or also: what sort of fact is it that things are _not_ like that? If one could not base on my confession of my motive the consequences that one can generally base on it, then the whole language-game would not exist.
 
 ### [Ms-169](/ms-169/#53v.2) <span class="fac">[53v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/53v.webp)</span>
 
@@ -1060,11 +1064,11 @@ The language-game is simply what it is.
 
 ### [Ms-169](/ms-169/#55r.1) <span class="fac">[55r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/55r.webp)</span>
 
-When one speaks of the _logical_ hidden, that is a poor interpretation.
+When one speaks of what is _logically_ hidden, that is a poor interpretation.
 
 ### [Ms-169](/ms-169/#55r.2) <span class="fac">[55r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/55r.webp)</span>
 
-“I know what I mean.” What does that mean? Perhaps that I didn't just say it without thinking, that I can explain what I mean, and so on. But would it be correct to say this of my ordinary speech? Or does the other person not know it just as well?
+“I know what I mean.” What does that mean? Perhaps that I didn't just say it without thinking, that I can explain what I mean, & so on. But would it be correct to say this of my ordinary speech? Or does the other person not know it just as well?
 
 ### [Ms-169](/ms-169/#55r.3+55v.1) <span class="fac">[55r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/55r.webp),[55v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/55v.webp)</span>
 
@@ -1078,7 +1082,7 @@ deceptive utterance become something important:
 
 ### [Ms-169](/ms-169/#55v.2) <span class="fac">[55v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/55v.webp)</span>
 
-Consider pretending not as an embarrassing appendage, as a disturbance of the pattern.
+Do not regard pretending as an embarrassing appendage, as a disturbance of the pattern.
 
 ### [Ms-169](/ms-169/#55v.3+56r.1) <span class="fac">[55v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/55v.webp),[56r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/56r.webp)</span>
 
@@ -1090,11 +1094,11 @@ If I can never know what he feels, then he cannot pretend either.
 
 ### [Ms-169](/ms-169/#56r.3+56v.1) <span class="fac">[56r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/56r.webp),[56v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/56v.webp)</span>
 
-For, to feign must surely mean to lead the other person to guess my feeling _incorrectly_. But if he guesses it correctly & is certain of its correctness, then he knows it. For I can also lead him to guess my feelings _correctly_ & to not be in doubt about them.
+For pretending must surely mean to lead the other person to _guess my feeling wrongly_. But if he guesses it correctly & is certain of its correctness, then he knows it. For I can also lead him to guess my feelings _correctly_ & not to be in doubt about them.
 
 ### [Ms-169](/ms-169/#56v.2+57r.1) <span class="fac">[56v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/56v.webp),[57r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/57r.webp)</span>
 
-What is inner is hidden from us, which means it is hidden from us in a sense in which it is not hidden from _him_. And it is not hidden from the owner in the sense that _he expresses it &_ we, under certain conditions, believe the utterance, and here there is no such thing as error. And this asymmetry of the game is expressed by the sentence that what is inner is hidden from us.
+What is inner is hidden from us, which means it is hidden from us in a sense in which it is not hidden from _him_. And it is not hidden from the owner in the sense that _he expresses it &_ we, under certain conditions, believe the utterance, & here there is no such thing as error. And this asymmetry of the game is expressed by the sentence that what is inner is hidden from us.
 
 ### [Ms-169](/ms-169/#57r.2) <span class="fac">[57r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/57r.webp)</span>
 
@@ -1102,7 +1106,7 @@ Apparently, there is a feature of the _language-game_ that suggests the idea of 
 
 ### [Ms-169](/ms-169/#57r.3) <span class="fac">[57r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/57r.webp)</span>
 
-If one were to see the working of the nerves, the utterances would mean little to us, and pretending would be different.
+If one were to see the working of the nerves, the utterances would mean little to us, & pretending would be different.
 
 ### [Ms-169](/ms-169/#57r.4+57v.1) <span class="fac">[57r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/57r.webp),[57v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/57v.webp)</span>
 
@@ -1110,19 +1114,19 @@ Or should I say that what is inner is not hidden, but rather concealable? He _ca
 
 ### [Ms-169](/ms-169/#57v.2) <span class="fac">[57v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/57v.webp)</span>
 
-“He cries when he is in pain, not I.” Is that an empirical proposition?
+“He cries out when he is in pain, not I.” Is that an empirical proposition?
 
 ### [Ms-169](/ms-169/#57v.3) <span class="fac">[57v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/57v.webp)</span>
 
-“I feign pain” is not on the same level as “I am in pain”. It is not the manifestation of feigning.
+“I am feigning pain” is not on the same level as “I am in pain”. It is not an expression of feigning.
 
 ### [Ms-169](/ms-169/#57v.4+58r.1) <span class="fac">[57v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/57v.webp),[58r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/58r.webp)</span>
 
-“Why does one say that someone is in pain?” That is a meaningful question, and the nature of the answer is clear – “When does one say that someone is feigning pain?” This, too, must be a meaningful question.
+“Why does one say that someone is in pain?” That is a meaningful question, & the nature of the answer is clear – “When does one say that someone is feigning pain?” This, too, must be a meaningful question.
 
 ### [Ms-169](/ms-169/#58r.2) <span class="fac">[58r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/58r.webp)</span>
 
-Can one imagine that the signs of pain and the occasions for pain are completely different from what they are? That they are, for example, those of joy? – Thus, the signs of pain and pain behaviour determine the concept of pain. They also determine the concept of ‘feigning pain’.
+Can one imagine that the signs of pain & the occasions for pain are completely different from what they are? That they are, for example, those of joy? – Thus, the signs of pain & pain-behaviour determine the concept of pain. And they also determine the concept of ‘feigning pain’.
 
 ### [Ms-169](/ms-169/#58r.3+58v.1) <span class="fac">[58r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/58r.webp),[58v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/58v.webp)</span>
 
@@ -1130,11 +1134,11 @@ Could one imagine a world in which feigning could not exist?
 
 ### [Ms-169](/ms-169/#58v.3) <span class="fac">[58v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/58v.webp)</span>
 
-If one ‘is sad because one is crying’, why is one not also in pain because one is screaming?
+If one ‘is sad because one is crying’, why is one not also in pain because one cries out?
 
 ### [Ms-169](/ms-169/#58v.4+59r.1) <span class="fac">[58v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/58v.webp),[59r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/59r.webp)</span>
 
-One must consider the concepts ‘to have pain’ & ‘to feign pain’ in the _third & first_ person. Or also: the infinitive has all persons & tenses behind it. Only the whole is the instrument, the concept.
+One must consider the concepts ‘to be in pain’ & ‘to feign pain’ in the _third & first_ person. Or also: the infinitive has all persons & tenses behind it. Only the whole is the instrument, the concept.
 
 ### [Ms-169](/ms-169/#59r.2) <span class="fac">[59r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/59r.webp)</span>
 
@@ -1152,17 +1156,19 @@ A society in which the ruling class speaks a language that the serving class can
 
 What kind of hiding is it to speak a language that the other person cannot understand?
 
+---
+
 ### [Ms-169](/ms-169/#59v.3) <span class="fac">[59v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/59v.webp)</span>
 
 Is the if-feeling (e.g.) the readiness to make a certain gesture? And is this what relates it to feelings?
 
 ### [Ms-169](/ms-169/#59v.4+60r.1) <span class="fac">[59v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/59v.webp),[60r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/60r.webp)</span>
 
-When we speak the word “if” with this expression, we interpret it as the expression of a feeling.
+We interpret the word “if”, spoken with this expression, as the expression of a feeling.
 
 ### [Ms-169](/ms-169/#60r.2) <span class="fac">[60r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/60r.webp)</span>
 
-Question: is the ‘wenn’-feeling the same as the ‘if’-feeling?
+Question: is the German ‘wenn’-feeling the same as the English ‘if’-feeling?
 
 ### [Ms-169](/ms-169/#60r.3) <span class="fac">[60r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/60r.webp)</span>
 
@@ -1172,15 +1178,15 @@ The use (of the word) seems to fit the word. If one wants to decide on the use, 
 
 ### [Ms-169](/ms-169/#60r.4+60v.1) <span class="fac">[60r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/60r.webp),[60v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/60v.webp)</span>
 
-Instead of “attitude towards the mind,” one could also say: “attitude towards the person.”
+Instead of “attitude towards a mind,” one could also say: “attitude towards a human being.”
 
 ### [Ms-169](/ms-169/#60v.2) <span class="fac">[60v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/60v.webp)</span>
 
-I could always say that a person is an automaton (I could learn this in physiology class at school), and it would not affect my attitude towards the other person. I can even say it about myself.
+I could always say that a person is an automaton (I could learn this in physiology class at school), & it would not affect my attitude towards the other person. I can even say it about myself.
 
 ### [Ms-169](/ms-169/#60v.3+61r.1) <span class="fac">[60v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/60v.webp),[61r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/61r.webp)</span>
 
-But what is the difference between an attitude and an opinion? I would like to say: The attitude comes _before_ the opinion. (But isn't belief in God precisely an attitude?)
+But what is the difference between an attitude & an opinion? I would like to say: The attitude comes _before_ the opinion. (But isn't belief in God precisely an attitude?)
 
 ### [Ms-169](/ms-169/#61r.2) <span class="fac">[61r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/61r.webp)</span>
 
@@ -1194,7 +1200,7 @@ An opinion can be wrong. But what would an error look like here?
 
 ### [Ms-169](/ms-169/#61r.4) <span class="fac">[61r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/61r.webp)</span>
 
-Is the if-feeling the correlate of an expression? – Not of that _alone_. It is the correlate of the meaning and the expression.
+Is the if-feeling the correlate of an expression? – Not of that _alone_. It is the correlate of the meaning & the expression.
 
 ### [Ms-169](/ms-169/#61v.1) <span class="fac">[61v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/61v.webp)</span>
 
@@ -1206,7 +1212,7 @@ The ‘atmosphere’ of the word is a picture of its use.
 
 ### [Ms-169](/ms-169/#61v.3) <span class="fac">[61v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/61v.webp)</span>
 
-We consider the word in a specific environment, spoken with a specific tone, as an expression of feeling.
+We regard the word, spoken in a particular context with a particular intonation, as an expression of feeling.
 
 ### [Ms-169](/ms-169/#61v.4+62r.1) <span class="fac">[61v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/61v.webp),[62r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/62r.webp)</span>
 
@@ -1214,7 +1220,7 @@ The passage has a _strong_ expression. It is immensely expressive. I repeat it t
 
 ### [Ms-169](/ms-169/#62r.2+62v.1) <span class="fac">[62r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/62r.webp),[62v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/62v.webp)</span>
 
-The if-feeling: Could one imagine a poem in which we would get this feeling particularly strongly? (‘Sabel’ feeling)
+The if-feeling: Could one imagine a poem in which we would have this feeling particularly strongly? (‘Sabel’ [sabre] feeling)
 
 ### [Ms-169](/ms-169/#62v.3) <span class="fac">[62v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/62v.webp)</span>
 
@@ -1222,7 +1228,7 @@ Only I can express my thoughts, feelings, etc.
 
 ### [Ms-169](/ms-169/#63r.1) <span class="fac">[63r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/63r.webp)</span>
 
-The expressions of my feelings can be insincere. In particular, they can be feigned. This is a different language-game than the primitive one of genuine expressions.
+The expressions of my feelings may be inauthentic. In particular, they can be feigned. This is a different language-game from the primitive one of genuine expressions.
 
 ### [Ms-169](/ms-169/#63r.2) <span class="fac">[63r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/63r.webp)</span>
 
@@ -1230,7 +1236,7 @@ Is there anything surprising about that?
 
 ### [Ms-169](/ms-169/#63r.3) <span class="fac">[63r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/63r.webp)</span>
 
-Is there anything surprising about the possibility of the primitive and the more complicated language-game?
+Is there anything surprising about the possibility of the primitive & the more complicated language-game?
 
 ### [Ms-169](/ms-169/#63v.1) <span class="fac">[63v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/63v.webp)</span>
 
@@ -1238,7 +1244,7 @@ Is there anything surprising about the possibility of the primitive and the more
 
 ### [Ms-169](/ms-169/#63v.2+64r.1) <span class="fac">[63v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/63v.webp),[64r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/64r.webp)</span>
 
-Or also: Only in a relatively complicated pattern of life do we call certain things possible pretense.
+Or also: Only in a relatively complicated pattern of life do we call certain things possible pretence.
 
 ### [Ms-169](/ms-169/#64r.2) <span class="fac">[64r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/64r.webp)</span>
 
@@ -1250,7 +1256,7 @@ It is as if it were a purely geometric way of looking at things. One into which 
 
 ### [Ms-169](/ms-169/#64r.4+64v.1) <span class="fac">[64r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/64r.webp),[64v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/64v.webp)</span>
 
-One could ask: “What does a battle (e.g.) look like?” What image does it present? It being a matter of indifference to us whether the sabre splits the skull and whether the person falls because his skull has been split.
+One could ask: “What does a battle (e.g.) look like?” What image does it present? It being a matter of indifference to us whether the sabre splits the skull & whether the person falls because his skull has been split.
 
 ### [Ms-169](/ms-169/#64v.2) <span class="fac">[64v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/64v.webp)</span>
 
@@ -1258,7 +1264,7 @@ To say “He knows what he is thinking” is nonsense. “I know what he is thin
 
 ### [Ms-169](/ms-169/#64v.3+65r.1) <span class="fac">[64v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/64v.webp),[65r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/65r.webp)</span>
 
-If people could really see the nervous system of the other person functioning, as I assume, and adjusted their behaviour towards the other person accordingly, then they would, I believe, not have our concept of pain (e.g.), although perhaps a related one. Their life _would simply look different_ than ours.
+If people could really see the nervous system of the other person functioning, as I assume, & adjusted their behaviour towards the other person accordingly, then they would, I believe, not have our concept of pain (e.g.) at all, though perhaps a related one. Their life _would simply look quite different_ from ours.
 
 ---
 
@@ -1268,7 +1274,7 @@ That is, I consider this language-game to be autonomous. I only want to describe
 
 ### [Ms-169](/ms-169/#65r.3+65v.1) <span class="fac">[65r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/65r.webp),[65v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/65v.webp)</span>
 
-I am not saying that the evidence makes the inner _only_ probable. Because I find nothing lacking in this language-game.
+I am not saying that the evidence makes what is inner _only_ probable. Because I find nothing lacking in this language-game.
 
 ### [Ms-169](/ms-169/#65v.2) <span class="fac">[65v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/65v.webp)</span>
 
@@ -1280,7 +1286,7 @@ What it consists in for the evidence to make _this_ only probable is that
 
 ### [Ms-169](/ms-169/#66r.2+66v.1) <span class="fac">[66r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/66r.webp),[66v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/66v.webp)</span>
 
-But surely I can, in any case, _think_ that I am right, or wrong, – whether the evidence is sufficient or not! What good does it do me that I can _think_ it? – More than that I can _say_ it? – Of course, an image may float before my mind, but how do I know that, & how, it can be used?
+But surely I can, in any case, _think_ that I am right, or wrong, – whether the evidence is sufficient or not! What good does it do me that I can think it? – More than that I can _say_ it? – Of course, an image may float before my mind, but how do I know that, & how, it can be used?
 
 ### [Ms-169](/ms-169/#66v.2) <span class="fac">[66v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/66v.webp)</span>
 
@@ -1304,7 +1310,7 @@ An animal cannot point to a thing that interests it.
 
 ### [Ms-169](/ms-169/#67v.3) <span class="fac">[67v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/67v.webp)</span>
 
-One only speaks of pretending when different cases and degrees of pretending are present.
+One only speaks of pretending when different cases & degrees of pretending are present.
 
 ### [Ms-169](/ms-169/#67v.4) <span class="fac">[67v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/67v.webp)</span>
 
@@ -1324,7 +1330,7 @@ The possibility of pretending seems to create a difficulty. Because it seems to 
 
 ### [Ms-169](/ms-169/#68r.4) <span class="fac">[68r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/68r.webp)</span>
 
-One wants to say: Either he is in pain, or he is experiencing feigning. Everything external can express this and that.
+One wants to say: Either he is in pain, or he is experiencing feigning. Everything external can express either the one or the other.
 
 ### [Ms-169](/ms-169/#68v.1) <span class="fac">[68v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/68v.webp)</span>
 
@@ -1336,15 +1342,15 @@ We are therefore talking about patterns in the tapestry of life.
 
 ### [Ms-169](/ms-169/#68v.3) <span class="fac">[68v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/68v.webp)</span>
 
-Do you want to say, then, that there are no patterns of life for real and feigned pain? But can I describe them?
+Do you want to say, then, that there are no patterns of life for real & feigned pain? But can I describe them?
 
 ### [Ms-169](/ms-169/#68v.4+69r.1+69v.1) <span class="fac">[68v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/68v.webp),[69r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/69r.webp),[69v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/69v.webp)</span>
 
-Imagine that we really were dealing with patterns on a long strip. The strip passes by me and I say sometimes “this is pattern S,” sometimes “that is pattern V.” Sometimes I don't know for a while which it is; sometimes I say in the end “It was neither of the two.” How could I be taught to recognize these patterns? Simple examples are shown to me, then also complicated ones of both kinds. It is almost like the way I learn to distinguish the style of two composers. Why, however, does one draw this _hard-to-grasp_ boundary among the patterns? Because it is of importance in our life.
+Imagine that we really were dealing with patterns on a long strip. The strip passes by me & I say sometimes “this is pattern S,” sometimes “that is pattern V.” Sometimes I don't know for a while which it is; sometimes I say in the end “It was neither of the two.” How could I be taught to recognize these patterns? Simple examples are shown to me, then also complicated ones of both kinds. It is almost like the way I learn to distinguish the styles of two composers. Why, however, does one draw this _hard-to-grasp_ boundary among the patterns? Because it is of importance in our life.
 
 ### [Ms-169](/ms-169/#69v.2+70r.1) <span class="fac">[69v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/69v.webp),[70r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/70r.webp)</span>
 
-The main difficulty arises from the fact that one imagines the experience (the pain, for example) as a thing, for which we naturally have a name and whose concept is therefore very easy to grasp. We always want to say: We know what “pain” means (namely _this_) and so the difficulty lies only in the fact that one cannot ascertain this very thing with certainty in another person. We do not see that the _concept_ ‘pain’ is itself still under investigation here. The same applies to pretending.
+The main difficulty arises from the fact that one imagines the experience (the pain, for example) as a thing, for which we naturally have a name & whose concept is therefore very easy to grasp. We always want to say: We know what “pain” means (namely _this_) & so the difficulty lies only in the fact that one cannot ascertain this very thing with certainty in another person. We do not see that the _concept_ ‘pain’ is itself still under investigation here. The same applies to pretending.
 
 ### [Ms-169](/ms-169/#70r.2+70v.1) <span class="fac">[70r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/70r.webp),[70v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/70v.webp)</span>
 
@@ -1356,7 +1362,7 @@ Should I say: Our concepts are determined by our interest, i.e. by our way of li
 
 ### [Ms-169](/ms-169/#70v.3+71r.1) <span class="fac">[70v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/70v.webp),[71r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/71r.webp)</span>
 
-As children, we learn the concepts and what one does with them at the same time. It happens that later we introduce a new concept that is more useful to us. – But this will only occur in very specific and small areas and it presupposes that most concepts remain unchanged.
+As children, we learn the concepts & what one does with them at the same time. It happens that later we introduce a new concept that is more useful to us. – But this will only occur in very specific and small areas & it presupposes that most concepts remain unchanged.
 
 ### [Ms-169](/ms-169/#71r.2) <span class="fac">[71r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/71r.webp)</span>
 
@@ -1366,17 +1372,19 @@ Could a legislator abolish the concept of pain?
 
 Certain concepts are so closely interwoven with the most fundamental things in our way of life that they are therefore untouchable.
 
+---
+
 ### [Ms-169](/ms-169/#71r.4+71v.1) <span class="fac">[71r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/71r.webp),[71v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/71v.webp)</span>
 
-In all my statements, I assume that there is a house there. Or rather: it is presupposed in them. For example:
+In all my statements, I presuppose that there is a house there. Or rather: it is presupposed in them. For example:
 
-A is in _this_ house = There is a house there and A is in it.
+A is in _this_ house = There is a house there & A is in it.
 
 ### [Ms-169](/ms-169/#71v.2) <span class="fac">[71v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/71v.webp)</span>
 
 Is it correct to say that the command
 
-“Go into the house!” presupposes that there is a house there and that the one giving the command knows it?
+“Go into the house!” presupposes that there is a house there & that the one giving the command knows it?
 
 ### [Ms-169](/ms-169/#71v.3+72r.1) <span class="fac">[71v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/71v.webp),[72r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/72r.webp)</span>
 
@@ -1392,7 +1400,7 @@ Moore’s proposition was a practical one, left indeterminate.
 
 ### [Ms-169](/ms-169/#72r.3+72v.1) <span class="fac">[72r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/72r.webp),[72v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/72v.webp)</span>
 
-Can we imagine that other people have different concepts of colour? – The question is: should we call other concepts concepts of colour? Does the dog believe that its master is in front of the door, or does it _know_ it?
+Can we imagine that other people have different concepts of colour? – The question is: should we call other concepts concepts of colour? Does the dog believe that its master is at the door, or does it _know_ it?
 
 ### [Ms-169](/ms-169/#72v.2) <span class="fac">[72v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/72v.webp)</span>
 
@@ -1412,7 +1420,7 @@ In which cases does one say “He knows it,” and in which “He does not _know
 
 ### [Ms-169](/ms-169/#73r.3) <span class="fac">[73r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/73r.webp)</span>
 
-Consider the question: “Does he know that that is a book?” And especially the use of the word “that.”
+Consider the question: “Does he know that that is a book?” And especially the use of the word “that” [the second “that”].
 
 ### [Ms-169](/ms-169/#73r.4) <span class="fac">[73r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/73r.webp)</span>
 
@@ -1452,7 +1460,7 @@ Imagine someone doubted that a tree is called “tree.”
 
 ### [Ms-169](/ms-169/#75r.1) <span class="fac">[75r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/75r.webp)</span>
 
-_Doubt._ What is that game in which one asks: “How certain are you about this proposition?”
+_Doubting._ What sort of game is it in which one asks: “How certain are you about this proposition?”
 
 ### [Ms-169](/ms-169/#75r.2) <span class="fac">[75r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/75r.webp)</span>
 
@@ -1498,13 +1506,15 @@ We accept the statement of a truthful person about what he has just thought, as 
 
 Even if we could often guess a person’s thoughts & said that we know them, the criterion for this could only be that he himself confirms our guess. Unless we completely change the concept of thought.
 
+---
+
 ### [Ms-169](/ms-169/#77v.2) <span class="fac">[77v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/77v.webp)</span>
 
-Let us paint a yellow, green, blue, red, clearly transparent glass with different backgrounds, so that it becomes clear to us what constitutes the visual appearance of coloured clarity. And now let us, by analogy with those cases, paint the picture of a white, clearly transparent glass.
+We paint a yellow, green, blue, red, clear, transparent glass against different backgrounds, so that it becomes clear to us what constitutes the visual appearance of coloured clarity. And now we want, by analogy with those cases, to paint a picture of a white, clear, transparent glass.
 
 ### [Ms-169](/ms-169/#77v.3+78r.1+78v.1) <span class="fac">[77v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/77v.webp),[78r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/78r.webp),[78v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/78v.webp)</span>
 
-We can express ourselves here physically, although we are not interested in the physical. It is a good _picture_ of what we want to describe. – A clear yellow glass does not reflect yellow light into the eye, so the yellow does not seem to be located in the glass. Matte black seen through yellow glass is black, white is yellow. Therefore, by analogy, black should appear black through clear white, white white, so just as through a colourless glass. – Should red now appear whitish? i.e., pink? But how will a dark red, which tends towards black, appear? It should become a greyish pink, i.e., a grey-red, but then black should not remain black.
+We can put this in physical terms, although it is not the physical aspect that interests us. It is a good picture of what we want to describe. – A clear yellow glass does not reflect yellow light into the eye, so the yellow does not seem to be located in the glass. Matt black seen through yellow glass is black, white is yellow. Therefore, by analogy, black must appear black through clear white, white white, so just as through a colourless glass. – Should red now appear whitish? i.e., pink? But how will a dark red, which tends towards black, appear? It should become a blackish pink, i.e., a grey-red, but then black should not remain black.
 
 <s>3rd middle July</s>
 
@@ -1514,15 +1524,15 @@ We can express ourselves here physically, although we are not interested in the 
 
 ### [Ms-169](/ms-169/#78v.2) <span class="fac">[78v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/78v.webp)</span>
 
-By ‘pure white’ one often means the brightest of the colours, with black the darkest; but not also with pure yellow, red, etc.
+By ‘pure white’ one often means the lightest of the colours, by black the darkest; but one does not mean the same by pure yellow, red, etc.
 
 ### [Ms-169](/ms-169/#78v.3+79r.1) <span class="fac">[78v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/78v.webp),[79r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/79r.webp)</span>
 
-White, when seen through yellow, would not appear yellowish-white, but rather _yellow_. Yellow, when seen through white, is it supposed to appear whitish-yellow or white? <s>To Ithaca</s>
+White, when seen through yellow, would not appear yellowish-white, but rather _yellow_. Yellow, when seen through white, is it supposed to appear whitish-yellow or white? <s> To Ithaca</s>
 
-<s>3rd booked until July</s>
+<s>3rd booked till July</s>
 
-<s>2nd booked until the end of April</s>
+<s>2nd booked till end April</s>
 
 <s>From N.Y.</s>
 
@@ -1534,7 +1544,7 @@ In the first case, the ‘white’ glass acts like a colourless one; in the seco
 
 ### [Ms-169](/ms-169/#79r.2+79v.1) <span class="fac">[79r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/79r.webp),[79v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/79v.webp)</span>
 
-I want to say: The ‘_pure_’ colour concept, which one wants to derive from our ordinary colour concepts, is a chimera. There are, of course, different colour concepts, and among them some that can be called purer and less pure.
+I want to say: The ‘_pure_’ colour concept, which one wants to derive from our ordinary colour concepts, is a chimera. There are, of course, different colour concepts, & among them some that can be called purer & less pure.
 
 ### [Ms-169](/ms-169/#79v.2) <span class="fac">[79v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/79v.webp)</span>
 
@@ -1546,15 +1556,17 @@ If types are kept somewhere, who says _which_ types? – All the ones that can b
 
 ### [Ms-169](/ms-169/#80r.2+80v.1) <span class="fac">[80r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/80r.webp),[80v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/80v.webp)</span>
 
-What is the ideal representation of colour? Isn’t it something like looking through a tube and seeing a small red circle (e.g.)? – And am I supposed to name the colours according to this experience? Okay, but now I must also apply these colour words in quite different cases. And how am I supposed to compare them with the colours around me? And how useful will such a comparison be? – Or is the ideal way to show a colour to fill the entire visual field with it? As if one looks at the blue sky? But the old question also exists here. Because don’t forget that your gaze wanders and there isn’t _the_ description of what you see.
+What is the ideal representation of colour? Isn’t it something like looking through a tube and seeing a small red circle (e.g.)? – And am I supposed to name the colours according to this experience? Very well, but now I must also apply these colour words in quite different cases. And how am I supposed to compare them with the colours around me? And how useful will such a comparison be? – Or is the ideal way to show a colour to fill the entire visual field with it? As when one looks at the blue sky? But here too the old question remains. Because don’t forget that your gaze wanders and there isn’t _the_ description of what you see.
+
+---
 
 ### [Ms-169](/ms-169/#80v.2+BCr.1) <span class="fac">[80v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/80v.webp),[BCr\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/BCr.webp)</span>
 
-‘It makes no _sense_: he _knows_ my thoughts.’ Thus, inquiring into another person’s thoughts is not the game in which “know” is to be used. – Thus, the sentence refers to the whole language-game. But does the astronomer, when calculating a lunar eclipse, say that one can never know the future? One says it where one feels uncertain about it. – Does the manufacturer say that of course one cannot know whether his cars will work?
+‘It makes no _sense_ to say that he _knows_ my thoughts.’ Thus, inquiring into another person’s thoughts is not the game in which “know” is to be used. – Thus, the sentence refers to the whole language-game. But does the astronomer, when calculating a lunar eclipse, say that one can never know the future? One says it where one feels uncertain about it. – Does the manufacturer say that of course one cannot know whether his cars will work?
 
 ### [Ms-169](/ms-169/#BCr.2) <span class="fac">[BCr\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/BCr.webp)</span>
 
-Whoever says that sentence makes a distinction. Draw a line; and it may be an important line. – Does the actual uncertainty make it more important?
+Whoever says that sentence makes a distinction. Draw a line; & it may be an important line. – Does the actual uncertainty make it more important?
 
 ### [Ms-169](/ms-169/#BCr.3) <span class="fac">[BCr\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/BCr.webp)</span>
 
@@ -1562,7 +1574,7 @@ One can then ask: What is the characteristic of what we can really know? And the
 
 ### [Ms-169](/ms-169/#FCv.2-relocated) <span class="fac">[FCv\[2\]-relocated](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/FCv.webp)</span>
 
-“I know that he was glad to see me.” – What follows from this? What of importance? Forget that you have the correct image of his state of mind! Can I really say that the importance of this truth lies in the fact that it has certain consequences? – It is pleasant to be with someone who is glad to see one, who behaves in such and such a way (if one knows various things about this behaviour from the past).
+“I know that he was glad to see me.” – What follows from this? What of importance? Forget that you have the correct image of his state of mind! Can I really say that the importance of this truth lies in the fact that it has certain consequences? – It is pleasant to be with someone who is glad to see one, who behaves in such & such a way (if one knows various things about this behaviour from the past).
 
 If, therefore, I _know_ that he is glad, I feel secure, not insecure in my pleasure. And that, one might say, is not knowledge. – But it is different if I know that he sees what he purports to see.
 
