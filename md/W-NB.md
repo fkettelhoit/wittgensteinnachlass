@@ -648,7 +648,7 @@ Das Gefühl daß der Satz einen Komplex auf die Art der Russellschen Beschreibun
 
 ### [Ms-101](/ms-101/#54r.2) <span class="fac">[54r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/54r.webp)</span>
 
-Der Satz konstruiert eine Welt mit Hilfe seines logischen Gerüstes und darum kann man am Satz auch sehen wie sich alles Logische verhielte wenn er wahr wäre: man kann aus einem falschen Satz _Schlüsse ziehen_ etc. So kann ich sehen daß, wenn „(x,φ). φ(x)” wahr wäre, dieser Satz im Widerspruch stünde mit einem Satze „ψ(a)”.)
+Der Satz konstruiert eine Welt mit Hilfe seines logischen Gerüstes und darum kann man am Satz auch sehen wie sich alles Logische verhielte wenn er wahr wäre: man kann aus einem falschen Satz _Schlüsse ziehen_ etc. (So kann ich sehen daß, wenn „(x,φ). φ(x)” wahr wäre, dieser Satz im Widerspruch stünde mit einem Satze „ψ(a)”.)
 
 ### [Ms-101](/ms-101/#54r.3+55r.1) <span class="fac">[54r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/54r.webp),[55r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/55r.webp)</span>
 
@@ -910,7 +910,7 @@ _Jeder Satz_ kann verneint werden. Und dies zeigt daß für alle Sätze „Wahr�
 
 ### [Ms-102](/ms-102/#1r.2) <span class="fac">[1r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/1r.webp)</span>
 
-Die Bedeutung des Satzes muß durch _ihn und seine Darstellungs_weise auf ja oder nein fixiert sein.
+Die Bedeutung des Satzes muß durch _ihn und seine Darstellungsweise_ auf ja oder nein fixiert sein.
 
 ### [Ms-102](/ms-102/#1r.3) <span class="fac">[1r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/1r.webp)</span>
 
@@ -1096,7 +1096,7 @@ Die Verneinung bezieht sich auf den _fertigen_ Sinn des verneinten Satzes und ni
 
 ### [Ms-102](/ms-102/#15r.5+16r.1) <span class="fac">[15r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/15r.webp),[16r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/16r.webp)</span>
 
-Wenn ein Bild auf die vorhin erwähnte Weise darstellt wasnicht-der-Fall-ist so geschieht dies auch nur dadurch daß es _dasjenige_ darstellt was nicht der Fall _ist_.
+Wenn ein Bild auf die vorhin erwähnte Weise darstellt was-nicht-der-Fall-ist so geschieht dies auch nur dadurch daß es _dasjenige_ darstellt was nicht der Fall _ist_.
 
 ### [Ms-102](/ms-102/#16r.2) <span class="fac">[16r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/16r.webp)</span>
 
@@ -1222,7 +1222,7 @@ Sie sind Verallgemeinerungen und drücken eine unvollständige Kenntnis jener Ge
 
 ### [Ms-102](/ms-102/#23r.4+24r.1) <span class="fac">[23r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/23r.webp),[24r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/24r.webp)</span>
 
-Wenn ich z.B. schwarze & weiße Ballen aus einer Urne ziehe so kann ich nicht vor einem Zug sagen ob ich einen weißen oder schwarzen Ballen ziehen werde da ich hierzu die Naturgesetze nicht genau genug kenne aber _das weiß ich doch_ daß im Falle gleich viel schwarze & weiße Ballen vorhanden sind die Zahlen der gezogenen schwarzen sich der der weißen bei fortgesetztem Ziehen nähern wird, _so_ genau kenne ich die Naturgesetze eben _doch_.
+Wenn ich z.B. schwarze & weiße Ballen aus einer Urne ziehe so kann ich nicht vor einem Zug sagen ob ich einen weißen oder schwarzen Ballen ziehen werde da ich hierzu die Naturgesetze nicht genau genug kenne aber _das weiß ich doch_ daß im Falle gleich viel schwarze & weiße Ballen vorhanden sind die Zahl der gezogenen schwarzen sich der der weißen bei fortgesetztem Ziehen nähern wird, _so_ genau kenne ich die Naturgesetze eben _doch_.
 
 ### [Ms-102](/ms-102/#24r.2) <span class="fac">[24r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/24r.webp)</span>
 
@@ -1294,7 +1294,7 @@ In der Tautologie bildet der Elementarsatz – selbstverständlich – noch imme
 
 ### [Ms-102](/ms-102/#30r.1) <span class="fac">[30r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/30r.webp)</span>
 
-Es ist als projizierten die logischen Konstanten das Bild des Elementarsatzes auf die Wirklichkeit – die dann mit dieser Projektion stimmen oder nichtstimmen kann.
+Es ist als projizierten die logischen Konstanten das Bild des Elementarsatzes auf die Wirklichkeit – die dann mit dieser Projektion stimmen oder nicht-stimmen kann.
 
 Obwohl im einfachen Satz bereits alle logischen Konstanten vorkommen so _muß_ in ihm doch auch sein eigenes Urbild ganz & unzerlegt vorkommen!
 
@@ -1334,7 +1334,7 @@ Projektion des Bildes auf die Wirklichkeit
 
 ![](../graphics/102,32r-2.svg)
 
-WirklichkeitModell (Bild)
+Wirklichkeit Modell (Bild)
 
 (Maxwells Methode der mechanischen Modelle)
 

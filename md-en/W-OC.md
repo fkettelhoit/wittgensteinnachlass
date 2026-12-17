@@ -332,7 +332,7 @@ For it is what we learn when the word is first incorporated into our language.
 
 <span class="series-number">77</span> I might do a multiplication twice, just to be sure, or have someone else check it. But would I check it twenty times, or have twenty people check it? And is _that_ a certain kind of carelessness? Would one really be more certain if one checked it twenty times?!
 
-### [Ms-174](/ms-174/#16v.3.2) <span class="fac">[16v\[3\].2](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/16v.webp)</span>
+### [Ms-174](/ms-174/#16v.3.2) <span class="fac">[16v\[3\].2](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/17r.webp)</span>
 
 <span class="series-number">78</span> And can I give a _reason_ why it isn’t?
 

@@ -30,7 +30,7 @@ Wie unterscheidet sich denn blau von rot? Wir meinen doch nicht, daß das eine d
 
 ### [Ts-214c1](/ts-214c1/#14.2) <span class="fac">[14\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-214c1/14.webp)</span>
 
-Auf die Frage “welcher Unterschied ist denn zwischen blau und rot” möchte man antworten: das eine ist blau, das andere rot. Aber das heißt natürlich nichts und man denkt hier in Wirklichkeit an den Unterschied der Flächen oder Örter, die diese Farben haben. _Sonst nämlich_ hat die Frage _überhaupt_ keinen Sinn.
+Auf die Frage “welcher Unterschied ist denn zwischen blau und rot” möchte man antworten: das eine ist blau, das andre rot. Aber das heißt natürlich nichts und man denkt hier in Wirklichkeit an den Unterschied der Flächen oder Örter, die diese Farben haben. _Sonst nämlich_ hat die Frage _überhaupt_ keinen Sinn.
 
 ### [Ts-214c1](/ts-214c1/#14.3) <span class="fac">[14\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-214c1/14.webp)</span>
 

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="93" height="70" viewBox="0 0 93 70">
+  <title>A, a–p–b</title>
+  <g font-size="21" font-style="italic" text-anchor="middle">
+    <text x="46.5" y="17">A</text>
+    <text x="11" y="61">a</text>
+    <text x="46.5" y="61">p</text>
+    <text x="82" y="61">b</text>
+  </g>
+  <circle cx="46.5" cy="24" r="2.1"/>
+  <path d="M41 27L16 43M52 27L77 43M21 56H35M58 56H72" fill="none" stroke="black" stroke-width="1.7" stroke-linecap="round"/>
+</svg>

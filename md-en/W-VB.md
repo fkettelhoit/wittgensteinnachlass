@@ -406,7 +406,7 @@ Rousseau has something Jewish in his nature.
 
 When it is sometimes said that a person’s philosophy is a matter of temperament, there is also some truth in that. The preference for certain similes is what is called a matter of temperament & far more disagreements turn on it than may at first appear.
 
-### [Ms-154](/ms-154/#20r.2) <span class="fac">[20r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-154/20r.webp)</span>
+### [Ms-154](/ms-154/#22r.2) <span class="fac">[22r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-154/22r.webp)</span>
 
 “Regard this wart as a proper member of your body!” Can one do that, on command?
 
@@ -420,7 +420,7 @@ One can expect such tolerance from an individual person, or that he will rise ab
 
 Power & possession are not _the same_. Although possession also gives us power. If one says that the Jews have no sense of possession, that is presumably compatible with their liking to be rich; for money is for them a particular kind of power, not possession. (For example, I would not like my people to become poor, for I wish them a certain power. And of course I also wish them to use this power properly.)
 
-### [Ms-154](/ms-154/#23r.2+24v.1) <span class="fac">[23r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-154/23r.webp),[24v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-154/24v.webp)</span>
+### [Ms-154](/ms-154/#24r.2+24v.1) <span class="fac">[24r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-154/24r.webp),[24v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-154/24v.webp)</span>
 
 There is definitely a certain affinity between Brahms & Mendelssohn; & by this I do not mean the one that shows itself in individual passages in Brahms’s works that recall passages by Mendelssohn, but one could express the affinity I am talking about by saying that Brahms does with full rigour what Mendelssohn did with half that rigour. Or: Brahms is often Mendelssohn without faults.
 
@@ -428,7 +428,7 @@ There is definitely a certain affinity between Brahms & Mendelssohn; & by this I
 
 Passionately
 
-![](../graphics/154,25r.png)
+![](../graphics/154,25r-en.svg)
 
 That would be the end of a theme that I do not know. It occurred to me today as I was thinking about my work in philosophy & said to myself: “I destroy, I destroy, I destroy –”
 
@@ -442,7 +442,7 @@ Bruckner’s music no longer has anything of the long & narrow (Nordic?) face of
 
 ### [Ms-154](/ms-154/#26v.2+27r.1) <span class="fac">[26v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-154/26v.webp),[27r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-154/27r.webp)</span>
 
-The levelling power of language, which shows itself most starkly in the _dictionary_ & made it possible for _time_ to be personified, which is no less curious than it would be if we had deities of the logical constants.
+The levelling power of language, which shows itself most starkly in the _dictionary_ & which makes it possible for _time_ to have been personified, which is no less curious than it would be if we had deities of the logical constants.
 
 ### [Ms-155](/ms-155/#29r.2+29v.1) <span class="fac">[29r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-155/29r.webp),[29v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-155/29v.webp)</span>
 
@@ -1298,7 +1298,7 @@ As if the meaning were an aura that the word carries over into every kind of use
 
 ### [Ms-127](/ms-127/#82.1) <span class="fac">[82\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/82.webp)</span>
 
-Peace in one’s thoughts.
+Peace in one’s thoughts. That is the goal longed for by someone who philosophizes.
 
 ### [Ms-127](/ms-127/#219.4+220.1) <span class="fac">[219\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/219.webp),[220\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/220.webp)</span>
 
@@ -1514,7 +1514,7 @@ How one can travel through the same little country all one's life, & think that 
 
 To descend into the depths, one does not need to travel far; you can do it in your own back-garden.
 
-### [Ms-131](/ms-131/#186.2+186.1) <span class="fac">[186\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-131/186.webp),[186\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-131/186.webp)</span>
+### [Ms-131](/ms-131/#186.2+187.1) <span class="fac">[186\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-131/186.webp),[187\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-131/187.webp)</span>
 
 03.09.1946
 

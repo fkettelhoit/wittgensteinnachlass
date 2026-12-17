@@ -111,6 +111,8 @@ class Checker(HTMLParser):
                 self.error(line, f'&{name}; in an attribute is not an XML entity (write the '
                                  f'character itself)')
         names = {name for name, _ in attrs}
+        if tag == 'img' and not (dict(attrs).get('src') or '').strip():
+            self.error(line, 'image needs a non-empty src')
         classes = frozenset((dict(attrs).get('class') or '').split())
         if not allowed(self.entries, self.filename, tag, classes, names - {'class'}):
             self.error(line, f'{describe(tag, classes, names - {"class"})} is not in the HTML '

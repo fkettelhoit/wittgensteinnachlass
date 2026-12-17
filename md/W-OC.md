@@ -332,7 +332,7 @@ Denn sie ist das, was wir erlernen, wenn das Wort zuerst in unsrer Sprache einve
 
 <span class="series-number">77</span> Ich werde eine Multiplikation zur Sicherheit vielleicht zweimal rechnen, vielleicht sie von einem Andern nachrechnen lassen. Aber werde ich sie zwanzigmal nachrechnen, oder sie von zwanzig Leuten nachrechnen lassen? Und ist _das_ eine gewisse Fahrlässigkeit? Wäre die Sicherheit bei zwanzigfacher Nachprüfung wirklich größer?!
 
-### [Ms-174](/ms-174/#16v.3.2) <span class="fac">[16v\[3\].2](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/16v.webp)</span>
+### [Ms-174](/ms-174/#16v.3.2) <span class="fac">[16v\[3\].2](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/17r.webp)</span>
 
 <span class="series-number">78</span> Und kann ich dafür einen _Grund_ angeben, daß sie's nicht ist?
 
@@ -844,7 +844,7 @@ Ich will sagen: Daß ich nicht auf dem Mond gewesen bin, steht für mich _ebenso
 
 ### [Ms-175](/ms-175/#3v.3+4r.1) <span class="fac">[3v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/3v.webp),[4r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/4r.webp)</span>
 
-Eine Hypothese, für welche alles, gegen welche nichts spricht, –[unreadable] ist sie dann objektiv wahr? Man kann sie so _nennen_. Aber stimmt sie _unbedingt_ mit den Tatsachen überein? Sie zeigt uns bestenfalls, was “übereinstimmen” heißt. Wir finden es schwierig, sie uns falsch vorzustellen aber auch schwierig, eine Anwendung von ihr zu machen. – – – Mit dieser Frage bewegst Du Dich schon im Kreise.
+Eine Hypothese, für welche alles, gegen welche nichts spricht, – ist sie dann objektiv wahr? Man kann sie so _nennen_. Aber stimmt sie _unbedingt_ mit den Tatsachen überein? Sie zeigt uns bestenfalls, was “übereinstimmen” heißt. Wir finden es schwierig, sie uns falsch vorzustellen aber auch schwierig, eine Anwendung von ihr zu machen. – – – Mit dieser Frage bewegst Du Dich schon im Kreise.
 
 ### [Ms-175](/ms-175/#4v.1) <span class="fac">[4v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/4v.webp)</span>
 
@@ -1122,7 +1122,7 @@ Und von dieser Grundmauer könnte man beinahe sagen, sie werde vom ganzen Haus g
 
 ### [Ms-175](/ms-175/#24r.3) <span class="fac">[24r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/24r.webp)</span>
 
-<span class="series-number">267</span> “Ich habe nicht nur den visuellen Eindruck eines Baumes, sondern ich _weiß_, daß es es ein Baum ist.”
+<span class="series-number">267</span> “Ich habe nicht nur den visuellen Eindruck eines Baumes, sondern ich _weiß_, daß es ein Baum ist.”
 
 ### [Ms-175](/ms-175/#24r.4+24v.1) <span class="fac">[24r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/24r.webp),[24v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/24v.webp)</span>
 
@@ -1958,7 +1958,7 @@ Das Sprachspiel beruht darauf, daß Wörter & Gegenstände wiedererkannt werden.
 
 ### [Ms-176](/ms-176/#31r.1+31v.1) <span class="fac">[31r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/31r.webp),[31v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/31v.webp)</span>
 
-<span class="series-number">460</span> Ich gehe zum Arzt, zeige ihm meine Hand & sage “Das ist eine Hand, nicht …; ich habe sie mir verletzt etc. etc.” Mache ich da nur eine überflüssige Mitteilung? Könnte man z.B. nicht sagen: Angenommen die Worte “Das ist meine Hand’ seien eine Mitteilung – wie konntest Du dann darauf rechnen, daß er die Mitteilung versteht? Ja, wenn es einem Zweifel unterliegt, ‘daß das eine Hand ist’, warum unterliegt da nicht auch einem Zweifel, daß ich ein Mensch bin, der dem Arzt dies mitteilt? – Anderseits kann man sich aber – wenn auch sehr seltsame – Fälle vor stellen wo so eine Erklärung nicht überflüssig ist, oder nur überflüssig aber nicht absurd ist.
+<span class="series-number">460</span> Ich gehe zum Arzt, zeige ihm meine Hand & sage “Das ist eine Hand, nicht …; ich habe sie mir verletzt etc. etc.” Mache ich da nur eine überflüssige Mitteilung? Könnte man z.B. nicht sagen: Angenommen die Worte “Das ist meine Hand’ seien eine Mitteilung – wie konntest Du dann darauf rechnen, daß er die Mitteilung versteht? Ja, wenn es einem Zweifel unterliegt, ‘daß das eine Hand ist’, warum unterliegt da nicht auch einem Zweifel, daß ich ein Mensch bin, der dem Arzt dies mitteilt? – Anderseits kann man sich aber – wenn auch sehr seltsame – Fälle vorstellen wo so eine Erklärung nicht überflüssig ist, oder nur überflüssig aber nicht absurd ist.
 
 ### [Ms-176](/ms-176/#31v.2+32r.1) <span class="fac">[31v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/31v.webp),[32r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/32r.webp)</span>
 
@@ -2808,7 +2808,7 @@ Wenn ich mich in meiner Behauptung irre, so nimmt das dem Sprachspiel nicht sein
 
 <span class="series-number">654</span> 26.04.1951
 
-Aber darauf kann man manches einwenden. – Erstens ist eben “12 × 12 etc.” ein _mathematischer_ Satz & daraus kann man folgern, daß nur solche Sätze in dieser Lage sind. Und wenn diese Folgerung nicht berechtigt ist, so sollte es einen ebenso sichern Satz geben, der vom Vorgang der Rechnung handelt, aber nicht mathematisch ist. – Ich denke an einen Satz etwa dieser Art: “Die Rechnung ‘12 × 12’ wird, wenn Rechenkundige sie ausführen, in der großen Mehrzahl der Fälle ‘144’ ergeben.” Diesen Satz wird niemand bestreiten niemand bestreiten & er ist natürlich kein mathematischer. Aber hat er die Gewißheit des mathematischen?
+Aber darauf kann man manches einwenden. – Erstens ist eben “12 × 12 etc.” ein _mathematischer_ Satz & daraus kann man folgern, daß nur solche Sätze in dieser Lage sind. Und wenn diese Folgerung nicht berechtigt ist, so sollte es einen ebenso sichern Satz geben, der vom Vorgang der Rechnung handelt, aber nicht mathematisch ist. – Ich denke an einen Satz etwa dieser Art: “Die Rechnung ‘12 × 12’ wird, wenn Rechenkundige sie ausführen, in der großen Mehrzahl der Fälle ‘144’ ergeben.” Diesen Satz wird niemand bestreiten & er ist natürlich kein mathematischer. Aber hat er die Gewißheit des mathematischen?
 
 ### [Ms-177](/ms-177/#5v.2) <span class="fac">[5v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-177/5v.webp)</span>
 
@@ -2880,7 +2880,7 @@ Aber das stimmt nicht. Ich könnte z.B. gleich nach Tisch, ohne es zu wissen, ei
 
 ### [Ms-177](/ms-177/#9r.3+9v.1+10r.1) <span class="fac">[9r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-177/9r.webp),[9v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-177/9v.webp),[10r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-177/10r.webp)</span>
 
-<span class="series-number">671</span> Ich fliege von hier nach einem Weltteil, wo die Menschen nur unbestimmte, oder wo sie gar keine Nachricht von der Möglichkeit des Fliegens haben. Ich sage ihnen, ich sei soeben von … zu ihnen geflogen. Sie fragen mich, ob ich mich irren könnte. – Sie haben offenbar eine falsche Vorstellung davon, wie die Sache vor sich geht. (Wenn ich in eine Kiste gepackt würde, wäre es möglich, daß ich mich über die Art des Transportes irrte. Sage ich ihnen einfach, ich könne mich nicht irren, so wird sie das vielleicht nicht überzeugen; wohl aber wenn ich ihnen den Vorgang beschreibe. Sie werden dann die Möglichkeit eines _Irrtums_ gewiß nicht in Frage ziehen. Dabei könnten sie aber – auch wenn sie mir trauen – glauben, ich habe geträumt, oder ein _Zauber_ habe mir das eingebildet.
+<span class="series-number">671</span> Ich fliege von hier nach einem Weltteil, wo die Menschen nur unbestimmte, oder wo sie gar keine Nachricht von der Möglichkeit des Fliegens haben. Ich sage ihnen, ich sei soeben von … zu ihnen geflogen. Sie fragen mich, ob ich mich irren könnte. – Sie haben offenbar eine falsche Vorstellung davon, wie die Sache vor sich geht. (Wenn ich in eine Kiste gepackt würde, wäre es möglich, daß ich mich über die Art des Transportes irrte.) Sage ich ihnen einfach, ich könne mich nicht irren, so wird sie das vielleicht nicht überzeugen; wohl aber wenn ich ihnen den Vorgang beschreibe. Sie werden dann die Möglichkeit eines _Irrtums_ gewiß nicht in Frage ziehen. Dabei könnten sie aber – auch wenn sie mir trauen – glauben, ich habe geträumt, oder ein _Zauber_ habe mir das eingebildet.
 
 ### [Ms-177](/ms-177/#10r.2) <span class="fac">[10r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-177/10r.webp)</span>
 

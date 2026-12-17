@@ -70,7 +70,7 @@ To give names is to label things; but how does one label impressions.
 
 ### [Ms-148](/ms-148/#2r.5) <span class="fac">[2r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/2r.webp)</span>
 
-<img class="math math-block" src="../math/9d753035294857e0.svg" alt="\begin{array}{ll} &amp; {\scriptstyle\text{das auge \&amp; der wald}}\\ \mathbf{A} &amp; \\ {\;\;\scriptstyle\mathbf{A}} &amp; \end{array}" style="display:block;width:9.592em;height:4.050em">
+<img class="math math-block" src="../math/9d753035294857e0-en.svg" alt="\begin{array}{ll} &amp; {\scriptstyle\text{the eye \&amp; the wood}}\\ \mathbf{A} &amp; \\ {\;\;\scriptstyle\mathbf{A}} &amp; \end{array}" style="display:block;width:9.189em;height:4.050em">
 
 The masculine _a_ & the feminine _a_.
 
@@ -274,7 +274,7 @@ Suppose one said: “One can only put a hat on it indirectly”. Then I would as
 
 The difficulty is that we feel that we have said something about the nature of pain when we say that one person can't have another person's pain. Perhaps we shouldn't be inclined to say that we had anything physiological or even psychological but something metapsychological metaphysical. Something about the essence, nature, of pain as opposed to its causal connections to other phenomena.
 
-### [Ms-148](/ms-148/#32r.3+32r.1) <span class="fac">[32r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/32r.webp),[32r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/32r.webp)</span>
+### [Ms-148](/ms-148/#32r.3+32v.1) <span class="fac">[32r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/32r.webp),[32v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/32v.webp)</span>
 
 It seems to us, say, as if it were not false but nonsensical to say “I feel his pain”, but as if this were so as a result of the nature of pain, the person etc. As if, therefore, that statement were in the end nevertheless a statement about the nature of things. So we speak, say, of an asymmetry in our form of expression & take this to be a mirror-image of the essence of things.
 
@@ -344,7 +344,7 @@ Another point that belongs here is that we do not ordinarily experience our visu
 
 ### [Ms-148](/ms-148/#34v.3) <span class="fac">[34v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/34v.webp)</span>
 
-The ‘if-sensation’. Compare with the ‘table-sensation’. There is the question “What's the tablesensation like” & the answer is a picture of a table. In what sense is the if-sensation analogous to the table-sensation? Is there a description of this sensation & _what do we call a description of it_. Putting the gestures instead of the sensation means just giving the nearest rough description there is of the Experience.
+The ‘if-sensation’. Compare with the ‘table-sensation’. There is the question “What's the table-sensation like” & the answer is a picture of a table. In what sense is the if-sensation analogous to the table-sensation? Is there a description of this sensation & _what do we call a description of it_. Putting the gestures instead of the sensation means just giving the nearest rough description there is of the Experience.
 
 ### [Ms-148](/ms-148/#34v.4+35r.1+35v.1+36r.1+36v.1) <span class="fac">[34v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/34v.webp),[35r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/35r.webp),[35v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/35v.webp),[36r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/36r.webp),[36v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/36v.webp)</span>
 
@@ -370,7 +370,7 @@ I had had to describe my own, not B's, training. Would I then also have said: �
 
 ### [Ms-148](/ms-148/#37v.1+38r.1) <span class="fac">[37v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/37v.webp),[38r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/38r.webp)</span>
 
-13\) We imagine that the expression “I can't see what you see” has been given sense by explaining it to mean: “I can't see what you see being in a different position relative to the object we are looking at”, or “ … having not as good eyes as you”, or “ … having found as in … that B sees something which we don't though we look at the same Object.” etc. I can't see your afterimage might be explained to mean I can't see what you see if I close my eyes meaning you say you see a red circle, I see a yellow one. 14) Identity of physical objects, of shapes, colours, dreams, toothache. 15) (The object we see) The physical Object & its appearance. Form of expression: different views of the same physical object are different objects seen. We ask “What do you see” & he can either answer “a chair”, or „this” (& draw the particular view of the chair). So we are now inclined to say that each man sees a different object & one which no other person sees, for even if they look at the same chair from the same spot it may appear different to them & the objects before the other mind's eye I can't look at. 16) (I can't know whether he sees anything at all or only behaves as I do when I see something.) There seems to be an undoubted asymmetry in the use of the word “to see” (& all words relating to personal experience). One can state this in the way that “I know when I see something by just seeing it, without hearing what I say or observing the rest of my behaviour whereas I know _that_ he sees & _what_ he sees only by observing his behaviour, i.e. indirectly”. a) There is a mistake in this [unreadable]: I know what I see because I see it”. What does it mean to know that. b) It is true to say that my reason for saying that I see is not the observation of my behaviour. But this is a grammatical proposition c) It seems to be an imperfection that I can only know – – –. But this is just the way we use the word – – –. – Could we then … if we could? Certainly.
+13\) We imagine that the expression “I can't see what you see” has been given sense by explaining it to mean: “I can't see what you see being in a different position relative to the object we are looking at”, or “ … having not as good eyes as you”, or “ … having found as in … that B sees something which we don't though we look at the same Object.” etc. I can't see your afterimage might be explained to mean I can't see what you see if I close my eyes meaning you say you see a red circle, I see a yellow one. 14) Identity of physical objects, of shapes, colours, dreams, toothache. 15) (The object we see) The physical Object & its appearance. Form of expression: different views of the same physical object are different objects seen. We ask “What do you see” & he can either answer “a chair”, or „this” (& draw the particular view of the chair). So we are now inclined to say that each man sees a different object & one which no other person sees, for even if they look at the same chair from the same spot it may appear different to them & the objects before the other mind's eye I can't look at. 16) (I can't know whether he sees anything at all or only behaves as I do when I see something.) There seems to be an undoubted asymmetry in the use of the word “to see” (& all words relating to personal experience). One can state this in the way that “I know when I see something by just seeing it, without hearing what I say or observing the rest of my behaviour whereas I know _that_ he sees & _what_ he sees only by observing his behaviour, i.e. indirectly”. a) There is a mistake in this arg: “I know what I see because I see it”. What does it mean to know that. b) It is true to say that my reason for saying that I see is not the observation of my behaviour. But this is a grammatical proposition c) It seems to be an imperfection that I can only know – – –. But this is just the way we use the word – – –. – Could we then … if we could? Certainly.
 
 ### [Ms-148](/ms-148/#38r.2+38v.1) <span class="fac">[38r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/38r.webp),[38v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/38v.webp)</span>
 
@@ -532,7 +532,7 @@ We so long see the facts about the usage of our words crookedly as long as we ar
 
 ### [Ms-148](/ms-148/#43r.8+43v.1) <span class="fac">[43r\[8\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/43r.webp),[43v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/43v.webp)</span>
 
-As long as you use the picture indirectdirect in this case you can't trust yourself about judging the grammatical situation rightly otherwise.
+As long as you use the picture indirect-direct in this case you can't trust yourself about judging the grammatical situation rightly otherwise.
 
 ### [Ms-148](/ms-148/#43v.2) <span class="fac">[43v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/43v.webp)</span>
 
@@ -864,7 +864,7 @@ The person who paints his memories.
 
 ### [Ms-149](/ms-149/#3v.8+4r.1) <span class="fac">[3v\[8\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/3v.webp),[4r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/4r.webp)</span>
 
-It reminds one misleadingly of: “as soon as even he had learnt enough of their language the stranger informed his hosts of …” [→ ]
+It reminds one misleadingly of: “as soon as even he had learnt enough of their language the stranger informed his hosts of …” [→](/ms-149/#4r.5)
 
 ### [Ms-149](/ms-149/#4r.2) <span class="fac">[4r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/4r.webp)</span>
 
@@ -1562,7 +1562,7 @@ Isn't what you reproach me of as though you said: “In your language you're onl
 
 ### [Ms-149](/ms-149/#31v.2) <span class="fac">[31v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/31v.webp)</span>
 
-How am I to describe the way the child learns the word ‘toothache’ – like this? The child sometimes has toothache it moans & holds its cheek, the grown-ups say “ …” etc.. Or: The child sometimes moans & holds its cheek, – the grownups “ …”? Does the first description say something superfluous or false or does the second leave out something essential? Both descriptions are correct.
+How am I to describe the way the child learns the word ‘toothache’ – like this? The child sometimes has toothache it moans & holds its cheek, the grown-ups say “ …” etc.. Or: The child sometimes moans & holds its cheek, – the grown-ups “ …”? Does the first description say something superfluous or false or does the second leave out something essential? Both descriptions are correct.
 
 ### [Ms-149](/ms-149/#31v.3) <span class="fac">[31v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/31v.webp)</span>
 
@@ -1872,7 +1872,7 @@ The situation in which we are inclined to say “I must have gone mad!”
 
 ### [Ms-149](/ms-149/#44r.2) <span class="fac">[44r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/44r.webp)</span>
 
-“But we could always call a colourimpression ‘red’ & stick to this application!”
+“But we could always call a colour-impression ‘red’ & stick to this application!”
 
 ### [Ms-149](/ms-149/#44r.3) <span class="fac">[44r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/44r.webp)</span>
 
@@ -1984,7 +1984,7 @@ If I speak of a description of _my_ sense datum I don't _mean_ to give a particu
 
 ### [Ms-149](/ms-149/#47v.4) <span class="fac">[47v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/47v.webp)</span>
 
-It must be a serious & deepseated disease of language (one might also say ‘of thought’) which makes me say: “Of course this ↗) is what's really seen”.
+It must be a serious & deep-seated disease of language (one might also say ‘of thought’) which makes me say: “Of course this ↗) is what's really seen”.
 
 ### [Ms-149](/ms-149/#47v.5) <span class="fac">[47v\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/47v.webp)</span>
 

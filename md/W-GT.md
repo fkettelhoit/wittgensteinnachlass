@@ -2,7 +2,7 @@
 
 <details>
 
-<summary>1914–1916, 272 remarks, Ms-101, Ms-102, Ms-103</summary>
+<summary>1914–1916, 274 remarks, Ms-101, Ms-102, Ms-103</summary>
 
 <img class="viz" src="/viz/W-GT.svg">
 
@@ -100,7 +100,7 @@ Dieser Dienst ist mir in so fern angenehm als ich dadurch der Bosheit der Kamera
 
 Es geht! – Nur Mut! – Arbeite viel.
 
-### [Ms-101](/ms-101/#17v.2) <span class="fac">[17v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/17v.webp)</span>
+### [Ms-101](/ms-101/#17v.2+18v.1) <span class="fac">[17v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/17v.webp),[18v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/18v.webp)</span>
 
 05.09.1914
 
@@ -124,25 +124,25 @@ Erfuhr heute früh daß Lemberg von den Russen besetzt sei. Jetzt weiß ich daß
 
 Viel zu tun. Trotzdem ziemlich gearb. Ohne bestimmten Erfolg aber nicht in der gewissen hoffnungslosen Stimmung.
 
-### [Ms-101](/ms-101/#20v.4) <span class="fac">[20v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/20v.webp)</span>
+### [Ms-101](/ms-101/#20v.4+21v.1) <span class="fac">[20v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/20v.webp),[21v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/21v.webp)</span>
 
 12.09.1914
 
 Die Nachrichten werden immer schlechter. Heute nacht wird strenge Bereitschaft sein. Ich arbeite täglich mehr oder weniger und recht zuversichtlich. Immer wieder sage ich mir im Geiste die Worte Tolstois vor: „Der Mensch ist _ohnmächtig_ im Fleische aber _frei_ durch den Geist.” Möge der Geist in mir sein! Nachmittag hörte der Leutnant Schüsse in der Nähe. Ich wurde sehr aufgeregt. Wahrscheinlich werden wir alarmiert werden. Wie werde ich mich benehmen wenn es zum Schießen kommt? Ich fürchte mich nicht davor erschossen zu werden aber davor meine Pflicht nicht ordentlich zu erfüllen. Gott gebe mir Kraft! Amen. Amen. Amen.
 
-### [Ms-101](/ms-101/#21v.2) <span class="fac">[21v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/21v.webp)</span>
+### [Ms-101](/ms-101/#21v.2+22v.1) <span class="fac">[21v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/21v.webp),[22v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/22v.webp)</span>
 
 13.09.1914
 
 Heute in aller Früh verließen wir das Schiff mit allem was darauf war. Die Russen sind uns auf den Fersen. Habe furchtbare Szenen miterlebt. Seit 30 Stunden nicht geschlafen; fühle mich sehr schwach und sehe keine äußere Hoffnung. Wenn es mit mir jetzt zu Ende geht so möge ich einen guten Tod sterben, eingedenk meiner selbst. Möge ich mich nie selbst verlieren.
 
-### [Ms-101](/ms-101/#22v.2) <span class="fac">[22v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/22v.webp)</span>
+### [Ms-101](/ms-101/#22v.2+23v.1) <span class="fac">[22v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/22v.webp),[23v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/23v.webp)</span>
 
 15.09.1914
 
 Vorgestern nachts furchtbare Szenen: fast alle Leute besoffen. Gestern wieder auf die Goplana zurück die in den Dunajec gefahren wurde. Gestern & vorgestern nicht gearbeitet. Versuchte vergeblich, meinem Kopf war die ganz Sache fremd. Die Russen sind uns auf den Fersen. Wir sind in unmittelbarer Nähe des Feindes. Bin guter Stimmung, habe wieder gearbeitet. Am besten kann ich jetzt arbeiten während ich Kartoffeln schäle. Melde mich immer freiwillig dazu. Es ist für mich dasselbe was das Linsenschleifen für Spinoza war. Mit dem Leutnant stehe ich viel kühler als früher. Aber nur Mut! „Wen der Genius nicht verläßt – – – –”! Gott mit mir! Jetzt wäre mir Gelegenheit gegeben ein anständiger Mensch zu sein denn ich stehe vor dem Tod Aug in Auge. Möge der Geist mich erleuchten.
 
-### [Ms-101](/ms-101/#23v.2) <span class="fac">[23v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/23v.webp)</span>
+### [Ms-101](/ms-101/#23v.2+24v.1) <span class="fac">[23v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/23v.webp),[24v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/24v.webp)</span>
 
 16.09.1914
 
@@ -156,7 +156,7 @@ Der Geist ist noch bei mir aber ob er mich nicht in der äußersten Not verlasse
 
 Auch diese Nacht ruhig vorüber gegangen. Hatte Wache. Wir sollen die Weichsel hinauf nach Krakau fahren. Die Grenze soll ganz von Kosaken besetzt sein also sind wir wahrscheinlich hin. Nur _eines_ ist von Nöten! Gestern früh hat der Leutnant das Schiff verlassen und ist bis heute mittag noch nicht zurückgekommen. Niemand weiß was wir tun sollen und es mangelt sogar an Geld zum Einkaufen von Essen: Ich bin aber noch immer guter Dinge und werde es hoffentlich bleiben. Denke immer wieder daran wie ich mich aufrecht erhalten kann.
 
-### [Ms-101](/ms-101/#24v.3) <span class="fac">[24v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/24v.webp)</span>
+### [Ms-101](/ms-101/#24v.3+25v.1+26v.1) <span class="fac">[24v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/24v.webp),[25v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/25v.webp),[26v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/26v.webp)</span>
 
 18.09.1914
 
@@ -170,7 +170,7 @@ Sollte leuchten und mußte jeden Moment befürchten daß der Scheinwerfer ausgeh
 
 Nach Krakau. Gestern abends mußte ich auf einem anderen Schiff bei der Arbeit bis 11 Uhr leuchten. In der Nacht sehr kalt. Wir mußten in Stiefeln schlafen. Schlecht geschlafen. Schon seit 4 Tagen habe ich meine Kleider & Schuhe nicht ausgezogen. Aber das darf nichts machen. — Ich kann nicht umhin mich davor zu fürchten was mit mir in Krakau geschehen wird. Ich weiß ich sollte mir darüber keine Sorge machen, aber ich fühle mich so müde daß ich mich vor jeder Anstrengung fürchte. —!
 
-### [Ms-101](/ms-101/#26v.3) <span class="fac">[26v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/26v.webp)</span>
+### [Ms-101](/ms-101/#26v.3+27v.1) <span class="fac">[26v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/26v.webp),[27v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/27v.webp)</span>
 
 20.09.1914
 
@@ -180,7 +180,7 @@ zu widersetzen! Denn die Bosheit der Menschen schlägt einem jedes Mal eine Wund
 
 Die Russen sind von der Grenze soweit vertrieben worden daß wir bis jetzt noch nicht belästigt worden sind.
 
-### [Ms-101](/ms-101/#27v.2) <span class="fac">[27v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/27v.webp)</span>
+### [Ms-101](/ms-101/#27v.2+28v.1) <span class="fac">[27v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/27v.webp),[28v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/28v.webp)</span>
 
 21.09.1914
 
@@ -226,7 +226,7 @@ Etwas gearbeitet. Man erwartet eine Belagerung von Krakau. Wenn sie eintritt so 
 
 29.09.1914
 
-Heute morgen einen Korporal in's Spital gebracht der an Ruhr erkrankt ist. Hier kommen jetzt viel Ruhrfälle vor. Es wird mir eigentümlich zu Mute wenn ich denke was ich in diesem Krieg noch alles erleben müssen werde. Gearbeitet aber ohne Erfolg. Ich sehe noch immer nicht klar und habe keinen Überblick. Ich sehe Einzelheiten ohne zu wissen wie sie sich in das Ganze einfügen werden. Darum auch fühle ich jedes neue Problem als eine Bürde. Während ein klarer Überblick zeigen müßte daß jedes Problem _das Hauptpr_oblem ist und der Anblick der Hauptfragen ermattet nicht sondern er stärkt! Abends nicht ohne Erfolg gearbeitet. Nur Mut! —
+Heute morgen einen Korporal in's Spital gebracht der an Ruhr erkrankt ist. Hier kommen jetzt viel Ruhrfälle vor. Es wird mir eigentümlich zu Mute wenn ich denke was ich in diesem Krieg noch alles erleben müssen werde. Gearbeitet aber ohne Erfolg. Ich sehe noch immer nicht klar und habe keinen Überblick. Ich sehe Einzelheiten ohne zu wissen wie sie sich in das Ganze einfügen werden. Darum auch fühle ich jedes neue Problem als eine Bürde. Während ein klarer Überblick zeigen müßte daß jedes Problem _das Hauptproblem_ ist und der Anblick der Hauptfragen ermattet nicht sondern er stärkt! Abends nicht ohne Erfolg gearbeitet. Nur Mut! —
 
 ### [Ms-101](/ms-101/#31v.2) <span class="fac">[31v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/31v.webp)</span>
 
@@ -246,19 +246,19 @@ Gestern mußte ich mich am Vormittag hinlegen und den ganzen Tag liegenbleiben d
 
 Ziemlich viel gearb.. Nicht ganz ohne Erfolg. Es ist noch immer unbestimmt was mit mir geschehen wird, ob ich auf dem Schiff bleibe oder nicht etc. etc..
 
-### [Ms-101](/ms-101/#31v.5) <span class="fac">[31v\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/31v.webp)</span>
+### [Ms-101](/ms-101/#31v.5+32v.1) <span class="fac">[31v\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/31v.webp),[32v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/32v.webp)</span>
 
 03.10.1914
 
 Es ist heute die Bestimmung getroffen worden daß die ganze alte Mannschaft dieses Schiffes, mit Ausnahme von 4 Mann darunter _ich_, das Schiff verlassen soll. Dies ist mir nicht unangenehm. Von Zuhause erhielt ich heute eine Kiste worin warme Wäsche, Tee, Zwieback & Schokolade war. Also gerade als ob die liebe Mama sie geschickt hätte; _aber keine_ Nachricht! Ist Mama tot? Und schickt man mir darum keine Nachricht?? Fast nicht gearbeitet.
 
-### [Ms-101](/ms-101/#32v.2) <span class="fac">[32v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/32v.webp)</span>
+### [Ms-101](/ms-101/#32v.2+33v.1) <span class="fac">[32v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/32v.webp),[33v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/33v.webp)</span>
 
 04.10.1914
 
 Gestern abends noch etwas gearb.. Erhielt heute eine Karte die Mama an mich am 9. des vorigen Monats geschrieben hat. Sie enthält nichts Wichtiges. Meine Arbeit ist nach kurzem Aufschwung heute wieder ins Stocken geraten. Ziemlich viel gearbeitet aber ohne Hoffnung. In den nächsten Tagen sollen wir wieder nach Rußland fahren. Unser neuer Kommandant, ein Oberleutnant, gefällt mir nicht recht obwohl ich ihn nur flüchtig gesehen habe.
 
-### [Ms-101](/ms-101/#33v.2) <span class="fac">[33v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/33v.webp)</span>
+### [Ms-101](/ms-101/#33v.2+34v.1) <span class="fac">[33v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/33v.webp),[34v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/34v.webp)</span>
 
 05.10.1914
 
@@ -270,19 +270,19 @@ Heute erhielt ich einen Brief von Keynes der über Norwegen an's hiesige Regimen
 
 Gestern ziemlich viel gearb.. Der Mensch darf nicht vom Zufall abhängen. Weder von günstigen noch von ungünstigen. Gestern kam der neue Kommandant auf's Schiff. — Jetzt schicken sie Leute von der Beleuchtungsabteilung hierher auf's Schiff die beim Reflektor herumpatzen. Sorge dich nicht!! Soeben kam Befehl nach Rußland abzufahren. Also wird es wieder ernst! Gott mit mir.
 
-### [Ms-101](/ms-101/#34v.3) <span class="fac">[34v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/34v.webp)</span>
+### [Ms-101](/ms-101/#34v.3+35v.1) <span class="fac">[34v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/34v.webp),[35v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/35v.webp)</span>
 
 07.10.1914
 
 Die Nacht durch nach Rußland gefahren; fast gar nicht geschlafen, Dienst beim Scheinwerfer etc. Wir sollen bald in's Feuer kommen. Der Geist mit mir. Hier in Szczucin hören wir daß die Russen noch 80 Kilometer weit entfernt seien aber wir haben Anzeichen daß hier in der Nähe schon etwas los ist. Wir stehen in der Mündung der Wisloka (abends). Es ist mir eisig kalt – von innen. Ich habe jenes gewisse Gefühl: wenn ich mich nur noch einmal ausschlafen könnte ehe die Geschichte anfängt. ——! Besseres Befinden. Wenig gearb.. Ich verstehe es noch immer nicht meine Pflicht nur zu tun weil es meine Pflicht ist und meinen ganzen Menschen für das geistige Leben zu reservieren. Ich kann in einer Stunde sterben, ich kann in zwei Stunden sterben, ich kann in einem Monat sterben oder erst in ein paar Jahren; ich kann es nicht wissen & nichts dafür oder dagegen tun: _So ist dies Leben_. Wie muß ich also leben um in jenem Augenblick zu bestehen. Im Guten & Schönen zu leben bis das Leben von selbst aufhört.
 
-### [Ms-101](/ms-101/#35v.2) <span class="fac">[35v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/35v.webp)</span>
+### [Ms-101](/ms-101/#35v.2+36v.1) <span class="fac">[35v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/35v.webp),[36v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/36v.webp)</span>
 
 08.10.1914
 
 Fahren weiter gegen Sandomierz zu. Die Nacht war ruhig; _ich sehr_ müde & schlief fest. Stehen jetzt bei Tarnobrzeg & fahren in anderthalb Stunden gegen Sandomierz. Wenn ich müde bin & mir ist kalt dann verliere ich leider bald den Mut das Leben zu ertragen wie es ist. Aber ich bemühe mich ihn nicht zu verlieren. —. Jede Stunde des leiblichen Wohlergehens ist eine Gnade.
 
-### [Ms-101](/ms-101/#36v.2) <span class="fac">[36v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/36v.webp)</span>
+### [Ms-101](/ms-101/#36v.2+37v.1) <span class="fac">[36v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/36v.webp),[37v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/37v.webp)</span>
 
 09.10.1914
 
@@ -294,7 +294,7 @@ Ruhige Nacht. In der Ferne fortwährender Kanonendonner. Stehen noch immer bei T
 
 Ruhige Nacht. Früh die Kanonade wieder aufgenommem. Sollen jetzt weiter nach Zawichost fahren. Stehen in Nadbrzezie. Ich schlafe gerade an der Wand der Kajüte unseres Kommandanten und habe ein Gespräch der Zugsführer mit ihm belauscht: Wir sollen den Übergang über die Weichsel für die Deutschen formieren helfen. Er sagte wir hätten kein Artilleriefeuer sondern nur Infanteriefeuer zu erwarten. Viel gearb. aber ohne positiven Erfolg. Es ist mir als läge mir ein Gedanke schon fast auf der Zunge. —!
 
-### [Ms-101](/ms-101/#37v.3) <span class="fac">[37v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/37v.webp)</span>
+### [Ms-101](/ms-101/#37v.3+38v.1) <span class="fac">[37v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/37v.webp),[38v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/38v.webp)</span>
 
 11.10.1914
 
@@ -302,7 +302,7 @@ Ruhige Nacht. — Trage die „Darlegung des
 
 Evangeliums” von Tolstoi _immer_ mit mir herum, wie einen Talisman. Ich belausche wieder ein Gespräch unseres Kommandanten mit dem eines anderen Schiffes: heute sollen wir hier in Nadbrzezie bleiben und erst morgen vielleicht hinunter fahren. Soeben erlausche ich die Nachricht daß Antwerpen gefallen ist! Und irgendwo haben unsere Truppen eine große Schlacht gewonnen. Die Gnade die ich genieße indem ich jetzt denken & arbeiten kann ist unbeschreiblich. Ich muß Gleichgültigkeit gegen die Schwierigkeiten des _äußeren_ Lebens erlangen. Heute nacht sollen wir nach Zawichost fahren um Truppen & Material zu landen; wir müssen gerade vor die russischen Stellungen hinfahren. Gott mit mir. —.
 
-### [Ms-101](/ms-101/#38v.2) <span class="fac">[38v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/38v.webp)</span>
+### [Ms-101](/ms-101/#38v.2+39v.1+40v.1) <span class="fac">[38v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/38v.webp),[39v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/39v.webp),[40v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/40v.webp)</span>
 
 12.10.1914
 
@@ -336,13 +336,13 @@ Ruhige Nacht. Onaniere jetzt etwa einmal in 1½ Wochen. Arbeite wenig manuell, a
 
 Früh um 8 nach Szczucin gefahren um Geschütze zu holen.
 
-### [Ms-101](/ms-101/#42v.4) <span class="fac">[42v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/42v.webp)</span>
+### [Ms-101](/ms-101/#42v.4+43v.1) <span class="fac">[42v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/42v.webp),[43v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/43v.webp)</span>
 
 17.10.1914
 
 Gestern _sehr_ viel gearb.; der Knoten zog sich immer mehr zusammen aber ich fand keine Lösung. Abends blieben wir bei Baranow stehen & fahren jetzt um 6 p.m. weiter nach Szczucin. — Ob mir der erlösende Gedanke kommen wird? ob er kommen wird??!! — Gestern & heute onaniert. — Abends in Szczucin angekommen wo wir die Nacht über stehen bleiben werden. _Sehr_ viel gearbeitet. Bin davon etwas angegriffen. _Sehr_ viel Material angehäuft ohne es ordnen zu können. Aber diesen Andrang von Material halte ich für ein gutes Zeichen. Erinnere dich _wie_ groß die Gnade der Arbeit ist! —.
 
-### [Ms-101](/ms-101/#43v.2) <span class="fac">[43v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/43v.webp)</span>
+### [Ms-101](/ms-101/#43v.2+44v.1) <span class="fac">[43v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/43v.webp),[44v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/44v.webp)</span>
 
 18.10.1914
 
@@ -384,7 +384,7 @@ Fahren jetzt, vormittags, nach Tarnobrzeg. Arbeite _sehr_ fleißig aber noch ohn
 
 Schlecht geschlafen. (Zu wenig Bewegung!). Unser Kommandant ist sehr mäßig; hochmütig unfreundlich & behandelt jeden als seinen Diener. Nachm. nach Tarnobrzeg wo wir diese Nacht bleiben. Sehr viel gearb. zwar noch ohne Erfolg aber mit viel Zuversicht. Ich _belagere_ jetzt mein Problem. —.
 
-### [Ms-101](/ms-101/#46v.4) <span class="fac">[46v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/46v.webp)</span>
+### [Ms-101](/ms-101/#46v.4+47v.1+48v.1) <span class="fac">[46v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/46v.webp),[47v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/47v.webp),[48v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/48v.webp)</span>
 
 25.10.1914
 
@@ -402,13 +402,13 @@ Früh gegen Szczucin. Fahren den ganzen Tag über. Habe Kopfschmerzen & bin müd
 
 Früh gegen Szczucin weiter gefahren. Sehr viel gearb.. Heute nacht habe ich Wachdienst. —.
 
-### [Ms-101](/ms-101/#48v.4) <span class="fac">[48v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/48v.webp)</span>
+### [Ms-101](/ms-101/#48v.4+49v.1+50v.1) <span class="fac">[48v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/48v.webp),[49v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/49v.webp),[50v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/50v.webp)</span>
 
 28.10.1914
 
 Vor- & nachmittag wegen sehr großer Müdigkeit fast unfähig zu arbeiten. Schlief in der Nacht so gut wie nichts. Der größte Teil der Mannschaft war besoffen so daß meine Wache recht unangenehm war. Fuhren früh gegen Sandomierz. Auf dem Wege brach ein Schaufelrad. Wir müssen nach Krakau von einem anderen Schiff geschleppt werden. Auf der Fahrt nach Krakau. Erhielt heute viel Post u.a. die _traurige_ Nachricht daß Paul schwer verwundet & in russischer Gefangenschaft ist – Gott sei Dank in guter Pflege. Die arme, arme Mama!!! — —. — Auch von Ficker & der Jolles liebe Nachricht. Endlich einen Brief aus Norwegen worin Draegni mich um 1000 Kronen bittet. Aber ob ich sie ihm senden kann? Jetzt wo Norwegen sich unseren Feinden angeschlossen hat!!! Dies ist übrigens auch eine furchtbar traurige Tatsache. Immer wieder muß ich an den armen Paul denken der so plötzlich _um seinen Beruf gekommen ist_! Wie furchtbar. Welche Philosophie würde es bedürfen darüber hinweg zu kommen! Wenn dies überhaupt anders als durch Selbstmord geschehen kann!! — Konnte nicht viel arbeiten, arbeite aber mit Zuversicht. ——. Dein Wille geschehe. — —.
 
-### [Ms-101](/ms-101/#50v.2) <span class="fac">[50v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/50v.webp)</span>
+### [Ms-101](/ms-101/#50v.2+51v.1) <span class="fac">[50v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/50v.webp),[51v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/51v.webp)</span>
 
 29.10.1914
 
@@ -1695,3 +1695,11 @@ Gott wird helfen.
 ### [Ms-103](/ms-103/#52v.1) <span class="fac">[52v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/52v.webp)</span>
 
 Bin deprimiert. Allein allein! Gott sei Dank: Loos lebt.
+
+### [Ms-103](/ms-103/#55v.1) <span class="fac">[55v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/55v.webp)</span>
+
+Unter Schmerzen:
+
+### [Ms-103](/ms-103/#55v.2) <span class="fac">[55v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/55v.webp)</span>
+
+Manches Gute im Großen im einzelnen aber schlecht.

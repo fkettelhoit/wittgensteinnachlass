@@ -1312,7 +1312,7 @@ Expressions like “a = a”, or expressions deduced from these are neither elem
 
 ### [Ts-204](/ts-204/#20r.5) <span class="fac">[20r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/20r.webp)</span>
 
-<span class="series-number">4.27</span> With regard to the existence and non-existence of n states of affairs there are <img class="math math-inline" src="../math/c805b41267fa1e9b.svg" alt="\sum\limits&#95;{\nu=0}^{n}\nu\binom{n}{\nu}" style="width:3.395em;height:2.409em;vertical-align:-0.640em;margin:-0.311em 0 -0.378em"> possibilities.
+<span class="series-number">4.27</span> With regard to the existence and non-existence of n states of affairs there are <img class="math math-inline" src="../math/f0ddffc388a6b0c2.svg" alt="\sum\limits&#95;{\nu=0}^{n}\binom{n}{\nu}" style="width:2.878em;height:2.409em;vertical-align:-0.640em;margin:-0.311em 0 -0.378em"> possibilities.
 
 It is possible for all combinations of states of affairs to exist, and the others not to exist.
 
@@ -1326,9 +1326,9 @@ It is possible for all combinations of states of affairs to exist, and the other
 
 ### [Ts-204](/ts-204/#20r.8) <span class="fac">[20r\[8\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/20r.webp)</span>
 
-<span class="series-number">4.31</span> The truth-possibilities can be presented by schemata of the following kind (“W” means “true”, “F” “false”. The rows of W’s and F’s under the row of the elementary propositions mean their truth-possibilities in an easily intelligible symbolism):
+<span class="series-number">4.31</span> The truth-possibilities can be presented by schemata of the following kind (“T” means “true”, “F” “false”. The rows of T’s and F’s under the row of the elementary propositions mean their truth-possibilities in an easily intelligible symbolism):
 
-<img class="math math-block" src="../math/ec892c32b78a283a.svg" alt="\begin{array}{c|c|c} p &amp; q &amp; r \\ \hline W &amp; W &amp; W \\ F &amp; W &amp; W \\ W &amp; F &amp; W \\ W &amp; W &amp; F \\ F &amp; F &amp; W \\ F &amp; W &amp; F \\ W &amp; F &amp; F \\ F &amp; F &amp; F \end{array}\begin{array}{ccc}  &amp;  &amp;  \end{array}\begin{array}{c|c} p &amp; q \\ \hline W &amp; W \\ F &amp; W \\ W &amp; F \\ F &amp; F \end{array}\begin{array}{ccc}  &amp;  &amp;  \end{array}\begin{array}{l} p \\ \hline W \\ F \end{array}" style="display:block;width:18.090em;height:12.546em">
+<img class="math math-block" src="../math/ec892c32b78a283a-en.svg" alt="\begin{array}{c|c|c} p &amp; q &amp; r \\ \hline T &amp; T &amp; T \\ F &amp; T &amp; T \\ T &amp; F &amp; T \\ T &amp; T &amp; F \\ F &amp; F &amp; T \\ F &amp; T &amp; F \\ T &amp; F &amp; F \\ F &amp; F &amp; F \end{array}\begin{array}{ccc}  &amp;  &amp;  \end{array}\begin{array}{c|c} p &amp; q \\ \hline T &amp; T \\ F &amp; T \\ T &amp; F \\ F &amp; F \end{array}\begin{array}{ccc}  &amp;  &amp;  \end{array}\begin{array}{l} p \\ \hline T \\ F \end{array}" style="display:block;width:16.020em;height:12.546em">
 
 ### [Ts-204](/ts-204/#21r.1) <span class="fac">[21r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/21r.webp)</span>
 
@@ -1344,11 +1344,11 @@ It is possible for all combinations of states of affairs to exist, and the other
 
 ### [Ts-204](/ts-204/#21r.4) <span class="fac">[21r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/21r.webp)</span>
 
-<span class="series-number">4.42</span> With regard to the agreement and disagreement of a proposition with the truth-possibilities of n elementary propositions there are <img class="math math-inline" src="../math/fbd6b27e57d1c554.svg" alt="\sum\limits&#95;{0}^{m}\mu\left(\stack{m}{\mu}\right)" style="width:3.849em;height:2.409em;vertical-align:-0.640em;margin:-0.311em 0 -0.378em"> = L<sub>n</sub> possibilities.
+<span class="series-number">4.42</span> With regard to the agreement and disagreement of a proposition with the truth-possibilities of n elementary propositions there are <img class="math math-inline" src="../math/008fa5eea6a248f8.svg" alt="\sum\limits&#95;{\mu=0}^{m}\binom{m}{\mu}" style="width:3.091em;height:2.590em;vertical-align:-0.640em;margin:-0.311em 0 -0.559em"> possibilities. <img class="math math-inline" src="../math/94ccc8cbfd6716a3.svg" alt="(m=\sum\limits&#95;{\nu=0}^{n}\binom{n}{\nu})" style="width:5.820em;height:2.409em;vertical-align:-0.640em;margin:-0.311em 0 -0.378em">
 
 ### [Ts-204](/ts-204/#21r.5) <span class="fac">[21r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/21r.webp)</span>
 
-<span class="series-number">4.43</span> Agreement with the truth-possibilities can be expressed by co-ordinating with them in the schema the mark “W” (true).
+<span class="series-number">4.43</span> Agreement with the truth-possibilities can be expressed by co-ordinating with them in the schema the mark “T” (true).
 
 Absence of this mark means disagreement.
 
@@ -1362,31 +1362,31 @@ The proposition is the expression of its truth-conditions.
 
 ### [Ts-204](/ts-204/#21r.7) <span class="fac">[21r\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/21r.webp)</span>
 
-<span class="series-number">4.44</span> The sign which arises from the co-ordination of that mark “W” with the truth-possibilities is a propositional sign.
+<span class="series-number">4.44</span> The sign which arises from the co-ordination of that mark “T” with the truth-possibilities is a propositional sign.
 
 ### [Ts-204](/ts-204/#21r.8) <span class="fac">[21r\[8\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/21r.webp)</span>
 
-<span class="series-number">4.441</span> It is clear that to the complex of the signs “F” and “W” no object (or complex of objects) corresponds; any more than to horizontal and vertical lines or to brackets. – There are no “logical objects”.
+<span class="series-number">4.441</span> It is clear that to the complex of the signs “F” and “T” no object (or complex of objects) corresponds; any more than to horizontal and vertical lines or to brackets. – There are no “logical objects”.
 
-Something analogous holds of course for all signs, which express the same as the schemata of “W” and “F”.
+Something analogous holds of course for all signs, which express the same as the schemata of “T” and “F”.
 
 ### [Ts-204](/ts-204/#21r.9+22r.1) <span class="fac">[21r\[9\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/21r.webp),[22r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/22r.webp)</span>
 
 <span class="series-number">4.442</span> For example:
 
-<span class="pre-block-punct">“</span><img class="math math-block" src="../math/19abf6d4bc17ba77.svg" alt="\begin{array}{c|c||c} p &amp; q &amp; \\ \hline\hline W &amp; W &amp; W \\ \hline F &amp; W &amp; W \\ \hline W &amp; F &amp;  \\ \hline F &amp; F &amp; W \\ \hline \end{array}" style="display:block;width:6.317em;height:7.223em"><span class="post-block-punct">”</span>
+<span class="pre-block-punct">“</span><img class="math math-block" src="../math/19abf6d4bc17ba77-en.svg" alt="\begin{array}{c|c||c} p &amp; q &amp; \\ \hline\hline T &amp; T &amp; T \\ \hline F &amp; T &amp; T \\ \hline T &amp; F &amp;  \\ \hline F &amp; F &amp; T \\ \hline \end{array}" style="display:block;width:5.282em;height:7.223em"><span class="post-block-punct">”</span>
 
 is a propositional sign. (Frege’s assertion sign “⊢” is logically altogether meaningless; in Frege (and Russell) it only shows that these authors hold as true the propositions marked in this way. “⊢” belongs therefore to the propositional structure no more than does the number of the proposition. A proposition cannot possibly assert of itself that it is true.)
 
 If the sequence of the truth-possibilities in the schema is once for all determined by a rule of combination, then the last column is by itself an expression of the truth-conditions. If we write this column as a row the propositional sign becomes:
 
-“(W W – W) (p, q)” or more plainly “(W W F W) (p, q)”
+“(T T – T) (p, q)” or more plainly “(T T F T) (p, q)”
 
 (The number of places in the left-hand bracket is determined by the number of terms in the right-hand bracket.)
 
 ### [Ts-204](/ts-204/#22r.2) <span class="fac">[22r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/22r.webp)</span>
 
-<span class="series-number">4.45</span> For n elementary propositions there are <img class="math math-inline" src="../math/1379320491c8f7f1.svg" alt="\sum&#95;{o}^{m}\mu\left(\stack{m}{\mu}\right)" style="width:4.482em;height:1.686em;vertical-align:-0.593em;margin:-0.013em 0 -0.000em"> possible groups of truth-conditions.
+<span class="series-number">4.45</span> For n elementary propositions there are <img class="math math-inline" src="../math/008fa5eea6a248f8.svg" alt="\sum\limits&#95;{\mu=0}^{m}\binom{m}{\mu}" style="width:3.091em;height:2.590em;vertical-align:-0.640em;margin:-0.311em 0 -0.559em"> possible groups of truth-conditions.
 
 The groups of truth-conditions which belong to the truth-possibilities of a number of elementary propositions can be ordered in a series.
 
@@ -1484,7 +1484,7 @@ That there is a general form of proposition is proved by the fact that there can
 
 ### [Ts-204](/ts-204/#24r.8+25r.1) <span class="fac">[24r\[8\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/24r.webp),[25r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/25r.webp)</span>
 
-<span class="series-number">5.02</span> It is natural to confuse the arguments of functions with the indices of names. For I recognize the meaning of the sign containing it from the argument just as much as from the index. In Russell’s “<img class="math math-inline math-stacked" src="../math/471beaa05c623a4b.svg" alt="{+}&#95;{c}" style="width:1.131em;height:0.708em;vertical-align:-0.158em">”, for example, “c” is an index which indicates that the whole sign is the addition sign for cardinal numbers. But this way of symbolizing depends on arbitrary agreement, and one could choose a simple sign instead of “<img class="math math-inline math-stacked" src="../math/471beaa05c623a4b.svg" alt="{+}&#95;{c}" style="width:1.131em;height:0.708em;vertical-align:-0.158em">”: but in “~p” “p” is not an index but an argument; the sense of “~p” _cannot_ be understood, unless the sense of “p” has previously been understood. (In the name Julius Cæsar, Julius is an index. The index is always part of a description of the object to whose name we attach it, e.g. _The_ Cæsar of the Julian gens.) The confusion of argument and index is, if I am not mistaken, at the root of Frege’s theory of the meaning of propositions and functions.
+<span class="series-number">5.02</span> It is natural to confuse the arguments of functions with the indices of names. For I recognize from the argument, just as much as from the index, the meaning of the sign containing them. In Russell’s “<img class="math math-inline math-stacked" src="../math/471beaa05c623a4b.svg" alt="{+}&#95;{c}" style="width:1.131em;height:0.708em;vertical-align:-0.158em">”, for example, “c” is an index which indicates that the whole sign is the addition sign for cardinal numbers. But this way of symbolizing depends on arbitrary agreement, and one could choose a simple sign instead of “<img class="math math-inline math-stacked" src="../math/471beaa05c623a4b.svg" alt="{+}&#95;{c}" style="width:1.131em;height:0.708em;vertical-align:-0.158em">”: but in “~p” “p” is not an index but an argument; the sense of “~p” _cannot_ be understood, unless the sense of “p” has previously been understood. (In the name Julius Cæsar, Julius is an index. The index is always part of a description of the object to whose name we attach it, e.g. _The_ Cæsar of the Julian gens.) The confusion of argument and index is, if I am not mistaken, at the root of Frege’s theory of the meaning of propositions and functions.
 
 For Frege the propositions of logic were names and their arguments the indices of these names.
 
@@ -1498,7 +1498,7 @@ That is the foundation of the theory of probability.
 
 <span class="series-number">5.101</span> The truth-functions of every number of elementary propositions can be written in a schema of the following kind:
 
-<img class="math math-block" src="../math/4089f1ac25d70adc.svg" alt="\begin{array}{lll}\text{(W\ W\ W\ W)}(p,q) &amp; \text{Tautologie} &amp; \text{(Wenn }p\text{ so }q\text{ und wenn }q\text{ so }p\text{)}\\\text{(F\ W\ W\ W)}(p,q) &amp; \text{in Worten:} &amp; \text{Nicht beides: }p\text{ und }q\\\text{(W\ F\ W\ W)}(p,q) &amp; \text{„ „ :} &amp; \text{Wenn }q\text{, so }p\\\text{(W\ W\ F\ W)}(p,q) &amp; \text{„ „ :} &amp; \text{Wenn }p\text{, so }q\\\text{(W\ W\ W\ F)}(p,q) &amp; \text{„ „ :} &amp; p\text{ oder }q\\\text{(F\ F\ W\ W)}(p,q) &amp; \text{„ „ :} &amp; \text{Nicht }q\\\text{(F\ W\ F\ W)}(p,q) &amp; \text{„ „ :} &amp; \text{Nicht }p\\\text{(F\ W\ W\ F)}(p,q) &amp; \text{„ „ :} &amp; p\text{ oder }q\text{, aber nicht beide.}\\\text{(W\ F\ F\ W)}(p,q) &amp; \text{„ „ :} &amp; \text{Wenn }p\text{, so }q\text{ und wenn }q\text{, so }p\\\text{(W\ F\ W\ F)}(p,q) &amp; \text{„ „ :} &amp; p\\\text{(W\ W\ F\ F)}(p,q) &amp; \text{„ „ :} &amp; q\\\text{(F\ F\ F\ W)}(p,q) &amp; \text{„ „ :} &amp; \text{Weder }p\text{ noch }q\\\text{(F\ F\ W\ F)}(p,q) &amp; \text{„ „ :} &amp; p\text{ und nicht }q\\\text{(F\ W\ F\ F)}(p,q) &amp; \text{„ „ :} &amp; q\text{ und nicht }p\\\text{(W\ F\ F\ F)}(p,q) &amp; \text{„ „ :} &amp; q\text{ und }p\\\text{(F\ F\ F\ F)}(p,q) &amp; \text{Kontradiktion} &amp; \text{(}p\text{ und nicht }p\text{ und }q\text{ und nicht }q\text{)}\end{array}" style="display:block;width:31.716em;height:22.673em">
+<img class="math math-block" src="../math/ce5afcabcd46af58-en.svg" alt="\begin{array}{lll}\text{(T\ T\ T\ T)}(p,q) &amp; \text{Tautology} &amp; \text{(If }p\text{ then }p\text{ and if }q\text{ then }q\text{)}\\\text{(F\ T\ T\ T)}(p,q) &amp; \text{in words:} &amp; \text{Not both: }p\text{ and }q\\\text{(T\ F\ T\ T)}(p,q) &amp; \text{“ “ :} &amp; \text{If }q\text{, then }p\\\text{(T\ T\ F\ T)}(p,q) &amp; \text{“ “ :} &amp; \text{If }p\text{, then }q\\\text{(T\ T\ T\ F)}(p,q) &amp; \text{“ “ :} &amp; p\text{ or }q\\\text{(F\ F\ T\ T)}(p,q) &amp; \text{“ “ :} &amp; \text{Not }q\\\text{(F\ T\ F\ T)}(p,q) &amp; \text{“ “ :} &amp; \text{Not }p\\\text{(F\ T\ T\ F)}(p,q) &amp; \text{“ “ :} &amp; p\text{ or }q\text{, but not both.}\\\text{(T\ F\ F\ T)}(p,q) &amp; \text{“ “ :} &amp; \text{If }p\text{, then }q\text{ and if }q\text{, then }p\\\text{(T\ F\ T\ F)}(p,q) &amp; \text{“ “ :} &amp; p\\\text{(T\ T\ F\ F)}(p,q) &amp; \text{“ “ :} &amp; q\\\text{(F\ F\ F\ T)}(p,q) &amp; \text{“ “ :} &amp; \text{Neither }p\text{ nor }q\\\text{(F\ F\ T\ F)}(p,q) &amp; \text{“ “ :} &amp; p\text{ and not }q\\\text{(F\ T\ F\ F)}(p,q) &amp; \text{“ “ :} &amp; q\text{ and not }p\\\text{(T\ F\ F\ F)}(p,q) &amp; \text{“ “ :} &amp; q\text{ and }p\\\text{(F\ F\ F\ F)}(p,q) &amp; \text{Contradiction} &amp; \text{(}p\text{ and not }p\text{ and }q\text{ and not }q\text{)}\end{array}" style="display:block;width:28.188em;height:22.673em">
 
 Those truth-possibilities of its truth-arguments, which verify the proposition, I shall call its _truth-grounds_.
 
@@ -1610,11 +1610,11 @@ Contradiction is the external limit of the propositions, tautology their substan
 
 ### [Ts-204](/ts-204/#27r.7) <span class="fac">[27r\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/27r.webp)</span>
 
-<span class="series-number">5.15</span> If <img class="math math-inline math-stacked" src="../math/ada5f96d6cd4a6ba.svg" alt="{W}&#95;{r}" style="width:1.302em;height:0.856em;vertical-align:-0.156em"> is the number of the truth-grounds of the proposition “r”, <img class="math math-inline math-stacked" src="../math/6d757ac1c7673552.svg" alt="{W}&#95;{\text{rs}}" style="width:1.606em;height:0.864em;vertical-align:-0.164em"> the number of those truth-grounds of the proposition “s” which are at the same time truth-grounds of “r”, then we call the ratio <img class="math math-inline math-stacked" src="../math/efb2b6239d3efffe.svg" alt="{W}&#95;{\text{rs}}:{W}&#95;{r}" style="width:3.714em;height:0.864em;vertical-align:-0.164em"> the measure of the _probability_ which the proposition “r” gives to the proposition “s”.
+<span class="series-number">5.15</span> If <img class="math math-inline math-stacked" src="../math/ada5f96d6cd4a6ba-en.svg" alt="{T}&#95;{r}" style="width:0.969em;height:0.848em;vertical-align:-0.156em"> is the number of the truth-grounds of the proposition “r”, <img class="math math-inline math-stacked" src="../math/6d757ac1c7673552-en.svg" alt="{T}&#95;{\text{rs}}" style="width:1.273em;height:0.856em;vertical-align:-0.164em"> the number of those truth-grounds of the proposition “s” which are at the same time truth-grounds of “r”, then we call the ratio <img class="math math-inline math-stacked" src="../math/efb2b6239d3efffe-en.svg" alt="{T}&#95;{\text{rs}}:{T}&#95;{r}" style="width:3.048em;height:0.856em;vertical-align:-0.164em"> the measure of the _probability_ which the proposition “r” gives to the proposition “s”.
 
 ### [Ts-204](/ts-204/#27r.8) <span class="fac">[27r\[8\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/27r.webp)</span>
 
-<span class="series-number">5.151</span> Suppose in a schema like that above in [→ № 5.101] <img class="math math-inline math-stacked" src="../math/ada5f96d6cd4a6ba.svg" alt="{W}&#95;{r}" style="width:1.302em;height:0.856em;vertical-align:-0.156em"> is the number of the “W”’s in the proposition r, <img class="math math-inline" src="../math/1e394736d75f1ab7.svg" alt="W&#95;{rs}" style="width:1.577em;height:0.858em;vertical-align:-0.158em"> the number of those “W”’s in the proposition s, which stand in the same columns as “W”’s of the proposition r; then the proposition r gives to the proposition s the probability <img class="math math-inline" src="../math/95dc2e2bc8e9a517.svg" alt="W&#95;{rs}:W&#95;{r}" style="width:3.685em;height:0.858em;vertical-align:-0.158em">.
+<span class="series-number">5.151</span> Suppose in a schema like that above in [→ № 5.101] <img class="math math-inline math-stacked" src="../math/ada5f96d6cd4a6ba-en.svg" alt="{T}&#95;{r}" style="width:0.969em;height:0.848em;vertical-align:-0.156em"> is the number of the “T”s in the proposition r, <img class="math math-inline" src="../math/1e394736d75f1ab7-en.svg" alt="T&#95;{rs}" style="width:1.244em;height:0.850em;vertical-align:-0.158em"> the number of those “T”s in the proposition s, which stand in the same columns as “T”s of the proposition r; then the proposition r gives to the proposition s the probability <img class="math math-inline" src="../math/95dc2e2bc8e9a517-en.svg" alt="T&#95;{rs}:T&#95;{r}" style="width:3.019em;height:0.850em;vertical-align:-0.158em">.
 
 ### [Ts-204](/ts-204/#27r.9) <span class="fac">[27r\[9\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/27r.webp)</span>
 
@@ -1938,7 +1938,7 @@ Signs which serve _one_ purpose are logically equivalent, signs which serve _no_
 
 ### [Ts-204](/ts-204/#34r.5) <span class="fac">[34r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/34r.webp)</span>
 
-<span class="series-number">5.5</span> Every truth-function is a result of the successive application of the operation (-----W) (ξ, ....) to elementary propositions.
+<span class="series-number">5.5</span> Every truth-function is a result of the successive application of the operation (-----T) (ξ, ....) to elementary propositions.
 
 This operation denies all the propositions in the right-hand bracket and I call it the negation of these propositions.
 
@@ -1958,7 +1958,7 @@ We _may_ distinguish 3 kinds of description: 1) Direct enumeration. In this case
 
 ### [Ts-204](/ts-204/#34r.7) <span class="fac">[34r\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/34r.webp)</span>
 
-<span class="series-number">5.502</span> Therefore I write instead of “(– – –W)(ξ,…)”, “<img class="math math-inline math-stacked" src="../math/a651cfb90ab95fec.svg" alt="N(\overline{\xi})" style="width:2.192em;height:1.277em;vertical-align:-0.226em">”.
+<span class="series-number">5.502</span> Therefore I write instead of “(– – –T)(ξ,…)”, “<img class="math math-inline math-stacked" src="../math/a651cfb90ab95fec.svg" alt="N(\overline{\xi})" style="width:2.192em;height:1.277em;vertical-align:-0.226em">”.
 
 <img class="math math-inline math-stacked" src="../math/a651cfb90ab95fec.svg" alt="N(\overline{\xi})" style="width:2.192em;height:1.277em;vertical-align:-0.226em"> is the negation of all the values of the propositional variable ξ.
 
@@ -2148,7 +2148,9 @@ A composite soul would not be a soul any longer.
 
 <span class="series-number">5.5423</span> To perceive a complex means to perceive that its constituents are combined in such and such a way.
 
-This perhaps also explains why the figure ␣
+This perhaps also explains why the figure
+
+![](../graphics/104,93.svg)
 
 can be seen in two ways as a cube; and all similar phenomena. For we really see two different facts.
 
@@ -2220,7 +2222,7 @@ The hierarchies are and must be independent of reality.
 
 ### [Ts-204](/ts-204/#40r.5) <span class="fac">[40r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/40r.webp)</span>
 
-<span class="series-number">5.5563</span> All propositions of our colloquial language are actually, just as they are, logically completely in order. That simplest thing which we ought to give here is not a likeness of the truth but the complete truth itself.
+<span class="series-number">5.5563</span> All propositions of our colloquial language are actually, just as they are, logically completely in order. – That simplest thing which we ought to give here is not a likeness of the truth but the complete truth itself.
 
 (Our problems are not abstract but perhaps the most concrete that there are.)
 
@@ -2274,7 +2276,7 @@ That the world is _my_ world shows itself in the fact that the limits of _the_ l
 
 <span class="series-number">5.631</span> The thinking, presenting subject; there is no such thing.
 
-If I wrote a book “The world as I found it”, I should also have therein to report on my body and say which members obey my will and which do not, etc. This then would be a method of isolating the subject or rather of showing that in an important sense there is no subject: that is to say, of it alone in this book mention could _not_ be made.
+If I wrote a book “The world as I found it”, I should also have therein to report on my body and say which members obey my will and which do not, etc. This then would be a method of isolating the subject or rather of showing that in an important sense there is no subject: that is to say, of it alone in this book mention could _not_ be made. –
 
 ### [Ts-204](/ts-204/#41r.5) <span class="fac">[41r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/41r.webp)</span>
 
@@ -2292,7 +2294,7 @@ And from nothing _in the field of sight_ can it be concluded that it is seen by 
 
 <span class="series-number">5.6331</span> For the field of sight has not a form like this:
 
-![](../graphics/204,41r.svg)
+![](../graphics/204,41r-en.svg)
 
 ### [Ts-204](/ts-204/#41r.8) <span class="fac">[41r\[8\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/41r.webp)</span>
 
@@ -2414,27 +2416,27 @@ In order that propositions connected together in a definite way may give a tauto
 
 ### [Ts-202](/ts-202/#43ar.1+43av.1-relocated) <span class="fac">[43ar\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-202/43ar.webp),[43av\[1\]-relocated](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-202/43av.webp)</span>
 
-<span class="series-number">6.1203</span> In order to recognize a tautology as such, we can, in cases in which no sign of generality occurs in the tautology, make use of the following intuitive method: I write instead of “p”, “q”, “r”, etc., “WpF”, “WqF”, “WrF”, etc. The truth-combinations I express by brackets, e.g.:
+<span class="series-number">6.1203</span> In order to recognize a tautology as such, we can, in cases in which no sign of generality occurs in the tautology, make use of the following intuitive method: I write instead of “p”, “q”, “r”, etc., “TpF”, “TqF”, “TrF”, etc. The truth-combinations I express by brackets, e.g.:
 
-<span class="pre-block-punct">“</span>![](../graphics/202,43ar-1.svg)<span class="post-block-punct">”</span>
+<span class="pre-block-punct">“</span>![](../graphics/202,43ar-1-en.svg)<span class="post-block-punct">”</span>
 
 and the co-ordination of the truth or falsity of the whole proposition with the truth-combinations of the truth-arguments by lines in the following way
 
-<span class="pre-block-punct">“</span>![](../graphics/202,43ar-2.svg)<span class="post-block-punct">”</span>
+<span class="pre-block-punct">“</span>![](../graphics/202,43ar-2-en.svg)<span class="post-block-punct">”</span>
 
 This sign, for example, would therefore present the proposition p⊃q. Now I will proceed to inquire whether such a proposition as ~(p.~p) (The Law of Contradiction) is a tautology. The form “~ξ” is written in our notation
 
-<span class="pre-block-punct">“</span>![](../graphics/202,43av-1.svg)<span class="post-block-punct">”</span>
+<span class="pre-block-punct">“</span>![](../graphics/202,43av-1-en.svg)<span class="post-block-punct">”</span>
 
 ; the form “ξ.η” thus:
 
-![](../graphics/202,43av-2.svg)<span class="post-block-punct">.</span>
+![](../graphics/202,43av-2-en.svg)<span class="post-block-punct">.</span>
 
 Hence the proposition ~(p.~q) runs thus:
 
-![](../graphics/202,43av-3.svg)<span class="post-block-punct">.</span>
+![](../graphics/202,43av-3-en.svg)<span class="post-block-punct">.</span>
 
-If here we put “p” instead of “q” and examine the combination of the outermost W and F with the innermost, it is seen that the truth of the whole proposition is co-ordinated with _all_ the truth-combinations of its argument, its falsity with none of the truth-combinations.
+If here we put “p” instead of “q” and examine the combination of the outermost T and F with the innermost, it is seen that the truth of the whole proposition is co-ordinated with _all_ the truth-combinations of its argument, its falsity with none of the truth-combinations.
 
 ### [Ts-204](/ts-204/#43r.8) <span class="fac">[43r\[8\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/43r.webp)</span>
 
@@ -2706,7 +2708,9 @@ It is exactly analogous for space. When, for example, we say that neither of two
 
 ### [Ts-204](/ts-204/#50r.2) <span class="fac">[50r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/50r.webp)</span>
 
-<span class="series-number">6.36111</span> The Kantian problem of the right and left hand which cannot be made to cover one another already exists in the plane, and even in one-dimensional space, ␣
+<span class="series-number">6.36111</span> The Kantian problem of the right and left hand which cannot be made to cover one another already exists in the plane, and even in one-dimensional space,
+
+![](../graphics/202,50r.svg)
 
 where the two congruent figures a and b cannot be made to cover one another without moving them out of this space. The right and left hand are in fact completely congruent. And the fact that they cannot be made to cover one another has nothing to do with it.
 

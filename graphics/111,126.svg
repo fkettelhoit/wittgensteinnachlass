@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="342" height="86" viewBox="0 0 342 86">
+  <title>1,2 · 3,4 · 2,5 · 5,6 · 7,8</title>
+  <g font-size="16" text-anchor="middle">
+    <text x="15" y="52">1,2</text>
+    <text x="70" y="17">3,4</text>
+    <text x="145" y="21">2,5</text>
+    <text x="223" y="21">5,6</text>
+    <text x="311" y="28">7,8</text>
+    <text x="184" y="75" font-size="19">(<tspan font-style="italic">x</tspan> + <tspan font-style="italic">y</tspan>)² = · · · · = <tspan font-style="italic">x</tspan>² + 2<tspan font-style="italic">xy</tspan> + <tspan font-style="italic">y</tspan>²</text>
+  </g>
+  <path d="M37 50L69 56M89 23L108 42M146 30L142 46M224 30L211 48M298 36L276 54" stroke="black" stroke-width="1.5" stroke-linecap="round"/>
+</svg>

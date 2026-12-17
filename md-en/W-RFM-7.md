@@ -350,7 +350,7 @@ I may want to endow my calculus with a certain kind of foresight. It does not ma
 
 ### [Ms-124](/ms-124/#59.3+60.1) <span class="fac">[59\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/59.webp),[60\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/60.webp)</span>
 
-The idea of mechanizing mathematics. The fashion of the axiomatic system.
+The idea of mechanizing mathematics. The fashion for the axiomatic system.
 
 ### [Ms-124](/ms-124/#60.4+61.1) <span class="fac">[60\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/60.webp),[61\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/61.webp)</span>
 
@@ -444,7 +444,7 @@ Let us assume that R.’s contradiction had never been discovered. Well—is it 
 
 ### [Ms-124](/ms-124/#69.2) <span class="fac">[69\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/69.webp)</span>
 
-And what if one found the contradiction, but did not get upset about it any further, & perhaps decided that no conclusions should be drawn from it? (As no one draws conclusions from the ‘liar’.) Would that have been an obvious mistake?
+And what if one found the contradiction, but did not get upset about it any further, & perhaps decided that no conclusions should be drawn from it? (As indeed no one draws conclusions from the ‘liar’.) Would that have been an obvious mistake?
 
 ### [Ms-124](/ms-124/#69.3+70.1) <span class="fac">[69\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/69.webp),[70\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/70.webp)</span>
 
@@ -572,7 +572,7 @@ In calculation, _there are no_ causal connections, only the connections of the p
 
 And it makes no difference to this that we check the proof figure by going through the calculation in order to acknowledge it. That we are therefore tempted to say that we let it come about through a psychological experiment. Because the mental process is not investigated psychologically during calculation.
 
-### [Ms-124](/ms-124/#82.4+85.1) <span class="fac">[82\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/82.webp),[85\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/85.webp)</span>
+### [Ms-124](/ms-124/#82.4+83.1) <span class="fac">[82\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/82.webp),[83\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/83.webp)</span>
 
 02.07.1941
 
@@ -624,7 +624,7 @@ Why, then, are we inclined to call _this_ problem simply a ‘mathematical’ on
 
 ### [Ms-124](/ms-124/#86.2+87.1) <span class="fac">[86\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/86.webp),[87\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/87.webp)</span>
 
-It may seem as though mathematics here is a science that conducts experiments with _units_—experiments in which the nature of the units does not matter, that is, whether they are peas, glass marbles, lines, etc. – It only finds out what applies to _all_ of them. So nothing about their melting point, but that 2 and 2 of them make 4. And the problem of Wall No. 1 is precisely a mathematical one, i.e.: it can be solved by _this_ kind of experiment. – And what does the mathematical experiment consist of? Well, in placing & moving things, drawing lines, writing down expressions, sentences, etc. And one must not be bothered by the fact that the outward appearance of these experiments does not resemble that of physical & chemical ones, etc. [They are simply of a different kind.] There is only one difficulty here: the process is easy enough to see and describe—but _how_ is it to be regarded as an experiment? Which is the head and which the foot of the experiment here? What are the conditions of the experiment, and what is its result? Is the result the outcome of the calculation, or the image of the calculation, or the assent (whatever that may consist of) of the person calculating?
+It may seem as though mathematics here is a science that conducts experiments with _units_—experiments in which the nature of the units does not matter, that is, whether they are peas, glass marbles, lines, etc. – It only finds out what applies to _all_ of them. So nothing about their melting point, but that 2 and 2 of them make 4. And the problem of Wall No. 1 is precisely a mathematical one, i.e.: it can be solved by _this_ kind of experiment. – And what does the mathematical experiment consist of? Well, in placing & moving things, drawing lines, writing down expressions, sentences, etc. And one must not be bothered by the fact that the outward appearance of these experiments does not resemble that of physical & chemical ones, etc. They are simply of a different kind. There is only one difficulty here: the process is easy enough to see and describe—but _how_ is it to be regarded as an experiment? Which is the head and which the foot of the experiment here? What are the conditions of the experiment, and what is its result? Is the result the outcome of the calculation, or the image of the calculation, or the assent (whatever that may consist of) of the person calculating?
 
 ### [Ms-124](/ms-124/#87.2) <span class="fac">[87\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/87.webp)</span>
 
@@ -1454,7 +1454,7 @@ Someone counts apples in a box; he counts to 100. Another says: “so there are 
 
 <span class="series-number">64</span> An area, divided into a number of strips, is observed by several people. The colours of the strips change, all
 
-![](../graphics/124,172.svg)
+![](../graphics/124,172-en.svg)
 
 at the same time, every minute. _Now_ the colours are: red, green, blue, black, black, blue. It is observed: red ∙ blue ⊃ black ․⊃․ white It is also observed: ~ green ⊃ ~ white and someone draws the conclusion: ~ green ⊃ red ∙ blue ∙ ~ black And these implications are ‘material implications’ in Russell’s sense.
 
@@ -1462,15 +1462,15 @@ at the same time, every minute. _Now_ the colours are: red, green, blue, black, 
 
 But can the fact that
 
-r ․ b ⊃ s ․⊃․ w,
+r ․ bl ⊃ bk ․⊃․ w,
 
-really be _observed_? Doesn’t one observe _combinations of colours_, for example, that r ∙ b ∙ s ∙ w; & then derive that sentence? But when observing an area, can someone not be entirely focused on the question of whether it will turn green, or not green; & if he then sees: ~g, must he then pay attention to the particular colour of the area? And could one not be entirely focused on the aspect r ∙ b ⊃ s ․⊃․ w? For example, if one had been trained to consider the area only from this perspective, forgetting everything else. (Under certain circumstances, it might be irrelevant to people whether objects are red or green; what matters is whether they possess one of these colours or a third. And in this case, there might be a colour word for “red or green.”)
+really be _observed_? Doesn’t one observe _combinations of colours_, for example, that r ∙ bl ∙ bk ∙ w; & then derive that sentence? But when observing an area, can someone not be entirely focused on the question of whether it will turn green, or not green; & if he then sees: ~g, must he then pay attention to the particular colour of the area? And could one not be entirely focused on the aspect r ∙ bl ⊃ bk ․⊃․ w? For example, if one had been trained to consider the area only from this perspective, forgetting everything else. (Under certain circumstances, it might be irrelevant to people whether objects are red or green; what matters is whether they possess one of these colours or a third. And in this case, there might be a colour word for “red or green.”)
 
 ### [Ms-124](/ms-124/#174.2) <span class="fac">[174\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/174.webp)</span>
 
 If, however, one can observe that
 
-r ∙ b ⊃ s ․⊃․ w
+r ∙ bl ⊃ bk ․⊃․ w
 
 &
 
@@ -1478,7 +1478,7 @@ r ∙ b ⊃ s ․⊃․ w
 
 then one can also observe, & not just infer, that
 
-~g ⊃ r ∙ b ∙ ~s.
+~g ⊃ r ∙ bl ∙ ~bk.
 
 ### [Ms-124](/ms-124/#175.1) <span class="fac">[175\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/175.webp)</span>
 
@@ -1504,9 +1504,9 @@ Remember that a rhombus, when viewed as a diamond, does not look like a parallel
 
 He had, for example, figures in front of him, such as these:
 
-![](../graphics/124,177-1.svg)
+![](../graphics/124,177-1-en.svg)
 
-![](../graphics/124,177-2.svg)
+![](../graphics/124,177-2-en.svg)
 
 ![](../graphics/124,177-3.svg)
 

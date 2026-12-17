@@ -626,7 +626,7 @@ Hold a drawing of a face upside down & you cannot recognize the expression of th
 
 ### [Ms-144](/ms-144/#28v.1) <span class="fac">[28v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-144/28v.webp)</span>
 
-Figure a) <img class="graphic graphic-inline" src="../graphics/144,28v-1.svg" alt="" style="width:1.431em;height:2.279em;vertical-align:-0.640em;margin:-0.309em 0 -0.249em"> is the reversal of figure b) <img class="graphic graphic-inline" src="../graphics/144,28v-2.svg" alt="" style="width:1.431em;height:2.279em;vertical-align:-0.640em;margin:-0.309em 0 -0.249em">, as figure c) <img class="math math-inline math-drawing" src="../math/d2ad9738e820c070.svg" alt="“Freude” in mirror writing, boxed" style="width:3.274em;height:0.950em;vertical-align:-0.122em"> is the reversal of d) <img class="math math-inline math-drawing" src="../math/b37852609f8fd3ee.svg" alt="Freude, boxed" style="width:3.274em;height:0.950em;vertical-align:-0.122em">. But the difference between my impressions of c & d is of a different kind – I would like to say – from that between my impressions of a & b. (For example, d looks neater than c. Compare a remark by Lewis Carroll.) d is easy to copy, c difficult.
+Figure a) <img class="graphic graphic-inline" src="../graphics/144,28v-1.svg" alt="" style="width:1.431em;height:2.279em;vertical-align:-0.640em;margin:-0.309em 0 -0.249em"> is the reversal of figure b) <img class="graphic graphic-inline" src="../graphics/144,28v-2.svg" alt="" style="width:1.431em;height:2.279em;vertical-align:-0.640em;margin:-0.309em 0 -0.249em">, as figure c) <img class="math math-inline math-drawing" src="../math/d2ad9738e820c070-en.svg" alt="“Joy” in mirror writing, boxed" style="width:1.635em;height:1.175em;vertical-align:-0.383em"> is the reversal of d) <img class="math math-inline math-drawing" src="../math/b37852609f8fd3ee-en.svg" alt="Joy, boxed" style="width:1.635em;height:1.175em;vertical-align:-0.383em">. But the difference between my impressions of c & d is of a different kind – I would like to say – from that between my impressions of a & b. (For example, d looks neater than c. Compare a remark by Lewis Carroll.) d is easy to copy, c difficult.
 
 ### [Ms-144](/ms-144/#28v.2) <span class="fac">[28v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-144/28v.webp)</span>
 
@@ -764,9 +764,9 @@ This is seeing! _In what way_ is it seeing?
 
 ### [Ms-144](/ms-144/#32v.3) <span class="fac">[32v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-144/32v.webp)</span>
 
-“The phenomenon at first strikes one as strange, but a physiological explanation will certainly be found for it.” – Our problem is not causal but conceptual.
+“The phenomenon at first strikes one as strange, but a physiological explanation for it will certainly be found.” – Our problem is not causal but conceptual.
 
-### [Ms-144](/ms-144/#32v.6+33v.1) <span class="fac">[32v\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-144/32v.webp),[33v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-144/33v.webp)</span>
+### [Ms-144](/ms-144/#32v.6+33r.1) <span class="fac">[32v\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-144/32v.webp),[33r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-144/33r.webp)</span>
 
 If I were shown the picture of the pierced animal, or of the intersecting crystals, for only a moment, & then asked to describe it, then _that_ would be the description; if I were to draw it, I would certainly produce a very inaccurate copy, but it would show a kind of animal pierced by an arrow, or two hexagons intersecting. That is, I would _not_ make certain mistakes.
 
@@ -838,7 +838,7 @@ I could say: A picture does not always _live_ for me while I see it. “Her pict
 
 
 
-### [Ms-144](/ms-144/#36r.4) <span class="fac">[36r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-144/36r.webp)</span>
+### [Ms-144](/ms-144/#36r.4+36v.1) <span class="fac">[36r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-144/36r.webp),[36v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-144/36v.webp)</span>
 
 The duck-rabbit. One wonders: How is it possible that the eye, this _point_, gazes in one direction? – “_Look how it gazes_!” (And in doing so, one ‘gazes’ oneself.) But one does not say & do that constantly while looking at the picture. And what is this “Look how it gazes!” – is it the expression of a sensation?
 

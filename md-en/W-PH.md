@@ -228,7 +228,7 @@ We must know what _explanation_ means. There is a constant danger of wanting to 
 
 ### [Ts-213](/ts-213/#418r.5+419r.1) <span class="fac">[418r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/418r.webp),[419r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/419r.webp)</span>
 
-[→ VII 7] When methodology speaks of _the_ act of measuring, it does not tell us, say, what material would be most advantageous for making the measuring rod in order to obtain such and such a result; even though that too belongs to the method of measuring. Rather, this investigation is concerned only with the circumstances under which we say that a length, the strength of an electric current, (etc.) has been measured. It seeks to tabulate the familiar methods we already use, in order thereby to fix the meaning of the words “length”, “strength of current”, etc.)
+[→ VII/7] When methodology speaks of _the_ act of measuring, it does not tell us, say, what material would be most advantageous for making the measuring rod in order to obtain such and such a result; even though that too belongs to the method of measuring. Rather, this investigation is concerned only with the circumstances under which we say that a length, the strength of an electric current, (etc.) has been measured. It seeks to tabulate the familiar methods we already use, in order thereby to fix the meaning of the words “length”, “strength of current”, etc.)
 
 ### [Ts-213](/ts-213/#419r.2) <span class="fac">[419r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/419r.webp)</span>
 
@@ -236,7 +236,7 @@ If one wanted to put forward _theses_ in philosophy, there could never be any di
 
 ### [Ts-213](/ts-213/#419r.3) <span class="fac">[419r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/419r.webp)</span>
 
-[→ VII 164] Learning philosophy _really_ is a matter of recollection. We recall that we really have used the words in this way.
+[→ VII/164] Learning philosophy _really_ is a matter of recollection. We recall that we really have used the words in this way.
 
 ### [Ts-213](/ts-213/#419r.4) <span class="fac">[419r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/419r.webp)</span>
 

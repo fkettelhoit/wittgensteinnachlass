@@ -2,11 +2,15 @@
 
 <details>
 
-<summary>1915–1918, 866 remarks, Ms-104</summary>
+<summary>1915–1918, 867 remarks, Ms-104</summary>
 
 <img class="viz" src="/viz/W-PT.svg">
 
 </details>
+
+### [Ms-104](/ms-104/#III.1) <span class="fac">[III\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/III.webp)</span>
+
+Zwischen diese Sätze werden alle guten Sätze meiner anderen Manuskripte gefügt. Die Nummern zeigen die Reihenfolge und die Wichtigkeit der Sätze an. So folgt 5˙04101 auf 5˙041 und auf jenen 5˙0411 welcher Satz gewichtiger ist als 5˙04101.
 
 ### [Ms-104](/ms-104/#V.1) <span class="fac">[V\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/V.webp)</span>
 
@@ -1256,7 +1260,7 @@ Darum können sie nicht zusammengesetzt sein.
 
 <span class="series-number">4˙0922</span> Daß in einem Satz die Verneinung vorkommt ist noch kein Merkmal seines Sinnes. (~~p = p).
 
-### [Ms-104](/ms-104/#28.8) <span class="fac">[28\[8\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/28.webp)</span>
+### [Ms-104](/ms-104/#28.8+29) <span class="fac">[28\[8\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/28.webp),[29](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/29.webp)</span>
 
 <span class="series-number">2˙0601</span> Das Bestehen von Sachverhalten nennen wir auch eine positive – , das Nichtbestehen eine negative Tatsache.
 
@@ -1640,7 +1644,7 @@ Man könnte nun freilich sagen daß eben _nur a_ diese Beziehung zu a habe, aber
 
 ### [Ms-104](/ms-104/#42.8) <span class="fac">[42\[8\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/42.webp)</span>
 
-<span class="series-number">3˙031</span> Man sagte einst daß Gott alles schaffen könne, nur nichts, was den logischen Gesetzten zuwider wäre. Wir könnten nämlich von einer „unlogischen” Welt nicht _sagen_ wie sie aussähe.
+<span class="series-number">3˙031</span> Man sagte einst daß Gott alles schaffen könne, nur nichts, was den logischen Gesetzen zuwider wäre. Wir könnten nämlich von einer „unlogischen” Welt nicht _sagen_ wie sie aussähe.
 
 ### [Ms-104](/ms-104/#42.9+43.1) <span class="fac">[42\[9\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/42.webp),[43\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/43.webp)</span>
 
@@ -1786,7 +1790,7 @@ Man könnte nun freilich sagen daß eben _nur a_ diese Beziehung zu a habe, aber
 
 ### [Ms-104](/ms-104/#47.6) <span class="fac">[47\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/47.webp)</span>
 
-<span class="series-number">4˙0231</span> Die Wirklichkeit muß durch den Satz auf ja oder nein fixiert sein; dazu muß sie durch ihn vollständig beschreiben werden.
+<span class="series-number">4˙0231</span> Die Wirklichkeit muß durch den Satz auf ja oder nein fixiert sein; dazu muß sie durch ihn vollständig beschrieben werden.
 
 ### [Ms-104](/ms-104/#47.7) <span class="fac">[47\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/47.webp)</span>
 
@@ -2052,7 +2056,7 @@ Jede richtige Zeichensprache muß sich in jede andere nach solchen Regeln übers
 
 ### [Ms-104](/ms-104/#57.2) <span class="fac">[57\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/57.webp)</span>
 
-<span class="series-number">5˙404</span> Hat die Frage einen Sinn: Was muß _sein_ damit etwas der-Fallsein kann?
+<span class="series-number">5˙404</span> Hat die Frage einen Sinn: Was muß _sein_ damit etwas der-Fall-sein kann?
 
 ### [Ms-104](/ms-104/#57.3) <span class="fac">[57\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/57.webp)</span>
 
@@ -2294,7 +2298,7 @@ Und dies ist auch der Fall, denn das Symbol „p” und „q” setzt ja selbst 
 
 ### [Ms-104](/ms-104/#64.8) <span class="fac">[64\[8\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/64.webp)</span>
 
-<span class="series-number">6˙112</span> Damit Sätze auf bestimme Art und Weise verknüpft eine Tautologie ergeben, dazu müssen sie bestimmte Eigenschaften der Struktur haben. Daß sie _so_ verbunden eine Tautologie ergeben zeigt also daß sie diese Eigenschaften der Struktur besitzen.
+<span class="series-number">6˙112</span> Damit Sätze auf bestimmte Art und Weise verknüpft eine Tautologie ergeben, dazu müssen sie bestimmte Eigenschaften der Struktur haben. Daß sie _so_ verbunden eine Tautologie ergeben zeigt also daß sie diese Eigenschaften der Struktur besitzen.
 
 ### [Ms-104](/ms-104/#64.9) <span class="fac">[64\[9\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/64.webp)</span>
 
@@ -2608,7 +2612,7 @@ Alle diese Bezeichnungsweisen genügen nicht, weil sie nicht die notwendige math
 
 ### [Ms-104](/ms-104/#77.5) <span class="fac">[77\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/77.webp)</span>
 
-<span class="series-number">5˙023</span> Sei in einem Schema <img class="math math-inline math-stacked" src="../math/4deff95a2b4864b9.svg" alt="\text{II}{W}&#95;{r}" style="width:1.976em;height:0.856em;vertical-align:-0.156em"> die Anzahl der „W” in der Kolonne des Satzes r; Wrs die Anzahl derjenigen „W” in der Kolonne des Satzes s die in gleichen Reihen mit „W” in der Kolonne von r stehen. Der Satz „r” gibt dann dem Satz s die Wahrscheinlichkeit <img class="math math-inline" src="../math/aa007ab20d74d51b.svg" alt="\frac{W&#95;{rs}}{W&#95;{r}}" style="width:1.555em;height:1.402em;vertical-align:-0.456em">.
+<span class="series-number">5˙023</span> Sei in einem Schema II <img class="math math-inline" src="../math/ada5f96d6cd4a6ba.svg" alt="{W}&#95;{r}" style="width:1.302em;height:0.856em;vertical-align:-0.156em"> die Anzahl der „W” in der Kolonne des Satzes r; Wrs die Anzahl derjenigen „W” in der Kolonne des Satzes s die in gleichen Reihen mit „W” in der Kolonne von r stehen. Der Satz „r” gibt dann dem Satz s die Wahrscheinlichkeit <img class="math math-inline" src="../math/aa007ab20d74d51b.svg" alt="\frac{W&#95;{rs}}{W&#95;{r}}" style="width:1.555em;height:1.402em;vertical-align:-0.456em">.
 
 ### [Ms-104](/ms-104/#78.1) <span class="fac">[78\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/78.webp)</span>
 
@@ -3726,7 +3730,7 @@ Vorwort
 
 Dieses Buch wird vielleicht nur der verstehen, der die Gedanken, die darin ausgedrückt sind – oder doch ähnliche Gedanken – schon selbst einmal gedacht hat. – Es ist also kein Lehrbuch. – Sein Zweck wäre erreicht wenn es Einem, der es mit Verständnis liest Vergnügen bereitete.
 
-Das Buch behandelt die philosophischen Probleme und zeigt – wie ich glaube – daß die Fragestellung dieser Probleme auf dem Mißverständnis unseren Sprachlogik beruht. Man könnte den ganzen Sinn des Buches etwa in die Worte fassen: Was sich überhaupt sagen läßt, läßt sich klar sagen; und wovon man nicht reden kann, darüber muß man schweigen.
+Das Buch behandelt die philosophischen Probleme und zeigt – wie ich glaube – daß die Fragestellung dieser Probleme auf dem Mißverständnis unserer Sprachlogik beruht. Man könnte den ganzen Sinn des Buches etwa in die Worte fassen: Was sich überhaupt sagen läßt, läßt sich klar sagen; und wovon man nicht reden kann, darüber muß man schweigen.
 
 Das Buch will also dem Denken eine Grenze ziehen, oder vielmehr – nicht dem Denken sondern dem Ausdruck der Gedanken: Denn, um dem Denken eine Grenze zu ziehen, müßten wir beide Seiten dieser Grenze denken können (wir müßten also denken können, was sich nicht denken läßt).
 

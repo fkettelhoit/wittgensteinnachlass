@@ -2,7 +2,7 @@
 
 <details>
 
-<summary>1944–1946, 713 remarks, Ts-227a, Ts-227b</summary>
+<summary>1944–1946, 711 remarks, Ts-227a, Ts-227b</summary>
 
 <img class="viz" src="/viz/W-PI.svg">
 
@@ -270,19 +270,19 @@ How does one go about _meaning_ the words “_That_ is blue” at one time as a 
 
 ### [Ts-227a](/ts-227a/#41.2+42.1+43.1) <span class="fac">[41\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-227a/41.webp),[42\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-227a/42.webp),[43\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-227a/43.webp)</span>
 
-<span class="series-number">48</span> Let us apply the method of §2 to the representation in the Theaetetus. Consider a language-game for which this representation is actually valid. Let the language serve to represent combinations of coloured squares on a surface. The squares form a chessboard-like complex. There are red, green, white, and black squares. The words of the language are (correspondingly): “R”, “G”, “W”, “S”, and a sentence is a series of these words. They describe an arrangement of squares in the sequence
+<span class="series-number">48</span> Let us apply the method of §2 to the representation in the Theaetetus. Consider a language-game for which this representation is actually valid. Let the language serve to represent combinations of coloured squares on a surface. The squares form a chessboard-like complex. There are red, green, white, and black squares. The words of the language are (correspondingly): “R”, “G”, “W”, “B”, and a sentence is a series of these words. They describe an arrangement of squares in the sequence
 
 ![](../graphics/gen-Ts-227a,41[2]et42[1]et43[1],202062.svg)
 
-The sentence “RRSGGGRWW” thus describes, for example, a composition of this kind:
+The sentence “RRBGGGRWW” thus describes, for example, a composition of this kind:
 
-![](../graphics/gen-Ts-227a,41[2]et42[1]et43[1],202665.svg)
+![](../graphics/227,48-en.svg)
 
 Here, the sentence is a complex of names, to which a complex of elements corresponds. The primitive elements are the coloured squares. “But are these simple?” – I would not know what, in this language-game, I could more naturally call “simple”. Under other circumstances, however, I would call a monochrome square “composed,” for example, of two rectangles, or of the elements colour and shape. But the concept of composition could also be extended to the point that the smaller area is called ‘composed’ of a larger one and one subtracted from it. Compare the ‘composition’ of forces, the ‘division’ of a line segment by a point outside it; these expressions show that, under certain circumstances, we are also inclined to conceive of the smaller as the result of the composition of the larger, and the larger as a result of the division of the smaller. But I don’t know if I should now say that the figure that our sentence describes consists of four elements or of nine! Well, does that sentence consist of four letters or of nine? – And which are _its_ elements: the letter types, or the letters? Does it not come to the same thing which we say? provided we avoid misunderstandings in the particular case!
 
 ### [Ts-227a](/ts-227a/#43.2+44.1) <span class="fac">[43\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-227a/43.webp),[44\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-227a/44.webp)</span>
 
-<span class="series-number">49</span> But what does it mean that we cannot explain (i.e., describe) these elements, but can only name them? This might mean, for example, that the description of a complex, when, in a limiting case, it consists of only _one_ square, is simply the name of the coloured square. One could say here – although this easily leads to all sorts of philosophical superstition – that a sign “R”, or “S”, etc., can be a word on one occasion and a sentence on another. But whether it is ‘word or sentence’ depends on the situation in which it is spoken or written. If, for example, A is to describe complexes of coloured squares to B and uses the word “R” _alone_, we can say that the word is a description – a sentence. But if, for example, he memorizes the words and their meanings, or teaches another the use of the words and utters them in the course of ostensive teaching, we would not say that they are sentences here. In this situation, the word “R”, for example, is not a description; one _names_ an element with it ‒ ‒ but for that very reason it would be strange to say here that one can _only_ name the element! Naming and describing do not stand on _the same_ level: naming is a preparation for description. Naming is not yet a move in the language-game, – just as setting up a chess piece is not yet a move in chess. One can say: _nothing_ has yet been done by naming a thing. It _has_ no name except in the game. That is also what Frege meant by saying that a word only has meaning in the context of a sentence.
+<span class="series-number">49</span> But what does it mean that we cannot explain (i.e., describe) these elements, but can only name them? This might mean, for example, that the description of a complex, when, in a limiting case, it consists of only _one_ square, is simply the name of the coloured square. One could say here – although this easily leads to all sorts of philosophical superstition – that a sign “R”, or “B”, etc., can be a word on one occasion and a sentence on another. But whether it is ‘word or sentence’ depends on the situation in which it is spoken or written. If, for example, A is to describe complexes of coloured squares to B and uses the word “R” _alone_, we can say that the word is a description – a sentence. But if, for example, he memorizes the words and their meanings, or teaches another the use of the words and utters them in the course of ostensive teaching, we would not say that they are sentences here. In this situation, the word “R”, for example, is not a description; one _names_ an element with it ‒ ‒ but for that very reason it would be strange to say here that one can _only_ name the element! Naming and describing do not stand on _the same_ level: naming is a preparation for description. Naming is not yet a move in the language-game, – just as setting up a chess piece is not yet a move in chess. One can say: _nothing_ has yet been done by naming a thing. It _has_ no name except in the game. That is also what Frege meant by saying that a word only has meaning in the context of a sentence.
 
 ### [Ts-227a](/ts-227a/#44.2+45.1) <span class="fac">[44\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-227a/44.webp),[45\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-227a/45.webp)</span>
 
@@ -290,7 +290,7 @@ Here, the sentence is a complex of names, to which a complex of elements corresp
 
 ### [Ts-227a](/ts-227a/#45.2+46.1) <span class="fac">[45\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-227a/45.webp),[46\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-227a/46.webp)</span>
 
-<span class="series-number">51</span> In the description of the language-game (48), I said that the words “R”, “S”, etc. corresponded to the colours of the squares. But what is this correspondence; in what sense can one say that certain colours of the squares correspond to these signs? The explanation in (48) only established a connection between these signs and certain words in our language (the colour names). – Now, it was assumed that the use of the signs in the game would be taught differently, specifically by pointing to paradigms. Indeed, but what does it now mean to say that, in _linguistic practice_, certain elements correspond to the signs? – Does it consist in the fact that the person who describes the complexes of coloured squares always says “R” where a red square is, “S” where a black square is, etc.? But what if he makes a mistake in the description and wrongly says “R” where he sees a black square – what is the criterion here for this being a mistake? – Or does the fact that “R” designates a red square consist in the fact that the people who use the language always have a red square in mind when they use the sign “R”? In order to see more clearly, we must, as in countless similar cases, examine the details of the processes; we must _look closely_ at what goes on.
+<span class="series-number">51</span> In the description of the language-game (48), I said that the words “R”, “B”, etc. corresponded to the colours of the squares. But what is this correspondence; in what sense can one say that certain colours of the squares correspond to these signs? The explanation in (48) only established a connection between these signs and certain words in our language (the colour names). – Now, it was assumed that the use of the signs in the game would be taught differently, specifically by pointing to paradigms. Indeed, but what does it now mean to say that, in _linguistic practice_, certain elements correspond to the signs? – Does it consist in the fact that the person who describes the complexes of coloured squares always says “R” where a red square is, “B” where a black square is, etc.? But what if he makes a mistake in the description and wrongly says “R” where he sees a black square – what is the criterion here for this being a mistake? – Or does the fact that “R” designates a red square consist in the fact that the people who use the language always have a red square in mind when they use the sign “R”? In order to see more clearly, we must, as in countless similar cases, examine the details of the processes; we must _look closely_ at what goes on.
 
 ### [Ts-227a](/ts-227a/#46.2+47.1) <span class="fac">[46\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-227a/46.webp),[47\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-227a/47.webp)</span>
 
@@ -518,7 +518,7 @@ The signpost is in order – if, under normal circumstances, it fulfils its purp
 
 <span class="series-number">103</span> The ideal is immovably fixed in our thoughts. You cannot step out of it. You have to go back to it again and again. There is no outside; outside there is no air to breathe. – Where does this come from? The idea sits on our nose like a pair of spectacles, as it were, and whatever we look at, we see through them. We do not even think of taking them off.
 
-### [Ts-227a](/ts-227a/#82.2-relocated) <span class="fac">[82\[2\]-relocated](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-227a/82.webp)</span>
+### [Ts-227a](/ts-227a/#82.2-relocated+86) <span class="fac">[82\[2\]-relocated](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-227a/82.webp),[86](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-227a/86.webp)</span>
 
 <span class="series-number">104</span> One predicates of the thing what belongs to the manner of representing it. We take the possibility of comparison, which impresses us, for the perception of a very general situation.
 
@@ -680,10 +680,6 @@ a) “I think the right word in this case is…” Does this not show that the m
 
 b) I see a picture: it depicts an old man walking up a steep path, leaning on a stick. – And how is that? Could it not also look like this if he were sliding down the road in this position? A Martian would perhaps describe the picture in this way. I do not need to explain why _we_ do not describe it in this way.
 
-### [Ts-227b](/ts-227b/#95a.1) <span class="fac">[95a\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-227b/95a.webp)</span>
-
-I see a picture: it depicts an old man walking up a steep path, leaning on a stick. – And how is that? Could it not also look like this if he were sliding down the road in this position? A Martian would perhaps describe the picture in this way. I do not need to explain why _we_ do not describe it in this way.
-
 ### [Ts-227a](/ts-227a/#96.3+97.1) <span class="fac">[96\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-227a/96.webp),[97\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-227a/97.webp)</span>
 
 <span class="series-number">140</span> But what kind of mistake had I made, then? The mistake one might put like this: I had believed that the picture now compelled me to use it in a particular way. How could I believe that? What _did_ I believe there? Is there a picture, or something similar to a picture, that compels us to a certain application, and was my mistake therefore a confusion? – For we might be inclined to express ourselves thus: we are at most under a psychological compulsion, but not under a logical one. And it does seem just as though we knew of two kinds of case. What did my argument do? It drew attention to (reminded us of) the fact that under certain circumstances we would be prepared to call another process “application of the picture of the cube”, and not only the one that we originally had in mind. Our ‘belief that the picture compels us to a certain application’ therefore consisted in the fact that only one case occurred to us and no other. “There is also another solution” means: there is also something else that I am prepared to call “solution”; something to which I am prepared to apply such and such a picture, such and such an analogy, etc. And the essential thing is now that we see that the same thing can come to mind when we hear the word, yet the word can be used differently. And does it then have the _same_ meaning in both cases? I believe that we will deny this.
@@ -694,11 +690,9 @@ I see a picture: it depicts an old man walking up a steep path, leaning on a sti
 
 ### [Ts-227a](/ts-227a/#98.2+99.1+98a.1) <span class="fac">[98\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-227a/98.webp),[99\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-227a/99.webp),[98a\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-227a/98a.webp)</span>
 
-<span class="series-number">142</span> Only in normal cases is the use of words clearly laid out for us; we know, have no doubt, what we have to say in this or that case. The more abnormal the case, the less certain it is what we are to say here. And if things were very different from how they actually are ‒ ‒ for example, if there were no characteristic expression of pain, fear, or joy; if what is the rule became the exception, and what is the exception became the rule; or if both became phenomena of roughly equal frequency ‒ ‒ then our normal language-games would lose their point. – The procedure of placing a piece of cheese on the scales and determining the price according to the scales’ reading would lose its point if it were more common for such pieces to suddenly grow or shrink without any obvious cause. In explaining the meaning, I mean the importance, of a concept, we often have to state extraordinarily general facts of nature. Facts that, because of their great generality, are hardly ever mentioned. This remark will become clearer when we talk about things such as the relationship between expression and feeling, and so on.
+<span class="series-number">142</span> Only in normal cases is the use of words clearly laid out for us; we know, have no doubt, what we have to say in this or that case. The more abnormal the case, the less certain it is what we are to say here. And if things were very different from how they actually are ‒ ‒ for example, if there were no characteristic expression of pain, fear, or joy; if what is the rule became the exception, and what is the exception became the rule; or if both became phenomena of roughly equal frequency ‒ ‒ then our normal language-games would lose their point. – The procedure of placing a piece of cheese on the scales and determining the price according to the scales’ reading would lose its point if it were more common for such pieces to suddenly grow or shrink without any obvious cause.¹ This remark will become clearer when we talk about things such as the relationship between expression and feeling, and so on.
 
-### [Ts-227b](/ts-227b/#98a.1) <span class="fac">[98a\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-227b/98a.webp)</span>
-
-In explaining the meaning, I mean the importance, of a concept, we often have to state extraordinarily general facts of nature. Facts that, because of their great generality, are hardly ever mentioned.
+¹ In explaining the meaning, I mean the importance, of a concept, we often have to state extraordinarily general facts of nature. Facts that, because of their great generality, are hardly ever mentioned.
 
 ### [Ts-227a](/ts-227a/#99.2+100.1) <span class="fac">[99\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-227a/99.webp),[100\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-227a/100.webp)</span>
 
@@ -1346,7 +1340,7 @@ Let us assume that I consistently make mistakes in identifying it; it makes no d
 
 ### [Ts-227a](/ts-227a/#185.3+186.1) <span class="fac">[185\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-227a/185.webp),[186\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-227a/186.webp)</span>
 
-<span class="series-number">295</span> And what kind of sentence is “I know only from my _own_ case …” supposed to be? An experiential proposition? No. – A grammatical one? So I imagine everyone saying of themselves that they know only from their own pain what pain is. – Not that people actually say that, or are even willing to say it. But _if_ everyone said it – – it could be a kind of exclamation. And even if it tells us nothing as a communication, it is still a picture; and why shouldn’t we want to conjure up such a picture in our minds? Instead of the words, imagine a painted allegorical picture. Yes, when we philosophize and look into ourselves, we often see just such a picture. Practically a pictorial representation of our grammar. Not facts; but, as it were, illustrated turns of phrase.
+<span class="series-number">295</span> And what kind of sentence is “I know only from my _own_ case …” supposed to be? An experiential proposition? No. – A grammatical one? So I imagine everyone saying of themselves that they know only from their own pain what pain is. – Not that people actually say that, or are even willing to say it. But _if_ everyone said it ‒ ‒ it could be a kind of exclamation. And even if it tells us nothing as a communication, it is still a picture; and why shouldn’t we want to conjure up such a picture in our minds? Instead of the words, imagine a painted allegorical picture. Yes, when we philosophize and look into ourselves, we often see just such a picture. Practically a pictorial representation of our grammar. Not facts; but, as it were, illustrated turns of phrase.
 
 ### [Ts-227a](/ts-227a/#186.2) <span class="fac">[186\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-227a/186.webp)</span>
 
@@ -1746,7 +1740,7 @@ Is calculation in the imagination, in a certain sense, more unreal than calculat
 
 ### [Ts-227a](/ts-227a/#225.2) <span class="fac">[225\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-227a/225.webp)</span>
 
-<span class="series-number">394</span> Under what circumstances would we ask someone: “What actually went on in you when you imagined this?”—And what kind of answer do we expect?
+<span class="series-number">394</span> Under what circumstances would we ask someone: “What actually went on in you when you imagined this?” – And what kind of answer do we expect?
 
 ### [Ts-227a](/ts-227a/#225.3) <span class="fac">[225\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-227a/225.webp)</span>
 
@@ -1996,7 +1990,7 @@ Each of these questions has practical (non-philosophical) applications. Regardin
 
 ### [Ts-227a](/ts-227a/#248.2) <span class="fac">[248\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-227a/248.webp)</span>
 
-<span class="series-number">454</span> “It is all already contained in …” How does it come about that the ? arrow ␣ _points_? Does it not already seem to carry something outside of itself within itself? – “No, it is not the dead line; only the mental, the meaning, can do this.” – That is both true and false. The arrow only points in the application that the living being makes of it. This pointing is _not_ some hocus-pocus that only the mind can perform.
+<span class="series-number">454</span> “It is all already contained in …” How does it come about that the arrow → _points_? Does it not already seem to carry something outside of itself within itself? – “No, it is not the dead line; only the mental, the meaning, can do this.” – That is both true and false. The arrow only points in the application that the living being makes of it. This pointing is _not_ some hocus-pocus that only the mind can perform.
 
 ### [Ts-227a](/ts-227a/#248.3) <span class="fac">[248\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-227a/248.webp)</span>
 
@@ -2438,7 +2432,7 @@ d) There can be no discussion about whether these rules, or others, are the righ
 
 ### [Ts-227a](/ts-227a/#280.4+281.1) <span class="fac">[280\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-227a/280.webp),[281\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-227a/281.webp)</span>
 
-<span class="series-number">562</span> But how can I decide which is an essential and which is an inessential, accidental feature of the notation? Is there a reality behind the notation, according to which its grammar is determined? Let us think of a similar case in a game: in draughts, a king is marked by placing two pieces on top of each other. Would one not say that it is inessential to the game that a king consists of two pieces?
+<span class="series-number">562</span> But how can I decide which is an essential and which is an inessential, accidental feature of the notation? Is there a reality behind the notation, according to which its grammar is determined? Let us think of a similar case in a game: in draughts, a king is marked by placing two pieces on top of each other. Would one not now say that it is inessential to the game that a king consists of two pieces?
 
 ### [Ts-227a](/ts-227a/#281.2) <span class="fac">[281\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-227a/281.webp)</span>
 
@@ -2490,7 +2484,7 @@ d) There can be no discussion about whether these rules, or others, are the righ
 
 ### [Ts-227a](/ts-227a/#284.3) <span class="fac">[284\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-227a/284.webp)</span>
 
-<span class="series-number">575</span> When I sat down on this chair, I naturally believed that it would support me. It did not occur to me at all that it could collapse. But: “Despite everything he did, I held fast to the belief …” Here there is thinking, and perhaps a particular attitude is won through struggle again and again.
+<span class="series-number">575</span> When I sat down on this chair, I naturally believed that it would support me. It did not occur to me at all that it could collapse. But: “Despite everything he did, I held fast to the belief, …” Here there is thinking, and perhaps a particular attitude is won through struggle again and again.
 
 ### [Ts-227a](/ts-227a/#284.4) <span class="fac">[284\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-227a/284.webp)</span>
 
@@ -2722,7 +2716,7 @@ d) There can be no discussion about whether these rules, or others, are the righ
 
 ### [Ts-227a](/ts-227a/#305.3+306.1) <span class="fac">[305\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-227a/305.webp),[306\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-227a/306.webp)</span>
 
-<span class="series-number">633</span> “You were interrupted earlier; do you still know what you wanted to say?” – If I know it now and say it, does that mean that I had already thought it before, and just hadn’t said it? No. Unless you take the certainty with which I continue the interrupted sentence as a criterion for saying that the thought was already complete at that time. – But of course, there were already all sorts of things in the situation and in my thoughts that help to continue the sentence.
+<span class="series-number">633</span> “You were interrupted earlier; do you still know what you wanted to say?” – If I know it now and say it – does that mean that I had already thought it before, and just hadn’t said it? No. Unless you take the certainty with which I continue the interrupted sentence as a criterion for saying that the thought was already complete at that time. – But of course, there were already all sorts of things in the situation and in my thoughts that help to continue the sentence.
 
 ### [Ts-227a](/ts-227a/#306.2) <span class="fac">[306\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-227a/306.webp)</span>
 

@@ -2,6 +2,7 @@ use regex::Regex;
 use serde_json::json;
 use std::collections::HashMap;
 use std::path::{Path, PathBuf};
+use std::sync::LazyLock;
 use std::{fs, io::Write};
 
 /// Parsed glossary split into term entries and general sections.
@@ -710,12 +711,16 @@ pub fn work_source_docs(work_path: &Path) -> Vec<String> {
 /// Compute the anchor ID from a source doc remark heading's page refs.
 /// E.g., heading `### [1\[1\]](url)` → `1.1`
 pub fn anchor_from_doc_heading(heading: &str) -> String {
-    let link_re = Regex::new(r"\[([^\]]*(?:\\.[^\]]*)*)\]\(([^)]+)\)").unwrap();
+    static LINK: LazyLock<Regex> = LazyLock::new(|| {
+        Regex::new(r"\[([^\]]*(?:\\.[^\]]*)*)\]\(([^)]+)\)").unwrap()
+    });
     // Inside <span class="fac">…</span> the labels are comma-separated, and a label
     // whose facsimile is missing is plain text rather than a link (e.g.
     // `74av\[4\],[75r\[1\]](url)`), so read every label, linked or not.
-    let fac_re = Regex::new(r#"<span class="fac">(.*?)</span>"#).unwrap();
-    if let Some(fac) = fac_re.captures(heading) {
+    static FAC: LazyLock<Regex> = LazyLock::new(|| {
+        Regex::new(r#"<span class="fac">(.*?)</span>"#).unwrap()
+    });
+    if let Some(fac) = FAC.captures(heading) {
         return fac[1]
             .split(',')
             .map(|seg| {
@@ -730,9 +735,10 @@ pub fn anchor_from_doc_heading(heading: &str) -> String {
             .join("+");
     }
     // Strip HTML tags so any remaining links are visible
-    let no_html = Regex::new(r"<[^>]+>").unwrap().replace_all(heading, "");
+    static TAG: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"<[^>]+>").unwrap());
+    let no_html = TAG.replace_all(heading, "");
     let mut parts = Vec::new();
-    for cap in link_re.captures_iter(&no_html) {
+    for cap in LINK.captures_iter(&no_html) {
         let url = &cap[2];
         // Skip work back-references (URLs like /w-pi/...)
         if url.starts_with("/w-") || url.contains("/w-") {
@@ -753,8 +759,10 @@ pub fn anchor_from_doc_heading(heading: &str) -> String {
 /// E.g., `### [Ms-172](/ms-172/#1.1): ...` → `("Ms-172", "1.1")`
 pub fn parse_work_heading(heading: &str) -> Option<(String, String)> {
     // Document names like Ms-139a, Ts-214a1 (letters and digits after the number).
-    let re = Regex::new(r"^### \[([A-Za-z]+-\d+[a-z0-9]*)\]\(/[^)]+/#([^)]+)\)").unwrap();
-    re.captures(heading)
+    static SOURCE: LazyLock<Regex> = LazyLock::new(|| {
+        Regex::new(r"^### \[([A-Za-z]+-\d+[a-z0-9]*)\]\(/[^)]+/#([^)]+)\)").unwrap()
+    });
+    SOURCE.captures(heading)
         .map(|cap| (cap[1].to_string(), cap[2].to_string()))
 }
 
@@ -979,10 +987,14 @@ pub fn assemble_work_text(
 /// Returns false if that was impossible because the paragraphs don't correspond (the
 /// numbers are then left out).
 pub fn work_series_numbers(work_body: &str, doc_body: &str) -> (String, bool) {
-    let lead_re = Regex::new(r#"^(<span class="series-number">[^<]+</span>\s*)+"#).unwrap();
-    let any_re = Regex::new(r#"<span class="series-number">[^<]+</span>\s*"#).unwrap();
-    let work_prefix = lead_re.find(work_body).map(|m| m.as_str()).unwrap_or("");
-    let doc_content = any_re.replace_all(doc_body, "").into_owned();
+    static LEADING: LazyLock<Regex> = LazyLock::new(|| {
+        Regex::new(r#"^(<span class="series-number">[^<]+</span>\s*)+"#).unwrap()
+    });
+    static NUMBER: LazyLock<Regex> = LazyLock::new(|| {
+        Regex::new(r#"<span class="series-number">[^<]+</span>\s*"#).unwrap()
+    });
+    let work_prefix = LEADING.find(work_body).map(|m| m.as_str()).unwrap_or("");
+    let doc_content = NUMBER.replace_all(doc_body, "").into_owned();
 
     // Numbers at the start of later paragraphs of the German work
     let paragraph = |s: &str| -> Vec<String> { s.trim().split("\n\n").map(str::to_string).collect() };
@@ -991,7 +1003,7 @@ pub fn work_series_numbers(work_body: &str, doc_body: &str) -> (String, bool) {
         .iter()
         .enumerate()
         .skip(1)
-        .filter_map(|(i, p)| lead_re.find(p).map(|m| (i, m.as_str())))
+        .filter_map(|(i, p)| LEADING.find(p).map(|m| (i, m.as_str())))
         .collect();
     if mid.is_empty() {
         return (format!("{}{}", work_prefix, doc_content), true);
@@ -1418,8 +1430,8 @@ impl ReuseMap {
 }
 
 /// Build a reuse map from a translated sibling.
-pub fn build_reuse_map(german_path: &Path, english_path: &Path) -> ReuseMap {
-    let de_content = fs::read_to_string(german_path).expect("Failed to read German sibling");
+pub fn build_reuse_map(german_path: &Path, english_path: &Path, images: &crate::images::Images) -> ReuseMap {
+    let de_content = images.read(german_path);
     let en_content = fs::read_to_string(english_path).expect("Failed to read English sibling");
     let (_, de_remarks) = parse_document(&de_content);
     let (_, en_remarks) = parse_document(&en_content);

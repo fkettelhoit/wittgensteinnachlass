@@ -44,7 +44,7 @@ Imagine two different species of plants, A & B; one obtains seeds from both, & t
 
 ### [Ms-119](/ms-119/#25.1) <span class="fac">[25\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-119/25.webp)</span>
 
-And so you can imagine that the seed of a plant A [produces] a plant B & the seed of this (plant), which is exactly the same as the seed of A, again produces a plant A, and so on, alternating – even though we do not know ‘_why_’. Etc..
+And so you can imagine that the seed of a plant A produces a plant B & the seed of this (plant), which is exactly the same as the seed of A, again produces a plant A, and so on, alternating – even though we do not know ‘_why_’. Etc..
 
 ### [Ms-119](/ms-119/#25.2+26.1) <span class="fac">[25\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-119/25.webp),[26\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-119/26.webp)</span>
 
@@ -52,7 +52,7 @@ And suppose that in the previous example, someone finally succeeded in finding a
 
 ### [Ms-119](/ms-119/#100.2) <span class="fac">[100\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-119/100.webp)</span>
 
-A sound seems to me to come from there, even before I have investigated where (physically) its source is. In the cinema, the sound of speech seems to come from the mouth of the figure on the screen. What is the nature of this experience? Perhaps it is that we (involuntarily) direct our gaze to a certain place – the apparent source of the sound – when we hear a sound. And no one in the cinema looks [over to] where the microphone is attached.
+A sound seems to me to come from there, even before I have investigated where (physically) its source is. In the cinema, the sound of speech seems to come from the mouth of the figure on the screen. What is the nature of this experience? Perhaps it is that we (involuntarily) direct our gaze to a certain place – the apparent source of the sound – when we hear a sound. And no one in the cinema looks over to where the microphone is attached.
 
 ### [Ms-119](/ms-119/#101.1) <span class="fac">[101\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-119/101.webp)</span>
 

@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="60" height="60" viewBox="0 0 60 60">
+  <title>↑→→↑←↓</title>
+  <path d="M5 55V30H55V5H30V30M1 37L5 30L9 37M23 26L30 30L23 34M48 26L55 30L48 34M51 12L55 5L59 12M37 1L30 5L37 9M26 23L30 30L34 23" stroke="black" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

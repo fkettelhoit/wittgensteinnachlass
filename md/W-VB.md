@@ -136,7 +136,7 @@ Wenn einer die Lösung des Problems des Lebens gefunden zu haben glaubt & sich s
 
 22.08.1930
 
-Engelmann sagte mir, wenn er zu Hause in seiner Lade voll von seinen Manuskripten krame so kämen sie ihm so wunderschön vor daß er denke sie wären es wert den anderen Menschen gegeben zu werden. (Das sei auch der Fall wenn er Briefe seiner verstorbenen Verwandten durchsehe.) Wenn er sich aber eine Auswahl davon herausgegeben denkt so verliere die Sache jeden Reiz & Wert & werde unmöglich. Ich sagte wir hätten hier einen Fall ähnlich folgendem: Es könnte nichts merkwürdiger sein als einen Menschen bei irgend einer ganz einfachen alltäglichen Tätigkeit wenn er sich unbeobachtet glaubt zu sehen. Denken wir uns ein Theater, der Vorhang ginge auf & wir sähen einen Menschen allein in seinem Zimmer auf & ab gehen, sich eine Zigarette anzünden, sich niedersetzen u.s.f. so daß wir plötzlich von außen einen Menschen sähen wie man sich sonst nie sehen kann; wenn wir quasi ein Kapitel einer Biographie mit eigenen Augen sähen, – das müßte unheimlich & wunderbar zugleich sein. Wunderbarer als irgend etwas was ein Dichter auf der Bühne spielen oder sprechen lassen könnte. Wir würden das Leben selbst sehen. – Aber das sehen wir ja alle Tage & es macht uns nicht den mindesten Eindruck! Ja, aber wir sehen es nicht in _der_ Perspektive. – So wenn E. seine Schriften ansieht & sie herrlich findet (die er doch einzeln nicht veröffentlichen möchte) so sieht er sein Leben, als ein Kunstwerk Gottes, & als das ist es allerdings betrachtenswert, jedes Leben & Alles. Doch kann nur der Künstler das Einzelne so darstellen daß es uns als Kunstwerk erscheint; jene Manuskripte verlieren _mit Recht_ ihren Wert wenn man sie einzeln & überhaupt wenn man sie un*voreingenommen*, das heißt ohne schon vorher begeistert zu sein, betrachtet. Das Kunstwerk zwingt uns – sozusagen – zu der richtigen Perspektive, ohne die Kunst aber ist der Gegenstand ein Stück Natur wie jedes andre & daß _wir_ es durch die Begeisterung erheben können das berechtigt niemand es uns vorzusetzen. (Ich muß immer an eine jener faden Naturaufnahmen denken die der, der sie aufgenommen interessant findet weil er dort selbst war, etwas erlebt hat, der dritte aber mit berechtigter Kälte betrachtet; wenn es überhaupt gerechtfertigt ist ein Ding mit Kälte zu betrachten. Nun scheint mir aber, gibt es außer der Arbeit des Künstlers noch eine andere, die Welt sub specie äterni einzufangen. Es ist – glaube ich – der Weg des Gedankens der gleichsam über die Welt hinfliegt & sie so läßt wie sie ist, – sie von oben im Fluge betrachtend.
+Engelmann sagte mir, wenn er zu Hause in seiner Lade voll von seinen Manuskripten krame so kämen sie ihm so wunderschön vor daß er denke sie wären es wert den anderen Menschen gegeben zu werden. (Das sei auch der Fall wenn er Briefe seiner verstorbenen Verwandten durchsehe.) Wenn er sich aber eine Auswahl davon herausgegeben denkt so verliere die Sache jeden Reiz & Wert & werde unmöglich. Ich sagte wir hätten hier einen Fall ähnlich folgendem: Es könnte nichts merkwürdiger sein als einen Menschen bei irgend einer ganz einfachen alltäglichen Tätigkeit wenn er sich unbeobachtet glaubt zu sehen. Denken wir uns ein Theater, der Vorhang ginge auf & wir sähen einen Menschen allein in seinem Zimmer auf & ab gehen, sich eine Zigarette anzünden, sich niedersetzen u.s.f. so daß wir plötzlich von außen einen Menschen sähen wie man sich sonst nie sehen kann; wenn wir quasi ein Kapitel einer Biographie mit eigenen Augen sähen, – das müßte unheimlich & wunderbar zugleich sein. Wunderbarer als irgend etwas was ein Dichter auf der Bühne spielen oder sprechen lassen könnte. Wir würden das Leben selbst sehen. – Aber das sehen wir ja alle Tage & es macht uns nicht den mindesten Eindruck! Ja, aber wir sehen es nicht in _der_ Perspektive. – So wenn E. seine Schriften ansieht & sie herrlich findet (die er doch einzeln nicht veröffentlichen möchte) so sieht er sein Leben, als ein Kunstwerk Gottes, & als das ist es allerdings betrachtenswert, jedes Leben & Alles. Doch kann nur der Künstler das Einzelne so darstellen daß es uns als Kunstwerk erscheint; jene Manuskripte verlieren _mit Recht_ ihren Wert wenn man sie einzeln & überhaupt wenn man sie un*voreingenommen*, das heißt ohne schon vorher begeistert zu sein, betrachtet. Das Kunstwerk zwingt uns – sozusagen – zu der richtigen Perspektive, ohne die Kunst aber ist der Gegenstand ein Stück Natur wie jedes andre & daß _wir_ es durch die Begeisterung erheben können das berechtigt niemand es uns vorzusetzen. (Ich muß immer an eine jener faden Naturaufnahmen denken die der, der sie aufgenommen interessant findet weil er dort selbst war, etwas erlebt hat, der dritte aber mit berechtigter Kälte betrachtet; wenn es überhaupt gerechtfertigt ist ein Ding mit Kälte zu betrachten.) Nun scheint mir aber, gibt es außer der Arbeit des Künstlers noch eine andere, die Welt sub specie äterni einzufangen. Es ist – glaube ich – der Weg des Gedankens der gleichsam über die Welt hinfliegt & sie so läßt wie sie ist, – sie von oben im Fluge betrachtend.
 
 ### [Ms-109](/ms-109/#200.3+201.1) <span class="fac">[200\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-109/200.webp),[201\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-109/201.webp)</span>
 
@@ -406,7 +406,7 @@ Rousseau hat etwas Jüdisches in seiner Natur.
 
 Wenn manchmal gesagt wird die Philosophie (eines Menschen) sei Temperamentssache, so ist auch darin eine Wahrheit. Die Bevorzugung gewisser Gleichnisse ist das was man Temperamentssache nennt & auf ihr beruhen viel mehr Gegensätze als es vielleicht ursprünglich den Anschein hat.
 
-### [Ms-154](/ms-154/#20r.2) <span class="fac">[20r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-154/20r.webp)</span>
+### [Ms-154](/ms-154/#22r.2) <span class="fac">[22r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-154/22r.webp)</span>
 
 „Betrachte diese Warze als ein regelrechtes Glied deines Körpers!” Kann man das, auf Befehl?
 
@@ -420,7 +420,7 @@ Vom einzelnen Menschen kann man so eine Duldung erwarten oder auch daß er sich 
 
 Macht & Besitz sind nicht _dasselbe_. Obwohl uns der Besitz auch Macht gibt. Wenn man sagt die Juden hätten keinen Sinn für den Besitz so ist das wohl vereinbar damit daß sie gerne reich sind; denn das Geld ist für sie eine bestimmte Art von Macht nicht Besitz. (Ich möchte z.B. nicht, daß meine Leute arm werden, denn ich wünsche ihnen eine gewisse Macht. Freilich auch daß sie diese Macht recht gebrauchen möchten.)
 
-### [Ms-154](/ms-154/#23r.2+24v.1) <span class="fac">[23r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-154/23r.webp),[24v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-154/24v.webp)</span>
+### [Ms-154](/ms-154/#24r.2+24v.1) <span class="fac">[24r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-154/24r.webp),[24v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-154/24v.webp)</span>
 
 Zwischen Brahms & Mendelssohn herrscht entschieden eine gewisse Verwandtschaft; & zwar meine ich nicht die welche sich in einzelnen Stellen in Brahmsschen Werken zeigt, die an Mendelssohnsche Stellen erinnern sondern man könnte die Verwandtschaft von der ich rede dadurch ausdrücken daß man sagt, Brahms tue das mit ganzer Strenge was Mendelssohn mit halber getan hat. Oder: Brahms ist oft fehlerfreier Mendelssohn.
 
@@ -1298,7 +1298,7 @@ Als wäre die Bedeutung eine Aura, die das Wort in jederlei Verwendung herübern
 
 ### [Ms-127](/ms-127/#82.1) <span class="fac">[82\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/82.webp)</span>
 
-Friede in den Gedanken.
+Friede in den Gedanken. Das ist das ersehnte Ziel dessen, der philosophiert.
 
 ### [Ms-127](/ms-127/#219.4+220.1) <span class="fac">[219\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/219.webp),[220\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/220.webp)</span>
 
@@ -1514,7 +1514,7 @@ Wie man doch sein ganzes Leben lang dasselbe kleine Ländchen bereisen kann, & m
 
 Um in die Tiefe zu steigen, braucht man nicht weit reisen; you can do it in your own back-garden.
 
-### [Ms-131](/ms-131/#186.2+186.1) <span class="fac">[186\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-131/186.webp),[186\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-131/186.webp)</span>
+### [Ms-131](/ms-131/#186.2+187.1) <span class="fac">[186\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-131/186.webp),[187\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-131/187.webp)</span>
 
 03.09.1946
 
@@ -1574,7 +1574,7 @@ Fragst Du: wie ich das Thema empfunden habe, – so werde ich vielleicht sagen: 
 
 ### [Ms-132](/ms-132/#59.3+60.1) <span class="fac">[59\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-132/59.webp),[60\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-132/60.webp)</span>
 
-Weist das Thema auf nichts außer sich? Oh ja! Das heißt aber: – Der Eindruck, den es mir macht, läuft mit Dingen in seiner Umgebung zusammen – z.B. mit der Existenz der deutschen Sprache & ihrer Intonation, das heißt aber mit dem ganzen Feld unsrer Sprachspiele. Wenn ich z.B. sage: Es ist, als ob hier ein Schluß gezogen würde, oder, als ob hier etwas bekräftigt würde, oder, also ob _dies_ eine Antwort auf das Frühere wäre, – so setzt mein Verständnis eben die Vertrautheit mit Schlüssen, Bekräftigungen, Antworten, voraus.
+Weist das Thema auf nichts außer sich? Oh ja! Das heißt aber: – Der Eindruck, den es mir macht, läuft mit Dingen in seiner Umgebung zusammen – z.B. mit der Existenz der deutschen Sprache & ihrer Intonation, das heißt aber mit dem ganzen Feld unsrer Sprachspiele. Wenn ich z.B. sage: Es ist, als ob hier ein Schluß gezogen würde, oder, als ob hier etwas bekräftigt würde, oder, als ob _dies_ eine Antwort auf das Frühere wäre, – so setzt mein Verständnis eben die Vertrautheit mit Schlüssen, Bekräftigungen, Antworten, voraus.
 
 ### [Ms-132](/ms-132/#60.2) <span class="fac">[60\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-132/60.webp)</span>
 
@@ -1736,7 +1736,7 @@ Durch einen Zufall nur könnten die Träume eines Menschen von der Zukunft der P
 
 ### [Ms-134](/ms-134/#28.2) <span class="fac">[28\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-134/28.webp)</span>
 
-Auch der Mathematiker kann natürlich die Wunder (das Kristall) der Natur anstaunen; aber kann er es, wenn es einmal problematisch geworden ist, _was_ er sieht? Ist es wirklich möglich, solange eine philosophische Trübe das verschleiert, was das Staunenswerte oder Angestaunte ist? Ich könnte mir denken, daß Einer Bäume bewundert, & auch die Schatten, oder Spiegelungen von Bäumen, die er für Bäume hält. Sagt er sich aber einmal, daß dies doch keine Bäume sind & wird es für ihn problematisch, was sie sind, oder was ihre Beziehung zu Bäumen ist, dann hat die Bewunderung einen Riß, der erst der erst zu heilen ist.
+Auch der Mathematiker kann natürlich die Wunder (das Kristall) der Natur anstaunen; aber kann er es, wenn es einmal problematisch geworden ist, _was_ er sieht? Ist es wirklich möglich, solange eine philosophische Trübe das verschleiert, was das Staunenswerte oder Angestaunte ist? Ich könnte mir denken, daß Einer Bäume bewundert, & auch die Schatten, oder Spiegelungen von Bäumen, die er für Bäume hält. Sagt er sich aber einmal, daß dies doch keine Bäume sind & wird es für ihn problematisch, was sie sind, oder was ihre Beziehung zu Bäumen ist, dann hat die Bewunderung einen Riß, der erst zu heilen ist.
 
 ### [Ms-134](/ms-134/#76.4+77.1) <span class="fac">[76\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-134/76.webp),[77\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-134/77.webp)</span>
 
@@ -1840,7 +1840,7 @@ Die Wissenschaft: Bereicherung & Verarmung. Die _eine_ Methode drängt alle ande
 
 ### [Ms-134](/ms-134/#143.3) <span class="fac">[143\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-134/143.webp)</span>
 
-Kann _ich_ nur eine Schule gründen, oder kann es ein Philosoph nie? Ich kann keine Schule gründen, weil ich eigentlich nicht nachgeahmt werden will. Jedenfalls nicht von denen, die Artikel in philosophischen Zeitschriften veröffentlichen.
+Kann _ich_ nur keine Schule gründen, oder kann es ein Philosoph nie? Ich kann keine Schule gründen, weil ich eigentlich nicht nachgeahmt werden will. Jedenfalls nicht von denen, die Artikel in philosophischen Zeitschriften veröffentlichen.
 
 ### [Ms-134](/ms-134/#143.4+144.1+145.1+146.1) <span class="fac">[143\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-134/143.webp),[144\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-134/144.webp),[145\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-134/145.webp),[146\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-134/146.webp)</span>
 
@@ -1998,7 +1998,7 @@ Wo Andre weitergehn, dort bleib ich stehn.
 
 ### [Ms-136](/ms-136/#81a.3) <span class="fac">[81a\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-136/81a.webp)</span>
 
-[→ ] Nicht ohne Widerstreben übergebe ich das Buch der Öffentlichkeit. Die Hände, in die es geraten wird, sind zumeist nicht diejenigen, in denen ich es mir gerne vorstelle. Möge es – das wünsche ich ihm – bald gänzlich von den philosophischen Journalisten vergessen werden, & so vielleicht einer edleren Art von Lesern aufbewahrt bleiben.
+[→ Zum Vorwort.] Nicht ohne Widerstreben übergebe ich das Buch der Öffentlichkeit. Die Hände, in die es geraten wird, sind zumeist nicht diejenigen, in denen ich es mir gerne vorstelle. Möge es – das wünsche ich ihm – bald gänzlich von den philosophischen Journalisten vergessen werden, & so vielleicht einer edleren Art von Lesern aufbewahrt bleiben.
 
 ### [Ms-136](/ms-136/#81b.2) <span class="fac">[81b\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-136/81b.webp)</span>
 
@@ -2022,7 +2022,7 @@ Der Mensch kann alles Schlechte in sich als Verblendung ansehen.
 
 ### [Ms-136](/ms-136/#110b.2+111a.1) <span class="fac">[110b\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-136/110b.webp),[111a\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-136/111a.webp)</span>
 
-Wenn es wahr ist, wie ich glaube, daß Mahlers Musik nichts wert ist, dann ist die Frage, was er, meines Erachtens, mit seinem Talent hätte tun sollen. Denn ganz offenbar gehörten doch _eine Reihe sehr seltener Talente_ dazu, diese schlechte Musik zu machen. Hätte er z.B. seine Symphonien schreiben & verbrennen sollen? oder hätte er sich Gewalt antun, & sie nicht schreiben sollen? Hätte er sie schreiben & einsehen sollen daß sie sie nichts wert seien? Aber wie hätte er das einsehen können? Ich sehe es, weil ich seine Musik mit der der großen Komponisten vergleichen kann. Aber _er_ konnte das nicht; denn wem das eingefallen ist, der mag wohl gegen den Wert des Produkts _mißtrauisch_ sein, weil er ja wohl sieht, daß er nicht, sozusagen, die Natur der andern großen Komponisten habe, – aber die Wertlosigkeit wird er deswegen nicht einsehen; denn er kann sich immer sagen, daß er zwar _anders_ ist, als die Übrigen (die er aber bewundert) aber in einer anderen Art wertvoll. Man könnte vielleicht sagen: Wenn Keiner, den Du bewunderst, so ist wie Du, dann glaubst Du wohl nur darum an Deinen Wert, weil _Du_'s bist. – Sogar wer gegen die Eitelkeit kämpft, aber darin nicht ganz erfolgreich ist, wird sich immer über den Wert seines Produktes täuschen. Am Gefährlichsten aber scheint es zu sein, wenn man seine Arbeit irgendwie in die Stellung bringt, wo sie, zuerst von einem selbst & dann, von Andern mit den alten großen Werken verglichen wird. An so einen Vergleich sollte man gar nicht denken. Denn wenn die Umstände heute wirklich so anders sind, als die frühern, daß man sein Werk der _Art_ nach nicht mit den früheren Werken vergleichen kann, dann kann man auch den _Wert_ nicht mit dem eines andern vergleichen. Ich selbst mache immer wieder den Fehler, von dem hier die Rede ist. Unbestechlichkeit ist alles.
+Wenn es wahr ist, wie ich glaube, daß Mahlers Musik nichts wert ist, dann ist die Frage, was er, meines Erachtens, mit seinem Talent hätte tun sollen. Denn ganz offenbar gehörten doch _eine Reihe sehr seltener Talente_ dazu, diese schlechte Musik zu machen. Hätte er z.B. seine Symphonien schreiben & verbrennen sollen? oder hätte er sich Gewalt antun, & sie nicht schreiben sollen? Hätte er sie schreiben & einsehen sollen daß sie nichts wert seien? Aber wie hätte er das einsehen können? Ich sehe es, weil ich seine Musik mit der der großen Komponisten vergleichen kann. Aber _er_ konnte das nicht; denn wem das eingefallen ist, der mag wohl gegen den Wert des Produkts _mißtrauisch_ sein, weil er ja wohl sieht, daß er nicht, sozusagen, die Natur der andern großen Komponisten habe, – aber die Wertlosigkeit wird er deswegen nicht einsehen; denn er kann sich immer sagen, daß er zwar _anders_ ist, als die Übrigen (die er aber bewundert) aber in einer anderen Art wertvoll. Man könnte vielleicht sagen: Wenn Keiner, den Du bewunderst, so ist wie Du, dann glaubst Du wohl nur darum an Deinen Wert, weil _Du_'s bist. – Sogar wer gegen die Eitelkeit kämpft, aber darin nicht ganz erfolgreich ist, wird sich immer über den Wert seines Produktes täuschen. Am Gefährlichsten aber scheint es zu sein, wenn man seine Arbeit irgendwie in die Stellung bringt, wo sie, zuerst von einem selbst & dann, von Andern mit den alten großen Werken verglichen wird. An so einen Vergleich sollte man gar nicht denken. Denn wenn die Umstände heute wirklich so anders sind, als die frühern, daß man sein Werk der _Art_ nach nicht mit den früheren Werken vergleichen kann, dann kann man auch den _Wert_ nicht mit dem eines andern vergleichen. Ich selbst mache immer wieder den Fehler, von dem hier die Rede ist. Unbestechlichkeit ist alles.
 
 ### [Ms-136](/ms-136/#111a.2) <span class="fac">[111a\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-136/111a.webp)</span>
 
@@ -2228,7 +2228,7 @@ Nur wenn man noch viel verrückter denkt, als die Philosophen, kann man ihre Pro
 
 ### [Ms-137](/ms-137/#104a.2) <span class="fac">[104a\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/104a.webp)</span>
 
-Denk jemand sähe ein Pendel an & dachte dabei: So läßt Gott es gehen. Hat denn Gott nicht das Recht, auch einmal in Übereinstimmung mit einer Rechnung zu handeln?
+Denk jemand sähe ein Pendel an & dächte dabei: So läßt Gott es gehen. Hat denn Gott nicht das Recht, auch einmal in Übereinstimmung mit einer Rechnung zu handeln?
 
 ### [Ms-137](/ms-137/#104a.3) <span class="fac">[104a\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/104a.webp)</span>
 

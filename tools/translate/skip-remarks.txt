@@ -1945,3 +1945,11 @@ Ts-226.md:17.2
 Ms-166.md:12r.2
 Ms-166.md:31v.5+32r.1
 Ms-166.md:32r.2
+# Original English fragments and marginalia
+Ms-150.md:42.3
+Ms-160.md:51v.1+BCr.1
+Ts-227b.md:89.3
+Ts-227a.md:89.3
+Ts-247.md:1r.1
+Ts-310.md:77.1
+Ts-310.md:84.4

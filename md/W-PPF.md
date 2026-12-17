@@ -114,7 +114,7 @@ Der menschliche Körper ist das beste Bild der menschlichen Seele.
 
 ### [Ms-144](/ms-144/#7v.3) <span class="fac">[7v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-144/7v.webp)</span>
 
-Wie ist es aber mit so einen Ausdruck: “Als Du es sagtest, verstand ich es in meinem Herzen”? Dabei deutet man auf's Herz. Und _meint_ man diese Gebärde etwa nicht?! Freilich meint man sie. Oder ist man sich bewußt _nur_ ein Bild zu gebrauchen? Gewiß nicht. – Es ist nicht ein Bild unsrer Wahl, nicht ein Gleichnis, & doch ein bildlicher Ausdruck.
+Wie ist es aber mit so einem Ausdruck: “Als Du es sagtest, verstand ich es in meinem Herzen”? Dabei deutet man auf's Herz. Und _meint_ man diese Gebärde etwa nicht?! Freilich meint man sie. Oder ist man sich bewußt _nur_ ein Bild zu gebrauchen? Gewiß nicht. – Es ist nicht ein Bild unsrer Wahl, nicht ein Gleichnis, & doch ein bildlicher Ausdruck.
 
 ### [Ms-144](/ms-144/#8r.1) <span class="fac">[8r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-144/8r.webp)</span>
 
@@ -762,9 +762,9 @@ Das ist doch ein Sehen! _Inwiefern_ ist es ein Sehen?
 
 ### [Ms-144](/ms-144/#32v.3) <span class="fac">[32v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-144/32v.webp)</span>
 
-“Die Erscheinung nimmt einen zuerst wunder wunder, aber es wird gewiß eine physiologische Erklärung dafür gefunden werden.” – Unser Problem ist kein kausales, sondern ein Begriffliches.
+“Die Erscheinung nimmt einen zuerst Wunder, aber es wird gewiß eine physiologische Erklärung dafür gefunden werden.” – Unser Problem ist kein kausales, sondern ein Begriffliches.
 
-### [Ms-144](/ms-144/#32v.6+33v.1) <span class="fac">[32v\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-144/32v.webp),[33v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-144/33v.webp)</span>
+### [Ms-144](/ms-144/#32v.6+33r.1) <span class="fac">[32v\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-144/32v.webp),[33r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-144/33r.webp)</span>
 
 Würde mir das Bild des durchbohrten Tiers, oder der einander durchdringenden Kristalle, für einen Augenblick nur gezeigt, & ich sollte es danach beschreiben, so wäre _das_ die Beschreibung; sollte ich's zeichnen, so würde ich gewiß eine sehr fehlerhafte Kopie hervorbringen, aber sie würde eine Art Tier von einem Pfeil durchbohrt zeigen, oder zwei Sechsecke die einander durchdringen. D.h.: Gewisse Fehler würde ich _nicht_ machen.
 
@@ -834,7 +834,7 @@ Wenn ich nun sage “Wir betrachten ein Portrait als Menschen”, – wann & wie
 
 Ich könnte sagen: Ein Bild _lebt_ nicht immer für mich, während ich es sehe. “Ihr Bild lächelt mich von der Wand an.” Das muß es nicht immer tun, wenn gerade mein Blick darauf fällt.
 
-### [Ms-144](/ms-144/#36r.4) <span class="fac">[36r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-144/36r.webp)</span>
+### [Ms-144](/ms-144/#36r.4+36v.1) <span class="fac">[36r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-144/36r.webp),[36v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-144/36v.webp)</span>
 
 Der H.-E.-Kopf. Man fragt sich: Wie ist es möglich, daß das Auge, dieser _Punkt_, in einer Richtung blickt? – “_Sieh, wie er blickt_!” (Und dabei ‘blickt’ man selbst.) Aber man sagt & tut das nicht in einem fort, während man das Bild betrachtet. Und was ist nun dieses “Sieh, wie er blickt!” – ist es der Ausdruck einer Empfindung?
 
@@ -1552,7 +1552,7 @@ Könnte man sich diese Situation denken: Einer erinnert sich zum erstenmal im Le
 
 ### [Ms-144](/ms-144/#39v.5+40r.1.2) <span class="fac">[39v\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-144/39v.webp),[40r\[1\].2](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-144/40r.webp)</span>
 
-<span class="series-number">xiv</span> Die Verwirrung & Öde der Psychologie ist nicht damit zu erklären, daß sie eine “junge Wissenschaft” sei; ihr Zustand ist mit dem der Physik z.B. in ihrer Frühzeit nicht zu vergleichen. (Eher noch mit dem gewisser Zweige der Mathematik. Mengenlehre.) (Es bestehen nämlich, in der Psychologie, experimentelle Methoden _und Begriffsverwirrung_. (Wie im andern Fall Begriffsverwirrung & Beweismethoden.) Das Bestehen der experimentellen Methode läßt uns glauben, wir hätten das Mittel, die Probleme, die uns beunruhigen, los zu werden; obgleich Problem & Methode windschief an einander vorbei laufen.
+<span class="series-number">xiv</span> Die Verwirrung & Öde der Psychologie ist nicht damit zu erklären, daß sie eine “junge Wissenschaft” sei; ihr Zustand ist mit dem der Physik z.B. in ihrer Frühzeit nicht zu vergleichen. (Eher noch mit dem gewisser Zweige der Mathematik. Mengenlehre.) Es bestehen nämlich, in der Psychologie, experimentelle Methoden _und Begriffsverwirrung_. (Wie im andern Fall Begriffsverwirrung & Beweismethoden.) Das Bestehen der experimentellen Methode läßt uns glauben, wir hätten das Mittel, die Probleme, die uns beunruhigen, los zu werden; obgleich Problem & Methode windschief an einander vorbei laufen.
 
 ### [Ms-144](/ms-144/#40r.2) <span class="fac">[40r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-144/40r.webp)</span>
 

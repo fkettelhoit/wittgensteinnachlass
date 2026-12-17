@@ -148,7 +148,7 @@ One does, however, ask: “With which remark did you allude to him?”, “With 
 
 ### [Ts-233a](/ts-233a/#10.2) <span class="fac">[10\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233a/10.webp)</span>
 
-It often seems to us as if the mind makes small [rudimentary] movements in understanding the meaning, like someone who is undecided and does not know which way to go – as if, then, the mind were going over the range of possible applications.
+It often seems to us as if the mind makes small rudimentary movements in understanding the meaning, like someone who is undecided and does not know which way to go – as if, then, the mind were going over the range of possible applications.
 
 ### [Ts-233a](/ts-233a/#10.4) <span class="fac">[10\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233a/10.webp)</span>
 
@@ -366,7 +366,7 @@ If we substitute the word “kill” for the word “imagine” in this argument
 
 ### [Ts-233a](/ts-233a/#18.6) <span class="fac">[18\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233a/18.webp)</span>
 
-<span class="series-number">85</span> [one says] hardly ever, if at all, that one has “uninterruptedly” believed, understood, or intended something since yesterday. An interruption of belief would be a time of disbelief, not, for example, turning one’s attention away from what one believes, such as sleep. (Difference between ‘knowing’ and ‘being aware of’.)
+<span class="series-number">85</span> One presumably hardly ever says that one has “uninterruptedly” believed, understood, or intended something since yesterday. An interruption of belief would be a time of disbelief, not, for example, turning one’s attention away from what one believes, such as sleep. (Difference between ‘knowing’ and ‘being aware of’.)
 
 ### [Ts-233a](/ts-233a/#20.8) <span class="fac">[20\[8\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233a/20.webp)</span>
 
@@ -546,7 +546,7 @@ If we substitute the word “kill” for the word “imagine” in this argument
 
 ### [Ts-233a](/ts-233a/#27.3) <span class="fac">[27\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233a/27.webp)</span>
 
-<span class="series-number">129</span> One does not say of the table and chair: “it is thinking now,” nor “it is not thinking now,” nor “it never thinks”; nor of a plant, nor of a fish, hardly of a dog; but one does say it of a human being. And not of all human beings. “A table does not think” is not [comparable to] a statement like “A table does not grow.” (I wouldn’t even know ‘what it would be like if’ a table thought.) And here there is obviously a gradual transition to the case of the human being.
+<span class="series-number">129</span> One does not say of the table and chair: “it is thinking now,” nor “it is not thinking now,” nor “it never thinks”; nor of a plant, nor of a fish, hardly of a dog; but one does say it of a human being. And not of all human beings. “A table does not think” is not comparable to a statement like “A table does not grow.” (I wouldn’t even know ‘what it would be like if’ a table thought.) And here there is obviously a gradual transition to the case of the human being.
 
 ### [Ts-233a](/ts-233a/#27.4) <span class="fac">[27\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233a/27.webp)</span>
 
@@ -702,7 +702,7 @@ If we substitute the word “kill” for the word “imagine” in this argument
 
 ### [Ts-233a](/ts-233a/#34.3) <span class="fac">[34\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233a/34.webp)</span>
 
-<span class="series-number">168</span> How do I know that someone is delighted? How does one learn the linguistic expression of delight? What does it attach to? To the expression of bodily sensations? Do we ask someone what he feels in his chest, in the facial muscles, in order to find out whether he is experiencing pleasure?
+<span class="series-number">168</span> How do I know that someone is delighted? How does one learn the verbal expression of delight? What does it attach to? To the expression of bodily sensations? Do we ask someone what he feels in his chest, in the facial muscles, in order to find out whether he is experiencing pleasure?
 
 ### [Ts-233a](/ts-233a/#34.4+35.1) <span class="fac">[34\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233a/34.webp),[35\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233a/35.webp)</span>
 
@@ -1020,7 +1020,7 @@ To see the figure <img class="math math-inline math-drawing" src="../math/886e6b
 
 <span class="series-number">245</span> I understand this picture perfectly; I could represent it in three dimensions. – I understand this description perfectly; I could make a drawing from it. In many cases, one could establish as a criterion of understanding that one must be able to represent the sense of the sentence graphically. (I am thinking of an officially established test of understanding.) How, for example, is one tested in map-reading?
 
-### [Ts-233a](/ts-233a/#52.1) <span class="fac">[52\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233a/52.webp)</span>
+### [Ts-233a](/ts-233a/#51.6+52.1) <span class="fac">[51\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233a/51.webp),[52\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233a/52.webp)</span>
 
 <span class="series-number">246</span> And a picture that has sense is one I can not only draw but also represent in three dimensions. And to say this would make sense. But thinking the sentence is not an activity that one performs according to the words (as one might sing according to the notes). The following example shows this. Does it make sense to say: “I have as many friends as a solution of the equation … gives”? Whether this makes sense is not immediately apparent from the equation. And one could, in this sense, not know whether the sentence can be thought or not. Whether it can be understood or not.
 
@@ -1034,13 +1034,7 @@ To see the figure <img class="math math-inline math-drawing" src="../math/886e6b
 
 ### [Ts-233a](/ts-233a/#52.4+53.1) <span class="fac">[52\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233a/52.webp),[53\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233a/53.webp)</span>
 
-<span class="series-number">249</span> “Nothing is easier than imagining a 4-dimensional cube! It looks like this:
-
-– But that’s not what I mean; I mean something like
-
-only with 4 dimensions!” – “But isn’t what I showed you just something like
-
-only with 4 dimensions?” – No; that is not what I _mean_! – – But what do I mean? What is my picture? Well, the 4-dimensional cube, as you have drawn it, is _not_ it! All I now have as a picture is the _words_ and the rejection of everything you can show me.
+<span class="series-number">249</span> “Nothing is easier than imagining a 4-dimensional cube! It looks like this: …” – But that’s not what I mean; I mean something like <img class="graphic graphic-inline" src="../graphics/228,175-1.svg" alt="" style="width:3.508em;height:2.622em;vertical-align:-0.640em;margin:-0.453em 0 -0.448em"> only with 4 dimensions! – “But isn’t what I showed you just something like <img class="graphic graphic-inline" src="../graphics/228,175-2.svg" alt="" style="width:3.508em;height:2.622em;vertical-align:-0.640em;margin:-0.453em 0 -0.448em"> only with 4 dimensions?” – No; that is not what I _mean_! – – But what do I mean? What is my picture? Well, the 4-dimensional cube, as you have drawn it, is _not_ it! All I now have as a picture is the _words_ and the rejection of everything you can show me.
 
 ### [Ts-233a](/ts-233a/#53.2) <span class="fac">[53\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233a/53.webp)</span>
 
@@ -1246,7 +1240,7 @@ Ramsey used to answer such questions by saying that it is _after all_ possible t
 
 ### [Ts-233a](/ts-233a/#61.3) <span class="fac">[61\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233a/61.webp)</span>
 
-<span class="series-number">299</span> We say: “If you really follow the rule when multiplying, _the same thing must_ come out.” Well, if this is only the somewhat hysterical way of speaking found in university language, then we don't need to be very interested in it. But it is the expression of an attitude towards the technique of calculation, which is evident everywhere in our lives. The emphasis on ‘must’ corresponds only to the inexorability of this attitude, both towards the technique of calculation and towards countless related _practices_.
+<span class="series-number">299</span> We say: “If you really follow the rule when multiplying, _the same thing must_ come out.” Well, if this is only the somewhat hysterical way of speaking found in university language, then we don’t need to be very interested in it. But it is the expression of an attitude towards the technique of calculation, which is evident everywhere in our lives. The emphasis on ‘must’ corresponds only to the inexorability of this attitude, both towards the technique of calculation and towards countless related _practices_.
 
 ### [Ts-233a](/ts-233a/#62.3) <span class="fac">[62\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233a/62.webp)</span>
 
@@ -1542,7 +1536,7 @@ The important question here is never: how does he know what he should abstract f
 
 ### [Ts-233b](/ts-233b/#3.5+4.1) <span class="fac">[3\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233b/3.webp),[4\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233b/4.webp)</span>
 
-<span class="series-number">371</span> What would a society of only deaf people look like? What about a society of ‘mentally deficient’ people? _An important question!_ That is, what would a society look like that never played many of our usual language-games?
+<span class="series-number">371</span> What would a society of only deaf people look like? What about a society of ‘mentally deficient’ people? _Important question!_ That is, what would a society look like that never played many of our usual language-games?
 
 ### [Ts-233b](/ts-233b/#4.2) <span class="fac">[4\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233b/4.webp)</span>
 
@@ -1568,11 +1562,11 @@ The important question here is never: how does he know what he should abstract f
 
 <span class="series-number">377</span> They do not form a picture of it & recognize it from case to case.
 
-### [Ts-233b](/ts-233b/#4.6) <span class="fac">[4\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233b/4.webp)</span>
+### [Ts-233b](/ts-233b/#4.6) <span class="fac">[4\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233b/4a.webp)</span>
 
 <span class="series-number">378</span> Must the concept of modesty, or boastfulness, be known everywhere there are modest and boastful people? Perhaps they do not care about this distinction there. Some differences are unimportant to us, and yet could be important to us.
 
-### [Ts-233b](/ts-233b/#4.7) <span class="fac">[4\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233b/4.webp)</span>
+### [Ts-233b](/ts-233b/#4.7) <span class="fac">[4\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233b/4a.webp)</span>
 
 <span class="series-number">379</span> And others have concepts that cut across our concepts.
 
@@ -1636,11 +1630,11 @@ Different. – But then it is as if his word could not _designate the same thing
 
 <span class="series-number">393</span> One can easily imagine and picture in every detail events which, if we saw them happen, would shake our confidence in all judgement. If one day, instead of the familiar surroundings, I saw a completely new environment outside my window, and the things, people and animals in it behaved in ways they had never behaved before, I might say, “I have gone mad”; but that would only be an expression of the fact that I give up trying to find my bearings. And the same thing could happen to me in mathematics. It might, _for example, seem_ to me that I kept making mistakes in calculation, so that no solution seemed reliable to me. But what is important for me about this is that there is no sharp boundary between such a state and the normal one. It is connected with the concept of ‘knowledge’.
 
-### [Ts-233b](/ts-233b/#8a.1) <span class="fac">[8a\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233b/8a.webp)</span>
+### [Ts-233b](/ts-233b/#8a.1) <span class="fac">[8a\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233b/8.webp)</span>
 
 <span class="series-number">394</span> What would it mean for me to be mistaken in thinking that he has a mind, consciousness? And what would it mean for me to be mistaken and have none myself? What would it mean to say “I am not conscious”? – – But don’t I still know that consciousness is in me? – So I know it, and yet the statement that it is so has no purpose? And how remarkable that one can learn to communicate with other people on this subject!
 
-### [Ts-233b](/ts-233b/#8a.2) <span class="fac">[8a\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233b/8a.webp)</span>
+### [Ts-233b](/ts-233b/#8a.2) <span class="fac">[8a\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233b/8.webp)</span>
 
 <span class="series-number">395</span> One can pretend to be unconscious; but can one also pretend to be _conscious_?
 
@@ -1664,11 +1658,11 @@ Different. – But then it is as if his word could not _designate the same thing
 
 <span class="series-number">400</span> Suppose I had an experience, _similar_ to waking up, and then found myself in a completely different environment, with people assuring me that I had been asleep. Suppose further that I maintain that I did not dream, but lived in some way outside my sleeping body. What is the function of this assertion?
 
-### [Ts-233b](/ts-233b/#8.1) <span class="fac">[8\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233b/8.webp)</span>
+### [Ts-233b](/ts-233b/#8.1) <span class="fac">[8\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233b/8a.webp)</span>
 
 <span class="series-number">401</span> “‘I have consciousness’ is a statement that admits of no doubt.” Why shouldn’t that say the same thing as this: “‘I have consciousness’ is not a sentence”? One could also put it this way: What harm is there in someone saying that “I have consciousness” is a statement that admits of no doubt? How do I come into conflict with him? Suppose someone said this to me – why shouldn’t I get into the habit of giving him no answer, instead of, say, starting an argument? Why shouldn’t I treat his words like his whistling or humming?
 
-### [Ts-233b](/ts-233b/#8.2) <span class="fac">[8\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233b/8.webp)</span>
+### [Ts-233b](/ts-233b/#8.2) <span class="fac">[8\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233b/8a.webp)</span>
 
 <span class="series-number">402</span> “Nothing is as certain as that I possess consciousness.” Why shouldn’t I then just leave it at that? This certainty is like a great force, the point of application of which does not move; which, therefore, does no work.
 
@@ -1850,7 +1844,7 @@ Freud speaks of a ‘dynamic’ theory of dreams. The tendency to generalize fro
 
 ### [Ts-233b](/ts-233b/#17.3) <span class="fac">[17\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233b/17.webp)</span>
 
-<span class="series-number">446</span> It is that way of speaking which prevents us from seeing the facts impartially. Consider the pronunciation of a word through the form of its spelling: how easily can one be persuaded that two words – e.g. “für” [for] and “führ” [lead] – have different sounds in everyday use – because one pronounces them differently when one’s attention is directed to the difference in their spelling. This can be compared to the opinion that a violinist with a fine ear always plays F slightly higher than E sharp. Consider such cases! – _So_ it can happen that the means of representation creates an _**illusion**_. [So let us] not [think] that we _must_ find a specific mental process, because the verb “understand” is there and because one says: understanding is a mental activity.
+<span class="series-number">446</span> It is that way of speaking which prevents us from seeing the facts impartially. Consider the pronunciation of a word through the form of its spelling: how easily can one be persuaded that two words – e.g. “für” [for] and “führ” [lead] – have different sounds in everyday use – because one pronounces them differently when one’s attention is directed to the difference in their spelling. This can be compared to the opinion that a violinist with a fine ear always plays F slightly higher than E sharp. Consider such cases! – _So_ it can happen that the means of representation creates an _**illusion**_. So let us not think that we _must_ find a specific mental process, because the verb “understand” is there and because one says: understanding is a mental activity.
 
 ### [Ts-233b](/ts-233b/#18.1) <span class="fac">[18\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233b/18.webp)</span>
 
@@ -1912,7 +1906,7 @@ Extension of a concept in a _theory_ (e.g. ‘wish-dream’).
 
 <span class="series-number">460</span> One can, in a certain sense, never be cautious enough in dealing with philosophical errors; they contain so much truth. “However, such annoyances tend to stimulate the powers of thought.” How does a thought remedy an annoyance?
 
-### [Ts-233b](/ts-233b/#20.3) <span class="fac">[20\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233b/20.webp)</span>
+### [Ts-233b](/ts-233b/#20.3) <span class="fac">[20\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233b/20a.webp)</span>
 
 <span class="series-number">461</span> I would like you to say: “Yes, it is true, one could also imagine that, it could also have happened!” But did I want to draw your attention to the fact that you are able to imagine this? ‒ ‒ I wanted to put this picture before your eyes, and your _acceptance_ of this picture consists in the fact that you are now inclined to consider a given case differently: namely, to compare it with _this_ series of pictures. I have changed your _way of looking at things_. (I read somewhere that certain Indian mathematicians use a geometric figure to prove a theorem, saying: “Look at this!” This act of looking too brings about a change in one’s way of looking at things.)
 
@@ -1920,7 +1914,7 @@ Extension of a concept in a _theory_ (e.g. ‘wish-dream’).
 
 <span class="series-number">462</span> (The classifications of philosophers and psychologists: they classify clouds according to their shape.)
 
-### [Ts-233b](/ts-233b/#20a.1) <span class="fac">[20a\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233b/20a.webp)</span>
+### [Ts-233b](/ts-233b/#20a.1) <span class="fac">[20a\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233b/20.webp)</span>
 
 <span class="series-number">463</span> Regarding mathematics
 
@@ -2174,11 +2168,11 @@ Extension of a concept in a _theory_ (e.g. ‘wish-dream’).
 
 <span class="series-number">525</span> I now want to say that people who use such a concept would _not_ have to be able to describe its use. And if they were to try, they might perhaps give a completely inadequate description (as most people would if they were to try to describe the use of money properly). (They are not prepared for such a task.)
 
-### [Ts-233b](/ts-233b/#30.2) <span class="fac">[30\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233b/30.webp)</span>
+### [Ts-233b](/ts-233b/#30.2) <span class="fac">[30\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233b/30a.webp)</span>
 
 <span class="series-number">526</span> We say of someone who behaves in a certain way under certain circumstances that he is sad. (Also of a dog.) In this sense, one cannot say that the behaviour is the _cause_ of the sadness; it is its sign. To call it the effect of the sadness would not be entirely correct either. – If he says it of himself (that he is sad), he will generally not give his sad face, etc., as the reason for it. But how would it be with this: “Experience has taught me that I become sad as soon as I begin to sit there sadly, etc.”? This could mean two things. First: “As soon as I, perhaps yielding to a slight inclination, allow myself to adopt a certain posture and behave in a certain way, I get into a state in which I have to persist in this behaviour.” It could be that toothache is made worse by groaning. – But secondly, that sentence could contain a speculation about the cause of human sadness; to the effect that anyone who could somehow bring about certain bodily states would make a person sad. Here, however, the difficulty is that we would not call a person sad who, under all circumstances, _looked_ and _behaved_ as though he were sad. Yes, if we taught such a person the expression “I am sad” and he said it continually & incessantly with an expression of sadness, then these words, as well as the other signs, would have lost their normal sense.
 
-### [Ts-233b](/ts-233b/#30a.1) <span class="fac">[30a\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233b/30a.webp)</span>
+### [Ts-233b](/ts-233b/#30a.1) <span class="fac">[30a\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233b/30.webp)</span>
 
 <span class="series-number">527</span> Is it not as if one wanted to imagine a facial expression that would not be capable of gradual, subtle changes, but, say, only had five positions; at each change it would pass with a single jerk from one position to the next. Would this rigid smile, for example, really be a smile? And why not? – We call a “smile” a facial expression in a normal sequence of facial expressions. – (Perhaps) I could not behave towards it in the same way as towards a smile. It would not, for example, make me smile myself. “No wonder,” one wants to say, “that we have this concept under _these_ circumstances.”
 
@@ -2194,7 +2188,7 @@ tribe have no minds; so they can be used for any purpose. Of course, their langu
 
 <span class="series-number">529</span> These beings now learn, for example, to do arithmetic, either in writing or orally. However, we somehow bring them to the point where they can tell us the result of a multiplication after spending a while in a ‘thoughtful’ posture without writing or speaking. Here the picture readily suggests itself that the process of calculation has, as it were, gone under and now takes place _under_ the surface of the water.) For various purposes we must, of course, have a command of the kind “Calculate this in your head!”; a question “Have you calculated it?”; yes, even: “How far along are you?”; a statement from the automaton “I have calculated …”: etc. In short: everything that _we_, among ourselves, say about mental arithmetic is also of interest to us when they say it. And what applies to mental arithmetic also applies to other _forms_ of thinking. – – If one of us expresses the opinion that these beings _must_ have some kind of mind in which this and that is going on, we laugh at him.
 
-### [Ts-233b](/ts-233b/#32.1) <span class="fac">[32\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233b/32.webp)</span>
+### [Ts-233b](/ts-233b/#32.1) <span class="fac">[32\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233b/32b.webp)</span>
 
 <span class="series-number">530</span> The slaves also say: “When I heard the word ‘Bank’, it meant to me …”. The question is: against the background of _which_ linguistic technique do they say this? Because everything depends on that. What had we taught them, what use of the word “mean”? And what, if anything, do we derive from their utterance? For if we can do nothing with it, it might interest us as a curiosity. – Let us imagine a tribe of people who do not know what dreams are, and who hear our accounts of dreams. Suppose one of us came to these non-dreaming people and gradually learnt to communicate with them. Perhaps one might think that they would never understand the word “dream”. But they would soon find a use for it. And their doctors might well be interested in the phenomenon and draw important conclusions from the stranger’s dreams. – – Nor can one say that for these people the verb “to dream” could mean nothing other than: to relate a dream. For the stranger would use both expressions: “to dream” and “to relate a dream”, and the people of that tribe would probably not confuse “I dreamt …” with “I related the dream …”.
 
@@ -2212,7 +2206,7 @@ tribe have no minds; so they can be used for any purpose. Of course, their langu
 
 ### [Ts-233b](/ts-233b/#32.3) <span class="fac">[32\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233b/32.webp)</span>
 
-<span class="series-number">534</span> Only amid certain _normal_ manifestations of life is there an expression of pain. Only amid manifestations of life specified in much greater detail is there an expression of grief, or of affection. And so on.
+<span class="series-number">534</span> Only amid certain _normal_ manifestations of life is there an expression of pain. Only amid a manifestation of life specified in much greater detail is there the expression of grief, or of affection. And so on.
 
 ### [Ts-233b](/ts-233b/#32.4) <span class="fac">[32\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233b/32.webp)</span>
 
@@ -2284,7 +2278,7 @@ Does he know exactly how strong his pain is? (Isn’t this similar to saying tha
 
 ### [Ts-233b](/ts-233b/#35.6) <span class="fac">[35\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233b/35.webp)</span>
 
-<span class="series-number">551</span> “The smell is wonderful!” Is there any doubt that it is the smell that is wonderful? So is it a property of the smell? – Why not? It is a property of ten to be divisible by two, and also to be the number of my fingers. But there could be a language in which people simply close their eyes and say “Oh, this smell!” and there is no subject-predicate sentence [that is equivalent to it]. That is simply a ‘specific’ reaction.
+<span class="series-number">551</span> “The smell is wonderful!” Is there any doubt that it is the smell that is wonderful? So is it a property of the smell? – Why not? It is a property of ten to be divisible by two, and also to be the number of my fingers. But there could be a language in which people simply close their eyes and say “Oh, this smell!” and there is no subject-predicate sentence that is equivalent to it. That is simply a ‘specific’ reaction.
 
 ### [Ts-233b](/ts-233b/#36.1) <span class="fac">[36\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233b/36.webp)</span>
 
@@ -2296,7 +2290,7 @@ Does he know exactly how strong his pain is? (Isn’t this similar to saying tha
 
 ### [Ts-233b](/ts-233b/#36.3) <span class="fac">[36\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233b/36.webp)</span>
 
-<span class="series-number">554</span> We attend not to the fact that the evidence merely makes the other person’s _feeling_ [i.e. the inner state] probable, but to the fact that we regard _this_ as _evidence_ for something important, that we build a statement on _this_ complicated form of evidence, that _it_ (therefore) has a special importance in our life and is highlighted by a concept. [The ‘inner’ and ‘outer’, a picture.]
+<span class="series-number">554</span> We attend not to the fact that the evidence merely makes the other person’s _feeling_ [i.e. the inner state] probable, but to the fact that we regard _this_ as _evidence_ for something (important), that we build a statement on _this_ complicated form of evidence, that _it_ (therefore) has a special importance in our life and is highlighted by a concept. [The ‘inner’ and ‘outer’, a picture.]
 
 ### [Ts-233b](/ts-233b/#36.4) <span class="fac">[36\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233b/36.webp)</span>
 
@@ -2348,7 +2342,7 @@ Does he know exactly how strong his pain is? (Isn’t this similar to saying tha
 
 ### [Ts-233b](/ts-233b/#37.10) <span class="fac">[37\[10\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233b/37.webp)</span>
 
-Could not the behaviour, the conduct, of trust exist quite generally among a group of people? So that doubt about expressions of feeling is completely foreign to them?
+Could not the conduct, the behaviour, characteristic of trust exist quite generally among a group of people? So that doubt about expressions of feeling is completely foreign to them?
 
 ### [Ts-233b](/ts-233b/#38.1) <span class="fac">[38\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233b/38.webp)</span>
 
@@ -2372,7 +2366,7 @@ Could not the behaviour, the conduct, of trust exist quite generally among a gro
 
 ### [Ts-233b](/ts-233b/#38.6) <span class="fac">[38\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233b/38.webp)</span>
 
-<span class="series-number">572</span> Is there not something here analogous to the relation of Euclidean geometry to visual experience? (I mean: there is a deep similarity.) For Euclidean geometry also corresponds to experience only in a very peculiar way, and not just [as the more exact corresponds to the less exact].
+<span class="series-number">572</span> Is there not something here analogous to the relation of Euclidean geometry to visual experience? (I mean: there is a deep similarity.) For Euclidean geometry also corresponds to experience only in a very peculiar way, and not just as the more exact corresponds to the less exact.
 
 ### [Ts-233b](/ts-233b/#38.7) <span class="fac">[38\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233b/38.webp)</span>
 
@@ -2408,7 +2402,7 @@ Could not the behaviour, the conduct, of trust exist quite generally among a gro
 
 ### [Ts-233b](/ts-233b/#39.7) <span class="fac">[39\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233b/39.webp)</span>
 
-<span class="series-number">581</span> Is “I am doing my best” the expression of an experience? – _One_ difference: One says “Do your best!”
+<span class="series-number">581</span> Is “I am doing my best” the expression of an experience? – _One_ difference: One says, “Do your best!”
 
 ### [Ts-233b](/ts-233b/#39.8) <span class="fac">[39\[8\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233b/39.webp)</span>
 
@@ -2448,7 +2442,7 @@ Could not the behaviour, the conduct, of trust exist quite generally among a gro
 
 ### [Ts-233b](/ts-233b/#41.4) <span class="fac">[41\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233b/41.webp)</span>
 
-<span class="series-number">591</span> My behaviour is sometimes the object of my observation, but only _seldom_. And this is connected with the fact that I intend my behaviour. Even when the actor observes his own facial expressions in the mirror, or the musician pays close attention to every note of his performance and judges it, it is still done in order to guide his action.
+<span class="series-number">591</span> My behaviour is sometimes the object of my observation, but only _seldom_. And this is connected with the fact that I intend my behaviour. Even when the actor observes his own facial expressions in the mirror, or the musician pays close attention to every note of his playing and judges it, it is still done in order to direct his action accordingly.
 
 ### [Ts-233b](/ts-233b/#41.5) <span class="fac">[41\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233b/41.webp)</span>
 
@@ -2468,7 +2462,7 @@ Could not the behaviour, the conduct, of trust exist quite generally among a gro
 
 ### [Ts-233b](/ts-233b/#42.4) <span class="fac">[42\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233b/42.webp)</span>
 
-<span class="series-number">596</span> One will call a movement of my body involuntary if I do not know that it is taking place or has taken place. – But what if I merely _try_ to lift a weight, so that the movement does not take place? What if someone strained involuntarily to lift a [weight]? Under what circumstances would one call _this_ behaviour ‘involuntary’?
+<span class="series-number">596</span> One will call a movement of my body involuntary if I do not know that it is taking place or has taken place. – But what if I merely _try_ to lift a weight, so that the movement does not take place? What if someone strained involuntarily to lift a weight? Under what circumstances would one call _this_ behaviour ‘involuntary’?
 
 ### [Ts-233b](/ts-233b/#42.5) <span class="fac">[42\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233b/42.webp)</span>
 
@@ -2872,7 +2866,7 @@ If someone asks me, “Do you know the alphabet?” and I now run through the al
 
 Let N = F(k,n) be the form of the laws for the expansion of decimal fractions. _N_ is the n-th decimal digit of the k-th expansion. The law of the diagonal is then: <img class="math math-inline" src="../math/907dfed93bc5602d.svg" alt="N =" style="width:2.120em;height:0.703em;vertical-align:-0.011em"><img class="math math-inline" src="../math/4f00348e34410026.svg" alt="F\,(n,n) \overset{\text{Def.}}{=}" style="width:4.954em;height:1.369em;vertical-align:-0.164em"><img class="math math-inline" src="../math/94f03f184fb4a8d4.svg" alt="F'(n)" style="width:2.288em;height:0.893em;vertical-align:-0.164em">. It is to be proved that F'n cannot be one of the rules F(k,n). Suppose it is the 100th. Then the rule for forming the digits runs as follows
 
-<img class="math math-block" src="../math/25668126a80d59ab.svg" alt="\begin{array}{l@{\quad}l@{\qquad\quad}l@{\quad}l} \text{von} &amp; F'(1) &amp; F(1,1) &amp; \\ \text{von} &amp; F'(2) &amp; F(2,2) &amp; \text{etc.} \end{array}" style="display:block;width:14.245em;height:2.650em">
+<img class="math math-block" src="../math/25668126a80d59ab-en.svg" alt="\begin{array}{l@{\quad}l@{\qquad\quad}l@{\quad}l} \text{for} &amp; F'(1) &amp; F(1,1) &amp; \\ \text{for} &amp; F'(2) &amp; F(2,2) &amp; \text{etc.} \end{array}" style="display:block;width:13.826em;height:2.650em">
 
 but the rule for the formation of the 100th digit of F'(n) is F(100,100); that is, it only tells us that the 100th digit should be equal to itself, so for n = 100 it is _not_ a rule. The rule of the game is “Do the same as …!” – and in the specific case it now becomes “Do the same as what you are doing!”
 
@@ -2954,7 +2948,7 @@ Someone watching them would find it difficult to guess what they are doing. And 
 
 ### [Ts-233b](/ts-233b/#65.1) <span class="fac">[65\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233b/65.webp)</span>
 
-<span class="series-number">713</span> “Put it _here_” – as I indicate the place with my finger – – this is an _absolute_ indication of location. And whoever says that space is absolute would like to offer this as an argument: “There is, after all, a _place_: _here_.”
+<span class="series-number">713</span> “Put it _here_” – as I indicate the place with my finger – – this is an _absolute_ indication of location. And whoever says that space is absolute would like to offer this as an argument: “There is, after all, a _place_: _Here_.”
 
 ### [Ts-233b](/ts-233b/#65.2) <span class="fac">[65\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233b/65.webp)</span>
 

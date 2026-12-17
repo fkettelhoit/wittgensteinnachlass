@@ -2,7 +2,7 @@
 
 <details>
 
-<summary>1949, 361 remarks, Ms-169</summary>
+<summary>1949, 362 remarks, Ms-169</summary>
 
 <img class="viz" src="/viz/W-LW-2-MS-169.svg">
 
@@ -479,6 +479,10 @@ How does the double cross work here? It is once again seeing in accordance with 
 When I now recognize this person in the crowd, after perhaps looking that way for some time, – is it seeing? Is it thinking? The expression of the experience is “Look, there’s …!” – but it could, of course, also be a sketch. The fact that I recognize him might also be expressed in the sketch & in the sketching. (But the sudden recognition is not expressed in it.)
 
 The question is: _why_ does one want to say that? Well, if one asks _in this way_, it is not very difficult to answer. Suppose a child suddenly recognizes a person. Let it be the first time that it suddenly recognizes someone. – It is as if its eyes had suddenly opened. One could, for example, ask: If it suddenly recognizes such & such a thing, – could it have the same sudden visual experience, but without the recognition? Well, it could, for example, recognize him _incorrectly_.
+
+### [Ms-169](/ms-169/#22v.2+23r.1) <span class="fac">[22v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/22v.webp),[23r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/23r.webp)</span>
+
+[I still haven’t made proper use of the opening passage about the child.]
 
 ### [Ms-169](/ms-169/#23r.2) <span class="fac">[23r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/23r.webp)</span>
 
@@ -1462,7 +1466,7 @@ Imagine someone doubted that a tree is called “tree.”
 
 _Doubting._ What sort of game is it in which one asks: “How certain are you about this proposition?”
 
-### [Ms-169](/ms-169/#75r.2) <span class="fac">[75r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/75r.webp)</span>
+### [Ms-169](/ms-169/#75r.2+75v) <span class="fac">[75r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/75r.webp),[75v](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/75v.webp)</span>
 
 Would it be correct to say: “I sit down because I know that this is a chair; I reach for something because I know that this is a book; etc. etc.” What is gained by that? I am saying that all these doubts do not exist for me. Furthermore, that it is not for that reason that they do not exist. No doubts arise about all of this. But that is not enough. In a certain class of cases, we do not know what the consequences of the doubt would be, how it could be removed, and therefore what sense it has
 
@@ -1520,7 +1524,9 @@ We can put this in physical terms, although it is not the physical aspect that i
 
 <s>2nd end May</s>
 
-<s>**Consul [unreadable] Brit Ren** 30 [unreadable]</s>
+<s>Consul 15 Merrion Sq.</s>
+
+<s>Brit Rep. 30 〃 〃</s>
 
 ### [Ms-169](/ms-169/#78v.2) <span class="fac">[78v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/78v.webp)</span>
 

@@ -42,7 +42,7 @@
 
 ### [Ts-229](/ts-229/#189.2) <span class="fac">[189\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/189.webp)</span>
 
-<span class="series-number">9</span> In various places in a book, perhaps a physics textbook, we see the illustration ␣. The accompanying text speaks at one point of a glass cube, at another of a wire frame, at another of an overturned open box, at another of three small boards forming a three-dimensional corner. The text interprets the illustration each time. But we can also say that we _see_ the illustration now as one thing, now as another. – How remarkable that we can also use the words of the _interpretation_ to describe what is immediately perceived! We would first like to answer as follows: This description of the immediate experience by means of an _interpretation_ is only an indirect description. The truth is: we can give the figure now interpretation A, now interpretation B, now interpretation C; and there are now also three direct experiences – ways of seeing the figure – A', B', C', so that A' is favourable to interpretation A, B' to interpretation B, C' to interpretation C. Therefore, we use interpretation A as a description of the way of seeing that is favourable to it.
+<span class="series-number">9</span> In various places in a book, perhaps a physics textbook, we see the illustration <img class="graphic graphic-inline" src="../graphics/130,91.svg" alt="" style="width:1.592em;height:1.592em;vertical-align:-0.546em">. The accompanying text speaks at one point of a glass cube, at another of a wire frame, at another of an overturned open box, at another of three small boards forming a three-dimensional corner. The text interprets the illustration each time. But we can also say that we _see_ the illustration now as one thing, now as another. – How remarkable that we can also use the words of the _interpretation_ to describe what is immediately perceived! We would first like to answer as follows: This description of the immediate experience by means of an _interpretation_ is only an indirect description. The truth is: we can give the figure now interpretation A, now interpretation B, now interpretation C; and there are now also three direct experiences – ways of seeing the figure – A', B', C', so that A' is favourable to interpretation A, B' to interpretation B, C' to interpretation C. Therefore, we use interpretation A as a description of the way of seeing that is favourable to it.
 
 ### [Ts-229](/ts-229/#189.3) <span class="fac">[189\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/189.webp)</span>
 
@@ -216,7 +216,7 @@ It is important, for example, that we are accustomed to drawing with a pencil, p
 
 ### [Ts-229](/ts-229/#202.6+203.1) <span class="fac">[202\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/202.webp),[203\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/203.webp)</span>
 
-<span class="series-number">51</span> How is “to want” actually used? In philosophy, one is not conscious of the fact that one has invented an entirely new use of the word for philosophy by adapting it to the use of “to wish”, for example. It is interesting that one _constructs_ uses for words specifically for philosophy, in an attempt to claim for words that seem important to us a more elaborate use than they have. “To want” is sometimes used in the sense of “to try”. “I wanted to get up, but I was too weak.” On the other hand, one wants to say that whenever a voluntary movement is made, it is willed. So if I walk, speak, eat, etc. etc., I am supposed to want to do just that. And here it cannot mean “to try”. For if I walk, that does not mean that I try to walk and succeed. Rather, I usually walk without trying. One can, of course, also say, “I walk because I want to walk”, if that distinguishes the ordinary case of walking from one in which I am pushed or electrical currents move my leg muscles.
+<span class="series-number">51</span> How is “to want” actually used? In philosophy, one is not conscious of the fact that one has invented an entirely new use of the word for philosophy by adapting it to the use of the word “to wish”, for example. It is interesting that one _constructs_ uses for words specifically for philosophy, in an attempt to claim for words that seem important to us a more elaborate use than they have. “To want” is sometimes used in the sense of “to try”. “I wanted to get up, but I was too weak.” On the other hand, one wants to say that whenever a voluntary movement is made, it is willed. So if I walk, speak, eat, etc. etc., I am supposed to want to do just that. And here it cannot mean “to try”. For if I walk, that does not mean that I try to walk and succeed. Rather, I usually walk without trying. One can, of course, also say, “I walk because I want to walk”, if that distinguishes the ordinary case of walking from one in which I am pushed or electrical currents move my leg muscles.
 
 ### [Ts-229](/ts-229/#203.2) <span class="fac">[203\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/203.webp)</span>
 
@@ -228,7 +228,9 @@ It is important, for example, that we are accustomed to drawing with a pencil, p
 
 ### [Ts-229](/ts-229/#203.4) <span class="fac">[203\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/203.webp)</span>
 
-<span class="series-number">54</span> Could we not imagine that people would claim that the word “Bank” always has the same meaning. A Bank [a bench] is always something like this: ␣
+<span class="series-number">54</span> Could we not imagine that people would claim that the word “Bank” always has the same meaning. A Bank [a bench] is always something like this:
+
+![](../graphics/130,118.svg)
 
 But that they nevertheless also used the word for a financial institution; and said of it that, because it is a Bank, it is after all something of the kind shown in our picture.
 
@@ -282,7 +284,11 @@ But that they nevertheless also used the word for a financial institution; and s
 
 ### [Ts-229](/ts-229/#206.3) <span class="fac">[206\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/206.webp)</span>
 
-<span class="series-number">67</span> How many squares ␣ fit into a square ␣ if the scale at which the small square is to be taken has not been determined? If someone then came and said: one cannot say with certainty how many fit in, but one can at least estimate it!
+<span class="series-number">67</span> How many squares <img class="graphic graphic-inline" src="../graphics/130,130-2.svg" alt="" style="width:2.123em;height:2.123em;vertical-align:-0.640em;margin:-0.231em 0 -0.171em"> fit into a square
+
+![](../graphics/130,130-3.svg)
+
+if the scale at which the small square is to be taken has not been determined? If someone then came and said: one cannot say with certainty how many fit in, but one can at least estimate it!
 
 ### [Ts-229](/ts-229/#206.4) <span class="fac">[206\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/206.webp)</span>
 
@@ -298,7 +304,7 @@ But that they nevertheless also used the word for a financial institution; and s
 
 ### [Ts-229](/ts-229/#207.2) <span class="fac">[207\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/207.webp)</span>
 
-<span class="series-number">71</span> Or imagine someone saying, “This rabbit has a smug expression.” – If someone didn’t know what a smug expression was, could _something strike him_, and could he later, when he has come to know smugness, say that it was the expression of smugness that struck him back then?
+<span class="series-number">71</span> Or imagine someone saying, “This rabbit has a smug expression.” – If someone knew nothing about a smug expression, could _something strike him_, and could he later, when he has come to know smugness, say that it was the expression of smugness that struck him back then?
 
 ### [Ts-229](/ts-229/#207.3) <span class="fac">[207\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/207.webp)</span>
 
@@ -566,7 +572,7 @@ But that they nevertheless also used the word for a financial institution; and s
 
 <span class="series-number">137</span> The uncertainty: whether a person really has this feeling, or is only pretending. But, of course, it is also uncertain whether he might only be pretending to pretend. Only, this pretence is rarer and its reasons are less easy to understand. – But what does this uncertainty consist in? Am I really always in doubt as to whether someone is really angry, sad, happy, etc., etc.? No. Just as little as I am in doubt that I have a notebook in front of me and a pen in my hand, or that the book will fall if I let it go, or that I have not miscalculated when I say that 25 × 25 is 625. But this is true: I cannot give criteria that would eliminate all doubt as to the presence of the sensation; and that means: such criteria do not exist. – But what kind of fact is _that_? Is it a _psychological_ one, concerning sensations? One would like to say that it lies in the nature of the sensation, or of the expression of the sensation. I could say: it is a peculiarity of our language-game. – But even if that is true, it still overlooks a main point: in _certain_ cases, I am in doubt as to whether the other person is in pain or not; for example, I do not feel secure in my sympathy for him, and _no_ manifestation can resolve this uncertainty. – I then say, for example: “He could still be pretending.” But why should he have to be pretending? For pretending is only a very special case of someone expressing pain and not feeling it. A certain poison could put him in a state in which he ‘acts as an automaton’, does not pretend, but feels nothing, although he expresses feelings. I imagine, for example, that this poison causes him, some time after a real illness, to repeat exactly, in order, all the actions he performed while ill, while the objective illness – the causes of pain, for example – has ceased to exist. We then feel as little sympathy for him as for someone under anaesthesia. We say that he repeats all the expressions of pain, etc., purely automatically and of course is not pretending in doing so.
 
-### [Ts-229](/ts-229/#223.2+233.1) <span class="fac">[223\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/223.webp),[233\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/233.webp)</span>
+### [Ts-229](/ts-229/#223.2+224.1) <span class="fac">[223\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/223.webp),[224\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/224.webp)</span>
 
 <span class="series-number">138</span> “I can never _know_ what is going on in him; _he_ always knows it.” Yes, if one thinks philosophically, one would like to say that. But what situation does _this statement_ correspond to? Every day we hear one person say of another that he is in pain, is sad, is cheerful, etc., without the slightest doubt; and relatively rarely do we hear someone say that they do not know what is going on in him. So the uncertainty is not so bad after all. And it also happens that one says: “I know that you felt that way then, even if you don’t want to admit it now.”
 
@@ -776,7 +782,7 @@ But that they nevertheless also used the word for a financial institution; and s
 
 ### [Ts-229](/ts-229/#235.2) <span class="fac">[235\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/235.webp)</span>
 
-<span class="series-number">190</span> When I drew the first ␣, it was half a circle, the second was half an S-curve; the third was a whole.
+<span class="series-number">190</span> When I drew the first <img class="graphic graphic-inline" src="../graphics/130,255-1.svg" alt="" style="width:2.441em;height:1.290em;vertical-align:-0.395em">, it was half a circle, the second was half an S-curve; the third was a whole.
 
 ### [Ts-229](/ts-229/#235.3) <span class="fac">[235\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/235.webp)</span>
 
@@ -844,7 +850,7 @@ But that they nevertheless also used the word for a financial institution; and s
 
 ### [Ts-229](/ts-229/#238.6+239.1) <span class="fac">[238\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/238.webp),[239\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/239.webp)</span>
 
-<span class="series-number">207</span> “There was no tree and no bush there” – how does this sentence work? Well, “tree” stands for a thing that looks _like this_. Certainly: that is what a tree looks like; but is the idea of the word standing in for the thing really so easy to understand? If I am planning a garden, I can have a stake stand in for a tree there. Where the stake is now, the tree will later be planted. – But one could still say that the word “tree” in the sentence stands in for the picture of a tree (and of course a tree itself can also be used as such a picture). For in a picture language one could put the picture in place of the word “tree”, and the word “tree” is in any case connected with the picture by the ostensive definition. Then it is the ostensive definition that determines what the word ‘_stands in for_’. And now apply this to the word “pain”, for example. – But doesn’t the sign ␣ on a plan stand in for a house? Yes, but only insofar as a house could also serve as a _sign_! But the sign does not stand in for the house it stands for. – “Well, it _corresponds_ to it.” – So, if I go along with the plan in my hand and come to this house, I point to the place in the plan and say “_This_ is the house.” – “The sign stands in for the house” would mean: “Because I cannot put the house itself in the plan, I put this sign in its place.” But what would the house itself be doing in the plan! A stand-in is something provisional, but if the sign _corresponds_ to the house, then there is nothing provisional here; when we come to the house, it will not be replaced by the house. And since the sign is never replaced by its bearer, one could ask: How can an ink stroke replace a house? No: the stake replaces the tree, the picture can replace the person if one would rather see him but has to make do with the picture; but even the sign on the map does not replace the object it signifies.
+<span class="series-number">207</span> “There was no tree and no bush there” – how does this sentence work? Well, “tree” stands for a thing that looks _like this_. Certainly: that is what a tree looks like; but is the idea of the word standing in for the thing really so easy to understand? If I am planning a garden, I can have a stake stand in for a tree there. Where the stake is now, the tree will later be planted. – But one could still say that the word “tree” in the sentence stands in for the picture of a tree (and of course a tree itself can also be used as such a picture). For in a picture language one could put the picture in place of the word “tree”, and the word “tree” is in any case connected with the picture by the ostensive definition. Then it is the ostensive definition that determines what the word ‘_stands in for_’. And now apply this to the word “pain”, for example. – But doesn’t the sign <img class="graphic graphic-inline" src="../graphics/130,270.svg" alt="" style="width:2.399em;height:1.379em;vertical-align:-0.439em"> on a plan stand in for a house? Yes, but only insofar as a house could also serve as a _sign_! But the sign does not stand in for the house it stands for. – “Well, it _corresponds_ to it.” – So, if I go along with the plan in my hand and come to this house, I point to the place in the plan and say “_This_ is the house.” – “The sign stands in for the house” would mean: “Because I cannot put the house itself in the plan, I put this sign in its place.” But what would the house itself be doing in the plan! A stand-in is something provisional, but if the sign _corresponds_ to the house, then there is nothing provisional here; when we come to the house, it will not be replaced by the house. And since the sign is never replaced by its bearer, one could ask: How can an ink stroke replace a house? No: the stake replaces the tree, the picture can replace the person if one would rather see him but has to make do with the picture; but even the sign on the map does not replace the object it signifies.
 
 ### [Ts-229](/ts-229/#239.2) <span class="fac">[239\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/239.webp)</span>
 
@@ -1108,7 +1114,7 @@ But that they nevertheless also used the word for a financial institution; and s
 
 ### [Ts-229](/ts-229/#254.2) <span class="fac">[254\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/254.webp)</span>
 
-<span class="series-number">273</span> Now take a twofold division: I say: [– – – “If he comes, then ‥‥ If he does not come, then ‥‥”] _Can_ I not apply this mode of consideration to the sentence “If ‥‥ and ‥‥ meet, an explosion will occur”? If someone, for example, has made this assertion, can I not reply: “Either you are right in that, or you are not: if it is as you say, then ‥‥ if it is not so, then ‥‥”?
+<span class="series-number">273</span> Now take a twofold division: I say: – – – “If he comes, then ‥‥ If he does not come, then ‥‥” _Can_ I not apply this mode of consideration to the sentence “If ‥‥ and ‥‥ meet, an explosion will occur”? If someone, for example, has made this assertion, can I not reply: “Either you are right in that, or you are not: if it is as you say, then ‥‥ if it is not so, then ‥‥”?
 
 ### [Ts-229](/ts-229/#254.3) <span class="fac">[254\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/254.webp)</span>
 
@@ -1238,7 +1244,7 @@ But that they nevertheless also used the word for a financial institution; and s
 
 <span class="series-number">305</span> When one learns to use the word “pain”, one does not do so by guessing which of the inner processes – when one falls down, for example – the word is used for. Then the problem could also arise: because of _which_ of my sensations do I cry out when I hurt myself? And here I imagine one pointing inward and asking: “Is it now _this_ sensation, or _this_?”
 
-### [Ts-229](/ts-229/#261.5+263.1) <span class="fac">[261\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/261.webp),[263\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/263.webp)</span>
+### [Ts-229](/ts-229/#261.5+262.1) <span class="fac">[261\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/261.webp),[262\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/262.webp)</span>
 
 <span class="series-number">306</span> “It doesn’t matter whether I have given the sensation the _right_ name – I have given it _a_ name!” – But how does one give something, e.g. a sensation, a name? Can one give a sensation a name _within oneself_? What happens there; and what is the result of this action? ((Compare the remark about attaching a name tag.)) If one locks a door in one’s mind, is it then locked? And what consequence does it have? Can no one then come in, in one’s mind?
 
@@ -1336,7 +1342,11 @@ But that they nevertheless also used the word for a financial institution; and s
 
 ### [Ts-229](/ts-229/#266.3) <span class="fac">[266\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/266.webp)</span>
 
-<span class="series-number">330</span> Imagine people calculating with ‘extremely complicated’ numerals. But these take the form of figures that result when one writes our numerals on top of each other. For example, they write ␣ up to the fifth digit like this: Someone watching them would find it difficult to guess _what_ they are doing. And they themselves might not be able to explain it. After all, this numeral, written in a slightly different script, can change its appearance (_for us_) to the point of being unrecognizable. And what the people did would seem to us to be purely intuitive.
+<span class="series-number">330</span> Imagine people calculating with ‘extremely complicated’ numerals. But these take the form of figures that result when one writes our numerals on top of each other. For example, they write π up to the fifth digit like this:
+
+![](../graphics/233b,62.svg)
+
+Someone watching them would find it difficult to guess _what_ they are doing. And they themselves might not be able to explain it. After all, this numeral, written in a slightly different script, can change its appearance (_for us_) to the point of being unrecognizable. And what the people did would seem to us to be purely intuitive.
 
 ### [Ts-229](/ts-229/#266.4) <span class="fac">[266\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/266.webp)</span>
 
@@ -1428,7 +1438,7 @@ Yes, one could also feel this way: “Everything belongs to everything else.” 
 
 ### [Ts-229](/ts-229/#270.6+271.1) <span class="fac">[270\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/270.webp),[271\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/271.webp)</span>
 
-<span class="series-number">352</span> Could one not say: “I have a feeling of place when thinking. I can, for example, think the thought ‥‥ once in my head and once in my heart.” – And would this show that a thought has a place? I mean: would it describe the experience of thinking more closely? Or rather a _new_ experience? “I would like to say: ‘I thought in my head.’”
+<span class="series-number">352</span> Could one not say: “I have a feeling of place when thinking. I can, for example, think the thought ‥‥ once in my head and once in my heart.” – And would this show that a thought has a place? I mean: would it describe the experience of thinking more closely? Wouldn’t it rather describe a _new_ experience? “I would like to say: ‘I thought in my head.’”
 
 ### [Ts-229](/ts-229/#271.2) <span class="fac">[271\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/271.webp)</span>
 
@@ -1500,7 +1510,7 @@ Yes, one could also feel this way: “Everything belongs to everything else.” 
 
 ### [Ts-229](/ts-229/#277.1) <span class="fac">[277\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/277.webp)</span>
 
-<span class="series-number">370</span> Suppose someone asked: Is the structure of water ␣ or ␣? Does it make sense? – If you give it a sense, it makes sense.
+<span class="series-number">370</span> Suppose someone asked: Is the structure of water <img class="graphic graphic-inline" src="../graphics/131,191.svg" alt="" style="width:4.787em;height:2.780em;vertical-align:-0.640em;margin:-0.530em 0 -0.530em"> or <img class="math math-inline" src="../math/14f0efdc17e7d49e.svg" alt="\text{H}-\text{O}-\text{H}" style="width:4.859em;height:0.759em;vertical-align:-0.050em">? Does it make sense? – If you give it a sense, it makes sense.
 
 ### [Ts-229](/ts-229/#277.2) <span class="fac">[277\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/277.webp)</span>
 
@@ -1536,7 +1546,7 @@ Yes, one could also feel this way: “Everything belongs to everything else.” 
 
 ### [Ts-229](/ts-229/#279.3+280.1) <span class="fac">[279\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/279.webp),[280\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/280.webp)</span>
 
-<span class="series-number">379</span> “The phenomenon of seeing ␣ as an arrow, or in some other way, is indeed a true visual phenomenon; even if it is not as tangible as that of form and colour.” How could it not be a visual phenomenon?! – Who, when speaking of it (except when engaging in philosophy or psychology), doubts that? Do we not ask a person about it and tell him about it, just as we would about any other visual phenomenon? I mean, do we talk about it more cautiously, with the suspicion that what we say may not have a clear sense? Certainly not. But there are still differences. The ones we indicate with the expression “less tangible”. Only it is this way: if I present two substances to someone, I can say: “Feel this one here! Don’t you also find that it feels softer?” And if he affirms it, then I say something like: “Yes, I feel that too. There _is_ therefore a difference between them” (i.e., I did not just imagine it). – But it is _different_ with psychological phenomena. If I say: “This is less tangible than that” – namely, as a timeless proposition – then this is not based on a consensus of judgements, _not_ on the fact that we all feel that too (when we ‘_consider_’ the experience).
+<span class="series-number">379</span> “The phenomenon of seeing <img class="graphic graphic-inline" src="../graphics/131,203.svg" alt="" style="width:1.949em;height:1.640em;vertical-align:-0.570em"> as an arrow, or in some other way, is indeed a true visual phenomenon; even if it is not as tangible as that of form and colour.” How could it not be a visual phenomenon?! – Who, when speaking of it (except when engaging in philosophy or psychology), doubts that? Do we not ask a person about it and tell him about it, just as we would about any other visual phenomenon? I mean, do we talk about it more cautiously, with the suspicion that what we say may not have a clear sense? Certainly not. But there are still differences. The ones we indicate with the expression “less tangible”. Only it is this way: if I present two substances to someone, I can say: “Feel this one here! Don’t you also find that it feels softer?” And if he affirms it, then I say something like: “Yes, I feel that too. There _is_ therefore a difference between them” (i.e., I did not just imagine it). – But it is _different_ with psychological phenomena. If I say: “This is less tangible than that” – namely, as a timeless proposition – then this is not based on a consensus of judgements, _not_ on the fact that we all feel that too (when we ‘_consider_’ the experience).
 
 ### [Ts-229](/ts-229/#280.2) <span class="fac">[280\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/280.webp)</span>
 
@@ -1664,7 +1674,7 @@ Yes, one could also feel this way: “Everything belongs to everything else.” 
 
 ### [Ts-229](/ts-229/#287.3) <span class="fac">[287\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/287.webp)</span>
 
-<span class="series-number">411</span> When children play trains, – should I say that a child imitating the locomotive is seen as a locomotive by another child? In the game, it is _taken as_ a locomotive. Imagine I showed an adult the shape ␣, and asked “What does it remind you of?” and he answered “A locomotive” – does that mean he _saw_ it as a locomotive? For I take it to be the typical game of “seeing something as something” when someone says “Now I see it as this, now as that.” When he knows different aspects, and that _independently_ of any use of the thing being looked at. So I would like to say: I do not regard any use of the picture as a sign that it is _seen_ this way or that.
+<span class="series-number">411</span> When children play trains, – should I say that a child imitating the locomotive is seen as a locomotive by another child? In the game, it is _taken as_ a locomotive. Imagine I showed an adult the shape <img class="graphic graphic-inline" src="../graphics/132,11.svg" alt="" style="width:4.052em;height:2.780em;vertical-align:-0.640em;margin:-0.530em 0 -0.530em">, and asked “What does it remind you of?” and he answered “A locomotive” – does that mean he _saw_ it as a locomotive? For I take it to be the typical game of “seeing something as something” when someone says “Now I see it as this, now as that.” When he knows different aspects, and that _independently_ of any use of the thing being looked at. So I would like to say: I do not regard any use of the picture as a sign that it is _seen_ this way or that.
 
 ### [Ts-229](/ts-229/#287.4) <span class="fac">[287\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/287.webp)</span>
 
@@ -1728,7 +1738,7 @@ Yes, one could also feel this way: “Everything belongs to everything else.” 
 
 ### [Ts-229](/ts-229/#290.3) <span class="fac">[290\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/290.webp)</span>
 
-<span class="series-number">427</span> Is it _like this_: “I have always read the sign ‘␣’ as a sigma; now someone tells me that it could also be an M turned on its side, and I can now see it _like that_; – _therefore_, I always _saw_ it as a sigma before”? That would mean that I not only saw the figure and read it _like that_, but also _saw_ it as _that_!
+<span class="series-number">427</span> Is it _like this_: “I have always read the sign ‘Σ’ as a sigma; now someone tells me that it could also be an M turned on its side, and I can now see it _like that_; – _therefore_, I always _saw_ it as a sigma before”? That would mean that I not only saw the figure Σ and read it _like that_, but also _saw_ it as _that_!
 
 ### [Ts-229](/ts-229/#290.4) <span class="fac">[290\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/290.webp)</span>
 
@@ -1924,7 +1934,7 @@ Yes, one could also feel this way: “Everything belongs to everything else.” 
 
 ### [Ts-229](/ts-229/#298.5) <span class="fac">[298\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/298.webp)</span>
 
-<span class="series-number">476</span> “But surely ‘I believed’ must mean exactly the _same_ in the past as ‘I believe’ means in the present!” Surely i must mean exactly the same for ‒ 1 as ␣ means for 1! That means absolutely nothing.
+<span class="series-number">476</span> “But surely ‘I believed’ must mean exactly the _same_ in the past as ‘I believe’ means in the present!” Surely i must mean exactly the same for ‒ 1 as √1 means for 1! That means absolutely nothing.
 
 ### [Ts-229](/ts-229/#298.6) <span class="fac">[298\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/298.webp)</span>
 
@@ -2066,7 +2076,7 @@ One might ask here: “How do you imagine that I am informed about this state of
 
 ### [Ts-229](/ts-229/#306.1) <span class="fac">[306\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/306.webp)</span>
 
-<span class="series-number">511</span> Imagine two people: one learned “F” like this ␣ in his youth – the other, as we do ␣. If the two of them now read the word “Figure” – must I say, have I reason to say, that they each see the “F” differently? Apparently not. And could it not nevertheless be that one of them, when he hears how the other person learned to write and read this letter, says: “I have never looked at it _like that_, but always _like this_”? And furthermore, there will probably be situations in which I will explain what one of these people does or says _in this way_: “You see, he regards this letter as a variant of ‥‥”
+<span class="series-number">511</span> Imagine two people: one learned “F” like this <img class="math math-inline math-drawing" src="../math/d72ad8687c6935f9.svg" alt="ꟻ (mirrored F)" style="width:0.556em;height:0.720em;vertical-align:-0.020em"> in his youth – the other, as we do <img class="math math-inline math-drawing" src="../math/b15d88f808818351.svg" alt="F" style="width:0.556em;height:0.720em;vertical-align:-0.020em">. If the two of them now read the word “Figure” – must I say, have I reason to say, that they each see the “F” differently? Apparently not. And could it not nevertheless be that one of them, when he hears how the other person learned to write and read this letter, says: “I have never looked at it _like that_, but always _like this_”? And furthermore, there will probably be situations in which I will explain what one of these people does or says _in this way_: “You see, he regards this letter as a variant of ‥‥”
 
 ### [Ts-229](/ts-229/#306.2) <span class="fac">[306\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/306.webp)</span>
 
@@ -2074,11 +2084,11 @@ One might ask here: “How do you imagine that I am informed about this state of
 
 ### [Ts-229](/ts-229/#306.3) <span class="fac">[306\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/306.webp)</span>
 
-<span class="series-number">513</span> Suppose you knew that the sign ␣ is a combination of a ␣ with a ␣. – – This reminds one of the dream phenomenon, which one describes in a dream narrative with the words: “and I knew that …”. And it also resembles what one calls “hallucination”.
+<span class="series-number">513</span> Suppose you knew that the sign <img class="math math-inline math-drawing" src="../math/886e6be3af062816.svg" alt="Ŧ (F with its mirror image)" style="width:0.777em;height:0.720em;vertical-align:-0.020em"> is a combination of a <img class="math math-inline math-drawing" src="../math/994d91c97b10679e.svg" alt="T" style="width:0.613em;height:0.720em;vertical-align:-0.020em"> with a <img class="math math-inline math-drawing" src="../math/0fc7f02133f27020.svg" alt="small T" style="width:0.429em;height:0.510em;vertical-align:-0.020em">. – – This reminds one of the dream phenomenon, which one describes in a dream narrative with the words: “and I knew that …”. And it also resembles what one calls “hallucination”.
 
 ### [Ts-229](/ts-229/#307.1) <span class="fac">[307\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/307.webp)</span>
 
-<span class="series-number">514</span> It is as if a paradigm, a template, is present in my mind when I see the sign. But what kind of template?? What does it look like? But not exactly like the sign itself! – So like the sign, seen _in that way_? – But seen _how_? How am I to record the aspect? Well, how do we record it; how do we communicate about it? I might say: “The sign, as I see it, faces to the right.” I could even speak of a kind of visual centre of gravity, – say: The centre of gravity of the sign ␣ is located _here_. Can I explain what I mean by that? No. – But I can compare this reaction of mine with the reactions of others.
+<span class="series-number">514</span> It is as if a paradigm, a template, is present in my mind when I see the sign. But what kind of template?? What does it look like? But not exactly like the sign itself! – So like the sign, seen _in that way_? – But seen _how_? How am I to record the aspect? Well, how do we record it; how do we communicate about it? I might say: “The sign, as I see it, faces to the right.” I could even speak of a kind of visual centre of gravity, – say: The centre of gravity of the sign <img class="math math-inline math-drawing" src="../math/730ae5c195571da2.svg" alt="Ŧ with the middle arm to the right" style="width:0.777em;height:0.720em;vertical-align:-0.020em"> is located _here_. Can I explain what I mean by that? No. – But I can compare this reaction of mine with the reactions of others.
 
 ### [Ts-229](/ts-229/#307.2) <span class="fac">[307\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/307.webp)</span>
 
@@ -2098,7 +2108,7 @@ One might ask here: “How do you imagine that I am informed about this state of
 
 ### [Ts-229](/ts-229/#308.2) <span class="fac">[308\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/308.webp)</span>
 
-<span class="series-number">519</span> Suppose someone said to me: “Something has now changed in the _picture_ – I cannot express it any other way – although the form is the same as before. I can only say: before it was a kind of ␣, now it is a kind of ␣”. If he said _that_, could I not still doubt that he had always, uninterruptedly, _seen_ the figure that way, rather than merely never having taken it any other way?
+<span class="series-number">519</span> Suppose someone said to me: “Something has now changed in the _picture_ – I cannot express it any other way – although the form is the same as before. I can only say: before it was a kind of <img class="math math-inline math-drawing" src="../math/b15d88f808818351.svg" alt="F" style="width:0.556em;height:0.720em;vertical-align:-0.020em">, now it is a kind of <img class="math math-inline math-drawing" src="../math/d72ad8687c6935f9.svg" alt="ꟻ (mirrored F)" style="width:0.556em;height:0.720em;vertical-align:-0.020em">”. If he said _that_, could I not still doubt that he had always, uninterruptedly, _seen_ the figure that way, rather than merely never having taken it any other way?
 
 ### [Ts-229](/ts-229/#308.3) <span class="fac">[308\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/308.webp)</span>
 
@@ -2154,7 +2164,7 @@ One might ask here: “How do you imagine that I am informed about this state of
 
 ### [Ts-229](/ts-229/#311.2) <span class="fac">[311\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/311.webp)</span>
 
-<span class="series-number">533</span> If, for example, I see ␣ on one occasion as a T with an added stroke, then it is as if the _grouping_ has changed. But if I am asked: “So, before, you always saw this figure with the grouping of an F?” then I could not say that it was so.
+<span class="series-number">533</span> If, for example, I see <img class="math math-inline math-drawing" src="../math/730ae5c195571da2.svg" alt="Ŧ with the middle arm to the right" style="width:0.777em;height:0.720em;vertical-align:-0.020em"> on one occasion as a T with an added stroke, then it is as if the _grouping_ has changed. But if I am asked: “So, before, you always saw this figure with the grouping of an F?” then I could not say that it was so.
 
 ### [Ts-229](/ts-229/#311.3) <span class="fac">[311\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/311.webp)</span>
 
@@ -2196,7 +2206,7 @@ One might ask here: “How do you imagine that I am informed about this state of
 
 <span class="series-number">543</span> Think of the concept of a “way of writing”. One can say, “That is an interesting way of writing the letter …” – but does everyone who has learnt to write a letter therefore understand what “way of writing” means? I mean: Can someone who does not even know that there are different ways of writing a letter attend to the way the S is written? – Or am I just playing with words here? You just mustn’t have too narrow a concept of ‘experience’. Ask yourself, for instance: Can _someone_ find a pronunciation _vulgar_ if, say, he has never had other examples before him?
 
-### [Ts-229](/ts-229/#313.5+316.1) <span class="fac">[313\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/313.webp),[316\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/316.webp)</span>
+### [Ts-229](/ts-229/#313.5+314.1) <span class="fac">[313\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/313.webp),[314\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/314.webp)</span>
 
 <span class="series-number">544</span> “This script is unappealing to me.” Can a script be ‘unappealing’ to someone who is just learning to read and write? It may perhaps repel him in some sense. Only for someone who can already have all sorts of thoughts about a script does it make sense to say that a script is unappealing to him.
 
@@ -2206,7 +2216,7 @@ One might ask here: “How do you imagine that I am informed about this state of
 
 ### [Ts-229](/ts-229/#314.3) <span class="fac">[314\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/314.webp)</span>
 
-<span class="series-number">546</span> Only, of course, if I [say] to someone, “Hear it _like this_,” he must now be able to say: “Yes, now I understand; now it really makes sense!” (Something must click.)
+<span class="series-number">546</span> Only, of course, if I say to someone, “Hear it _like this_,” he must now be able to say: “Yes, now I understand; now it really makes sense!” (Something must click.)
 
 ### [Ts-229](/ts-229/#314.4) <span class="fac">[314\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/314.webp)</span>
 
@@ -2230,7 +2240,7 @@ One might ask here: “How do you imagine that I am informed about this state of
 
 ### [Ts-229](/ts-229/#315.4) <span class="fac">[315\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/315.webp)</span>
 
-<span class="series-number">552</span> A ‘language-game’: One lets someone choose an aroma, e.g., that of coffee, according to a drawing. One says to him: “Coffee smells like this: ␣” and now one orders him to bring the liquid that smells _like that_. – I now assume that he would actually bring the right one. So I would have a way of giving someone commands by means of something _like a sign_. ((Connection with the nature of the rule, the technique, mathematics, e.g., real numbers)) This also has to do with: (“The hen ‘calls’ the chicks to her.”)
+<span class="series-number">552</span> A ‘language-game’: One lets someone choose an aroma, e.g., that of coffee, according to a drawing. One says to him: “Coffee smells like this: <img class="graphic graphic-inline" src="../graphics/132,195.svg" alt="" style="width:2.353em;height:2.780em;vertical-align:-0.640em;margin:-0.530em 0 -0.530em">” and now one orders him to bring the liquid that smells _like that_. – I now assume that he would actually bring the right one. So I would have a way of giving someone commands by means of something _like a sign_. ((Connection with the nature of the rule, the technique, mathematics, e.g., real numbers)) This also has to do with: (“The hen ‘calls’ the chicks to her.”)
 
 ### [Ts-229](/ts-229/#316.1) <span class="fac">[316\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/316.webp)</span>
 
@@ -2334,7 +2344,7 @@ One might ask here: “How do you imagine that I am informed about this state of
 
 ### [Ts-229](/ts-229/#320.5) <span class="fac">[320\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/320.webp)</span>
 
-<span class="series-number">578</span> Now, would people who could _regularly_ – by observing a person’s larynx, for example – ‘read’ that person’s thoughts, – would they too be inclined to speak of the complete solitude of the mind with itself? – Or: Would they too be inclined to use _the picture_ of ‘complete [seclusion]’?
+<span class="series-number">578</span> Now, would people who could _regularly_ – by observing a person’s larynx, for example – ‘read’ that person’s thoughts, – would they too be inclined to speak of the complete solitude of the mind with itself? – Or: Would they too be inclined to use _the picture_ of ‘complete seclusion’?
 
 ### [Ts-229](/ts-229/#321.1) <span class="fac">[321\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/321.webp)</span>
 
@@ -2646,7 +2656,7 @@ One might ask here: “How do you imagine that I am informed about this state of
 
 ### [Ts-229](/ts-229/#340.2) <span class="fac">[340\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/340.webp)</span>
 
-<span class="series-number">656</span> I want to say: It is not necessary to interpret reactions that differ from ours, and therefore perhaps favour the formation of different concepts, as consequences, [or] manifestations, of (inner) processes that differ in their very nature. It is not necessary to say: Here we are dealing with different inner processes.
+<span class="series-number">656</span> I want to say: It is not necessary to interpret reactions that differ from ours, and therefore perhaps favour the formation of different concepts, as consequences, or manifestations, of (inner) processes that differ in their very nature. It is not necessary to say: Here we are dealing with different inner processes.
 
 ### [Ts-229](/ts-229/#340.3) <span class="fac">[340\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/340.webp)</span>
 
@@ -3350,7 +3360,7 @@ One might ask here: “How do you imagine that I am informed about this state of
 
 ### [Ts-229](/ts-229/#384.2) <span class="fac">[384\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/384.webp)</span>
 
-<span class="series-number">832</span> One can call a belief, a wish, a fear, a hope, an affection a state of a person; we can count on this state in our dealings with him, infer his reactions from his state. And if someone says “All this time I was of the belief that ‥‥”, “Throughout my life I harboured the wish that ‥‥”, etc., then he is reporting on a state, an attitude. – But if he says “I believe he is coming” (or simply “Here he comes”) or “I wish you to come” (or simply “Please come!”) then he is acting, speaking, in accordance with _that state_, and is not reporting that he is in it. But if that were correct, then there should be a present form of those reports, that is, on the one hand, e.g., the _utterance_ “I believe ‥‥”, on the other hand, a _report_ “I am of the belief that ‥‥”. And similarly for the wish, the intention, fear, etc.
+<span class="series-number">832</span> One can call a belief, a wish, a fear, a hope, an affection a state of a person; we can count on this state in our dealings with him, infer his reactions from his state. And if someone says “All this time I was of the belief that ‥‥”, “Throughout my life I harboured the wish that ‥‥”, etc., then he is reporting on a state, an attitude. – But if he says “I believe he is coming” (or simply “Here he comes”) or “I wish you to come” (or simply “Please come!”) then he is acting, speaking, in accordance with _that_ state, and is not reporting that he is in it. But if that were correct, then there should be a present form of those reports, that is, on the one hand, e.g., the _utterance_ “I believe ‥‥”, on the other hand, a _report_ “I am of the belief that ‥‥”. And similarly for the wish, the intention, fear, etc.
 
 ### [Ts-229](/ts-229/#384.3) <span class="fac">[384\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/384.webp)</span>
 
@@ -3474,11 +3484,11 @@ One might ask here: “How do you imagine that I am informed about this state of
 
 ### [Ts-229](/ts-229/#390.6) <span class="fac">[390\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/390.webp)</span>
 
-<span class="series-number">863</span> If I say that I see this figure constantly red, this means that the description, that it is red – the description in words or through a picture – is constantly, without change, correct; in contrast, therefore, to _that_ case in which the figure changes. – The temptation is precisely to describe the aspect with the words “I see it _like this” without_ pointing to anything. And if one describes a face by representing its direction of gaze with an arrow, then one wants to say: “I see this: and not this: ␣”.
+<span class="series-number">863</span> If I say that I see this figure constantly red, this means that the description, that it is red – the description in words or through a picture – is constantly, without change, correct; in contrast, therefore, to _that_ case in which the figure changes. – The temptation is precisely to describe the aspect with the words “I see it _like this” without_ pointing to anything. And if one describes a face by representing its direction of gaze with an arrow, then one wants to say: “I see this: → and not this: ←”.
 
 ### [Ts-229](/ts-229/#390.7+391.1) <span class="fac">[390\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/390.webp),[391\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/391.webp)</span>
 
-<span class="series-number">864</span> What corresponds to continuously seeing it as ␣, then, is that this description, unchanged, is the right one, and _that_ means only that the aspect has not changed.
+<span class="series-number">864</span> What corresponds to continuously seeing it as →, then, is that this description, unchanged, is the right one, and _that_ means only that the aspect has not changed.
 
 ### [Ts-229](/ts-229/#391.2) <span class="fac">[391\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/391.webp)</span>
 
@@ -3486,11 +3496,11 @@ One might ask here: “How do you imagine that I am informed about this state of
 
 ### [Ts-229](/ts-229/#391.3) <span class="fac">[391\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/391.webp)</span>
 
-<span class="series-number">866</span> When I think about the facial expression of this figure, – how do I manage to think about the expression of ␣ and not of ␣?
+<span class="series-number">866</span> When I think about the facial expression of this figure, – how do I manage to think about the expression of → and not of ←?
 
 ### [Ts-229](/ts-229/#391.4) <span class="fac">[391\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/391.webp)</span>
 
-<span class="series-number">867</span> When I think about the facial expression of this figure, when I look at it – how do I manage to look at the expression of ␣, not that of ␣? And this symbolism, I think, already contains everything.
+<span class="series-number">867</span> When I think about the facial expression of this figure, when I look at it – how do I manage to look at the expression of ←, not that of →? And this symbolism, I think, already contains everything.
 
 ### [Ts-229](/ts-229/#391.5) <span class="fac">[391\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/391.webp)</span>
 
@@ -3530,11 +3540,11 @@ One might ask here: “How do you imagine that I am informed about this state of
 
 ### [Ts-229](/ts-229/#393.3) <span class="fac">[393\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/393.webp)</span>
 
-<span class="series-number">877</span> I had not noticed that the same contour appeared in both pictures, because I had taken it _this_ way in one picture, _that_ way in the other ␣. Only by the roundabout route of reflection did I realize that it was the same contour. – Is this proof: that each time I saw something _different_? – It is important that the two aspects are _incompatible_ with each other.
+<span class="series-number">877</span> I had not noticed that the same contour appeared in both pictures, because I had taken it _this_ way in one picture →, _that_ way in the other ←. Only by the roundabout route of reflection did I realize that it was the same contour. – Is this proof: that each time I had seen something _different_? – It is important that the two aspects are _incompatible_ with each other.
 
 ### [Ts-229](/ts-229/#393.4) <span class="fac">[393\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/393.webp)</span>
 
-<span class="series-number">878</span> Is the facial expression something visual? I could imagine a picture, the _expression_ of which would be ambiguous. And which I might therefore fail to recognize in _different_ surroundings. I might say something like: “Oh yes, these are the same lines; but they look quite different here.” And I really _see_ that the picture ␣ and the picture are the same. I don’t just recognize it, let’s say, by measurement!
+<span class="series-number">878</span> Is the facial expression something visual? I could imagine a picture, the _expression_ of which would be ambiguous. And which I might therefore fail to recognize in _different_ surroundings. I might say something like: “Oh yes, these are the same lines; but they look quite different here.” And I really _see_ that the picture ← and the picture → are the same. I don’t just recognize it, let’s say, by measurement!
 
 ### [Ts-229](/ts-229/#394.1) <span class="fac">[394\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/394.webp)</span>
 
@@ -3546,7 +3556,7 @@ One might ask here: “How do you imagine that I am informed about this state of
 
 ### [Ts-229](/ts-229/#394.3) <span class="fac">[394\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/394.webp)</span>
 
-<span class="series-number">881</span> I would never have thought of superimposing the two pictures _like this_, of comparing them _like this_. For they suggest a different way of comparing them. The picture ␣ has not even the slightest similarity to the picture ␣, one might say – – although they are congruent.
+<span class="series-number">881</span> I would never have thought of superimposing the two pictures _like this_, of comparing them _like this_. For they suggest a different way of comparing them. The picture ← has not even the slightest similarity to the picture →, one might say – – although they are congruent.
 
 ### [Ts-229](/ts-229/#394.4) <span class="fac">[394\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/394.webp)</span>
 
@@ -3558,7 +3568,7 @@ One might ask here: “How do you imagine that I am informed about this state of
 
 ### [Ts-229](/ts-229/#395.2) <span class="fac">[395\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/395.webp)</span>
 
-<span class="series-number">884</span> One can speak very ‘clearly’ to oneself in one’s imagination if at the same time one reproduces the [intonation] of the speech by humming (with closed lips). Movements of the larynx also help. But the remarkable thing is precisely that one then _hears_ the speech in one’s imagination and does not merely _feel_ its skeleton, so to speak, in one’s larynx.
+<span class="series-number">884</span> One can speak very ‘clearly’ to oneself in one’s imagination if at the same time one reproduces the intonation of the speech by humming (with closed lips). Movements of the larynx also help. But the remarkable thing is precisely that one then _hears_ the speech in one’s imagination and does not merely _feel_ its skeleton, so to speak, in one’s larynx.
 
 ### [Ts-229](/ts-229/#395.3) <span class="fac">[395\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/395.webp)</span>
 
@@ -3726,7 +3736,7 @@ One might ask here: “How do you imagine that I am informed about this state of
 
 ### [Ts-229](/ts-229/#407.4) <span class="fac">[407\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/407.webp)</span>
 
-<span class="series-number">926</span> A connection between moods [and] sense impressions is that we use concepts of mood to describe sense impressions and mental images. We say that a theme, a landscape, is sad, cheerful, etc. But it is of course much more important that we describe the human face, action and behaviour in terms of all the concepts of mood.
+<span class="series-number">926</span> A connection between moods and sense impressions is that we use concepts of mood to describe sense impressions and mental images. We say that a theme, a landscape, is sad, cheerful, etc. But it is of course much more important that we describe the human face, action and behaviour in terms of all the concepts of mood.
 
 ### [Ts-229](/ts-229/#407.5+408.1) <span class="fac">[407\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/407.webp),[408\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/408.webp)</span>
 
@@ -3906,7 +3916,11 @@ One might ask here: “How do you imagine that I am informed about this state of
 
 ### [Ts-229](/ts-229/#415.7) <span class="fac">[415\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/415.webp)</span>
 
-<span class="series-number">971</span> What Köhler does not address is the fact that one can _look at_ the figure ␣ one way or another, that the aspect, at least to a certain extent, is subject to the will.
+<span class="series-number">971</span> What Köhler does not address is the fact that one can _look at_ the figure
+
+![](../graphics/134,174-2.svg)
+
+one way or another, that the aspect, at least to a certain extent, is subject to the will.
 
 ### [Ts-229](/ts-229/#416.1) <span class="fac">[416\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/416.webp)</span>
 
@@ -3950,7 +3964,11 @@ One might ask here: “How do you imagine that I am informed about this state of
 
 ### [Ts-229](/ts-229/#417.6+418.1) <span class="fac">[417\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/417.webp),[418\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/418.webp)</span>
 
-<span class="series-number">982</span> Köhler says that only very few people spontaneously see the figure 4 in the drawing ␣ and this is certainly true. How would a person differ from normal people if, in describing or copying plane figures, he deviated radically from the norm by using different ‘_units_’ when copying and describing? I.e., how will this person also differ from normal people in other things?
+<span class="series-number">982</span> Köhler says that only very few people spontaneously see the figure 4 in the drawing
+
+![](../graphics/134,177.svg)
+
+and this is certainly true. How would a person differ from normal people if, in describing or copying plane figures, he deviated radically from the norm by using different ‘_units_’ when copying and describing? I.e., how will this person also differ from normal people in other things?
 
 ### [Ts-229](/ts-229/#418.2) <span class="fac">[418\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/418.webp)</span>
 
@@ -4034,7 +4052,11 @@ One might ask here: “How do you imagine that I am informed about this state of
 
 ### [Ts-229](/ts-229/#422.2) <span class="fac">[422\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/422.webp)</span>
 
-<span class="series-number">1003</span> Imagine a triangle shown in a film swinging about the point ␣ and then coming to a stop. And now it could be as if this temporal environment still affects the image of the triangle that has come to rest. “Hanging,” I would say. But does nothing correspond to this? Of course something does! But that only means that I am not lying, and that the _expression_ of the aspect has a use. “_What_ application?!” you must always ask yourself.
+<span class="series-number">1003</span> Imagine a triangle shown in a film swinging about the point
+
+![](../graphics/135,8r-3.svg)
+
+and then coming to a stop. And now it could be as if this temporal environment still affects the image of the triangle that has come to rest. “Hanging,” I would say. But does nothing correspond to this? Of course something does! But that only means that I am not lying, and that the _expression_ of the aspect has a use. “_What_ application?!” you must always ask yourself.
 
 ### [Ts-229](/ts-229/#422.3) <span class="fac">[422\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/422.webp)</span>
 
@@ -4090,7 +4112,11 @@ One might ask here: “How do you imagine that I am informed about this state of
 
 ### [Ts-229](/ts-229/#425.2) <span class="fac">[425\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/425.webp)</span>
 
-<span class="series-number">1017</span> Must one not distinguish purely optical aspects from other aspects? That they differ greatly from each other is clear: the depth dimension, for example, sometimes enters into their _description_, sometimes it does not; sometimes the aspect is a certain ‘grouping’, but when one sees lines as a face, one has not only visually grouped them together; one can see the schematic drawing of a cube as an open box or as a solid body, lying on its side or standing; the figure ␣ can be seen not only in two but in very many different ways.
+<span class="series-number">1017</span> Must one not distinguish purely optical aspects from other aspects? That they differ greatly from each other is clear: the depth dimension, for example, sometimes enters into their _description_, sometimes it does not; sometimes the aspect is a certain ‘grouping’, but when one sees lines as a face, one has not only visually grouped them together; one can see the schematic drawing of a cube as an open box or as a solid body, lying on its side or standing; the figure
+
+![](../graphics/135,16v.svg)
+
+can be seen not only in two but in very many different ways.
 
 ### [Ts-229](/ts-229/#425.3) <span class="fac">[425\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/425.webp)</span>
 
@@ -4198,7 +4224,7 @@ One might ask here: “How do you imagine that I am informed about this state of
 
 ### [Ts-229](/ts-229/#433.3) <span class="fac">[433\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/433.webp)</span>
 
-<span class="series-number">1044</span> I cannot see the figure ␣ as a combination of ␣ and ␣, pushed together so that they overlap by half, so that the middle field, as it were, counts double. If someone were to say that he can see the figure in this way, could I not understand it? Could I believe it? Should I say that this is possible – even if I have never encountered anything of the kind? Would I have to say, “You just mean something else by ‘seeing it this way’ than I do”? – And if I assumed it, what would I now know, and what could I do with it? (Of course, a physiological use is again conceivable.)
+<span class="series-number">1044</span> I cannot see the figure <img class="graphic graphic-inline" src="../graphics/135,31v-1.svg" alt="" style="width:4.264em;height:2.792em;vertical-align:-0.640em;margin:-0.530em 0 -0.542em"> as a combination of <img class="graphic graphic-inline" src="../graphics/135,31v-2.svg" alt="" style="width:1.989em;height:1.036em;vertical-align:-0.268em"> and <img class="graphic graphic-inline" src="../graphics/135,31v-3.svg" alt="" style="width:1.989em;height:1.036em;vertical-align:-0.268em">, pushed together so that they overlap by half, so that the middle field, as it were, counts double. If someone were to say that he can see the figure in this way, could I not understand it? Could I believe it? Should I say that this is possible – even if I have never encountered anything of the kind? Would I have to say, “You just mean something else by ‘seeing it this way’ than I do”? – And if I assumed it, what would I now know, and what could I do with it? (Of course, a physiological use is again conceivable.)
 
 ### [Ts-229](/ts-229/#433.4) <span class="fac">[433\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/433.webp)</span>
 
@@ -4282,7 +4308,7 @@ One might ask here: “How do you imagine that I am informed about this state of
 
 ### [Ts-229](/ts-229/#439.2) <span class="fac">[439\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/439.webp)</span>
 
-<span class="series-number">1065</span> “If you write your F like this ␣, do you mean it as a ‘shifted’ F, or as a mirror-image F? – Do you _want_ it to face right or left?” – The second question _obviously_ does not refer to a process that accompanies the writing. In the case of the first question, one _might_ think of such a process.
+<span class="series-number">1065</span> “If you write your F like this <img class="math math-inline math-drawing" src="../math/2c75ad6ae59455ca.svg" alt="Ŧ with the middle arm to the left" style="width:0.777em;height:0.720em;vertical-align:-0.020em">, do you mean it as a ‘shifted’ F, or as a mirror-image F? – Do you _want_ it to face right or left?” – The second question _obviously_ does not refer to a process that accompanies the writing. In the case of the first question, one _might_ think of such a process.
 
 ### [Ts-229](/ts-229/#439.3) <span class="fac">[439\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/439.webp)</span>
 
@@ -4414,7 +4440,7 @@ One might ask here: “How do you imagine that I am informed about this state of
 
 Let N = F(k,n) be the form of the laws for the expansion of decimal fractions. _N_ is the n-th decimal digit of the k-th expansion. The law of the diagonal is then: <img class="math math-inline" src="../math/561038dd9166ea59.svg" alt="N=" style="width:2.120em;height:0.703em;vertical-align:-0.011em"><img class="math math-inline" src="../math/9b2da8e43a2af53c.svg" alt="F\,(n,n)\overset{\text{Def.}}{=}" style="width:4.954em;height:1.369em;vertical-align:-0.164em"><img class="math math-inline" src="../math/c8e4304f6ffb20ce.svg" alt="F'(n)." style="width:2.538em;height:0.893em;vertical-align:-0.164em"> It is to be proved that F'n cannot be one of the rules F(k,n). Suppose it is the 100th. Then the rule for forming the digits runs as follows
 
-<img class="math math-block" src="../math/25668126a80d59ab.svg" alt="\begin{array}{l@{\quad}l@{\qquad\quad}l@{\quad}l} \text{von} &amp; F'(1) &amp; F(1,1) &amp; \\ \text{von} &amp; F'(2) &amp; F(2,2) &amp; \text{etc.} \end{array}" style="display:block;width:14.245em;height:2.650em">
+<img class="math math-block" src="../math/25668126a80d59ab-en.svg" alt="\begin{array}{l@{\quad}l@{\qquad\quad}l@{\quad}l} \text{for} &amp; F'(1) &amp; F(1,1) &amp; \\ \text{for} &amp; F'(2) &amp; F(2,2) &amp; \text{etc.} \end{array}" style="display:block;width:13.826em;height:2.650em">
 
 but the rule for the formation of the 100th digit of F'(n) is F(100,100); that is, it only tells us that the 100th digit should be equal to itself, so for n = 100 it is _not_ a rule. The rule of the game is “Do the same as ‥‥!” – and in the specific case it now becomes “Do the same as what you are doing!”
 
@@ -4496,7 +4522,11 @@ but the rule for the formation of the 100th digit of F'(n) is F(100,100); that i
 
 ### [Ts-229](/ts-229/#454.2) <span class="fac">[454\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/454.webp)</span>
 
-<span class="series-number">1117</span> I believe it is misleading, for example, when Köhler describes the spontaneous aspects of the figure ␣ by saying: the strokes that in one aspect belong to the same arm now belong to different arms. This sounds as if it were once again a matter of taking these radii together. Whereas the radii that belonged together before still belong together now; only they outline an ‘arm’ in one case and an intervening space in the other.
+<span class="series-number">1117</span> I believe it is misleading, for example, when Köhler describes the spontaneous aspects of the figure
+
+![](../graphics/135,68v.svg)
+
+by saying: the strokes that in one aspect belong to the same arm now belong to different arms. This sounds as if it were once again a matter of taking these radii together. Whereas the radii that belonged together before still belong together now; only they outline an ‘arm’ in one case and an intervening space in the other.
 
 ### [Ts-229](/ts-229/#454.3) <span class="fac">[454\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/454.webp)</span>
 
@@ -4524,11 +4554,11 @@ but the rule for the formation of the 100th digit of F'(n) is F(100,100); that i
 
 ### [Ts-229](/ts-229/#455.3) <span class="fac">[455\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/455.webp)</span>
 
-<span class="series-number">1124</span> The eggshells of its origin cling to every thought. One can tell from you _what_ you grew up struggling against. Which views [begot] yours; which you then had to break away from.
+<span class="series-number">1124</span> The eggshells of its origin cling to every thought. One can tell from you _what_ you grew up struggling against. Which views begot yours; which you then had to break away from.
 
 ### [Ts-229](/ts-229/#455.4) <span class="fac">[455\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/455.webp)</span>
 
-<span class="series-number">1125</span> The picture ␣ does not organize itself under our gaze.
+<span class="series-number">1125</span> The picture <img class="graphic graphic-inline" src="../graphics/135,71r.svg" alt="" style="width:3.127em;height:2.780em;vertical-align:-0.640em;margin:-0.530em 0 -0.530em"> does not organize itself under our gaze.
 
 ### [Ts-229](/ts-229/#455.5) <span class="fac">[455\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/455.webp)</span>
 

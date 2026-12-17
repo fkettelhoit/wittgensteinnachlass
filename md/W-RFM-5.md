@@ -532,7 +532,7 @@ _Das_ sind die Fakten. Und was heißt es nun: “φ kommt entweder in der Entwic
 
 ### [Ms-126](/ms-126/#98.3+99.1) <span class="fac">[98\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/98.webp),[99\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/99.webp)</span>
 
-<span class="series-number">20</span> Aber heißt das nun, daß es kein Problem gibt: “Kommt die Figur φ in dieser Entwickelung vor?”? – Wer das fragt fragt & nach einer Regel das Vorkommen von φ betreffend. Und die Alternative des Existierens oder Nichtexistierens so einer Regel ist jedenfalls keine mathematische.
+<span class="series-number">20</span> Aber heißt das nun, daß es kein Problem gibt: “Kommt die Figur φ in dieser Entwickelung vor?”? – Wer das fragt fragt nach einer Regel das Vorkommen von φ betreffend. Und die Alternative des Existierens oder Nichtexistierens so einer Regel ist jedenfalls keine mathematische.
 
 ### [Ms-126](/ms-126/#99.2) <span class="fac">[99\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/99.webp)</span>
 

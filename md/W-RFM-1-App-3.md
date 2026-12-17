@@ -82,7 +82,7 @@
 
 ### [Ts-221a](/ts-221a/#255.1) <span class="fac">[255\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-221a/255.webp)</span>
 
-<span class="series-number">19</span> Du sagst: “‥‥․” also ist P wahr und unbeweisbar.” Das heißt wohl: “Also ⊢ P.” Von mir aus – aber zu welchem Zweck schreibst Du diese ‘Behauptung’ hin? (Das ist, als hätte jemand aus gewissen Prinzipien über Naturformen und Baustil abgeleitet, auf den Mount Everest, wo niemand wohnen kann, gehöre ein Schlößchen im Barockstile.) Und wie könntest Du mir die Wahrheit der Behauptung plausibel machen, da Du sie ja zu nichts weiter brauchen kannst als zu jenen Kunststückchen?
+<span class="series-number">19</span> Du sagst: “‥‥․ also ist P wahr und unbeweisbar.” Das heißt wohl: “Also ⊢ P.” Von mir aus – aber zu welchem Zweck schreibst Du diese ‘Behauptung’ hin? (Das ist, als hätte jemand aus gewissen Prinzipien über Naturformen und Baustil abgeleitet, auf den Mount Everest, wo niemand wohnen kann, gehöre ein Schlößchen im Barockstile.) Und wie könntest Du mir die Wahrheit der Behauptung plausibel machen, da Du sie ja zu nichts weiter brauchen kannst als zu jenen Kunststückchen?
 
 ### [Ts-221a](/ts-221a/#255.2) <span class="fac">[255\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-221a/255.webp)</span>
 

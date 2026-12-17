@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="235" height="352" viewBox="48 33 352 528">
+  <title>A B C</title>
+  <g font-size="25" text-anchor="middle">
+    <text x="254" y="118">A</text><text x="357" y="52">B</text><text x="385" y="86">C</text>
+    <text x="128" y="374">A</text><text x="182" y="485">B</text><text x="270" y="478">C</text>
+    <text x="253" y="554">C</text>
+  </g>
+  <circle cx="263" cy="131" r="2.6"/><circle cx="357" cy="64" r="2.6"/><circle cx="370" cy="74" r="2.6"/>
+  <circle cx="130" cy="383" r="2.6"/><circle cx="180" cy="460" r="3.1"/><circle cx="269" cy="453" r="3.1"/>
+  <path d="M345 58H366M61 470L326 449M180 455V466M269 448V458M242 526Q268 535 269 550M263 527L243 547" fill="none" stroke="black" stroke-width="2" stroke-linecap="round"/>
+</svg>

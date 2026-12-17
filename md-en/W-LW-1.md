@@ -102,7 +102,7 @@ Remember that the subjunctive has no sense except in a conditional sentence. If 
 
 ### [Ms-137](/ms-137/#78b.5) <span class="fac">[78b\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/78b.webp)</span>
 
-<span class="series-number">22</span> [→ From p. 77 R] One asks oneself, “What does ‘I am afraid’ actually mean, what am I aiming at (with it)?” And of course no answer comes, or one that is not sufficient. The question is: “In what kind of context does it occur?”
+<span class="series-number">22</span> [→ From p. 77<sub>R</sub>] One asks oneself, “What does ‘I am afraid’ actually mean, what am I aiming at (with it)?” And of course no answer comes, or one that is not sufficient. The question is: “In what kind of context does it occur?”
 
 ### [Ms-137](/ms-137/#78b.6+79a.1) <span class="fac">[78b\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/78b.webp),[79a\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/79a.webp)</span>
 
@@ -1334,7 +1334,7 @@ But now he also compares his language with the primitive language that is learne
 
 <span class="series-number">301</span> And now we could introduce a concept of ‘meaning’ into our description of language, such that two words have the same meaning if the same demonstration would explain them in that primitive language.
 
-### [Ms-137](/ms-137/#108b.4) <span class="fac">[108b\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/108b.webp)</span>
+### [Ms-137](/ms-137/#108b.4+109a) <span class="fac">[108b\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/108b.webp),[109a](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/109a.webp)</span>
 
 <span class="series-number">302</span> One can therefore ask: If a stranger comes to the people who say “non” & “ne”, at what stage will the difference be taught to him? Certainly not at first; he will learn a negation that does not recognize the difference.
 
@@ -1346,7 +1346,7 @@ But now he also compares his language with the primitive language that is learne
 
 <span class="series-number">304</span> And of course, this concept is extremely vague.
 
-[→ Continued on p. 111 v.]
+[→ _Continued on_ p. 111 v.]
 
 ### [Ms-137](/ms-137/#111a.2) <span class="fac">[111a\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/111a.webp)</span>
 
@@ -2142,7 +2142,7 @@ A mottled wall; & I am occupied with seeing faces in it; but not in order to stu
 
 ### [Ms-137](/ms-137/#125b.1) <span class="fac">[125b\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/125b.webp)</span>
 
-<span class="series-number">483</span> We learn language-games. We learn to arrange objects according to their colours, to report the colours of things, to produce colours, to compare shapes, to measure, etc., etc. – Do we [also] learn to imagine them?
+<span class="series-number">483</span> We learn language-games. We learn to arrange objects according to their colours, to report the colours of things, to produce colours, to compare shapes, to measure, etc., etc. – Do we also learn to imagine them?
 
 ### [Ms-137](/ms-137/#125b.2) <span class="fac">[125b\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/125b.webp)</span>
 
@@ -2636,13 +2636,13 @@ The visual impression seems to organize itself into this form.
 
 ### [Ms-137](/ms-137/#135a.2) <span class="fac">[135a\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/135a.webp)</span>
 
-<span class="series-number">598</span> This figure <img class="graphic graphic-inline" src="../graphics/137,135a-1.svg" alt="" style="width:1.431em;height:2.279em;vertical-align:-0.640em;margin:-0.309em 0 -0.249em"> is the reversal of <img class="graphic graphic-inline" src="../graphics/137,135a-2.svg" alt="" style="width:1.431em;height:2.279em;vertical-align:-0.640em;margin:-0.309em 0 -0.249em"> & this: <img class="math math-inline math-drawing" src="../math/0624af356de0bbcc.svg" alt="“Freude” in mirror writing" style="width:3.123em;height:0.746em;vertical-align:-0.020em"> [must be written in mirror writing] the reversal of
+<span class="series-number">598</span> This figure <img class="graphic graphic-inline" src="../graphics/137,135a-1.svg" alt="" style="width:1.431em;height:2.279em;vertical-align:-0.640em;margin:-0.309em 0 -0.249em"> is the reversal of <img class="graphic graphic-inline" src="../graphics/137,135a-2.svg" alt="" style="width:1.431em;height:2.279em;vertical-align:-0.640em;margin:-0.309em 0 -0.249em"> & this: <img class="math math-inline math-drawing" src="../math/0624af356de0bbcc-en.svg" alt="“Joy” in mirror writing" style="width:1.511em;height:1.051em;vertical-align:-0.321em"> [must be written in mirror writing] the reversal of
 
-this: <img class="math math-inline math-drawing" src="../math/9c1a4e6379858db4.svg" alt="Freude" style="width:3.123em;height:0.746em;vertical-align:-0.020em">. One is inclined to say that one _sees_ the reversed word differently from the upright one. The latter is easy to copy, the former difficult.
+this: <img class="math math-inline math-drawing" src="../math/9c1a4e6379858db4-en.svg" alt="Joy" style="width:1.511em;height:1.051em;vertical-align:-0.321em">. One is inclined to say that one _sees_ the reversed word differently from the upright one. The latter is easy to copy, the former difficult.
 
 ### [Ms-137](/ms-137/#135a.3) <span class="fac">[135a\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/135a.webp)</span>
 
-<span class="series-number">599</span> The figure a) ␣ is the reversal of the figure b) ␣, as the figure c ␣ is of d)␣. But there is a further difference between my impression of c & d – I would like to say – that is not there between a & b, (d, for example, looks neat, c messy. Cf. Lewis Carroll ‘Looking glass’) d is easy to copy, c difficult.
+<span class="series-number">599</span> The figure a) <img class="graphic graphic-inline" src="../graphics/137,135a-1.svg" alt="" style="width:1.431em;height:2.279em;vertical-align:-0.640em;margin:-0.309em 0 -0.249em"> is the reversal of the figure b) <img class="graphic graphic-inline" src="../graphics/137,135a-2.svg" alt="" style="width:1.431em;height:2.279em;vertical-align:-0.640em;margin:-0.309em 0 -0.249em">, as the figure c) <img class="math math-inline math-drawing" src="../math/0624af356de0bbcc-en.svg" alt="“Joy” in mirror writing" style="width:1.511em;height:1.051em;vertical-align:-0.321em"> is of d) <img class="math math-inline math-drawing" src="../math/9c1a4e6379858db4-en.svg" alt="Joy" style="width:1.511em;height:1.051em;vertical-align:-0.321em">. But there is a further difference between my impression of c & d – I would like to say – that is not there between a & b, (d, for example, looks neat, c messy. Cf. Lewis Carroll ‘Looking glass’) d is easy to copy, c difficult.
 
 ### [Ms-137](/ms-137/#135a.5) <span class="fac">[135a\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/135a.webp)</span>
 
@@ -3732,7 +3732,7 @@ How would one describe, for example, the visual impression of someone reading a 
 
 <span class="series-number">841</span> 09.02.1949
 
-What James really wants to say is: “What a remarkable experience! The word is not yet there & yet, in a sense, it is already there, or something is there that _can_ grow only into this word.” – But that is not an experience at all; the words “It is on the tip of my tongue” do not express an experience; [he] merely gives them this strange interpretation.
+What James really wants to say is: “What a remarkable experience! The word is not yet there & yet, in a sense, it is already there, or something is there that _can_ grow only into this word.” – But that is not an experience at all; the words “It is on the tip of my tongue” do not express an experience & James merely gives them this strange interpretation.
 
 ### [Ms-138](/ms-138/#17a.2) <span class="fac">[17a\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-138/17a.webp)</span>
 
@@ -3752,7 +3752,7 @@ What James really wants to say is: “What a remarkable experience! The word is 
 
 ### [Ms-138](/ms-138/#17b.4) <span class="fac">[17b\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-138/17b.webp)</span>
 
-<span class="series-number">846</span> Could I not also put it this way: That I had the grey hair in mind first, [then] the name, is quite immaterial. The name might just as well have occurred to me first.
+<span class="series-number">846</span> Could I not also put it this way: That I had the grey hair in mind first, then the name, is quite immaterial. The name might just as well have occurred to me first.
 
 ### [Ms-138](/ms-138/#17b.5) <span class="fac">[17b\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-138/17b.webp)</span>
 

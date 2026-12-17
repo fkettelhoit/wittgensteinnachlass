@@ -206,11 +206,11 @@ Könnte man aber nicht Transformationen von Tiergestalten (z.B.) studieren? Aber
 
 Ein math. Satz wäre es dann (z.B.), daß _diese_ Transformation _diese_ Gestalt in _diese_ überleitet. (Die Gestalten & die Transformation wiedererkennbar.)
 
-### [Ms-125](/ms-125/#19r.2+19v.1) <span class="fac">[19r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/19r.webp),[19v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/19v.webp)</span>
+### [Ms-125](/ms-125/#19r.2) <span class="fac">[19r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/19r.webp)</span>
 
 <span class="series-number">14</span> Wir müssen uns aber dessen erinnern, daß der math. Beweis durch seine Umformungen nicht nur zeichengeometrische Sätze, sondern Sätze des verschiedenartigsten _Inhalts_ beweist.
 
-### [Ms-125](/ms-125/#19r.3) <span class="fac">[19r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/19r.webp)</span>
+### [Ms-125](/ms-125/#19r.3+19v.1) <span class="fac">[19r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/19r.webp),[19v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/19v.webp)</span>
 
 So beweist die Umformung eines Russellschen Beweises, daß dieser logische Satz mit Hilfe dieser Regeln sich aus den Grundgesetzen bilden lasse. Aber der Beweis wird als Beweis der Wahrheit des Schlußsatzes angesehen, oder als Beweis dafür, daß der Schlußsatz _nichts_ sagt. Das ist nun nur durch eine Beziehung des Satzes nach außen möglich; d.h. durch seine Beziehung zu andern Sätzen, z.B., & deren Anwendung.
 
@@ -446,7 +446,7 @@ Denke Dir, der Beweis wäre eine Dichtung ja ein Theaterstück. Kann mich das An
 
 Ich wußte nicht wie es gehen werde, – aber ich sah ein Bild, & nun wurde ich überzeugt, daß es so gehen werde, wie im Bilde. Das Bild verhalf mir zur Vorhersage. Nicht als ein Experiment – – es war nur der Geburtshelfer der Vorhersage.
 
-### [Ms-125](/ms-125/#50v.3+50r.1) <span class="fac">[50v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/50v.webp),[50r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/50r.webp)</span>
+### [Ms-125](/ms-125/#50v.3+51r.1) <span class="fac">[50v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/50v.webp),[51r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/51r.webp)</span>
 
 Denn, was immer meine Erfahrungen sind, oder waren, ich muß doch noch die Vorhersage _machen_. (Die Erfahrungen machen sie nicht für mich.)
 
@@ -508,7 +508,7 @@ Ist nicht der Beweis ein flimsy Grund die Suche nach einer Konstruktion der Drei
 
 ### [Ms-125](/ms-125/#55v.2) <span class="fac">[55v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/55v.webp)</span>
 
-Der Effekt des Beweises sei, daß sich in die neue Regel hineinstürzt.
+Der Effekt des Beweises sei, daß er sich in die neue Regel hineinstürzt.
 
 ### [Ms-125](/ms-125/#56r.1+56v.1) <span class="fac">[56r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/56r.webp),[56v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/56v.webp)</span>
 
@@ -764,7 +764,7 @@ Man könnte auch sagen: sein “ich lüge immer” war eigentlich keine _Behaupt
 
 ### [Ms-127](/ms-127/#90.2) <span class="fac">[90\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/90.webp)</span>
 
-Man kann also sagen: “Wenn er jenen Satz nicht ohne Gedanken aussprach, – so mußte er die Worte so & so meinen, er _konnte_ sie nicht auf die gewöhnliche Weise meinen”? aussprechen”?
+Man kann also sagen: “Wenn er jenen Satz nicht ohne Gedanken aussprach, – so mußte er die Worte so & so meinen, er _konnte_ sie nicht auf die gewöhnliche Weise meinen”?
 
 ### [Ms-125](/ms-125/#67r.2+67v.1) <span class="fac">[67r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/67r.webp),[67v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/67v.webp)</span>
 

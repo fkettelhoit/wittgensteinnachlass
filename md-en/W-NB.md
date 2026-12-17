@@ -2852,7 +2852,7 @@ The opposite of “p․~p” follows from all propositions; does this amount to 
 
 ### [Ms-102](/ms-102/#137r.2) <span class="fac">[137r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/137r.webp)</span>
 
-<img class="math math-block" src="../math/c5e439407a10053c.svg" alt="\text{Contradiction}\,\vert\underline{\hspace{6em}}\underset{\text{Satz}}{\underline{\circ}}\underline{\hspace{6em}}\vert\,\text{Tautologie}" style="display:block;width:25.403em;height:1.653em">
+<img class="math math-block" src="../math/c5e439407a10053c-en.svg" alt="\text{Contradiction}\,\vert\underline{\hspace{6em}}\underset{\text{Proposition}}{\underline{\circ}}\underline{\hspace{6em}}\vert\,\text{Tautology}" style="display:block;width:27.523em;height:1.826em">
 
 ### [Ms-102](/ms-102/#137r.3) <span class="fac">[137r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/137r.webp)</span>
 
@@ -3958,7 +3958,7 @@ The I occurs in philosophy through the fact that the world is _my_ world.
 
 ### [Ms-103](/ms-103/#43r.3) <span class="fac">[43r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/43r.webp)</span>
 
-For the field of sight has not a form like this: <img class="graphic graphic-inline" src="../graphics/103,43r.svg" alt="" style="width:5.867em;height:2.724em;vertical-align:-0.640em;margin:-0.530em 0 -0.474em">.
+For the field of sight has not a form like this: <img class="graphic graphic-inline" src="../graphics/103,43r-en.svg" alt="" style="width:5.867em;height:2.724em;vertical-align:-0.640em;margin:-0.530em 0 -0.474em">.
 
 ### [Ms-103](/ms-103/#43r.4+44r.1) <span class="fac">[43r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/43r.webp),[44r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/44r.webp)</span>
 

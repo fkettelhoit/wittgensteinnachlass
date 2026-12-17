@@ -318,15 +318,15 @@ The cube is then a notation for the rule. And if we had found such a rule, we re
 
 ### [Ms-140](/ms-140/#26r.2) <span class="fac">[26r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-140/26r.webp)</span>
 
-<span class="series-number">17</span> (If asked what I mean by the word “and” in the sentence “give me the bread and the butter”, I would answer with a gesture taking both together; & this gesture would _illustrate_ what I mean. In much the same way a little green tile illustrates the meaning of “green” & the W-F notation the meaning of “not”, “and”, etc.)
+<span class="series-number">17</span> (If asked what I mean by the word “and” in the sentence “give me the bread and the butter”, I would answer with a gesture taking both together; & this gesture would _illustrate_ what I mean. In much the same way a little green tile illustrates the meaning of “green” & the T-F notation the meaning of “not”, “and”, etc.)
 
 ### [Ms-114](/ms-114/#47v.4) <span class="fac">[47v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/47v.webp)</span>
 
-The sign of negation “<img class="math math-block math-display" src="../math/07e7aaa7f5a71f30.svg" alt="\begin{array}{c|c} p &amp; \\ \hline W &amp; F \\ F &amp; W \end{array}" style="display:block;width:4.030em;height:4.146em">”, for example,
+The sign of negation “<img class="math math-block math-display" src="../math/07e7aaa7f5a71f30-en.svg" alt="\begin{array}{c|c} p &amp; \\ \hline T &amp; F \\ F &amp; T \end{array}" style="display:block;width:3.340em;height:4.146em">”, for example,
 
 is equivalent to every other sign of negation; it is just as much a complex of strokes as the expression “not p”, & it becomes a sign for negation only through the way it ‘_works_’, – I mean: through the way it is used in the game.
 
-(Analogously, for the W-F schemas of tautology & contradiction.)
+(Analogously, for the T-F schemas of tautology & contradiction.)
 
 ### [Ms-114](/ms-114/#47v.5) <span class="fac">[47v\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/47v.webp)</span>
 
@@ -786,7 +786,7 @@ The mental process of understanding is like the arithmetical object three. The w
 
 ### [Ms-114](/ms-114/#59r.2) <span class="fac">[59r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/59r.webp)</span>
 
-<span class="series-number">43</span> [→ Up to here, large-format manuscript, p. 39]
+<span class="series-number">43</span> _[→ Up to here, large-format manuscript, p. 39]_
 
 Is it not the case that an explanation, a table, is first used in such a way that one “looks it up”, that one then, as it were, looks it up in one’s head, calls it before the mind’s eye (or the like), & that finally one works without this table, – that is, as if it had never existed. – In this latter case one is now playing a different game. For it is not as though that table were still there in the background (& one could always fall back on it); it has dropped out of our game, & if I “fall back” on it, I do what someone who has gone blind does when he falls back on his sense of touch. An explanation draws up a table, & it becomes history when I no longer use the table.
 
@@ -854,7 +854,7 @@ But how is it possible for one thing to stand for another? I cannot have just an
 
 ### [Ms-114](/ms-114/#61v.2+62r.1) <span class="fac">[61v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/61v.webp),[62r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/62r.webp)</span>
 
-<span class="series-number">47</span> One might say: a red tile, or the like, is the primary sign for the colour red, the word [by contrast] a secondary sign: for it explains the meaning of the word “rot” [red] when I point to a red tile, etc., but not when I say that “rot” means the same as “rouge”.
+<span class="series-number">47</span> One might say: a red tile, or the like, is the primary sign for the colour red, the word by contrast a secondary sign: for it explains the meaning of the word “rot” [red] when I point to a red tile, etc., but not when I say that “rot” means the same as “rouge”.
 
 ### [Ms-114](/ms-114/#123r.4+123v.1) <span class="fac">[123r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/123r.webp),[123v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/123v.webp)</span>
 
@@ -1036,7 +1036,7 @@ When one says that thought is a mental activity, or an activity of the mind, one
 
 If the task is to form the squares, cubes, etc., of the natural numbers, one can say: “I write the number 16 here, …”
 
-<img class="math math-block" src="../math/4a3b99df44d509f7.svg" alt="\begin{array}{ccccc} x &amp; 1{,} &amp; 2{,} &amp; 3{,} &amp; 4 \\ x^{2} &amp;  &amp;  &amp;  &amp; 16 \\ x^{3} &amp;  &amp;  &amp;  &amp;  \end{array}" style="display:block;width:9.187em;height:4.250em">
+<img class="math math-block" src="../math/0bc4e456d08b4bc1.svg" alt="\begin{array}{c|cccc} x &amp; 1{,} &amp; 2{,} &amp; 3{,} &amp; 4 \\ \hline x^{2} &amp; &amp; &amp; &amp; 16 \\ \hline x^{3} &amp; &amp; &amp; &amp; \\ \hline \end{array}" style="display:block;width:9.257em;height:4.457em">
 
 But what if I said: “I write a ‘ + ’ here because x² stands there”? One would ask: “Do you write a ‘ + ’ everywhere x² stands?” – – i.e., one would ask for a general rule; otherwise the “because” in my sentence would have no sense. Or one might ask: “How do you know that you wrote it _because of that_?” Here the “because” has been understood as introducing a statement of the cause, rather than of the reason.
 
@@ -1893,7 +1893,7 @@ But here we wrongly construct a contrast between experience & something else, as
 
 ### [Ms-114](/ms-114/#144v.6) <span class="fac">[144v\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/144v.webp)</span>
 
-Yes, meaning something is like approaching someone.
+Yes, to mean is like approaching someone.
 
 ---
 
@@ -2439,7 +2439,7 @@ Can one say that grammar describes language; language, that part of the psycholo
 
 ### [Ms-114](/ms-114/#112v.3+113r.1) <span class="fac">[112v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/112v.webp),[113r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/113r.webp)</span>
 
-It is clear that I can determine through experience that a person (or animal) reacts to one sign as I want him to, but not to another. That, for example, a person goes to the right in response to the sign “→”, to the left in response to the sign “←”; but that he does not react to the sign “<img class="math math-inline" src="../math/16c2e1d14e54081a.svg" alt="\circ\!\!\!\dashv" style="width:1.017em;height:0.650em;vertical-align:-0.000em">” as he does to “→”, etc. Indeed, I need not invent a case at all, but need only consider the actual case: only by using German can I guide a person who has learned only German. (For I now regard learning the German language as an adjustment of the mechanism to a certain kind of influence & it makes no fundamental difference whether the other person has learned the language or is perhaps so constituted by nature that he reacts to the sentences of the German language as the ordinary person does when he has learned it.)
+It is clear that I can determine through experience that a person (or animal) reacts to one sign as I want him to, but not to another. That, for example, a person goes to the right in response to the sign “→”, to the left in response to the sign “←”; but that he does not react to the sign “<img class="math math-inline" src="../math/16c2e1d14e54081a.svg" alt="\circ\!\!\!\dashv" style="width:1.017em;height:0.650em;vertical-align:-0.000em">” as he does to “→”, etc. Indeed, I need not invent a case at all, but need only consider the actual case: only by using German can I guide a person who has learned only German. (For I now regard learning the German language as an adjustment (conditioning) of the mechanism to a certain kind of influence & it makes no fundamental difference whether the other person has learned the language or is perhaps so constituted by nature that he reacts to the sentences of the German language as the ordinary person does when he has learned it.)
 
 ### [Ms-114](/ms-114/#113r.2+113v.1) <span class="fac">[113r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/113r.webp),[113v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/113v.webp)</span>
 

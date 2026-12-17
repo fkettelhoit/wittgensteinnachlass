@@ -80,7 +80,7 @@ Since my drawing is, after all, only a _suggestion_ of infinity, why must I draw
 
 & not this way:
 
-![](../graphics/117,103-2.svg)
+![](../graphics/117,103-2-en.svg)
 
 Here we simply have different images; & they correspond to different ways of speaking. But does anything useful come of it when we argue about _their_ validity? The important thing must lie elsewhere; even if these images most strongly stir our _imagination_.
 

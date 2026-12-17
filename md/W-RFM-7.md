@@ -290,7 +290,7 @@ Fragst Du: “Mit welchem Recht?” so ist die Antwort: Vielleicht mit gar keine
 
 17.06.1941
 
-Wenn zwei Beweise denselben Satz beweisen, so kann man sich allerdings Umstände denken, in denen die ganze diese Beweise verbindende Umgebung wegfiele, sodaß sie allein & nackt dastünden & kein Grund vorhanden wäre, zu sagen sie hätten eine gemeinsame Pointe, sie bewiesen denselben Satz. Man muß sich nur denken, daß die Beweise ohne den, sie beide umhüllenden & verbindenden, Organismus der Anwendungen, sozusagen nackt & und bloß, dastünden. (Wie zwei Knochen aus dem ungeheuer mannigfachen Zusammenhang des Organismus gelöst; in dem allein wir gewohnt sind, an sie zu denken.)
+Wenn zwei Beweise denselben Satz beweisen, so kann man sich allerdings Umstände denken, in denen die ganze diese Beweise verbindende Umgebung wegfiele, sodaß sie allein & nackt dastünden & kein Grund vorhanden wäre, zu sagen sie hätten eine gemeinsame Pointe, sie bewiesen denselben Satz. Man muß sich nur denken, daß die Beweise ohne den, sie beide umhüllenden & verbindenden, Organismus der Anwendungen, sozusagen nackt & bloß, dastünden. (Wie zwei Knochen aus dem ungeheuer mannigfachen Zusammenhang des Organismus gelöst; in dem allein wir gewohnt sind, an sie zu denken.)
 
 ### [Ms-124](/ms-124/#52.2+53.1) <span class="fac">[52\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/52.webp),[53\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/53.webp)</span>
 
@@ -414,7 +414,7 @@ Denk' Dir, die Leute hätten sich eingebildet (a + b)² müsse gleich sein a² +
 
 ### [Ms-124](/ms-124/#66.3+67.1) <span class="fac">[66\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/66.webp),[67\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/67.webp)</span>
 
-Ich addiere eine Kolumne, addiere sie auf verschiedene Weise, nehme z.B. die Zahlen in verschiedener Reihenfolge & kriege immer wieder, regellos, etwas andres heraus. – Ich werde vielleicht sagen: “Ich bin ganz verwirrt; ich mache entweder regellos Rechenfehler, oder ich mache gewisse Rechenfehler in bestimmten Verbindungen: etwa, auf ‘6 + 3 = 9’ sage ich immer ‘7 + 7 = 15’. Oder ich könnte mir denken, daß ich plötzlich einmal in der Rechnung subtrahiere statt zu addieren, aber nicht denke, daß ich da etwas anderes tue.
+Ich addiere eine Kolumne, addiere sie auf verschiedene Weise, nehme z.B. die Zahlen in verschiedener Reihenfolge & kriege immer wieder, regellos, etwas andres heraus. – Ich werde vielleicht sagen: “Ich bin ganz verwirrt; ich mache entweder regellos Rechenfehler, oder ich mache gewisse Rechenfehler in bestimmten Verbindungen: etwa, auf ‘6 + 3 = 9’ sage ich immer ‘7 + 7 = 15’.” Oder ich könnte mir denken, daß ich plötzlich einmal in der Rechnung subtrahiere statt zu addieren, aber nicht denke, daß ich da etwas anderes tue.
 
 ### [Ms-124](/ms-124/#67.2) <span class="fac">[67\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/67.webp)</span>
 
@@ -572,7 +572,7 @@ In der Rechnung _gibt es keine_ kausalen Zusammenhänge, nur die Zusammenhänge 
 
 Und daran ändert es nichts, daß wir die Beweisfigur nachrechnen, um sie anzuerkennen. Daß wir also versucht sind, zu sagen, wir ließen sie durch ein psychologisches Experiment entstehen. Denn der psychische Ablauf wird beim Rechnen nicht psychologisch untersucht.
 
-### [Ms-124](/ms-124/#82.4+85.1) <span class="fac">[82\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/82.webp),[85\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/85.webp)</span>
+### [Ms-124](/ms-124/#82.4+83.1) <span class="fac">[82\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/82.webp),[83\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/83.webp)</span>
 
 02.07.1941
 
@@ -624,7 +624,7 @@ Warum sind wir also geneigt, _dieses_ Problem schlechtweg ein ‘mathematisches�
 
 ### [Ms-124](/ms-124/#86.2+87.1) <span class="fac">[86\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/86.webp),[87\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/87.webp)</span>
 
-Es kann so ausschauen, als ob die Mathematik hier eine Wissenschaft ist, die mit _Einheiten_ Experimente macht, Experimente, bei denen es nämlich nicht auf die Arten der Einheiten ankommt, also nicht darauf, ob sie Erbsen, Glaskugeln, Striche, usw. sind. – Nur was von _allen_ diesen gilt findet sie heraus. Also nichts über ihren Schmelzpunkt, aber, daß 2 und 2 von ihnen 4 sind. Und das Problem der Mauer № 1 ist eben ein mathematisches, d.h.: kann durch _diese_ Art von Experiment gelöst werden. – Und worin das math. Experiment besteht? Nun, im Hinlegen & Verschieben von Dingen, Ziehen von Strichen, Anschreiben von Ausdrücken, Sätzen, etc. Und man muß sich dadurch nicht stören lassen, daß die äußere Erscheinung dieser Experimente nicht die physikalischer & chemischer, etc. hat, es Nur eine Schwierigkeit ist da: der Vorgang ist leicht genug zu sehen, zu beschreiben – aber _wie_ ist es als Experiment anzuschauen? Welches ist hier der Kopf, welches der Fuß des Experiments? Welches sind die Bedingungen des Experiments, welches sein Resultat? Ist das Resultat das Rechnungsergebnis, oder das Rechnungsbild, oder die Zustimmung (worin immer diese besteht) des Rechnenden?
+Es kann so ausschauen, als ob die Mathematik hier eine Wissenschaft ist, die mit _Einheiten_ Experimente macht, Experimente, bei denen es nämlich nicht auf die Arten der Einheiten ankommt, also nicht darauf, ob sie Erbsen, Glaskugeln, Striche, usw. sind. – Nur was von _allen_ diesen gilt findet sie heraus. Also nichts über ihren Schmelzpunkt, aber, daß 2 und 2 von ihnen 4 sind. Und das Problem der Mauer № 1 ist eben ein mathematisches, d.h.: kann durch _diese_ Art von Experiment gelöst werden. – Und worin das math. Experiment besteht? Nun, im Hinlegen & Verschieben von Dingen, Ziehen von Strichen, Anschreiben von Ausdrücken, Sätzen, etc. Und man muß sich dadurch nicht stören lassen, daß die äußere Erscheinung dieser Experimente nicht die physikalischer & chemischer, etc. hat, es sind eben andersartige. Nur eine Schwierigkeit ist da: der Vorgang ist leicht genug zu sehen, zu beschreiben – aber _wie_ ist es als Experiment anzuschauen? Welches ist hier der Kopf, welches der Fuß des Experiments? Welches sind die Bedingungen des Experiments, welches sein Resultat? Ist das Resultat das Rechnungsergebnis, oder das Rechnungsbild, oder die Zustimmung (worin immer diese besteht) des Rechnenden?
 
 ### [Ms-124](/ms-124/#87.2) <span class="fac">[87\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/87.webp)</span>
 
@@ -1122,7 +1122,7 @@ Anderseits ist es nicht klar, daß die allgemeine Übereinstimmung der Rechnende
 
 ### [Ms-124](/ms-124/#144.3+145.1) <span class="fac">[144\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/144.webp),[145\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/145.webp)</span>
 
-<span class="series-number">44</span> Kann man sagen, daß die Mathematik eine experimentelle Forschungsweise, Fragestellung, lehrt? [→ ] Nun kann man nicht sagen, sie lehre mich z.B. zu fragen, ob ein gewisser Körper sich einer Parabelgleichung gemäß bewegt? – Was tut aber die Mathematik in diesem Fall? Ohne sie oder ohne die Mathematiker wären wir freilich nicht zur Definition dieser Kurve gelangt. War aber, diese Kurve definieren schon Mathematik? Bedingte es z.B. Mathematik, wenn Leute die Bewegung von Körpern darauf hin untersuchten, ob ihre Bahn sich durch eine Ellipsenkonstruktion mit einem Faden & zwei Nägeln darstellen lasse? Wer diese Art der Untersuchung erfunden hätte, hätte der Mathematik getrieben? Er hat doch einen neuen _Begriff_ geschaffen. Aber war es auf die Art wie die Mathematik dies tut? War es, wie uns die Multiplikation 18 × 15 = 270 einen neuen Begriff gibt?
+<span class="series-number">44</span> Kann man sagen, daß die Mathematik eine experimentelle Forschungsweise, Fragestellung, lehrt? [→ S. 79] Nun kann man nicht sagen, sie lehre mich z.B. zu fragen, ob ein gewisser Körper sich einer Parabelgleichung gemäß bewegt? – Was tut aber die Mathematik in diesem Fall? Ohne sie oder ohne die Mathematiker wären wir freilich nicht zur Definition dieser Kurve gelangt. War aber, diese Kurve definieren schon Mathematik? Bedingte es z.B. Mathematik, wenn Leute die Bewegung von Körpern darauf hin untersuchten, ob ihre Bahn sich durch eine Ellipsenkonstruktion mit einem Faden & zwei Nägeln darstellen lasse? Wer diese Art der Untersuchung erfunden hätte, hätte der Mathematik getrieben? Er hat doch einen neuen _Begriff_ geschaffen. Aber war es auf die Art wie die Mathematik dies tut? War es, wie uns die Multiplikation 18 × 15 = 270 einen neuen Begriff gibt?
 
 ### [Ms-124](/ms-124/#145.2) <span class="fac">[145\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/145.webp)</span>
 
@@ -1400,11 +1400,11 @@ Ich will sagen: Man könnte dieses Rechnen wirklich als ein Experimentieren auff
 
 ### [Ms-124](/ms-124/#168.2) <span class="fac">[168\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/168.webp)</span>
 
-Oder auch: “Machen wir dieses Experiment: schreiben wir die Ziffern mit einer Tinte von dieser Zusammensetzung … & rechnen nach der Regel ….
+Oder auch: “Machen wir dieses Experiment: schreiben wir die Ziffern mit einer Tinte von dieser Zusammensetzung … & rechnen nach der Regel ….”
 
 ### [Ms-124](/ms-124/#168.3) <span class="fac">[168\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/168.webp)</span>
 
-Nun könntest Du natürlich sagen: “Dieses Manipulieren von Ziffern nach Regeln ist (nun) kein Rechnen.
+Nun könntest Du natürlich sagen: “Dieses Manipulieren von Ziffern nach Regeln ist (nun) kein Rechnen.”
 
 ### [Ms-124](/ms-124/#168.4) <span class="fac">[168\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/168.webp)</span>
 

@@ -18,11 +18,11 @@ Ich muß immer wieder im Wasser des Zweifels untertauchen.
 
 ### [Ts-211](/ts-211/#313.3) <span class="fac">[313\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-211/313.webp)</span>
 
-Frazers Darstellung der magischen und religiösen Anschauungen der Menschen ist _unbefriedigend_: sie läßt diese Anschauungen als _Irrtümer_ erscheinen. So war also Augustinus im Irrtum, wenn er Gott auf jeder Seite der Confessiones anruft? Aber – kann man sagen – wenn er nicht im Irrtum war, so war es doch der buddhistische Heilige – oder welcher immer – dessen Religion ganz andere Anschauungen zum Ausdruck bringt. Aber _keiner_ von ihnen war im Irrtum, außer wo er eine Theorie aufstellte.
+Frazers Darstellung der magischen und religiösen Anschauungen der Menschen ist _unbefriedigend_: sie läßt diese Anschauungen als _Irrtümer_ erscheinen. So war also Augustinus im Irrtum, wenn er Gott auf jeder Seite der Confessionen anruft? Aber – kann man sagen – wenn er nicht im Irrtum war, so war es doch der buddhistische Heilige – oder welcher immer – dessen Religion ganz andere Anschauungen zum Ausdruck bringt. Aber _keiner_ von ihnen war im Irrtum, außer wo er eine Theorie aufstellte.
 
 ### [Ts-211](/ts-211/#313.4+314.1) <span class="fac">[313\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-211/313.webp),[314\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-211/314.webp)</span>
 
-Schon die Idee, den Gebrauch – etwa die Tötung des Priesterkönigs – erklären zu wollen, scheint mir verfehlt. Alles was Frazer tut ist, sie Menschen, die so ähnlich denken wie er, plausibel zu machen. Es ist sehr merkwürdig, daß alle diese Gebräuche endlich so zu sagen als Dummheiten dargestellt werden. Nie wird es aber plausibel, daß die Menschen aus purer Dummheit alle diese Dinge tun. Wenn er uns z.B. erklärt, der König müsse in seiner Blüte getötet werden, weil nach den Anschauungen der Wilden sonst seine Seele nicht frisch erhalten würde, so kann man doch nur sagen: wo jener Gebrauch und diese Anschauung zusammengehen, dort entspringt nicht der Gebrauch der Anschauung, sondern sie sind eben beide da. Es kann schon sein, und kommt heute oft vor, daß ein Mensch einen Gebrauch aufgibt, nachdem er einen Irrtum erkannt hat, auf den sich dieser Gebrauch stützte. Aber dieser Fall besteht eben nur dort, wo es genügt den Menschen auf seinen Irrtum aufmerksam zu machen, um ihn von seiner Handlungsweise abzubringen. Aber das ist doch bei dem religiösen Gebrauche eines Volkes nicht der Fall und _darum_ handelt es sich eben um _keinen_ Irrtum.
+Schon die Idee, den Gebrauch – etwa die Tötung des Priesterkönigs – erklären zu wollen, scheint mir verfehlt. Alles was Frazer tut ist, sie Menschen, die so ähnlich denken wie er, plausibel zu machen. Es ist sehr merkwürdig, daß alle diese Gebräuche endlich so zu sagen als Dummheiten dargestellt werden. Nie wird es aber plausibel, daß die Menschen aus purer Dummheit alle diese Dinge tun. Wenn er uns z.B. erklärt, der König müsse in seiner Blüte getötet werden, weil nach den Anschauungen der Wilden sonst seine Seele nicht frisch erhalten würde, so kann man doch nur sagen: wo jener Gebrauch und diese Anschauung zusammengehen, dort entspringt nicht der Gebrauch der Anschauung, sondern sie sind eben beide da. Es kann schon sein, und kommt heute oft vor, daß ein Mensch einen Gebrauch aufgibt, nachdem er einen Irrtum erkannt hat, auf den sich dieser Gebrauch stützte. Aber dieser Fall besteht eben nur dort, wo es genügt den Menschen auf seinen Irrtum aufmerksam zu machen, um ihn von seiner Handlungsweise abzubringen. Aber das ist doch bei den religiösen Gebräuchen eines Volkes nicht der Fall und _darum_ handelt es sich eben um _keinen_ Irrtum.
 
 ### [Ts-211](/ts-211/#314.2) <span class="fac">[314\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-211/314.webp)</span>
 
@@ -122,7 +122,7 @@ Frazer ist viel mehr savage, als die meisten seiner savages, denn diese werden n
 
 ### [Ts-211](/ts-211/#321.4) <span class="fac">[321\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-211/321.webp)</span>
 
-Die historische Erklärung, die Erklärung als eine Hypothese der Entwicklung ist nur _eine_ Art der Zusammenfassung der Daten – ihrer Synopsis. Es ist ebensowohl möglich, die Daten in ihrer Beziehung zu einander zu sehen und in ein allgemeines Bild zusammenfassen, ohne es in Form einer Hypothese über die zeitliche Entwicklung zu tun.
+Die historische Erklärung, die Erklärung als eine Hypothese der Entwicklung ist nur _eine_ Art der Zusammenfassung der Daten – ihrer Synopsis. Es ist ebensowohl möglich, die Daten in ihrer Beziehung zu einander zu sehen und in ein allgemeines Bild zusammenzufassen, ohne es in Form einer Hypothese über die zeitliche Entwicklung zu tun.
 
 ### [Ts-211](/ts-211/#321.5) <span class="fac">[321\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-211/321.webp)</span>
 
@@ -130,7 +130,7 @@ Identifizierung der eigenen Götter mit Göttern andrer Völker. Man überzeugt 
 
 ### [Ts-211](/ts-211/#321.6) <span class="fac">[321\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-211/321.webp)</span>
 
-“Und so deutet das Chor auf ein geheimes Gesetz” möchte man zu der Frazer'schen Tatsachensammlung sagen. Dieses Gesetz, diese Idee _kann_ ich nun durch eine Entwicklungshypothese ausdrucken oder auch, analog dem Schema einer Pflanze, durch das Schema einer religiösen Zeremonie, oder aber durch die Gruppierung des Tatsachenmaterials allein, in einer “_übersichtlichen_” Darstellung.
+“Und so deutet das Chor auf ein geheimes Gesetz” möchte man zu der Frazer'schen Tatsachensammlung sagen. Dieses Gesetz, diese Idee _kann_ ich nun durch eine Entwicklungshypothese ausdrücken oder auch, analog dem Schema einer Pflanze, durch das Schema einer religiösen Zeremonie, oder aber durch die Gruppierung des Tatsachenmaterials allein, in einer “_übersichtlichen_” Darstellung.
 
 ### [Ts-211](/ts-211/#281.8+282.1) <span class="fac">[281\[8\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-211/281.webp),[282\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-211/282.webp)</span>
 
@@ -166,7 +166,7 @@ Austreiben des Todes oder Umbringen des Todes; aber anderseits wird er als Gerip
 
 ### [Ts-213](/ts-213/#433r.2) <span class="fac">[433r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/433r.webp)</span>
 
-In den alten Riten haben wir den Gebrauch einer äußert ausgebildeten Gebärdensprache. Und wenn ich in Frazer lese, so möchte ich auf Schritt und Tritt sagen: Alle diese Prozesse, diese Wandlungen der Bedeutung, haben wir noch in unserer Wortsprache vor uns. Wenn das, was sich in der letzten Garbe verbirgt, der ‘Kornwolf’ genannt wird, aber auch diese Garbe selbst, und auch der Mann der sie bindet, so erkennen wir hierin einen uns wohlbekannten sprachlichen Vorgang.
+In den alten Riten haben wir den Gebrauch einer äußerst ausgebildeten Gebärdensprache. Und wenn ich in Frazer lese, so möchte ich auf Schritt und Tritt sagen: Alle diese Prozesse, diese Wandlungen der Bedeutung, haben wir noch in unserer Wortsprache vor uns. Wenn das, was sich in der letzten Garbe verbirgt, der ‘Kornwolf’ genannt wird, aber auch diese Garbe selbst, und auch der Mann der sie bindet, so erkennen wir hierin einen uns wohlbekannten sprachlichen Vorgang.
 
 ### [Ms-110](/ms-110/#253.2+254.1) <span class="fac">[253\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-110/253.webp),[254\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-110/254.webp)</span>
 

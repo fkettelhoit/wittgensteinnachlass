@@ -1,5 +1,7 @@
 mod check;
 mod common;
+mod images;
+mod reviews;
 mod translate;
 mod verify;
 
@@ -70,7 +72,7 @@ enum Command {
         #[arg(long)]
         no_verify: bool,
 
-        /// Only apply mechanical fixes (prefix/suffix changes); skip LLM translation
+        /// Sync images, mechanical fixes, headings, overrides and works without an LLM
         #[arg(long)]
         auto_fix_only: bool,
 
@@ -87,7 +89,7 @@ enum Command {
         emphasis_tolerance: usize,
     },
 
-    /// Verify translation quality (docs only, includes partial files)
+    /// Verify document translations (including partial files) and check image files
     Verify {
         /// Input directory containing German markdown files
         #[arg(long, default_value = "../../md")]
@@ -114,8 +116,7 @@ enum Command {
         translated: PathBuf,
     },
 
-    /// Build-broken gate: fail if English translations are missing, stale, or fail
-    /// quality verification (read-only, no LLM). Requires full git history.
+    /// Check translations, images and work selections without an LLM. Needs full Git history.
     Check {
         /// Input directory containing German markdown files
         #[arg(long, default_value = "../../md")]

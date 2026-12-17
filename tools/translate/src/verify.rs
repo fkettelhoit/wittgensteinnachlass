@@ -1,7 +1,9 @@
 use crate::common::*;
+use regex::Regex;
 use std::collections::{HashMap, HashSet};
 use std::fs;
 use std::path::{Path, PathBuf};
+use std::sync::LazyLock;
 
 /// Load the ignore-words list (one word per line, # comments, blank lines ok).
 fn load_ignore_words(tool_dir: &Path) -> HashSet<String> {
@@ -59,8 +61,9 @@ impl WordExceptions {
 
 /// Extract words from plain text, lowercased, with minimum length.
 fn extract_words(text: &str) -> HashSet<String> {
-    let re = regex::Regex::new(r"[a-zA-ZäöüÄÖÜß]+").unwrap();
-    re.find_iter(text)
+    static WORD: LazyLock<Regex> =
+        LazyLock::new(|| Regex::new(r"[a-zA-ZäöüÄÖÜß]+").unwrap());
+    WORD.find_iter(text)
         .map(|m| m.as_str().to_lowercase())
         .filter(|w| w.len() >= 4)
         .collect()
@@ -97,56 +100,53 @@ pub struct Issue {
     pub description: String,
 }
 
+// Reuse the same patterns for every remark in both languages.
+static MATH: LazyLock<Regex> = LazyLock::new(|| Regex::new(MATH_PATTERN).unwrap());
+static HTML: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(r"</?[a-zA-Z][a-zA-Z0-9:-]*(?:\s[^<>]*)?\s*/?>").unwrap());
+
 /// Extract all math blocks (rendered LaTeX images, inline graphics) from text.
 fn extract_math_blocks(text: &str) -> Vec<String> {
-    let re = regex::Regex::new(crate::common::MATH_PATTERN).unwrap();
-    re.find_iter(text).map(|m| m.as_str().to_string()).collect()
+    MATH.find_iter(text).map(|m| m.as_str().to_string()).collect()
 }
 
 /// Extract all HTML tags (excluding math) from text.
 fn extract_html_tags(text: &str) -> Vec<String> {
-    let no_math = regex::Regex::new(crate::common::MATH_PATTERN)
-        .unwrap()
-        .replace_all(text, "")
-        .into_owned();
-    let re = regex::Regex::new(r"</?[a-zA-Z][a-zA-Z0-9:-]*(?:\s[^<>]*)?\s*/?>").unwrap();
-    re.find_iter(&no_math)
+    let no_math = MATH.replace_all(text, "");
+    HTML.find_iter(&no_math)
         .map(|m| m.as_str().to_string())
         .collect()
 }
 
 /// Extract all image references from text.
 fn extract_images(text: &str) -> Vec<String> {
-    let re = regex::Regex::new(r"!\[[^\]]*\]\([^)]+\)").unwrap();
-    re.find_iter(text).map(|m| m.as_str().to_string()).collect()
+    static DRAWING: LazyLock<Regex> = LazyLock::new(|| {
+        Regex::new(r"!\[[^\]]*\]\([^)]+\)").unwrap()
+    });
+    DRAWING.find_iter(text).map(|m| m.as_str().to_string()).collect()
 }
 
 /// Strip all markup/formatting, leaving only natural language text.
 fn plain_text(text: &str) -> String {
-    let no_math = regex::Regex::new(crate::common::MATH_PATTERN)
-        .unwrap()
-        .replace_all(text, "")
-        .into_owned();
-    let no_html = regex::Regex::new(r"</?[a-zA-Z][a-zA-Z0-9:-]*(?:\s[^<>]*)?\s*/?>")
-        .unwrap()
-        .replace_all(&no_math, "")
-        .into_owned();
-    no_html
+    let no_images = crate::images::without_images(text);
+    let no_html = HTML.replace_all(&no_images, "");
+    // Keep the label of an ordinary link, excluding the URL.
+    static LINK: LazyLock<Regex> =
+        LazyLock::new(|| Regex::new(r"\[([^\]\n]*)\]\([^)\n]*\)").unwrap());
+    LINK.replace_all(&no_html, "$1")
         .replace('_', "")
         .replace('*', "")
-        .replace("![", "")
-        .replace("](", "")
         .replace(['(', ')'], " ")
 }
 
 /// Check for undirected (straight) double quotes in prose (ignoring HTML tags and math).
 fn check_quotes(text: &str) -> Vec<String> {
-    let math_re = regex::Regex::new(crate::common::MATH_PATTERN).unwrap();
-    let tag_re = regex::Regex::new(r"<[^>]+>").unwrap();
+    static TAG: LazyLock<Regex> =
+        LazyLock::new(|| Regex::new(r"<[^>]+>").unwrap());
     let mut hits = Vec::new();
     for (i, line) in text.lines().enumerate() {
-        let no_math = math_re.replace_all(line, "");
-        let no_tags = tag_re.replace_all(&no_math, "");
+        let no_math = MATH.replace_all(line, "");
+        let no_tags = TAG.replace_all(&no_math, "");
         if no_tags.contains('"') {
             let context: String = line.chars().take(80).collect();
             hits.push(format!("line {}: {}", i + 1, context));
@@ -376,6 +376,15 @@ pub fn run(args: &VerifyArgs) -> Vec<Issue> {
 
     let mut all_issues: Vec<Issue> = Vec::new();
     let exceptions = WordExceptions::load(Path::new("."));
+    let images = crate::images::Images::load(&args.input);
+    for problem in images.check_files(&args.input, &args.translated) {
+        all_issues.push(Issue {
+            file: "images".into(),
+            remark_id: String::new(),
+            check: "image",
+            description: problem,
+        });
+    }
 
     for (base_name, en_path) in &files {
         let de_path = args.input.join(base_name);
@@ -384,7 +393,7 @@ pub fn run(args: &VerifyArgs) -> Vec<Issue> {
             continue;
         }
 
-        let de_content = fs::read_to_string(&de_path).expect("Failed to read German file");
+        let de_content = images.read(&de_path);
         let en_content = fs::read_to_string(en_path).expect("Failed to read English file");
 
         let (_, de_remarks) = parse_document(&de_content);
@@ -449,6 +458,12 @@ pub fn run(args: &VerifyArgs) -> Vec<Issue> {
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn image_paths_and_formula_labels_are_excluded_from_prose() {
+        let body = r#"a![](../graphics/113,37r-circles.svg)b<img class="math" src="../math/a.svg" alt="Schmerzen">[c](https://example.test/)"#;
+        assert_eq!(plain_text(body), "a b c");
+    }
 
     #[test]
     fn only_words_allowed_for_this_remark_exempt_german_characters() {

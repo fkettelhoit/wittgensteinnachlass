@@ -132,7 +132,7 @@
 
 ### [Ms-176](/ms-176/#9v.1) <span class="fac">[9v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/9v.webp)</span>
 
-<span class="series-number">31</span> _Warum_ kann man sich weißdurchsichtiges Glas nicht vorstellen, – auch wenn es in Wirklichkeit keins gibt? Wo geht die Analogie mit dem durchsichtigen gefärbten schief?
+<span class="series-number">31</span> _Warum_ kann man sich weiß-durchsichtiges Glas nicht vorstellen, – auch wenn es in Wirklichkeit keins gibt? Wo geht die Analogie mit dem durchsichtigen gefärbten schief?
 
 ### [Ms-176](/ms-176/#9v.2) <span class="fac">[9v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/9v.webp)</span>
 
@@ -240,7 +240,7 @@
 
 _“Ich beobachte x”_
 
-x steht im ersten & zweiten Satz nicht für den gleichen Begriff, wenn auch vielleicht für den gleichen Wortausdruck, z.B. für “einen Schmerz”. Denn fragt man “Was für einen Schmerz?” so könnte ich im ersten Fallantworten “Diesen” & den Fragenden etwa mit einer Nadel stechen. Im zweiten Falle muß ich auf dieselbe Frage anders antworten; z.B. “Den Schmerz in meinem Fuß”. Auch könnte das x im zweiten Satz für “meinen Schmerz” stehen, aber nicht im ersten.
+x steht im ersten & zweiten Satz nicht für den gleichen Begriff, wenn auch vielleicht für den gleichen Wortausdruck, z.B. für “einen Schmerz”. Denn fragt man “Was für einen Schmerz?” so könnte ich im ersten Fall antworten “Diesen” & den Fragenden etwa mit einer Nadel stechen. Im zweiten Falle muß ich auf dieselbe Frage anders antworten; z.B. “Den Schmerz in meinem Fuß”. Auch könnte das x im zweiten Satz für “meinen Schmerz” stehen, aber nicht im ersten.
 
 ### [Ms-176](/ms-176/#14r.2+14v.1) <span class="fac">[14r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/14r.webp),[14v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/14v.webp)</span>
 
@@ -250,7 +250,7 @@ x steht im ersten & zweiten Satz nicht für den gleichen Begriff, wenn auch viel
 
 <span class="series-number">59</span> Ich male die Aussicht von meinem Fenster; eine bestimmte Stelle, bestimmt durch ihre Lage in der Architektur eines Hauses, male ich mit Ocker. Ich sage, ich sehe diese Stelle in dieser Farbe. Das bedeutet nicht, daß ich hier die Farbe Ocker sehe, denn dieser Farbstoff mag, _so_ umgeben, heller, dunkler, rötlicher (etc.) aussehen als Ocker. “Ich sehe diese Stelle, wie ich sie hier mit Ocker gemalt habe, nämlich als ein stark rötliches Gelb.” Wie aber, wenn man von mir verlangte, den genauen Farbton anzugeben, den ich dort sehe? – Wie soll er angegeben werden, & wie bestimmt werden? Man könnte verlangen, daß ich ein Farbmuster (ein rechteckiges Stück Papier von dieser Farbe) herstelle. Ich sage nicht, daß ein solcher Vergleich ohne jedes Interesse wäre, aber er zeigt uns, daß nicht von vornherein klar ist, wie Farbtöne zu vergleichen sind & was “Gleichheit der Farbe” bedeutet.
 
-### [Ms-176](/ms-176/#15r.2) <span class="fac">[15r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/15r.webp)</span>
+### [Ms-176](/ms-176/#15r.2+15v.1) <span class="fac">[15r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/15r.webp),[15v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/15v.webp)</span>
 
 <span class="series-number">60</span> Denken wir uns ein Gemälde in kleine, annähernd einfärbige Stücke zerschnitten & diese dann als Steine eines Zusammenlegspiels verwendet. Auch wo ein solcher Stein nicht einfärbig ist, soll er keine räumliche Form andeuten, sondern einfach als flacher Farbfleck erscheinen. Erst im Zusammenhang mit den andern sieht man ihn als ein Stück blauen Himmel, als einen Schatten, einen Glanz, als durchsichtig oder undurchsichtig, etc. – Zeigen uns, die einzelnen Steine die _eigentlichen Farben_ der Stellen des Bildes?
 

@@ -206,11 +206,11 @@ But could one not study transformations of animal shapes (for example)? But how 
 
 It would then be a mathematical sentence (e.g.) that _this_ transformation takes _this_ shape into _this one_. (The shapes & the transformation recognizable.)
 
-### [Ms-125](/ms-125/#19r.2+19v.1) <span class="fac">[19r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/19r.webp),[19v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/19v.webp)</span>
+### [Ms-125](/ms-125/#19r.2) <span class="fac">[19r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/19r.webp)</span>
 
 <span class="series-number">14</span> We must, however, remember that the mathematical proof, through its transformations, proves not only sentences about the geometry of signs, but sentences of the most varied _content_.
 
-### [Ms-125](/ms-125/#19r.3) <span class="fac">[19r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/19r.webp)</span>
+### [Ms-125](/ms-125/#19r.3+19v.1) <span class="fac">[19r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/19r.webp),[19v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/19v.webp)</span>
 
 Thus, the transformation in a Russellian proof shows that this logical sentence can be formed from the basic laws using these rules. But the proof is regarded as a proof of the truth of the conclusion, or as a proof that the conclusion says _nothing_. This is possible only through a relationship of the sentence to what is outside; that is, through its relationship to other sentences, for example, & their application.
 
@@ -446,7 +446,7 @@ Imagine that the proof were a work of imaginative literature, indeed a play. Cou
 
 I did not know how it would turn out, but I saw a picture, & now I was convinced that it would turn out as in the picture. The picture helped me to make a prediction. Not as an experiment – it was only the midwife of the prediction.
 
-### [Ms-125](/ms-125/#50v.3+50r.1) <span class="fac">[50v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/50v.webp),[50r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/50r.webp)</span>
+### [Ms-125](/ms-125/#50v.3+51r.1) <span class="fac">[50v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/50v.webp),[51r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/51r.webp)</span>
 
 For whatever my experiences are, or were, I must still _make_ the prediction. (The experiences do not make it for me.)
 

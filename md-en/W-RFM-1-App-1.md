@@ -30,7 +30,7 @@ We immediately think of an analogous case in geometry: “Two half-turns added t
 
 I II
 
-It just depends on how we add them [(connected in series or in parallel)].
+It just depends on how we add them (connected in series or in parallel).
 
 ### [Ts-222](/ts-222/#137.1) <span class="fac">[137\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/137.webp)</span>
 

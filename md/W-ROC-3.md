@@ -164,7 +164,7 @@ Warum ist eine satte Farbe nicht einfach: _diese_, oder _diese_, oder _diese_, o
 
 ### [Ms-173](/ms-173/#10r.2) <span class="fac">[10r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/10r.webp)</span>
 
-<span class="series-number">38</span> Denken wir uns nun, daß Menschen nicht farbige & schwarzweiße Bilder kontrastierten, sondern farbige & blau-weiße Bilder. D.h.: Könnte nicht auch Blau als keine _eigentliche_ Farbe empfunden (& d.h. gebraucht) werden?
+<span class="series-number">38</span> Denken wir uns nun, daß Menschen nicht farbige & schwarz-weiße Bilder kontrastierten, sondern farbige & blau-weiße Bilder. D.h.: Könnte nicht auch Blau als keine _eigentliche_ Farbe empfunden (& d.h. gebraucht) werden?
 
 ### [Ms-173](/ms-173/#10v.1) <span class="fac">[10v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/10v.webp)</span>
 

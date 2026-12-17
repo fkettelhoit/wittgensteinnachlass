@@ -33,7 +33,6 @@ Ts-213.md:152r.7 nonnon
 Ts-213.md:173r.6+174r.1 teekanne
 Ts-213.md:179r.2+180r.1+181r.1 blau blauen fleck
 Ts-213.md:182r.5+183r.1 intervention
-Ts-213.md:185r.8+186r.1 haus kirche stadt
 Ts-213.md:187r.4+188r.1 abbc
 Ts-213.md:196v.1 contrat sociale
 Ts-213.md:226r.5 explicit
@@ -102,44 +101,44 @@ Ms-115.md:118.2 aliquam
 Ms-101.md:1r.1 krakau regiment trenkler
 Ms-101.md:20r.3+21r.1 syntax
 Ms-101.md:20v.2 lemberg
-Ms-101.md:20v.4 amen
-Ms-101.md:22v.2 dunajec goplana
+Ms-101.md:20v.4+21v.1 amen
+Ms-101.md:22v.2+23v.1 dunajec goplana
 Ms-101.md:24v.2 krakau
-Ms-101.md:24v.3 alarm krakau
+Ms-101.md:24v.3+25v.1+26v.1 alarm krakau
 Ms-101.md:26v.2 krakau
-Ms-101.md:27v.2 krakau mama
+Ms-101.md:27v.2+28v.1 krakau mama
 Ms-101.md:28v.2 ficker jolles
 Ms-101.md:29v.5 krakau
 Ms-101.md:2r.3+3r.1 bucked
 Ms-101.md:31r.6+32r.1 neutral
-Ms-101.md:31v.5 mama
+Ms-101.md:31v.5+32v.1 mama
 Ms-101.md:32r.3 code kilo
 Ms-101.md:32r.4 kilo
-Ms-101.md:32v.2 mama
-Ms-101.md:33v.2 johnson mama
-Ms-101.md:34v.3 szczucin wisloka
-Ms-101.md:35v.2 sandomierz tarnobrzeg
-Ms-101.md:36v.2 sandomierz tarnobrzeg
+Ms-101.md:32v.2+33v.1 mama
+Ms-101.md:33v.2+34v.1 johnson mama
+Ms-101.md:34v.3+35v.1 szczucin wisloka
+Ms-101.md:35v.2+36v.1 sandomierz tarnobrzeg
+Ms-101.md:36v.2+37v.1 sandomierz tarnobrzeg
 Ms-101.md:37v.2 nadbrzezie zawichost
-Ms-101.md:37v.3 nadbrzezie talisman zawichost
-Ms-101.md:38v.2 krakau zawichost
+Ms-101.md:37v.3+38v.1 nadbrzezie talisman zawichost
+Ms-101.md:38v.2+39v.1+40v.1 krakau zawichost
 Ms-101.md:40v.2 zawichost
 Ms-101.md:41v.2 lopiza nadbrzezie sandomierz
 Ms-101.md:41v.3 sandomierz
 Ms-101.md:42v.2 sandomierz
 Ms-101.md:42v.3 szczucin
-Ms-101.md:42v.4 baranow szczucin
-Ms-101.md:43v.2 tarnobrzeg
+Ms-101.md:42v.4+43v.1 baranow szczucin
+Ms-101.md:43v.2+44v.1 tarnobrzeg
 Ms-101.md:44v.2 sandomierz tarnobrzeg
 Ms-101.md:45v.3 krakau sandomierz
 Ms-101.md:46v.2 sandomierz tarnobrzeg
 Ms-101.md:46v.3 tarnobrzeg
-Ms-101.md:46v.4 sandomierz szczucin tarnobrzeg
+Ms-101.md:46v.4+47v.1+48v.1 sandomierz szczucin tarnobrzeg
 Ms-101.md:48v.2 szczucin
 Ms-101.md:48v.3 szczucin
-Ms-101.md:48v.4 ficker jolles krakau mama sandomierz
+Ms-101.md:48v.4+49v.1+50v.1 ficker jolles krakau mama sandomierz
 Ms-101.md:49r.3+50r.1 rsetc
-Ms-101.md:50v.2 forts krakau sandomierz
+Ms-101.md:50v.2+51v.1 forts krakau sandomierz
 Ms-101.md:51r.3 kant
 Ms-101.md:59r.5+60r.1 allg
 Ms-101.md:5r.2 goplana
@@ -411,7 +410,6 @@ Ms-110.md:242.6+243.1 intervention
 Ms-110.md:252.7+253.1 accidens splendidum vitium
 Ms-110.md:260.1 juni junitag
 Ms-110.md:270.6+271.1 definiendum
-Ms-110.md:279.2 haus kirche stadt
 Ms-110.md:297.3 arid desert parched
 Ms-110.md:300.5 chasse malheurs
 Ms-110.md:300.6 baron münchhausen
@@ -653,8 +651,8 @@ Ts-208.md:113r.4 julius
 Ts-208.md:114r.1 despot
 Ts-208.md:118r.6 syntax
 Ts-208.md:11r.1 definitione
-Ts-208.md:17r.8+18r.1 negp nonq
-Ts-208.md:19r.3 negoa nonob nonoc nonod
+Ts-208.md:17r.8+18r.1 nonp nonq
+Ts-208.md:19r.3 nonoa nonob nonoc nonod
 Ts-208.md:19r.6 infinity
 Ts-208.md:1r.8 minima visibilia
 Ts-208.md:21r.4 nonchr
@@ -669,6 +667,7 @@ Ts-208.md:39r.7 syntax
 Ts-208.md:48r.12+48v.1 type
 Ts-208.md:50r.4 type
 Ts-208.md:50r.5 fermat
+Ts-208.md:52r.3 intensional
 Ts-208.md:52r.6 fermat
 Ts-208.md:52v.4+53v.1+53r.2 syntax
 Ts-208.md:54r.4 syntax
@@ -762,7 +761,6 @@ Ts-211.md:222.5 teekanne
 Ts-211.md:260.7 bedeutung deuten
 Ts-211.md:273.5 intervention
 Ts-211.md:290.6+291.1 definiendum
-Ts-211.md:297.3 haus kirche stadt
 Ts-211.md:312.2 chasse malheurs
 Ts-211.md:312.3 baron münchhausen
 Ts-211.md:312.4 genre
@@ -806,7 +804,7 @@ Ts-211.md:501.4+502.1+503.1+503.2+504.1+505.1 definiendum revolver
 Ts-211.md:51.3 dogmas
 Ts-211.md:514.2+515.1 abbc
 Ts-211.md:525.2+526.1 minima visibilia
-Ts-211.md:528.2+529.1 ffaa
+Ts-211.md:528.2+529.1+529.2+530.1+531.1 ffaa
 Ts-211.md:534.2+535.1 minimum visibile
 Ts-211.md:544.3 dirichlet
 Ts-211.md:545.3+546.1+547.1 cont humbug
@@ -826,7 +824,7 @@ Ts-211.md:660.1+661.1+662.1 baron endlos unendlich
 Ts-211.md:662.3+663.1+664.1 purposes
 Ts-211.md:678.1 fermat
 Ts-211.md:679.3+680.1 syntax
-Ts-211.md:685.2+686.1 negfn
+Ts-211.md:685.2+686.1 nonfn
 Ts-211.md:689.2+690.1 klamank volksmärchen
 Ts-211.md:701.3 suite
 Ts-211.md:704.3+705.1 specious
@@ -900,9 +898,8 @@ Ts-212.md:III-33-10.1 galton
 Ts-212.md:III-33-11.2+III-33-12.1 minimum
 Ts-212.md:IV-35-5.3 magnet
 Ts-212.md:V-40-10.1 teekanne
-Ts-212.md:V-41-13.1+V-41-14.1+V-41-15.1 blau blauen fleck
+Ts-212.md:V-41-14r.1+V-41-14v.1+V-41-15r.1 blau blauen fleck
 Ts-212.md:V-42-4r.1 intervention
-Ts-212.md:V-42-21.2 haus kirche stadt
 Ts-212.md:V-42-26.2 abbc
 Ts-212.md:VI-48-1.1 nuce
 Ts-212.md:VI-54-2.1 explicit
@@ -1000,6 +997,7 @@ Ms-112.md:125v.2+126r.1+126v.1 ffaa
 Ts-204.md:24r.8+25r.1 cäsar
 Ms-114.md:10r.5+10v.1+11r.1 kant
 Ms-114.md:110r.2 pragmatism
+Ms-114.md:112v.3+113r.1 conditioning
 Ms-114.md:119r.2+119v.1 abbcd
 Ms-114.md:127r.1+127v.1 pflanze
 Ms-114.md:12v.2+13r.1 minimum
@@ -1015,6 +1013,7 @@ Ms-114.md:50r.3+50v.1 grün tisch
 Ms-114.md:52v.2 papa
 Ms-114.md:54r.1 hallo hehe
 Ms-114.md:57v.2+58r.1+58v.1 blau
+Ms-114.md:59r.2 format
 Ms-114.md:71r.3 psyche
 Ms-114.md:IV.1 skinner
 Ms-140.md:39v.1 aliquam
@@ -1022,6 +1021,7 @@ Ms-140.md:5r.5+6r.1 jabberwocky morgenstern
 Ms-155.md:62v.1 onus probandi
 Ms-117.md:49.2 arithm
 Ms-120.md:108r.2 tang
+Ms-120.md:33v.1 sigurd
 
 # Ts-227a preserves the same printed Augustine quotation as Ts-227b.
 Ts-227a.md:4.2+5.1 actu affectionem aliquam animi aperiebatur autem ceterorumque corporis fiunt fugiendisve gentium habendis homines indicante ipsi majores membrorum motu naturalibus nutu oculorum omnium petendis quae rejiciendis sonitu tamquam velle verbis vocis vultu
@@ -1033,6 +1033,8 @@ Ts-227a.md:145.2 privatim
 Ts-227a.md:181.4+182.1 schmerz
 # The remark explicitly contrasts German wenn with English if.
 Ms-169.md:60r.2 wenn
+# Merrion Square in the cancelled English note on 78r.
+Ms-169.md:77v.3+78r.1+78v.1 merrion
 # Ts-227b: printed Augustine quotation and terms discussed or quoted as written.
 Ts-227b.md:4.2+5.1 actu affectionem aliquam animi aperiebatur autem ceterorumque corporis fiunt fugiendisve gentium habendis homines indicante ipsi majores membrorum motu naturalibus nutu oculorum omnium petendis quae rejiciendis sonitu tamquam velle verbis vocis vultu
 Ts-227b.md:116.2+117.1 nichts
@@ -1261,8 +1263,9 @@ Ts-208.md:52v.4+53v.1+53r.2 könig
 Ts-212.md:XVII-124-7.1+XVII-124-8.1 könig
 Ts-212.md:XIX-136-7.1 dame
 # Augustine’s Latin in the earlier drafts of §1, with each draft’s own wording.
-Ts-220.md:II.1 actu affectionem aliquam animi aperiebatur autem ceterorumque corporis faciendisve fiunt gentium habendis homines indicante majores membrorum motu naturalibus nutu oculorum omnium petendis quae rejiciendis sonitu tamquam velle verbis vocis vultu
-Ts-239.md:1.1+2.1 actu affectionem animi aperiebatur autem ceterorumque corporis fiunt fugiendisve gentium habendis homines indicante ipsi majores membrorum motu naturalibus nutu oculorum omnium petendis quae rejiciendis sonitu tamquam velle verbis vocis vultu
+Ts-220.md:I.2+II.1 actu affectionem aliquam animi aperiebatur autem ceterorumque corporis faciendisve fiunt gentium habendis homines indicante majores membrorum motu naturalibus nutu oculorum omnium petendis quae rejiciendis sonitu tamquam velle verbis vocis vultu
+Ms-142.md:1.2 aliquam
+Ts-239.md:1.1+2.1 actu affectionem aliquam animi aperiebatur autem ceterorumque corporis fiunt fugiendisve gentium habendis homines indicante ipsi majores membrorum motu naturalibus nutu oculorum omnium petendis quae rejiciendis sonitu tamquam velle verbis vocis vultu
 # Preserve the German example with a gloss, as in Ts-227a:24a.1.
 Ts-228.md:145.5+146.1 bescheiden
 # Mann and Mast in the example about the letters nn and st. See Ms-162b:772.
@@ -1288,3 +1291,16 @@ Ts-245.md:148.2 banken bänke
 Ts-245.md:195.3 bißchen
 # The German assertion contradicts itself when spoken in German. Both quotations have English glosses.
 Ts-245.md:227.2 angenommen deutschen einzigen keinen könnte sagen satz
+# The original English has “level-headedly”. The checker splits it at the hyphen.
+Ms-158.md:28v.1+29r.1+29v.1+30r.1+30v.1+31r.1+31v.1+32r.1+32v.1 headedly
+# Fahrenheit-Graden and degrees Fahrenheit refer to the same temperature scale.
+Ts-227a.md:261.6+262.1 fahrenheit
+Ts-227b.md:261.6+262.1 fahrenheit
+
+Ms-106.md:296.7 verso
+
+Ms-114.md:47v.3 format
+
+Ms-114.md:121r.2 format
+
+Ms-157b.md:14v.3+15r.1 typescript

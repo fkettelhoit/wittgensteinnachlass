@@ -380,7 +380,7 @@ Muß denn A überhaupt einen klaren Begriff davon haben ob seine Voraussage math
 
 Und dieser Satz ist kein Erfahrungssatz. Aber warum kein Erfahrungssatz? Eine Regel ist doch etwas, wonach wir vorgehen & ein Zahlzeichen aus einem andern erzeugen. Ist es also nicht eine Erfahrung, daß diese Regel jemand von hier dorthin führt.
 
-### [Ms-164](/ms-164/#46.2) <span class="fac">[46\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/46.webp)</span>
+### [Ms-164](/ms-164/#46.2+47.1) <span class="fac">[46\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/46.webp),[47\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/47.webp)</span>
 
 Und führt sie ihn einmal von 4 zu 5, so vielleicht ein andermal von 4 zu 7. Warum ist das unmöglich?
 

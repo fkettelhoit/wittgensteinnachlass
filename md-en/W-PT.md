@@ -2,11 +2,15 @@
 
 <details>
 
-<summary>1915–1918, 866 remarks, Ms-104</summary>
+<summary>1915–1918, 867 remarks, Ms-104</summary>
 
 <img class="viz" src="/viz/W-PT.svg">
 
 </details>
+
+### [Ms-104](/ms-104/#III.1) <span class="fac">[III\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/III.webp)</span>
+
+All the good propositions from my other manuscripts will be inserted between these propositions. The numbers indicate the order and importance of the propositions. Thus 5˙04101 follows 5˙041 and is in turn followed by 5˙0411, a proposition of greater weight than 5˙04101.
 
 ### [Ms-104](/ms-104/#V.1) <span class="fac">[V\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/V.webp)</span>
 
@@ -268,7 +272,7 @@ _Kürnberger_
 
 ### [Ms-104](/ms-104/#6.12) <span class="fac">[6\[12\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/6.webp)</span>
 
-<span class="series-number">4˙41</span> Agreement with the truth-possibilities can be expressed by co-ordinating with them in the schema the mark “W” (“True”).
+<span class="series-number">4˙41</span> Agreement with the truth-possibilities can be expressed by co-ordinating with them in the schema the mark “T” (“True”).
 
 ### [Ms-104](/ms-104/#6.13) <span class="fac">[6\[13\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/6.webp)</span>
 
@@ -288,7 +292,7 @@ is a propositional sign.
 
 <span class="series-number">4˙432</span> For the sake of clarity we now write this sign as follows:
 
-<img class="math math-block" src="../math/772a90cf7cbb220a.svg" alt="\begin{array}{c}›\end{array}\begin{array}{cc|c} p &amp; q &amp; \\ F &amp; F &amp; W \\ W &amp; F &amp; W \\ F &amp; W &amp; F \\ W &amp; W &amp; W \end{array}\begin{array}{c}‹\end{array}" style="display:block;width:8.672em;height:6.876em">
+<img class="math math-block" src="../math/772a90cf7cbb220a-en.svg" alt="\begin{array}{c}›\end{array}\begin{array}{cc|c} p &amp; q &amp; \\ F &amp; F &amp; T \\ T &amp; F &amp; T \\ F &amp; T &amp; F \\ T &amp; T &amp; T \end{array}\begin{array}{c}‹\end{array}" style="display:block;width:7.637em;height:6.876em">
 
 We call the propositional signs constructed in this way according to §4˙43 propositional signs of the first kind.
 
@@ -300,7 +304,7 @@ We call the propositional signs constructed in this way according to §4˙43 pro
 
 <span class="series-number">4˙441</span> If we write this column as a row, the sign in 4˙432 becomes:
 
-“(WWFW) (p,q)” or “(W,W, ,W) (p,q)”.
+“(TTFT) (p,q)” or “(T,T, ,T) (p,q)”.
 
 ### [Ms-104](/ms-104/#7.6) <span class="fac">[7\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/7.webp)</span>
 
@@ -418,15 +422,15 @@ What is thinkable is also possible.
 
 ### [Ms-104](/ms-104/#9.10+10.1) <span class="fac">[9\[10\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/9.webp),[10\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/10.webp)</span>
 
-<span class="series-number">4˙31</span> The truth-possibilities can be presented by a schema of the following kind: (“p”, “q”, “r” are elementary propositions. “W” means “true”, “F” “false”. The rows of W’s and F’s under the row of the elementary propositions mean their truth-possibilities in an easily intelligible symbolism.)
+<span class="series-number">4˙31</span> The truth-possibilities can be presented by a schema of the following kind: (“p”, “q”, “r” are elementary propositions. “T” means “true”, “F” “false”. The rows of T’s and F’s under the row of the elementary propositions mean their truth-possibilities in an easily intelligible symbolism.)
 
-<img class="math math-block" src="../math/a48cb6144a37896d.svg" alt="\begin{array}[t]{c|c|c} p &amp; q &amp; r \\ \hline W &amp; W &amp; W \\ F &amp; W &amp; W \\ W &amp; F &amp; W \\ W &amp; W &amp; F \\ F &amp; F &amp; W \\ F &amp; W &amp; F \\ W &amp; F &amp; F \\ F &amp; F &amp; F \end{array}\qquad\qquad\begin{array}[t]{c|c} p &amp; q \\ \hline W &amp; W \\ F &amp; W \\ W &amp; F \\ F &amp; F \end{array}\qquad\qquad\begin{array}[t]{c} p \\ \hline W \\ F \end{array}" style="display:block;width:20.090em;height:12.546em">
+<img class="math math-block" src="../math/a48cb6144a37896d-en.svg" alt="\begin{array}[t]{c|c|c} p &amp; q &amp; r \\ \hline T &amp; T &amp; T \\ F &amp; T &amp; T \\ T &amp; F &amp; T \\ T &amp; T &amp; F \\ F &amp; F &amp; T \\ F &amp; T &amp; F \\ T &amp; F &amp; F \\ F &amp; F &amp; F \end{array}\qquad\qquad\begin{array}[t]{c|c} p &amp; q \\ \hline T &amp; T \\ F &amp; T \\ T &amp; F \\ F &amp; F \end{array}\qquad\qquad\begin{array}[t]{c} p \\ \hline T \\ F \end{array}" style="display:block;width:18.020em;height:12.546em">
 
 We call this schema I.
 
 ### [Ms-104](/ms-104/#10.2) <span class="fac">[10\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/10.webp)</span>
 
-<span class="series-number">5˙1</span> If all propositions are truth-functions (W-functions) of elementary propositions, it follows that they are also truth-functions of one another.
+<span class="series-number">5˙1</span> If all propositions are truth-functions (T-functions) of elementary propositions, it follows that they are also truth-functions of one another.
 
 ### [Ms-104](/ms-104/#10.3) <span class="fac">[10\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/10.webp)</span>
 
@@ -434,7 +438,7 @@ We call this schema I.
 
 ### [Ms-104](/ms-104/#10.4) <span class="fac">[10\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/10.webp)</span>
 
-<span class="series-number">5˙12</span> And it is easy to see that the propositional sign of the first kind expresses a _single_ W-function of elementary propositions even when p, q etc. are W-functions of elementary propositions.
+<span class="series-number">5˙12</span> And it is easy to see that the propositional sign of the first kind expresses a _single_ T-function of elementary propositions even when p, q etc. are T-functions of elementary propositions.
 
 ### [Ms-104](/ms-104/#10.5) <span class="fac">[10\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/10.webp)</span>
 
@@ -442,7 +446,7 @@ We call this schema I.
 
 ### [Ms-104](/ms-104/#10.6) <span class="fac">[10\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/10.webp)</span>
 
-<span class="series-number">5˙0011</span> Analogously, one can speak of operations with several bases. “(F)(p)” is the result of applying the operation “F( )” to the base p, (FWWF)(p,q) the result of an operation on two bases.
+<span class="series-number">5˙0011</span> Analogously, one can speak of operations with several bases. “(F)(p)” is the result of applying the operation “F( )” to the base p, (FTTF)(p,q) the result of an operation on two bases.
 
 ### [Ms-104](/ms-104/#10.7) <span class="fac">[10\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/10.webp)</span>
 
@@ -450,7 +454,7 @@ We call this schema I.
 
 ### [Ms-104](/ms-104/#10.8+11.1) <span class="fac">[10\[8\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/10.webp),[11\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/11.webp)</span>
 
-<span class="series-number">5˙2</span> Every W-function of W-functions is a function of elementary propositions, a proposition.
+<span class="series-number">5˙2</span> Every T-function of T-functions is a function of elementary propositions, a proposition.
 
 ### [Ms-104](/ms-104/#11.2) <span class="fac">[11\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/11.webp)</span>
 
@@ -458,7 +462,7 @@ We call this schema I.
 
 ### [Ms-104](/ms-104/#11.3) <span class="fac">[11\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/11.webp)</span>
 
-<span class="series-number">5˙3</span> It can be shown that every truth-function is a result of the successive application of the operation (W )'(ᾱ).
+<span class="series-number">5˙3</span> It can be shown that every truth-function is a result of the successive application of the operation (T )'(ᾱ).
 
 ### [Ms-104](/ms-104/#11.4) <span class="fac">[11\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/11.webp)</span>
 
@@ -478,7 +482,7 @@ We call this schema I.
 
 ### [Ms-104](/ms-104/#11.8) <span class="fac">[11\[8\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/11.webp)</span>
 
-<span class="series-number">5˙0013</span> We call an operation that turns a number of propositions into a truth-function of those propositions a “truth-operation” (W-operation).
+<span class="series-number">5˙0013</span> We call an operation that turns a number of propositions into a truth-function of those propositions a “truth-operation” (T-operation).
 
 ### [Ms-104](/ms-104/#11.9) <span class="fac">[11\[9\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/11.webp)</span>
 
@@ -496,11 +500,11 @@ We call it schema II.
 
 ### [Ms-104](/ms-104/#12.2) <span class="fac">[12\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/12.webp)</span>
 
-<span class="series-number">5˙011</span> The elementary propositions are the truth-arguments (W-arguments) of the proposition.
+<span class="series-number">5˙011</span> The elementary propositions are the truth-arguments (T-arguments) of the proposition.
 
 ### [Ms-104](/ms-104/#12.3) <span class="fac">[12\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/12.webp)</span>
 
-<span class="series-number">5˙03</span> Those truth-possibilities of the W-arguments which verify the proposition I call its truth-grounds.
+<span class="series-number">5˙03</span> Those truth-possibilities of the T-arguments which verify the proposition I call its truth-grounds.
 
 ### [Ms-104](/ms-104/#12.4) <span class="fac">[12\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/12.webp)</span>
 
@@ -544,7 +548,7 @@ We call it schema II.
 
 ### [Ms-104](/ms-104/#13.2) <span class="fac">[13\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/13.webp)</span>
 
-<span class="series-number">4˙442</span> WWFW are thus the truth-conditions of this proposition.
+<span class="series-number">4˙442</span> TTFT are thus the truth-conditions of this proposition.
 
 ### [Ms-104](/ms-104/#13.3) <span class="fac">[13\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/13.webp)</span>
 
@@ -566,7 +570,7 @@ In the second case the proposition is false for all the truth-possibilities; the
 
 ### [Ms-104](/ms-104/#13.7) <span class="fac">[13\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/13.webp)</span>
 
-<span class="series-number">5˙3001</span> We call this operation the negation of the values of ᾱ and write, for short, in place of (W )(ᾱ): N(ᾱ).
+<span class="series-number">5˙3001</span> We call this operation the negation of the values of ᾱ and write, for short, in place of (T )(ᾱ): N(ᾱ).
 
 ### [Ms-104](/ms-104/#13.8) <span class="fac">[13\[8\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/13.webp)</span>
 
@@ -684,11 +688,11 @@ The spatial picture, everything spatial, etc.
 
 ### [Ms-104](/ms-104/#15.9) <span class="fac">[15\[9\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/15.webp)</span>
 
-<span class="series-number">4˙433</span> It is clear that to the complex of the signs “F” and “W” no object (or complex of objects) corresponds, any more than to horizontal and vertical lines or to brackets. There are no “logical objects”.
+<span class="series-number">4˙433</span> It is clear that to the complex of the signs “F” and “T” no object (or complex of objects) corresponds, any more than to horizontal and vertical lines or to brackets. There are no “logical objects”.
 
 ### [Ms-104](/ms-104/#15.10) <span class="fac">[15\[10\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/15.webp)</span>
 
-<span class="series-number">4˙4331</span> Something analogous holds of course for all signs, which express the same as the schemata of “W” and “F”.
+<span class="series-number">4˙4331</span> Something analogous holds of course for all signs, which express the same as the schemata of “T” and “F”.
 
 ### [Ms-104](/ms-104/#15.11) <span class="fac">[15\[11\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/15.webp)</span>
 
@@ -1256,7 +1260,7 @@ Therefore they cannot be compound.
 
 <span class="series-number">4˙0922</span> The mere occurrence of denial in a proposition is no characteristic of its sense (~~p = p).
 
-### [Ms-104](/ms-104/#28.8) <span class="fac">[28\[8\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/28.webp)</span>
+### [Ms-104](/ms-104/#28.8+29) <span class="fac">[28\[8\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/28.webp),[29](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/29.webp)</span>
 
 <span class="series-number">2˙0601</span> The existence of states of affairs we also call a positive fact, their non-existence a negative fact.
 
@@ -1408,7 +1412,7 @@ One could of course say that in fact _only a_ has this relation to a, but in ord
 
 ### [Ms-104](/ms-104/#35.4) <span class="fac">[35\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/35.webp)</span>
 
-<span class="series-number">5˙012</span> It is natural to confuse the arguments of functions with the indices of names. For I recognize the meaning of the sign containing it from the argument just as much as from the index. In Russell’s “<img class="math math-inline math-stacked" src="../math/471beaa05c623a4b.svg" alt="{+}&#95;{c}" style="width:1.131em;height:0.708em;vertical-align:-0.158em">”, for example, “c” is an index which indicates that the whole sign is the addition sign for cardinal numbers. But this depends on an arbitrary agreement, and one could choose a simple sign instead of “<img class="math math-inline math-stacked" src="../math/471beaa05c623a4b.svg" alt="{+}&#95;{c}" style="width:1.131em;height:0.708em;vertical-align:-0.158em">”: but in “~p” “p” is not an index but an argument; the sense of “~p” _cannot_ be understood, unless the sense of p has previously been understood. In the name “Julius Cæsar”, “Julius” is an index. (The index is always part of a description of the object to whose name we attach it. (_The_ Cæsar of the Julian gens.))
+<span class="series-number">5˙012</span> It is natural to confuse the arguments of functions with the indices of names. For I recognize from the argument, just as much as from the index, the meaning of the sign containing them. In Russell’s “<img class="math math-inline math-stacked" src="../math/471beaa05c623a4b.svg" alt="{+}&#95;{c}" style="width:1.131em;height:0.708em;vertical-align:-0.158em">”, for example, “c” is an index which indicates that the whole sign is the addition sign for cardinal numbers. But this depends on an arbitrary agreement, and one could choose a simple sign instead of “<img class="math math-inline math-stacked" src="../math/471beaa05c623a4b.svg" alt="{+}&#95;{c}" style="width:1.131em;height:0.708em;vertical-align:-0.158em">”: but in “~p” “p” is not an index but an argument; the sense of “~p” _cannot_ be understood, unless the sense of p has previously been understood. In the name “Julius Cæsar”, “Julius” is an index. (The index is always part of a description of the object to whose name we attach it. (_The_ Cæsar of the Julian gens.))
 
 ### [Ms-104](/ms-104/#35.5) <span class="fac">[35\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/35.webp)</span>
 
@@ -1436,7 +1440,7 @@ One could of course say that in fact _only a_ has this relation to a, but in ord
 
 ### [Ms-104](/ms-104/#36.4) <span class="fac">[36\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/36.webp)</span>
 
-<span class="series-number">5˙22</span> For: All W-functions of W-functions that are one and the same W-function of elementary propositions are identical.
+<span class="series-number">5˙22</span> For: All T-functions of T-functions that are one and the same T-function of elementary propositions are identical.
 
 ### [Ms-104](/ms-104/#36.5) <span class="fac">[36\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/36.webp)</span>
 
@@ -1532,7 +1536,7 @@ One could of course say that in fact _only a_ has this relation to a, but in ord
 
 ### [Ms-104](/ms-104/#38.7) <span class="fac">[38\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/38.webp)</span>
 
-<span class="series-number">5˙23</span> W-functions are not material functions.
+<span class="series-number">5˙23</span> T-functions are not material functions.
 
 ### [Ms-104](/ms-104/#38.8) <span class="fac">[38\[8\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/38.webp)</span>
 
@@ -2518,7 +2522,7 @@ So too the fact that it can be described by Newtonian mechanics asserts nothing 
 
 ### [Ms-104](/ms-104/#74.3) <span class="fac">[74\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/74.webp)</span>
 
-<span class="series-number">6˙001</span> In the general propositional form, a proposition occurs in a proposition only as a W-argument.
+<span class="series-number">6˙001</span> In the general propositional form, a proposition occurs in a proposition only as a T-argument.
 
 ### [Ms-104](/ms-104/#74.4) <span class="fac">[74\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/74.webp)</span>
 
@@ -2608,7 +2612,7 @@ All these ways of symbolizing are inadequate because they have not the necessary
 
 ### [Ms-104](/ms-104/#77.5) <span class="fac">[77\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/77.webp)</span>
 
-<span class="series-number">5˙023</span> In a schema, let <img class="math math-inline math-stacked" src="../math/4deff95a2b4864b9.svg" alt="\text{II}{W}&#95;{r}" style="width:1.976em;height:0.856em;vertical-align:-0.156em"> be the number of “W”s in the column of the proposition r; Wrs the number of those “W”s in the column of the proposition s that are in the same rows as “W”s in the column of r. The proposition “r” then gives the proposition s the probability <img class="math math-inline" src="../math/aa007ab20d74d51b.svg" alt="\frac{W&#95;{rs}}{W&#95;{r}}" style="width:1.555em;height:1.402em;vertical-align:-0.456em">.
+<span class="series-number">5˙023</span> In a schema II, let <img class="math math-inline" src="../math/ada5f96d6cd4a6ba-en.svg" alt="{T}&#95;{r}" style="width:0.969em;height:0.848em;vertical-align:-0.156em"> be the number of “T”s in the column of the proposition r; Trs the number of those “T”s in the column of the proposition s that are in the same rows as “T”s in the column of r. The proposition “r” then gives the proposition s the probability <img class="math math-inline" src="../math/aa007ab20d74d51b-en.svg" alt="\frac{T&#95;{rs}}{T&#95;{r}}" style="width:1.320em;height:1.396em;vertical-align:-0.456em">.
 
 ### [Ms-104](/ms-104/#78.1) <span class="fac">[78\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/78.webp)</span>
 
@@ -2846,7 +2850,7 @@ And from nothing _in the field of sight_ can it be concluded that it is seen by 
 
 <span class="series-number">5˙335431</span> For the field of sight has not a form like this:
 
-![](../graphics/104,84.svg)
+![](../graphics/104,84-en.svg)
 
 ### [Ms-104](/ms-104/#85.1) <span class="fac">[85\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/85.webp)</span>
 
@@ -3426,7 +3430,7 @@ Or I indicate it by the letters p, q, r.
 
 ### [Ms-104](/ms-104/#106.3) <span class="fac">[106\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/106.webp)</span>
 
-<span class="series-number">5˙15</span> If Wr is the number of the truth-grounds of the proposition “r”, Wrs the number of those truth-grounds of the proposition “s” which are at the same time truth-grounds of “r”, then we call the ratio <img class="math math-inline math-stacked" src="../math/76012e1d8a4aaadf.svg" alt="\frac{\text{Wrs}}{\text{Wr}}" style="width:1.726em;height:1.240em;vertical-align:-0.351em"> the measure of the _probability_ which the proposition “r” gives to the proposition “s”.
+<span class="series-number">5˙15</span> If Tr is the number of the truth-grounds of the proposition “r”, Trs the number of those truth-grounds of the proposition “s” which are at the same time truth-grounds of “r”, then we call the ratio <img class="math math-inline math-stacked" src="../math/76012e1d8a4aaadf-en.svg" alt="\frac{\text{Trs}}{\text{Tr}}" style="width:1.453em;height:1.230em;vertical-align:-0.347em"> the measure of the _probability_ which the proposition “r” gives to the proposition “s”.
 
 ### [Ms-104](/ms-104/#106.4) <span class="fac">[106\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/106.webp)</span>
 
@@ -3646,7 +3650,7 @@ We can determine the general term of the formal series by giving its first term 
 
 ### [Ms-104](/ms-104/#116.1) <span class="fac">[116\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/116.webp)</span>
 
-<span class="series-number">5˙5</span> Every truth-function is a result of the successive application of the operation (–W) (ξ, ....) to elementary propositions.
+<span class="series-number">5˙5</span> Every truth-function is a result of the successive application of the operation (–T) (ξ, ....) to elementary propositions.
 
 This operation denies all the propositions in the right-hand bracket and I call it the negation of these propositions.
 
@@ -3656,7 +3660,7 @@ This operation denies all the propositions in the right-hand bracket and I call 
 
 ### [Ms-104](/ms-104/#116.4) <span class="fac">[116\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/116.webp)</span>
 
-<span class="series-number">5˙502</span> Thus instead of “(–W) (ξ, ....)” I write “<img class="math math-inline math-stacked" src="../math/a651cfb90ab95fec.svg" alt="N(\overline{\xi})" style="width:2.192em;height:1.277em;vertical-align:-0.226em">”. <img class="math math-inline math-stacked" src="../math/a651cfb90ab95fec.svg" alt="N(\overline{\xi})" style="width:2.192em;height:1.277em;vertical-align:-0.226em"> is the negation of all the values of the propositional variable ξ.
+<span class="series-number">5˙502</span> Therefore I write instead of “(–T) (ξ, ....)”, “<img class="math math-inline math-stacked" src="../math/a651cfb90ab95fec.svg" alt="N(\overline{\xi})" style="width:2.192em;height:1.277em;vertical-align:-0.226em">”. <img class="math math-inline math-stacked" src="../math/a651cfb90ab95fec.svg" alt="N(\overline{\xi})" style="width:2.192em;height:1.277em;vertical-align:-0.226em"> is the negation of all the values of the propositional variable ξ.
 
 ### [Ms-104](/ms-104/#116.5) <span class="fac">[116\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/116.webp)</span>
 

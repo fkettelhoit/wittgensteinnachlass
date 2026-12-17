@@ -30,7 +30,7 @@ Wir denken gleich an einen analogen Fall der Geometrie: “Zwei halbe Drehungen 
 
 I II
 
-Es kommt eben darauf an, wie wir sie addieren
+Es kommt eben darauf an, wie wir sie addieren (hintereinander geschaltet, oder nebeneinander).
 
 ### [Ts-222](/ts-222/#137.1) <span class="fac">[137\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/137.webp)</span>
 
@@ -44,7 +44,7 @@ Es kommt eben darauf an, wie wir sie addieren
 
 ### [Ts-222](/ts-222/#137.2+138.1.2) <span class="fac">[137\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/137.webp),[138\[1\].2](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/138.webp)</span>
 
-<span class="series-number">4</span> “Wenn ‘ne’ eine Verneinung ist, so muß ‘ne ne p’, wenn es nur entsprechend aufgefaßt wird, gleich p sein.” “Wenn man ‘ne ne p’ als Negation von p nimmt, muß man die Verdoppelung anders auffassen.” Man möchte sagen: “‘Verdoppelung’ _heißt_ dann etwas anderes, _darum_ ergibt sie jetzt eine Verneinung”, also: daß sie jetzt eine Verneinung ergibt ist die Folge ihrer anderen Bedeutung. “Ich meine sie jetzt als Verstärkung”, würde man sagen. Wir setzen statt der Meinung den Ausdruck der Meinung. Richte Deinen Blick auf den Ausdruck der Meinung
+<span class="series-number">4</span> “Wenn ‘ne’ eine Verneinung ist, so muß ‘ne ne p’, wenn es nur entsprechend aufgefaßt wird, gleich p sein.” “Wenn man ‘ne ne p’ als Negation von p nimmt, muß man die Verdoppelung anders auffassen.” Man möchte sagen: “‘Verdoppelung’ _heißt_ dann etwas anderes, _darum_ ergibt sie jetzt eine Verneinung”, also: daß sie jetzt eine Verneinung ergibt ist die Folge ihres anderen Wesens. “Ich meine sie jetzt als Verstärkung”, würde man sagen. Wir setzen statt der Meinung den Ausdruck der Meinung. Richte Deinen Blick auf den Ausdruck der Meinung
 
 [→ Siehe № 60 ]
 
@@ -108,7 +108,7 @@ Aber: 2 W = 4 Fuß, 3 W = 9 Fuß, usw. – Also heißt der Satz “dieser Stock 
 
 ### [Ts-222](/ts-222/#143.3+144.1) <span class="fac">[143\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/143.webp),[144\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/144.webp)</span>
 
-<span class="series-number">18</span> Aber wie kann ich entscheiden, welches ein wesentlicher und welches ein unwesentlicher, zufälliger Zug der Notation ist? Liegt denn eine Realität hinter der Notation, nach der sich ihre Grammatik richtet? Denken wir an einen ähnlichen Fall im Spiel: Im Damespiel wird eine Dame dadurch gekennzeichnet, daß man zwei Spielsteine aufeinanderlegt. Wird man nun nicht sagen, es sei für das Spiel unwesentlich, daß eine Dame aus zwei Steinen besteht?
+<span class="series-number">18</span> Aber wie kann ich entscheiden, welches ein wesentlicher und welches ein unwesentlicher, zufälliger Zug der Notation ist? Liegt denn eine Realität hinter der Notation, nach der sich ihre Grammatik richtet? Denken wir an einen ähnlichen Fall im Spiel: Im Damespiel wird eine Dame dadurch gekennzeichnet, daß man zwei Spielsteine aufeinanderlegt. Wird man nicht sagen, es sei für das Spiel unwesentlich, daß eine Dame aus zwei Steinen besteht?
 
 ### [Ts-222](/ts-222/#144.2) <span class="fac">[144\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/144.webp)</span>
 
