@@ -62,6 +62,13 @@ impl Fixture {
         fs::read_to_string(self.0.join(path)).unwrap()
     }
 
+    fn index_work(&self) {
+        self.write(
+            "md/all.md",
+            "### [Ms-123](Ms-123.md)\n\n### [Test](W-T.md)\n",
+        );
+    }
+
     fn run(&self, action: &str, error: Option<&str>) {
         let mut cmd = Command::new(env!("CARGO_BIN_EXE_translate-nachlass"));
         cmd.current_dir(&self.0)
@@ -137,11 +144,41 @@ fn a_german_selection_can_renumber_but_cannot_rewrite_or_invent_its_source() {
     let work = "# Test\n\n### [Ms-123](/ms-123/#1.1)\n\n\
                 <span class=\"series-number\">42</span> Der Kreis ist klein.\n";
     f.write("md/W-T.md", work);
+    f.index_work();
+    f.run("translate", None);
     f.run("check", None);
     f.write("md/W-T.md", &work.replace("klein", "groß"));
     f.run("check", Some("differs from Ms-123#1.1"));
     f.write("md/W-T.md", &work.replace("#1.1", "#1.2"));
     f.run("check", Some("missing Ms-123#1.2"));
+}
+
+#[test]
+fn check_requires_both_editions_of_each_work_and_part() {
+    let f = Fixture::new("work-files");
+    f.index_work();
+    f.write("md/W-T.md", "# Test\n\n- [Part](/w-t-1/)\n");
+    f.write(
+        "md/W-T-1.md",
+        "# Part\n\n### [Ms-123](/ms-123/#1.1)\n\nDer Kreis ist klein.\n",
+    );
+    f.review();
+    f.run("translate", None);
+    f.run("check", None);
+
+    for path in [WORK, "md-en/W-T-1.md"] {
+        fs::remove_file(f.0.join(path)).unwrap();
+        f.run(
+            "check",
+            Some(&format!("WORK-FILE-MISSING {}", f.0.join(path).display())),
+        );
+        assert!(!f.0.join(path).exists());
+        f.run("translate", None);
+        f.run("check", None);
+    }
+
+    f.write("md-en/W-Old.md", "# Obsolete work\n");
+    f.run("check", Some("md/W-Old.md"));
 }
 
 #[test]
@@ -151,10 +188,7 @@ fn a_work_inherits_the_image_when_a_translation_is_added_changed_or_removed() {
     for path in [DE, EN] {
         f.write(path, &format!("{}{drawing}", f.read(path).trim_end()));
     }
-    f.write(
-        "md/all.md",
-        "### [Ms-123](Ms-123.md)\n\n### [Test](W-T.md)\n",
-    );
+    f.index_work();
     f.write(
         "md/W-T.md",
         &format!("# Test\n\n### [Ms-123](/ms-123/#1.1)\n\nDer Kreis ist klein.{drawing}"),

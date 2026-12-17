@@ -1,7 +1,7 @@
 use crate::common::*;
 use crate::images::Images;
 use crate::verify::{verify_remark, Issue, WordExceptions};
-use std::collections::HashMap;
+use std::collections::{BTreeSet, HashMap};
 use std::path::{Path, PathBuf};
 
 pub struct CheckArgs {
@@ -16,8 +16,8 @@ pub struct CheckArgs {
 /// longer exists, and English documents whose preamble or remark headings (copied from
 /// the German, not translated) differ from the German's, and exits non-zero if any are
 /// found.
-/// Docs with no English file at all (`md-en/<doc>` absent) are skipped entirely: only
-/// docs that have been translated are held to completeness.
+/// A manuscript or typescript without an English file is skipped. Published works,
+/// including overview pages and individual parts, must exist in both editions.
 ///
 /// Unless the exact file pair has been reviewed, use git history as in `translate`:
 /// find the commit that last touched `md-en/<doc>`, read the German
@@ -177,7 +177,8 @@ pub fn run(args: &CheckArgs) {
 
     let mismatches = image_mismatches(&args.input, &args.translated, &images);
     let source_errors = check_source_works(&args.input);
-    let (work_missing, works_outdated) = check_works(&args.input, &args.translated);
+    let (work_files_missing, work_missing, works_outdated) =
+        check_works(&args.input, &args.translated);
 
     // Report.
     if !untranslated_docs.is_empty() {
@@ -193,6 +194,7 @@ pub fn run(args: &CheckArgs) {
         || !image_errors.is_empty()
         || !mismatches.is_empty()
         || !source_errors.is_empty()
+        || !work_files_missing.is_empty()
         || !work_missing.is_empty()
         || !works_outdated.is_empty()
         || !headings_outdated.is_empty()
@@ -241,6 +243,12 @@ pub fn run(args: &CheckArgs) {
             println!("WORK-SOURCE {error}");
         }
     }
+    if !work_files_missing.is_empty() {
+        eprintln!("\nWork files missing from one edition:");
+        for path in &work_files_missing {
+            println!("WORK-FILE-MISSING {path}");
+        }
+    }
     if !work_missing.is_empty() {
         eprintln!(
             "\nWork remarks whose document is translated but that the assembly can't find in \
@@ -285,12 +293,13 @@ pub fn run(args: &CheckArgs) {
     if broken {
         eprintln!(
             "\nBuild is broken: {} missing, {} stale, {} quality issue(s), {} image mismatch(es), \
-             {} work remark(s) not assembled, {} outdated work(s), {} outdated heading(s), \
+             {} missing work file(s), {} work remark(s) not assembled, {} outdated work(s), {} outdated heading(s), \
              {} English remark(s) without German, {} image error(s), {} work source error(s).",
             missing.len(),
             stale.len(),
             issues.len(),
             mismatches.len(),
+            work_files_missing.len(),
             work_missing.len(),
             works_outdated.len(),
             headings_outdated.len(),
@@ -303,14 +312,13 @@ pub fn run(args: &CheckArgs) {
     eprintln!("All English translations present, up to date, and verified.");
 }
 
-fn work_files(dir: &Path) -> Vec<String> {
-    let mut works: Vec<String> = std::fs::read_dir(dir)
+fn work_files(dir: &Path) -> BTreeSet<String> {
+    std::fs::read_dir(dir)
         .expect("Failed to read works directory")
-        .filter_map(|e| e.ok()?.file_name().into_string().ok())
+        .map(|e| e.expect("Cannot list work file").file_name())
+        .filter_map(|name| name.into_string().ok())
         .filter(|name| name.starts_with("W-") && name.ends_with(".md"))
-        .collect();
-    works.sort();
-    works
+        .collect()
 }
 
 /// A selection can change the numbering, but the complete remark (including
@@ -343,21 +351,25 @@ fn check_source_works(input: &Path) -> Vec<String> {
     errors
 }
 
-/// The translated works (`md-en/W-*.md`), assembled anew from the documents' translations
-/// as `make fix` does: the remarks the assembly kept in German although their document has
-/// an English file (`W-PR.md:ts-214a1#1.1`), and the works whose file differs from the
-/// fresh assembly (edited by hand, or not reassembled since a document changed).
-fn check_works(input: &Path, translated: &Path) -> (Vec<String>, Vec<String>) {
+/// Report missing files, remarks left in German despite a translated document,
+/// and English works that differ from a fresh assembly by `make fix`.
+fn check_works(input: &Path, translated: &Path) -> (Vec<String>, Vec<String>, Vec<String>) {
+    let german = work_files(input);
+    let english = work_files(translated);
+    let missing_files = german
+        .difference(&english)
+        .map(|name| translated.join(name))
+        .chain(english.difference(&german).map(|name| input.join(name)))
+        .map(|path| path.display().to_string())
+        .collect();
     let url_map = build_remark_url_map(translated, input);
     let work_titles = std::fs::read_to_string(input.join("all.md"))
         .map(|c| parse_work_titles(&c))
         .unwrap_or_default();
     let base_titles = build_base_titles(&work_titles, input);
     let (mut missing, mut outdated) = (Vec::new(), Vec::new());
-    for work in work_files(translated) {
-        let Ok(de) = std::fs::read_to_string(input.join(&work)) else {
-            continue;
-        };
+    for work in german.intersection(&english) {
+        let de = std::fs::read_to_string(input.join(work)).expect("Failed to read German work");
         let assembled = assemble_work_text(&de, &url_map, &base_titles);
         for heading in &assembled.missing {
             match parse_work_heading(heading) {
@@ -369,12 +381,12 @@ fn check_works(input: &Path, translated: &Path) -> (Vec<String>, Vec<String>) {
             }
         }
         let en =
-            std::fs::read_to_string(translated.join(&work)).expect("Failed to read English work");
+            std::fs::read_to_string(translated.join(work)).expect("Failed to read English work");
         if en != assembled.text {
-            outdated.push(work);
+            outdated.push(work.clone());
         }
     }
-    (missing, outdated)
+    (missing_files, missing, outdated)
 }
 
 /// Check every image, including works and remarks exempt from prose checks.
