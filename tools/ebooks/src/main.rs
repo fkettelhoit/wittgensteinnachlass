@@ -90,9 +90,9 @@ fn main() {
                 failed += 1;
                 continue;
             }
-            prepare::prepare_merged(&title, &part_bodies, &cli.author)
+            prepare::prepare_merged(&title, &part_bodies, &cli.author, &cli.input)
         } else {
-            prepare::prepare(&raw, &cli.author)
+            prepare::prepare(&raw, &cli.author, &cli.input)
         };
 
         if prepared.title.is_empty() {
@@ -193,6 +193,7 @@ fn run_pandoc(
     css: &PathBuf,
 ) -> Result<(), String> {
     let mut cmd = Command::new(pandoc);
+    cmd.arg(editions::PANDOC_READER);
     cmd.arg(input);
     cmd.arg("-o");
     cmd.arg(output);
@@ -208,12 +209,7 @@ fn run_pandoc(
 
     let result = cmd.output().map_err(|e| format!("Failed to run pandoc: {}", e))?;
 
-    if result.status.success() {
-        Ok(())
-    } else {
-        let stderr = String::from_utf8_lossy(&result.stderr);
-        Err(format!("pandoc failed: {}", stderr.trim()))
-    }
+    editions::check_export("pandoc", result.status.success(), &result.stderr)
 }
 
 fn discover_files(input: &PathBuf, file: &Option<String>, all: bool) -> Vec<PathBuf> {

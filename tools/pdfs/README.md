@@ -11,6 +11,16 @@ cargo run -- --all
 cargo run -- --file W-PI.md
 ```
 
+For a local English copy, use the `md-en` directory and keep the preview outside the site's download directories. Run `make graphics` at the repository root after changing drawings.
+
+```sh
+cargo run -- --input ../../md-en --covers ../../covers/en --output target/pdf-en --file W-LW.md
+```
+
+Run `cargo test -- --include-ignored` with the build dependencies and Poppler’s
+`pdftotext` installed. This checks notation such as `~~p = p`, page references
+without a scan, and the failure to build if a translated image is missing.
+
 ## Options
 
 - `--input` -- markdown directory (default: `../../md`)

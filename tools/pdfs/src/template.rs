@@ -233,7 +233,17 @@ h3 a {{
   text-decoration: none;
 }}
 
+/* Leave a gap between composite slip numbers (Ts-212) and the text.
+   The longest joined page names (Ts-238) can still need a second line. */
+h3 .long-fac {{
+  font-size: 8pt;
+  overflow-wrap: break-word;
+}}
+
 .remark {{
+  /* A multi-line page reference can outlast the text beside it. Clear it
+     before the next remark so stacked floats cannot displace the page body. */
+  clear: left;
   break-inside: avoid;
 }}
 

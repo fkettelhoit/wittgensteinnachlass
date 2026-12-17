@@ -1,4 +1,7 @@
+use crate::editions;
 use regex::Regex;
+use std::path::Path;
+use std::sync::LazyLock;
 
 pub struct PreparedMarkdown {
     pub title: String,
@@ -31,18 +34,19 @@ pub fn is_index_file(raw: &str) -> bool {
 /// Parse part slugs from an index file's bullet-point links.
 /// Returns slugs like "w-rfm-1", "w-rfm-1-app-1", etc.
 pub fn parse_index_parts(raw: &str) -> Vec<String> {
-    let mut slugs = Vec::new();
-    let re = Regex::new(r"^- \[.*\]\(/([^/]+)/\)").unwrap();
-    for line in raw.lines() {
-        if let Some(cap) = re.captures(line) {
-            slugs.push(cap[1].to_string());
-        }
-    }
-    slugs
+    raw.lines()
+        .filter_map(editions::part_link)
+        .map(|(_, slug)| slug.to_string())
+        .collect()
 }
 
 /// Prepare a multi-part book from an index file and its part contents.
-pub fn prepare_book(index_raw: &str, part_raws: &[String], author: &str) -> PreparedMarkdown {
+pub fn prepare_book(
+    index_raw: &str,
+    part_raws: &[String],
+    author: &str,
+    input: &Path,
+) -> PreparedMarkdown {
     let link_re = Regex::new(r#"\[([^\]\\]*(?:\\.[^\]\\]*)*)\]\(([^)]+)\)"#).unwrap();
 
     // Extract title from index file
@@ -54,12 +58,7 @@ pub fn prepare_book(index_raw: &str, part_raws: &[String], author: &str) -> Prep
         }
     }
 
-    let mut content = String::new();
-    content.push_str("---\n");
-    content.push_str(&format!("title: \"{}\"\n", yaml_escape(&title)));
-    content.push_str(&format!("author: \"{}\"\n", yaml_escape(author)));
-    content.push_str("lang: de\n");
-    content.push_str("---\n\n");
+    let mut content = editions::front_matter(&title, author, input);
 
     for part_raw in part_raws {
         let (part_title, body) = extract_part(&link_re, part_raw);
@@ -82,7 +81,7 @@ pub fn prepare_book(index_raw: &str, part_raws: &[String], author: &str) -> Prep
 }
 
 /// Prepare a single markdown file for PDF conversion via pandoc + weasyprint.
-pub fn prepare(raw: &str, author: &str) -> PreparedMarkdown {
+pub fn prepare(raw: &str, author: &str, input: &Path) -> PreparedMarkdown {
     let link_re = Regex::new(r#"\[([^\]\\]*(?:\\.[^\]\\]*)*)\]\(([^)]+)\)"#).unwrap();
 
     let mut title = String::new();
@@ -129,12 +128,7 @@ pub fn prepare(raw: &str, author: &str) -> PreparedMarkdown {
     // Wrap h3 + first content line to keep them on the same page
     let body_lines = wrap_h3_with_next(&body_lines);
 
-    let mut content = String::new();
-    content.push_str("---\n");
-    content.push_str(&format!("title: \"{}\"\n", yaml_escape(&title)));
-    content.push_str(&format!("author: \"{}\"\n", yaml_escape(author)));
-    content.push_str("lang: de\n");
-    content.push_str("---\n\n");
+    let mut content = editions::front_matter(&title, author, input);
 
     for line in &body_lines {
         content.push_str(line);
@@ -191,10 +185,6 @@ fn extract_part(link_re: &Regex, raw: &str) -> (String, String) {
     (title, body)
 }
 
-/// Convert an h3 markdown line to raw HTML with <br> between multiple links.
-/// Handles two formats:
-///   Ms-xxx:  ### [IIr\[1\]](url),[IIr\[2\]](url)       → "IIr[1] &\n IIr[2]"
-///   W-xxx:   ### [Ts-222](ref): [1\[1\]](url),[2\[1\]](url) → "Ts-222: 1[1] &\n 2[1]"
 /// Wrap each <h3> and the first following non-empty line in a
 /// <div class="remark"> so they stay on the same page.
 fn wrap_h3_with_next(lines: &[String]) -> Vec<String> {
@@ -241,17 +231,36 @@ fn collect_links(link_re: &Regex, s: &str) -> Vec<(String, String)> {
         .collect()
 }
 
-/// Render facsimile links into `html`, joined by a line break and an ampersand
-/// (so multiple pages read "21[5] & 22[1]").
+/// Render page references in order, even when a page has no scan.
 fn push_fac_links(html: &mut String, fac_links: &[(String, String)]) {
+    // Break joined labels such as 88middle87middle[2] between the pages.
+    static JOIN: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"([a-z])([0-9])").unwrap());
+    let compact = fac_links
+        .iter()
+        .any(|(label, _)| label.chars().count() > 10);
+    if compact {
+        html.push_str("<span class=\"long-fac\">");
+    }
     for (i, (text, url)) in fac_links.iter().enumerate() {
         if i > 0 {
             html.push_str("<br>");
         }
-        html.push_str(&format!("<a href=\"{}\">{}</a>", url, text));
+        let label = if compact {
+            JOIN.replace_all(text, "$1&#8203;$2")
+        } else {
+            text.as_str().into()
+        };
+        if url.is_empty() {
+            html.push_str(&label);
+        } else {
+            html.push_str(&format!("<a href=\"{}\">{}</a>", url, label));
+        }
         if i < fac_links.len() - 1 {
             html.push_str("&nbsp;&amp;");
         }
+    }
+    if compact {
+        html.push_str("</span>");
     }
 }
 
@@ -276,7 +285,20 @@ fn convert_h3(link_re: &Regex, line: &str) -> Option<String> {
         };
 
         let prefix_links = collect_links(link_re, prefix);
-        let fac_links = collect_links(link_re, fac_part);
+        // The parser emits a plain label wherever no page image is available.
+        // Keeping only links would drop that page from a mixed reference.
+        let fac_links: Vec<_> = fac_part
+            .split(',')
+            .map(str::trim)
+            .filter(|page| !page.is_empty())
+            .map(|page| {
+                let (text, url) = match link_re.captures(page) {
+                    Some(link) => (link[1].to_string(), link[2].to_string()),
+                    None => (page.to_string(), String::new()),
+                };
+                (text.replace("\\[", "[").replace("\\]", "]"), url)
+            })
+            .collect();
 
         if prefix_links.is_empty() && fac_links.is_empty() {
             return None;
@@ -312,13 +334,20 @@ fn convert_h3(link_re: &Regex, line: &str) -> Option<String> {
     Some(html)
 }
 
-fn yaml_escape(s: &str) -> String {
-    s.replace('\\', "\\\\").replace('"', "\\\"")
-}
-
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn both_editions_assemble_parts_in_index_order() {
+        for prefix in ["", "en/"] {
+            let index = format!(
+                "# Work\n\n<details>\n</details>\n\n- [I](/{prefix}w-lw-1/)\n- [II](/{prefix}w-lw-2-ms-169/)"
+            );
+            assert!(is_index_file(&index));
+            assert_eq!(parse_index_parts(&index), ["w-lw-1", "w-lw-2-ms-169"]);
+        }
+    }
 
     fn link_re() -> Regex {
         Regex::new(r#"\[([^\]\\]*(?:\\.[^\]\\]*)*)\]\(([^)]+)\)"#).unwrap()
@@ -344,6 +373,25 @@ mod tests {
         // Exactly one ampersand, between the two facsimile pages.
         assert_eq!(html.matches("&amp;").count(), 1);
         assert!(html.contains(r#">21[5]</a>&nbsp;&amp;<br><a "#));
+    }
+
+    #[test]
+    fn long_references_keep_unlinked_pages_in_the_margin() {
+        let re = link_re();
+        let line = r#"### <span class="fac">XVIII-127-2\[1\],[XVIII-127-3\[1\]](3.webp)</span>"#;
+        let html = convert_h3(&re, line).unwrap();
+        assert_eq!(
+            html,
+            r#"<h3><span class="long-fac">XVIII-127-2[1]&nbsp;&amp;<br><a href="3.webp">XVIII-127-3[1]</a></span></h3>"#
+        );
+        assert_eq!(
+            convert_h3(&re, r#"### <span class="fac">109v\[1\]</span>"#).unwrap(),
+            "<h3>109v[1]</h3>"
+        );
+        let joined = r#"### <span class="fac">[88middle87middle\[2\]](page.webp)</span>"#;
+        assert!(convert_h3(&re, joined)
+            .unwrap()
+            .contains("88middle&#8203;87middle[2]"));
     }
 
     #[test]

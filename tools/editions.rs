@@ -1,4 +1,5 @@
-//! The editor note of the published works (W-*), as on the site: "Edited by … (year).",
+//! Book metadata, part links and the editor note of the published works (W-*).
+//! The note follows the site: "Edited by … (year).",
 //! a revised edition or later title if there is one, and how the text differs from the
 //! printed book. Shared by the ebooks and pdfs tools
 //! (`#[path = "../../editions.rs"] mod editions;`). The editors are in
@@ -10,6 +11,55 @@ use std::path::Path;
 
 /// The editorial criteria on the site, for {about} in the wording.
 const ABOUT: &str = "https://www.wittgensteinnachlass.com/about/#editorial-criteria";
+
+/// The manuscripts use ~ for negation, | for a stroke, and (n) as a quantifier.
+/// Pandoc otherwise turns these into formatting, even reducing "~~p = p" to "p = p".
+/// Preserve literal dots and primes as on the site (see Ms-111 on four dots).
+pub const PANDOC_READER: &str = concat!(
+    "--from=markdown-fancy_lists-smart-line_blocks-definition_lists",
+    "-strikeout-subscript-superscript-fenced_code_blocks"
+);
+
+/// Both Pandoc and WeasyPrint can substitute alt text for a missing image
+/// and exit successfully. In this edition that would print raw LaTeX.
+pub fn check_export(tool: &str, success: bool, stderr: &[u8]) -> Result<(), String> {
+    let diagnostics = String::from_utf8_lossy(stderr);
+    if !success
+        || diagnostics.lines().any(|line| {
+            line.contains("Could not fetch resource")
+                || line.contains("Failed to load image")
+                || line.starts_with("ERROR:")
+        })
+    {
+        Err(format!("{tool} failed: {}", diagnostics.trim()))
+    } else {
+        Ok(())
+    }
+}
+
+/// Both editions use the same local filenames. Only English URLs have a language prefix.
+pub fn part_link(line: &str) -> Option<(&str, &str)> {
+    let (label, path) = line
+        .strip_prefix("- [")?
+        .strip_suffix("/)")?
+        .split_once("](/")?;
+    let slug = path.strip_prefix("en/").unwrap_or(path);
+    if label.is_empty() || slug.is_empty() || slug.contains('/') {
+        return None;
+    }
+    Some((label, slug))
+}
+
+/// Pandoc uses the edition's language for EPUB metadata and PDF hyphenation.
+pub fn front_matter(title: &str, author: &str, input: &Path) -> String {
+    let escape = |s: &str| s.replace('\\', "\\\\").replace('"', "\\\"");
+    let lang = if input.ends_with("md-en") { "en" } else { "de" };
+    format!(
+        "---\ntitle: \"{}\"\nauthor: \"{}\"\nlang: {lang}\n---\n\n",
+        escape(title),
+        escape(author)
+    )
+}
 
 /// site/data/edition_note.yaml: top-level `key: "value"` lines.
 fn wording(path: &Path) -> Option<HashMap<String, String>> {
@@ -116,5 +166,74 @@ pub fn with_note(content: &str, stem: &str, editions: &Path) -> String {
             format!("{}\n{note}{}", &content[..split], content[split..].trim_start_matches('\n'))
         }
         None => format!("{note}{content}"),
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn a_missing_resource_fails_even_after_a_successful_exit() {
+        for warning in [
+            "[WARNING] Could not fetch resource ../graphics-cropped/a.svg",
+            "ERROR: Failed to load image at 'file:///math/a-en.svg'",
+        ] {
+            let error = check_export("pandoc", true, warning.as_bytes()).unwrap_err();
+            assert!(error.contains(warning));
+        }
+        assert!(check_export("pandoc", false, b"").is_err());
+        assert!(check_export("pandoc", true, b"").is_ok());
+    }
+
+    #[test]
+    #[ignore = "requires the Pandoc executable used to build the books"]
+    fn pandoc_preserves_logical_notation_and_punctuation() {
+        use std::io::Write;
+        use std::process::{Command, Stdio};
+
+        let lines = [
+            "~~p = p",
+            "~(~φa)",
+            "~~~~p",
+            "f(f)",
+            "~ ∙ f(f)",
+            "(n) fn",
+            "| a",
+            "O'(p, q, ...)",
+            "1 + 1 ....",
+        ];
+        let mut pandoc = Command::new("pandoc")
+            .args([PANDOC_READER, "--to=html", "--wrap=none"])
+            .stdin(Stdio::piped())
+            .stdout(Stdio::piped())
+            .spawn()
+            .unwrap();
+        pandoc
+            .stdin
+            .take()
+            .unwrap()
+            .write_all(lines.join("\n\n").as_bytes())
+            .unwrap();
+        let result = pandoc.wait_with_output().unwrap();
+        assert!(result.status.success());
+        let html = String::from_utf8(result.stdout).unwrap();
+        for line in lines {
+            assert!(html.contains(&format!("<p>{line}</p>")), "{html}");
+        }
+    }
+
+    #[test]
+    fn book_language_follows_the_markdown_directory() {
+        let metadata = |dir: &str| front_matter("Title", "Author", Path::new(dir));
+        assert!(metadata("../../md-en/").contains("\nlang: en\n"));
+        assert!(metadata("../../md").contains("\nlang: de\n"));
+    }
+
+    #[test]
+    fn part_links_require_one_local_slug() {
+        assert!(part_link("- [Other](https://example.org/)").is_none());
+        assert!(part_link("- [Other](/en/work/part/)").is_none());
+        assert!(part_link("- [Empty](/en//)").is_none());
     }
 }
