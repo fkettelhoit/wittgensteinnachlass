@@ -182,7 +182,44 @@ fn check_requires_both_editions_of_each_work_and_part() {
 }
 
 #[test]
-fn a_work_inherits_the_image_when_a_translation_is_added_changed_or_removed() {
+fn a_reused_formula_path_requires_review_before_sync() {
+    let f = Fixture::new("formula");
+    fs::create_dir(f.0.join("math")).unwrap();
+    let source = "math/123,1-1.svg";
+    let english = "math/123,1-1-en.svg";
+    f.write(source, "<svg>W</svg>");
+    f.write(english, "<svg>T</svg>");
+    for path in [DE, EN] {
+        f.write(
+            path,
+            &format!(
+                "{}\n<img class=\"math math-inline\" src=\"../{source}\" alt=\"W\">\n",
+                f.read(path)
+            ),
+        );
+    }
+    let manifest = "overrides/images.json";
+    f.run("check", Some("missing source_sha256"));
+    let mut entry = serde_json::json!({"source": source, "alt": "T"});
+    f.write(manifest, &format!("[{entry}]"));
+    f.run("check", Some("missing source_sha256"));
+    entry["source_sha256"] = format!("{:x}", Sha256::digest(f.read(source))).into();
+    f.write(manifest, &format!("[{entry}]"));
+    f.run("translate", None);
+    assert!(f.read(EN).contains(english));
+    f.commit();
+    f.review();
+    f.run("check", None);
+    f.write(source, "<svg>U</svg>");
+    let before = f.read(EN);
+    for action in ["check", "verify", "translate"] {
+        f.run(action, Some("math/123,1-1.svg changed"));
+    }
+    assert_eq!(f.read(EN), before);
+}
+
+#[test]
+fn a_work_tracks_an_english_sibling_added_or_removed_without_metadata() {
     let f = Fixture::new("image");
     let drawing = "\n\n![](../graphics/shared.svg)\n\n![](../graphics/source.svg)\n";
     for path in [DE, EN] {
@@ -193,20 +230,25 @@ fn a_work_inherits_the_image_when_a_translation_is_added_changed_or_removed() {
         "md/W-T.md",
         &format!("# Test\n\n### [Ms-123](/ms-123/#1.1)\n\nDer Kreis ist klein.{drawing}"),
     );
-    for name in ["shared", "source", "one", "two"] {
+    for name in ["shared", "source"] {
         f.write(&format!("graphics/{name}.svg"), "<svg/>");
     }
-    let manifest = "overrides/images.json";
-    for name in ["source", "one", "two", "source"] {
-        let entries = if name == "source" {
-            serde_json::json!([])
-        } else {
-            serde_json::json!([{"source":"graphics/source.svg", "english":format!("graphics/{name}.svg")}])
-        };
-        f.write(manifest, &entries.to_string());
+    let english = "graphics/source-en.svg";
+    for translated in [false, true, false] {
+        let mut tail = drawing.to_string();
+        if translated {
+            f.write(english, "<svg/>");
+            f.run("check", Some("expected ../graphics/source-en.svg"));
+            tail = drawing.replace("source.svg", "source-en.svg");
+        } else if f.0.join(english).exists() {
+            fs::remove_file(f.0.join(english)).unwrap();
+            f.run(
+                "check",
+                Some("missing or invalid image ../graphics/source-en.svg"),
+            );
+        }
         f.run("translate", None);
         f.run("check", None);
-        let tail = drawing.replace("source.svg", &format!("{name}.svg"));
         for path in [EN, WORK] {
             assert!(f
                 .read(path)

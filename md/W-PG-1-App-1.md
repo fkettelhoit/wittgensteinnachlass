@@ -42,7 +42,7 @@ Ein Komplex besteht aus seinen Teilen, den gleichartigen Dingen, die ihn bilden.
 
 ### [Ts-214a1](/ts-214a1/#2.5) <span class="fac">[2\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-214a1/2.webp)</span>
 
-Zu sagen, ein roter Kreis _bestehe aus_ Röte und Kreisförmigkeit, oder sei ein Komplex aus diesen Bestandteilen, ist ein Mißbrauch dieser Wörter und irreführend (Frege wußte dies und sagte es mir). Ebenso irreführend, zu sagen, die Tatsache, daß dieser Kreis rot ist (daß ich müde bin), sei ein Komplex aus den Bestandteilen Kreis und Röte aus mir und der Müdigkeit).
+Zu sagen, ein roter Kreis _bestehe aus_ Röte und Kreisförmigkeit, oder sei ein Komplex aus diesen Bestandteilen, ist ein Mißbrauch dieser Wörter und irreführend (Frege wußte dies und sagte es mir). Ebenso irreführend, zu sagen, die Tatsache, daß dieser Kreis rot ist (daß ich müde bin), sei ein Komplex aus den Bestandteilen Kreis und Röte (aus mir und der Müdigkeit).
 
 ### [Ts-214a1](/ts-214a1/#2.6) <span class="fac">[2\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-214a1/2.webp)</span>
 

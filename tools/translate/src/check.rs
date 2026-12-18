@@ -229,7 +229,7 @@ pub fn run(args: &CheckArgs) {
     }
     if !mismatches.is_empty() {
         eprintln!(
-            "\nMismatched formulas or drawings (check the German and overrides/images.json) ({}):",
+            "\nMismatched formulas or drawings (check the German tags and -en.svg files) ({}):",
             mismatches.len()
         );
         for error in &mismatches {

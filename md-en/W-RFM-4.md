@@ -408,7 +408,7 @@ Our view is remodelled.
 
 ### [Ms-125](/ms-125/#47r.2) <span class="fac">[47r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/47r.webp)</span>
 
-The proof directs our experiences into certain channels, as it were. Someone who has tried such & such again and again gives up the attempt on the strength of the proof.
+The proof directs our experiences into certain channels, as it were. Someone who has tried such & such again and again gives up the attempt once the proof has been given.
 
 ### [Ms-125](/ms-125/#47r.3+47v.1) <span class="fac">[47r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/47r.webp),[47v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/47v.webp)</span>
 

@@ -12,23 +12,20 @@
 
 <span class="series-number">1</span> Könnte ich nicht sagen, zwei Wörter – schreiben wir sie “non” und “ne” – hätten dieselbe Bedeutung, sie seien beide Verneinungszeichen– aber
 
-non non p = p
-
-und
-
-ne ne p = ne p?
+<table class="correspondence-table">
+<tr><td></td> <td>non non p</td> <td>=</td> <td>p</td></tr>
+<tr><td>und</td> <td>ne ne p</td> <td>=</td> <td>ne p?</td></tr>
+</table>
 
 (In den Wortsprachen bedeutet eine doppelte Verneinung sehr oft eine Verneinung.) Warum nenne ich dann aber beide “Verneinungen”? Was haben sie miteinander gemein? Nun, es ist klar, ein großer Teil ihrer Verwendung ist ihnen gemeinsam. Das löst aber unser Problem noch nicht. Denn wir möchten doch sagen: Auch, daß die doppelte Verneinung eine Bejahung ist, muß für beide stimmen, wenn wir nur die Verdoppelung entsprechend auffassen. Aber _wie_? – Nun so, wie es z.B. durch Klammern ausgedrückt werden kann.
 
-(ne ne) p = ne p, ne (ne p) = p
+(ne ne) p = ne p,  ne (ne p) = p
 
 Wir denken gleich an einen analogen Fall der Geometrie: “Zwei halbe Drehungen addiert heben einander auf”, “Zwei halbe Drehungen addiert sind eine halbe Drehung”.
 
 [Figuren]
 
-![](../graphics/222,136.svg)
-
-I II
+<img class="math math-block math-drawing" src="../math/ts-222-136-turns.svg" alt="I. Zwei halbe Drehungen im Kreis. II. Zwei parallele Halbkreise." style="display:block;width:12.800em;height:5.250em">
 
 Es kommt eben darauf an, wie wir sie addieren (hintereinander geschaltet, oder nebeneinander).
 
@@ -50,7 +47,7 @@ Es kommt eben darauf an, wie wir sie addieren (hintereinander geschaltet, oder n
 
 ### [Ts-222](/ts-222/#138.2) <span class="fac">[138\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/138.webp)</span>
 
-<span class="series-number">5</span> Worin mag das gelegen haben, als ich die doppelte Verneinung sagte, daß ich sie als Verstärkung meinte? Die Verdoppelung als Aufhebung meinen, war z.B. die Klammern zu setzen. – “Ja, aber diese Klammern selbst können doch verschiedene Rollen spielen; denn wer sagt, daß sie in ‘non (non p)’ im gewöhnlichen Sinn als Klammern aufzufassen seien und nicht z.B. die erste als Trennungsstrich zwischen den beiden ‘non’, die zweite als Schlußpunkt des Satzes?” – Niemand sagt es. Und Du hast ja Deine Auffassung jetzt wieder durch Worte ersetzt. Was die Klammern bedeuten, wird sich in ihrem Gebrauch zeigen und, in anderm Sinn, liegt es etwa im Rhythmus des Gesichtseindrucks von ‘non (non-p)’.
+<span class="series-number">5</span> Worin mag das gelegen haben, als ich die doppelte Verneinung sagte, daß ich sie als Verstärkung meinte? Die Verdoppelung als Aufhebung meinen, war z.B. die Klammern zu setzen. – “Ja, aber diese Klammern selbst können doch verschiedene Rollen spielen; denn wer sagt, daß sie in ‘non (non p)’ im gewöhnlichen Sinn als Klammern aufzufassen seien und nicht z.B. die erste als Trennungsstrich zwischen den beiden ‘non’, die zweite als Schlußpunkt des Satzes?” – Niemand sagt es. Und Du hast ja Deine Auffassung jetzt wieder durch Worte ersetzt. Was die Klammern bedeuten, wird sich in ihrem Gebrauch zeigen und, in anderm Sinn, liegt es etwa im Rhythmus des Gesichtseindrucks von ‘non (non‑p)’.
 
 ### [Ts-222](/ts-222/#138.3+139.1) <span class="fac">[138\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/138.webp),[139\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/139.webp)</span>
 
@@ -104,7 +101,9 @@ Aber: 2 W = 4 Fuß, 3 W = 9 Fuß, usw. – Also heißt der Satz “dieser Stock 
 
 ### [Ts-222](/ts-222/#143.2) <span class="fac">[143\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/143.webp)</span>
 
-<span class="series-number">17</span> Wenn aber der Gebrauch der Zeichen seine Bedeutung ist … Ist es nun nicht merkwürdig, daß ich sage, das Wort “ist” werde in zwei verschiedenen Bedeutungen (als ‘ε’ und ‘ = ’) gebraucht, und nicht sagen möchte, seine Bedeutung sei sein Gebrauch als Man möchte sagen, diese beiden Arten des Gebrauchs geben nicht _eine_ Bedeutung; die Personalunion durch das gleiche Wort sei ein unwesentlicher Zufall.
+<span class="series-number">17</span> Wenn aber der Gebrauch der Zeichen seine Bedeutung ist … Ist es nun nicht merkwürdig, daß ich sage, das Wort “ist” werde in zwei verschiedenen Bedeutungen (als ‘ε’ und ‘ = ’) gebraucht, und nicht sagen möchte, seine Bedeutung sei sein Gebrauch als Kopula und Gleichheitszeichen?
+
+Man möchte sagen, diese beiden Arten des Gebrauchs geben nicht _eine_ Bedeutung; die Personalunion durch das gleiche Wort sei ein unwesentlicher Zufall.
 
 ### [Ts-222](/ts-222/#143.3+144.1) <span class="fac">[143\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/143.webp),[144\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/144.webp)</span>
 

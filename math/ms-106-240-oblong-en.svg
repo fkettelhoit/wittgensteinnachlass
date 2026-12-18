@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2.100em" height="1.350em" viewBox="0 0 42 27" role="img"><title>Hatched rectangle</title>
+<g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+<path d="M2 2h38v23h-38Z" stroke-width="1.52" fill="none" />
+<path d="M10 2L2 15.143" stroke-width="1.03" fill="none" />
+<path d="M17 2L3 25" stroke-width="1.03" fill="none" />
+<path d="M24 2L10 25" stroke-width="1.03" fill="none" />
+<path d="M31 2L17 25" stroke-width="1.03" fill="none" />
+<path d="M38 2L24 25" stroke-width="1.03" fill="none" />
+<path d="M40 10.214L31 25" stroke-width="1.03" fill="none" />
+<path d="M40 21.714L38 25" stroke-width="1.03" fill="none" />
+</g></svg>

@@ -12,23 +12,20 @@
 
 <span class="series-number">1</span> Couldn’t I say that two words – let’s write them “non” and “ne” – have the same meaning, that they are both signs of negation – but
 
-non non p = p
-
-and
-
-ne ne p = ne p?
+<table class="correspondence-table">
+<tr><td></td> <td>non non p</td> <td>=</td> <td>p</td></tr>
+<tr><td>and</td> <td>ne ne p</td> <td>=</td> <td>ne p?</td></tr>
+</table>
 
 (In word-languages, a double negation very often means a negation.) Why do I then call both “negations”? What do they have in common? Well, it is clear that a large part of their use is the same. But that does not yet solve our problem. For we would like to say: It must also be true of both that a double negation is an affirmation, if we only understand the doubling accordingly. But _how_? – Well, in the way that it can, for example, be expressed by parentheses.
 
-(ne ne) p = ne p, ne (ne p) = p
+(ne ne) p = ne p,  ne (ne p) = p
 
 We immediately think of an analogous case in geometry: “Two half-turns added together cancel each other out,” “Two half-turns added together are a half-turn.”
 
 [Figures]
 
-![](../graphics/222,136.svg)
-
-I II
+<img class="math math-block math-drawing" src="../math/ts-222-136-turns-en.svg" alt="I. Two half-turns in a circle. II. Two parallel semicircles." style="display:block;width:12.800em;height:5.250em">
 
 It just depends on how we add them (connected in series or in parallel).
 
@@ -50,7 +47,7 @@ To _interpret_ “non non p” as the negation of the negated sentence, in the s
 
 ### [Ts-222](/ts-222/#138.2) <span class="fac">[138\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/138.webp)</span>
 
-<span class="series-number">5</span> When I uttered the double negation, what could my meaning it as an intensification have consisted in? To mean the doubling as a cancellation was, for example, to insert the parentheses. – “Yes, but these parentheses themselves can play different roles; for who says that in ‘non (non p)’ they are to be understood as parentheses in the usual sense, and not, for example, the first as a separator between the two ‘non’, the second as the full stop at the end of the sentence?” – Nobody says that. And you have now once again replaced your interpretation with words. What the parentheses mean will become apparent in their use and, in another sense, it lies perhaps in the rhythm of the visual impression of ‘non (non-p)’.
+<span class="series-number">5</span> When I uttered the double negation, what could my meaning it as an intensification have consisted in? To mean the doubling as a cancellation was, for example, to insert the parentheses. – “Yes, but these parentheses themselves can play different roles; for who says that in ‘non (non p)’ they are to be understood as parentheses in the usual sense, and not, for example, the first as a separator between the two ‘non’, the second as the full stop at the end of the sentence?” – Nobody says that. And you have now once again replaced your interpretation with words. What the parentheses mean will become apparent in their use and, in another sense, it lies perhaps in the rhythm of the visual impression of ‘non (non‑p)’.
 
 ### [Ts-222](/ts-222/#138.3+139.1) <span class="fac">[138\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/138.webp),[139\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/139.webp)</span>
 
@@ -104,7 +101,9 @@ But: 2 W = 4 feet, 3 W = 9 feet, etc. – So the sentence “this stick is 1 W l
 
 ### [Ts-222](/ts-222/#143.2) <span class="fac">[143\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/143.webp)</span>
 
-<span class="series-number">17</span> But if the use of the signs is its meaning … Is it not remarkable that I say the word “is” is used with two different meanings (as ‘ε’ and ‘=’) and do not want to say that its meaning is its use as … One might say that these two kinds of use do not give _one_ meaning; the personal union through the same word is an inessential coincidence.
+<span class="series-number">17</span> But if the use of the signs is its meaning … Is it not remarkable that I say the word “is” is used with two different meanings (as ‘ε’ and ‘=’) and do not want to say that its meaning is its use as a copula and a sign of equality?
+
+One might say that these two kinds of use do not give _one_ meaning; the personal union through the same word is an inessential coincidence.
 
 ### [Ts-222](/ts-222/#143.3+144.1) <span class="fac">[143\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/143.webp),[144\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/144.webp)</span>
 

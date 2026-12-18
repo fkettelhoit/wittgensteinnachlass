@@ -8,9 +8,9 @@
    version="1.1"
    id="svg5"
    inkscape:version="1.2.1 (9c6d41e410, 2022-07-14)"
-   sodipodi:docname="112,4v-2.svg"
+   sodipodi:docname="155,32r.svg"
    xml:space="preserve"
-   inkscape:export-filename="112,4v-2.png"
+   inkscape:export-filename="155,32r.png"
    inkscape:export-xdpi="600"
    inkscape:export-ydpi="600"
    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
@@ -20,7 +20,7 @@
    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
    xmlns:cc="http://creativecommons.org/ns#"
    xmlns:dc="http://purl.org/dc/elements/1.1/"><title
-     id="title11">Ms-112,4v-2</title><sodipodi:namedview
+     id="title11">Ms-155,32r</title><desc>Adapted for Ms-155,32r. Matched the outer contour on 32r. Source drawing: Ms-112,4v-2. See the original attribution below.</desc><sodipodi:namedview
      id="namedview7"
      pagecolor="#ffffff"
      bordercolor="#111111"
@@ -43,11 +43,11 @@
      id="defs2" /><g
      inkscape:label="Layer 1"
      inkscape:groupmode="layer"
-     id="layer1"><path
-       style="fill:none;stroke:#000000;stroke-width:0.47625;stroke-linecap:butt;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1"
-       d="m 108.11834,136.68531 5.80491,7.79602 -8.92324,15.59207 -8.923255,-15.59207 5.804915,-7.79602 z"
-       id="path1830"
-       sodipodi:nodetypes="cccccc" /></g><metadata
+     id="layer1">
+<g stroke="#000000" fill="none" stroke-linecap="round" stroke-linejoin="round" transform="translate(96.27 135.99) scale(0.18)">
+<path d="M28 2L69 2L95 63L52 137L2 63L28 2" stroke-width="2.3" fill="none" />
+</g>
+</g><metadata
      id="metadata9"><rdf:RDF><cc:Work
          rdf:about=""><cc:license
            rdf:resource="http://creativecommons.org/licenses/by/4.0/" /><dc:creator><cc:Agent><dc:title>Michele Lavazza</dc:title></cc:Agent></dc:creator><dc:publisher><cc:Agent><dc:title>Wittgenstein Archives at the University of Bergen</dc:title></cc:Agent></dc:publisher><dc:title>Ms-112,4v-2</dc:title><dc:date>2023</dc:date><dc:subject><rdf:Bag><rdf:li>Wittgenstein</rdf:li></rdf:Bag></dc:subject></cc:Work><cc:License

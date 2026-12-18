@@ -76,7 +76,7 @@ If sign & what is designated were _not_ identical in their full logical content,
 
 05.09.1914
 
-φ(a) . φ(b) . aRb ≝ φ[aRb]
+<img class="math math-block" src="../math/ms-101-18r-definition.svg" alt="\varphi(a)\cdot\varphi(b)\cdot aRb\overset{\text{Def}}{=}\varphi[aRb]" style="display:block;width:11.611em;height:1.481em">
 
 ### [Ms-101](/ms-101/#18r.6+19r.1) <span class="fac">[18r\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/18r.webp),[19r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/19r.webp)</span>
 
@@ -84,7 +84,7 @@ Remember that the words “function” “argument” “proposition”, etc. mu
 
 ### [Ms-101](/ms-101/#19r.3) <span class="fac">[19r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/19r.webp)</span>
 
-<img class="math math-block-part" src="../math/77411cb900128db5.svg" alt="\Phi[\hat{z}\psi z]\cdot\overset{\text{Def}}{=}" style="width:5.161em;height:1.481em;vertical-align:-0.276em"><img class="math math-block-part" src="../math/1b554820f2890c69.svg" alt="\cdot\varphi x\equiv&#95;{x}" style="width:3.170em;height:0.776em;vertical-align:-0.276em"><img class="math math-block-part" src="../math/e50088b437ef180f.svg" alt="\psi x\cdot\supset&#95;{\varphi}" style="width:3.294em;height:0.991em;vertical-align:-0.345em"><img class="math math-block-part" src="../math/648fa4ae35340ab7.svg" alt="\cdot\Phi\varphi" style="width:1.768em;height:0.968em;vertical-align:-0.276em">
+<img class="math math-block-part" src="../math/101,19r-1.svg" alt="\Phi[\hat{z}\psi z]\cdot\overset{\text{Def}}{=}" style="width:5.161em;height:1.481em;vertical-align:-0.276em"><img class="math math-block-part" src="../math/101,19r-2.svg" alt="\cdot\varphi x\equiv&#95;{x}" style="width:3.170em;height:0.776em;vertical-align:-0.276em"><img class="math math-block-part" src="../math/101,19r-3.svg" alt="\psi x\cdot\supset&#95;{\varphi}" style="width:3.294em;height:0.991em;vertical-align:-0.345em"><img class="math math-block-part" src="../math/101,19r-4.svg" alt="\cdot\Phi\varphi" style="width:1.768em;height:0.968em;vertical-align:-0.276em">
 
 To say of two classes that they are identical says something. To say this of two things says nothing this alone shows the inadmissibility of Russell’s definition
 
@@ -116,9 +116,7 @@ Can one not say: What matters is not that we are dealing with S.P. propositions 
 
 19.09.1914
 
-aRb . bRc . cRd . dRe = φ(a,e)
-
-<img class="math math-block" src="../math/580198e47d127160.svg" alt="(∃{R}^{s})\;a{R}^{s}\;e" style="display:block;width:4.927em;height:0.918em">
+<img class="math math-block" src="../math/ms-101-21r-indent.svg" alt="\begin{aligned}&amp;aRb\,.\,bRc\,.\,cRd\,.\,dRe=\varphi(a,e)\\&amp;\quad\;(∃{R}^{s})\;a{R}^{s}\;e\end{aligned}" style="display:block;width:12.544em;height:2.330em">
 
 A proposition like “this chair is brown” seems to say something enormously complicated, for if we wanted to utter this proposition in such a way that no one could raise objections to it arising from its ambiguity, it would have to be endlessly long.
 
@@ -142,7 +140,7 @@ An unprejudiced person will say: evidently in the spatial relation of the letter
 
 ### [Ms-101](/ms-101/#22r.5+23r.1) <span class="fac">[22r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/22r.webp),[23r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/23r.webp)</span>
 
-“It is good _that_ p” can presumably be analysed into “p . it is good if p”.
+“It is good _that_ p” can presumably be analysed into “p . it is good _if_ p”.
 
 ### [Ms-101](/ms-101/#23r.2) <span class="fac">[23r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/23r.webp)</span>
 
@@ -158,7 +156,7 @@ In the cases above the point is to specify how propositions hang together intern
 
 ### [Ms-101](/ms-101/#23r.5) <span class="fac">[23r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/23r.webp)</span>
 
-(α β γ) φ(α…)
+(α β γ)        φ(α…)
 
 How can a function _refer to a proposition_???? Always the age-old questions!
 
@@ -168,7 +166,7 @@ Just don’t let yourself be swamped with questions; just make yourself comforta
 
 ### [Ms-101](/ms-101/#24r.2+25r.1) <span class="fac">[24r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/24r.webp),[25r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/25r.webp)</span>
 
-“φ(ψx)”: Let us assume that we are given a function of an S.P. proposition and that we want to explain the nature of the function’s relation to the proposition by saying: The function refers directly only to the subject of the S.P. proposition and what is designated is the logical product of this relation and the S.P. propositional sign. Now if we say that, one could ask: if you can explain the proposition in this way, why do you not also explain its meaning in the analogous way? Namely, “that it is not a function of an S.P. fact but the logical product of such a fact & a function of its subject”? Must not the objection that holds against this explanation also hold against the other?
+“<img class="math math-inline math-drawing" src="../math/ms-101-24r-relation.svg" alt="φ(ψx)  φ ↔ x" style="width:2.800em;height:1.600em;vertical-align:-0.800em">”: Let us assume that we are given a function of an S.P. proposition and that we want to explain the nature of the function’s relation to the proposition by saying: The function refers directly only to the subject of the S.P. proposition and what is designated is the logical product of this relation and the S.P. propositional sign. Now if we say that, one could ask: if you can explain the proposition in this way, why do you not also explain its meaning in the analogous way? Namely, “that it is not a function of an S.P. fact but the logical product of such a fact & a function of its subject”? Must not the objection that holds against this explanation also hold against the other?
 
 ### [Ms-101](/ms-101/#25r.2) <span class="fac">[25r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/25r.webp)</span>
 
@@ -178,7 +176,9 @@ It now suddenly seems clear to me in some sense that a property of a state of af
 
 ### [Ms-101](/ms-101/#25r.3) <span class="fac">[25r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/25r.webp)</span>
 
-φa, ψb aRb one could say that the state of affairs aRb always has a certain property if the first two propositions are true.
+φa, ψb     aRb
+
+one could say that the state of affairs aRb always has a certain property if the first two propositions are true.
 
 ### [Ms-101](/ms-101/#25r.4) <span class="fac">[25r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/25r.webp)</span>
 
@@ -210,7 +210,7 @@ It is possible only through the co-ordination of the constituents; the co-ordina
 
 ### [Ms-101](/ms-101/#26r.5) <span class="fac">[26r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/26r.webp)</span>
 
-❘aRb❘; ❘ab❘; p = aRb Def
+❘aRb❘; ❘a    b❘; p = aRb Def
 
 Here a simple sign is co-ordinated with a state of affairs.
 
@@ -456,7 +456,7 @@ Logic takes care of itself; we need only watch how it does it.
 
 ### [Ms-101](/ms-101/#39r.5+40r.1) <span class="fac">[39r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/39r.webp),[40r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/40r.webp)</span>
 
-Let us consider the proposition: “There is a class with only one member”. Or, what comes to the same thing, the proposition: <img class="math math-inline math-stacked" src="../math/302f097cb9193925.svg" alt="(∃\varphi):.\;(∃x):\varphi x:\varphi y\;.\;\varphi z\;.{⊃}&#95;{y,z}.\;y=" style="width:16.188em;height:1.045em;vertical-align:-0.345em"><img class="math math-inline math-stacked" src="../math/b0a5b211ee85f9f2.svg" alt="z" style="width:0.444em;height:0.493em;vertical-align:-0.011em">
+Let us consider the proposition: “There is a class with only one member”. Or, what comes to the same thing, the proposition: <img class="math math-inline" src="../math/ms-101-39r-class.svg" alt="(∃\varphi):.\;(∃x):\varphi x:\varphi y\;.\;\varphi z\;.{⊃}&#95;{y,z}.\;y=z" style="width:16.632em;height:1.045em;vertical-align:-0.345em">
 
 In the case of “(∃x)x = x” one could understand that it was tautological, since it could not be written down at all if it were false, but here! _This_ proposition can be investigated in place of the ax. of inf.!
 
@@ -492,7 +492,7 @@ Is there, then, a science of completely generalized propositions? This sounds hi
 
 ### [Ms-101](/ms-101/#42r.2) <span class="fac">[42r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/42r.webp)</span>
 
-But now consider the propositions: “(∃φ,x) ․φ(x)” and “~(∃φ,x) . φ(x)”
+But now consider the propositions: “(∃φ,x) ․φ(x)” and “~⁠(∃φ,x) . φ(x)”
 
 Which of them is tautological, which contradictory?
 
@@ -542,7 +542,7 @@ Here I have regarded the relations of the elements of the proposition to their m
 
 16.10.1914
 
-But now it seems as though exactly the same grounds that I cited to show that “(∃x,φ) . φ(x)” _could_ not be false, as though these grounds also supported the view that “~ (∃x,φ) . φ(x)” could not be false; and here a fundamental mistake shows itself. For it is quite impossible to see why it should be the first proposition & not the second that is a tautology. Do not forget that the contradiction “p ∙ ~p” etc. etc. cannot be true either & yet is itself a logical construction.
+But now it seems as though exactly the same grounds that I cited to show that “(∃x,φ) . φ(x)” _could_ not be false, as though these grounds also supported the view that “~ (∃x,φ) . φ(x)” could not be false; and here a fundamental mistake shows itself. For it is quite impossible to see why it should be the first proposition & not the second that is a tautology. Do not forget that the contradiction “p ∙ ~p” etc. etc. cannot be true either & yet is itself a logical construction.
 
 ### [Ms-101](/ms-101/#47r.2) <span class="fac">[47r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/47r.webp)</span>
 
@@ -570,7 +570,12 @@ One can thus draw up a picture of the world without saying what represents what.
 
 Let us suppose, for example, that the world consisted of the things A and B and the property F, and that F(A) was the case and F(B) was not.
 
-We could also describe this world by means of the following propositions: (∃x,y) . (∃φ) . x ≠ y . φx․~φy. φu . φz ․⊃․ u = z (∃φ)․(ψ)․ψ = φ (∃x,y)․(z).z = x⌵z = y
+We could also describe this world by means of the following propositions:
+
+(∃x,y) . (∃φ) . x ≠ y . φx․~φy.\
+φu . φz ․⊃․ u = z\
+(∃φ)․(ψ)․ψ = φ\
+(∃x,y)․(z).z = x⌵z = y
 
 And here one also needs propositions of the kind exemplified by the last two just to be able to identify the objects.
 
@@ -580,7 +585,7 @@ From all this it follows, of course, that there _are completely general proposit
 
 ### [Ms-101](/ms-101/#49r.3+50r.1) <span class="fac">[49r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/49r.webp),[50r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/50r.webp)</span>
 
-Does the first proposition above, (∃x,y,φ) φx․~φy ∙ x ≠ y, not suffice? One can remove the difficulty of identification by describing the whole world in _one_ general proposition beginning “(∃x,y,z… φ,ψ…RSetc.)”, and then a logical product follows, etc.
+Does the first proposition above, (∃x,y,φ) φx․⁠~φy ∙ x ≠ y, not suffice? One can remove the difficulty of identification by describing the whole world in _one_ general proposition beginning “(∃x,y,z… φ,ψ…RSetc.)”, and then a logical product follows, etc.
 
 ### [Ms-101](/ms-101/#50r.2) <span class="fac">[50r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/50r.webp)</span>
 
@@ -634,7 +639,7 @@ The theory of logical depiction by language says – quite generally: in order f
 
 That which denies in “~p” is not the “~” before the “p” but what is common to all the signs that have the same meaning as “~p” in this notation; hence what is common to
 
-<img class="math math-block" src="../math/7f7ab3aed09b8ec2.svg" alt="\begin{array}{l} {\sim}p \\ {\sim}{\sim}{\sim}p \\ {\sim}p\vee{\sim}p \\ {\sim}p\cdot{\sim}p \\ \text{etc}.\text{etc}. \end{array}" style="display:block;width:4.720em;height:6.954em">
+<img class="math math-block" src="../math/101,53r-1.svg" alt="\begin{array}{l} {\sim}p \\ {\sim}{\sim}{\sim}p \\ {\sim}p\vee{\sim}p \\ {\sim}p\cdot{\sim}p \\ \text{etc}.\text{etc}. \end{array}" style="display:block;width:4.720em;height:6.954em">
 
 and the same holds for the notation for generality, etc..
 
@@ -662,13 +667,13 @@ Is Russell’s definition of zero not nonsensical? Can one speak at all of a cla
 
 ### [Ms-101](/ms-101/#55r.3) <span class="fac">[55r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/55r.webp)</span>
 
-0 = α̂ {(∃φ):(x)~φx ․α = û (φu)} Def
+0 = α̂ {(∃φ):(x)~φx ․⁠α = û (φu)} Def
 
-<img class="math math-block-part" src="../math/d8e7276b7144084c.svg" alt="1=" style="width:1.816em;height:0.697em;vertical-align:-0.003em"><img class="math math-block-part" src="../math/bc79307d6498c2c7.svg" alt="\hat{\alpha}\;\{(\exists\varphi)\mathbin{:}\mathbin{:}(\exists x)\cdot" style="width:7.013em;height:1.130em;vertical-align:-0.276em"><img class="math math-block-part" src="../math/ca36179956ee863a.svg" alt="\varphi x\cdot" style="width:1.862em;height:0.758em;vertical-align:-0.276em"><img class="math math-block-part" src="../math/ab2b80f5dbad5e5f.svg" alt="\varphi y\cdot" style="width:1.862em;height:0.758em;vertical-align:-0.276em"><img class="math math-block-part" src="../math/df74ab1429800978.svg" alt="\varphi z\supset&#95;{yz}" style="width:3.166em;height:0.895em;vertical-align:-0.345em"><img class="math math-block-part" src="../math/8c9529c539103a84.svg" alt="y=" style="width:1.816em;height:0.758em;vertical-align:-0.276em"><img class="math math-block-part" src="../math/e1d2cbd67d59d3c5.svg" alt="z:\alpha=" style="width:3.102em;height:0.493em;vertical-align:-0.011em"><img class="math math-block-part" src="../math/742e0e4fad53439c.svg" alt="\hat{u}(\varphi u)\}\;\text{Def}" style="width:4.877em;height:1.130em;vertical-align:-0.276em">
+<img class="math math-block-part" src="../math/101,55r-1.svg" alt="1=" style="width:1.816em;height:0.697em;vertical-align:-0.003em"><img class="math math-block-part" src="../math/101,55r-2.svg" alt="\hat{\alpha}\;\{(\exists\varphi)\mathbin{:}\mathbin{:}(\exists x)\cdot" style="width:7.013em;height:1.130em;vertical-align:-0.276em"><img class="math math-block-part" src="../math/101,55r-3.svg" alt="\varphi x\cdot" style="width:1.862em;height:0.758em;vertical-align:-0.276em"><img class="math math-block-part" src="../math/101,55r-4.svg" alt="\varphi y\cdot" style="width:1.862em;height:0.758em;vertical-align:-0.276em"><img class="math math-block-part" src="../math/101,55r-5.svg" alt="\varphi z\supset&#95;{yz}" style="width:3.166em;height:0.895em;vertical-align:-0.345em"><img class="math math-block-part" src="../math/101,55r-6.svg" alt="y=" style="width:1.816em;height:0.758em;vertical-align:-0.276em"><img class="math math-block-part" src="../math/101,55r-7.svg" alt="z:\alpha=" style="width:3.102em;height:0.493em;vertical-align:-0.011em"><img class="math math-block-part" src="../math/101,55r-8.svg" alt="\hat{u}(\varphi u)\}\;\text{Def}" style="width:4.877em;height:1.130em;vertical-align:-0.276em">
 
 [One could _avoid_ the equals sign inside the braces by writing
 
-0 = û (φu) {(∃φ) : (x)~φx}.]
+<img class="math math-block" src="../math/ms-101-55r-3.svg" alt="0=\widehat{\hat{u}\,(\varphi u)}\;\{(\exists\varphi):(x){\sim}\varphi x\}." style="display:block;width:12.114em;height:1.509em"><span class="post-block-punct">]</span>
 
 ### [Ms-101](/ms-101/#56r.1) <span class="fac">[56r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/56r.webp)</span>
 
@@ -676,7 +681,7 @@ The proposition must _contain the possibility of its truth_ (and so show it). Bu
 
 ### [Ms-101](/ms-101/#56r.2) <span class="fac">[56r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/56r.webp)</span>
 
-According to my definition of classes, (x).~ x̂(φx) is the statement that x̂(φx) is zero, and the definition of zero is then 0 = α̂ [(x).~α] Def.
+According to my definition of classes, (x).~ x̂(φx) is the statement that x̂(φx) is zero, and the definition of zero is then 0 = α̂ [(x).⁠~α] Def.
 
 ### [Ms-101](/ms-101/#56r.3) <span class="fac">[56r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/56r.webp)</span>
 
@@ -726,7 +731,7 @@ In order to recognize the sign in the sign one must consider its use.
 
 If we wanted to express what we express by “(x).φ(x)” by putting an index in front of “φ(x)”, say like this: “Allg.φ(x)”, it would not do (we should not know what was generalized).
 
-If we wanted to indicate it by an index attached to “x”, say like this: <img class="math math-inline math-stacked" src="../math/5910c6806b4514ed.svg" alt="\varphi({x}&#95;{A})" style="width:2.579em;height:0.940em;vertical-align:-0.276em"> it would not do either (in this way we should not know the scope of the generality.).
+If we wanted to indicate it by an index attached to “x”, say like this: <img class="math math-inline math-stacked" src="../math/101,59r-1.svg" alt="\varphi({x}&#95;{A})" style="width:2.579em;height:0.940em;vertical-align:-0.276em"> it would not do either (in this way we should not know the scope of the generality.).
 
 If we wanted to try putting a mark in the empty argument places, say like this: “(A,A)․ψ(A,A)”, it would not do (we could not establish the identity of the variables). All these modes of designation are inadequate _because they do not have the necessary logical properties_. None of those combinations of signs can depict the desired sense – in the way proposed.
 
@@ -856,7 +861,7 @@ The internal relation between the proposition & its meaning, the mode of designa
 
 ### [Ms-101](/ms-101/#67r.5+68r.1) <span class="fac">[67r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/67r.webp),[68r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/68r.webp)</span>
 
-One could construe two co-ordinates <img class="math math-inline math-stacked" src="../math/c35b9e7509c1d5ea.svg" alt="{a}&#95;{P}\;\&amp;{b}&#95;{P}" style="width:2.993em;height:0.885em;vertical-align:-0.152em"> as a proposition stating that the material point P is at the place (ab). And for this statement to be possible, the co-ordinates a & b must actually determine a place. For a statement to be possible, the logical co-ordinates must actually determine a logical place!
+One could construe two co-ordinates <img class="math math-inline" src="../math/ms-101-67r-coordinates.svg" alt="a&#95;P\;\&amp;\;b&#95;P" style="width:3.271em;height:0.885em;vertical-align:-0.152em"> as a proposition stating that the material point P is at the place (ab). And for this statement to be possible, the co-ordinates a & b must actually determine a place. For a statement to be possible, the logical co-ordinates must actually determine a logical place!
 
 ### [Ms-101](/ms-101/#68r.2) <span class="fac">[68r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/68r.webp)</span>
 
@@ -1172,7 +1177,7 @@ The propositional sign guarantees the possibility of the fact it represents (not
 
 ### [Ms-102](/ms-102/#20r.4+21r.1) <span class="fac">[20r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/20r.webp),[21r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/21r.webp)</span>
 
-For if the positive fact φa is given, then the _possibility_ of (x).φx, ~(∃x).φx, ~φ(a) etc. etc. is given too. (All logical constants are already contained in the elementary proposition.)
+For if the positive fact φa is given, then the _possibility_ of (x).φx, ~⁠(∃x).φx, ~φ(a) etc. etc. is given too. (All logical constants are already contained in the elementary proposition.)
 
 ### [Ms-102](/ms-102/#21r.2) <span class="fac">[21r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/21r.webp)</span>
 
@@ -1262,7 +1267,7 @@ Does not my study of sign-language correspond to the study of thought processes 
 
 11.11.1914
 
-Since “a = b” is not a proposition and “x = y” is not a function, a ‘class x̂ (x = x)’ is an absurdity, and so is the so-called null class. (Incidentally, one had always felt that wherever one resorted to x = x, a = a, etc. in constructing propositions, one was in all such cases cheating one’s way out of a difficulty; as when one said that “a exists” means “(∃x) x = a”.)
+Since “a = b” is not a proposition and “x = y” is not a function, a ‘class x̂ (x = x)’ is an absurdity, and so is the so-called null class. (Incidentally, one had always felt that wherever one resorted to x = x, a = a, etc. in constructing propositions, one was in all such cases cheating one’s way out of a difficulty; as when one said that “a exists” means “(∃x) x = a”.)
 
 _This is false: for the definition of the classes itself guarantees the existence of the actual functions._
 
@@ -1272,7 +1277,7 @@ If I now seem to assert a function of the null class, what I say is that this fu
 
 ### [Ms-102](/ms-102/#28r.2) <span class="fac">[28r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/28r.webp)</span>
 
-Is <img class="math math-inline math-stacked" src="../math/993c613682069638.svg" alt="x≠x\;.{≡}&#95;{x}.\;\varphi x" style="width:6.039em;height:0.926em;vertical-align:-0.276em"> identical with (x).~φx? Certainly!
+Is <img class="math math-inline math-stacked" src="../math/102,28r-1.svg" alt="x≠x\;.{≡}&#95;{x}.\;\varphi x" style="width:6.039em;height:0.926em;vertical-align:-0.276em"> identical with (x).~φx? Certainly!
 
 ### [Ms-102](/ms-102/#28r.3) <span class="fac">[28r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/28r.webp)</span>
 
@@ -1332,9 +1337,7 @@ This image is _very_ clear and ought to lead to a solution.
 
 Projection of the picture onto reality
 
-![](../graphics/102,32r-2.svg)
-
-Reality Model (picture)
+<img class="math math-block math-drawing" src="../math/ms-102-32r-projection-en.svg" alt="a — Reality, “a” — Model (picture)" style="display:block;width:15.250em;height:4.750em">
 
 (Maxwell’s method of mechanical models)
 
@@ -1366,7 +1369,7 @@ Introduction of the sign “0” to make decimal notation possible: the logical 
 
 Suppose “φ(a)” is true: what does it mean to say that ~φa is possible?
 
-(φa itself has the same meaning as ~(~φa).)
+(φa itself has the same meaning as ~⁠(~φa).)
 
 ### [Ms-102](/ms-102/#34r.4) <span class="fac">[34r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/34r.webp)</span>
 
@@ -1534,7 +1537,7 @@ What _can_ be shown cannot be said.
 
 ### [Ms-102](/ms-102/#46r.5+47r.1) <span class="fac">[46r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/46r.webp),[47r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/47r.webp)</span>
 
-I believe one could remove the equality sign from our notation altogether and indicate equality only by the sameness of the signs (and vice versa). Then, of course, φ(a, a) would not be a special case of (x,y)․φ(x,y), nor φa of (∃x,y)․φx․φy. But then instead of <img class="math math-inline" src="../math/62b9e8fb239113fb.svg" alt="\varphi x \cdot \varphi y \supset&#95;{x,y} x = y" style="width:7.616em;height:0.895em;vertical-align:-0.345em"> one could simply write ~(∃x,y) . φx․φy.
+I believe one could remove the equality sign from our notation altogether and indicate equality only by the sameness of the signs (and vice versa). Then, of course, φ(a, a) would not be a special case of (x,y)․φ(x,y), nor φa of (∃x,y)․φx․φy. But then instead of <img class="math math-inline" src="../math/102,47r-1.svg" alt="\varphi x \cdot \varphi y \supset&#95;{x,y} x = y" style="width:7.616em;height:0.895em;vertical-align:-0.345em"> one could simply write ~⁠(∃x,y) . φx․φy.
 
 ### [Ms-102](/ms-102/#47r.2) <span class="fac">[47r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/47r.webp)</span>
 
@@ -1544,7 +1547,9 @@ With this notation the pseudo-proposition (x)x = a or others like it would also 
 
 30.11.1914
 
-01.12.1914 The proposition says, as it were: this picture cannot (or can) represent a state of affairs in this way.
+01.12.1914
+
+The proposition says, as it were: this picture cannot (or can) represent a state of affairs in this way.
 
 ### [Ms-102](/ms-102/#48r.2) <span class="fac">[48r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/48r.webp)</span>
 
@@ -1556,7 +1561,7 @@ The point is precisely to establish what distinguishes the proposition from the 
 
 04.12.1914
 
-Let us look, for example, at the equation ~ ~p = p: together with others, it determines the sign for p by saying that this sign is something that “p” & “~~p” have in common. This gives that sign properties which reflect the fact that double denial is affirmation.
+Let us look, for example, at the equation ~ ~p = p: together with others, it determines the sign for p by saying that this sign is something that “p” & “~~p” have in common. This gives that sign properties which reflect the fact that double denial is affirmation.
 
 ### [Ms-102](/ms-102/#48r.4) <span class="fac">[48r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/48r.webp)</span>
 
@@ -1616,7 +1621,9 @@ One thing is certain: given these two equations, χ can no longer express affirm
 
 14.12.1914
 
-15.12.1914 It is obvious: we can introduce whatever written signs we like for the ab-functions; the actual sign will form automatically. And what properties will emerge of themselves in the process?
+15.12.1914
+
+It is obvious: we can introduce whatever written signs we like for the ab-functions; the actual sign will form automatically. And what properties will emerge of themselves in the process?
 
 ### [Ms-102](/ms-102/#55r.3) <span class="fac">[55r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/55r.webp)</span>
 
@@ -1706,7 +1713,9 @@ Could one not ask: what must be added to that metre rule for it to _say_ somethi
 
 14.01.1915
 
-15.01.1915 The propositional sign “p ⌵ q” is correct if p is the case, if q is the case and if both are the case; otherwise it is not correct: this seems infinitely simple; and the solution will be _that_ simple.
+15.01.1915
+
+The propositional sign “p ⌵ q” is correct if p is the case, if q is the case and if both are the case; otherwise it is not correct: this seems infinitely simple; and the solution will be _that_ simple.
 
 ### [Ms-102](/ms-102/#60r.2) <span class="fac">[60r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/60r.webp)</span>
 
@@ -1812,7 +1821,9 @@ The word is a probe; some words reach deep, some only a little way.
 
 An operation of course does not assert anything; only its result does, and this depends on its object.
 
-24.01.1915 The logical pseudo-functions _are_ operations.
+24.01.1915
+
+The logical pseudo-functions _are_ operations.
 
 ### [Ms-102](/ms-102/#65r.2) <span class="fac">[65r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/65r.webp)</span>
 
@@ -1970,7 +1981,7 @@ The subjective universe.
 
 Instead of carrying out the logical operations within the proposition on its constituent propositions, we can also co-ordinate _marks_ with them and operate with these. Then with _one_ propositional picture there is co-ordinated a constellation of marks connected with it in the most complicated way.
 
-<img class="math math-block-part" src="../math/ada027157276694f.svg" alt="(\stack{aRb}{p},\ " style="width:2.905em;height:2.371em;vertical-align:-0.962em"><img class="math math-block-part" src="../math/2ba0b3aaadd5ceff.svg" alt="\stack{cSd}{q},\ " style="width:2.370em;height:2.371em;vertical-align:-0.962em"><img class="math math-block-part" src="../math/7af1a1d83304527a.svg" alt="\stack{\varphi e}{r})\ ((p\vee" style="width:4.493em;height:1.853em;vertical-align:-0.695em"><img class="math math-block-part" src="../math/71630c22133d0b38.svg" alt="q)\cdot" style="width:1.611em;height:0.940em;vertical-align:-0.276em"><img class="math math-block-part" src="../math/2fd50930d28f27f0.svg" alt="r:\supset:" style="width:2.223em;height:0.600em;vertical-align:-0.050em"><img class="math math-block-part" src="../math/15a967fe3c4fcdcf.svg" alt="q\cdot r\equiv" style="width:2.892em;height:0.776em;vertical-align:-0.276em"><img class="math math-block-part" src="../math/dac199db5ff377af.svg" alt="p\vee r)" style="width:2.517em;height:0.940em;vertical-align:-0.276em">
+<img class="math math-block-part" src="../math/102,73r-1.svg" alt="(\stack{aRb}{p},\ " style="width:2.905em;height:2.371em;vertical-align:-0.962em"><img class="math math-block-part" src="../math/102,73r-2.svg" alt="\stack{cSd}{q},\ " style="width:2.370em;height:2.371em;vertical-align:-0.962em"><img class="math math-block-part" src="../math/102,73r-3.svg" alt="\stack{\varphi e}{r})\ ((p\vee" style="width:4.493em;height:1.853em;vertical-align:-0.695em"><img class="math math-block-part" src="../math/102,73r-4.svg" alt="q)\cdot" style="width:1.611em;height:0.940em;vertical-align:-0.276em"><img class="math math-block-part" src="../math/102,73r-5.svg" alt="r:\supset:" style="width:2.223em;height:0.600em;vertical-align:-0.050em"><img class="math math-block-part" src="../math/102,73r-6.svg" alt="q\cdot r\equiv" style="width:2.892em;height:0.776em;vertical-align:-0.276em"><img class="math math-block-part" src="../math/102,73r-7.svg" alt="p\vee r)" style="width:2.517em;height:0.940em;vertical-align:-0.276em">
 
 ### [Ms-102](/ms-102/#73r.2) <span class="fac">[73r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/73r.webp)</span>
 
@@ -2254,7 +2265,9 @@ _But_ does this not already presuppose that the class of all propositions is giv
 
 10.05.1915
 
-11.05.1915 Is the logical sum of two tautologies a tautology in the first sense? Is there really the duality: tautology – contradiction?
+11.05.1915
+
+Is the logical sum of two tautologies a tautology in the first sense? Is there really the duality: tautology – contradiction?
 
 ### [Ms-102](/ms-102/#92r.3) <span class="fac">[92r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/92r.webp)</span>
 
@@ -2268,7 +2281,7 @@ The general concept of depiction and _that_ of co-ordinates.
 
 ### [Ms-102](/ms-102/#93r.2) <span class="fac">[93r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/93r.webp)</span>
 
-Supposing the expression “~(∃x) x = x” were a proposition, namely something like “There are no things”, it would be very surprising that, in order to express this proposition in symbols, we should have to use a relation ( = ) that the proposition does not really speak of at all.
+Supposing the expression “~⁠(∃x) x = x” were a proposition, namely something like “There are no things”, it would be very surprising that, in order to express this proposition in symbols, we should have to use a relation ( = ) that the proposition does not really speak of at all.
 
 ### [Ms-102](/ms-102/#93r.3) <span class="fac">[93r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/93r.webp)</span>
 
@@ -2340,7 +2353,9 @@ If there were propositions that asserted the existence of prototypes, they would
 
 17.05.1915
 
-18.05.1915 The possibility of all similes, of all the imagery of our language, rests on the logic of representation.
+18.05.1915
+
+The possibility of all similes, of all the imagery of our language, rests on the logic of representation.
 
 ### [Ms-102](/ms-102/#99r.3+100r.1) <span class="fac">[99r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/99r.webp),[100r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/100r.webp)</span>
 
@@ -2370,7 +2385,7 @@ We could present spatially a situation which contradicted the laws of physics, b
 
 22.05.1915
 
-The mathematical notation for infinite series such as <img class="math math-inline math-stacked" src="../math/f7c97e70028b3c7f.svg" alt="\text{„}1+" style="width:2.204em;height:0.847em;vertical-align:-0.153em"><img class="math math-inline math-stacked" src="../math/cbfbd624f2007189.svg" alt="\frac{x}{1!}+" style="width:2.195em;height:1.083em;vertical-align:-0.349em"><img class="math math-inline math-stacked" src="../math/6e485f9c661c95d4.svg" alt="\frac{x^{2}}{2!}+....\text{”}" style="width:4.029em;height:1.344em;vertical-align:-0.348em"> _with the dots_ is an example of that extended generality. A law is given, and the terms that are written down serve as an illustration.
+The mathematical notation for infinite series such as <img class="math math-inline" src="../math/ms-102-101r-series.svg" alt="\text{„}1+\frac{x}{1!}+\frac{x^{2}}{2!}+....\text{”}" style="width:8.428em;height:1.344em;vertical-align:-0.348em"> _with the dots_ is an example of that extended generality. A law is given, and the terms that are written down serve as an illustration.
 
 Thus one could write “f(x).f(y) ‥‥” instead of (x) fx.
 
@@ -2728,7 +2743,7 @@ The proposition says that it is: _like this_, and not: _like that_. It represent
 
 ### [Ms-102](/ms-102/#128r.2) <span class="fac">[128r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/128r.webp)</span>
 
-<img class="math math-block" src="../math/978ce8688d02cf19.svg" alt="\begin{array}{c|c|c} {\sim}p &amp; p&#95;{\circ} &amp; {\sim}p \\ \hline {\sim}q &amp; q&#95;{\circ} &amp; {\sim}q \\ \hline {\sim}r &amp; r&#95;{\circ} &amp; {\sim}r \\ \hline {\sim}s &amp; s&#95;{\circ} &amp; {\sim}s \end{array}" style="display:block;width:6.578em;height:5.712em">
+<img class="math math-block math-drawing" src="../math/ms-102-128r-negations.svg" alt="~p — p — ~p, ~q — q — ~q, ~r — r — ~r, ~s — s — ~s" style="display:block;width:9.150em;height:6.250em">
 
 The possibility of “p⌵q” when “p” is given is a possibility along a different dimension from the impossibility of “~p”.
 
@@ -2834,7 +2849,7 @@ It follows from the last explanation of denial that all propositions that depend
 
 ### [Ms-102](/ms-102/#135r.3+136r.1) <span class="fac">[135r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/135r.webp),[136r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/136r.webp)</span>
 
-But since I can all the same write down p⌵~p and p․~p, especially in combination with other propositions, it must be made clear what role these pseudo-propositions play, particularly in those combinations. For they are of course not to be treated as a wholly meaningless appendage – like a meaningless name, for instance. Rather, they belong to the symbolism – like “0” in arithmetic.
+But since I can all the same write down p⌵~p and p․⁠~p, especially in combination with other propositions, it must be made clear what role these pseudo-propositions play, particularly in those combinations. For they are of course not to be treated as a wholly meaningless appendage – like a meaningless name, for instance. Rather, they belong to the symbolism – like “0” in arithmetic.
 
 ### [Ms-102](/ms-102/#136r.2) <span class="fac">[136r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/136r.webp)</span>
 
@@ -2852,7 +2867,7 @@ The opposite of “p․~p” follows from all propositions; does this amount to 
 
 ### [Ms-102](/ms-102/#137r.2) <span class="fac">[137r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/137r.webp)</span>
 
-<img class="math math-block" src="../math/c5e439407a10053c-en.svg" alt="\text{Contradiction}\,\vert\underline{\hspace{6em}}\underset{\text{Proposition}}{\underline{\circ}}\underline{\hspace{6em}}\vert\,\text{Tautology}" style="display:block;width:27.523em;height:1.826em">
+<img class="math math-block math-drawing" src="../math/ms-102-137r-positions-en.svg" alt="Contradiction  ├────○────┤  Tautology  /  ○ Proposition" style="display:block;width:18.850em;height:2.600em">
 
 ### [Ms-102](/ms-102/#137r.3) <span class="fac">[137r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/137r.webp)</span>
 
@@ -2866,7 +2881,7 @@ We said: If p follows from q but q does not follow from p, then q says more than
 
 12.06.1915
 
-One could really ask of every proposition: What does it mean if it is true, what does it mean if it is false? Now p․~p is, by assumption, only ever false, and so this means nothing; and one cannot even ask how much it means if it is true.
+One could really ask of every proposition: What does it mean if it is true, what does it mean if it is false? Now p․⁠~p is, by assumption, only ever false, and so this means nothing; and one cannot even ask how much it means if it is true.
 
 ### [Ms-102](/ms-102/#138r.3+139r.1) <span class="fac">[138r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/138r.webp),[139r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/139r.webp)</span>
 
@@ -3336,7 +3351,9 @@ The name gathers its whole complex meaning into one.
 
 07.04.1916
 
-15.04.1916 Only that which we ourselves construct can we foresee!
+15.04.1916
+
+Only that which we ourselves construct can we foresee!
 
 ### [Ms-103](/ms-103/#1r.2) <span class="fac">[1r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/1r.webp)</span>
 
@@ -3368,7 +3385,7 @@ Suppose _all_ simple propositions were given me: then one can simply ask: what p
 
 ### [Ms-103](/ms-103/#2r.5+3r.1) <span class="fac">[2r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/2r.webp),[3r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/3r.webp)</span>
 
-<img class="math math-block" src="../math/2f71e163b68f4607.svg" alt="\begin{array}{l} (p):p=aRx\cdot xRy\ldots zRb \\ (p):p=aRx \\ F(\hat{x}(\varphi x))\;.=.\;\varphi\equiv\psi\supset&#95;{\psi}F\psi \\ \phi\equiv\psi\;.\supset&#95;{\psi}.\;[F(\hat{x}(\psi x))=\psi\equiv\chi\supset&#95;{\chi}F\chi]= \\ =[F(\hat{x}(\psi x))=t\,\varepsilon\,\hat{z}(\phi z)\equiv&#95;{t}\chi t\supset&#95;{\chi}F\chi] \end{array}" style="display:block;width:18.903em;height:7.464em">
+<img class="math math-block" src="../math/103,2r-1.svg" alt="\begin{array}{l} (p):p=aRx\cdot xRy\ldots zRb \\ (p):p=aRx \\ F(\hat{x}(\varphi x))\;.=.\;\varphi\equiv\psi\supset&#95;{\psi}F\psi \\ \phi\equiv\psi\;.\supset&#95;{\psi}.\;[F(\hat{x}(\psi x))=\psi\equiv\chi\supset&#95;{\chi}F\chi]= \\ =[F(\hat{x}(\psi x))=t\,\varepsilon\,\hat{z}(\phi z)\equiv&#95;{t}\chi t\supset&#95;{\chi}F\chi] \end{array}" style="display:block;width:18.903em;height:7.464em">
 
 ### [Ms-103](/ms-103/#3r.2) <span class="fac">[3r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/3r.webp)</span>
 
@@ -3444,7 +3461,7 @@ And they both are right and wrong. But the ancients are clearer, in so far as th
 
 11.05.1916
 
-❘p ❘(a,a)
+❘p       ❘(a,a)
 
 There are, after all, operations with two bases too. And the ‘ ❘ ’ operation is of this kind.
 
@@ -3678,7 +3695,9 @@ For if the elementary propositions are given, then _all_ elementary propositions
 
 12.07.1916
 
-13.07.1916 Again and again one feels that the elementary proposition too speaks of all objects. (∃x) . φx . x = a
+13.07.1916
+
+Again and again one feels that the elementary proposition too speaks of all objects. (∃x) . φx . x = a
 
 ### [Ms-103](/ms-103/#23r.4+24r.1) <span class="fac">[23r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/23r.webp),[24r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/24r.webp)</span>
 
@@ -3944,7 +3963,9 @@ The I is not an object.
 
 08.08.1916
 
-11.08.1916 I stand in an objective relation to every object. Not to the I.
+11.08.1916
+
+I stand in an objective relation to every object. Not to the I.
 
 ### [Ms-103](/ms-103/#43r.1) <span class="fac">[43r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/43r.webp)</span>
 
@@ -4010,7 +4031,9 @@ An operation and a formal series are equivalents.
 
 19.08.1916
 
-29.08.1916 The question is whether the usual small number of fundamental operations suffices to generate all possible operations.
+29.08.1916
+
+The question is whether the usual small number of fundamental operations suffices to generate all possible operations.
 
 ### [Ms-103](/ms-103/#48r.2) <span class="fac">[48r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/48r.webp)</span>
 
@@ -4588,7 +4611,9 @@ All operations are composed of the fundamental operations.
 
 27.11.1916
 
-28.11.1916 Either a fact is contained in another fact, or it is independent of it.
+28.11.1916
+
+Either a fact is contained in another fact, or it is independent of it.
 
 ### [Ms-103](/ms-103/#87r.3) <span class="fac">[87r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/87r.webp)</span>
 

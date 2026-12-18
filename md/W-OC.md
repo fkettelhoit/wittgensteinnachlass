@@ -1662,7 +1662,7 @@ M. wollte ein Beispiel dafür geben, daß man Sätze über physikalische Gegenst
 
 ### [Ms-175](/ms-175/#67r.2) <span class="fac">[67r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/67r.webp)</span>
 
-<span class="series-number">393</span> Der Satz “Ich weiß, daß das ein Baum ist” könnte, wenn er außerhalb seines Sprachspiels gesagt wird, auch ein Zitat (aus einer deutschen Sprachlehre etwa sein. – “Aber wenn ich ihn nun _meine_, während ich ihn spreche?” Das alte Mißverständnis das Wort “meinen” betreffend.
+<span class="series-number">393</span> Der Satz “Ich weiß, daß das ein Baum ist” könnte, wenn er außerhalb seines Sprachspiels gesagt wird, auch ein Zitat (aus einer deutschen Sprachlehre etwa) sein. – “Aber wenn ich ihn nun _meine_, während ich ihn spreche?” Das alte Mißverständnis das Wort “meinen” betreffend.
 
 ### [Ms-175](/ms-175/#67r.3+67v.1) <span class="fac">[67r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/67r.webp),[67v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/67v.webp)</span>
 
@@ -2872,7 +2872,9 @@ Aber das stimmt nicht. Ich könnte z.B. gleich nach Tisch, ohne es zu wissen, ei
 
 ### [Ms-177](/ms-177/#8v.2+9r.1) <span class="fac">[8v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-177/8v.webp),[9r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-177/9r.webp)</span>
 
-<span class="series-number">669</span> Der Satz “Ich kann mich darin nicht irren” wird sicher in der Praxis gebraucht. Man könnte aber bezweifeln, ob er dann in ganz strengem Sinne zu verstehen ist, oder ob er eher eine Übertreibung ist, die vielleicht nur zum Zweck der Überredung gebraucht wird. 27.04.1951
+<span class="series-number">669</span> Der Satz “Ich kann mich darin nicht irren” wird sicher in der Praxis gebraucht. Man könnte aber bezweifeln, ob er dann in ganz strengem Sinne zu verstehen ist, oder ob er eher eine Übertreibung ist, die vielleicht nur zum Zweck der Überredung gebraucht wird.
+
+27.04.1951
 
 ### [Ms-177](/ms-177/#9r.2) <span class="fac">[9r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-177/9r.webp)</span>
 

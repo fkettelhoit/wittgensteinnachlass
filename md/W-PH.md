@@ -10,7 +10,7 @@
 
 ### [Ts-213](/ts-213/#405r.1) <span class="fac">[405r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/405r.webp)</span>
 
-**_**Philosophie**._**
+**_Philosophie._**
 
 ### [Ts-213](/ts-213/#406r.1) <span class="fac">[406r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/406r.webp)</span>
 
@@ -180,7 +180,9 @@ Eine philosophische Frage ist ähnlich der, nach der Verfassung einer bestimmten
 
 ### [Ts-213](/ts-213/#415r.4+416r.1) <span class="fac">[415r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/415r.webp),[416r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/416r.webp)</span>
 
-Wenn man die Philosophie fragt: “_was ist_ – z.B. – Substanz?” so wird um eine Regel gebeten. Eine allgemeine Regel, die für das Wort “Substanz” _gilt_, d.h.: nach welcher ich zu spielen entschlossen bin. – Ich will sagen: die Frage “was ist …” bezieht sich nicht auf einen besonderen – praktischen – Fall, sondern wir fragen sie von unserem Schreibtisch aus. Erinnere Dich nur an den Fall des Gesetzes der Identität, um zu sehen, daß es sich bei der Erledigung einer philosophischen Schwierigkeit nicht um das Aussprechen neuer Wahrheiten über den Gegenstand der Untersuchung (der Identität) handelt. Die Schwierigkeit besteht nur darin, zu verstehen, was uns die Festsetzung einer Regel hilft. Warum die uns beruhigt, nachdem wir so _schwer_ beunruhigt waren. Was uns beruhigt ist offenbar, daß wir ein System sehen, das diejenigen Gebilde (_systematisch_) ausschließt, die uns immer beunruhigt haben, mit denen wir nichts anzufangen wußten und die wir doch respektieren zu müssen glaubten. Ist die Festsetzung einer solchen grammatischen Regel in dieser Beziehung nicht wie die Entdeckung einer Erklärung in der Physik? z.B., des Kopernikanischen Systems? Eine Ähnlichkeit ist vorhanden. – Das Seltsame an der philosophischen Beunruhigung und ihrer Lösung _möchte scheinen_, daß sie ist, wie die _Qual_ des Asketen, der, eine schwere Kugel unter Stöhnen stemmend, da stand und den ein Mann erlöste, indem er ihm sagte: “laß' sie fallen”. Man fragt sich: Wenn Dich diese Sätze beunruhigen, Du nichts mit ihnen anzufangen wußtest, warum ließest Du sie nicht schon früher fallen, was hat Dich daran gehindert? Nun, ich glaube, es war das falsche System, dem er sich anbequemen zu müssen glaubte, etc.. Henne & Kreidestrich
+Wenn man die Philosophie fragt: “_was ist_ – z.B. – Substanz?” so wird um eine Regel gebeten. Eine allgemeine Regel, die für das Wort “Substanz” _gilt_, d.h.: nach welcher ich zu spielen entschlossen bin. – Ich will sagen: die Frage “was ist …” bezieht sich nicht auf einen besonderen – praktischen – Fall, sondern wir fragen sie von unserem Schreibtisch aus. Erinnere Dich nur an den Fall des Gesetzes der Identität, um zu sehen, daß es sich bei der Erledigung einer philosophischen Schwierigkeit nicht um das Aussprechen neuer Wahrheiten über den Gegenstand der Untersuchung (der Identität) handelt. Die Schwierigkeit besteht nur darin, zu verstehen, was uns die Festsetzung einer Regel hilft. Warum die uns beruhigt, nachdem wir so _schwer_ beunruhigt waren. Was uns beruhigt ist offenbar, daß wir ein System sehen, das diejenigen Gebilde (_systematisch_) ausschließt, die uns immer beunruhigt haben, mit denen wir nichts anzufangen wußten und die wir doch respektieren zu müssen glaubten. Ist die Festsetzung einer solchen grammatischen Regel in dieser Beziehung nicht wie die Entdeckung einer Erklärung in der Physik? z.B., des Kopernikanischen Systems? Eine Ähnlichkeit ist vorhanden. – Das Seltsame an der philosophischen Beunruhigung und ihrer Lösung _möchte scheinen_, daß sie ist, wie die _Qual_ des Asketen, der, eine schwere Kugel unter Stöhnen stemmend, da stand und den ein Mann erlöste, indem er ihm sagte: “laß' sie fallen”. Man fragt sich: Wenn Dich diese Sätze beunruhigen, Du nichts mit ihnen anzufangen wußtest, warum ließest Du sie nicht schon früher fallen, was hat Dich daran gehindert? Nun, ich glaube, es war das falsche System, dem er sich anbequemen zu müssen glaubte, etc..
+
+Henne & Kreidestrich
 
 ### [Ts-213](/ts-213/#416r.2) <span class="fac">[416r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/416r.webp)</span>
 
@@ -434,7 +436,7 @@ Wenn die Philosophen ein Wort gebrauchen und nach seiner Bedeutung forschen, mu�
 
 ### [Ts-213](/ts-213/#431r.2) <span class="fac">[431r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/431r.webp)</span>
 
-Die eigentliche Entdeckung ist die, die mich fähig macht, mit dem Philosophieren aufzuhören, wann ich will. Die die Philosophie zur Ruhe bringt, so daß sie nicht mehr von Fragen gepeitscht ist, die _sie selbst_ in Frage stellen. Sondern es wird jetzt an Beispielen eine Methode gezeigt, und die Reihe dieser Beispiele kann man abbrechen
+Die eigentliche Entdeckung ist die, die mich fähig macht, mit dem Philosophieren aufzuhören, wann ich will. Die die Philosophie zur Ruhe bringt, so daß sie nicht mehr von Fragen gepeitscht ist, die _sie selbst_ in Frage stellen. Sondern es wird jetzt an Beispielen eine Methode gezeigt, und die Reihe dieser Beispiele kann man abbrechen.
 
 ### [Ts-213](/ts-213/#431r.3) <span class="fac">[431r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/431r.webp)</span>
 

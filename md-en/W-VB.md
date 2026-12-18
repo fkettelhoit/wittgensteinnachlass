@@ -818,7 +818,11 @@ Election by grace: One may write like this only when undergoing the most terribl
 
 01.10.1937
 
-Russell often said in the course of our conversations: “Logic 's hell!” – And this expresses _completely_ what we felt when thinking about the logical problems; namely, their immense difficulty. Their hardness – their hardness & _smoothness_. I believe the main reason for this feeling was the fact that any new phenomenon of language that one might think of later could prove the earlier explanation to be unusable. But that is the difficulty in which Socrates becomes involved when he tries to define concepts. Again & again, an application of the word appears that does not seem to be compatible with the concept to which other applications have led us. One says: surely it _is_ not so! – but it _is_ so! – & can do nothing but keep repeating these opposites to oneself.
+Russell often said in the course of our conversations: “Logic 's hell!” – And this expresses _completely_ what we felt when thinking about the logical problems; namely, their immense difficulty. Their hardness – their hardness & _smoothness_.
+
+I believe the main reason for this feeling was the fact that any new phenomenon of language that one might think of later could prove the earlier explanation to be unusable.
+
+But that is the difficulty in which Socrates becomes involved when he tries to define concepts. Again & again, an application of the word appears that does not seem to be compatible with the concept to which other applications have led us. One says: surely it _is_ not so! – but it _is_ so! – & can do nothing but keep repeating these opposites to oneself.
 
 ### [Ms-119](/ms-119/#71.2+72.1) <span class="fac">[71\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-119/71.webp),[72\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-119/72.webp)</span>
 
@@ -874,7 +878,7 @@ It is impossible to write more truthfully about oneself than one _is_! That is t
 
 ### [Ms-120](/ms-120/#54r.2+54v.1+55r.1+55v.1) <span class="fac">[54r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-120/54r.webp),[54v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-120/54v.webp),[55r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-120/55r.webp),[55v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-120/55v.webp)</span>
 
-A great blessing for me to be able to work _today_. But I forget all blessings so easily! I read: “No one can call Jesus Lord except by the Holy Spirit.” – And it is true: I cannot call him _Lord_; because it doesn’t mean anything to me. I could call him ‘the model’, yes ‘God’ or actually: I can understand when he is called that; but I cannot utter the word “Lord” with sense. _Because I do not believe_ that he will come to judge me; because it means nothing to me. And that could only mean something to me if I lived _completely_ differently. What inclines even me to believe in the resurrection of Christ? I am, as it were, toying with the thought. – If he did not rise, then he has decayed in the grave, like every human being. _He is dead & decayed._ Then he is a teacher, like any other & can no longer _help_; & we are again orphaned & alone. And we can be content with wisdom & speculation. We are, as it were, in a hell where we can only dream & are shut off from heaven, as it were, by a ceiling. But if I am to be _truly_ redeemed, – then I need _certainty_ – not wisdom, dreams, speculation – and this certainty is faith. And faith is faith in what my _heart_, my _soul_ needs, not my speculative intellect. Because my soul, with its passions, as it were with its flesh & blood, must be redeemed, not my abstract mind. One might perhaps say: Only _love_ can believe the resurrection. Or: It is _love_ that believes the resurrection. One could say: Redeeming love also believes in the resurrection; also clings to the resurrection. What combats doubt is, as it were, _redemption_. Clinging to _it_ must be clinging to this faith. ⋎ That is, be redeemed first & cling to your redemption (hold on to your redemption) – then you will see that you cling to this faith. This can only happen if you no longer rest on this earth, but hang from heaven. Then _everything_ is different and it is ‘no wonder’ if you can then do what you cannot do now. To look at, of course, the one who hangs is like the one who stands, but the play of forces in him is quite different & he can therefore do quite different things from the one who stands.)
+A great blessing for me to be able to work _today_. But I forget all blessings so easily! I read: “No one can call Jesus Lord except by the Holy Spirit.” – And it is true: I cannot call him _Lord_; because it doesn’t mean anything to me. I could call him ‘the model’, yes ‘God’ or actually: I can understand when he is called that; but I cannot utter the word “Lord” with sense. _Because I do not believe_ that he will come to judge me; because it means nothing to me. And that could only mean something to me if I lived _completely_ differently. What inclines even me to believe in the resurrection of Christ? I am, as it were, toying with the thought. – If he did not rise, then he has decayed in the grave, like every human being. _He is dead & decayed._ Then he is a teacher, like any other & can no longer _help_; & we are again orphaned & alone. And we can be content with wisdom & speculation. We are, as it were, in a hell where we can only dream & are shut off from heaven, as it were, by a ceiling. But if I am to be _truly_ redeemed, – then I need _certainty_ – not wisdom, dreams, speculation – and this certainty is faith. And faith is faith in what my _heart_, my _soul_ needs, not my speculative intellect. Because my soul, with its passions, as it were with its flesh & blood, must be redeemed, not my abstract mind. One might perhaps say: Only _love_ can believe the resurrection. Or: It is _love_ that believes the resurrection. One could say: Redeeming love also believes in the resurrection; also clings to the resurrection. What combats doubt is, as it were, _redemption_. Clinging to _it_ must be clinging to this faith. ⋎ That is, be redeemed first & cling to your redemption (hold on to your redemption) – then you will see that you cling to this faith. This can only happen if you no longer rest on this earth, but hang from heaven. Then _everything_ is different and it is ‘no wonder’ if you can then do what you cannot do now. (To look at, of course, the one who hangs is like the one who stands, but the play of forces in him is quite different & he can therefore do quite different things from the one who stands.)
 
 ### [Ms-120](/ms-120/#56v.2) <span class="fac">[56v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-120/56v.webp)</span>
 
@@ -901,11 +905,8 @@ Nothing is so difficult as not deceiving oneself.
 Longfellow:
 
 In the elder days of art,\
-
 Builders wrought with greatest care\
-
 Each minute & unseen part,\
-
 For the gods are everywhere.
 
 (Could serve as a motto for me.)
@@ -1194,10 +1195,6 @@ Clouds cannot be _built_. And that is why the future we _dream of_ will never co
 
 Before one had an aeroplane, one dreamed of aeroplanes & what the world would look like with them. But, just as reality bore no resemblance whatsoever to this dream, one has absolutely no reason to believe that reality will develop into what one dreams. For our dreams are full of trifles, like paper hats & costumes.
 
-![](../graphics/125,4v-1.svg)
-
-![](../graphics/125,4v-2.svg)
-
 ### [Ms-125](/ms-125/#23r.2) <span class="fac">[23r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/23r.webp)</span>
 
 The popular science writings of our scientists do not express (hard) work, but rather resting on their laurels.
@@ -1256,7 +1253,7 @@ Imagine that someone 2000 years ago invented the _form_
 
 ![](../graphics/127,27.svg)
 
-& said that it would one day be the form of an instrument of locomotion. Or perhaps: suppose someone had constructed the complete _mechanism_ of the steam engine, without the slightest idea of how it could be used as a motor
+& said that it would one day be the form of an instrument of locomotion. Or perhaps: suppose someone had constructed the complete _mechanism_ of the steam engine, without the slightest idea of how it could be used as a motor.
 
 ### [Ms-127](/ms-127/#70.3) <span class="fac">[70\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/70.webp)</span>
 
@@ -1594,7 +1591,7 @@ It is one thing to sow in thought, another to reap in thought.
 
 ### [Ms-132](/ms-132/#62.1) <span class="fac">[62\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-132/62.webp)</span>
 
-The last two bars of the “Death & the Maiden” theme, the <img class="math math-inline" src="../math/457e26494f8272d7.svg" alt="\sim" style="width:0.758em;height:0.174em;vertical-align:0.163em">; one can initially think that this figure is conventional, ordinary, until one understands its deeper expression. That is, until one understands that the ordinary is here full of sense.
+The last two bars of the “Death & the Maiden” theme, the <img class="math math-inline" src="../math/132,62-1.svg" alt="\sim" style="width:0.758em;height:0.174em;vertical-align:0.163em">; one can initially think that this figure is conventional, ordinary, until one understands its deeper expression. That is, until one understands that the ordinary is here full of sense.
 
 ### [Ms-132](/ms-132/#62.2+63.1) <span class="fac">[62\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-132/62.webp),[63\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-132/63.webp)</span>
 
@@ -1648,9 +1645,7 @@ I believe that Bacon was not a _sharp thinker_. He had great, one might say broa
 
 ### [Ms-133](/ms-133/#2r.2+2v.1) <span class="fac">[2r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-133/2r.webp),[2v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-133/2v.webp)</span>
 
-One does not _have to_ regard madness as a disease. Why not as a sudden—more or _less_ sudden—change in character? Every person is (or most people are) mistrustful, & perhaps more so towards relatives than towards others. Does this mistrust have a reason? Yes & no. One can give reasons for it, but they
-
-are not conclusive. Why shouldn’t a person suddenly become _much_ more mistrustful of people? Why not _much_ more reserved? or devoid of affection? Don’t people also become this way in the ordinary course of events? – Where is the boundary here between wanting & being able? Do I no longer _want_ to communicate with anyone, or _can_ I not? If so much can lose its appeal, why not everything? If a person is cunning even in ordinary life, why shouldn’t he – & _perhaps_ suddenly – become _much_ more cunning? And _much_ more inaccessible.
+One does not _have to_ regard madness as a disease. Why not as a sudden—more or _less_ sudden—change in character? Every person is (or most people are) mistrustful, & perhaps more so towards relatives than towards others. Does this mistrust have a reason? Yes & no. One can give reasons for it, but they are not conclusive. Why shouldn’t a person suddenly become _much_ more mistrustful of people? Why not _much_ more reserved? or devoid of affection? Don’t people also become this way in the ordinary course of events? – Where is the boundary here between wanting & being able? Do I no longer _want_ to communicate with anyone, or _can_ I not? If so much can lose its appeal, why not everything? If a person is cunning even in ordinary life, why shouldn’t he – & _perhaps_ suddenly – become _much_ more cunning? And _much_ more inaccessible.
 
 ### [Ms-133](/ms-133/#4r.3) <span class="fac">[4r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-133/4r.webp)</span>
 
@@ -2162,7 +2157,7 @@ The honest religious thinker is like a tightrope walker. To all appearances he w
 
 ### [Ms-137](/ms-137/#70b.2) <span class="fac">[70b\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/70b.webp)</span>
 
-Firm belief. (In a promise, for example.) Is it less certain than the conviction of a mathematical truth? – But does this make the language-games more similar!
+Firm belief. (In a promise, for example.) Is it less certain than the conviction of a mathematical truth? – (But does this make the language-games more similar!)
 
 ### [Ms-137](/ms-137/#71a.3) <span class="fac">[71a\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/71a.webp)</span>
 

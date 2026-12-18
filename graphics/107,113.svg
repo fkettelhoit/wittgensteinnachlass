@@ -8,7 +8,7 @@
    version="1.1"
    id="svg5"
    inkscape:version="1.2.1 (9c6d41e410, 2022-07-14)"
-   sodipodi:docname="107,113_new.svg"
+   sodipodi:docname="107,113.svg"
    xml:space="preserve"
    inkscape:export-filename="107,113.png"
    inkscape:export-xdpi="600"
@@ -20,7 +20,7 @@
    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
    xmlns:cc="http://creativecommons.org/ns#"
    xmlns:dc="http://purl.org/dc/elements/1.1/"><title
-     id="title11">Ms-107,113</title><sodipodi:namedview
+     id="title11">Ms-107,113</title><desc>Adapted for Ms-107,113. Stopped the lines before the brace and cleared the first letter of the caption. Source drawing: Ms-107,113. See the original attribution below.</desc><sodipodi:namedview
      id="namedview7"
      pagecolor="#ffffff"
      bordercolor="#111111"
@@ -134,7 +134,7 @@
          id="path937"
          sodipodi:nodetypes="cc" /><path
          style="fill:none;stroke:#000000;stroke-width:0.449791;stroke-linecap:butt;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1"
-         d="M 2.5626493,139.69566 H 24.668293"
+         d="M 2.5626493,139.69566 H 31.32"
          id="path956"
          sodipodi:nodetypes="cc" /><path
          style="fill:none;stroke:#000000;stroke-width:0.3175;stroke-linecap:butt;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1"
@@ -238,7 +238,7 @@
            d="M144.1237 416.7232 144.2357 417.4112 144.3957 417.4112 146.4598 416.4834 146.5078 416.4674C146.6038 416.4675 146.6358 416.6115 146.6358 416.9955L146.6357 424.7554C146.6357 425.5874 146.4597 425.7634 145.5956 425.8113L144.6996 425.8592L144.6996 426.3392C145.5796 426.3073 146.4597 426.2914 147.3397 426.2915C148.1717 426.2916 149.0198 426.3077 149.8518 426.3398L149.8518 425.8598L149.0198 425.8117C148.1397 425.7636 147.9797 425.5876 147.9797 424.7556L147.9799 415.2676L147.7559 415.1876C146.7158 415.7315 145.5798 416.2113 144.1237 416.7232Z"
            style="font-weight:normal;font-family:'TeX Gyre Pagella';-inkscape-font-specification:'TeX Gyre Pagella';fill-rule:nonzero"
            id="path6809" /></g><g
-         transform="matrix(0.26458333,0,0,0.26458333,5.2090063,27.079393)"
+         transform="translate(6.9 0) matrix(0.26458333,0,0,0.26458333,5.2090063,27.079393)"
          id="text4140"
          style="font-weight:bold;font-size:16px;line-height:1.25;font-family:'TeX Gyre Pagella';-inkscape-font-specification:'TeX Gyre Pagella';white-space:pre;shape-inside:url(#rect4142);shape-padding:0.952871;display:inline"><path
            d="M77.6168 421.1072C77.6167 422.9792 77.9527 424.5952 78.5127 425.3793C79.0727 426.1633 79.9688 426.6114 80.9608 426.6116C83.3769 426.6118 84.593 424.532 84.593 420.436C84.5931 416.9321 83.5531 415.2679 81.361 415.2677C78.8809 415.2674 77.6168 417.2352 77.6168 421.1072ZM78.9608 420.5314C78.9609 417.1554 79.5529 415.8275 81.073 415.8276C82.625 415.8278 83.249 417.3959 83.249 421.2359C83.2489 424.6438 82.6409 426.0518 81.1688 426.0516C79.6168 426.0514 78.9608 424.4353 78.9608 420.5314Z"
@@ -386,9 +386,9 @@
          style="font-weight:normal;font-size:24px;line-height:1.25;font-family:Arial;-inkscape-font-specification:Arial;white-space:pre;shape-padding:0.952871;stroke-width:0.264583"
          id="path4439"
          sodipodi:nodetypes="ccssccccsccscsscccsscsccsccccsscccc" /><g
-         transform="matrix(0.26458333,0,0,0.26458333,51.727085,18.177205)"
+         transform="translate(1.8 0) matrix(0.26458333,0,0,0.26458333,51.727085,18.177205)"
          id="text4532"
-         style="font-weight:bold;font-size:16px;line-height:1.25;font-family:'TeX Gyre Pagella';-inkscape-font-specification:'TeX Gyre Pagella';white-space:pre;shape-inside:url(#rect4534);shape-padding:0.952871;display:inline"><path
+         style="font-weight:bold;font-size:16px;line-height:1.25;font-family:'TeX Gyre Pagella';-inkscape-font-specification:'TeX Gyre Pagella';white-space:pre;shape-inside:url(#rect4534);shape-padding:0.952871;display:inline"><path transform="translate(-2.85 3.04)"
            d="M78.3711 415.2423C78.3711 416.0263 78.5791 416.6023 79.0431 417.0343C79.5871 417.5303 80.3231 417.7863 81.8751 417.9943C83.1071 418.1703 83.6671 418.3623 84.0831 418.7143C84.4991 419.0663 84.6911 419.5143 84.6911 420.1223C84.6911 421.5623 83.4911 422.6023 81.8271 422.6023C80.5471 422.6023 79.2991 421.9783 79.2191 421.3223L79.0911 420.2503H78.5791C78.5951 420.5383 78.5951 420.7943 78.5951 420.8903C78.5951 421.6263 78.5631 421.9783 78.4671 422.6983C79.3791 423.0983 80.3071 423.3063 81.2351 423.3063C84.0191 423.3063 86.0351 421.6263 86.0351 419.3063C86.0351 418.5543 85.8271 418.0263 85.3791 417.6103C84.8191 417.0823 84.1471 416.8743 82.3551 416.6343C80.4031 416.3783 79.7151 415.8503 79.7151 414.6183C79.7151 413.2743 80.7231 412.3143 82.1311 412.3143C82.7551 412.3143 83.3471 412.4423 83.7791 412.6823C84.3071 412.9543 84.4831 413.1943 84.5311 413.6583L84.6271 414.5703H85.1391C85.1391 413.7223 85.2031 413.1783 85.3631 412.3143C84.0831 411.8023 83.3631 411.6423 82.4831 411.6423C80.0991 411.6423 78.3711 413.1463 78.3711 415.2423Z"
            style="font-weight:normal;font-family:'TeX Gyre Pagella';-inkscape-font-specification:'TeX Gyre Pagella';fill-rule:nonzero"
            id="path4536"
@@ -490,7 +490,7 @@
            style="font-weight:normal;font-family:'TeX Gyre Pagella';-inkscape-font-specification:'TeX Gyre Pagella';fill-rule:nonzero"
            id="path4600" /></g><path
          style="fill:none;stroke:#000000;stroke-width:0.386027;stroke-linecap:butt;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#Arrow2)"
-         d="m 74.428389,130.07317 c 0.192389,2.83897 -1.578686,4.7537 -3.910795,4.53783 -1.991152,-0.18431 -6.417748,-2.28097 -7.297876,-8.4254 -0.468176,-3.26848 0.796502,-7.17661 5.789446,-7.54458"
+         d="M 71.2,130.3 C 71.4,136.35 62.9,136 62.9,126.2 C 62.9,122 65.2,118.6 68.7,118.6"
          id="path4603"
          sodipodi:nodetypes="cssc" /><path
          style="fill:none;stroke:#000000;stroke-width:0.264583;stroke-linecap:butt;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#marker5832)"
@@ -498,11 +498,11 @@
          id="path5826"
          sodipodi:nodetypes="cc" /><path
          style="fill:none;stroke:#000000;stroke-width:0.264583;stroke-linecap:butt;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#marker5832)"
-         d="m 76.042704,121.02537 c -16.840875,4.2977 -26.957548,10.36371 -53.196847,11.95551"
+         d="M 70.7,120.8 C 55,125 47,131.4 22.845857,132.98088"
          id="path6012"
          sodipodi:nodetypes="cc" /><path
          style="fill:none;stroke:#000000;stroke-width:0.264583;stroke-linecap:butt;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#marker5832)"
-         d="m 75.976558,115.94463 c -16.840875,4.2977 -30.000256,15.47234 -53.924451,23.08341"
+         d="M 70.7,115.75 C 54,121 46,128.8 22.052107,139.02804"
          id="path6121"
          sodipodi:nodetypes="cc" /><path
          style="fill:none;stroke:#000000;stroke-width:0.386027;stroke-linecap:butt;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#Arrow2)"

@@ -320,7 +320,7 @@ But what do I call by that name? – An experience? And which experience? Can I 
 
 ### [Ms-137](/ms-137/#83b.6+84a.1) <span class="fac">[83b\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/83b.webp),[84a\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/84a.webp)</span>
 
-<span class="series-number">70</span> One sees something under the picture, under the concept, of fitting. I can see one thing as a variation of another. And now, in the most extreme case, what I see _as_ a variation might no longer bear any similarity at all to that of which I see it as a variation. – Let’s put it this way: first, _this_ figure is a simple projection of _that_. Then the projection rays curve a little; but for me it is still a projection. Finally, they bend beyond recognition, but for me it is still the projection (As some still see the boy in the old man, still see the person he was in the person who has completely changed.) It may be odd to connect the case of the personal name with this. But one can make a connection. Namely: one simply _sees_ the personal name as a portrait.
+<span class="series-number">70</span> One sees something under the picture, under the concept, of fitting. I can see one thing as a variation of another. And now, in the most extreme case, what I see _as_ a variation might no longer bear any similarity at all to that of which I see it as a variation. – Let’s put it this way: first, _this_ figure is a simple projection of _that_. Then the projection rays curve a little; but for me it is still a projection. Finally, they bend beyond recognition, but for me it is still the projection. (As some still see the boy in the old man, still see the person he was in the person who has completely changed.) It may be odd to connect the case of the personal name with this. But one can make a connection. Namely: one simply _sees_ the personal name as a portrait.
 
 ### [Ms-137](/ms-137/#84a.2) <span class="fac">[84a\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/84a.webp)</span>
 
@@ -664,9 +664,11 @@ One could express it like this: It’s not the case, but I _must_ believe it.
 
 ### [Ms-137](/ms-137/#92a.3) <span class="fac">[92a\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/92a.webp)</span>
 
-<span class="series-number">146</span> ---
+---
 
-09.11.1948 If I say: “Look! This picture contains _this_ figure.” – am I making a geometrical remark? – Isn’t ‘this picture’ what _this_ is the exact copy of? which could be described with the words ‥‥? Would it therefore make sense to say that it contains that figure _now_? or _has_ contained it? – My remark is therefore timeless, & one can call it “geometrical”.
+09.11.1948
+
+<span class="series-number">146</span> If I say: “Look! This picture contains _this_ figure.” – am I making a geometrical remark? – Isn’t ‘this picture’ what _this_ is the exact copy of? which could be described with the words ‥‥? Would it therefore make sense to say that it contains that figure _now_? or _has_ contained it? – My remark is therefore timeless, & one can call it “geometrical”.
 
 ### [Ms-137](/ms-137/#92a.4) <span class="fac">[92a\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/92a.webp)</span>
 
@@ -932,7 +934,11 @@ And how could they fail to become conscious of the difference when they complain
 
 ### [Ms-137](/ms-137/#99a.3) <span class="fac">[99a\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/99a.webp)</span>
 
-<span class="series-number">206</span> [→ Typescript, p. 759] 18.11.1948 “If a concept relates to a particular pattern of life, then it must contain an element of indeterminacy.” I think of it like this: we would have a regularly repeating pattern on a strip, & _on_ this pattern, as a base, an irregular drawing or painting that we describe in relation to the pattern, because this relationship is what is important to us. If the pattern were to run: a b c a b c a b c, etc., then I would, for example, have a specific concept for the fact that something red falls on a _c_ & something green on the next _b_. If anomalies now occur in the pattern, I shall be in doubt about what judgement to make. But could my instruction not make provision for that? Or _do I simply assume_ that the specific pattern was a prerequisite in the training that teaches us the concept & was never described itself?
+[→ Typescript, p. 759]
+
+18.11.1948
+
+<span class="series-number">206</span> “If a concept relates to a particular pattern of life, then it must contain an element of indeterminacy.” I think of it like this: we would have a regularly repeating pattern on a strip, & _on_ this pattern, as a base, an irregular drawing or painting that we describe in relation to the pattern, because this relationship is what is important to us. If the pattern were to run: a b c a b c a b c, etc., then I would, for example, have a specific concept for the fact that something red falls on a _c_ & something green on the next _b_. If anomalies now occur in the pattern, I shall be in doubt about what judgement to make. But could my instruction not make provision for that? Or _do I simply assume_ that the specific pattern was a prerequisite in the training that teaches us the concept & was never described itself?
 
 ### [Ms-137](/ms-137/#99a.4) <span class="fac">[99a\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/99a.webp)</span>
 
@@ -1370,9 +1376,9 @@ The words “the rose is red” are senseless if the word “is” has the meani
 
 ### [Ms-137](/ms-137/#109b.1) <span class="fac">[109b\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/109b.webp)</span>
 
-<span class="series-number">308</span> ---
+---
 
-What makes my mental image of him a mental image of _him_? If I say “I am now imagining him as he ‥‥,” then nothing here is designated as his portrait. But can I not come to realize that I had a completely wrong mental image of him? Is my question not like _this one_: “What makes this sentence one that is about _him_?” “That we spoke about him.” – “And what makes our conversation one about _him_?” – Certain transitions that we have made, or would make.
+<span class="series-number">308</span> What makes my mental image of him a mental image of _him_? If I say “I am now imagining him as he ‥‥,” then nothing here is designated as his portrait. But can I not come to realize that I had a completely wrong mental image of him? Is my question not like _this one_: “What makes this sentence one that is about _him_?” “That we spoke about him.” – “And what makes our conversation one about _him_?” – Certain transitions that we have made, or would make.
 
 ### [Ms-137](/ms-137/#109b.2) <span class="fac">[109b\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/109b.webp)</span>
 
@@ -1422,9 +1428,9 @@ What makes this picture _his_ portrait? – It is designated as such in the cata
 
 ### [Ms-137](/ms-137/#110b.2) <span class="fac">[110b\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/110b.webp)</span>
 
-<span class="series-number">320</span> ---
+---
 
-One must consciously remember that a face with a soulful expression can be _painted_ in order to believe that mere colours & shapes can have such an effect on us.
+<span class="series-number">320</span> One must consciously remember that a face with a soulful expression can be _painted_ in order to believe that mere colours & shapes can have such an effect on us.
 
 ### [Ms-137](/ms-137/#110b.3) <span class="fac">[110b\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/110b.webp)</span>
 
@@ -1534,9 +1540,9 @@ One must consciously remember that a face with a soulful expression can be _pain
 
 ### [Ms-137](/ms-137/#113a.4) <span class="fac">[113a\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/113a.webp)</span>
 
-<span class="series-number">347</span> ---
+---
 
-The greatest difficulty in these investigations is finding a way of representing vagueness.
+<span class="series-number">347</span> The greatest difficulty in these investigations is finding a way of representing vagueness.
 
 ### [Ms-137](/ms-137/#113a.5) <span class="fac">[113a\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/113a.webp)</span>
 
@@ -1552,9 +1558,11 @@ The greatest difficulty in these investigations is finding a way of representing
 
 ### [Ms-137](/ms-137/#113b.3) <span class="fac">[113b\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/113b.webp)</span>
 
-<span class="series-number">351</span> ---
+---
 
-30.11.1948 So psychology is about behaviour; not about the mental? What does the psychologist report? – What does he observe? Not the behaviour of people & in particular their utterances? But these are not about their behaviour.
+30.11.1948
+
+<span class="series-number">351</span> So psychology is about behaviour; not about the mental? What does the psychologist report? – What does he observe? Not the behaviour of people & in particular their utterances? But these are not about their behaviour.
 
 ### [Ms-137](/ms-137/#113b.4+114a.1) <span class="fac">[113b\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/113b.webp),[114a\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/114a.webp)</span>
 
@@ -1602,9 +1610,9 @@ How do the forms of behaviour characteristic of anger, joy, hope, expectation, b
 
 ### [Ms-137](/ms-137/#114b.5) <span class="fac">[114b\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/114b.webp)</span>
 
-<span class="series-number">361</span> ---
+---
 
-‘Meaning’ is not the experience one has when uttering or hearing the word; & the ‘sense’ of the sentence is not the complex of experiences that belong to the words. How is the sense of “I have still not seen him” composed of the meanings of the words? The sentence is composed of the words, & that is enough.
+<span class="series-number">361</span> ‘Meaning’ is not the experience one has when uttering or hearing the word; & the ‘sense’ of the sentence is not the complex of experiences that belong to the words. How is the sense of “I have still not seen him” composed of the meanings of the words? The sentence is composed of the words, & that is enough.
 
 ### [Ms-137](/ms-137/#114b.6+115a.1) <span class="fac">[114b\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/114b.webp),[115a\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/115a.webp)</span>
 
@@ -1698,15 +1706,19 @@ The if-feeling is not a feeling that accompanies the utterance of the word “if
 
 ### [Ms-137](/ms-137/#116a.5) <span class="fac">[116a\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/116a.webp)</span>
 
-<span class="series-number">383</span> ---
+---
 
-03.12.1948 The fact that we understand a sentence shows us that we could, under certain circumstances, use it (even if only in a fairy tale), but it does not show us _what_, & _how much_ we _can_ do with it.
+03.12.1948
+
+<span class="series-number">383</span> The fact that we understand a sentence shows us that we could, under certain circumstances, use it (even if only in a fairy tale), but it does not show us _what_, & _how much_ we _can_ do with it.
 
 ### [Ms-137](/ms-137/#116a.6) <span class="fac">[116a\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/116a.webp)</span>
 
-<span class="series-number">384</span> ---
+---
 
-04.12.1948 [non & ne] It has the same purpose, the same use – except for _one_ stipulation.
+04.12.1948
+
+<span class="series-number">384</span> [non & ne] It has the same purpose, the same use – except for _one_ stipulation.
 
 ### [Ms-137](/ms-137/#116a.7+116b.1) <span class="fac">[116a\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/116a.webp),[116b\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/116b.webp)</span>
 
@@ -1750,9 +1762,11 @@ Now I let my index finger swing slightly back & forth like a pendulum. I hardly 
 
 ### [Ms-137](/ms-137/#117a.6) <span class="fac">[117a\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/117a.webp)</span>
 
-<span class="series-number">393</span> ---
+---
 
-06.12.1948 What is the criterion for saying that a sense impression informs me about shape & colour?
+06.12.1948
+
+<span class="series-number">393</span> What is the criterion for saying that a sense impression informs me about shape & colour?
 
 ### [Ms-137](/ms-137/#117a.7+117b.1) <span class="fac">[117a\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/117a.webp),[117b\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/117b.webp)</span>
 
@@ -1852,9 +1866,11 @@ Are the words “I am afraid” a description of a state of mind? It depends on 
 
 ### [Ms-137](/ms-137/#119b.4) <span class="fac">[119b\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/119b.webp)</span>
 
-<span class="series-number">416</span> ---
+---
 
-09.12.1948 The language-game of reporting can be used in such a way that the report is not intended to inform us about the subject of the report, but about the person making it. For example, when the teacher tests the pupil. (One can measure in order to test the measuring rod.)
+09.12.1948
+
+<span class="series-number">416</span> The language-game of reporting can be used in such a way that the report is not intended to inform us about the subject of the report, but about the person making it. For example, when the teacher tests the pupil. (One can measure in order to test the measuring rod.)
 
 ### [Ms-137](/ms-137/#119b.5) <span class="fac">[119b\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/119b.webp)</span>
 
@@ -2004,7 +2020,7 @@ Two uses of “_to see_”. One: “I see _this_” – in saying this I allude 
 
 ### [Ms-137](/ms-137/#122b.4+123a.1) <span class="fac">[122b\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/122b.webp),[123a\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/123a.webp)</span>
 
-<span class="series-number">451</span> The _seeing_ of the aspect an act of will. One can ask someone: Look at it now _in this way_. Try to see the similarity 12.12.1948 again. Listen to the theme _in this way_, etc. But does this mean that seeing is an act of will? Is it not rather the way of looking that brings about this seeing? I can, for example, see the cube diagram _in this way_ by directing my gaze particularly to _these_ edges. If I do this, then the switch of aspect follows. Here, I _know_ how I _bring it about_. On the other hand, if I look at <img class="math math-inline math-drawing" src="../math/886e6be3af062816.svg" alt="Ŧ (F with its mirror image)" style="width:0.777em;height:0.720em;vertical-align:-0.020em"> in such & such a way, then I am not conscious of it.
+<span class="series-number">451</span> The _seeing_ of the aspect an act of will. One can ask someone: Look at it now _in this way_. Try to see the similarity _[12.12.1948]_ again. Listen to the theme _in this way_, etc. But does this mean that seeing is an act of will? Is it not rather the way of looking that brings about this seeing? I can, for example, see the cube diagram _in this way_ by directing my gaze particularly to _these_ edges. If I do this, then the switch of aspect follows. Here, I _know_ how I _bring it about_. On the other hand, if I look at <img class="math math-inline math-drawing" src="../math/137,123a-1.svg" alt="Ŧ (F with its mirror image)" style="width:0.777em;height:0.720em;vertical-align:-0.020em"> in such & such a way, then I am not conscious of it.
 
 ### [Ms-137](/ms-137/#123a.2) <span class="fac">[123a\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/123a.webp)</span>
 
@@ -2308,9 +2324,11 @@ The aspect only lights up, it does not remain. But this must be a conceptual rem
 
 ### [Ms-137](/ms-137/#128b.6) <span class="fac">[128b\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/128b.webp)</span>
 
-<span class="series-number">522</span> ---
+---
 
-18.12.1948 The hesitant assertion is not an assertion of hesitancy.
+18.12.1948
+
+<span class="series-number">522</span> The hesitant assertion is not an assertion of hesitancy.
 
 ### [Ms-137](/ms-137/#128b.7) <span class="fac">[128b\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/128b.webp)</span>
 
@@ -2352,9 +2370,11 @@ The aspect only lights up, it does not remain. But this must be a conceptual rem
 
 ### [Ms-137](/ms-137/#129b.4) <span class="fac">[129b\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/129b.webp)</span>
 
-<span class="series-number">532</span> ---
+---
 
-20.12.1948 So I could have seen the duck-rabbit from the start as a picture-rabbit. That is: when asked, “What is that?” or “What do you see there?” I would have answered “A picture-rabbit”. If I had been asked further what a picture-rabbit was, I would, by way of explanation, have had to point to various pictures of rabbits, even to real rabbits, and I could have talked about the life of these animals & imitated them.
+20.12.1948
+
+<span class="series-number">532</span> So I could have seen the duck-rabbit from the start as a picture-rabbit. That is: when asked, “What is that?” or “What do you see there?” I would have answered “A picture-rabbit”. If I had been asked further what a picture-rabbit was, I would, by way of explanation, have had to point to various pictures of rabbits, even to real rabbits, and I could have talked about the life of these animals & imitated them.
 
 ### [Ms-137](/ms-137/#129b.5) <span class="fac">[129b\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/129b.webp)</span>
 
@@ -2394,7 +2414,7 @@ Does the dog _think_ about the rabbit it suddenly becomes aware of?
 
 ### [Ms-137](/ms-137/#131a.2) <span class="fac">[131a\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/131a.webp)</span>
 
-<span class="series-number">541</span> Can we not imagine that someone could describe the completely unfamiliar form that appears before him just as _accurately_ as I, to whom it is familiar? And isn't that the answer? Of course, in general, it won’t be like that. Also, his description will look quite different. For example, I will say “The animal had long ears” – he: “There were two long, leaf-shaped appendages.”
+<span class="series-number">541</span> Can we not imagine that someone could describe the completely unfamiliar form that appears before him just as _accurately_ as I, to whom it is familiar? And isn't that the answer? Of course, in general, it won’t be like that. Also, his description will look quite different. (For example, I will say “The animal had long ears” – he: “There were two long, leaf-shaped appendages.”)
 
 ### [Ms-137](/ms-137/#131a.3) <span class="fac">[131a\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/131a.webp)</span>
 
@@ -2526,7 +2546,7 @@ The same expression, which previously reported what had happened, is now an excl
 
 ### [Ms-137](/ms-137/#133a.4+133b.1) <span class="fac">[133a\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/133a.webp),[133b\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/133b.webp)</span>
 
-<span class="series-number">572</span> Suppose a child suddenly recognizes a person. Let it be the first time that it suddenly recognizes someone. – It is as if its eyes had suddenly opened. [] One could, for example, ask: If it suddenly recognizes N.N., – could it have the same visual experience, but without recognizing him? It could, after all, recognize him _incorrectly_, for example.
+<span class="series-number">572</span> Suppose a child suddenly recognizes a person. Let it be the first time that it suddenly recognizes someone. – It is as if its eyes had suddenly opened. One could, for example, ask: If it suddenly recognizes N.N., – could it have the same visual experience, but without recognizing him? It could, after all, recognize him _incorrectly_, for example.
 
 ### [Ms-137](/ms-137/#133b.2) <span class="fac">[133b\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/133b.webp)</span>
 
@@ -2568,7 +2588,7 @@ _(Understanding of the church modes.)_
 
 ### [Ms-137](/ms-137/#134a.2) <span class="fac">[134a\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/134a.webp)</span>
 
-<span class="series-number">582</span> Sometimes the conceptual is predominant in the aspect. That is: Sometimes one can express the experience of an aspect only through a conceptual explanation. And this | can in turn take very different forms.
+<span class="series-number">582</span> Sometimes the conceptual is predominant in the aspect. That is: Sometimes one can express the experience of an aspect only through a conceptual explanation. And this can in turn take very different forms.
 
 ### [Ms-137](/ms-137/#134a.3) <span class="fac">[134a\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/134a.webp)</span>
 
@@ -2636,13 +2656,11 @@ The visual impression seems to organize itself into this form.
 
 ### [Ms-137](/ms-137/#135a.2) <span class="fac">[135a\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/135a.webp)</span>
 
-<span class="series-number">598</span> This figure <img class="graphic graphic-inline" src="../graphics/137,135a-1.svg" alt="" style="width:1.431em;height:2.279em;vertical-align:-0.640em;margin:-0.309em 0 -0.249em"> is the reversal of <img class="graphic graphic-inline" src="../graphics/137,135a-2.svg" alt="" style="width:1.431em;height:2.279em;vertical-align:-0.640em;margin:-0.309em 0 -0.249em"> & this: <img class="math math-inline math-drawing" src="../math/0624af356de0bbcc-en.svg" alt="“Joy” in mirror writing" style="width:1.511em;height:1.051em;vertical-align:-0.321em"> [must be written in mirror writing] the reversal of
-
-this: <img class="math math-inline math-drawing" src="../math/9c1a4e6379858db4-en.svg" alt="Joy" style="width:1.511em;height:1.051em;vertical-align:-0.321em">. One is inclined to say that one _sees_ the reversed word differently from the upright one. The latter is easy to copy, the former difficult.
+<span class="series-number">598</span> This figure <img class="graphic graphic-inline" src="../graphics/137,135a-1.svg" alt="" style="width:1.431em;height:2.279em;vertical-align:-0.640em;margin:-0.309em 0 -0.249em"> is the reversal of <img class="graphic graphic-inline" src="../graphics/137,135a-2.svg" alt="" style="width:1.431em;height:2.279em;vertical-align:-0.640em;margin:-0.309em 0 -0.249em"> & this: <img class="math math-inline math-drawing" src="../math/137,135a-1-en.svg" alt="“Joy” in mirror writing" style="width:1.511em;height:1.051em;vertical-align:-0.321em"> [must be written in mirror writing] the reversal of this: <img class="math math-inline math-drawing" src="../math/137,135a-2-en.svg" alt="Joy" style="width:1.511em;height:1.051em;vertical-align:-0.321em">. One is inclined to say that one _sees_ the reversed word differently from the upright one. The latter is easy to copy, the former difficult.
 
 ### [Ms-137](/ms-137/#135a.3) <span class="fac">[135a\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/135a.webp)</span>
 
-<span class="series-number">599</span> The figure a) <img class="graphic graphic-inline" src="../graphics/137,135a-1.svg" alt="" style="width:1.431em;height:2.279em;vertical-align:-0.640em;margin:-0.309em 0 -0.249em"> is the reversal of the figure b) <img class="graphic graphic-inline" src="../graphics/137,135a-2.svg" alt="" style="width:1.431em;height:2.279em;vertical-align:-0.640em;margin:-0.309em 0 -0.249em">, as the figure c) <img class="math math-inline math-drawing" src="../math/0624af356de0bbcc-en.svg" alt="“Joy” in mirror writing" style="width:1.511em;height:1.051em;vertical-align:-0.321em"> is of d) <img class="math math-inline math-drawing" src="../math/9c1a4e6379858db4-en.svg" alt="Joy" style="width:1.511em;height:1.051em;vertical-align:-0.321em">. But there is a further difference between my impression of c & d – I would like to say – that is not there between a & b, (d, for example, looks neat, c messy. Cf. Lewis Carroll ‘Looking glass’) d is easy to copy, c difficult.
+<span class="series-number">599</span> The figure a) <img class="graphic graphic-inline" src="../graphics/137,135a-1.svg" alt="" style="width:1.431em;height:2.279em;vertical-align:-0.640em;margin:-0.309em 0 -0.249em"> is the reversal of the figure b) <img class="graphic graphic-inline" src="../graphics/137,135a-2.svg" alt="" style="width:1.431em;height:2.279em;vertical-align:-0.640em;margin:-0.309em 0 -0.249em">, as the figure c) <img class="math math-inline math-drawing" src="../math/137,135a-1-en.svg" alt="“Joy” in mirror writing" style="width:1.511em;height:1.051em;vertical-align:-0.321em"> is of d) <img class="math math-inline math-drawing" src="../math/137,135a-2-en.svg" alt="Joy" style="width:1.511em;height:1.051em;vertical-align:-0.321em">. But there is a further difference between my impression of c & d – I would like to say – that is not there between a & b, (d, for example, looks neat, c messy. Cf. Lewis Carroll ‘Looking glass’) d is easy to copy, c difficult.
 
 ### [Ms-137](/ms-137/#135a.5) <span class="fac">[135a\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/135a.webp)</span>
 
@@ -2776,7 +2794,7 @@ What does the person who says “Now I see it as …” communicate to us? That 
 
 <span class="series-number">629</span> 03.01.1949
 
-“What does this colour remind me of?” – Whoever looks at an object & asks himself this, – is he observing the visual _impression_? []
+“What does this colour remind me of?” – Whoever looks at an object & asks himself this, – is he observing the visual _impression_?
 
 ---
 
@@ -2972,7 +2990,7 @@ I immediately recognize the 6-sided figures as such. Now I look at them & ask my
 
 ### [Ms-137](/ms-137/#141b.8+142a.1) <span class="fac">[141b\[8\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/141b.webp),[142a\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/142a.webp)</span>
 
-<span class="series-number">672</span> [] “He sees it spatially & can therefore find his way around the drawing as well as if he were working with the three-dimensional model.” But isn’t the particular way he works with the drawing precisely the criterion for saying that he sees it spatially? (Because what else do I know about his impression?)
+<span class="series-number">672</span> “He sees it spatially & can therefore find his way around the drawing as well as if he were working with the three-dimensional model.” But isn’t the particular way he works with the drawing precisely the criterion for saying that he sees it spatially? (Because what else do I know about his impression?)
 
 ---
 
@@ -3118,7 +3136,7 @@ But even if “Now it is a house” does not express the _lighting up_ of the as
 
 <span class="series-number">706</span> 16.01.1949
 
-Of any written character – this one, for example <img class="math math-inline math-drawing" src="../math/9bb7d28cfec99529.svg" alt="𝖄" style="width:0.957em;height:0.753em;vertical-align:-0.063em"> – I can imagine that it is a letter of some foreign alphabet written with perfect correctness. – Or, it is a poorly written letter; & indeed, poorly written in one of several ways: e.g. hastily, or in a typically childish – clumsy way, or bureaucratically ornate. It could deviate from the correctly written one in various ways. – And depending on the fiction with which I surround it, I can see it in different aspects. – Here there is a close kinship with the experience of the meaning of an isolated word.
+Of any written character – this one, for example <img class="math math-inline math-drawing" src="../math/138,2a-1.svg" alt="𝖄" style="width:0.957em;height:0.753em;vertical-align:-0.063em"> – I can imagine that it is a letter of some foreign alphabet written with perfect correctness. – Or, it is a poorly written letter; & indeed, poorly written in one of several ways: e.g. hastily, or in a typically childish – clumsy way, or bureaucratically ornate. It could deviate from the correctly written one in various ways. – And depending on the fiction with which I surround it, I can see it in different aspects. – Here there is a close kinship with the experience of the meaning of an isolated word.
 
 ### [Ms-138](/ms-138/#2b.2) <span class="fac">[2b\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-138/2b.webp)</span>
 
@@ -3796,7 +3814,7 @@ We can call it an articulated process: for it takes place within a _time span_, 
 
 ### [Ms-138](/ms-138/#18b.4) <span class="fac">[18b\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-138/18b.webp)</span>
 
-<span class="series-number">854</span> Imagine _this_ game – I call it “Tennis without a ball”: The players move around on a tennis court just as in tennis, they also have rackets but no ball. Each reacts to the other’s stroke just as, or very much as, they would if a ball had determined their reaction. (Manoeuvre) The one who must have an ‘eye’ for the game judges, in the event of a dispute, whether a ball went into the net, etc. etc. The game clearly has great similarity with tennis & yet, on the other hand, is *fundamentally* different.
+<span class="series-number">854</span> Imagine _this_ game – I call it “Tennis without a ball”: The players move around on a tennis court just as in tennis, they also have rackets but no ball. Each reacts to the other’s stroke just as, or very much as, they would if a ball had determined their reaction. (Manoeuvre) The umpire, who must have an ‘eye’ for the game, judges, in the event of a dispute, whether a ball went into the net, etc. etc. The game clearly has great similarity with tennis & yet, on the other hand, is *fundamentally* different.
 
 ### [Ms-138](/ms-138/#19a.1) <span class="fac">[19a\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-138/19a.webp)</span>
 

@@ -262,7 +262,7 @@ Die Kurve “im Irrtum sein”.
 
 ### [Ms-169](/ms-169/#12r.2+12v.1) <span class="fac">[12r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/12r.webp),[12v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/12v.webp)</span>
 
-Oder: Wenn Glaube ein Zustand des Geistes ist so hat er Dauer. Er dauert nicht nur während ich sage, ich glaube. Also ist er eine Disposition. Warum kann ich nicht von mir sagen ich hätte sie? Wie erkennen die Andern meinen Zustand? Sie beobachten mich, sie fragen mich: Meine Antwort ist nicht unbedingt “Ich glaube …” sondern vielleicht “Es ist so” daraus erkennen sie meine Disposition Und wie erkenne ich sie? Durch Stichproben? – Meine Disposition ist etwa “Es läßt sich das & das von mir erwarten”. _Interessiert sie mich nicht?_
+Oder: Wenn Glaube ein Zustand des Geistes ist so hat er Dauer. Er dauert nicht nur während ich sage, ich glaube. Also ist er eine Disposition. Warum kann ich nicht von mir sagen ich hätte sie? Wie erkennen die Andern meinen Zustand? Sie beobachten mich, sie fragen mich: Meine Antwort ist nicht unbedingt “Ich glaube …” sondern vielleicht “Es ist so” daraus erkennen sie meine Disposition. Und wie erkenne ich sie? Durch Stichproben? – Meine Disposition ist etwa “Es läßt sich das & das von mir erwarten”. _Interessiert sie mich nicht?_
 
 ### [Ms-169](/ms-169/#12v.2) <span class="fac">[12v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/12v.webp)</span>
 
@@ -286,7 +286,7 @@ Wenn Einer etwas mit großer Überzeugungskraft sagt: glaubt er es jedenfalls _w
 
 ### [Ms-169](/ms-169/#13r.5+13v.1) <span class="fac">[13r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/13r.webp),[13v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/13v.webp)</span>
 
-Er spricht seinen Glauben um nichts besser aus durch “Ich glaube …” als durch die bloße Behauptung
+Er spricht seinen Glauben um nichts besser aus durch “Ich glaube …” als durch die bloße Behauptung.
 
 ### [Ms-169](/ms-169/#13v.2) <span class="fac">[13v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/13v.webp)</span>
 
@@ -352,7 +352,7 @@ Da scheint es ja als wäre die Behauptung “Ich glaube” nicht die Behauptung 
 
 ### [Ms-169](/ms-169/#16r.2+16v.1) <span class="fac">[16r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/16r.webp),[16v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/16v.webp)</span>
 
-Ich denke so: Glauben ist ein Zustand der Seele. Er existiert während einer Zeit er ist nicht an die Zeit seines Ausdrucks gebunden. Er ist also eine _Art_ Disposition Die offenbart mir im Andern sein Benehmen seine Worte. Und zwar ebensowohl sein Ausdruck “Ich glaube” wie die einzige Behauptung Wie ist es nun mit mir? Studiere ich meine Disposition um die Behauptung oder die Äußerung ‘Ich glaube’ zu machen? – Aber _könnte_ ich nicht doch wie der Andre ein Urteil über diese Disposition abgeben? Da müßte ich ja wie der Andre auf mich acht geben, auf meine Worte hören! etc.
+Ich denke so: Glauben ist ein Zustand der Seele. Er existiert während einer Zeit er ist nicht an die Zeit seines Ausdrucks gebunden. Er ist also eine _Art_ Disposition. Die offenbart mir im Andern sein Benehmen seine Worte. Und zwar ebensowohl sein Ausdruck “Ich glaube” wie die einzige Behauptung. Wie ist es nun mit mir? Studiere ich meine Disposition um die Behauptung oder die Äußerung ‘Ich glaube’ zu machen? – Aber _könnte_ ich nicht doch wie der Andre ein Urteil über diese Disposition abgeben? Da müßte ich ja wie der Andre auf mich acht geben, auf meine Worte hören! etc.
 
 ### [Ms-169](/ms-169/#16v.2) <span class="fac">[16v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/16v.webp)</span>
 
@@ -730,11 +730,7 @@ Warum will ich sagen, “2 × 2 = 4” ist objektiv sicher “Dieser Mensch hat 
 
 ### [Ms-169](/ms-169/#35v.2+36r.1) <span class="fac">[35v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/35v.webp),[36r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/36r.webp)</span>
 
-<s> Es kann ein Streit über das richtige Resultat einer Rechnung ausbrechen. Aber so ein Streit</s>
-
-<s>ist selten & dann bald</s>
-
-<s>entschieden</s>
+<s> Es kann ein Streit über das richtige Resultat einer Rechnung ausbrechen. Aber so ein Streit ist selten & dann bald entschieden</s>
 
 <s>Das ist ein Faktum, das für den Zweck der Mathematik wesentlich ist. [Physiker, Papier & Tinte, Zuverlässigkeit]. Es kommt zwischen Mathematikern im allgemeinen nicht zum Streit über das Resultat einer Rechnung. </s>
 
@@ -1076,11 +1072,7 @@ Wenn man vom _logischen_ Versteckten spricht so ist das eine schlechte Interpret
 
 ### [Ms-169](/ms-169/#55r.3+55v.1) <span class="fac">[55r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/55r.webp),[55v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/55v.webp)</span>
 
-“Ich weiß, ob ich lüge oder nicht.” Die Frage ist wie wird die
-
-![](../graphics/169,55v-1.svg)
-
-lügenhafte Äußerung zu etwas Wichtigem:
+<img class="graphic graphic-inline" src="../graphics/169,55v-1.svg" alt="" style="width:2.380em;height:2.380em;float:right;margin-left:0.9em;margin-bottom:0.3em"> “Ich weiß, ob ich lüge oder nicht.” Die Frage ist wie wird die lügenhafte Äußerung zu etwas Wichtigem:
 
 ![](../graphics/169,55v-2.svg)
 
@@ -1130,7 +1122,7 @@ Oder soll ich sagen das Innere sei nicht versteckt, sondern versteckbar? Er _kan
 
 ### [Ms-169](/ms-169/#58r.2) <span class="fac">[58r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/58r.webp)</span>
 
-Kann man sich denn denken, die Schmerzzeichen & Schmerzanlässe seien ganz anders als sie sind? Sie seien etwa die der Freude? – Also bestimmen die Schmerzzeichen & das Schmerzbenehmen den Begriff Schmerz Uns sie bestimmen auch den Begriff ‘Schmerzen heucheln’.
+Kann man sich denn denken, die Schmerzzeichen & Schmerzanlässe seien ganz anders als sie sind? Sie seien etwa die der Freude? – Also bestimmen die Schmerzzeichen & das Schmerzbenehmen den Begriff Schmerz. Und sie bestimmen auch den Begriff ‘Schmerzen heucheln’.
 
 ### [Ms-169](/ms-169/#58r.3+58v.1) <span class="fac">[58r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/58r.webp),[58v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/58v.webp)</span>
 
@@ -1534,17 +1526,14 @@ Mit ‘reinem Weiß’ meint man oft die hellste der Farben, mit Schwarz die dun
 
 ### [Ms-169](/ms-169/#78v.3+79r.1) <span class="fac">[78v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/78v.webp),[79r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/79r.webp)</span>
 
-Weiß durch Gelb gesehen würde nicht gelblichweiß, sondern _Gelb_. Gelb durch Weiß gesehen, soll es weißlichgelb oder Weiß werden? <s> To Ithaca</s>
+Weiß durch Gelb gesehen würde nicht gelblichweiß, sondern _Gelb_. Gelb durch Weiß gesehen, soll es weißlichgelb oder Weiß werden?
 
-<s>3rd booked till July</s>
-
-<s>2nd booked till end April</s>
-
-<s>From N.Y.</s>
-
-<s>3rd class min. £40</s>
-
-<s>2nd class min. £55</s>
+<s>To Ithaca\
+3rd booked till July\
+2nd booked till end April\
+From N.Y.\
+3rd class min. £40\
+2nd class min. £55</s>
 
 Im ersten Fall wirkt das ‘weiße’ Glas wie farbloses, im zweiten wie undurchsichtiges.
 
@@ -1574,7 +1563,7 @@ Was ist die ideale Repräsentation der Farbe? Ist es nicht so etwas, wie durch e
 
 Wer jenen Satz sagt, macht eine Unterscheidung. Ziehe eine Grenze; & es mag eine wichtige Grenze sein. – Wird sie durch die tatsächliche Ungewißheit wichtiger?
 
-### [Ms-169](/ms-169/#BCr.3) <span class="fac">[BCr\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/BCr.webp)</span>
+### [Ms-169](/ms-169/#BCr.3) <span class="fac">[BCr\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/BCr.webp)</span> [FCv](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/FCv.webp)
 
 Man kann dann fragen: Was ist denn das Charakteristikum dessen, was wir wirklich wissen können? Und die Antwort wird sein: _Wissen_ kann man nur wo kein Irrtum möglich ist, oder: wo es klare Regeln der Evidenz gibt.
 

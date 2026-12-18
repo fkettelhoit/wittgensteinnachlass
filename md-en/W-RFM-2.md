@@ -10,9 +10,9 @@
 
 ### [Ms-117](/ms-117/#97.3+98.1) <span class="fac">[97\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-117/97.webp),[98\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-117/98.webp)</span>
 
-<span class="series-number">1</span> ---
+---
 
-_Approaches_
+<span class="series-number">1</span> _Approaches_
 
 To what extent does the diagonal method provide a proof that there is a number that—let’s say—is not a square root? –
 
@@ -22,7 +22,7 @@ It is, of course, extremely easy to show ‘that there are numbers that are not 
 
 _[Approaches]_
 
-Do we have a general concept of what it means to show that there is a number that is not part of this infinite set? Suppose someone were given the task of naming a number that is different from all the numbers <img class="math math-inline" src="../math/7eac4fe37619112a.svg" alt="\sqrt[2]{n}" style="width:1.276em;height:0.850em;vertical-align:-0.091em">; but he knew nothing of the diagonal method & named the number ∛2 as the solution; & showed that it is not of the form <img class="math math-inline" src="../math/7eac4fe37619112a.svg" alt="\sqrt[2]{n}" style="width:1.276em;height:0.850em;vertical-align:-0.091em">. – Or he might have said: take √2 = 1˙4142 … & subtract 1 from the first decimal place; otherwise, however, the digits must match those of √2. 1˙3142 … cannot be √n.
+Do we have a general concept of what it means to show that there is a number that is not part of this infinite set? Suppose someone were given the task of naming a number that is different from all the numbers <img class="math math-inline" src="../math/117,98-1.svg" alt="\sqrt[2]{n}" style="width:1.276em;height:0.850em;vertical-align:-0.091em">; but he knew nothing of the diagonal method & named the number ∛2 as the solution; & showed that it is not of the form <img class="math math-inline" src="../math/117,98-1.svg" alt="\sqrt[2]{n}" style="width:1.276em;height:0.850em;vertical-align:-0.091em">. – Or he might have said: take √2 = 1˙4142 … & subtract 1 from the first decimal place; otherwise, however, the digits must match those of √2. 1˙3142 … cannot be √n.
 
 ### [Ms-117](/ms-117/#98.2) <span class="fac">[98\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-117/98.webp)</span>
 
@@ -112,7 +112,7 @@ Here we simply have different images; & they correspond to different ways of spe
 
 <span class="series-number">18</span> The calculation itself is useful. The task would be something like: Write a decimal number that is different from the numbers:
 
-<img class="math math-block" src="../math/59e84a9bcc30384e.svg" alt="\begin{array}{rlllllll} 0\cdot &amp; 1 &amp; 2 &amp; 4 &amp; 6 &amp; 7 &amp; 9 &amp; 8 \\ 0\cdot &amp; 3 &amp; 4 &amp; 6 &amp; 9 &amp; 8 &amp; 7 &amp; 6 \\ 0\cdot &amp; 0 &amp; 1 &amp; 2 &amp; 7 &amp; 6 &amp; 4 &amp; 9 \\ 0\cdot &amp; 3 &amp; 4 &amp; 2 &amp; 6 &amp; 7 &amp; 9 &amp; 4 \\  &amp; \cdot &amp; \cdot &amp; \cdot &amp; \cdot &amp; \cdot &amp; \cdot &amp; \cdot \end{array}" style="display:block;width:12.280em;height:6.850em">
+<img class="math math-block math-drawing" src="../math/ms-117-108-diagonal.svg" alt="0˙1246798  /  0˙3469876  /  0˙0127649  /  0˙3426794  ╌╌╌╌╌╌" style="display:block;width:7.100em;height:5.500em">
 
 _Imagine a long sequence._
 
@@ -196,7 +196,7 @@ One could say: Apart from the rational points, there are _various systems_ of ir
 
 <span class="series-number">35</span> 12.07.1938
 
-‘_These considerations can lead us to say_ that <img class="math math-inline math-stacked" src="../math/ee69ccbf63c0d202.svg" alt="{2}^{{ℵ}&#95;{0}}&gt;{ℵ}&#95;{0}" style="width:3.783em;height:1.043em;vertical-align:-0.164em">’. That is to say: we can _allow_ the considerations to lead us there. Or: We can say _this_, & give _this_ as the reason for it. But if we now say it—what are we to do with it next? In what practice is this sentence _anchored_?
+‘_These considerations can lead us to say_ that <img class="math math-inline math-stacked" src="../math/121,41v-1.svg" alt="{2}^{{ℵ}&#95;{0}}&gt;{ℵ}&#95;{0}" style="width:3.783em;height:1.043em;vertical-align:-0.164em">’. That is to say: we can _allow_ the considerations to lead us there. Or: We can say _this_, & give _this_ as the reason for it. But if we now say it—what are we to do with it next? In what practice is this sentence _anchored_?
 
 For the time being, it is a piece of mathematical scaffolding hanging in the air, looking as if it were, say, an architrave, but supported by nothing & supporting nothing.
 
@@ -210,7 +210,7 @@ For the time being, it is a piece of mathematical scaffolding hanging in the air
 
 ### [Ms-121](/ms-121/#43r.1+43v.1+44r.1+44v.1) <span class="fac">[43r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-121/43r.webp),[43v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-121/43v.webp),[44r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-121/44r.webp),[44v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-121/44v.webp)</span>
 
-<span class="series-number">38</span> An interesting question is: What connection does ℵ<sub>0</sub> have with the cardinal numbers, the number of which it is supposed to be? ℵ<sub>0</sub> would apparently be the _predicate “endless series_,” in its application to the series of cardinal numbers & similar mathematical constructs. It is important here to grasp the relationship between a series in the non-mathematical sense & one in the mathematical sense. It is, of course, clear that in mathematics we _do not_ use the term “series of numbers” in the sense of “a series of numerals,” even though, naturally, there is a connection between the use of one expression & the other. A railway is not a railway train; nor is it anything like a railway train. A series in the mathematical sense is a method of constructing series of linguistic expressions. We thus have a grammatical class “endless sequence” &, equivalent to this expression, a word whose grammar bears (a certain) resemblance to that of a number-word: “endless,” or “<img class="math math-inline math-stacked" src="../math/4e318f3951cc8018.svg" alt="{ℵ}&#95;{0}" style="width:1.100em;height:0.894em;vertical-align:-0.164em">.” This is related to the fact that among the calculi of mathematics we have a technique that we can, with some justification, call a “1-to-1 correspondence of the terms of two endless sequences,” because it bears a resemblance to such a mutual correspondence of the terms of so-called “finite” classes. However, the fact that we have (a) use for a _kind of_ number-word that, as it were, designates the number of terms in an endless series does not imply that it makes any sense to speak of the number of the concept “endless sequence,” or that we have any use _here_ for anything like a number-word. There is simply no grammatical technique that would suggest the use of such a word. For I can certainly form the expression: “class of all classes that are equal in number (to) the class ‘endless sequence’” (as well as: “class of all angels that can fit on the point of a needle”), but this expression is empty as long as there is no use for it. Such a use does not remain to be discovered: it has yet to be _invented_
+<span class="series-number">38</span> An interesting question is: What connection does ℵ<sub>0</sub> have with the cardinal numbers, the number of which it is supposed to be? ℵ<sub>0</sub> would apparently be the _predicate “endless series_,” in its application to the series of cardinal numbers & similar mathematical constructs. It is important here to grasp the relationship between a series in the non-mathematical sense & one in the mathematical sense. It is, of course, clear that in mathematics we _do not_ use the term “series of numbers” in the sense of “a series of numerals,” even though, naturally, there is a connection between the use of one expression & the other. A railway is not a railway train; nor is it anything like a railway train. A series in the mathematical sense is a method of constructing series of linguistic expressions. We thus have a grammatical class “endless sequence” &, equivalent to this expression, a word whose grammar bears (a certain) resemblance to that of a number-word: “endless,” or “<img class="math math-inline math-stacked" src="../math/121,43v-1.svg" alt="{ℵ}&#95;{0}" style="width:1.100em;height:0.894em;vertical-align:-0.164em">.” This is related to the fact that among the calculi of mathematics we have a technique that we can, with some justification, call a “1-to-1 correspondence of the terms of two endless sequences,” because it bears a resemblance to such a mutual correspondence of the terms of so-called “finite” classes. However, the fact that we have (a) use for a _kind of_ number-word that, as it were, designates the number of terms in an endless series does not imply that it makes any sense to speak of the number of the concept “endless sequence,” or that we have any use _here_ for anything like a number-word. There is simply no grammatical technique that would suggest the use of such a word. For I can certainly form the expression: “class of all classes that are equal in number (to) the class ‘endless sequence’” (as well as: “class of all angels that can fit on the point of a needle”), but this expression is empty as long as there is no use for it. Such a use does not remain to be discovered: it has yet to be _invented_.
 
 ### [Ms-121](/ms-121/#44v.2) <span class="fac">[44v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-121/44v.webp)</span>
 
@@ -324,4 +324,9 @@ If the interest here is attached to the sentence that ‘was proved’, then it 
 
 05.01.1939
 
-“Imagine all the digits of the number π written in a row. – – You won’t tell me that you don’t understand what I mean!” – Just as well as I understand what it means to say 1000 souls fit into one cm³. That I associate pictures with an expression is no proof that I am not completely in the dark about its use or that I can judge whether it is warranted. If, that is, the pictures do not point the way to its use. [→ [To the remark 4 pages earlier]]: I point this out: One does not yet know whether it is warranted – since one does not yet know its use – merely because one associates pictures with it.
+“Imagine all the digits of the number π written in a row. – – You won’t tell me that you don’t understand what I mean!” – Just as well as I understand what it means to say 1000 souls fit into one cm³. That I associate pictures with an expression is no proof that I am not completely in the dark about its use or that I can judge whether it is warranted.
+
+If, that is, the pictures do not point the way to its use.
+
+\[To the remark 4 pages earlier]:\
+I point this out: One does not yet know whether it is warranted – since one does not yet know its use – merely because one associates pictures with it.

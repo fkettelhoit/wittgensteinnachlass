@@ -428,7 +428,7 @@ Zwischen Brahms & Mendelssohn herrscht entschieden eine gewisse Verwandtschaft; 
 
 Leidenschaftlich
 
-![](../graphics/154,25r.png)
+![](../graphics/154,25r.svg)
 
 Das wäre das Ende eines Themas, das ich nicht weiß. Es fiel mir heute ein als ich über meine Arbeit in der Philosophie nachdachte & mir vorsagte: „I destroy, I destroy, I destroy –”
 
@@ -818,7 +818,11 @@ Gnadenwahl: So darf man nur schreiben unter den fürchterlichsten Leiden – & d
 
 01.10.1937
 
-Russell tat im Laufe unserer Gespräche oft den Ausspruch: “Logic 's hell!” – Und dies drückt _ganz_ aus, was wir beim Nachdenken über die logischen Probleme empfanden; nämlich ihre ungeheure Schwierigkeit. Ihre Härte – ihre Härte & _Glätte_. Der Hauptgrund dieser Empfindung war, glaube ich, das Faktum: daß jede neue Erscheinung der Sprache, an die man nachträglich denken mochte die frühere Erklärung als unbrauchbar erweisen konnte. Das aber ist die Schwierigkeit in die Sokrates verwickelt wird, wenn er versucht, Begriffe zu definieren. Immer wieder taucht eine Anwendung des Wortes auf, die mit dem Begriff nicht vereinbar erscheint, zu dem uns andere Anwendungen geleitet haben. Man sagt: es _ist_ doch nicht so! – aber es _ist_ doch so! – & kann nichts tun als sich diese Gegensätze beständig zu wiederholen.
+Russell tat im Laufe unserer Gespräche oft den Ausspruch: “Logic 's hell!” – Und dies drückt _ganz_ aus, was wir beim Nachdenken über die logischen Probleme empfanden; nämlich ihre ungeheure Schwierigkeit. Ihre Härte – ihre Härte & _Glätte_.
+
+Der Hauptgrund dieser Empfindung war, glaube ich, das Faktum: daß jede neue Erscheinung der Sprache, an die man nachträglich denken mochte die frühere Erklärung als unbrauchbar erweisen konnte.
+
+Das aber ist die Schwierigkeit in die Sokrates verwickelt wird, wenn er versucht, Begriffe zu definieren. Immer wieder taucht eine Anwendung des Wortes auf, die mit dem Begriff nicht vereinbar erscheint, zu dem uns andere Anwendungen geleitet haben. Man sagt: es _ist_ doch nicht so! – aber es _ist_ doch so! – & kann nichts tun als sich diese Gegensätze beständig zu wiederholen.
 
 ### [Ms-119](/ms-119/#71.2+72.1) <span class="fac">[71\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-119/71.webp),[72\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-119/72.webp)</span>
 
@@ -874,7 +878,7 @@ Es ist unmöglich wahrer über sich selbst zu schreiben, als man _ist_! Das ist 
 
 ### [Ms-120](/ms-120/#54r.2+54v.1+55r.1+55v.1) <span class="fac">[54r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-120/54r.webp),[54v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-120/54v.webp),[55r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-120/55r.webp),[55v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-120/55v.webp)</span>
 
-Große Wohltat für mich _heute_ arbeiten zu können. Aber ich vergesse alle Wohltaten so leicht! Ich lese: “Niemand kann Jesum einen Herrn heißen, außer durch den Heiligen Geist.” – Und es ist wahr: ich kann ihn keinen _Herrn_ heißen; weil mir das gar nichts sagt. Ich könnte ihn ‘das Vorbild’, ja ‘Gott’ nennen oder eigentlich: ich kann verstehen wenn er so genannt wird; aber das Wort “Herr” kann ich nicht mit Sinn aussprechen. _Weil ich nicht glaube_, daß er kommen wird mich zu richten; weil mir das nichts sagt. Und das könnte mir nur etwas sagen, wenn ich _ganz_ anders lebte. Was neigt auch mich zu dem Glauben an die Auferstehung Christi hin? Ich spiele gleichsam mit dem Gedanken. – Ist er nicht auferstanden, so ist er im Grab verwest, wie jeder Mensch. _Er ist tot & verwest._ Dann ist er ein Lehrer, wie jeder andere & kann nicht mehr _helfen_; & wir sind wieder verwaist & allein. Und können uns mit der Weisheit & Spekulation begnügen. Wir sind gleichsam in einer Hölle, wo wir nur träumen können & vom Himmel, durch eine Decke gleichsam, abgeschlossen. Wenn ich aber _wirklich_ erlöst werden soll, – so brauche ich _Gewißheit_ – nicht Weisheit, Träumen, Spekulation – und diese Gewißheit ist der Glaube. Und der Glaube ist Glaube an das, was mein _Herz_, meine _Seele_ braucht, nicht mein spekulierender Verstand. Denn meine Seele, mit ihren Leidenschaften, gleichsam mit ihrem Fleisch & Blut muß erlöst werden, nicht mein abstrakter Geist. Man kann vielleicht sagen: Nur die _Liebe_ kann die Auferstehung glauben. Oder: Es ist die _Liebe_, was die Auferstehung glaubt. Man könnte sagen: Die erlösende Liebe glaube auch an die Auferstehung; hält auch an der Auferstehung fest. Was den Zweifel bekämpft, ist gleichsam die _Erlösung_. Das Festhalten an _ihr_ muß das Festhalten an diesem Glauben sein. ⋎ Das heißt also: sei erst erlöst & halte an Deiner Erlösung (halte Deine Erlösung) fest – dann wirst Du sehen daß Du an diesem Glauben festhältst. Das kann also nur geschehen, wenn Du dich nicht mehr auf diese Erde stützst, sondern am Himmel hängst. Dann ist _alles_ anders und es ist ‘kein Wunder’, wenn Du dann kannst, was du jetzt nicht kannst. Anzusehen ist freilich der Hängende wie der Stehende aber das Kräftespiel in ihm ist ja ein ganz anderes & er kann daher ganz Anderes tun als der Stehende.)
+Große Wohltat für mich _heute_ arbeiten zu können. Aber ich vergesse alle Wohltaten so leicht! Ich lese: “Niemand kann Jesum einen Herrn heißen, außer durch den Heiligen Geist.” – Und es ist wahr: ich kann ihn keinen _Herrn_ heißen; weil mir das gar nichts sagt. Ich könnte ihn ‘das Vorbild’, ja ‘Gott’ nennen oder eigentlich: ich kann verstehen wenn er so genannt wird; aber das Wort “Herr” kann ich nicht mit Sinn aussprechen. _Weil ich nicht glaube_, daß er kommen wird mich zu richten; weil mir das nichts sagt. Und das könnte mir nur etwas sagen, wenn ich _ganz_ anders lebte. Was neigt auch mich zu dem Glauben an die Auferstehung Christi hin? Ich spiele gleichsam mit dem Gedanken. – Ist er nicht auferstanden, so ist er im Grab verwest, wie jeder Mensch. _Er ist tot & verwest._ Dann ist er ein Lehrer, wie jeder andere & kann nicht mehr _helfen_; & wir sind wieder verwaist & allein. Und können uns mit der Weisheit & Spekulation begnügen. Wir sind gleichsam in einer Hölle, wo wir nur träumen können & vom Himmel, durch eine Decke gleichsam, abgeschlossen. Wenn ich aber _wirklich_ erlöst werden soll, – so brauche ich _Gewißheit_ – nicht Weisheit, Träumen, Spekulation – und diese Gewißheit ist der Glaube. Und der Glaube ist Glaube an das, was mein _Herz_, meine _Seele_ braucht, nicht mein spekulierender Verstand. Denn meine Seele, mit ihren Leidenschaften, gleichsam mit ihrem Fleisch & Blut muß erlöst werden, nicht mein abstrakter Geist. Man kann vielleicht sagen: Nur die _Liebe_ kann die Auferstehung glauben. Oder: Es ist die _Liebe_, was die Auferstehung glaubt. Man könnte sagen: Die erlösende Liebe glaube auch an die Auferstehung; hält auch an der Auferstehung fest. Was den Zweifel bekämpft, ist gleichsam die _Erlösung_. Das Festhalten an _ihr_ muß das Festhalten an diesem Glauben sein. ⋎ Das heißt also: sei erst erlöst & halte an Deiner Erlösung (halte Deine Erlösung) fest – dann wirst Du sehen daß Du an diesem Glauben festhältst. Das kann also nur geschehen, wenn Du dich nicht mehr auf diese Erde stützst, sondern am Himmel hängst. Dann ist _alles_ anders und es ist ‘kein Wunder’, wenn Du dann kannst, was du jetzt nicht kannst. (Anzusehen ist freilich der Hängende wie der Stehende aber das Kräftespiel in ihm ist ja ein ganz anderes & er kann daher ganz Anderes tun als der Stehende.)
 
 ### [Ms-120](/ms-120/#56v.2) <span class="fac">[56v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-120/56v.webp)</span>
 
@@ -901,11 +905,8 @@ Nichts ist so schwer, als sich nicht betrügen.
 Longfellow:
 
 In the elder days of art,\
-
 Builders wrought with greatest care\
-
 Each minute & unseen part,\
-
 For the gods are everywhere.
 
 (Könnte mir als ein Motto dienen.)
@@ -1180,7 +1181,7 @@ Die Personen eines Dramas erregen unsere Teilnahme, sie sind uns wie Bekannte, o
 
 ### [Ms-125](/ms-125/#3v.1) <span class="fac">[3v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/3v.webp)</span>
 
-Der Mathematiker (Pascal) der die Schönheit eines Theorems der Zahlentheorie bewundert; er bewundert gleichsam eine Naturschönheit. Es ist wunderbar, sagt er, welch herrliche Eigenschaften die Zahlen haben. Es ist als bewunderte er die Gesetzmäßigkeiten eines Kristalls
+Der Mathematiker (Pascal) der die Schönheit eines Theorems der Zahlentheorie bewundert; er bewundert gleichsam eine Naturschönheit. Es ist wunderbar, sagt er, welch herrliche Eigenschaften die Zahlen haben. Es ist als bewunderte er die Gesetzmäßigkeiten eines Kristalls.
 
 ### [Ms-125](/ms-125/#3v.2) <span class="fac">[3v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/3v.webp)</span>
 
@@ -1193,10 +1194,6 @@ Wolken kann man nicht _bauen_. Und darum wird die _erträumte_ Zukunft nie wahr.
 ### [Ms-125](/ms-125/#4r.2+4v.1) <span class="fac">[4r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/4r.webp),[4v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/4v.webp)</span>
 
 Ehe man ein Flugzeug hatte hat man Flugzeuge erträumt & wie die Welt mit ihnen aussehen würde. Aber, wie die Wirklichkeit nichts weniger als diesem Traume glich, so hat man überhaupt keinen Grund zu glauben, die Wirklichkeit werde sich zu dem entwickeln, was man träumt. Denn unsre Träume sind voll Tand, gleichsam Papiermützen & Kostüme.
-
-![](../graphics/125,4v-1.svg)
-
-![](../graphics/125,4v-2.svg)
 
 ### [Ms-125](/ms-125/#23r.2) <span class="fac">[23r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/23r.webp)</span>
 
@@ -1256,7 +1253,7 @@ Denk' Dir jemand hätte vor 2000 Jahren die _Form_
 
 ![](../graphics/127,27.svg)
 
-erfunden & gesagt, sie werde einmal die Form eines Instruments der Fortbewegung sein. Oder vielleicht: es hätte jemand den vollständigen _Mechanismus_ der Dampfmaschine konstruiert, ohne die geringste Ahnung, wie er als Motor benützt werden könnte
+erfunden & gesagt, sie werde einmal die Form eines Instruments der Fortbewegung sein. Oder vielleicht: es hätte jemand den vollständigen _Mechanismus_ der Dampfmaschine konstruiert, ohne die geringste Ahnung, wie er als Motor benützt werden könnte.
 
 ### [Ms-127](/ms-127/#70.3) <span class="fac">[70\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/70.webp)</span>
 
@@ -1594,7 +1591,7 @@ Eines ist in Gedanken säen, eines, in Gedanken ernten.
 
 ### [Ms-132](/ms-132/#62.1) <span class="fac">[62\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-132/62.webp)</span>
 
-Die beiden letzten Takte des “Tod & Mädchen” Themas, das <img class="math math-inline" src="../math/457e26494f8272d7.svg" alt="\sim" style="width:0.758em;height:0.174em;vertical-align:0.163em">; man kann zuerst meinen, daß diese Figur konventionell, gewöhnlich, ist, bis man ihren tiefern Ausdruck versteht. D.h., bis man versteht, daß hier das gewöhnliche sinnerfüllt ist.
+Die beiden letzten Takte des “Tod & Mädchen” Themas, das <img class="math math-inline" src="../math/132,62-1.svg" alt="\sim" style="width:0.758em;height:0.174em;vertical-align:0.163em">; man kann zuerst meinen, daß diese Figur konventionell, gewöhnlich, ist, bis man ihren tiefern Ausdruck versteht. D.h., bis man versteht, daß hier das gewöhnliche sinnerfüllt ist.
 
 ### [Ms-132](/ms-132/#62.2+63.1) <span class="fac">[62\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-132/62.webp),[63\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-132/63.webp)</span>
 
@@ -1648,9 +1645,7 @@ Ich glaube, Bacon war kein _scharfer Denker_. Er hatte große, sozusagen breite,
 
 ### [Ms-133](/ms-133/#2r.2+2v.1) <span class="fac">[2r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-133/2r.webp),[2v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-133/2v.webp)</span>
 
-Den Wahnsinn _muß_ man nicht als Krankheit ansehen. Warum nicht als eine plötzliche – mehr oder _weniger_ plötzliche – Charakteränderung? Jeder Mensch ist (oder die Meisten sind) mißtrauisch, & vielleicht gegen die Verwandten mehr, als gegen Andere. Hat das Mißtrauen einen Grund? Ja & nein. Man kann dafür Gründe angeben, aber sie
-
-sind nicht zwingend. Warum soll ein Mensch nicht plötzlich gegen die Menschen _viel_ mißtrauischer werden? Warum nicht _viel_ verschlossener? oder liebeleer? Werden Menschen dies nicht auch im gewöhnlichen Verlauf? – Wo ist hier die Grenze zwischen Wollen & Können? _Will_ ich mich niemandem mehr mitteilen, oder _kann_ ich's nicht? Wenn so vieles seinen Reiz verlieren kann, warum nicht Alles? Wenn der Mensch auch im gewöhnlichen Leben verschlagen ist, warum soll er nicht – & _vielleicht_ plötzlich – noch _viel_ verschlagener werden? Und _viel_ unzugänglicher.
+Den Wahnsinn _muß_ man nicht als Krankheit ansehen. Warum nicht als eine plötzliche – mehr oder _weniger_ plötzliche – Charakteränderung? Jeder Mensch ist (oder die Meisten sind) mißtrauisch, & vielleicht gegen die Verwandten mehr, als gegen Andere. Hat das Mißtrauen einen Grund? Ja & nein. Man kann dafür Gründe angeben, aber sie sind nicht zwingend. Warum soll ein Mensch nicht plötzlich gegen die Menschen _viel_ mißtrauischer werden? Warum nicht _viel_ verschlossener? oder liebeleer? Werden Menschen dies nicht auch im gewöhnlichen Verlauf? – Wo ist hier die Grenze zwischen Wollen & Können? _Will_ ich mich niemandem mehr mitteilen, oder _kann_ ich's nicht? Wenn so vieles seinen Reiz verlieren kann, warum nicht Alles? Wenn der Mensch auch im gewöhnlichen Leben verschlagen ist, warum soll er nicht – & _vielleicht_ plötzlich – noch _viel_ verschlagener werden? Und _viel_ unzugänglicher.
 
 ### [Ms-133](/ms-133/#4r.3) <span class="fac">[4r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-133/4r.webp)</span>
 
@@ -2162,7 +2157,7 @@ Der ehrliche religiöse Denker ist wie ein Seiltänzer. Er geht, dem Anscheine n
 
 ### [Ms-137](/ms-137/#70b.2) <span class="fac">[70b\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/70b.webp)</span>
 
-Der feste Glaube. (An eine Verheißung z.B.) Ist er weniger sicher als die Überzeugung von einer mathematischen Wahrheit? – Aber werden dadurch die Sprachspiele ähnlicher!)
+Der feste Glaube. (An eine Verheißung z.B.) Ist er weniger sicher als die Überzeugung von einer mathematischen Wahrheit? – (Aber werden dadurch die Sprachspiele ähnlicher!)
 
 ### [Ms-137](/ms-137/#71a.3) <span class="fac">[71a\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/71a.webp)</span>
 

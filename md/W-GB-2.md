@@ -132,9 +132,7 @@ Die _gänzliche_ Zerstörung durch das Feuer anders als durch Zerschlagen Zerrei
 
 ### [Ms-143](/ms-143/#25.3) <span class="fac">[25\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-143/25.webp)</span>
 
-Auch wenn man
-
-nichts von einer solchen Verbindung des Reinigung- & Sonne-Gedankens wüßte könnte man annehmen, daß er irgendwo wird aufgetreten sein.
+Auch wenn man nichts von einer solchen Verbindung des Reinigung- & Sonne-Gedankens wüßte könnte man annehmen, daß er irgendwo wird aufgetreten sein.
 
 ### [Ms-143](/ms-143/#26.1) <span class="fac">[26\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-143/26.webp)</span>
 

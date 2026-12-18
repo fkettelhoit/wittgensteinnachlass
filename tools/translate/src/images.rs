@@ -1,8 +1,8 @@
-//! English counterparts of drawings and formulas. Project the German images into
-//! English before translation or comparison. The normal exact markup checks then
-//! apply to both shared and translated images.
+//! Use a drawing or formula in both languages unless it has an -en.svg sibling.
+//! The same projection runs before translation, work assembly and comparison.
 use regex::{Captures, Regex};
 use serde::Deserialize;
+use sha2::{Digest, Sha256};
 use std::collections::{HashMap, HashSet};
 use std::fs;
 use std::path::Path;
@@ -10,9 +10,10 @@ use std::sync::LazyLock;
 
 #[derive(Debug, Deserialize)]
 #[serde(deny_unknown_fields)]
-struct Translation {
+struct Metadata {
     source: String,
-    english: String,
+    // Page numbers can be reused after a formula is inserted or replaced.
+    source_sha256: Option<String>,
     // Rendered formulas carry their LaTeX and sizing on the img element.
     alt: Option<String>,
     style: Option<String>,
@@ -20,7 +21,8 @@ struct Translation {
 
 #[derive(Default)]
 pub struct Images {
-    by_source: HashMap<String, Translation>,
+    english: HashMap<String, String>,
+    metadata: HashMap<String, Metadata>,
 }
 
 // The two image forms used in remark bodies, including inline drawings.
@@ -91,20 +93,42 @@ fn escape_alt(text: &str) -> String {
 }
 
 impl Images {
-    fn parse(text: &str) -> Result<Self, String> {
-        let translations: Vec<Translation> =
-            serde_json::from_str(text).map_err(|e| e.to_string())?;
+    fn discover(root: &Path) -> Result<Self, String> {
         let mut images = Self::default();
-        for entry in translations {
+        for dir in ["graphics", "math"] {
+            let entries = match fs::read_dir(root.join(dir)) {
+                Ok(entries) => entries,
+                Err(e) if e.kind() == std::io::ErrorKind::NotFound => continue,
+                Err(e) => return Err(format!("{dir}: {e}")),
+            };
+            for entry in entries {
+                let file = entry.map_err(|e| format!("{dir}: {e}"))?.file_name();
+                let Some(name) = file.to_str() else { continue };
+                let Some(stem) = name.strip_suffix("-en.svg") else {
+                    continue;
+                };
+                let english = format!("{dir}/{name}");
+                if !valid_path(&english) || stem.is_empty() || stem.ends_with("-en") {
+                    return Err(format!("invalid English image {english}"));
+                }
+                images.english.insert(format!("{dir}/{stem}.svg"), english);
+            }
+        }
+
+        let path = root.join("overrides/images.json");
+        let text = match fs::read_to_string(&path) {
+            Ok(text) => text,
+            Err(e) if e.kind() == std::io::ErrorKind::NotFound => return Ok(images),
+            Err(e) => return Err(format!("{}: {e}", path.display())),
+        };
+        let entries: Vec<Metadata> =
+            serde_json::from_str(&text).map_err(|e| format!("{}: {e}", path.display()))?;
+        for entry in entries {
             let from = &entry.source;
-            if !valid_path(from)
-                || !valid_path(&entry.english)
-                || from.split('/').next() != entry.english.split('/').next()
-                || from == &entry.english
-            {
+            if !images.english.contains_key(from) {
                 return Err(format!(
-                    "invalid image override {from} -> {}",
-                    entry.english
+                    "{}: no -en.svg counterpart for {from}",
+                    path.display()
                 ));
             }
             if entry
@@ -115,45 +139,31 @@ impl Images {
             {
                 return Err(format!("invalid image attributes for {from}"));
             }
-            if images.by_source.contains_key(from) {
-                return Err(format!("duplicate image override for {from}"));
+            if images.metadata.contains_key(from) {
+                return Err(format!("duplicate image metadata for {from}"));
             }
-            images.by_source.insert(from.clone(), entry);
-        }
-        // Several sources may use the same English drawing. A chain would
-        // change it a second time when an existing override is re-applied.
-        for entry in images.by_source.values() {
-            if images.by_source.contains_key(&entry.english) {
-                return Err(format!(
-                    "English image is also an override source: {}",
-                    entry.english
-                ));
-            }
+            images.metadata.insert(from.clone(), entry);
         }
         Ok(images)
     }
 
     pub fn load(input: &Path) -> Self {
-        let path = input
-            .parent()
-            .unwrap_or(Path::new("."))
-            .join("overrides/images.json");
-        match fs::read_to_string(&path) {
-            Ok(raw) => Self::parse(&raw).unwrap_or_else(|e| {
-                eprintln!("{}: {e}", path.display());
-                std::process::exit(1);
-            }),
-            Err(e) if e.kind() == std::io::ErrorKind::NotFound => Self::default(),
-            Err(e) => panic!("{}: {e}", path.display()),
-        }
+        Self::discover(input.parent().unwrap_or(Path::new("."))).unwrap_or_else(|e| {
+            eprintln!("{e}");
+            std::process::exit(1);
+        })
     }
 
     fn translated(&self, caps: &Captures) -> Option<String> {
         let src = source(caps);
-        let entry = self.by_source.get(src.strip_prefix("../")?)?;
+        let path = src.strip_prefix("../")?;
+        let english = self.english.get(path)?;
         let mut tag = caps[0].to_owned();
         let offset = source_match(caps).start() - caps.get(0).unwrap().start();
-        tag.replace_range(offset + 3..offset + src.len(), &entry.english);
+        tag.replace_range(offset + 3..offset + src.len(), english);
+        let Some(entry) = self.metadata.get(path) else {
+            return Some(tag);
+        };
         if caps.get(4).is_some() {
             return Some(tag);
         }
@@ -185,7 +195,7 @@ impl Images {
 
     // Install or retire a translation without changing the surrounding English.
     // Leave unrelated images alone so the checker can flag a misplaced drawing.
-    fn sync(&self, previous: &Self, de: &str, en: &str) -> String {
+    fn sync(&self, de: &str, en: &str) -> String {
         // Don't pair images across a missing or extra illustration. Leave
         // structurally different files for the checker to identify.
         if tags(de).count() != tags(en).count() {
@@ -195,16 +205,15 @@ impl Images {
         IMAGE
             .replace_all(en, |c: &Captures| {
                 let german = original.next().unwrap();
-                if let Some(path) = source(&german).strip_prefix("../") {
-                    let current = self.by_source.get(path);
-                    let old = previous.by_source.get(path);
-                    let english = source(c).strip_prefix("../");
-                    if (current.is_some() && english == Some(path))
-                        || current
-                            .into_iter()
-                            .chain(old)
-                            .any(|entry| english == Some(entry.english.as_str()))
-                    {
+                let de_src = source(&german);
+                let en_src = source(c);
+                if de_src == en_src {
+                    if let Some(tag) = self.translated(&german) {
+                        return tag;
+                    }
+                } else if let Some(stem) = en_src.strip_suffix("-en.svg") {
+                    if de_src.strip_suffix(".svg") == Some(stem) {
+                        // The sibling may have been removed since the last sync.
                         return self
                             .translated(&german)
                             .unwrap_or_else(|| german[0].to_owned());
@@ -216,15 +225,6 @@ impl Images {
     }
 
     pub fn sync_files(&self, input: &Path, translated: &Path, files: &[String]) {
-        // A removed or renamed counterpart can only be recognised as such
-        // using the old mapping. Never infer one from a filename suffix.
-        let root = input.parent().unwrap_or(Path::new("."));
-        let previous = crate::common::git_show(root, "HEAD", "overrides/images.json")
-            .and_then(|s| Self::parse(&s).ok())
-            .unwrap_or_default();
-        if self.by_source.is_empty() && previous.by_source.is_empty() {
-            return;
-        }
         for name in files {
             let path = translated.join(name);
             if !path.is_file() || !input.join(name).is_file() {
@@ -232,7 +232,7 @@ impl Images {
             }
             let de = fs::read_to_string(input.join(name)).expect("Failed to read German file");
             let en = fs::read_to_string(&path).expect("Failed to read English file");
-            let updated = self.sync(&previous, &de, &en);
+            let updated = self.sync(&de, &en);
             if updated != en {
                 fs::write(&path, updated).expect("Failed to update translated images");
                 eprintln!("  {name} — updated translated images");
@@ -240,10 +240,45 @@ impl Images {
         }
     }
 
+    pub fn check_sources(&self, root: &Path) -> Vec<String> {
+        let mut problems = Vec::new();
+        for (source, english) in &self.english {
+            if !root.join(english).is_file() {
+                problems.push(format!("missing English image {english}"));
+            }
+            if !root.join(source).is_file() {
+                problems.push(format!("missing original {source} for {english}"));
+                continue;
+            }
+            let expected = self
+                .metadata
+                .get(source)
+                .and_then(|m| m.source_sha256.as_ref());
+            if !source.starts_with("math/") && expected.is_none() {
+                continue;
+            }
+            let problem = match fs::read(root.join(source)) {
+                Err(e) => format!("cannot read {source} ({e})"),
+                Ok(bytes) => {
+                    let hash = format!("{:x}", Sha256::digest(bytes));
+                    match expected {
+                        Some(expected) if expected == &hash => continue,
+                        Some(_) => format!("{source} changed, review its pairing with {english}"),
+                        None => format!("missing source_sha256 for {source}"),
+                    }
+                }
+            };
+            problems.push(format!("overrides/images.json: {problem}"));
+        }
+        problems.sort();
+        problems
+    }
+
     // Check paths independently of translation coverage, skip lists and work
     // assembly. In particular two identical broken references must still fail.
     pub fn check_files(&self, input: &Path, translated: &Path) -> Vec<String> {
-        let mut problems = Vec::new();
+        let root = input.parent().unwrap_or(Path::new("."));
+        let mut problems = self.check_sources(root);
         let mut used = HashSet::new();
         for dir in [input, translated] {
             for entry in fs::read_dir(dir).expect("Cannot list Markdown directory") {
@@ -271,25 +306,21 @@ impl Images {
                     }
                     if dir == input {
                         if let Some(s) = local {
+                            if s.ends_with("-en.svg") {
+                                problems.push(format!(
+                                    "{}: English image in German text {s}",
+                                    path.display()
+                                ));
+                            }
                             used.insert(s.to_owned());
                         }
                     }
                 }
             }
         }
-        let root = input.parent().unwrap_or(Path::new("."));
-        for entry in self.by_source.values() {
-            if !used.contains(&entry.source) {
-                problems.push(format!(
-                    "overrides/images.json: no German reference to {}",
-                    entry.source
-                ));
-            }
-            if !root.join(&entry.english).is_file() {
-                problems.push(format!(
-                    "overrides/images.json: missing English image {}",
-                    entry.english
-                ));
+        for source in self.english.keys() {
+            if !used.contains(source) {
+                problems.push(format!("no German reference to {source}"));
             }
         }
         problems.sort();
@@ -301,13 +332,32 @@ impl Images {
 mod tests {
     use super::*;
 
-    const MANIFEST: &str = r#"[
-        {"source":"graphics/1,2.svg","english":"graphics/1,2-en.svg"},
-        {"source":"math/a.svg","english":"math/a-en.svg","alt":"T_1 & T_2","style":"width:6em"}
-    ]"#;
+    const METADATA: &str = r#"[{
+        "source":"math/a.svg", "alt":"T_1 & T_2", "style":"width:6em",
+        "source_sha256":"4d4c7eee2e28d03cb2dbf3df639c3290ade66e18755e83caade2d8f37bd8c044"
+    }]"#;
+
+    fn fixture(name: &str) -> std::path::PathBuf {
+        let root =
+            std::env::temp_dir().join(format!("nachlass-images-{name}-{}", std::process::id()));
+        fs::create_dir(&root).unwrap();
+        for dir in ["md", "md-en", "math", "graphics", "overrides"] {
+            fs::create_dir(root.join(dir)).unwrap();
+        }
+        for file in [
+            "graphics/1,2.svg",
+            "graphics/1,2-en.svg",
+            "math/a.svg",
+            "math/a-en.svg",
+        ] {
+            fs::write(root.join(file), b"present").unwrap();
+        }
+        fs::write(root.join("overrides/images.json"), METADATA).unwrap();
+        root
+    }
 
     #[test]
-    fn shared_unless_listed_including_inline_and_block_occurrences() {
+    fn sibling_overrides_shared_images_in_markdown_and_inline_html() {
         let de = concat!(
             "![](../graphics/shared.png)\n\n![](../graphics/1,2.svg)\n\n",
             r#"<img class="graphic graphic-inline" src="../graphics/1,2.svg" alt="" style="width:2em"> "#,
@@ -318,25 +368,22 @@ mod tests {
             r#"<img class="graphic graphic-inline" src="../graphics/1,2-en.svg" alt="" style="width:2em"> "#,
             r#"<img class="math math-block" src="../math/a-en.svg" alt="T&#95;1 &amp; T&#95;2" style="width:6em">"#
         );
-        let images = Images::parse(MANIFEST).unwrap();
+        let root = fixture("markup");
+        let images = Images::discover(&root).unwrap();
+        fs::remove_dir_all(root).unwrap();
         assert_eq!(Images::default().apply(de), de);
         assert_eq!(images.apply(de), en);
         let none = Images::default();
-        assert_eq!(images.sync(&none, de, de), en);
-        assert_eq!(images.sync(&none, de, en), en);
-        assert_eq!(
-            images.sync(&none, de, &en.replace("width:6em", "width:7em")),
-            en
-        );
-        assert_eq!(none.sync(&images, de, en), de);
-        let renamed = Images::parse(&MANIFEST.replace("-en.svg", "-new.svg")).unwrap();
-        assert_eq!(renamed.sync(&images, de, en), renamed.apply(de));
+        assert_eq!(images.sync(de, de), en);
+        assert_eq!(images.sync(de, en), en);
+        assert_eq!(images.sync(de, &en.replace("width:6em", "width:7em")), en);
+        assert_eq!(none.sync(de, en), de);
         let extra = format!("![](../graphics/1,2.svg)\n\n{de}");
-        assert_eq!(images.sync(&none, de, &extra), extra);
+        assert_eq!(images.sync(de, &extra), extra);
         let wrong = en.replace("1,2-en.svg", "unrelated.svg");
-        assert_eq!(images.sync(&none, de, &wrong), wrong);
+        assert_eq!(images.sync(de, &wrong), wrong);
         assert_eq!(
-            none.sync(&images, de, &wrong),
+            none.sync(de, &wrong),
             de.replace("1,2.svg", "unrelated.svg")
         );
         assert_ne!(images.apply(de), wrong);
@@ -344,7 +391,9 @@ mod tests {
 
     #[test]
     fn image_sources_are_recognised_with_different_attribute_quotes() {
-        let images = Images::parse(MANIFEST).unwrap();
+        let root = fixture("quotes");
+        let images = Images::discover(&root).unwrap();
+        fs::remove_dir_all(root).unwrap();
         for src in [
             r#""../graphics/1,2.svg""#,
             "'../graphics/1,2.svg'",
@@ -356,42 +405,38 @@ mod tests {
     }
 
     #[test]
-    fn invalid_paths_and_ambiguous_mappings_are_rejected() {
+    fn invalid_siblings_and_stale_or_ambiguous_metadata_are_rejected() {
+        let root = fixture("invalid");
+        let manifest = root.join("overrides/images.json");
+        let entry = &METADATA[1..METADATA.len() - 1];
         for invalid in [
-            "../other.svg",
-            "graphics/../other.svg",
-            "graphics/.svg",
-            "graphics/page.svg#missing.svg",
-            "math/b.svg",
-            "graphics/1,2.svg",
+            METADATA.replace("math/a.svg", "math/b.svg"),
+            METADATA.replace("math/a.svg", "graphics/../other.svg"),
+            METADATA.replace("width:6em", "<script>"),
+            METADATA.replace(r#""alt":"#, r#""english":"math/b.svg","alt":"#),
+            format!("[{entry},{entry}]"),
         ] {
-            assert!(Images::parse(&MANIFEST.replace("graphics/1,2-en.svg", invalid)).is_err());
+            fs::write(&manifest, invalid).unwrap();
+            assert!(Images::discover(&root).is_err());
         }
-        assert!(Images::parse(&format!(
-            "[{},{}]",
-            &MANIFEST[1..MANIFEST.len() - 1],
-            &MANIFEST[1..MANIFEST.len() - 1]
-        ))
-        .is_err());
-        let chain = r#"[
-            {"source":"graphics/1.svg","english":"graphics/2.svg"},
-            {"source":"graphics/2.svg","english":"graphics/3.svg"}
-        ]"#;
-        assert!(Images::parse(chain).is_err());
-        assert!(Images::parse(&chain.replace("graphics/3.svg", "graphics/1.svg")).is_err());
+        fs::remove_file(manifest).unwrap();
+        for file in ["-en.svg", "page#id-en.svg", "1,2-en-en.svg"] {
+            let path = root.join("graphics").join(file);
+            fs::write(&path, "invalid").unwrap();
+            assert!(Images::discover(&root).is_err());
+            fs::remove_file(path).unwrap();
+        }
+        fs::remove_dir_all(root).unwrap();
     }
 
     #[test]
     fn missing_originals_counterparts_and_work_images_are_reported() {
-        let root = std::env::temp_dir().join(format!("nachlass-images-{}", std::process::id()));
-        fs::create_dir(&root).unwrap();
+        let root = fixture("missing");
         let de = root.join("md");
         let en = root.join("md-en");
-        for dir in ["md", "md-en", "math", "graphics", "overrides"] {
-            fs::create_dir(root.join(dir)).unwrap();
-        }
-        fs::write(root.join("overrides/images.json"), MANIFEST).unwrap();
         let images = Images::load(&de);
+        fs::remove_file(root.join("graphics/1,2.svg")).unwrap();
+        fs::remove_file(root.join("math/a-en.svg")).unwrap();
         let body = "![](../graphics/shared.png)\n![](../graphics/1,2.svg)\n<img class=\"math math-block\" src=\"../math/a.svg\" alt=\"W\" style=\"width:5em\">";
         fs::write(de.join("Ms-1.md"), body).unwrap();
         fs::write(en.join("Ms-1.md"), images.apply(body)).unwrap();
@@ -404,6 +449,7 @@ mod tests {
             "md-en/Ms-1.md:3",
             "md-en/W-X.md:1",
             "missing English image math/a-en.svg",
+            "missing original graphics/1,2.svg",
         ] {
             assert!(
                 problems.iter().any(|e| e.contains(expected)),
@@ -413,14 +459,23 @@ mod tests {
         for src in [
             "graphics/shared.png",
             "graphics/1,2.svg",
-            "graphics/1,2-en.svg",
             "graphics/work.svg",
-            "math/a.svg",
             "math/a-en.svg",
         ] {
             fs::write(root.join(src), b"present").unwrap();
         }
         assert_eq!(images.check_files(&de, &en), Vec::<String>::new());
+        fs::write(de.join("Ms-1.md"), images.apply(body)).unwrap();
+        let problems = images.check_files(&de, &en);
+        for expected in [
+            "English image in German text",
+            "no German reference to graphics/1,2.svg",
+        ] {
+            assert!(
+                problems.iter().any(|e| e.contains(expected)),
+                "{problems:?}"
+            );
+        }
         fs::remove_dir_all(&root).unwrap();
     }
 }

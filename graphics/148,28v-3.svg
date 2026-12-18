@@ -8,9 +8,9 @@
    version="1.1"
    id="svg5"
    inkscape:version="1.2.1 (9c6d41e410, 2022-07-14)"
-   sodipodi:docname="148,28v-2.svg"
+   sodipodi:docname="148,28v-3.svg"
    xml:space="preserve"
-   inkscape:export-filename="148,28v-2.png"
+   inkscape:export-filename="148,28v-3.png"
    inkscape:export-xdpi="600"
    inkscape:export-ydpi="600"
    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
@@ -20,7 +20,7 @@
    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
    xmlns:cc="http://creativecommons.org/ns#"
    xmlns:dc="http://purl.org/dc/elements/1.1/"><title
-     id="title11">Ms-148,28v-2</title><sodipodi:namedview
+     id="title11">Ms-148,28v-3</title><desc>Adapted for Ms-148,28v-3. Restored the curved pointer to the final 2. The editorial key [c] pairs it with its word. Source drawing: Ms-148,28v-2. See the original attribution below.</desc><sodipodi:namedview
      id="namedview7"
      pagecolor="#ffffff"
      bordercolor="#111111"
@@ -143,7 +143,10 @@
        id="rect1345" /></defs><g
      inkscape:label="Layer 1"
      inkscape:groupmode="layer"
-     id="layer1"><g
+     id="layer1"><g transform="translate(65.62 137.98) scale(0.218)" stroke="#000000" fill="none" stroke-linejoin="round" stroke-linecap="round"><path d="M381 116 Q402 87 365 68 L374 67 M365 68L369 76" stroke-width="1.25" fill="none" />
+<path d="M356.058 128.25H359.832C359.798 128.148 359.781 128.029 359.781 127.91C359.781 127.791 359.798 127.672 359.832 127.57H357.146V111.93H359.832C359.798 111.828 359.781 111.709 359.781 111.59C359.781 111.471 359.798 111.352 359.832 111.25H356.058Z" fill="currentColor" stroke="none"/>
+<path d="M361.668 120.43C361.668 122.725 363.283 124.34 365.561 124.34C366.445 124.34 367.72 124.017 367.89 123.762L368.247 123.218L368.077 122.963C367.448 123.303 366.904 123.456 366.292 123.456C364.405 123.456 363.164 121.994 363.164 119.75C363.164 117.931 364.014 116.911 365.544 116.911C366.292 116.911 367.108 117.251 367.414 117.676L367.533 118.713H368.009C368.009 117.931 368.094 117.234 368.247 116.622C367.567 116.214 366.972 116.027 366.275 116.027C365.459 116.027 364.507 116.35 363.487 116.996C362.297 117.744 361.668 118.934 361.668 120.43Z" fill="currentColor" stroke="none"/>
+<path d="M370.168 127.57C370.202 127.672 370.219 127.791 370.219 127.91C370.219 128.029 370.202 128.148 370.168 128.25H373.942V111.25H370.168C370.202 111.352 370.219 111.471 370.219 111.59C370.219 111.709 370.202 111.828 370.168 111.93H372.854V127.57Z" fill="currentColor" stroke="none"/></g><g
        id="g3176"
        transform="translate(38.122154,-43.743324)"><path
          style="fill:none;stroke:#000000;stroke-width:0.529167;stroke-linecap:round;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1"

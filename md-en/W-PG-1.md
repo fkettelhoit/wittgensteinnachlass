@@ -166,7 +166,7 @@ If “understanding a sentence” means acting according to it in some way, then
 
 <span class="series-number">9</span> Let us put the command to form the squares of a series of numbers in the form of a table:
 
-<img class="math math-block" src="../math/ff3b7fab5870f75c.svg" alt="\begin{array}{c|c|c|c|} x &amp; 1 &amp; 2 &amp; 3 \\ \hline x^{2} &amp; &amp; &amp; \\ \hline \end{array}" style="display:block;width:6.714em;height:2.887em">
+<img class="math math-block" src="../math/140,9r-1.svg" alt="\begin{array}{c|c|c|c|} x &amp; 1 &amp; 2 &amp; 3 \\ \hline x^{2} &amp; &amp; &amp; \\ \hline \end{array}" style="display:block;width:6.714em;height:2.887em">
 
 – It seems to us as if, through understanding, we added something to the command that fills the gap between command & execution. So that we could reply to someone who says “but you understand it, so it is not incomplete”: “Yes, I understand it, but only because I add something else; namely the interpretation.” – But what prompts you to give precisely _this_ interpretation? If it is the command –, then it was already unambiguous, since it commanded this interpretation. Or did you add the interpretation arbitrarily, – in that case you did not understand the command either, but only what you made of it.
 
@@ -192,7 +192,12 @@ Of course it happens that I _interpret_ signs, give signs an interpretation; but
 
 ### [Ms-140](/ms-140/#11r.2) <span class="fac">[11r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-140/11r.webp)</span>
 
-One will want to call knowledge, ability, capacity a _state_. Let us compare sentences, each of which describes a state in a different sense: “I have had toothache since yesterday” “I have longed for him since yesterday” “I have been expecting him since yesterday” “I have known since yesterday that he would come” “I have been able to play chess since yesterday”.
+One will want to call knowledge, ability, capacity a _state_. Let us compare sentences, each of which describes a state in a different sense:\
+ “I have had toothache since yesterday”\
+ “I have longed for him since yesterday”\
+ “I have been expecting him since yesterday”\
+ “I have known since yesterday that he would come”\
+ “I have been able to play chess since yesterday”.
 
 Can one say: “I have known continuously since yesterday that he would come”? In which of these sentences can one meaningfully insert the word “continuously”?
 
@@ -322,9 +327,7 @@ The cube is then a notation for the rule. And if we had found such a rule, we re
 
 ### [Ms-114](/ms-114/#47v.4) <span class="fac">[47v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/47v.webp)</span>
 
-The sign of negation “<img class="math math-block math-display" src="../math/07e7aaa7f5a71f30-en.svg" alt="\begin{array}{c|c} p &amp; \\ \hline T &amp; F \\ F &amp; T \end{array}" style="display:block;width:3.340em;height:4.146em">”, for example,
-
-is equivalent to every other sign of negation; it is just as much a complex of strokes as the expression “not p”, & it becomes a sign for negation only through the way it ‘_works_’, – I mean: through the way it is used in the game.
+The sign of negation “<img class="math math-inline" src="../math/114,47v-1-en.svg" alt="\begin{array}{c|c} p &amp; \\ \hline T &amp; F \\ F &amp; T \end{array}" style="width:3.340em;height:4.146em;vertical-align:-1.823em">”, for example, is equivalent to every other sign of negation; it is just as much a complex of strokes as the expression “not p”, & it becomes a sign for negation only through the way it ‘_works_’, – I mean: through the way it is used in the game.
 
 (Analogously, for the T-F schemas of tautology & contradiction.)
 
@@ -808,7 +811,9 @@ Grammar is the set of ledgers of language, from which everything must be discern
 
 ### [Ms-114](/ms-114/#60r.5) <span class="fac">[60r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/60r.webp)</span>
 
-One might say, in a certain sense, that nuances do not matter to us. (I could imagine a philosopher who believed that he had to have a sentence about the nature of knowing, say, printed in red, since otherwise it would not really express what it was supposed to express.)
+One might say, in a certain sense, that nuances do not matter to us.
+
+(I could imagine a philosopher who believed that he had to have a sentence about the nature of knowing, say, printed in red, since otherwise it would not really express what it was supposed to express.)
 
 ### [Ms-114](/ms-114/#60r.6+60v.1) <span class="fac">[60r\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/60r.webp),[60v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/60v.webp)</span>
 
@@ -972,7 +977,7 @@ It is an expression of an incorrect conception to say that the connection betwee
 
 ### [Ms-114](/ms-114/#70r.2+70v.1) <span class="fac">[70r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/70r.webp),[70v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/70v.webp)</span>
 
-<span class="series-number">57</span> Let us imagine that someone copies a figure to a scale of 1 : 10; is the understanding of the general rule of this mapping contained in the process of copying? – My pencil was held by me, as it were, quite without presuppositions & was guided (influenced) only by the length of the original. – I would say: if the original had been longer, I would have moved the pencil farther & if shorter, less far. But is, as it were, the spirit that finds expression in this already contained in tracing the line? I can resolve: “I will walk until I find N” – say, I want to meet someone in a street –; & now I walk along the street & meet him at a particular point, & stop. Was acting according to the general rule I had set myself contained in the process of walking, or in some other simultaneous process? Or was the process merely _in accordance_ with this rule, but therefore also in accordance with other rules? I give someone the command to draw a line parallel to a. A <img class="graphic graphic-inline" src="../graphics/114,70r.svg" alt="" style="width:6.164em;height:2.591em;vertical-align:-0.640em;margin:-0.438em 0 -0.433em"> He tries (intends) to do it, but with the result that the line becomes parallel to b. Was the process of copying the same as if he had intended to draw a line parallel to b, & carried out his intention?
+<span class="series-number">57</span> Let us imagine that someone copies a figure to a scale of 1 : 10; is the understanding of the general rule of this mapping contained in the process of copying? – My pencil was held by me, as it were, quite without presuppositions & was guided (influenced) only by the length of the original. – I would say: if the original had been longer, I would have moved the pencil farther & if shorter, less far. But is, as it were, the spirit that finds expression in this already contained in tracing the line? I can resolve: “I will walk until I find N” – say, I want to meet someone in a street –; & now I walk along the street & meet him at a particular point, & stop. Was acting according to the general rule I had set myself contained in the process of walking, or in some other simultaneous process? Or was the process merely _in accordance_ with this rule, but therefore also in accordance with other rules? I give someone the command to draw a line from A parallel to a. <img class="graphic graphic-inline" src="../graphics/114,70r.svg" alt="" style="width:6.164em;height:2.591em;vertical-align:-0.640em;margin:-0.438em 0 -0.433em"> He tries (intends) to do it, but with the result that the line becomes parallel to b. Was the process of copying the same as if he had intended to draw a line parallel to b, & carried out his intention?
 
 ### [Ms-114](/ms-114/#70v.2) <span class="fac">[70v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/70v.webp)</span>
 
@@ -1002,7 +1007,7 @@ The _description_ of the mental must itself again be usable as a symbol. This be
 
 <span class="series-number">60</span> One can say that it cannot be decided by external observation whether I am _reading_ or merely producing sounds while a text passes before my eyes. But reading cannot essentially be an _inner_ matter. Deriving the translation from the original can also be a visible process. One must, for example, be able to count as such a process what takes place on paper when the members of the series 100, 121, 144, 169 appear to be derived from the members of the series 10, 11, 12, 13 by the calculations
 
-<img class="math math-block-part" src="../math/be62f7935a79151f.svg" alt="\begin{array}{c}10\times10\\ \underline{\phantom{0}00}\\100\end{array},\ " style="width:4.738em;height:4.160em;vertical-align:-1.830em"><img class="math math-block-part" src="../math/37912631fb43cbd8.svg" alt="\begin{array}{c}11\times11\\ \underline{\phantom{0}11}\\121\end{array},\ " style="width:4.738em;height:4.160em;vertical-align:-1.830em"><img class="math math-block-part" src="../math/ca35ff9ac8196ab9.svg" alt="\begin{array}{c}12\times12\\ \underline{\phantom{0}24}\\144\end{array},\ " style="width:4.738em;height:4.160em;vertical-align:-1.830em"><img class="math math-block-part" src="../math/3a8932a2dc0728b2.svg" alt="\begin{array}{c}13\times13\\ \underline{\phantom{0}39}\\169\end{array}" style="width:4.071em;height:4.160em;vertical-align:-1.830em">
+<img class="math math-block-part" src="../math/ms-114-71v-squares-10.svg" alt="\begin{array}{l}10\times10\\\underline{\phantom{0}00}\\100\end{array},\quad\begin{array}{l}11\times11\\\underline{\phantom{0}11}\\121\end{array}," style="width:7.500em;height:3.550em;vertical-align:-1.500em"> <img class="math math-block-part" src="../math/ms-114-71v-squares-12.svg" alt="\begin{array}{l}\underline{12\times12}\\\underline{\phantom{0}24}\\144\end{array},\quad\begin{array}{l}13\times13\\\underline{\phantom{0}39}\\169\end{array}" style="width:6.900em;height:3.550em;vertical-align:-1.500em">
 
 ### [Ms-114](/ms-114/#72r.1) <span class="fac">[72r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/72r.webp)</span>
 
@@ -1030,13 +1035,13 @@ When one says that thought is a mental activity, or an activity of the mind, one
 
 ### [Ms-114](/ms-114/#73r.2) <span class="fac">[73r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/73r.webp)</span>
 
-“I write the number ‘16’ here, <img class="math math-block math-display" src="../math/33e7f0d934aed5e1.svg" alt="\begin{array}{c|cccc} x &amp; 1 &amp; 2 &amp; 3 &amp; 4 \\ \hline x^{2} &amp; &amp; &amp; &amp; 16 \\ \hline x^{3} &amp; &amp; &amp; &amp; 64 \end{array}" style="display:block;width:8.507em;height:4.390em"> _because_ ‘x²’ stands there & ‘64’ here because ‘x³’ stands there.” This is what every justification looks like. In a certain sense that takes us no further. But it cannot, after all, take us _further_, that is, to the metalogical. (The difficulty here is not to try to justify what has no justification.)
+“I write the number ‘16’ here, <img class="math math-block math-display" src="../math/114,73r-1.svg" alt="\begin{array}{c|cccc} x &amp; 1 &amp; 2 &amp; 3 &amp; 4 \\ \hline x^{2} &amp; &amp; &amp; &amp; 16 \\ \hline x^{3} &amp; &amp; &amp; &amp; 64 \end{array}" style="display:block;width:8.507em;height:4.390em"> _because_ ‘x²’ stands there & ‘64’ here because ‘x³’ stands there.” This is what every justification looks like. In a certain sense that takes us no further. But it cannot, after all, take us _further_, that is, to the metalogical. (The difficulty here is not to try to justify what has no justification.)
 
 ### [Ms-114](/ms-114/#72v.2+73r.1) <span class="fac">[72v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/72v.webp),[73r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/73r.webp)</span>
 
 If the task is to form the squares, cubes, etc., of the natural numbers, one can say: “I write the number 16 here, …”
 
-<img class="math math-block" src="../math/0bc4e456d08b4bc1.svg" alt="\begin{array}{c|cccc} x &amp; 1{,} &amp; 2{,} &amp; 3{,} &amp; 4 \\ \hline x^{2} &amp; &amp; &amp; &amp; 16 \\ \hline x^{3} &amp; &amp; &amp; &amp; \\ \hline \end{array}" style="display:block;width:9.257em;height:4.457em">
+<img class="math math-block" src="../math/114,72v-1.svg" alt="\begin{array}{c|cccc} x &amp; 1{,} &amp; 2{,} &amp; 3{,} &amp; 4 \\ \hline x^{2} &amp; &amp; &amp; &amp; 16 \\ \hline x^{3} &amp; &amp; &amp; &amp; \\ \hline \end{array}" style="display:block;width:9.257em;height:4.457em">
 
 But what if I said: “I write a ‘ + ’ here because x² stands there”? One would ask: “Do you write a ‘ + ’ everywhere x² stands?” – – i.e., one would ask for a general rule; otherwise the “because” in my sentence would have no sense. Or one might ask: “How do you know that you wrote it _because of that_?” Here the “because” has been understood as introducing a statement of the cause, rather than of the reason.
 
@@ -1252,7 +1257,7 @@ And the same applies to the concept of ‘rule’, ‘sentence’, ‘language�
 
 ### [Ms-114](/ms-114/#127r.1+127v.1) <span class="fac">[127r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/127r.webp),[127v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/127v.webp)</span>
 
-<span class="series-number">74</span> How did we learn to understand the word “plant”? If I leave aside the fact that we may perhaps have learnt a definition of the concept, in botany say, which then plays a role only in botany, it is clear that we learnt the meaning of the word through examples. And if we now leave hypothetical dispositions aside, these examples stand only for themselves. Hypotheses about learning & using language & causal connections do not interest us. We therefore do not assume that the examples evoke something in the learner, call forth before his mind an essence, the meaning of the concept-word, the concept ‘plant’. If the examples should have an effect by producing, say, a particular visual image in the learner, the causal connection between the examples & this image is no concern of ours, & for us they stand _side by side_. And we can then leave the examples entirely aside & regard only the image as a symbol of the concept; or the image & examples together. When one says “we understand the word ‘chair’ because we know what all chairs have in common” –, what does it mean that we _know_ this? That we are ready to say it, perhaps (as in the case “we know that 6 × 6 is 36”)? And what, then, is the common element? Or do we say here that we know what they have in common only because we can apply the word “chair”? Aren’t we perhaps misled here by an analogy such as this: Suppose I explained the word “red” by pointing to a red wall, a red book, a red cloth & someone then made a sample of the colour red by making a little red tile. In this case one could say he had shown that he had grasped what all the examples I had given him had in common.
+<span class="series-number">74</span> How did we learn to understand the word “plant”? If I leave aside the fact that we may perhaps have learnt a definition of the concept, in botany say, which then plays a role only in botany, it is clear that we learnt the meaning of the word through examples. And if we now leave hypothetical dispositions aside, these examples stand only for themselves. Hypotheses about learning & using language & causal connections do not interest us. We therefore do not assume that the examples evoke something in the learner, call forth before his mind an essence, the meaning of the concept-word, the concept ‘plant’. If the examples should have an effect by producing, say, a particular visual image in the learner, the causal connection between the examples & this image is no concern of ours, & for us they stand _side by side_. And we can then leave the examples entirely aside & regard only the image as a symbol of the concept; or the image & examples together. When one says “we understand the word ‘chair’ because we know what all chairs have in common” –, what does it mean that we _know_ this? That we are ready to say it, perhaps (as in the case “we know that 6 × 6 is 36”)? And what, then, is the common element? Or do we say here that we know what they have in common only because we can apply the word “chair”? Aren’t we perhaps misled here by an analogy such as this: Suppose I explained the word “red” by pointing to a red wall, a red book, a red cloth & someone then made a sample of the colour red by making a little red tile. In this case one could say he had shown that he had grasped what all the examples I had given him had in common.
 
 ### [Ms-114](/ms-114/#127v.2) <span class="fac">[127v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/127v.webp)</span>
 
@@ -1328,8 +1333,10 @@ Let us imagine the German language changed so that the order of the words in the
 
 ### [Ms-114](/ms-114/#87r.2) <span class="fac">[87r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/87r.webp)</span>
 
-“p” is true = p  
-“p” is false = ~p
+<table class="correspondence-table">
+<tr><td>“p” is true</td> <td>= p</td></tr>
+<tr><td>“p” is false</td> <td>= ~p</td></tr>
+</table>
 
 One might say: the words “true” & “false” are merely members of a particular notation of the truth-functions.
 
@@ -1401,7 +1408,7 @@ Even if one regards the proposition as a picture of the state of affairs describ
 
 “Possible” means here something like “thinkable”; but “thinkable” can mean “paintable”, “modellable”, “imaginable”, that is: representable in a particular system. Now, it depends on the system. – One asks, for example: “is it thinkable that a row of trees continues in a straight line without ever coming to an end?” – Why should that not be ‘thinkable’; it is at any rate expressible in a grammatical system. But what is the application of the sentence, how is it verified, what relation does its verification have to that of a sentence such as: “this row of trees ends with the 100<sup>th</sup> tree”? That will show us how much this thinkability is, so to speak, worth.
 
-chemically possible: <img class="math math-block math-display" src="../math/f3def406d26a3723.svg" alt="\begin{array}{ccccc} O &amp; - &amp; O &amp; - &amp; H \\ | &amp;  &amp;  &amp;  &amp;  \\ O &amp; - &amp; H &amp;  &amp;  \end{array}" style="display:block;width:8.898em;height:4.050em">
+chemically possible: <img class="math math-block math-display" src="../math/114,91r-1.svg" alt="\begin{array}{ccccc} O &amp; - &amp; O &amp; - &amp; H \\ | &amp;  &amp;  &amp;  &amp;  \\ O &amp; - &amp; H &amp;  &amp;  \end{array}" style="display:block;width:8.898em;height:4.050em">
 
 ### [Ms-114](/ms-114/#91r.2+91v.1) <span class="fac">[91r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/91r.webp),[91v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/91v.webp)</span>
 
@@ -1449,7 +1456,7 @@ Something is a sentence only in a language. Understanding a sentence means under
 
 ### [Ms-114](/ms-114/#94r.3) <span class="fac">[94r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/94r.webp)</span>
 
-“Go in the direction in which the arrow points.” “Go 100 times as far as the arrow is long.” “Take as many steps as I draw arrows.” “Copy this arrow.” “Come at the time indicated by this arrow if it is the hour hand of a clock.” The same arrow can stand for each of these commands. ↑ in contrast to ↗ is a different sign from ↑ in contrast to ↑.
+“Go in the direction in which the arrow points.” “Go 100 times as far as the arrow is long.” “Take as many steps as I draw arrows.” “Copy this arrow.” “Come at the time indicated by this arrow if it is the hour hand of a clock.” The same arrow can stand for each of these commands. ↑ in contrast to ↗ is a different sign from <img class="math math-inline math-drawing" src="../math/ms-114-94r-up-15.svg" alt="↑" style="width:0.600em;height:0.950em;vertical-align:-0.225em"> in contrast to <img class="math math-inline math-drawing" src="../math/ms-114-94r-up-30.svg" alt="↑ (2×)" style="width:0.600em;height:1.700em;vertical-align:-0.600em">.
 
 ### [Ms-114](/ms-114/#94v.1) <span class="fac">[94v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/94v.webp)</span>
 
@@ -1457,7 +1464,9 @@ Something is a sentence only in a language. Understanding a sentence means under
 
 ### [Ms-114](/ms-114/#94v.2) <span class="fac">[94v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/94v.webp)</span>
 
-I would like to say: “My expectation is made in such a way that whatever comes must agree with it, or not.” The sentence seems to us to be set up as a judge & we feel answerable to it. – It seems to demand that reality compare itself with it.
+I would like to say: “My expectation is made in such a way that whatever comes must agree with it, or not.”
+
+The sentence seems to us to be set up as a judge & we feel answerable to it. – It seems to demand that reality compare itself with it.
 
 ### [Ms-114](/ms-114/#94v.3+95r.1) <span class="fac">[94v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/94v.webp),[95r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/95r.webp)</span>
 
@@ -1471,23 +1480,23 @@ I said that the proposition was like a scale applied to reality: this, like all 
 
 When we give a command, it may seem as if the last thing the command wishes for (after all) must remain unexpressed, since there is always a gap between the command & compliance with it. Say I wish someone to make a certain movement, to raise his arm, for instance. In order to make it quite clear, I demonstrate the movement to him. This picture seems unambiguous, except for the question: how does he know that _he should make this movement_? – How does he even know how to use whatever signs I give him? I might now try to supplement the command with further signs, by pointing from myself to the other, making gestures of encouragement, etc. Here it seems as if the command begins to stammer. Suppose I wanted to prescribe to someone that he square the number 4 & did so with the schema:
 
-<img class="math math-block" src="../math/5e909ffa9b002f4d.svg" alt="\begin{array}{c|c} x &amp; 4 \\ \hline x^{2} &amp; ? \end{array}" style="display:block;width:3.507em;height:2.820em">
+<img class="math math-block" src="../math/114,129v-1.svg" alt="\begin{array}{c|c} x &amp; 4 \\ \hline x^{2} &amp; ? \end{array}" style="display:block;width:3.507em;height:2.820em">
 
-I am now tempted to say that the question mark indicates something but does not express it. As if the sign were trying to make itself intelligible to us. , in which signs do we do so?
+I am now tempted to say that the question mark indicates something but does not express it. As if the sign were trying to make itself intelligible to us. But if we now understand it, in which signs do we do so?
 
 ### [Ms-114](/ms-114/#95r.3+95v.1) <span class="fac">[95r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/95r.webp),[95v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/95v.webp)</span>
 
 The command to square the numbers 1 to 4, if I express it, for example, by the table
 
-→
+<img class="math math-block" src="../math/ms-114-95r-squares.svg" alt="\begin{array}{c|cccc}x&amp;1&amp;2&amp;3&amp;4\\\hline x^2&amp;&amp;&amp;&amp;\end{array}" style="display:block;width:8.007em;height:2.820em">
 
 seems to us incomplete in a certain sense; it is as if something were merely hinted at which is not expressed. (Namely, compliance with the command.) It seems to us that, when we understand the command, we add something which fills the gap. So that we can reply to someone who said “but you understand it, so it is complete”: “Yes, but only because I add something: namely the interpretation.” – But what prompts you to give precisely _this_ interpretation? If it is the command, then it was already unambiguous, since it commanded this interpretation. Or did you add the interpretation arbitrarily? – then you did not understand the command either, but only what you made of it, on your own initiative. We want to say that it is only hinted at, that the sign merely suggests indistinctly what we are to do. It is indistinct, for example, in the sense in which the arrow
 
-→
+<img class="math math-block math-drawing" src="../math/ms-114-95v-arrow.svg" alt="→" style="display:block;width:3.500em;height:0.900em">
 
 _is less distinct than the arrow_
 
-<img class="math math-block" src="../math/09d9796a5960a327.svg" alt="↣" style="display:block;width:1.005em;height:0.300em">
+<img class="math math-block math-drawing" src="../math/ms-114-95v-arrow-feather.svg" alt="↣" style="display:block;width:3.500em;height:0.900em">
 
 The appearance of clumsiness with which the sign, like a mute person, tries to make itself understood through all kinds of suggestive gestures, – disappears when we consider that the sign fulfils its function only in a grammatical system. For us the command is clear when it is unambiguous; & there is no clearer one (What is not needed in logic does not _help_ either.)
 
@@ -1537,8 +1546,6 @@ However, one could ask: should we still call this an “explanation”? – Beca
 
 ### [Ms-114](/ms-114/#97r.3) <span class="fac">[97r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/97r.webp)</span>
 
-_then_
-
 It would be strange to say: “a process looks different when it happens than when it doesn’t happen”. Or: “A red patch looks different when it is there than when it is not there; but language abstracts from this _difference_, because it speaks of a red patch, whether it is there or not.”
 
 ### [Ms-114](/ms-114/#97r.4+97v.1) <span class="fac">[97r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/97r.webp),[97v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/97v.webp)</span>
@@ -1575,7 +1582,7 @@ Looking for _it_ (say, my stick) is a kind of looking & differs from looking for
 
 ### [Ms-114](/ms-114/#99v.2) <span class="fac">[99v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/99v.webp)</span>
 
-“Were you looking for _that_? You couldn’t even know whether it was there!” Compare, on the other hand, the search for the trisection of the angle.)
+“Were you looking for _that_? You couldn’t even know whether it was there!” (Compare, on the other hand, the search for the trisection of the angle.)
 
 ### [Ms-114](/ms-114/#99v.3) <span class="fac">[99v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/99v.webp)</span>
 
@@ -1663,7 +1670,11 @@ _In language_ everything is settled.
 
 ### [Ms-114](/ms-114/#132r.2+132v.1) <span class="fac">[132r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/132r.webp),[132v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/132v.webp)</span>
 
-<span class="series-number">96</span> It somehow seems as if one would never recognize the intention as an _intention_ by viewing it from outside; as if one had to intend it oneself in order to understand it as an act of meaning. But that would mean not regarding it as a phenomenon, not as a fact in itself; but as something intended, – something to which a direction has been given. And what this direction is, we do not know. (It is something the appearance as such lacks.) – This is of course the previous problem again. For the point is that one must be able to tell from the thought that it is the thought that such & such is the case. If one cannot tell this from it (any more than one can tell from stomach pains where they come from), then it is of no logical interest. My view seems nonsensical if one puts it _like this_: One is supposed to be able to see what someone is thinking about if one opens up his head; how is that possible? The objects he is thinking about are not in his head at all (any more than they are in his thoughts) (!)
+<span class="series-number">96</span> It somehow seems as if one would never recognize the intention as an _intention_ by viewing it from outside; as if one had to intend it oneself in order to understand it as an act of meaning. But that would mean not regarding it as a phenomenon, not as a fact in itself; but as something intended, – something to which a direction has been given. And what this direction is, we do not know. (It is something the appearance as such lacks.) –
+
+This is of course the previous problem again. For the point is that one must be able to tell from the thought that it is the thought that such & such is the case. If one cannot tell this from it (any more than one can tell from stomach pains where they come from), then it is of no logical interest.
+
+My view seems nonsensical if one puts it _like this_: One is supposed to be able to see what someone is thinking about if one opens up his head; how is that possible? The objects he is thinking about are not in his head at all (any more than they are in his thoughts) (!)
 
 One must understand thoughts, intentions, etc. “viewed from outside” as such, _without_ being told anything about the _meaning_ of something. For meaning then simply belongs to the phenomenon of the thought.
 
@@ -1717,7 +1728,8 @@ When I spoke of how my mental image must also bear the name of the person depict
 
 ### [Ms-114](/ms-114/#136v.2+137r.1) <span class="fac">[136v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/136v.webp),[137r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/137r.webp)</span>
 
-<span class="series-number">100</span> If I want to describe the process of intention, I feel above all that it can best achieve what it should when it contains a very faithful picture of what it intends. But further, that even that is not enough, because the picture, whatever it is, can be interpreted in different ways; so that this picture again stands isolated. As soon as one considers the picture by itself, it is suddenly dead & it is as if something had been taken away from it that had enlivened it before. It is no thought, no intention & however we think of it as accompanied by articulated or unarticulated processes & by whatever sensations, it remains isolated, does not point from itself to a reality outside itself. Now one says: “Of course, the picture does not intend, but we must intend (something) with it.” But if this intending, meaning (again), is something that happens to the picture, I do not see why it should be bound to a human being. One can also study the process of digestion as a chemical process independently of whether it takes place in a living being. We want to say: “Intending is essentially a mental process, a process of conscious life, not of dead matter.” But what could constitute such a process, other than the specific nature of what goes on – as long as we are talking about a process. And now it seems to us as if no process, of whatever kind, can be the intending. – What we are dissatisfied with here is the grammar of _process_, not the specific nature of _one_ process. – One could say: we would call every process ‘dead’ in this sense!
+<span class="series-number">100</span> If I want to describe the process of intention, I feel above all that it can best achieve what it should when it contains a very faithful picture of what it intends. But further, that even that is not enough, because the picture, whatever it is, can be interpreted in different ways; so that this picture again stands isolated. As soon as one considers the picture by itself, it is suddenly dead & it is as if something had been taken away from it that had enlivened it before. It is no thought, no intention & however we think of it as accompanied by articulated or unarticulated processes & by whatever sensations, it remains isolated, does not point from itself to a reality outside itself.\
+Now one says: “Of course, the picture does not intend, but we must intend (something) with it.” But if this intending, meaning (again), is something that happens to the picture, I do not see why it should be bound to a human being. One can also study the process of digestion as a chemical process independently of whether it takes place in a living being. We want to say: “Intending is essentially a mental process, a process of conscious life, not of dead matter.” But what could constitute such a process, other than the specific nature of what goes on – as long as we are talking about a process. And now it seems to us as if no process, of whatever kind, can be the intending. – What we are dissatisfied with here is the grammar of _process_, not the specific nature of _one_ process. – One could say: we would call every process ‘dead’ in this sense!
 
 ### [Ms-114](/ms-114/#137r.2) <span class="fac">[137r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/137r.webp)</span>
 
@@ -1787,7 +1799,7 @@ Bear in mind that the expression of the wish can be the wish & that this express
 
 ### [Ms-114](/ms-114/#139v.2) <span class="fac">[139v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/139v.webp)</span>
 
-Think also of the case quite analogous to ours: “this table is not 80 cm high”; must the fact that it is 90 cm high, and hence _not_ 80 cm high, contain the shadow of the fact that it is 80 cm high? Why does it give this impression? When I see the table that is 90 cm high, does it perhaps also give the shadowy impression that it has the height it does not have? That would be as if we misunderstood the assertion “⊢~p” to mean that it contained the assertion “⊢p”; rather as “⊢ p ∙ q” contains “⊢p” in one sense.
+Think also of the case quite analogous to ours: “this table is not 80 cm high”; must the fact that it is 90 cm high, and hence _not_ 80 cm high, contain the shadow of the fact that it is 80 cm high? Why does it give this impression? When I see the table that is 90 cm high, does it perhaps also give the shadowy impression that it has the height it does not have? That would be as if we misunderstood the assertion “⊢~p” to mean that it contained the assertion “⊢p”; rather as “⊢ p ∙ q” contains “⊢p” in one sense.
 
 ### [Ms-114](/ms-114/#139v.3+140r.1) <span class="fac">[139v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/139v.webp),[140r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/140r.webp)</span>
 
@@ -1943,7 +1955,7 @@ The _calculus_ of thought connects with reality outside thought.
 
 From the command to its execution is one step of a calculation. Indeed, the calculation
 
-<img class="math math-block" src="../math/c95ca0419c5e6845.svg" alt="\begin{array}{l} \underline{25×25} \\ 50 \\ \underline{125} \end{array}" style="display:block;width:4.071em;height:4.270em">
+<img class="math math-block" src="../math/114,105v-1.svg" alt="\begin{array}{l} \underline{25×25} \\ 50 \\ \underline{125} \end{array}" style="display:block;width:4.071em;height:4.270em">
 
 stands to its result 625 in exactly the relation of the command to its execution. And to the extent – & only to the extent – that this calculation is a picture of the result, the command too is a picture of the execution (the expectation a picture of the fulfilment). And to the extent that the result is determined by the calculation, obedience is determined by the command.
 
@@ -2167,11 +2179,7 @@ Let us imagine a picture story told in schematic pictures, so that it is more li
 
 ### [Ms-115](/ms-115/#14.1) <span class="fac">[14\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-115/14.webp)</span>
 
-Let us also remember how we do not first have to translate such pictures [
-
-![](../graphics/115,14.svg)
-
-] into realistic ones in order to ‘understand’ them, just as we never translate photographs or the pictures of a film into pictures in colour, although in reality people or plants etc. in black & white would seem indescribably strange & terrible to us. What if we now said: “a picture is something only in a picture language”?
+Let us also remember how we do not first have to translate such pictures [<img class="graphic graphic-inline" src="../graphics/115,14.svg" alt="" style="width:6.700em;height:3.324em;vertical-align:-1.382em">] into realistic ones in order to ‘understand’ them, just as we never translate photographs or the pictures of a film into pictures in colour, although in reality people or plants etc. in black & white would seem indescribably strange & terrible to us. What if we now said: “a picture is something only in a picture language”?
 
 ### [Ms-115](/ms-115/#14.2) <span class="fac">[14\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-115/14.webp)</span>
 
@@ -2353,9 +2361,7 @@ Incidentally, when I treat the objects around me as familiar, do I think of this
 
 ### [Ms-114](/ms-114/#108v.3) <span class="fac">[108v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/108v.webp)</span>
 
-<span class="series-number">132</span> _and_
-
-If one takes it for granted that human beings delight in their imagination, one should consider that this imagination is not like a painted picture or a sculpted model; but a complicated structure made up of heterogeneous components: words, pictures, etc. One will then no longer contrast operating with written – & spoken signs with operating with “mental images” of events.
+<span class="series-number">132</span> If one takes it for granted that human beings delight in their imagination, one should consider that this imagination is not like a painted picture or a sculpted model; but a complicated structure made up of heterogeneous components: words, pictures, etc. One will then no longer contrast operating with written – & spoken signs with operating with “mental images” of events.
 
 ### [Ms-114](/ms-114/#108v.4+109r.1) <span class="fac">[108v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/108v.webp),[109r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/109r.webp)</span>
 
@@ -2439,7 +2445,7 @@ Can one say that grammar describes language; language, that part of the psycholo
 
 ### [Ms-114](/ms-114/#112v.3+113r.1) <span class="fac">[112v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/112v.webp),[113r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/113r.webp)</span>
 
-It is clear that I can determine through experience that a person (or animal) reacts to one sign as I want him to, but not to another. That, for example, a person goes to the right in response to the sign “→”, to the left in response to the sign “←”; but that he does not react to the sign “<img class="math math-inline" src="../math/16c2e1d14e54081a.svg" alt="\circ\!\!\!\dashv" style="width:1.017em;height:0.650em;vertical-align:-0.000em">” as he does to “→”, etc. Indeed, I need not invent a case at all, but need only consider the actual case: only by using German can I guide a person who has learned only German. (For I now regard learning the German language as an adjustment (conditioning) of the mechanism to a certain kind of influence & it makes no fundamental difference whether the other person has learned the language or is perhaps so constituted by nature that he reacts to the sentences of the German language as the ordinary person does when he has learned it.)
+It is clear that I can determine through experience that a person (or animal) reacts to one sign as I want him to, but not to another. That, for example, a person goes to the right in response to the sign “→”, to the left in response to the sign “←”; but that he does not react to the sign “<img class="math math-inline" src="../math/114,113r-1.svg" alt="\circ\!\!\!\dashv" style="width:1.017em;height:0.650em;vertical-align:-0.000em">” as he does to “→”, etc. Indeed, I need not invent a case at all, but need only consider the actual case: only by using German can I guide a person who has learned only German. (For I now regard learning the German language as an adjustment (conditioning) of the mechanism to a certain kind of influence & it makes no fundamental difference whether the other person has learned the language or is perhaps so constituted by nature that he reacts to the sentences of the German language as the ordinary person does when he has learned it.)
 
 ### [Ms-114](/ms-114/#113r.2+113v.1) <span class="fac">[113r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/113r.webp),[113v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/113v.webp)</span>
 
@@ -2553,11 +2559,11 @@ A problem _analogous_ to a philosophical one, or a disquietude, might arise, say
 
 Let us again imagine a language consisting of commands. One is to be able to direct a person’s movements with it; the commands consist of an indication of length combined with the words “forwards”, “backwards”, “right”, “left” & the words “quickly” & “slowly”. One could of course replace all those commands that one will actually use by independent signs. Someone could first learn these signals as abbreviations of the sentences of that first language, also translate them back into it before obeying them, but later act directly on the signals. – One could then speak of two languages & call the first more pictorial than the second. For one would not say that from a series of such signals alone I can _derive_ a picture of the movement of the person who followed them, unless what one would call a general rule for translating into the drawing is added to the signals. We would not say: the figure
 
-<img class="math math-block" src="../math/b7d1829ca087c7d6.svg" alt="\begin{array}{ccc} &amp; \rightarrow\,\rightarrow &amp; \\ \uparrow &amp; &amp; \downarrow \\ &amp; \leftarrow &amp; \end{array}" style="display:block;width:5.927em;height:4.050em">
+<img class="math math-block math-drawing" src="../math/ms-114-119v-abbcd.svg" alt="↑→→↓←" style="display:block;width:3.900em;height:2.300em">
 
 can be _derived_ from the sign abbcd; but rather from abbcd and the table
 
-<img class="math math-block" src="../math/3ed829bfb6d9284c.svg" alt="\begin{array}{c|c} a &amp; \uparrow \\ \hline b &amp; \rightarrow \\ \hline c &amp; \downarrow \\ \hline d &amp; \leftarrow \\ \hline \end{array}." style="display:block;width:3.740em;height:5.727em">
+<img class="math math-block" src="../math/114,119v-1.svg" alt="\begin{array}{c|c} a &amp; \uparrow \\ \hline b &amp; \rightarrow \\ \hline c &amp; \downarrow \\ \hline d &amp; \leftarrow \\ \hline \end{array}." style="display:block;width:3.740em;height:5.727em">
 
 ### [Ms-114](/ms-114/#119v.2+120r.1) <span class="fac">[119v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/119v.webp),[120r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/120r.webp)</span>
 

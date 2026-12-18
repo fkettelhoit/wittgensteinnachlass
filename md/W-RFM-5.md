@@ -118,7 +118,7 @@ Und abgesehen von einem Mißverständnis, – wie ist es mit der bloßen Unklarh
 
 ### [Ms-126](/ms-126/#47.3+48.1) <span class="fac">[47\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/47.webp),[48\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/48.webp)</span>
 
-Wer glaubt, die Mathematiker haben ein seltsames Wesen, die <img class="math math-inline" src="../math/1ed7c7c63b0e50f8.svg" alt="\sqrt{-1}" style="width:1.993em;height:1.210em;vertical-align:-0.185em">, entdeckt, die quadriert nun doch ‒ 1 ergebe, kann der nicht doch ganz gut mit komplexen Zahlen rechnen & solche Rechnungen in der Physik anwenden? Und sind's darum weniger _Rechnungen_? In _einer_ Beziehung steht freilich sein Verständnis auf schwachen Füßen; aber er wird mit Sicherheit seine Schlüsse ziehen, & sein, Kalkül wird auf _festen_ Füßen stehen.
+Wer glaubt, die Mathematiker haben ein seltsames Wesen, die <img class="math math-inline" src="../math/126,47-1.svg" alt="\sqrt{-1}" style="width:1.993em;height:1.210em;vertical-align:-0.185em">, entdeckt, die quadriert nun doch ‒ 1 ergebe, kann der nicht doch ganz gut mit komplexen Zahlen rechnen & solche Rechnungen in der Physik anwenden? Und sind's darum weniger _Rechnungen_? In _einer_ Beziehung steht freilich sein Verständnis auf schwachen Füßen; aber er wird mit Sicherheit seine Schlüsse ziehen, & sein, Kalkül wird auf _festen_ Füßen stehen.
 
 ### [Ms-126](/ms-126/#48.2) <span class="fac">[48\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/48.webp)</span>
 
@@ -134,7 +134,7 @@ Denken wir uns den primitiven Fall, daß Einer ungeheure Multiplikationen ausfü
 
 ### [Ms-126](/ms-126/#49.3+50.1) <span class="fac">[49\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/49.webp),[50\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/50.webp)</span>
 
-Denk Dir das Rechnen mit der <img class="math math-inline" src="../math/1ed7c7c63b0e50f8.svg" alt="\sqrt{-1}" style="width:1.993em;height:1.210em;vertical-align:-0.185em"> wäre von einem Narren erfunden worden, der bloß vom Paradoxen der Idee angezogen die Rechnung als eine Art Gottesdienst des Absurden treibt. Er bildet sich ein das Unmögliche aufzuschreiben & mit ihm zu operieren.
+Denk Dir das Rechnen mit der <img class="math math-inline" src="../math/126,49-1.svg" alt="\sqrt{-1}" style="width:1.993em;height:1.210em;vertical-align:-0.185em"> wäre von einem Narren erfunden worden, der bloß vom Paradoxen der Idee angezogen die Rechnung als eine Art Gottesdienst des Absurden treibt. Er bildet sich ein das Unmögliche aufzuschreiben & mit ihm zu operieren.
 
 ### [Ms-126](/ms-126/#50.2) <span class="fac">[50\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/50.webp)</span>
 
@@ -302,7 +302,7 @@ Ungefähr den: Es ist im _Gesetz_ dieser Reihe, keine Figur … zu enthalten. Fe
 
 ### [Ms-126](/ms-126/#68.2+69.1) <span class="fac">[68\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/68.webp),[69\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/69.webp)</span>
 
-‘Aber es sind doch alle Glieder der Reihe vom <img class="math math-inline math-stacked" src="../math/2722bfc80b6c7b7a.svg" alt="{1}^{\text{sten}}" style="width:1.864em;height:0.805em;vertical-align:-0.003em"> bis zum <img class="math math-inline math-stacked" src="../math/2c70ee1f9c1ad9e2.svg" alt="{1000}^{\text{sten}}" style="width:3.364em;height:0.880em;vertical-align:-0.020em">, bis zum 10¹⁰-ten, u.s.f., bestimmt; also sind doch _alle_ Glieder bestimmt.’ Das ist richtig, wenn es heißen soll es sei nicht (etwa) das so-&-so-vielte _nicht_ bestimmt. Aber Du siehst ja, daß _das_ Dir keinen Aufschluß darüber gibt, ob eine Figur in der Reihe erscheinen wird (wenn sie so weit nicht erschienen ist). _Wir sehen also_, daß wir ein irreführendes _Bild_ gebrauchen.
+‘Aber es sind doch alle Glieder der Reihe vom <img class="math math-inline math-stacked" src="../math/126,68-1.svg" alt="{1}^{\text{sten}}" style="width:1.864em;height:0.805em;vertical-align:-0.003em"> bis zum <img class="math math-inline math-stacked" src="../math/126,68-2.svg" alt="{1000}^{\text{sten}}" style="width:3.364em;height:0.880em;vertical-align:-0.020em">, bis zum 10¹⁰-ten, u.s.f., bestimmt; also sind doch _alle_ Glieder bestimmt.’ Das ist richtig, wenn es heißen soll es sei nicht (etwa) das so-&-so-vielte _nicht_ bestimmt. Aber Du siehst ja, daß _das_ Dir keinen Aufschluß darüber gibt, ob eine Figur in der Reihe erscheinen wird (wenn sie so weit nicht erschienen ist). _Wir sehen also_, daß wir ein irreführendes _Bild_ gebrauchen.
 
 ### [Ms-126](/ms-126/#69.2) <span class="fac">[69\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/69.webp)</span>
 
@@ -634,7 +634,7 @@ Es gibt da, glaube ich, Fälle in denen Einer den Satz (oder Beweis) zwar anwend
 
 ### [Ms-126](/ms-126/#120.3) <span class="fac">[120\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/120.webp)</span>
 
-Wie ist es in der Beziehung mit 0 × 0 = 0?
+Wie ist es in der Beziehung mit 0 × 0 = 0?
 
 ### [Ms-126](/ms-126/#120.4+121.1) <span class="fac">[120\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/120.webp),[121\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/121.webp)</span>
 
@@ -772,7 +772,7 @@ Aber die Gerade ist ein _Gesetz_ des Fortschreitens.*
 
 ### [Ms-127](/ms-127/#17.2) <span class="fac">[17\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/17.webp)</span>
 
-Der Begriff des Limes & der Stätigkeit, wie sie heute eingeführt werden, hängen, ohne daß dies ausgesprochen wird mit dem Begriff des _Beweises_ zusammen. Denn wir sagen <img class="math math-inline math-stacked" src="../math/0ac3a121818fc783.svg" alt="\lim\limits&#95;{x→∞}\;f(x)=ℓ" style="width:5.571em;height:1.444em;vertical-align:-0.640em;margin:-0.000em 0 -0.071em">, wenn _bewiesen_ werden kann, daß … Das heißt, wir gebrauchen Begriffe, die unendlich viel schwerer zu fassen sind als die, die wir offen herzeigen.
+Der Begriff des Limes & der Stätigkeit, wie sie heute eingeführt werden, hängen, ohne daß dies ausgesprochen wird mit dem Begriff des _Beweises_ zusammen. Denn wir sagen <img class="math math-inline math-stacked" src="../math/127,17-1.svg" alt="\lim\limits&#95;{x→∞}\;f(x)=ℓ" style="width:5.571em;height:1.444em;vertical-align:-0.640em;margin:-0.000em 0 -0.071em">, wenn _bewiesen_ werden kann, daß … Das heißt, wir gebrauchen Begriffe, die unendlich viel schwerer zu fassen sind als die, die wir offen herzeigen.
 
 ### [Ms-127](/ms-127/#20.2+21.1+21.2+22.1) <span class="fac">[20\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/20.webp),[21\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/21.webp),[21\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/21.webp),[22\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/22.webp)</span>
 
@@ -878,10 +878,10 @@ Das Irreführende der üblichen Darstellung besteht darin, daß es scheint, als 
 
 Vergleiche die beiden Formen der Erklärung:
 
-“Wir sagen <img class="math math-inline" src="../math/c85529e0ed3a6fd3.svg" alt="\lim\limits&#95;{x\to\infty}\Phi(x)=L" style="width:5.907em;height:1.437em;vertical-align:-0.640em;margin:-0.000em 0 -0.071em">,
+“Wir sagen <img class="math math-inline" src="../math/127,43-1.svg" alt="\lim\limits&#95;{x\to\infty}\Phi(x)=L" style="width:5.907em;height:1.437em;vertical-align:-0.640em;margin:-0.000em 0 -0.071em">,\
+_wenn es sich zeigen läßt_, daß ‥‥”, &
 
-_wenn es sich zeigen läßt_, daß ‥‥”, & “<img class="math math-inline math-stacked" src="../math/e9602b6b8807cdbf.svg" alt="\lim\limits&#95;{n→∞}\;\Phi(n)=L" style="width:6.281em;height:1.435em;vertical-align:-0.640em;margin:-0.000em 0 -0.069em"> heißt:
-
+“<img class="math math-inline math-stacked" src="../math/127,43-2.svg" alt="\lim\limits&#95;{n→∞}\;\Phi(n)=L" style="width:6.281em;height:1.435em;vertical-align:-0.640em;margin:-0.000em 0 -0.069em"> heißt:\
 _es gibt für jedes_ ε ein δ‥‥”
 
 ### [Ms-127](/ms-127/#57.4+58.1+58.2+59.1) <span class="fac">[57\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/57.webp),[58\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/58.webp),[58\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/58.webp),[59\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/59.webp)</span>
@@ -1026,7 +1026,7 @@ Das interessante Allgemeine am logischen Satz ist nicht die Tatsache, die er aus
 
 ### [Ms-127](/ms-127/#229.4+230.1) <span class="fac">[229\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/229.webp),[230\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/230.webp)</span>
 
-<span class="series-number">51</span> Wenn man vom Beweis sagt, er zeige _wie_ (z.B.) 25 × 25 625 ergeben; so ist das natürlich eine seltsame Redeweise, da das arithmetische Ergeben ja kein zeitlicher Vorgang ist. Aber nun zeigt ja der Beweis auch keinen Vorgang.
+<span class="series-number">51</span> Wenn man vom Beweis sagt, er zeige _wie_ (z.B.) 25 × 25   625 ergeben; so ist das natürlich eine seltsame Redeweise, da das arithmetische Ergeben ja kein zeitlicher Vorgang ist. Aber nun zeigt ja der Beweis auch keinen Vorgang.
 
 ### [Ms-127](/ms-127/#230.2+231.1) <span class="fac">[230\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/230.webp),[231\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/231.webp)</span>
 

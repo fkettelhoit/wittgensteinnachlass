@@ -768,7 +768,7 @@ _Logisch_ wird geschlossen, wenn keine Erfahrung der Konklusion widerstreiten ka
 
 06.03.1944
 
-Ein Sprachspiel, in dem Einer nach einer Regel rechnet & nach den Rechnungsresultaten Steine eines Baues setzt. Er hat gelernt mit Schriftzeichen nach Regeln zu operieren. – Wer den Vorgang dieses Lehrens & Lernens beschreibt hat alles gesagt, was sich über das richtige Handeln nach der Regel sagen läßt. Wir können nicht weiter gehen. Es nützt z.B. nichts zum Begriff der Übereinstimmung zurück zu gehen, weil es nicht sicherer ist, daß eine Handlung mit einer andern übereinstimmt, als daß die Handlung einer Regel gemäß geschehen ist. Es ist ja, nach einer Regel vorgehen, auch auf eine Übereinstimmung gegründet
+Ein Sprachspiel, in dem Einer nach einer Regel rechnet & nach den Rechnungsresultaten Steine eines Baues setzt. Er hat gelernt mit Schriftzeichen nach Regeln zu operieren. – Wer den Vorgang dieses Lehrens & Lernens beschreibt hat alles gesagt, was sich über das richtige Handeln nach der Regel sagen läßt. Wir können nicht weiter gehen. Es nützt z.B. nichts zum Begriff der Übereinstimmung zurück zu gehen, weil es nicht sicherer ist, daß eine Handlung mit einer andern übereinstimmt, als daß die Handlung einer Regel gemäß geschehen ist. Es ist ja, nach einer Regel vorgehen, auch auf eine Übereinstimmung gegründet.
 
 ### [Ms-124](/ms-124/#102.2) <span class="fac">[102\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/102.webp)</span>
 
@@ -826,7 +826,7 @@ Was zwingt mich denn? – Der Ausdruck der Regel? – Ja; wenn ich einmal so erz
 
 ### [Ms-124](/ms-124/#107.4+108.1) <span class="fac">[107\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/107.webp),[108\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/108.webp)</span>
 
-<span class="series-number">28</span> Warum soll man nicht sagen der Widerspruch, z.B. ‘heteronom’ ∊ heteronom ≡ = ~ (‘heteronom’ ∊ heteronom), zeige eine logische Eigenschaft des Begriffs ‘heteronom’?
+<span class="series-number">28</span> Warum soll man nicht sagen der Widerspruch, z.B. ‘heteronom’ ∊ heteronom ≡ = ~ (‘heteronom’ ∊ heteronom), zeige eine logische Eigenschaft des Begriffs ‘heteronom’?
 
 ### [Ms-124](/ms-124/#108.2) <span class="fac">[108\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/108.webp)</span>
 
@@ -1060,7 +1060,7 @@ Ein unentschiedener Satz der Mathematik ist etwas, was weder als Regel, noch als
 
 ### [Ms-124](/ms-124/#135.3) <span class="fac">[135\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/135.webp)</span>
 
-Denke Dir den <img class="math math-inline math-stacked" src="../math/3c47eeb31a95a6ca.svg" alt="\lim\limits&#95;{n→∞}\;\varphi n=ℓ" style="width:5.044em;height:1.435em;vertical-align:-0.640em;margin:-0.000em 0 -0.069em"> als eine Eigenschaft eines Musikstücks (etwa). Aber natürlich nicht _so_ daß das Stück endlos weiterliefe, sondern als eine dem Ohr erkennbare Eigenschaft (gleichsam _algebraische_ Eigenschaft) des Stückes.
+Denke Dir den <img class="math math-inline math-stacked" src="../math/124,135-1.svg" alt="\lim\limits&#95;{n→∞}\;\varphi n=ℓ" style="width:5.044em;height:1.435em;vertical-align:-0.640em;margin:-0.000em 0 -0.069em"> als eine Eigenschaft eines Musikstücks (etwa). Aber natürlich nicht _so_ daß das Stück endlos weiterliefe, sondern als eine dem Ohr erkennbare Eigenschaft (gleichsam _algebraische_ Eigenschaft) des Stückes.
 
 ### [Ms-124](/ms-124/#137.2) <span class="fac">[137\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/137.webp)</span>
 
@@ -1100,7 +1100,7 @@ Man sagt freilich “das liegt alles schon in unserm Begriff” von der Regel, z
 
 ### [Ms-124](/ms-124/#140.4+141.1) <span class="fac">[140\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/140.webp),[141\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/141.webp)</span>
 
-Die Zahl ist, wie Frege sagt, eine Eigenschaft eines Begriffs – – aber in der Mathematik ist sie ein Merkmal eines mathematischen Begriffs. <img class="math math-inline math-stacked" src="../math/4ed88f39525aca3f.svg" alt="{ℵ}&#95;{o}" style="width:1.060em;height:0.888em;vertical-align:-0.158em"> ist ein _Merkmal_ des Begriffs (der) Kardinalzahl; & die _Eigenschaft_ einer Technik. <img class="math math-inline math-stacked" src="../math/e2feafeeacfbffbd.svg" alt="{2}^{{ℵ}&#95;{o}}" style="width:1.333em;height:0.882em;vertical-align:-0.003em"> ist ein Merkmal des Begriffs des unendlichen Dezimalbruchs, aber wovon ist diese Zahl eine Eigenschaft? D.h.: von welcher Art von Begriff kann man sie empirisch aussagen?
+Die Zahl ist, wie Frege sagt, eine Eigenschaft eines Begriffs – – aber in der Mathematik ist sie ein Merkmal eines mathematischen Begriffs. <img class="math math-inline math-stacked" src="../math/124,141-1.svg" alt="{ℵ}&#95;{o}" style="width:1.060em;height:0.888em;vertical-align:-0.158em"> ist ein _Merkmal_ des Begriffs (der) Kardinalzahl; & die _Eigenschaft_ einer Technik. <img class="math math-inline math-stacked" src="../math/124,141-2.svg" alt="{2}^{{ℵ}&#95;{o}}" style="width:1.333em;height:0.882em;vertical-align:-0.003em"> ist ein Merkmal des Begriffs des unendlichen Dezimalbruchs, aber wovon ist diese Zahl eine Eigenschaft? D.h.: von welcher Art von Begriff kann man sie empirisch aussagen?
 
 ---
 
@@ -1176,7 +1176,7 @@ Aber erst der bewiesene, oder als Postulat angenommene mathematische Satz tut da
 
 ### [Ms-124](/ms-124/#148.3+149.1) <span class="fac">[148\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/148.webp),[149\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/149.webp)</span>
 
-<span class="series-number">46</span> Kann man aber nicht doch mathematisch experimentieren? Z.B. versuchen, ob sich aus einem quadratischen Papier ein Katzenkopf falten läßt, wobei die _physikalischen_ Eigenschaften des Papiers, seine Festigkeit, Dehnbarkeit, etc. nicht in Frage gezogen werden? Nun man redet doch hier gewiß von einem Versuchen. Und warum nicht von einem Experimentieren? Dieser Fall ist doch ähnlich dem, Zahlenpaare versuchsweise in die Gleichung x ² + y ² = 25 einzusetzen, um eines zu finden das die Gleichung befriedigt. Und kommt man also endlich auf 3² + 4² = 25, ist dieser Satz nun das Resultat eines Experiments? Warum nannte man den Vorgang denn ein Versuchen? Hätten wir es auch so genannt, wenn Einer immer aufs erste Mal mit völliger Sicherheit (den Zeichen der Sicherheit) aber ohne Rechnung, solche Probleme löste? Worin bestünde hier das Experimentieren? Angenommen, ehe er die Lösung gibt, erscheint sie ihm als Vision. –
+<span class="series-number">46</span> Kann man aber nicht doch mathematisch experimentieren? Z.B. versuchen, ob sich aus einem quadratischen Papier ein Katzenkopf falten läßt, wobei die _physikalischen_ Eigenschaften des Papiers, seine Festigkeit, Dehnbarkeit, etc. nicht in Frage gezogen werden? Nun man redet doch hier gewiß von einem Versuchen. Und warum nicht von einem Experimentieren? Dieser Fall ist doch ähnlich dem, Zahlenpaare versuchsweise in die Gleichung x² + y² = 25 einzusetzen, um eines zu finden das die Gleichung befriedigt. Und kommt man also endlich auf 3² + 4² = 25, ist dieser Satz nun das Resultat eines Experiments? Warum nannte man den Vorgang denn ein Versuchen? Hätten wir es auch so genannt, wenn Einer immer aufs erste Mal mit völliger Sicherheit (den Zeichen der Sicherheit) aber ohne Rechnung, solche Probleme löste? Worin bestünde hier das Experimentieren? Angenommen, ehe er die Lösung gibt, erscheint sie ihm als Vision. –
 
 ### [Ms-124](/ms-124/#149.2) <span class="fac">[149\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/149.webp)</span>
 
@@ -1198,7 +1198,9 @@ Aber daß alles (auch) als ein Folgen _gedeutet_ werden kann, heißt doch nicht,
 
 ### [Ms-124](/ms-124/#150.3) <span class="fac">[150\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/150.webp)</span>
 
-Aber wie deutet denn also der Lehrer dem Schüler die Regel? (Denn der soll ihr doch gewiß eine bestimmte Deutung geben.) – Nun, wie anders, als durch Worte & Abrichtung? Und der Schüler hat die Regel (_so_ gedeutet) inne, wenn er so & so auf sie reagiert. _Das_ aber ist wichtig, daß diese Reaktion, die uns das Verständnis verbürgt, bestimmte Umstände, bestimmte Lebens- & Sprachformen als Umgebung, voraussetzt. (Wie es keinen Gesichtsausdruck gibt ohne Gesicht.) Dies ist eine wichtige Gedankenbewegung.)
+Aber wie deutet denn also der Lehrer dem Schüler die Regel? (Denn der soll ihr doch gewiß eine bestimmte Deutung geben.) – Nun, wie anders, als durch Worte & Abrichtung? Und der Schüler hat die Regel (_so_ gedeutet) inne, wenn er so & so auf sie reagiert. _Das_ aber ist wichtig, daß diese Reaktion, die uns das Verständnis verbürgt, bestimmte Umstände, bestimmte Lebens- & Sprachformen als Umgebung, voraussetzt. (Wie es keinen Gesichtsausdruck gibt ohne Gesicht.)
+
+(Dies ist eine wichtige Gedankenbewegung.)
 
 ### [Ms-124](/ms-124/#151.3+152.1) <span class="fac">[151\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/151.webp),[152\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/152.webp)</span>
 
@@ -1222,7 +1224,9 @@ Wir würden hier (vielleicht) wirklich sagen: “Die Vorlage scheint ihm _einzug
 
 ### [Ms-124](/ms-124/#153.3) <span class="fac">[153\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/153.webp)</span>
 
-<span class="series-number">50</span> Nimm an einer folgt der Reihe x = 1, 3, 5, 7, … indem er die Reihe der x² + 1 hinschreibt; & er fragte sich: “aber tue ich auch immer das Gleiche, oder jedesmal etwas anderes?” Wer von einem Tag auf den andern verspricht: “morgen werde ich das Rauchen aufgeben”, sagt der jeden Tag das Gleiche; oder jeden Tag etwas anderes?
+<span class="series-number">50</span> Nimm an einer folgt der Reihe x = 1, 3, 5, 7, … indem er die Reihe der x² + 1 hinschreibt; & er fragte sich: “aber tue ich auch immer das Gleiche, oder jedesmal etwas anderes?”
+
+Wer von einem Tag auf den andern verspricht: “morgen werde ich das Rauchen aufgeben”, sagt der jeden Tag das Gleiche; oder jeden Tag etwas anderes?
 
 ### [Ms-124](/ms-124/#153.4+154.1) <span class="fac">[153\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/153.webp),[154\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/154.webp)</span>
 
@@ -1262,7 +1266,7 @@ Denn das “und so weiter” könnte man einerseits durch einen Pfeil ersetzen d
 
 ### [Ms-124](/ms-124/#156.5+157.1) <span class="fac">[156\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/156.webp),[157\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/157.webp)</span>
 
-Wenn wir den Ausdruck durch eine Geste ersetzen, so könnte es ja sein, daß die Menschen unsre Beispielreihe nur dann verstünden,, wie sie sollten, (nur dann ihr richtig folgten,) wenn wir am Schluß diese Geste machten. Diese wäre also ganz analog der des Zeigens auf einen Gegenstand, oder Ort.
+Wenn wir den Ausdruck durch eine Geste ersetzen, so könnte es ja sein, daß die Menschen unsre Beispielreihe nur dann verstünden, wie sie sollten, (nur dann ihr richtig folgten,) wenn wir am Schluß diese Geste machten. Diese wäre also ganz analog der des Zeigens auf einen Gegenstand, oder Ort.
 
 ### [Ms-124](/ms-124/#157.2) <span class="fac">[157\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/157.webp)</span>
 
@@ -1452,11 +1456,20 @@ Jemand zählt Äpfel in einer Kiste; er zählt bis 100. Ein Andrer sagt: “also
 
 ### [Ms-124](/ms-124/#172.4+173.1) <span class="fac">[172\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/172.webp),[173\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/173.webp)</span>
 
-<span class="series-number">64</span> Eine Fläche, in eine Anzahl von Streifen geteilt, wird von mehreren Leuten beobachtet. Die Farben der Streifen ändern sich, alle
+<span class="series-number">64</span> Eine Fläche, in eine Anzahl von Streifen geteilt, wird von mehreren Leuten beobachtet.
 
-![](../graphics/124,172.svg)
+<img class="graphic graphic-inline" src="../graphics/124,172.svg" alt="" style="width:7.150em;height:2.991em;float:left;margin-right:0.88em;margin-top:0.23em;margin-bottom:0.32em"> Die Farben der Streifen ändern sich, alle zu gleicher Zeit, immer nach je einer Minute. _Jetzt_ sind die Farben: rot, grün, blau, schwarz, schwarz, blau.
 
-zu gleicher Zeit, immer nach je einer Minute. _Jetzt_ sind die Farben: rot, grün, blau, schwarz, schwarz, blau. Es wird beobachtet: rot ∙ blau ⊃ schwarz ․⊃․ weiß Es wird auch beobachtet: ~ grün ⊃ ~ weiß und Einer zieht den Schluß: ~ grün ⊃ rot ∙ blau ∙ ~ schwarz Und diese Implikationen sind ‘material implications’ in Russells Sinn.
+Es wird beobachtet:\
+   rot ∙ blau ⊃ schwarz ․⊃․ weiß
+
+Es wird auch beobachtet:\
+   ~ grün ⊃ ~ weiß
+
+und Einer zieht den Schluß:\
+   ~ grün ⊃ rot ∙ blau ∙ ~ schwarz
+
+Und diese Implikationen sind ‘material implications’ in Russells Sinn.
 
 ### [Ms-124](/ms-124/#173.2+174.1) <span class="fac">[173\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/173.webp),[174\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/174.webp)</span>
 
@@ -1504,13 +1517,7 @@ Erinnere Dich dran, daß ein Rhombus, als Raute angesehen, nicht wie ein Paralle
 
 Er hatte z.B. Figuren vor sich, wie diese
 
-![](../graphics/124,177-1.svg)
-
-![](../graphics/124,177-2.svg)
-
-![](../graphics/124,177-3.svg)
-
-![](../graphics/124,177-4.svg)
+<img class="math math-block math-drawing" src="../math/ms-124-177-stars.svg" alt="Zwei verschieden gedrehte Sterne mit je fünf roten Spitzen (r) und gelber Mitte (g), ein rotes Fünfeck (r) und ein blaues Dreieck (b)." style="display:block;width:17.333em;height:4.000em">
 
 Gefragt, ob er ein rotes Fünfeck sieht & würde er ‘ja’ sagen; gefragt ob er ein gelbes sieht: ‘nein’. Ebenso sagt er er sehe ein blaues Dreieck, aber kein rotes. – Aufmerksam gemacht sagte er etwa: “Ja, jetzt seh ich's; ich hatte die Sterne nicht so aufgefaßt.” Und so könnte es ihm auch vorkommen, man könne die Farben im Stern nicht trennen, weil man die Formen nicht trennen kann.
 
@@ -1694,7 +1701,7 @@ Der Beweis gehört zum Hintergrund des Satzes. Zum System, in dem der Satz wirkt
 
 ### [Ms-124](/ms-124/#199.4) <span class="fac">[199\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/199.webp)</span>
 
-Sieh', _so_ geben 3 und 2 5. Merk Dir diesen Vorgang!
+Sieh', _so_ geben 3 und 2   5. Merk Dir diesen Vorgang!
 
 ### [Ms-124](/ms-124/#199.5+200.1) <span class="fac">[199\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/199.webp),[200\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/200.webp)</span>
 

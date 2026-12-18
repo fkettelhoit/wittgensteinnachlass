@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="13.250em" height="5.100em" viewBox="0 0 265 102" role="img"><title>Reise durch die beiden Halbkugeln. Die Linie läuft gestrichelt über den rechten Kreis hinaus.</title>
+<g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="50" cy="51" r="47" fill="none" stroke-width="1.35"/>
+<circle cx="174" cy="51" r="47" fill="none" stroke-width="1.35"/>
+<path d="M16 83C35 86 41 45 97 55 M127 56C151 52 166 70 214 76" stroke-width="1.8" fill="none" />
+<path d="M214 76Q240 80 260 65" stroke-width="1.8" fill="none" stroke-dasharray="4.3 5.3"/>
+</g></svg>

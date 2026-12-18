@@ -730,11 +730,7 @@ Why do I want to say that “2 × 2 = 4” is objectively certain, but “This p
 
 ### [Ms-169](/ms-169/#35v.2+36r.1) <span class="fac">[35v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/35v.webp),[36r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/36r.webp)</span>
 
-<s> A dispute can break out about the correct result of a calculation. But such a dispute</s>
-
-<s>is rare & then soon</s>
-
-<s>decided</s>
+<s> A dispute can break out about the correct result of a calculation. But such a dispute is rare & then soon decided</s>
 
 <s>This is a fact that is essential for the purpose of mathematics. [Physicist, paper & ink, reliability]. There is generally no dispute among mathematicians about the result of a calculation. </s>
 
@@ -1076,11 +1072,7 @@ When one speaks of what is _logically_ hidden, that is a poor interpretation.
 
 ### [Ms-169](/ms-169/#55r.3+55v.1) <span class="fac">[55r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/55r.webp),[55v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/55v.webp)</span>
 
-“I know whether I am lying or not.” The question is, how does the
-
-![](../graphics/169,55v-1.svg)
-
-deceptive utterance become something important:
+<img class="graphic graphic-inline" src="../graphics/169,55v-1.svg" alt="" style="width:2.380em;height:2.380em;float:right;margin-left:0.9em;margin-bottom:0.3em"> “I know whether I am lying or not.” The question is, how does the deceptive utterance become something important:
 
 ![](../graphics/169,55v-2.svg)
 
@@ -1534,17 +1526,14 @@ By ‘pure white’ one often means the lightest of the colours, by black the da
 
 ### [Ms-169](/ms-169/#78v.3+79r.1) <span class="fac">[78v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/78v.webp),[79r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/79r.webp)</span>
 
-White, when seen through yellow, would not appear yellowish-white, but rather _yellow_. Yellow, when seen through white, is it supposed to appear whitish-yellow or white? <s> To Ithaca</s>
+White, when seen through yellow, would not appear yellowish-white, but rather _yellow_. Yellow, when seen through white, is it supposed to appear whitish-yellow or white?
 
-<s>3rd booked till July</s>
-
-<s>2nd booked till end April</s>
-
-<s>From N.Y.</s>
-
-<s>3rd class min. £40</s>
-
-<s>2nd class min. £55</s>
+<s>To Ithaca\
+3rd booked till July\
+2nd booked till end April\
+From N.Y.\
+3rd class min. £40\
+2nd class min. £55</s>
 
 In the first case, the ‘white’ glass acts like a colourless one; in the second, like an opaque one.
 
@@ -1574,7 +1563,7 @@ What is the ideal representation of colour? Isn’t it something like looking th
 
 Whoever says that sentence makes a distinction. Draw a line; & it may be an important line. – Does the actual uncertainty make it more important?
 
-### [Ms-169](/ms-169/#BCr.3) <span class="fac">[BCr\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/BCr.webp)</span>
+### [Ms-169](/ms-169/#BCr.3) <span class="fac">[BCr\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/BCr.webp)</span> [FCv](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/FCv.webp)
 
 One can then ask: What is the characteristic of what we can really know? And the answer will be: One can _know_ only where no error is possible, or: where there are clear rules of evidence.
 

@@ -20,7 +20,7 @@
    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
    xmlns:cc="http://creativecommons.org/ns#"
    xmlns:dc="http://purl.org/dc/elements/1.1/"><title
-     id="title11">Ms-183</title><sodipodi:namedview
+     id="title11">Ms-183,128</title><desc>Adapted for Ms-183,128. Left space between the edge of the room and the labels at the ends of the leaders. Source drawing: Ms-183. See the original attribution below.</desc><sodipodi:namedview
      id="namedview7"
      pagecolor="#ffffff"
      bordercolor="#111111"
@@ -93,7 +93,7 @@
          id="path4"
          sodipodi:nodetypes="ccccc" /><path
          style="fill:none;stroke:#000000;stroke-width:0.529167;stroke-linecap:butt;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1"
-         d="m 113.58501,122.9787 v 20.73635 h 10.27364 v 23.69869"
+         d="m 113.58501,122.9787 v 20.73635 h 14.8 v 23.69869"
          id="path5" /><path
          style="fill:none;stroke:#000000;stroke-width:0.661458;stroke-linecap:butt;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1"
          d="m 87.73538,143.8442 v -5.08198 h 5.081979 v 5.08198 z"

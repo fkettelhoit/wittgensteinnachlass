@@ -96,7 +96,7 @@ _Kürnberger_
 
 ### [Ms-104](/ms-104/#3.15) <span class="fac">[3\[15\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/3.webp)</span>
 
-<span class="series-number">6</span> The general form of the truth-function is: <img class="math math-inline" src="../math/e7583ee24f66cf7e.svg" alt="\vert N(\overline{p}&#95;{o}),\;\overline{\alpha},\;N(\overline{\alpha})\vert" style="width:7.080em;height:1.141em;vertical-align:-0.319em">
+<span class="series-number">6</span> The general form of the truth-function is: <img class="math math-inline" src="../math/104,3-1.svg" alt="\vert N(\overline{p}&#95;{o}),\;\overline{\alpha},\;N(\overline{\alpha})\vert" style="width:7.080em;height:1.141em;vertical-align:-0.319em">
 
 ### [Ms-104](/ms-104/#4.1) <span class="fac">[4\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/4.webp)</span>
 
@@ -272,7 +272,7 @@ _Kürnberger_
 
 ### [Ms-104](/ms-104/#6.12) <span class="fac">[6\[12\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/6.webp)</span>
 
-<span class="series-number">4˙41</span> Agreement with the truth-possibilities can be expressed by co-ordinating with them in the schema the mark “T” (“True”).
+<span class="series-number">4˙41</span> Agreement with the truth-possibilities can be expressed by co-ordinating with them in the schema the mark “_T_” (“True”).
 
 ### [Ms-104](/ms-104/#6.13) <span class="fac">[6\[13\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/6.webp)</span>
 
@@ -284,7 +284,9 @@ _Kürnberger_
 
 ### [Ms-104](/ms-104/#7.2) <span class="fac">[7\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/7.webp)</span>
 
-<span class="series-number">4˙431</span> Thus, for example, ›‹
+<span class="series-number">4˙431</span> Thus, for example,
+
+<img class="math math-block math-drawing" src="../math/ms-104-7-truth-en.svg" alt="› p q | FF T, TF T, FT ␣, TT T ‹" style="display:block;width:6.050em;height:5.900em">
 
 is a propositional sign.
 
@@ -292,7 +294,7 @@ is a propositional sign.
 
 <span class="series-number">4˙432</span> For the sake of clarity we now write this sign as follows:
 
-<img class="math math-block" src="../math/772a90cf7cbb220a-en.svg" alt="\begin{array}{c}›\end{array}\begin{array}{cc|c} p &amp; q &amp; \\ F &amp; F &amp; T \\ T &amp; F &amp; T \\ F &amp; T &amp; F \\ T &amp; T &amp; T \end{array}\begin{array}{c}‹\end{array}" style="display:block;width:7.637em;height:6.876em">
+<img class="math math-block" src="../math/104,7-1-en.svg" alt="\begin{array}{c}›\end{array}\begin{array}{cc|c} p &amp; q &amp; \\ F &amp; F &amp; T \\ T &amp; F &amp; T \\ F &amp; T &amp; F \\ T &amp; T &amp; T \end{array}\begin{array}{c}‹\end{array}" style="display:block;width:7.637em;height:6.876em">
 
 We call the propositional signs constructed in this way according to §4˙43 propositional signs of the first kind.
 
@@ -410,7 +412,7 @@ What is thinkable is also possible.
 
 ### [Ms-104](/ms-104/#9.7) <span class="fac">[9\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/9.webp)</span>
 
-<span class="series-number">4˙24</span> With regard to the existence and non-existence of n states of affairs there are <img class="math math-inline" src="../math/0ab545a690312dce.svg" alt="K&#95;{n}=\sum\limits&#95;{0}^{n}\nu\,(\stack{n}{\nu})" style="width:5.774em;height:2.409em;vertical-align:-0.640em;margin:-0.311em 0 -0.378em"> possibilities.
+<span class="series-number">4˙24</span> With regard to the existence and non-existence of _n_ states of affairs there are <img class="math math-inline" src="../math/104,9-1.svg" alt="K&#95;{n}=\sum\limits&#95;{0}^{n}\nu\,(\stack{n}{\nu})" style="width:5.774em;height:2.409em;vertical-align:-0.640em;margin:-0.311em 0 -0.378em"> possibilities.
 
 ### [Ms-104](/ms-104/#9.8) <span class="fac">[9\[8\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/9.webp)</span>
 
@@ -424,7 +426,7 @@ What is thinkable is also possible.
 
 <span class="series-number">4˙31</span> The truth-possibilities can be presented by a schema of the following kind: (“p”, “q”, “r” are elementary propositions. “T” means “true”, “F” “false”. The rows of T’s and F’s under the row of the elementary propositions mean their truth-possibilities in an easily intelligible symbolism.)
 
-<img class="math math-block" src="../math/a48cb6144a37896d-en.svg" alt="\begin{array}[t]{c|c|c} p &amp; q &amp; r \\ \hline T &amp; T &amp; T \\ F &amp; T &amp; T \\ T &amp; F &amp; T \\ T &amp; T &amp; F \\ F &amp; F &amp; T \\ F &amp; T &amp; F \\ T &amp; F &amp; F \\ F &amp; F &amp; F \end{array}\qquad\qquad\begin{array}[t]{c|c} p &amp; q \\ \hline T &amp; T \\ F &amp; T \\ T &amp; F \\ F &amp; F \end{array}\qquad\qquad\begin{array}[t]{c} p \\ \hline T \\ F \end{array}" style="display:block;width:18.020em;height:12.546em">
+<img class="math math-block" src="../math/104,10-1-en.svg" alt="\begin{array}[t]{c|c|c} p &amp; q &amp; r \\ \hline T &amp; T &amp; T \\ F &amp; T &amp; T \\ T &amp; F &amp; T \\ T &amp; T &amp; F \\ F &amp; F &amp; T \\ F &amp; T &amp; F \\ T &amp; F &amp; F \\ F &amp; F &amp; F \end{array}\qquad\qquad\begin{array}[t]{c|c} p &amp; q \\ \hline T &amp; T \\ F &amp; T \\ T &amp; F \\ F &amp; F \end{array}\qquad\qquad\begin{array}[t]{c} p \\ \hline T \\ F \end{array}" style="display:block;width:18.020em;height:12.546em">
 
 We call this schema I.
 
@@ -544,7 +546,7 @@ We call it schema II.
 
 ### [Ms-104](/ms-104/#12.13+13.1) <span class="fac">[12\[13\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/12.webp),[13\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/13.webp)</span>
 
-<span class="series-number">4˙401</span> With regard to the agreement and disagreement of a proposition with the truth-possibilities of n elementary propositions, there are <img class="math math-inline math-stacked" src="../math/6c99d06a8c41193c.svg" alt="{L}&#95;{n}=" style="width:2.070em;height:0.848em;vertical-align:-0.156em"> possibilities.
+<span class="series-number">4˙401</span> With regard to the agreement and disagreement of a proposition with the truth-possibilities of _n_ elementary propositions, there are <img class="math math-inline math-stacked" src="../math/104,13-1.svg" alt="{L}&#95;{n}=" style="width:2.070em;height:0.848em;vertical-align:-0.156em"> possibilities.
 
 ### [Ms-104](/ms-104/#13.2) <span class="fac">[13\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/13.webp)</span>
 
@@ -566,7 +568,7 @@ In the second case the proposition is false for all the truth-possibilities; the
 
 ### [Ms-104](/ms-104/#13.6) <span class="fac">[13\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/13.webp)</span>
 
-<span class="series-number">4˙443</span> For n elementary propositions there are <img class="math math-inline math-stacked" src="../math/e3a2c1058a9f0be9.svg" alt="{L}&#95;{n}" style="width:1.032em;height:0.848em;vertical-align:-0.156em"> possible groups of truth-conditions.
+<span class="series-number">4˙443</span> For _n_ elementary propositions there are <img class="math math-inline math-stacked" src="../math/104,13-2.svg" alt="{L}&#95;{n}" style="width:1.032em;height:0.848em;vertical-align:-0.156em"> possible groups of truth-conditions.
 
 ### [Ms-104](/ms-104/#13.7) <span class="fac">[13\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/13.webp)</span>
 
@@ -582,11 +584,11 @@ In the second case the proposition is false for all the truth-possibilities; the
 
 ### [Ms-104](/ms-104/#13.10) <span class="fac">[13\[10\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/13.webp)</span>
 
-<span class="series-number">5˙32</span> If the values of α are all the values of a function φ(x) for all values of x, then “N(ᾱ)” means ~(∃x) ∙ φ(x).
+<span class="series-number">5˙32</span> If the values of α are all the values of a function φ(x) for all values of x, then “N(ᾱ)” means ~⁠(∃x) ∙ φ(x).
 
 ### [Ms-104](/ms-104/#13.11) <span class="fac">[13\[11\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/13.webp)</span>
 
-<span class="series-number">4˙4011</span> <img class="math math-inline" src="../math/38da5b15e6063496.svg" alt="L&#95;{n}=\sum\limits&#95;{0}^{K&#95;{n}}{}^{\mu}\left(\stack{K&#95;{n}}{\mu}\right)" style="width:6.363em;height:2.579em;vertical-align:-0.640em;margin:-0.481em 0 -0.378em">
+<span class="series-number">4˙4011</span> <img class="math math-inline" src="../math/104,13-3.svg" alt="L&#95;{n}=\sum\limits&#95;{0}^{K&#95;{n}}{}^{\mu}\left(\stack{K&#95;{n}}{\mu}\right)" style="width:6.363em;height:2.579em;vertical-align:-0.640em;margin:-0.481em 0 -0.378em">
 
 ### [Ms-104](/ms-104/#13.12) <span class="fac">[13\[12\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/13.webp)</span>
 
@@ -850,7 +852,7 @@ The spatial picture, everything spatial, etc.
 
 ### [Ms-104](/ms-104/#18.13+19.1) <span class="fac">[18\[13\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/18.webp),[19\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/19.webp)</span>
 
-<span class="series-number">5˙3321</span> Instead of “(x) ∙ Fx⊃x = a” we therefore write e.g. “Fa: ~(∃x,y) ∙ Fx ∙ Fy”. And the proposition “_Only_ one x satisfies F(x̂)” reads: “(∃x) ∙ Fx: ~(∃x,y) ∙ Fx ∙ Fy”.
+<span class="series-number">5˙3321</span> Instead of “(x) ∙ Fx⊃x = a” we therefore write e.g. “Fa: ~⁠(∃x,y) ∙ Fx ∙ Fy”. And the proposition “_Only_ one x satisfies F(x̂)” reads: “(∃x) ∙ Fx: ~⁠(∃x,y) ∙ Fx ∙ Fy”.
 
 ### [Ms-104](/ms-104/#19.2) <span class="fac">[19\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/19.webp)</span>
 
@@ -1030,7 +1032,7 @@ The spatial picture, everything spatial, etc.
 
 ### [Ms-104](/ms-104/#23.5) <span class="fac">[23\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/23.webp)</span>
 
-<span class="series-number">4˙1022725</span> So one cannot, e.g. say “There are objects” as one might say “There are books”. Nor can one say: “There are 100 objects.” or “There are <img class="math math-inline" src="../math/e3d5c9d5569bd401.svg" alt="\aleph&#95;{0}" style="width:1.100em;height:0.887em;vertical-align:-0.164em"> objects.”.
+<span class="series-number">4˙1022725</span> So one cannot, e.g. say “There are objects” as one might say “There are books”. Nor can one say: “There are 100 objects.” or “There are <img class="math math-inline" src="../math/104,23-1.svg" alt="\aleph&#95;{0}" style="width:1.100em;height:0.887em;vertical-align:-0.164em"> objects.”.
 
 ### [Ms-104](/ms-104/#23.6) <span class="fac">[23\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/23.webp)</span>
 
@@ -1350,7 +1352,7 @@ The point at which the simile breaks down is this: we can indicate a point on th
 
 ### [Ms-104](/ms-104/#32.8+33.1) <span class="fac">[32\[8\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/32.webp),[33\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/33.webp)</span>
 
-<span class="series-number">5˙301</span> If logic has primitive ideas these must be independent of one another. If a primitive idea is introduced it must be introduced in all contexts in which it occurs at all. One cannot therefore introduce it for one context and then again for another. For example, if denial is introduced, we must understand it in propositions of the form ~p, just as in propositions like ~(p ⌵ q) (or (Еx).~φx) and others. We may not first introduce it for one class of cases and then for another, for it would then remain doubtful whether its meaning in the two cases was the same, and there would be no reason to use the same way of symbolizing in the two cases.
+<span class="series-number">5˙301</span> If logic has primitive ideas these must be independent of one another. If a primitive idea is introduced it must be introduced in all contexts in which it occurs at all. One cannot therefore introduce it for one context and then again for another. For example, if denial is introduced, we must understand it in propositions of the form ~p, just as in propositions like ~⁠(p ⌵ q) (or (Еx).~φx) and others. We may not first introduce it for one class of cases and then for another, for it would then remain doubtful whether its meaning in the two cases was the same, and there would be no reason to use the same way of symbolizing in the two cases.
 
 (In short, what Frege (“Grundgesetze der Arithmetik”) has said about the introduction of signs by definitions holds, mutatis mutandis, for the introduction of primitive signs also.)
 
@@ -1412,7 +1414,7 @@ One could of course say that in fact _only a_ has this relation to a, but in ord
 
 ### [Ms-104](/ms-104/#35.4) <span class="fac">[35\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/35.webp)</span>
 
-<span class="series-number">5˙012</span> It is natural to confuse the arguments of functions with the indices of names. For I recognize from the argument, just as much as from the index, the meaning of the sign containing them. In Russell’s “<img class="math math-inline math-stacked" src="../math/471beaa05c623a4b.svg" alt="{+}&#95;{c}" style="width:1.131em;height:0.708em;vertical-align:-0.158em">”, for example, “c” is an index which indicates that the whole sign is the addition sign for cardinal numbers. But this depends on an arbitrary agreement, and one could choose a simple sign instead of “<img class="math math-inline math-stacked" src="../math/471beaa05c623a4b.svg" alt="{+}&#95;{c}" style="width:1.131em;height:0.708em;vertical-align:-0.158em">”: but in “~p” “p” is not an index but an argument; the sense of “~p” _cannot_ be understood, unless the sense of p has previously been understood. In the name “Julius Cæsar”, “Julius” is an index. (The index is always part of a description of the object to whose name we attach it. (_The_ Cæsar of the Julian gens.))
+<span class="series-number">5˙012</span> It is natural to confuse the arguments of functions with the indices of names. For I recognize from the argument, just as much as from the index, the meaning of the sign containing them. In Russell’s “<img class="math math-inline math-stacked" src="../math/104,35-1.svg" alt="{+}&#95;{c}" style="width:1.131em;height:0.708em;vertical-align:-0.158em">”, for example, “c” is an index which indicates that the whole sign is the addition sign for cardinal numbers. But this depends on an arbitrary agreement, and one could choose a simple sign instead of “<img class="math math-inline math-stacked" src="../math/104,35-1.svg" alt="{+}&#95;{c}" style="width:1.131em;height:0.708em;vertical-align:-0.158em">”: but in “~p” “p” is not an index but an argument; the sense of “~p” _cannot_ be understood, unless the sense of p has previously been understood. In the name “Julius Cæsar”, “Julius” is an index. (The index is always part of a description of the object to whose name we attach it. (_The_ Cæsar of the Julian gens.))
 
 ### [Ms-104](/ms-104/#35.5) <span class="fac">[35\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/35.webp)</span>
 
@@ -1682,7 +1684,7 @@ One could of course say that in fact _only a_ has this relation to a, but in ord
 
 ### [Ms-104](/ms-104/#43.10+44.1) <span class="fac">[43\[10\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/43.webp),[44\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/44.webp)</span>
 
-<span class="series-number">5˙3344</span> Similarly it was proposed to express “There are no _things_” by “~(Еx) ∙ x = x”. But even if this were a proposition, would it not also be true if indeed “there were things”, but these were not identical with themselves?
+<span class="series-number">5˙3344</span> Similarly it was proposed to express “There are no _things_” by “~⁠(Еx) ∙ x = x”. But even if this were a proposition, would it not also be true if indeed “there were things”, but these were not identical with themselves?
 
 ### [Ms-104](/ms-104/#44.2) <span class="fac">[44\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/44.webp)</span>
 
@@ -1922,13 +1924,13 @@ Every correct symbolism must be translatable into every other according to such 
 
 ### [Ms-104](/ms-104/#51.6) <span class="fac">[51\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/51.webp)</span>
 
-<span class="series-number">5˙2331</span> This disappearance of the apparent logical constants also occurs if “~(Еx) ∙ ~φx” says the same as “(x).φx”, or “(Еx) ∙ φx ∙ x = a” the same as “φa”.
+<span class="series-number">5˙2331</span> This disappearance of the apparent logical constants also occurs if “~⁠(Еx) ∙ ~φx” says the same as “(x).φx”, or “(Еx) ∙ φx ∙ x = a” the same as “φa”.
 
 ---
 
 ### [Ms-104](/ms-104/#51.7) <span class="fac">[51\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/51.webp)</span>
 
-<span class="series-number">5˙3031</span> [] After all, all logical operations are already contained in the elementary proposition. For φa = (Еx) ∙ φx ∙ x = a.
+<span class="series-number">5˙3031</span> After all, all logical operations are already contained in the elementary proposition. For φa = (Еx) ∙ φx ∙ x = a.
 
 ### [Ms-104](/ms-104/#51.8+52.1) <span class="fac">[51\[8\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/51.webp),[52\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/52.webp)</span>
 
@@ -2076,7 +2078,7 @@ Every correct symbolism must be translatable into every other according to such 
 
 ### [Ms-104](/ms-104/#57.7+58.1) <span class="fac">[57\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/57.webp),[58\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/58.webp)</span>
 
-<span class="series-number">5˙422</span> We designate elementary propositions by <img class="math math-inline" src="../math/452f7428c28b089c.svg" alt="p&#95;{0},\;q&#95;{0},\;r&#95;{0}," style="width:4.301em;height:0.758em;vertical-align:-0.276em"> etc. or by <img class="math math-inline math-stacked" src="../math/8bdd5cc2aefc18ac.svg" alt="{f}&#95;{0}(a),{f}&#95;{0}(a,b)," style="width:5.559em;height:1.009em;vertical-align:-0.276em"> etc., leaving it open whether a = b or not.
+<span class="series-number">5˙422</span> We designate elementary propositions by <img class="math math-inline" src="../math/104,57-1.svg" alt="p&#95;{0},\;q&#95;{0},\;r&#95;{0}," style="width:4.301em;height:0.758em;vertical-align:-0.276em"> etc. or by <img class="math math-inline math-stacked" src="../math/104,57-2.svg" alt="{f}&#95;{0}(a),{f}&#95;{0}(a,b)," style="width:5.741em;height:1.009em;vertical-align:-0.276em"> etc., leaving it open whether a = b or not.
 
 ### [Ms-104](/ms-104/#58.2) <span class="fac">[58\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/58.webp)</span>
 
@@ -2354,7 +2356,7 @@ And this is the case, for the symbol “p” and “q” itself presupposes “�
 
 ### [Ms-104](/ms-104/#67.2) <span class="fac">[67\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/67.webp)</span>
 
-<span class="series-number">6˙1121</span> That p and ~p, for example, contradict one another shows itself in the tautology “~(p ∙ ~p)”.
+<span class="series-number">6˙1121</span> That p and ~p, for example, contradict one another shows itself in the tautology “~⁠(p ∙ ~p)”.
 
 ### [Ms-104](/ms-104/#67.3) <span class="fac">[67\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/67.webp)</span>
 
@@ -2454,7 +2456,7 @@ And this is the case, for the symbol “p” and “q” itself presupposes “�
 
 ### [Ms-104](/ms-104/#70.7) <span class="fac">[70\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/70.webp)</span>
 
-<span class="series-number">6˙01</span> The general form of the operation is: <img class="math math-inline" src="../math/263d17cc2ca2b674.svg" alt="\vert\overline{\sigma},\;\overline{\alpha},\;N(\overline{\alpha})\vert\text{'}(\overline{\sigma})" style="width:6.935em;height:0.998em;vertical-align:-0.164em">.
+<span class="series-number">6˙01</span> The general form of the operation is: <img class="math math-inline" src="../math/104,70-1.svg" alt="\vert\overline{\sigma},\;\overline{\alpha},\;N(\overline{\alpha})\vert\text{'}(\overline{\sigma})" style="width:6.935em;height:0.998em;vertical-align:-0.164em">.
 
 ### [Ms-104](/ms-104/#70.8) <span class="fac">[70\[8\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/70.webp)</span>
 
@@ -2592,7 +2594,7 @@ A sphere in which the proposition, simplex sigillum veri, is valid.
 
 <span class="series-number">4˙0742</span> If we tried, for example, to express what is expressed by “(x) ∙ fx” by putting an index before “fx”, say “Alg ∙ fx”, it would not do – we should not know what was generalized.
 
-If we tried to show it by an index on “x” – say <img class="math math-inline math-stacked" src="../math/fa6cf1d4e86d701c.svg" alt="\text{„}f({x}&#95;{a})\text{”}" style="width:3.158em;height:1.009em;vertical-align:-0.276em"> – it would not do either – we should not know the scope of the notation for generality.
+If we tried to show it by an index on “x” – say <img class="math math-inline math-stacked" src="../math/104,77-1.svg" alt="\text{„}f({x}&#95;{a})\text{”}" style="width:3.158em;height:1.009em;vertical-align:-0.276em"> – it would not do either – we should not know the scope of the notation for generality.
 
 If we were to try it by introducing a mark in the argument places, say “(A,A) ∙ F(A,A)”, it would not do – we could not determine the identity of the variables. And so on.
 
@@ -2612,7 +2614,7 @@ All these ways of symbolizing are inadequate because they have not the necessary
 
 ### [Ms-104](/ms-104/#77.5) <span class="fac">[77\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/77.webp)</span>
 
-<span class="series-number">5˙023</span> In a schema II, let <img class="math math-inline" src="../math/ada5f96d6cd4a6ba-en.svg" alt="{T}&#95;{r}" style="width:0.969em;height:0.848em;vertical-align:-0.156em"> be the number of “T”s in the column of the proposition r; Trs the number of those “T”s in the column of the proposition s that are in the same rows as “T”s in the column of r. The proposition “r” then gives the proposition s the probability <img class="math math-inline" src="../math/aa007ab20d74d51b-en.svg" alt="\frac{T&#95;{rs}}{T&#95;{r}}" style="width:1.320em;height:1.396em;vertical-align:-0.456em">.
+<span class="series-number">5˙023</span> In a schema II, let <img class="math math-inline" src="../math/104,77-2-en.svg" alt="{T}&#95;{r}" style="width:0.969em;height:0.848em;vertical-align:-0.156em"> be the number of “T”s in the column of the proposition r; <img class="math math-inline" src="../math/ms-104-77-count-en.svg" alt="T&#95;{rs}" style="width:1.244em;height:0.850em;vertical-align:-0.158em"> the number of those “T”s in the column of the proposition s that are in the same rows as “T”s in the column of r. The proposition “r” then gives the proposition s the probability <img class="math math-inline" src="../math/104,77-3-en.svg" alt="\frac{T&#95;{rs}}{T&#95;{r}}" style="width:1.320em;height:1.396em;vertical-align:-0.456em">.
 
 ### [Ms-104](/ms-104/#78.1) <span class="fac">[78\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/78.webp)</span>
 
@@ -3298,21 +3300,23 @@ For equations express the substitutability of two expressions, and we proceed fr
 
 ### [Ms-104](/ms-104/#102.2) <span class="fac">[102\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/102.webp)</span>
 
-<span class="series-number">5˙005351</span> Let us write the general term of the formal series _thus_: <img class="math math-inline math-stacked" src="../math/1dc37b9fc7619b73.svg" alt="\vert{\overline{x}}&#95;{0},\overline{x},\;O\text{'}\;(\overline{x})\vert" style="width:5.646em;height:0.986em;vertical-align:-0.164em">.
+<span class="series-number">5˙005351</span> Let us write the general term of the formal series _thus_: <img class="math math-inline math-stacked" src="../math/104,102-1.svg" alt="\vert{\overline{x}}&#95;{0},\overline{x},\;O\text{'}\;(\overline{x})\vert" style="width:5.646em;height:0.986em;vertical-align:-0.164em">.
 
-The <img class="math math-inline math-stacked" src="../math/955548a242d3246f.svg" alt="{\overline{x}}&#95;{0}" style="width:0.937em;height:0.986em;vertical-align:-0.164em"> are the initial terms of the series, the <img class="math math-inline math-stacked" src="../math/2c6132b4bf2c25da.svg" alt="\overline{x}" style="width:0.500em;height:0.833em;vertical-align:-0.011em"> are any of its terms, and <img class="math math-inline math-stacked" src="../math/ba3ebd53675e1fa4.svg" alt="O\text{'}(\overline{x})" style="width:2.404em;height:0.986em;vertical-align:-0.164em"> is the term that arises from the <img class="math math-inline math-stacked" src="../math/1d1a57b851ff5d29.svg" alt="(\overline{x})" style="width:1.348em;height:0.986em;vertical-align:-0.164em"> by the operation O'(ᾱ) in proceeding along the series.
+The <img class="math math-inline math-stacked" src="../math/104,102-2.svg" alt="{\overline{x}}&#95;{0}" style="width:0.937em;height:0.986em;vertical-align:-0.164em"> are the initial terms of the series, the <img class="math math-inline math-stacked" src="../math/104,102-3.svg" alt="\overline{x}" style="width:0.500em;height:0.833em;vertical-align:-0.011em"> are any of its terms, and <img class="math math-inline math-stacked" src="../math/104,102-4.svg" alt="O\text{'}(\overline{x})" style="width:2.404em;height:0.986em;vertical-align:-0.164em"> is the term that arises from the <img class="math math-inline math-stacked" src="../math/104,102-5.svg" alt="(\overline{x})" style="width:1.348em;height:0.986em;vertical-align:-0.164em"> by the operation O'(ᾱ) in proceeding along the series.
 
 ### [Ms-104](/ms-104/#102.3) <span class="fac">[102\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/102.webp)</span>
 
-<span class="series-number">6˙011</span> I now define: <img class="math math-inline math-stacked" src="../math/6f1c42e51b1dda9c.svg" alt="x={O}^{0}\text{'}x\text{Def}." style="width:5.644em;height:0.870em;vertical-align:-0.020em"> and
+<span class="series-number">6˙011</span> I now define:
 
-<img class="math math-inline math-stacked" src="../math/75a54eef4c5e72b5.svg" alt="\;\vert x,\;" style="width:1.681em;height:0.805em;vertical-align:-0.155em"><img class="math math-inline math-stacked" src="../math/0923da3264176e7c.svg" alt="\xi,\;" style="width:1.235em;height:0.937em;vertical-align:-0.226em"><img class="math math-inline math-stacked" src="../math/b282f10f865ad7de.svg" alt="O\text{'}\xi\vert=" style="width:3.120em;height:0.937em;vertical-align:-0.226em"><img class="math math-inline math-stacked" src="../math/c3cf07c81213ca48.svg" alt="\vert{O}^{0}\text{'}x,{O}^{\nu}\text{'}\xi,{O}^{\nu+1}\text{'}\;\xi\vert" style="width:8.500em;height:1.080em;vertical-align:-0.226em"> and O + 1 = 1 Def.
+<img class="math math-inline" src="../math/ms-104-102-zero.svg" alt="x={O}^{0}\text{'}x\;\;\text{Def.}" style="width:6.200em;height:0.870em;vertical-align:-0.020em"> and\
+<img class="math math-inline" src="../math/ms-104-102-rules-l.svg" alt="\vert x,\;\xi,\;O\text{'}\xi\vert=" style="width:5.479em;height:0.937em;vertical-align:-0.226em"> <img class="math math-inline" src="../math/ms-104-102-rules-r.svg" alt="\vert{O}^{0}\text{'}x,{O}^{\nu}\text{'}\xi,{O}^{\nu+1}\text{'}\;\xi\vert" style="width:8.500em;height:1.080em;vertical-align:-0.226em"> and\
+O + 1 = 1 Def.
 
 so instead of “x, O'x, O'O'x, O'O'O'x etc.” I write
 
-“<img class="math math-inline math-stacked" src="../math/6c157ed1da680004.svg" alt="{O}^{0}\text{'}x,{O}^{1}\text{'}x,{O}^{1+1}\text{'}x,{O}^{1+1+1}\text{'}x,\text{etc}." style="width:13.809em;height:1.009em;vertical-align:-0.155em">”
+“<img class="math math-inline math-stacked" src="../math/104,102-6.svg" alt="{O}^{0}\text{'}x,{O}^{1}\text{'}x,{O}^{1+1}\text{'}x,{O}^{1+1+1}\text{'}x,\text{etc}." style="width:13.809em;height:1.009em;vertical-align:-0.155em">”
 
-1 + 1 = 2 Def. 1 + 1 + 1 = 3 Def. and so on.
+<img class="math math-inline" src="../math/ms-104-102-three.svg" alt="\begin{aligned}1+1&amp;=2\quad\text{Def.}\\1+1+1&amp;=3\quad\text{Def.}\end{aligned}" style="width:8.560em;height:2.300em;vertical-align:-0.900em"> and so on.
 
 ### [Ms-104](/ms-104/#102.4) <span class="fac">[102\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/102.webp)</span>
 
@@ -3320,7 +3324,7 @@ so instead of “x, O'x, O'O'x, O'O'O'x etc.” I write
 
 ### [Ms-104](/ms-104/#102.5) <span class="fac">[102\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/102.webp)</span>
 
-<span class="series-number">4˙22122</span> If I introduce by an equation a new sign α by saying that it shall replace a previously known sign β, I write the equation – definition – (following Russell) in the form α = β Def.
+<span class="series-number">4˙22122</span> If I introduce by an equation a new sign α by saying that it shall replace a previously known sign β, I write the equation – definition – (following Russell) in the form α = β Def.
 
 ### [Ms-104](/ms-104/#102.6) <span class="fac">[102\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/102.webp)</span>
 
@@ -3430,7 +3434,7 @@ Or I indicate it by the letters p, q, r.
 
 ### [Ms-104](/ms-104/#106.3) <span class="fac">[106\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/106.webp)</span>
 
-<span class="series-number">5˙15</span> If Tr is the number of the truth-grounds of the proposition “r”, Trs the number of those truth-grounds of the proposition “s” which are at the same time truth-grounds of “r”, then we call the ratio <img class="math math-inline math-stacked" src="../math/76012e1d8a4aaadf-en.svg" alt="\frac{\text{Trs}}{\text{Tr}}" style="width:1.453em;height:1.230em;vertical-align:-0.347em"> the measure of the _probability_ which the proposition “r” gives to the proposition “s”.
+<span class="series-number">5˙15</span> If Tr is the number of the truth-grounds of the proposition “r”, Trs the number of those truth-grounds of the proposition “s” which are at the same time truth-grounds of “r”, then we call the ratio <img class="math math-inline math-stacked" src="../math/104,106-1-en.svg" alt="\frac{\text{Trs}}{\text{Tr}}" style="width:1.453em;height:1.230em;vertical-align:-0.347em"> the measure of the _probability_ which the proposition “r” gives to the proposition “s”.
 
 ### [Ms-104](/ms-104/#106.4) <span class="fac">[106\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/106.webp)</span>
 
@@ -3630,7 +3634,7 @@ But if the introduction of a new expedient has proved necessary in one place, on
 
 ### [Ms-104](/ms-104/#114.2+115.1) <span class="fac">[114\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/114.webp),[115\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/115.webp)</span>
 
-<span class="series-number">5˙501</span> An expression in brackets whose terms are propositions I indicate – if the order of the terms in the bracket is indifferent – by a sign of the form <img class="math math-inline math-stacked" src="../math/575b0cb149785519.svg" alt="\text{„}(\overline{\xi})\text{”}" style="width:2.388em;height:1.277em;vertical-align:-0.226em">. “ξ” is a variable whose values are the terms of the expression in brackets; and the line over the variable indicates that it stands for all its values in the bracket. (Thus if ξ has, say, the 3 values “P”, “Q”, “R”, then <img class="math math-inline math-stacked" src="../math/816c4918e56e5dd6.svg" alt="(\overline{\xi})=(P,Q,\;R)" style="width:6.719em;height:1.277em;vertical-align:-0.226em">.) The values of the variable are determined.
+<span class="series-number">5˙501</span> An expression in brackets whose terms are propositions I indicate – if the order of the terms in the bracket is indifferent – by a sign of the form <img class="math math-inline math-stacked" src="../math/104,114-1.svg" alt="\text{„}(\overline{\xi})\text{”}" style="width:2.388em;height:1.277em;vertical-align:-0.226em">. “ξ” is a variable whose values are the terms of the expression in brackets; and the line over the variable indicates that it stands for all its values in the bracket. (Thus if ξ has, say, the 3 values “P”, “Q”, “R”, then <img class="math math-inline math-stacked" src="../math/104,114-2.svg" alt="(\overline{\xi})=(P,Q,\;R)" style="width:6.719em;height:1.277em;vertical-align:-0.226em">.) The values of the variable are determined.
 
 The determination is the description of the propositions which the variable stands for.
 
@@ -3660,7 +3664,7 @@ This operation denies all the propositions in the right-hand bracket and I call 
 
 ### [Ms-104](/ms-104/#116.4) <span class="fac">[116\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/116.webp)</span>
 
-<span class="series-number">5˙502</span> Therefore I write instead of “(–T) (ξ, ....)”, “<img class="math math-inline math-stacked" src="../math/a651cfb90ab95fec.svg" alt="N(\overline{\xi})" style="width:2.192em;height:1.277em;vertical-align:-0.226em">”. <img class="math math-inline math-stacked" src="../math/a651cfb90ab95fec.svg" alt="N(\overline{\xi})" style="width:2.192em;height:1.277em;vertical-align:-0.226em"> is the negation of all the values of the propositional variable ξ.
+<span class="series-number">5˙502</span> Therefore I write instead of “(–T) (ξ, ....)”, “<img class="math math-inline math-stacked" src="../math/104,116-1.svg" alt="N(\overline{\xi})" style="width:2.192em;height:1.277em;vertical-align:-0.226em">”. <img class="math math-inline math-stacked" src="../math/104,116-1.svg" alt="N(\overline{\xi})" style="width:2.192em;height:1.277em;vertical-align:-0.226em"> is the negation of all the values of the propositional variable ξ.
 
 ### [Ms-104](/ms-104/#116.5) <span class="fac">[116\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/116.webp)</span>
 
@@ -3668,9 +3672,7 @@ This operation denies all the propositions in the right-hand bracket and I call 
 
 ### [Ms-104](/ms-104/#116.7+117.1) <span class="fac">[116\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/116.webp),[117\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/117.webp)</span>
 
-<span class="series-number">6˙1201</span> That e.g. the propositions “p” and “~p” in the connexion “~(p ∙ ~p)” give a tautology shows that they contradict one another. That the propositions “p⊃q”, “p” and “q” connected together in the form “(p⊃q) ∙ (p):⊃:(q)”
-
-give a tautology shows that q follows from p and p⊃q. That “(x) ∙ fx:⊃:fa” is a tautology shows that fa follows from (x) ∙ fx. etc. etc..
+<span class="series-number">6˙1201</span> That e.g. the propositions “p” and “~p” in the connexion “~⁠(p ∙ ~p)” give a tautology shows that they contradict one another. That the propositions “p⊃q”, “p” and “q” connected together in the form “(p⊃q) ∙ (p):⊃:(q)” give a tautology shows that q follows from p and p⊃q. That “(x) ∙ fx:⊃:fa” is a tautology shows that fa follows from (x) ∙ fx. etc. etc..
 
 ### [Ms-104](/ms-104/#117.2) <span class="fac">[117\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/117.webp)</span>
 
@@ -3720,7 +3722,7 @@ But what is essential about equation is that it is not necessary in order to sho
 
 ### [Ms-104](/ms-104/#118.5+118.6) <span class="fac">[118\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/118.webp),[118\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/118.webp)</span>
 
-<span class="series-number">6˙241</span> Thus the proof of the proposition 2 × 2 = 4 runs:
+<span class="series-number">6˙241</span> Thus the proof of the proposition 2 × 2 = 4 runs:
 
 The concept of an operation is equivalent to the concept “and so on”.
 

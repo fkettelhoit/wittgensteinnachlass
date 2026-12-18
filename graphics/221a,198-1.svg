@@ -8,9 +8,9 @@
    version="1.1"
    id="svg5"
    inkscape:version="1.2.1 (9c6d41e410, 2022-07-14)"
-   sodipodi:docname="117,88.svg"
+   sodipodi:docname="221a,198-1.svg"
    xml:space="preserve"
-   inkscape:export-filename="117,88.png"
+   inkscape:export-filename="221a,198-1.png"
    inkscape:export-xdpi="600"
    inkscape:export-ydpi="600"
    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
@@ -20,7 +20,7 @@
    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
    xmlns:cc="http://creativecommons.org/ns#"
    xmlns:dc="http://purl.org/dc/elements/1.1/"><title
-     id="title11">Ms-117,88</title><sodipodi:namedview
+     id="title11">Ts-221a,198-1</title><desc>Adapted for Ts-221a,198-1. Reset the four shaded portions of the arc to the positions on 198. Source drawing: Ms-117,88. See the original attribution below.</desc><sodipodi:namedview
      id="namedview7"
      pagecolor="#ffffff"
      bordercolor="#111111"
@@ -43,59 +43,16 @@
      id="defs2" /><g
      inkscape:label="Layer 1"
      inkscape:groupmode="layer"
-     id="layer1"><g
-       id="g2959"
-       transform="translate(4.2138808,32.998575)"><path
-         id="path418"
-         style="opacity:1;fill:none;stroke:#000000;stroke-width:0.397;stroke-linecap:butt;stroke-miterlimit:2.6;stroke-dasharray:none;stroke-opacity:1"
-         d="m 119.41,110.37057 c -3.86576,-3.86041 -9.20308,-6.24761 -15.09796,-6.24761 -11.800464,0 -21.366634,9.56617 -21.366634,21.36663 0,1.29513 0.11523,2.56334 0.335996,3.79495 l 0.0075,0.0488 -2.980452,0.54493"
-         sodipodi:nodetypes="cssccc" /><path
-         id="circle974"
-         style="opacity:1;fill:none;stroke:#000000;stroke-width:0.396875;stroke-linecap:square;stroke-miterlimit:2.6;stroke-opacity:1"
-         d="m 80.308449,129.87824 c -0.258601,-1.42366 -0.393656,-2.89039 -0.393656,-4.38865 10e-7,-13.47423 10.923019,-24.39725 24.397247,-24.39725 6.74309,0 12.84725,2.7356 17.26321,7.15755"
-         sodipodi:nodetypes="cssc" /><path
-         style="fill:none;stroke:#000000;stroke-width:0.396875;stroke-linecap:butt;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1"
-         d="m 87.305498,112.52364 -2.395077,-1.82603"
-         id="path2589"
-         sodipodi:nodetypes="cc" /><path
-         style="fill:none;stroke:#000000;stroke-width:0.396875;stroke-linecap:butt;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1"
-         d="m 95.855757,105.87189 -1.201226,-2.78672"
-         id="path2591"
-         sodipodi:nodetypes="cc" /><path
-         style="fill:none;stroke:#000000;stroke-width:0.396875;stroke-linecap:butt;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1"
-         d="m 103.08703,104.14662 -0.173,-3.01419"
-         id="path2593"
-         sodipodi:nodetypes="cc" /><path
-         style="fill:none;stroke:#000000;stroke-width:0.396875;stroke-linecap:butt;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1"
-         d="m 108.7455,104.60595 0.633,-2.98175"
-         id="path2637"
-         sodipodi:nodetypes="cc" /><path
-         style="fill:none;stroke:#000000;stroke-width:0.396875;stroke-linecap:butt;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1"
-         d="m 112.44341,105.78699 1.17601,-2.84952"
-         id="path2639"
-         sodipodi:nodetypes="cc" /><path
-         style="fill:none;stroke:#000000;stroke-width:0.396875;stroke-linecap:butt;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1"
-         d="m 114.74631,106.86451 1.48998,-2.65961"
-         id="path2641"
-         sodipodi:nodetypes="cc" /><path
-         style="fill:none;stroke:#000000;stroke-width:0.396875;stroke-linecap:butt;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1"
-         d="m 116.22882,107.75005 1.68776,-2.51243"
-         id="path2643"
-         sodipodi:nodetypes="cc" /><path
-         id="path2835"
-         style="opacity:1;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0;stroke-linecap:square;stroke-miterlimit:2.6;stroke-dasharray:none;stroke-opacity:1"
-         d="m 80.308449,129.87824 c -0.258601,-1.42366 -0.393656,-2.89039 -0.393656,-4.38865 0,-5.56744 1.864862,-10.69933 4.999819,-14.79852 l 2.411388,1.82035 c -2.739984,3.58757 -4.380594,8.09128 -4.380594,12.97817 0,1.29513 0.11523,2.56334 0.335996,3.79495 l 0.0075,0.0488 -2.980452,0.54493"
-         sodipodi:nodetypes="csccsccc" /><path
-         id="path2839"
-         style="opacity:1;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0;stroke-linecap:butt;stroke-miterlimit:2.6;stroke-dasharray:none;stroke-opacity:1"
-         d="m 103.05305,104.15403 -0.1337,-3.02225 c -2.91575,0.1631 -5.699542,0.84073 -8.260976,1.94834 l 1.175845,2.79596 c 2.208843,-0.96388 4.636701,-1.56255 7.218831,-1.72205 z"
-         sodipodi:nodetypes="ccccc" /><path
-         style="fill:#000000;fill-opacity:1;stroke:none;stroke-width:0;stroke-linecap:butt;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1"
-         d="m 109.3785,101.6242 -0.62844,2.96028 3.71534,1.14922 1.15402,-2.79623 z"
-         id="path2865" /><path
-         style="fill:#000000;fill-opacity:1;stroke:none;stroke-width:0;stroke-linecap:butt;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1"
-         d="m 116.23629,104.2049 -1.47936,2.64065 1.47189,0.9045 1.68776,-2.51243 z"
-         id="path2867" /></g></g><metadata
+     id="layer1">
+<g stroke="#000000" fill="none" stroke-linecap="round" stroke-linejoin="round" transform="translate(89.25 138.96) scale(0.18)">
+<path d="M2 103A117 94.068 0 0 1 151.25 12.576" stroke-width="1.9" fill="none" />
+<path d="M24 103A95 76.38 0 0 1 145.186 29.579" stroke-width="1.9" fill="none" />
+<path d="M2 103A117 94.068 0 0 1 15.695 58.838L35.12 67.142A95 76.38 0 0 0 24 103Z" stroke-width="1.25" fill="#000000" />
+<path d="M34.837 37.655A117 94.068 0 0 1 60.5 21.535L71.5 36.853A95 76.38 0 0 0 50.663 49.942Z" stroke-width="1.25" fill="#000000" />
+<path d="M77.071 15.18A117 94.068 0 0 1 90.695 11.726L96.017 28.889A95 76.38 0 0 0 84.955 31.693Z" stroke-width="1.25" fill="#000000" />
+<path d="M98.683 10.361A117 94.068 0 0 1 106.77 9.447L109.07 27.038A95 76.38 0 0 0 102.503 27.78Z" stroke-width="1.25" fill="#000000" />
+</g>
+</g><metadata
      id="metadata9"><rdf:RDF><cc:Work
          rdf:about=""><cc:license
            rdf:resource="http://creativecommons.org/licenses/by/4.0/" /><dc:creator><cc:Agent><dc:title>Michele Lavazza</dc:title></cc:Agent></dc:creator><dc:publisher><cc:Agent><dc:title>Wittgenstein Archives at the University of Bergen</dc:title></cc:Agent></dc:publisher><dc:title>Ms-117,88</dc:title><dc:date>2023</dc:date><dc:subject><rdf:Bag><rdf:li>Wittgenstein</rdf:li></rdf:Bag></dc:subject></cc:Work><cc:License

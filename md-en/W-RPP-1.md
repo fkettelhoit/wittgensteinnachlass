@@ -186,7 +186,7 @@ One would be inclined to regard such a discovery as proof that we really _see_ t
 
 ### [Ts-229](/ts-229/#199.3) <span class="fac">[199\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/199.webp)</span>
 
-<span class="series-number">44</span> But is not the contradiction forbidden by the law of contradiction? – “~ (p ∙ ~ p)” certainly forbids nothing. It is a tautology. But if we forbid a contradiction, then we exclude contradictory forms from our language. We eliminate these forms.
+<span class="series-number">44</span> But is not the contradiction forbidden by the law of contradiction? – “~ (p ∙ ~ p)” certainly forbids nothing. It is a tautology. But if we forbid a contradiction, then we exclude contradictory forms from our language. We eliminate these forms.
 
 ### [Ts-229](/ts-229/#199.4+200.1) <span class="fac">[199\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/199.webp),[200\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/200.webp)</span>
 
@@ -1074,7 +1074,7 @@ if the scale at which the small square is to be taken has not been determined? I
 
 ### [Ts-229](/ts-229/#252.2) <span class="fac">[252\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/252.webp)</span>
 
-<span class="series-number">263</span> Anyone to whom the meaning occurred, and who did not _forget_ it again, can now use the word in that way. Anyone to whom the meaning occurred now _knows_ it, and its occurring to them was simply the beginning of that knowledge. There is no analogy here with experiencing a mental image
+<span class="series-number">263</span> Anyone to whom the meaning occurred, and who did not _forget_ it again, can now use the word in that way. Anyone to whom the meaning occurred now _knows_ it, and its occurring to them was simply the beginning of that knowledge. There is no analogy here with experiencing a mental image.
 
 ### [Ts-229](/ts-229/#252.3) <span class="fac">[252\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/252.webp)</span>
 
@@ -1510,7 +1510,7 @@ Yes, one could also feel this way: “Everything belongs to everything else.” 
 
 ### [Ts-229](/ts-229/#277.1) <span class="fac">[277\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/277.webp)</span>
 
-<span class="series-number">370</span> Suppose someone asked: Is the structure of water <img class="graphic graphic-inline" src="../graphics/131,191.svg" alt="" style="width:4.787em;height:2.780em;vertical-align:-0.640em;margin:-0.530em 0 -0.530em"> or <img class="math math-inline" src="../math/14f0efdc17e7d49e.svg" alt="\text{H}-\text{O}-\text{H}" style="width:4.859em;height:0.759em;vertical-align:-0.050em">? Does it make sense? – If you give it a sense, it makes sense.
+<span class="series-number">370</span> Suppose someone asked: Is the structure of water <img class="graphic graphic-inline" src="../graphics/131,191.svg" alt="" style="width:4.787em;height:2.780em;vertical-align:-0.640em;margin:-0.530em 0 -0.530em"> or <img class="math math-inline" src="../math/229,277-1.svg" alt="\text{H}-\text{O}-\text{H}" style="width:4.859em;height:0.759em;vertical-align:-0.050em">? Does it make sense? – If you give it a sense, it makes sense.
 
 ### [Ts-229](/ts-229/#277.2) <span class="fac">[277\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/277.webp)</span>
 
@@ -2076,7 +2076,7 @@ One might ask here: “How do you imagine that I am informed about this state of
 
 ### [Ts-229](/ts-229/#306.1) <span class="fac">[306\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/306.webp)</span>
 
-<span class="series-number">511</span> Imagine two people: one learned “F” like this <img class="math math-inline math-drawing" src="../math/d72ad8687c6935f9.svg" alt="ꟻ (mirrored F)" style="width:0.556em;height:0.720em;vertical-align:-0.020em"> in his youth – the other, as we do <img class="math math-inline math-drawing" src="../math/b15d88f808818351.svg" alt="F" style="width:0.556em;height:0.720em;vertical-align:-0.020em">. If the two of them now read the word “Figure” – must I say, have I reason to say, that they each see the “F” differently? Apparently not. And could it not nevertheless be that one of them, when he hears how the other person learned to write and read this letter, says: “I have never looked at it _like that_, but always _like this_”? And furthermore, there will probably be situations in which I will explain what one of these people does or says _in this way_: “You see, he regards this letter as a variant of ‥‥”
+<span class="series-number">511</span> Imagine two people: one learned “F” like this <img class="math math-inline math-drawing" src="../math/229,306-1.svg" alt="ꟻ (mirrored F)" style="width:0.556em;height:0.720em;vertical-align:-0.020em"> in his youth – the other, as we do <img class="math math-inline math-drawing" src="../math/229,306-2.svg" alt="F" style="width:0.556em;height:0.720em;vertical-align:-0.020em">. If the two of them now read the word “Figure” – must I say, have I reason to say, that they each see the “F” differently? Apparently not. And could it not nevertheless be that one of them, when he hears how the other person learned to write and read this letter, says: “I have never looked at it _like that_, but always _like this_”? And furthermore, there will probably be situations in which I will explain what one of these people does or says _in this way_: “You see, he regards this letter as a variant of ‥‥”
 
 ### [Ts-229](/ts-229/#306.2) <span class="fac">[306\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/306.webp)</span>
 
@@ -2084,11 +2084,11 @@ One might ask here: “How do you imagine that I am informed about this state of
 
 ### [Ts-229](/ts-229/#306.3) <span class="fac">[306\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/306.webp)</span>
 
-<span class="series-number">513</span> Suppose you knew that the sign <img class="math math-inline math-drawing" src="../math/886e6be3af062816.svg" alt="Ŧ (F with its mirror image)" style="width:0.777em;height:0.720em;vertical-align:-0.020em"> is a combination of a <img class="math math-inline math-drawing" src="../math/994d91c97b10679e.svg" alt="T" style="width:0.613em;height:0.720em;vertical-align:-0.020em"> with a <img class="math math-inline math-drawing" src="../math/0fc7f02133f27020.svg" alt="small T" style="width:0.429em;height:0.510em;vertical-align:-0.020em">. – – This reminds one of the dream phenomenon, which one describes in a dream narrative with the words: “and I knew that …”. And it also resembles what one calls “hallucination”.
+<span class="series-number">513</span> Suppose you knew that the sign <img class="math math-inline math-drawing" src="../math/229,306-3.svg" alt="Ŧ (F with its mirror image)" style="width:0.777em;height:0.720em;vertical-align:-0.020em"> is a combination of a <img class="math math-inline math-drawing" src="../math/229,306-4.svg" alt="T" style="width:0.613em;height:0.720em;vertical-align:-0.020em"> with a <img class="math math-inline math-drawing" src="../math/229,306-5.svg" alt="small T" style="width:0.429em;height:0.510em;vertical-align:-0.020em">. – – This reminds one of the dream phenomenon, which one describes in a dream narrative with the words: “and I knew that …”. And it also resembles what one calls “hallucination”.
 
 ### [Ts-229](/ts-229/#307.1) <span class="fac">[307\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/307.webp)</span>
 
-<span class="series-number">514</span> It is as if a paradigm, a template, is present in my mind when I see the sign. But what kind of template?? What does it look like? But not exactly like the sign itself! – So like the sign, seen _in that way_? – But seen _how_? How am I to record the aspect? Well, how do we record it; how do we communicate about it? I might say: “The sign, as I see it, faces to the right.” I could even speak of a kind of visual centre of gravity, – say: The centre of gravity of the sign <img class="math math-inline math-drawing" src="../math/730ae5c195571da2.svg" alt="Ŧ with the middle arm to the right" style="width:0.777em;height:0.720em;vertical-align:-0.020em"> is located _here_. Can I explain what I mean by that? No. – But I can compare this reaction of mine with the reactions of others.
+<span class="series-number">514</span> It is as if a paradigm, a template, is present in my mind when I see the sign. But what kind of template?? What does it look like? But not exactly like the sign itself! – So like the sign, seen _in that way_? – But seen _how_? How am I to record the aspect? Well, how do we record it; how do we communicate about it? I might say: “The sign, as I see it, faces to the right.” I could even speak of a kind of visual centre of gravity, – say: The centre of gravity of the sign <img class="math math-inline math-drawing" src="../math/229,307-1.svg" alt="Ŧ with the middle arm to the right" style="width:0.777em;height:0.720em;vertical-align:-0.020em"> is located _here_. Can I explain what I mean by that? No. – But I can compare this reaction of mine with the reactions of others.
 
 ### [Ts-229](/ts-229/#307.2) <span class="fac">[307\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/307.webp)</span>
 
@@ -2108,7 +2108,7 @@ One might ask here: “How do you imagine that I am informed about this state of
 
 ### [Ts-229](/ts-229/#308.2) <span class="fac">[308\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/308.webp)</span>
 
-<span class="series-number">519</span> Suppose someone said to me: “Something has now changed in the _picture_ – I cannot express it any other way – although the form is the same as before. I can only say: before it was a kind of <img class="math math-inline math-drawing" src="../math/b15d88f808818351.svg" alt="F" style="width:0.556em;height:0.720em;vertical-align:-0.020em">, now it is a kind of <img class="math math-inline math-drawing" src="../math/d72ad8687c6935f9.svg" alt="ꟻ (mirrored F)" style="width:0.556em;height:0.720em;vertical-align:-0.020em">”. If he said _that_, could I not still doubt that he had always, uninterruptedly, _seen_ the figure that way, rather than merely never having taken it any other way?
+<span class="series-number">519</span> Suppose someone said to me: “Something has now changed in the _picture_ – I cannot express it any other way – although the form is the same as before. I can only say: before it was a kind of <img class="math math-inline math-drawing" src="../math/229,308-1.svg" alt="F" style="width:0.556em;height:0.720em;vertical-align:-0.020em">, now it is a kind of <img class="math math-inline math-drawing" src="../math/229,308-2.svg" alt="ꟻ (mirrored F)" style="width:0.556em;height:0.720em;vertical-align:-0.020em">”. If he said _that_, could I not still doubt that he had always, uninterruptedly, _seen_ the figure that way, rather than merely never having taken it any other way?
 
 ### [Ts-229](/ts-229/#308.3) <span class="fac">[308\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/308.webp)</span>
 
@@ -2164,7 +2164,7 @@ One might ask here: “How do you imagine that I am informed about this state of
 
 ### [Ts-229](/ts-229/#311.2) <span class="fac">[311\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/311.webp)</span>
 
-<span class="series-number">533</span> If, for example, I see <img class="math math-inline math-drawing" src="../math/730ae5c195571da2.svg" alt="Ŧ with the middle arm to the right" style="width:0.777em;height:0.720em;vertical-align:-0.020em"> on one occasion as a T with an added stroke, then it is as if the _grouping_ has changed. But if I am asked: “So, before, you always saw this figure with the grouping of an F?” then I could not say that it was so.
+<span class="series-number">533</span> If, for example, I see <img class="math math-inline math-drawing" src="../math/229,311-1.svg" alt="Ŧ with the middle arm to the right" style="width:0.777em;height:0.720em;vertical-align:-0.020em"> on one occasion as a T with an added stroke, then it is as if the _grouping_ has changed. But if I am asked: “So, before, you always saw this figure with the grouping of an F?” then I could not say that it was so.
 
 ### [Ts-229](/ts-229/#311.3) <span class="fac">[311\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/311.webp)</span>
 
@@ -3932,7 +3932,7 @@ one way or another, that the aspect, at least to a certain extent, is subject to
 
 ### [Ts-229](/ts-229/#416.3) <span class="fac">[416\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/416.webp)</span>
 
-<span class="series-number">974</span> [→ ((On no. 1638))] One _could_ explain this by saying that the aspect is related to the movement of the eyes.
+<span class="series-number">974</span> [→ ((On no. 1638))](/ts-229/#415.7) One _could_ explain this by saying that the aspect is related to the movement of the eyes.
 
 ### [Ts-229](/ts-229/#416.4) <span class="fac">[416\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/416.webp)</span>
 
@@ -4308,7 +4308,7 @@ can be seen not only in two but in very many different ways.
 
 ### [Ts-229](/ts-229/#439.2) <span class="fac">[439\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/439.webp)</span>
 
-<span class="series-number">1065</span> “If you write your F like this <img class="math math-inline math-drawing" src="../math/2c75ad6ae59455ca.svg" alt="Ŧ with the middle arm to the left" style="width:0.777em;height:0.720em;vertical-align:-0.020em">, do you mean it as a ‘shifted’ F, or as a mirror-image F? – Do you _want_ it to face right or left?” – The second question _obviously_ does not refer to a process that accompanies the writing. In the case of the first question, one _might_ think of such a process.
+<span class="series-number">1065</span> “If you write your F like this <img class="math math-inline math-drawing" src="../math/229,439-1.svg" alt="Ŧ with the middle arm to the left" style="width:0.777em;height:0.720em;vertical-align:-0.020em">, do you mean it as a ‘shifted’ F, or as a mirror-image F? – Do you _want_ it to face right or left?” – The second question _obviously_ does not refer to a process that accompanies the writing. In the case of the first question, one _might_ think of such a process.
 
 ### [Ts-229](/ts-229/#439.3) <span class="fac">[439\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/439.webp)</span>
 
@@ -4438,11 +4438,11 @@ can be seen not only in two but in very many different ways.
 
 <span class="series-number">1097</span> A variant of Cantor’s diagonal proof:
 
-Let N = F(k,n) be the form of the laws for the expansion of decimal fractions. _N_ is the n-th decimal digit of the k-th expansion. The law of the diagonal is then: <img class="math math-inline" src="../math/561038dd9166ea59.svg" alt="N=" style="width:2.120em;height:0.703em;vertical-align:-0.011em"><img class="math math-inline" src="../math/9b2da8e43a2af53c.svg" alt="F\,(n,n)\overset{\text{Def.}}{=}" style="width:4.954em;height:1.369em;vertical-align:-0.164em"><img class="math math-inline" src="../math/c8e4304f6ffb20ce.svg" alt="F'(n)." style="width:2.538em;height:0.893em;vertical-align:-0.164em"> It is to be proved that F'n cannot be one of the rules F(k,n). Suppose it is the 100th. Then the rule for forming the digits runs as follows
+Let N = F⁠(k,n) be the form of the laws for the expansion of decimal fractions. _N_ is the n-th decimal digit of the k-th expansion. The law of the diagonal is then: <img class="math math-inline" src="../math/ts-229-diagonal.svg" alt="N=F\,(n,n)\overset{\text{Def.}}{=}F'(n)." style="width:9.611em;height:1.369em;vertical-align:-0.164em"> It is to be proved that F′n cannot be one of the rules F(k,n). Suppose it is the 100th. Then the rule for forming the digits runs as follows
 
-<img class="math math-block" src="../math/25668126a80d59ab-en.svg" alt="\begin{array}{l@{\quad}l@{\qquad\quad}l@{\quad}l} \text{for} &amp; F'(1) &amp; F(1,1) &amp; \\ \text{for} &amp; F'(2) &amp; F(2,2) &amp; \text{etc.} \end{array}" style="display:block;width:13.826em;height:2.650em">
+<img class="math math-block" src="../math/229,448-1-en.svg" alt="\begin{array}{l@{\quad}l@{\qquad\quad}l@{\quad}l} \text{for} &amp; F'(1) &amp; F(1,1) &amp; \\ \text{for} &amp; F'(2) &amp; F(2,2) &amp; \text{etc.} \end{array}" style="display:block;width:13.826em;height:2.650em">
 
-but the rule for the formation of the 100th digit of F'(n) is F(100,100); that is, it only tells us that the 100th digit should be equal to itself, so for n = 100 it is _not_ a rule. The rule of the game is “Do the same as ‥‥!” – and in the specific case it now becomes “Do the same as what you are doing!”
+but the rule for the formation of the 100th digit of F′(n) is F(100,100); that is, it only tells us that the 100th digit should be equal to itself, so for n = 100 it is _not_ a rule. The rule of the game is “Do the same as ‥‥!” – and in the specific case it now becomes “Do the same as what you are doing!”
 
 ### [Ts-229](/ts-229/#449.1) <span class="fac">[449\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/449.webp)</span>
 

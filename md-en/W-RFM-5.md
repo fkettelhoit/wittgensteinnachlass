@@ -118,7 +118,7 @@ And apart from a misunderstanding – what about mere lack of clarity?
 
 ### [Ms-126](/ms-126/#47.3+48.1) <span class="fac">[47\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/47.webp),[48\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/48.webp)</span>
 
-Someone who believes that mathematicians have discovered a strange entity, <img class="math math-inline" src="../math/1ed7c7c63b0e50f8.svg" alt="\sqrt{-1}" style="width:1.993em;height:1.210em;vertical-align:-0.185em">, which, when squared, does indeed yield ‒ 1, can he not nevertheless calculate perfectly well with complex numbers & apply such calculations in physics? And are they any less _calculations_ for that reason? In _one_ respect, of course, his understanding stands on shaky ground; but he will draw his conclusions with certainty, & his calculus will stand on _solid_ ground.
+Someone who believes that mathematicians have discovered a strange entity, <img class="math math-inline" src="../math/126,47-1.svg" alt="\sqrt{-1}" style="width:1.993em;height:1.210em;vertical-align:-0.185em">, which, when squared, does indeed yield ‒ 1, can he not nevertheless calculate perfectly well with complex numbers & apply such calculations in physics? And are they any less _calculations_ for that reason? In _one_ respect, of course, his understanding stands on shaky ground; but he will draw his conclusions with certainty, & his calculus will stand on _solid_ ground.
 
 ### [Ms-126](/ms-126/#48.2) <span class="fac">[48\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/48.webp)</span>
 
@@ -134,7 +134,7 @@ Let us imagine the primitive case that someone performs enormous multiplications
 
 ### [Ms-126](/ms-126/#49.3+50.1) <span class="fac">[49\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/49.webp),[50\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/50.webp)</span>
 
-Imagine that the calculation with <img class="math math-inline" src="../math/1ed7c7c63b0e50f8.svg" alt="\sqrt{-1}" style="width:1.993em;height:1.210em;vertical-align:-0.185em"> was invented by a fool who was merely attracted by the paradox of the idea and practises calculation as a kind of worship of the absurd. He imagines he is writing down the impossible & operating with it.
+Imagine that the calculation with <img class="math math-inline" src="../math/126,49-1.svg" alt="\sqrt{-1}" style="width:1.993em;height:1.210em;vertical-align:-0.185em"> was invented by a fool who was merely attracted by the paradox of the idea and practises calculation as a kind of worship of the absurd. He imagines he is writing down the impossible & operating with it.
 
 ### [Ms-126](/ms-126/#50.2) <span class="fac">[50\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/50.webp)</span>
 
@@ -302,7 +302,7 @@ Approximately: It is in the _law_ of this series not to contain any figure … F
 
 ### [Ms-126](/ms-126/#68.2+69.1) <span class="fac">[68\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/68.webp),[69\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/69.webp)</span>
 
-‘But surely all terms of the series from the <img class="math math-inline math-stacked" src="../math/2722bfc80b6c7b7a-en.svg" alt="{1}^{\text{st}}" style="width:1.113em;height:0.805em;vertical-align:-0.003em"> to the <img class="math math-inline math-stacked" src="../math/2c70ee1f9c1ad9e2-en.svg" alt="{1000}^{\text{th}}" style="width:2.725em;height:0.954em;vertical-align:-0.020em">, up to the 10¹⁰th, and so on, are determined; so surely _all_ terms are determined.’ That is correct, if it is to mean that it is not the case that (say) the so-and-so-th term is _not_ determined. But you see that _this_ gives you no indication as to whether a figure will appear in the series (if it has not appeared by that point). _So we see_ that we are using a misleading _picture_.
+‘But surely all terms of the series from the <img class="math math-inline math-stacked" src="../math/126,68-1-en.svg" alt="{1}^{\text{st}}" style="width:1.113em;height:0.805em;vertical-align:-0.003em"> to the <img class="math math-inline math-stacked" src="../math/126,68-2-en.svg" alt="{1000}^{\text{th}}" style="width:2.725em;height:0.954em;vertical-align:-0.020em">, up to the 10¹⁰th, and so on, are determined; so surely _all_ terms are determined.’ That is correct, if it is to mean that it is not the case that (say) the so-and-so-th term is _not_ determined. But you see that _this_ gives you no indication as to whether a figure will appear in the series (if it has not appeared by that point). _So we see_ that we are using a misleading _picture_.
 
 ### [Ms-126](/ms-126/#69.2) <span class="fac">[69\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/69.webp)</span>
 
@@ -634,7 +634,7 @@ I believe there are cases in which someone can apply the sentence (or proof), bu
 
 ### [Ms-126](/ms-126/#120.3) <span class="fac">[120\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/120.webp)</span>
 
-How do things stand in this respect with 0 × 0 = 0?
+How do things stand in this respect with 0 × 0 = 0?
 
 ### [Ms-126](/ms-126/#120.4+121.1) <span class="fac">[120\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/120.webp),[121\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/121.webp)</span>
 
@@ -772,7 +772,7 @@ But the line is a _law_ of progression.*
 
 ### [Ms-127](/ms-127/#17.2) <span class="fac">[17\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/17.webp)</span>
 
-The concepts of the limit & continuity, as they are introduced today, are implicitly linked to the concept of _proof_. For we say <img class="math math-inline math-stacked" src="../math/0ac3a121818fc783.svg" alt="\lim\limits&#95;{x→∞}\;f(x)=ℓ" style="width:5.571em;height:1.444em;vertical-align:-0.640em;margin:-0.000em 0 -0.071em"> when it can be _proven_ that … That is to say, we use concepts that are infinitely more difficult to grasp than those we openly present.
+The concepts of the limit & continuity, as they are introduced today, are implicitly linked to the concept of _proof_. For we say <img class="math math-inline math-stacked" src="../math/127,17-1.svg" alt="\lim\limits&#95;{x→∞}\;f(x)=ℓ" style="width:5.571em;height:1.444em;vertical-align:-0.640em;margin:-0.000em 0 -0.071em"> when it can be _proven_ that … That is to say, we use concepts that are infinitely more difficult to grasp than those we openly present.
 
 ### [Ms-127](/ms-127/#20.2+21.1+21.2+22.1) <span class="fac">[20\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/20.webp),[21\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/21.webp),[21\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/21.webp),[22\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/22.webp)</span>
 
@@ -878,10 +878,10 @@ The misleading aspect of the usual representation consists in the fact that it s
 
 Compare the two forms of explanation:
 
-“We say <img class="math math-inline" src="../math/c85529e0ed3a6fd3.svg" alt="\lim\limits&#95;{x\to\infty}\Phi(x)=L" style="width:5.907em;height:1.437em;vertical-align:-0.640em;margin:-0.000em 0 -0.071em">,
+“We say <img class="math math-inline" src="../math/127,43-1.svg" alt="\lim\limits&#95;{x\to\infty}\Phi(x)=L" style="width:5.907em;height:1.437em;vertical-align:-0.640em;margin:-0.000em 0 -0.071em">,\
+_if it can be shown_ that ‥‥”, &
 
-_if it can be shown_ that ‥‥”, & “<img class="math math-inline math-stacked" src="../math/e9602b6b8807cdbf.svg" alt="\lim\limits&#95;{n→∞}\;\Phi(n)=L" style="width:6.281em;height:1.435em;vertical-align:-0.640em;margin:-0.000em 0 -0.069em"> means:
-
+“<img class="math math-inline math-stacked" src="../math/127,43-2.svg" alt="\lim\limits&#95;{n→∞}\;\Phi(n)=L" style="width:6.281em;height:1.435em;vertical-align:-0.640em;margin:-0.000em 0 -0.069em"> means:\
 _for every_ ε _there is_ a δ‥‥”
 
 ### [Ms-127](/ms-127/#57.4+58.1+58.2+59.1) <span class="fac">[57\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/57.webp),[58\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/58.webp),[58\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/58.webp),[59\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/59.webp)</span>
@@ -1026,7 +1026,7 @@ The interesting generality in the proposition of logic is not the fact that it s
 
 ### [Ms-127](/ms-127/#229.4+230.1) <span class="fac">[229\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/229.webp),[230\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/230.webp)</span>
 
-<span class="series-number">51</span> If one says of the proof that it shows _how_ (e.g.) 25 × 25 yields 625, this is of course a strange way of speaking, since yielding a result in arithmetic is not a temporal process. But then again, the proof does not show a process either.
+<span class="series-number">51</span> If one says of the proof that it shows _how_ (e.g.) 25 × 25 yields 625, this is of course a strange way of speaking, since yielding a result in arithmetic is not a temporal process. But then again, the proof does not show a process either.
 
 ### [Ms-127](/ms-127/#230.2+231.1) <span class="fac">[230\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/230.webp),[231\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/231.webp)</span>
 

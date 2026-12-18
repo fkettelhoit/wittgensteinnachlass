@@ -734,7 +734,7 @@ Thus the word “is” appears as the copula, as the sign of equality, and as th
 
 For if we suppose that the function F (fx) could be its own argument, then there would be a proposition “F(F(fx))”, and in this the outer function F and the inner function F must have different meanings; for the inner has the form G (fz), the outer the form H(G(fz)). Common to both functions is only the letter “F”, which by itself signifies nothing.
 
-This is at once clear if instead of “F(F(fx))” we write “(∃g):F(gu)․gu = Fu.”
+This is at once clear if instead of “F(F(fx))” we write “(∃g):F(gu)․gu = Fu.”
 
 Herewith Russell’s paradox vanishes.
 
@@ -868,9 +868,9 @@ To all of them the logical structure is common.
 
 (Like the two youths, their two horses and their lilies in the story. They are all in a certain sense one.)
 
-### [Ts-202](/ts-202/#12r.5) <span class="fac">[12r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-202/12r.webp)</span>
+### [Ts-202](/ts-202/#12r.5) [11av ↪](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-202/11av.webp),[11bv](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-202/11bv.webp) <span class="fac">[12r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-202/12r.webp)</span>
 
-<span class="series-number">4.0141</span> In the fact that there is a general rule by which the musician is able to read the symphony out of the score, and that there is a rule by which one could reconstruct the symphony from the line on a gramophone record and from this again – by means of the first rule – construct the score, herein lies the internal similarity between these things which at first sight seem to be entirely different. And the rule is the law of projection which projects the symphony into the language of the musical score. It is the rule of translation of this language into the language of the gramophone record. And yet these symbolisms prove to be pictures – even in the ordinary sense of the word – of what they represent.
+<span class="series-number">4.0141</span> In the fact that there is a general rule by which the musician is able to read the symphony out of the score, and that there is a rule by which one could reconstruct the symphony from the line on a gramophone record and from this again – by means of the first rule – construct the score, herein lies the internal similarity between these things which at first sight seem to be entirely different. And the rule is the law of projection which projects the symphony into the language of the musical score. It is the rule of translation of this language into the language of the gramophone record.
 
 ### [Ts-204](/ts-204/#12r.5) <span class="fac">[12r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/12r.webp)</span>
 
@@ -1210,7 +1210,7 @@ For example in the proposition “there are two objects which …”, by “(∃
 
 Wherever it is used otherwise, i.e. as a proper concept word, there arise nonsensical pseudo-propositions.
 
-So one cannot, e.g. say “There are objects” as one might say “There are books”. Nor “There are 100 objects” or “There are <img class="math math-inline math-stacked" src="../math/4e318f3951cc8018.svg" alt="{ℵ}&#95;{0}" style="width:1.100em;height:0.894em;vertical-align:-0.164em"> objects”.
+So one cannot, e.g. say “There are objects” as one might say “There are books”. Nor “There are 100 objects” or “There are <img class="math math-inline math-stacked" src="../math/204,18r-1.svg" alt="{ℵ}&#95;{0}" style="width:1.100em;height:0.894em;vertical-align:-0.164em"> objects”.
 
 And it is nonsensical to speak of the _number of all objects_. The same holds of the words “Complex”, “Fact”, “Function”, “Number”, etc.
 
@@ -1286,7 +1286,7 @@ Or I indicate it by the letters p, q, r.
 
 “a = b” means then, that the sign “a” is replaceable by the sign “b”.
 
-(If I introduce by an equation a new sign “b”, by determining that it shall replace a previously known sign “a”, I write the equation – definition – (like Russell) in the form “a = b Def.”. A definition is a symbolic rule.)
+(If I introduce by an equation a new sign “b”, by determining that it shall replace a previously known sign “a”, I write the equation – definition – (like Russell) in the form “a = b Def.”. A definition is a symbolic rule.)
 
 ### [Ts-204](/ts-204/#19ar.7) <span class="fac">[19ar\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/19ar.webp)</span>
 
@@ -1312,7 +1312,7 @@ Expressions like “a = a”, or expressions deduced from these are neither elem
 
 ### [Ts-204](/ts-204/#20r.5) <span class="fac">[20r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/20r.webp)</span>
 
-<span class="series-number">4.27</span> With regard to the existence and non-existence of n states of affairs there are <img class="math math-inline" src="../math/f0ddffc388a6b0c2.svg" alt="\sum\limits&#95;{\nu=0}^{n}\binom{n}{\nu}" style="width:2.878em;height:2.409em;vertical-align:-0.640em;margin:-0.311em 0 -0.378em"> possibilities.
+<span class="series-number">4.27</span> With regard to the existence and non-existence of n states of affairs there are <img class="math math-inline" src="../math/204,20r-1.svg" alt="\sum\limits&#95;{\nu=0}^{n}\binom{n}{\nu}" style="width:2.878em;height:2.409em;vertical-align:-0.640em;margin:-0.311em 0 -0.378em"> possibilities.
 
 It is possible for all combinations of states of affairs to exist, and the others not to exist.
 
@@ -1328,7 +1328,7 @@ It is possible for all combinations of states of affairs to exist, and the other
 
 <span class="series-number">4.31</span> The truth-possibilities can be presented by schemata of the following kind (“T” means “true”, “F” “false”. The rows of T’s and F’s under the row of the elementary propositions mean their truth-possibilities in an easily intelligible symbolism):
 
-<img class="math math-block" src="../math/ec892c32b78a283a-en.svg" alt="\begin{array}{c|c|c} p &amp; q &amp; r \\ \hline T &amp; T &amp; T \\ F &amp; T &amp; T \\ T &amp; F &amp; T \\ T &amp; T &amp; F \\ F &amp; F &amp; T \\ F &amp; T &amp; F \\ T &amp; F &amp; F \\ F &amp; F &amp; F \end{array}\begin{array}{ccc}  &amp;  &amp;  \end{array}\begin{array}{c|c} p &amp; q \\ \hline T &amp; T \\ F &amp; T \\ T &amp; F \\ F &amp; F \end{array}\begin{array}{ccc}  &amp;  &amp;  \end{array}\begin{array}{l} p \\ \hline T \\ F \end{array}" style="display:block;width:16.020em;height:12.546em">
+<img class="math math-block math-drawing" src="../math/tlp-4-31-en.svg" alt="\begin{array}{c|c|c} p &amp; q &amp; r \\ \hline T &amp; T &amp; T \\ F &amp; T &amp; T \\ T &amp; F &amp; T \\ T &amp; T &amp; F \\ F &amp; F &amp; T \\ F &amp; T &amp; F \\ T &amp; F &amp; F \\ F &amp; F &amp; F \end{array}\qquad\qquad\begin{array}{c|c} p &amp; q \\ \hline T &amp; T \\ F &amp; T \\ T &amp; F \\ F &amp; F \end{array}\qquad\qquad\begin{array}{c} p \\ \hline T \\ F \end{array}" style="display:block;width:12.700em;height:11.450em">
 
 ### [Ts-204](/ts-204/#21r.1) <span class="fac">[21r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/21r.webp)</span>
 
@@ -1344,7 +1344,7 @@ It is possible for all combinations of states of affairs to exist, and the other
 
 ### [Ts-204](/ts-204/#21r.4) <span class="fac">[21r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/21r.webp)</span>
 
-<span class="series-number">4.42</span> With regard to the agreement and disagreement of a proposition with the truth-possibilities of n elementary propositions there are <img class="math math-inline" src="../math/008fa5eea6a248f8.svg" alt="\sum\limits&#95;{\mu=0}^{m}\binom{m}{\mu}" style="width:3.091em;height:2.590em;vertical-align:-0.640em;margin:-0.311em 0 -0.559em"> possibilities. <img class="math math-inline" src="../math/94ccc8cbfd6716a3.svg" alt="(m=\sum\limits&#95;{\nu=0}^{n}\binom{n}{\nu})" style="width:5.820em;height:2.409em;vertical-align:-0.640em;margin:-0.311em 0 -0.378em">
+<span class="series-number">4.42</span> With regard to the agreement and disagreement of a proposition with the truth-possibilities of n elementary propositions there are <img class="math math-inline" src="../math/204,21r-1.svg" alt="\sum\limits&#95;{\mu=0}^{m}\binom{m}{\mu}" style="width:3.091em;height:2.590em;vertical-align:-0.640em;margin:-0.311em 0 -0.559em"> possibilities. <img class="math math-inline" src="../math/204,21r-2.svg" alt="(m=\sum\limits&#95;{\nu=0}^{n}\binom{n}{\nu})" style="width:5.820em;height:2.409em;vertical-align:-0.640em;margin:-0.311em 0 -0.378em">
 
 ### [Ts-204](/ts-204/#21r.5) <span class="fac">[21r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/21r.webp)</span>
 
@@ -1374,7 +1374,7 @@ Something analogous holds of course for all signs, which express the same as the
 
 <span class="series-number">4.442</span> For example:
 
-<span class="pre-block-punct">“</span><img class="math math-block" src="../math/19abf6d4bc17ba77-en.svg" alt="\begin{array}{c|c||c} p &amp; q &amp; \\ \hline\hline T &amp; T &amp; T \\ \hline F &amp; T &amp; T \\ \hline T &amp; F &amp;  \\ \hline F &amp; F &amp; T \\ \hline \end{array}" style="display:block;width:5.282em;height:7.223em"><span class="post-block-punct">”</span>
+<img class="math math-block math-drawing" src="../math/tractatus-4.442-en.svg" alt="“\begin{array}{c|c||c} p &amp; q &amp; \\ \hline\hline T &amp; T &amp; T \\ \hline F &amp; T &amp; T \\ \hline T &amp; F &amp;  \\ \hline F &amp; F &amp; T \\ \hline \end{array}”" style="display:block;width:6.750em;height:7.650em">
 
 is a propositional sign. (Frege’s assertion sign “⊢” is logically altogether meaningless; in Frege (and Russell) it only shows that these authors hold as true the propositions marked in this way. “⊢” belongs therefore to the propositional structure no more than does the number of the proposition. A proposition cannot possibly assert of itself that it is true.)
 
@@ -1386,7 +1386,7 @@ If the sequence of the truth-possibilities in the schema is once for all determi
 
 ### [Ts-204](/ts-204/#22r.2) <span class="fac">[22r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/22r.webp)</span>
 
-<span class="series-number">4.45</span> For n elementary propositions there are <img class="math math-inline" src="../math/008fa5eea6a248f8.svg" alt="\sum\limits&#95;{\mu=0}^{m}\binom{m}{\mu}" style="width:3.091em;height:2.590em;vertical-align:-0.640em;margin:-0.311em 0 -0.559em"> possible groups of truth-conditions.
+<span class="series-number">4.45</span> For n elementary propositions there are <img class="math math-inline" src="../math/204,22r-1.svg" alt="\sum\limits&#95;{\mu=0}^{m}\binom{m}{\mu}" style="width:3.091em;height:2.590em;vertical-align:-0.640em;margin:-0.311em 0 -0.559em"> possible groups of truth-conditions.
 
 The groups of truth-conditions which belong to the truth-possibilities of a number of elementary propositions can be ordered in a series.
 
@@ -1484,7 +1484,7 @@ That there is a general form of proposition is proved by the fact that there can
 
 ### [Ts-204](/ts-204/#24r.8+25r.1) <span class="fac">[24r\[8\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/24r.webp),[25r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/25r.webp)</span>
 
-<span class="series-number">5.02</span> It is natural to confuse the arguments of functions with the indices of names. For I recognize from the argument, just as much as from the index, the meaning of the sign containing them. In Russell’s “<img class="math math-inline math-stacked" src="../math/471beaa05c623a4b.svg" alt="{+}&#95;{c}" style="width:1.131em;height:0.708em;vertical-align:-0.158em">”, for example, “c” is an index which indicates that the whole sign is the addition sign for cardinal numbers. But this way of symbolizing depends on arbitrary agreement, and one could choose a simple sign instead of “<img class="math math-inline math-stacked" src="../math/471beaa05c623a4b.svg" alt="{+}&#95;{c}" style="width:1.131em;height:0.708em;vertical-align:-0.158em">”: but in “~p” “p” is not an index but an argument; the sense of “~p” _cannot_ be understood, unless the sense of “p” has previously been understood. (In the name Julius Cæsar, Julius is an index. The index is always part of a description of the object to whose name we attach it, e.g. _The_ Cæsar of the Julian gens.) The confusion of argument and index is, if I am not mistaken, at the root of Frege’s theory of the meaning of propositions and functions.
+<span class="series-number">5.02</span> It is natural to confuse the arguments of functions with the indices of names. For I recognize from the argument, just as much as from the index, the meaning of the sign containing them. In Russell’s “<img class="math math-inline math-stacked" src="../math/204,24r-1.svg" alt="{+}&#95;{c}" style="width:1.131em;height:0.708em;vertical-align:-0.158em">”, for example, “c” is an index which indicates that the whole sign is the addition sign for cardinal numbers. But this way of symbolizing depends on arbitrary agreement, and one could choose a simple sign instead of “<img class="math math-inline math-stacked" src="../math/204,24r-1.svg" alt="{+}&#95;{c}" style="width:1.131em;height:0.708em;vertical-align:-0.158em">”: but in “~p” “p” is not an index but an argument; the sense of “~p” _cannot_ be understood, unless the sense of “p” has previously been understood. (In the name Julius Cæsar, Julius is an index. The index is always part of a description of the object to whose name we attach it, e.g. _The_ Cæsar of the Julian gens.) The confusion of argument and index is, if I am not mistaken, at the root of Frege’s theory of the meaning of propositions and functions.
 
 For Frege the propositions of logic were names and their arguments the indices of these names.
 
@@ -1498,7 +1498,152 @@ That is the foundation of the theory of probability.
 
 <span class="series-number">5.101</span> The truth-functions of every number of elementary propositions can be written in a schema of the following kind:
 
-<img class="math math-block" src="../math/ce5afcabcd46af58-en.svg" alt="\begin{array}{lll}\text{(T\ T\ T\ T)}(p,q) &amp; \text{Tautology} &amp; \text{(If }p\text{ then }p\text{ and if }q\text{ then }q\text{)}\\\text{(F\ T\ T\ T)}(p,q) &amp; \text{in words:} &amp; \text{Not both: }p\text{ and }q\\\text{(T\ F\ T\ T)}(p,q) &amp; \text{“ “ :} &amp; \text{If }q\text{, then }p\\\text{(T\ T\ F\ T)}(p,q) &amp; \text{“ “ :} &amp; \text{If }p\text{, then }q\\\text{(T\ T\ T\ F)}(p,q) &amp; \text{“ “ :} &amp; p\text{ or }q\\\text{(F\ F\ T\ T)}(p,q) &amp; \text{“ “ :} &amp; \text{Not }q\\\text{(F\ T\ F\ T)}(p,q) &amp; \text{“ “ :} &amp; \text{Not }p\\\text{(F\ T\ T\ F)}(p,q) &amp; \text{“ “ :} &amp; p\text{ or }q\text{, but not both.}\\\text{(T\ F\ F\ T)}(p,q) &amp; \text{“ “ :} &amp; \text{If }p\text{, then }q\text{ and if }q\text{, then }p\\\text{(T\ F\ T\ F)}(p,q) &amp; \text{“ “ :} &amp; p\\\text{(T\ T\ F\ F)}(p,q) &amp; \text{“ “ :} &amp; q\\\text{(F\ F\ F\ T)}(p,q) &amp; \text{“ “ :} &amp; \text{Neither }p\text{ nor }q\\\text{(F\ F\ T\ F)}(p,q) &amp; \text{“ “ :} &amp; p\text{ and not }q\\\text{(F\ T\ F\ F)}(p,q) &amp; \text{“ “ :} &amp; q\text{ and not }p\\\text{(T\ F\ F\ F)}(p,q) &amp; \text{“ “ :} &amp; q\text{ and }p\\\text{(F\ F\ F\ F)}(p,q) &amp; \text{Contradiction} &amp; \text{(}p\text{ and not }p\text{ and }q\text{ and not }q\text{)}\end{array}" style="display:block;width:28.188em;height:22.673em">
+<table class="correspondence-table">
+<tr><td>(</td> <td>T</td> <td>T</td> <td>T</td> <td>T</td> <td>)</td> <td>
+
+(_p_,_q_)
+
+</td> <td>Tautology</td> <td>
+
+(If _p_ then _p_ and if _q_ then _q_)
+
+</td></tr>
+<tr><td>(</td> <td>F</td> <td>T</td> <td>T</td> <td>T</td> <td>)</td> <td>
+
+(_p_,_q_)
+
+</td> <td>in words:</td> <td>
+
+Not both: _p_ and _q_
+
+</td></tr>
+<tr><td>(</td> <td>T</td> <td>F</td> <td>T</td> <td>T</td> <td>)</td> <td>
+
+(_p_,_q_)
+
+</td> <td>“ “ :</td> <td>
+
+If _q_, then _p_
+
+</td></tr>
+<tr><td>(</td> <td>T</td> <td>T</td> <td>F</td> <td>T</td> <td>)</td> <td>
+
+(_p_,_q_)
+
+</td> <td>“ “ :</td> <td>
+
+If _p_, then _q_
+
+</td></tr>
+<tr><td>(</td> <td>T</td> <td>T</td> <td>T</td> <td>F</td> <td>)</td> <td>
+
+(_p_,_q_)
+
+</td> <td>“ “ :</td> <td>
+
+_p_ or _q_
+
+</td></tr>
+<tr><td>(</td> <td>F</td> <td>F</td> <td>T</td> <td>T</td> <td>)</td> <td>
+
+(_p_,_q_)
+
+</td> <td>“ “ :</td> <td>
+
+Not _q_
+
+</td></tr>
+<tr><td>(</td> <td>F</td> <td>T</td> <td>F</td> <td>T</td> <td>)</td> <td>
+
+(_p_,_q_)
+
+</td> <td>“ “ :</td> <td>
+
+Not _p_
+
+</td></tr>
+<tr><td>(</td> <td>F</td> <td>T</td> <td>T</td> <td>F</td> <td>)</td> <td>
+
+(_p_,_q_)
+
+</td> <td>“ “ :</td> <td>
+
+_p_ or _q_, but not both.
+
+</td></tr>
+<tr><td>(</td> <td>T</td> <td>F</td> <td>F</td> <td>T</td> <td>)</td> <td>
+
+(_p_,_q_)
+
+</td> <td>“ “ :</td> <td>
+
+If _p_, then _q_ and if _q_, then _p_
+
+</td></tr>
+<tr><td>(</td> <td>T</td> <td>F</td> <td>T</td> <td>F</td> <td>)</td> <td>
+
+(_p_,_q_)
+
+</td> <td>“ “ :</td> <td>
+
+_p_
+
+</td></tr>
+<tr><td>(</td> <td>T</td> <td>T</td> <td>F</td> <td>F</td> <td>)</td> <td>
+
+(_p_,_q_)
+
+</td> <td>“ “ :</td> <td>
+
+_q_
+
+</td></tr>
+<tr><td>(</td> <td>F</td> <td>F</td> <td>F</td> <td>T</td> <td>)</td> <td>
+
+(_p_,_q_)
+
+</td> <td>“ “ :</td> <td>
+
+Neither _p_ nor _q_
+
+</td></tr>
+<tr><td>(</td> <td>F</td> <td>F</td> <td>T</td> <td>F</td> <td>)</td> <td>
+
+(_p_,_q_)
+
+</td> <td>“ “ :</td> <td>
+
+_p_ and not _q_
+
+</td></tr>
+<tr><td>(</td> <td>F</td> <td>T</td> <td>F</td> <td>F</td> <td>)</td> <td>
+
+(_p_,_q_)
+
+</td> <td>“ “ :</td> <td>
+
+_q_ and not _p_
+
+</td></tr>
+<tr><td>(</td> <td>T</td> <td>F</td> <td>F</td> <td>F</td> <td>)</td> <td>
+
+(_p_,_q_)
+
+</td> <td>“ “ :</td> <td>
+
+_q_ and _p_
+
+</td></tr>
+<tr><td>(</td> <td>F</td> <td>F</td> <td>F</td> <td>F</td> <td>)</td> <td>
+
+(_p_,_q_)
+
+</td> <td>Contradiction</td> <td>
+
+(_p_ and not _p_ and _q_ and not _q_)
+
+</td></tr>
+</table>
 
 Those truth-possibilities of its truth-arguments, which verify the proposition, I shall call its _truth-grounds_.
 
@@ -1610,11 +1755,11 @@ Contradiction is the external limit of the propositions, tautology their substan
 
 ### [Ts-204](/ts-204/#27r.7) <span class="fac">[27r\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/27r.webp)</span>
 
-<span class="series-number">5.15</span> If <img class="math math-inline math-stacked" src="../math/ada5f96d6cd4a6ba-en.svg" alt="{T}&#95;{r}" style="width:0.969em;height:0.848em;vertical-align:-0.156em"> is the number of the truth-grounds of the proposition “r”, <img class="math math-inline math-stacked" src="../math/6d757ac1c7673552-en.svg" alt="{T}&#95;{\text{rs}}" style="width:1.273em;height:0.856em;vertical-align:-0.164em"> the number of those truth-grounds of the proposition “s” which are at the same time truth-grounds of “r”, then we call the ratio <img class="math math-inline math-stacked" src="../math/efb2b6239d3efffe-en.svg" alt="{T}&#95;{\text{rs}}:{T}&#95;{r}" style="width:3.048em;height:0.856em;vertical-align:-0.164em"> the measure of the _probability_ which the proposition “r” gives to the proposition “s”.
+<span class="series-number">5.15</span> If <img class="math math-inline math-stacked" src="../math/204,27r-1-en.svg" alt="{T}&#95;{r}" style="width:0.969em;height:0.848em;vertical-align:-0.156em"> is the number of the truth-grounds of the proposition “r”, <img class="math math-inline" src="../math/204,27r-2-en.svg" alt="T&#95;{rs}" style="width:1.244em;height:0.850em;vertical-align:-0.158em"> the number of those truth-grounds of the proposition “s” which are at the same time truth-grounds of “r”, then we call the ratio <img class="math math-inline" src="../math/204,27r-3-en.svg" alt="T&#95;{rs}:T&#95;{r}" style="width:3.019em;height:0.850em;vertical-align:-0.158em"> the measure of the _probability_ which the proposition “r” gives to the proposition “s”.
 
 ### [Ts-204](/ts-204/#27r.8) <span class="fac">[27r\[8\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/27r.webp)</span>
 
-<span class="series-number">5.151</span> Suppose in a schema like that above in [→ № 5.101] <img class="math math-inline math-stacked" src="../math/ada5f96d6cd4a6ba-en.svg" alt="{T}&#95;{r}" style="width:0.969em;height:0.848em;vertical-align:-0.156em"> is the number of the “T”s in the proposition r, <img class="math math-inline" src="../math/1e394736d75f1ab7-en.svg" alt="T&#95;{rs}" style="width:1.244em;height:0.850em;vertical-align:-0.158em"> the number of those “T”s in the proposition s, which stand in the same columns as “T”s of the proposition r; then the proposition r gives to the proposition s the probability <img class="math math-inline" src="../math/95dc2e2bc8e9a517-en.svg" alt="T&#95;{rs}:T&#95;{r}" style="width:3.019em;height:0.850em;vertical-align:-0.158em">.
+<span class="series-number">5.151</span> Suppose in a schema like that above in [→ № 5.101] <img class="math math-inline math-stacked" src="../math/204,27r-1-en.svg" alt="{T}&#95;{r}" style="width:0.969em;height:0.848em;vertical-align:-0.156em"> is the number of the “T”s in the proposition r, <img class="math math-inline" src="../math/204,27r-2-en.svg" alt="T&#95;{rs}" style="width:1.244em;height:0.850em;vertical-align:-0.158em"> the number of those “T”s in the proposition s, which stand in the same columns as “T”s of the proposition r; then the proposition r gives to the proposition s the probability <img class="math math-inline" src="../math/204,27r-3-en.svg" alt="T&#95;{rs}:T&#95;{r}" style="width:3.019em;height:0.850em;vertical-align:-0.158em">.
 
 ### [Ts-204](/ts-204/#27r.9) <span class="fac">[27r\[9\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/27r.webp)</span>
 
@@ -1812,7 +1957,7 @@ And if there was an object called “~”, then “~~p” would have to say some
 
 ### [Ts-204](/ts-204/#31r.3) <span class="fac">[31r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/31r.webp)</span>
 
-<span class="series-number">5.441</span> This disappearance of the apparent logical constants also occurs if “~(∃x).~fx” says the same as “(x)․fx”, or “(∃x)․fx.x = a” the same as “fa”.
+<span class="series-number">5.441</span> This disappearance of the apparent logical constants also occurs if “~⁠(∃x).~fx” says the same as “(x)․fx”, or “(∃x)․fx.x = a” the same as “fa”.
 
 ### [Ts-204](/ts-204/#31r.4) <span class="fac">[31r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/31r.webp)</span>
 
@@ -1824,7 +1969,7 @@ And if there was an object called “~”, then “~~p” would have to say some
 
 ### [Ts-204](/ts-204/#31r.6) <span class="fac">[31r\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/31r.webp)</span>
 
-<span class="series-number">5.451</span> If logic has primitive ideas these must be independent of one another. If a primitive idea is introduced it must be introduced in all contexts in which it occurs at all. One cannot therefore introduce it for _one_ context and then again for another. For example, if denial is introduced, we must understand it in propositions of the form “~p”, just as in propositions like “~(p⌵q)”, “(∃x).~fx” and others. We may not first introduce it for one class of cases and then for another, for it would then remain doubtful whether its meaning in the two cases was the same, and there would be no reason to use the same way of symbolizing in the two cases.
+<span class="series-number">5.451</span> If logic has primitive ideas these must be independent of one another. If a primitive idea is introduced it must be introduced in all contexts in which it occurs at all. One cannot therefore introduce it for _one_ context and then again for another. For example, if denial is introduced, we must understand it in propositions of the form “~p”, just as in propositions like “~⁠(p⌵q)”, “(∃x).~fx” and others. We may not first introduce it for one class of cases and then for another, for it would then remain doubtful whether its meaning in the two cases was the same, and there would be no reason to use the same way of symbolizing in the two cases.
 
 (In short, what Frege (“Grundgesetze der Arithmetik”) has said about the introduction of signs by definitions holds, mutatis mutandis, for the introduction of primitive signs also.)
 
@@ -1860,7 +2005,7 @@ A sphere in which the proposition, simplex sigillum veri, is valid.
 
 ### [Ts-204](/ts-204/#32r.5) <span class="fac">[32r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/32r.webp)</span>
 
-<span class="series-number">5.46</span> If we rightly introduced the logical signs, the sense of all their combinations would already have been introduced with them: therefore not only “p⌵q” but also “~(p⌵~q)”, etc. etc. We should then already have introduced the effect of all possible combinations of brackets; and it would then have become clear that the proper general primitive signs are not “p⌵q”, “(∃x)․fx”, etc., but the most general form of their combinations.
+<span class="series-number">5.46</span> If we rightly introduced the logical signs, the sense of all their combinations would already have been introduced with them: therefore not only “p⌵q” but also “~⁠(p⌵~q)”, etc. etc. We should then already have introduced the effect of all possible combinations of brackets; and it would then have become clear that the proper general primitive signs are not “p⌵q”, “(∃x)․fx”, etc., but the most general form of their combinations.
 
 ### [Ts-204](/ts-204/#32r.6) <span class="fac">[32r\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/32r.webp)</span>
 
@@ -1944,9 +2089,9 @@ This operation denies all the propositions in the right-hand bracket and I call 
 
 ### [Ts-204](/ts-204/#34r.6) <span class="fac">[34r\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/34r.webp)</span>
 
-<span class="series-number">5.501</span> An expression in brackets whose terms are propositions I indicate – if the order of the terms in the bracket is indifferent – by a sign of the form “<img class="math math-inline math-stacked" src="../math/f038c2b607c599c6.svg" alt="(\overline{\xi})" style="width:1.388em;height:1.277em;vertical-align:-0.226em">”. “ξ” is a variable whose values are the terms of the expression in brackets, and the line over the variable indicates that it stands for all its values in the bracket.
+<span class="series-number">5.501</span> An expression in brackets whose terms are propositions I indicate – if the order of the terms in the bracket is indifferent – by a sign of the form “<img class="math math-inline math-stacked" src="../math/204,34r-1.svg" alt="(\overline{\xi})" style="width:1.388em;height:1.277em;vertical-align:-0.226em">”. “ξ” is a variable whose values are the terms of the expression in brackets, and the line over the variable indicates that it stands for all its values in the bracket.
 
-(Thus if ξ has, say, the 3 values “P”, “Q”, “R”, then <img class="math math-inline math-stacked" src="../math/bd470339ec901743.svg" alt="(\overline{\xi})=(P,Q,R)" style="width:6.441em;height:1.277em;vertical-align:-0.226em">.)
+(Thus if ξ has, say, the 3 values “P”, “Q”, “R”, then <img class="math math-inline math-stacked" src="../math/204,34r-2.svg" alt="(\overline{\xi})=(P,Q,R)" style="width:6.441em;height:1.277em;vertical-align:-0.226em">.)
 
 The values of the variable are determined.
 
@@ -1958,9 +2103,9 @@ We _may_ distinguish 3 kinds of description: 1) Direct enumeration. In this case
 
 ### [Ts-204](/ts-204/#34r.7) <span class="fac">[34r\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/34r.webp)</span>
 
-<span class="series-number">5.502</span> Therefore I write instead of “(– – –T)(ξ,…)”, “<img class="math math-inline math-stacked" src="../math/a651cfb90ab95fec.svg" alt="N(\overline{\xi})" style="width:2.192em;height:1.277em;vertical-align:-0.226em">”.
+<span class="series-number">5.502</span> Therefore I write instead of “(– – –T)(ξ,…)”, “<img class="math math-inline math-stacked" src="../math/204,34r-3.svg" alt="N(\overline{\xi})" style="width:2.192em;height:1.277em;vertical-align:-0.226em">”.
 
-<img class="math math-inline math-stacked" src="../math/a651cfb90ab95fec.svg" alt="N(\overline{\xi})" style="width:2.192em;height:1.277em;vertical-align:-0.226em"> is the negation of all the values of the propositional variable ξ.
+<img class="math math-inline math-stacked" src="../math/204,34r-3.svg" alt="N(\overline{\xi})" style="width:2.192em;height:1.277em;vertical-align:-0.226em"> is the negation of all the values of the propositional variable ξ.
 
 ### [Ts-204](/ts-204/#35r.1) <span class="fac">[35r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/35r.webp)</span>
 
@@ -1968,7 +2113,7 @@ We _may_ distinguish 3 kinds of description: 1) Direct enumeration. In this case
 
 ### [Ts-204](/ts-204/#35r.2) <span class="fac">[35r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/35r.webp)</span>
 
-<span class="series-number">5.51</span> If ξ has only one value, then <img class="math math-inline math-stacked" src="../math/d84659e905c8b1f5.svg" alt="N(\overline{\xi})={\sim}\xi" style="width:4.806em;height:1.277em;vertical-align:-0.226em"> (not ξ), if it has two values then <img class="math math-inline math-stacked" src="../math/622c4b5f65b74cfc.svg" alt="N(\overline{\xi})={\sim}\xi.{\sim}\eta" style="width:6.506em;height:1.327em;vertical-align:-0.276em"> (neither ξ nor η).
+<span class="series-number">5.51</span> If ξ has only one value, then <img class="math math-inline math-stacked" src="../math/204,35r-1.svg" alt="N(\overline{\xi})={\sim}\xi" style="width:4.806em;height:1.277em;vertical-align:-0.226em"> (not ξ), if it has two values then <img class="math math-inline math-stacked" src="../math/204,35r-2.svg" alt="N(\overline{\xi})={\sim}\xi.{\sim}\eta" style="width:6.506em;height:1.327em;vertical-align:-0.276em"> (neither ξ nor η).
 
 ### [Ts-204](/ts-204/#35r.3) <span class="fac">[35r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/35r.webp)</span>
 
@@ -2010,7 +2155,7 @@ The positive _proposition_ must presuppose the existence of the negative _propos
 
 ### [Ts-204](/ts-204/#36r.2) <span class="fac">[36r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/36r.webp)</span>
 
-<span class="series-number">5.52</span> If the values of ξ are the total values of a function f(x) for all values of x, then <img class="math math-inline math-stacked" src="../math/bde78aeee60bedea.svg" alt="N(\overline{\xi})={\sim}(∃x).fx" style="width:7.583em;height:1.327em;vertical-align:-0.276em">.
+<span class="series-number">5.52</span> If the values of ξ are the total values of a function f(x) for all values of x, then <img class="math math-inline math-stacked" src="../math/204,36r-1.svg" alt="N(\overline{\xi})={\sim}(∃x).fx" style="width:7.583em;height:1.327em;vertical-align:-0.276em">.
 
 ### [Ts-204](/ts-204/#36r.3) <span class="fac">[36r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/36r.webp)</span>
 
@@ -2078,19 +2223,19 @@ One could of course say that in fact _only_ a has this relation to a, but in ord
 
 ### [Ts-204](/ts-204/#37r.6) <span class="fac">[37r\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/37r.webp)</span>
 
-<span class="series-number">5.531</span> I write therefore not “f(a,b)․a = b”, but “f(a,a)” (or “f(b,b)”). And not “f(a,b)․~a = b”, but “f(a,b)”.
+<span class="series-number">5.531</span> I write therefore not “f(a,b)․a = b”, but “f(a,a)” (or “f(b,b)”). And not “f⁠(a,b)․⁠~a = b”, but “f(a,b)”.
 
 ### [Ts-204](/ts-204/#37r.7) <span class="fac">[37r\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/37r.webp)</span>
 
-<span class="series-number">5.532</span> And analogously: not “(∃x,y)․f(x,y)․x = y”, but “(∃x).f(x,x)”; and not “(∃x,y)․f(x,y)․~x = y”, but “(∃x,y)․f(x,y)”.
+<span class="series-number">5.532</span> And analogously: not “(∃x,y)․f(x,y)․x = y”, but “(∃x).f(x,x)”; and not “(∃x,y)․⁠f⁠(x,y)․⁠~x = y”, but “(∃x,y)․f(x,y)”.
 
 (Therefore instead of Russell’s “(∃x,y)․f(x,y)”: “(∃x,y)․f(x,y)⌵(∃x).f(x,x)”.)
 
 ### [Ts-204](/ts-204/#37r.8) <span class="fac">[37r\[8\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/37r.webp)</span>
 
-<span class="series-number">5.5321</span> Instead of “(x):fx⊃x = a” we therefore write e.g. “fa: ~(∃x,y)․fx.fy”.
+<span class="series-number">5.5321</span> Instead of “(x):fx⊃x = a” we therefore write e.g. “fa: ~⁠(∃x,y)․fx.fy”.
 
-And the proposition “_only_ one x satisfies f()” reads: “(∃x)․fx: ~(∃x,y)․fx.fy”.
+And the proposition “_only_ one x satisfies f()” reads: “(∃x)․fx: ~⁠(∃x,y)․fx.fy”.
 
 ### [Ts-204](/ts-204/#37r.9) <span class="fac">[37r\[9\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/37r.webp)</span>
 
@@ -2114,7 +2259,7 @@ This is the place to solve all the problems which arise through Russell’s “A
 
 ### [Ts-204](/ts-204/#38r.3) <span class="fac">[38r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/38r.webp)</span>
 
-<span class="series-number">5.5352</span> Similarly it was proposed to express “There are no _things_” by “~(∃x)․ x = x”. But even if this were a proposition – would it not be true if indeed “There were things”, but these were not identical with themselves?
+<span class="series-number">5.5352</span> Similarly it was proposed to express “There are no _things_” by “~⁠(∃x)․ x = x”. But even if this were a proposition – would it not be true if indeed “There were things”, but these were not identical with themselves?
 
 ### [Ts-204](/ts-204/#38r.4) <span class="fac">[38r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/38r.webp)</span>
 
@@ -2318,7 +2463,7 @@ The I occurs in philosophy through the fact that “the world is my world.” Th
 
 ### [Ts-204](/ts-204/#42ar.2) <span class="fac">[42ar\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/42ar.webp)</span>
 
-<span class="series-number">6</span> The general form of truth-function is: <img class="math math-inline math-stacked" src="../math/4e796aa86bd20ce0.svg" alt="[\overline{p},\overline{\xi},\;N(\overline{\xi})]" style="width:5.163em;height:1.327em;vertical-align:-0.276em">
+<span class="series-number">6</span> The general form of truth-function is: <img class="math math-inline math-stacked" src="../math/204,42ar-1.svg" alt="[\overline{p},\overline{\xi},\;N(\overline{\xi})]" style="width:5.163em;height:1.327em;vertical-align:-0.276em">
 
 This is the general form of proposition.
 
@@ -2332,7 +2477,9 @@ This is the general form of proposition.
 
 ### [Ts-204](/ts-204/#42ar.5) <span class="fac">[42ar\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/42ar.webp)</span>
 
-<span class="series-number">6.01</span> The general form of the operation <img class="math math-inline math-stacked" src="../math/74312300f347e616.svg" alt="\Omega\text{'}(\overline{\eta})" style="width:2.491em;height:1.098em;vertical-align:-0.276em"> is therefore: <img class="math math-inline math-stacked" src="../math/03bf68fb17b440eb.svg" alt="[\overline{\eta},\overline{\xi},\;" style="width:2.587em;height:1.327em;vertical-align:-0.276em"><img class="math math-inline math-stacked" src="../math/79106a1a4d751903.svg" alt="N(\overline{\xi})]\text{'}\;(\overline{\eta})\;(=" style="width:6.272em;height:1.327em;vertical-align:-0.276em"><img class="math math-inline math-stacked" src="../math/03bf68fb17b440eb.svg" alt="[\overline{\eta},\overline{\xi},\;" style="width:2.587em;height:1.327em;vertical-align:-0.276em"><img class="math math-inline math-stacked" src="../math/c8f11b97d6ec889e.svg" alt="N(\overline{\xi})])" style="width:3.026em;height:1.277em;vertical-align:-0.226em">
+<span class="series-number">6.01</span> The general form of the operation <img class="math math-inline math-stacked" src="../math/204,42ar-2.svg" alt="\Omega\text{'}(\overline{\eta})" style="width:2.491em;height:1.098em;vertical-align:-0.276em"> is therefore:
+
+<img class="math math-inline" src="../math/tlp-601-left.svg" alt="[\overline{\eta},\overline{\xi},\;N(\overline{\xi})]\text{'}\;(\overline{\eta})\;" style="width:7.397em;height:1.327em;vertical-align:-0.276em"> <img class="math math-inline" src="../math/tlp-601-right.svg" alt="(=[\overline{\eta},\overline{\xi},\;N(\overline{\xi})])" style="width:7.075em;height:1.327em;vertical-align:-0.276em">
 
 This is the most general form of transition from one proposition to another.
 
@@ -2340,21 +2487,24 @@ This is the most general form of transition from one proposition to another.
 
 <span class="series-number">6.02</span> And _thus_ we come to numbers: I define
 
-<img class="math math-inline math-stacked" src="../math/42ee2414536daade.svg" alt="x={\Omega}^{0}\text{'}x\text{Def}." style="width:5.705em;height:0.870em;vertical-align:-0.020em"> and
-
-<img class="math math-block-part" src="../math/99b9383aa9130e75.svg" alt="\Omega\text{'}{\Omega}^{\nu}\text{'}\;x=" style="width:4.776em;height:0.765em;vertical-align:-0.011em"><img class="math math-block-part" src="../math/c0ed72e37f528a9c.svg" alt="{\Omega}^{\nu+1}\text{'}x\text{Def}." style="width:4.793em;height:0.924em;vertical-align:-0.020em">
+<img class="math math-inline" src="../math/tlp-602-zero.svg" alt="x={\Omega}^{0}\text{'}x\;\;\text{Def.}" style="width:6.261em;height:0.870em;vertical-align:-0.020em"> and\
+<img class="math math-inline" src="../math/tlp-602-next.svg" alt="\Omega\text{'}{\Omega}^{\nu}\text{'}\;x={\Omega}^{\nu+1}\text{'}x\;\;\text{Def.}" style="width:10.125em;height:0.874em;vertical-align:-0.020em">
 
 According, then, to these symbolic rules we write the series
 
 x, Ω'x, Ω'Ω'x, Ω'Ω'Ω'x,… as:
 
-<img class="math math-block" src="../math/33225e26c03fd009.svg" alt="{\Omega}^{0}\text{'}x,{\Omega}^{0+1}\text{'}x,{\Omega}^{0+1+1}\text{'}x,{\Omega}^{0+1+1+1}\text{'}x,\;…" style="display:block;width:16.365em;height:1.059em">
+<img class="math math-block" src="../math/204,42ar-3.svg" alt="{\Omega}^{0}\text{'}x,{\Omega}^{0+1}\text{'}x,{\Omega}^{0+1+1}\text{'}x,{\Omega}^{0+1+1+1}\text{'}x,\;…" style="display:block;width:16.365em;height:1.059em">
 
 Therefore I write in place of “[x, ξ, Ω'ξ]”:
 
-“<img class="math math-inline math-stacked" src="../math/b10ea8ef38da1e97.svg" alt="[{\Omega}^{0}\text{'}x,{\Omega}^{\nu}\text{'}x,{\Omega}^{\nu+1}\text{'}x]" style="width:8.729em;height:1.024em;vertical-align:-0.170em">”
+“<img class="math math-inline math-stacked" src="../math/204,42ar-4.svg" alt="[{\Omega}^{0}\text{'}x,{\Omega}^{\nu}\text{'}x,{\Omega}^{\nu+1}\text{'}x]" style="width:8.729em;height:1.024em;vertical-align:-0.170em">”
 
-And I define: 0 + 1 = 1 Def. 0 + 1 + 1 = 2 Def. 0 + 1 + 1 + 1 = 3 Def. (and so on)
+And I define:
+
+<img class="math math-block" src="../math/tlp-602-three.svg" alt="\begin{aligned}0+1&amp;=1\quad\text{Def.}\\0+1+1&amp;=2\quad\text{Def.}\\0+1+1+1&amp;=3\quad\text{Def.}\end{aligned}" style="display:block;width:10.265em;height:3.600em">
+
+(and so on)
 
 ### [Ts-204](/ts-204/#42ar.7) <span class="fac">[42ar\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/42ar.webp)</span>
 
@@ -2408,7 +2558,7 @@ In order that propositions connected together in a definite way may give a tauto
 
 ### [Ts-204](/ts-204/#43r.6) <span class="fac">[43r\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/43r.webp)</span>
 
-<span class="series-number">6.1201</span> That e.g. the propositions “p” and “~p” in the connexion “~(p.~p)” give a tautology shows that they contradict one another. That the propositions “p⊃q”, “p” and “q” connected together in the form “(p⊃q).(p) :⊃: (q)” give a tautology shows that q follows from p and p⊃q. That “(x)․fx :⊃: fa” is a tautology shows that fa follows from (x)․fx, etc. etc.
+<span class="series-number">6.1201</span> That e.g. the propositions “p” and “~p” in the connexion “~⁠(p.~p)” give a tautology shows that they contradict one another. That the propositions “p⊃q”, “p” and “q” connected together in the form “(p⊃q).(p) :⊃: (q)” give a tautology shows that q follows from p and p⊃q. That “(x)․fx :⊃: fa” is a tautology shows that fa follows from (x)․fx, etc. etc.
 
 ### [Ts-204](/ts-204/#43r.7) <span class="fac">[43r\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/43r.webp)</span>
 
@@ -2424,7 +2574,7 @@ and the co-ordination of the truth or falsity of the whole proposition with the 
 
 <span class="pre-block-punct">“</span>![](../graphics/202,43ar-2-en.svg)<span class="post-block-punct">”</span>
 
-This sign, for example, would therefore present the proposition p⊃q. Now I will proceed to inquire whether such a proposition as ~(p.~p) (The Law of Contradiction) is a tautology. The form “~ξ” is written in our notation
+This sign, for example, would therefore present the proposition p⊃q. Now I will proceed to inquire whether such a proposition as ~⁠(p.~p) (The Law of Contradiction) is a tautology. The form “~ξ” is written in our notation
 
 <span class="pre-block-punct">“</span>![](../graphics/202,43av-1-en.svg)<span class="post-block-punct">”</span>
 
@@ -2432,7 +2582,7 @@ This sign, for example, would therefore present the proposition p⊃q. Now I wil
 
 ![](../graphics/202,43av-2-en.svg)<span class="post-block-punct">.</span>
 
-Hence the proposition ~(p.~q) runs thus:
+Hence the proposition ~⁠(p.~q) runs thus:
 
 ![](../graphics/202,43av-3-en.svg)<span class="post-block-punct">.</span>
 
@@ -2622,13 +2772,13 @@ For equations express the substitutability of two expressions, and we proceed fr
 
 ### [Ts-204](/ts-204/#47r.9) <span class="fac">[47r\[9\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/47r.webp)</span>
 
-<span class="series-number">6.241</span> Thus the proof of the proposition 2 + 2 = 4 runs:
+<span class="series-number">6.241</span> Thus the proof of the proposition 2 + 2 = 4 runs:
 
-1 + 1 + 1 + 1 = 4 Def.
+1 + 1 + 1 + 1 = 4 Def.
 
-1 + 1 = 2 Def.
+1 + 1 = 2 Def.
 
-2 + 2 = 4
+2 + 2 = 4
 
 ### [Ts-204](/ts-204/#47r.10) <span class="fac">[47r\[10\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/47r.webp)</span>
 

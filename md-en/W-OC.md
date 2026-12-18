@@ -2872,7 +2872,9 @@ But that is not true. I could, for example, have dozed off immediately after the
 
 ### [Ms-177](/ms-177/#8v.2+9r.1) <span class="fac">[8v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-177/8v.webp),[9r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-177/9r.webp)</span>
 
-<span class="series-number">669</span> The sentence “I cannot be mistaken about this” is certainly used in practice. One might, however, doubt whether it is then to be understood in a very strict sense, or whether it is rather an exaggeration, perhaps used only for the purpose of persuasion. 27.04.1951
+<span class="series-number">669</span> The sentence “I cannot be mistaken about this” is certainly used in practice. One might, however, doubt whether it is then to be understood in a very strict sense, or whether it is rather an exaggeration, perhaps used only for the purpose of persuasion.
+
+27.04.1951
 
 ### [Ms-177](/ms-177/#9r.2) <span class="fac">[9r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-177/9r.webp)</span>
 

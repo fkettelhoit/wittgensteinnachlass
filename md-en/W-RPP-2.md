@@ -264,9 +264,9 @@
 
 <span class="series-number">63</span> Plan for the treatment of psychological concepts. Psychological verbs are characterized by the fact that the third person of the present tense can be identified through observation, while the first person cannot. Sentence in the third-person present tense: communication; in the first-person present tense: utterance. ((Not quite correct.)) Sense sensations: their inner connections and analogies.
 
-All have genuine duration. Possibility of indicating the beginning and end. Possibility of simultaneity, of temporal coincidence. All have degrees and qualitative mixtures. Degree: barely noticeable – unbearable. In this sense, there is no sensation of position or movement. Location of the sensation on the body: distinguishes seeing and hearing from
+All have genuine duration. Possibility of indicating the beginning and end. Possibility of simultaneity, of temporal coincidence. All have degrees and qualitative mixtures. Degree: barely noticeable – unbearable. In this sense, there is no sensation of position or movement.
 
-pressure, temperature, taste, and pain sensations. (If sensations characterize the position of the limbs and their movements, then their location is not, in any case, the joint.) One _knows_ the position of the limbs and their movements. One can, for example, indicate them if one is asked. Just as one also knows the location of a sensation (pain) on the body. Reaction consisting in touching the painful spot. No local characteristic of the sensation. As little as a temporal one in the memory-image. (Temporal characteristics in the photograph.) Pain distinguished from other sense sensations by its characteristic expression. Thus related to joy (which is not a sense sensation). “Sense sensations acquaint us with the external world.” Image: auditory image, visual image – how do they differ from sensations? Not through “vividness.” Images give us neither correct nor incorrect information about the external world. (Images are not hallucinations, nor are they delusions.) While I am seeing an object, I cannot imagine it. Difference between language-games: “Look at the figure!” and “Imagine the figure!” Image subject to the will. Image is not a picture. I cannot tell which object I am imagining by the resemblance of my mental image to it. To the question “What are you imagining?” one can answer with a picture.
+Location of the sensation on the body: distinguishes seeing and hearing from pressure, temperature, taste, and pain sensations. (If sensations characterize the position of the limbs and their movements, then their location is not, in any case, the joint.) One _knows_ the position of the limbs and their movements. One can, for example, indicate them if one is asked. Just as one also knows the location of a sensation (pain) on the body. Reaction consisting in touching the painful spot. No local characteristic of the sensation. As little as a temporal one in the memory-image. (Temporal characteristics in the photograph.) Pain distinguished from other sense sensations by its characteristic expression. Thus related to joy (which is not a sense sensation). “Sense sensations acquaint us with the external world.” Image: auditory image, visual image – how do they differ from sensations? Not through “vividness.” Images give us neither correct nor incorrect information about the external world. (Images are not hallucinations, nor are they delusions.) While I am seeing an object, I cannot imagine it. Difference between language-games: “Look at the figure!” and “Imagine the figure!” Image subject to the will. Image is not a picture. I cannot tell which object I am imagining by the resemblance of my mental image to it. To the question “What are you imagining?” one can answer with a picture.
 
 ### [Ts-232](/ts-232/#617.2) <span class="fac">[617\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/617.webp)</span>
 
@@ -358,7 +358,9 @@ pressure, temperature, taste, and pain sensations. (If sensations characterize t
 
 ### [Ts-232](/ts-232/#621.4) <span class="fac">[621\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/621.webp)</span>
 
-<span class="series-number">86</span> One can argue against calling a mental image voluntary by saying that images often force themselves upon us against our will and remain, and cannot be driven away. But the will can fight against them. But isn’t calling it voluntary like calling an arm movement voluntary when someone else forces my arm to make it _against my will_?
+<span class="series-number">86</span> One can argue against calling a mental image voluntary by saying that images often force themselves upon us against our will and remain, and cannot be driven away.
+
+But the will can fight against them. But isn’t calling it voluntary like calling an arm movement voluntary when someone else forces my arm to make it _against my will_?
 
 ### [Ts-232](/ts-232/#621.5+622.1) <span class="fac">[621\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/621.webp),[622\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/622.webp)</span>
 
@@ -1226,7 +1228,7 @@ Writing is certainly a voluntary movement, and yet an automatic one. And of cour
 
 ### [Ts-232](/ts-232/#682.3+683.1) <span class="fac">[682\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/682.webp),[683\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/683.webp)</span>
 
-<span class="series-number">300</span> Knowledge, in one sense, is having learned and not having forgotten. This is how it is connected with memory. – Now I can say: “I know how much 97 × 78 is” or “I know that 97 × 78 is 432.” In the first case, I wanted to say, I am telling someone that I can do something, that I have something in my possession; in the second, I am simply assuring the other that 97 × 78 is 432. Does “97 × 78 is definitely 432” not mean _I know_ that it is so? One can also say: The first sentence is certainly not an arithmetical one, nor can an arithmetical one replace it in any way; but one could use an arithmetical sentence instead of the second.
+<span class="series-number">300</span> Knowledge, in one sense, is having learned and not having forgotten. This is how it is connected with memory. – Now I can say: “I know how much 97 × 78 is” or “I know that 97 × 78 is 432.” In the first case, I wanted to say, I am telling someone that I can do something, that I have something in my possession; in the second, I am simply assuring the other that 97 × 78 is 432. Does “97 × 78 is definitely 432” not mean _I know_ that it is so? One can also say: The first sentence is certainly not an arithmetical one, nor can an arithmetical one replace it in any way; but one could use an arithmetical sentence instead of the second.
 
 ### [Ts-232](/ts-232/#683.2) <span class="fac">[683\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/683.webp)</span>
 
@@ -1274,7 +1276,7 @@ Writing is certainly a voluntary movement, and yet an automatic one. And of cour
 
 ### [Ts-232](/ts-232/#685.6+686.1) <span class="fac">[685\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/685.webp),[686\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/686.webp)</span>
 
-<span class="series-number">312</span> When he first learns the colour names, – what is he taught? Well, he learns, for example, to exclaim “Red” when he sees something red. – Is this a correct description, or should it have said: “He learns to call ‘red’ _what we too_ call ‘red’”? Both descriptions are correct. How does the language-game “How does it strike you?” differ from this? One could teach someone the colour words by having him look at white objects through coloured glasses. But what I teach him must be an _ability_. He _can_ now, on command, bring something red; or arrange objects according to their colours. But what is something red? “Well, _this_ (pointing)”. Or should he have said: “_This_; because most of us call it ‘red’”? Or simply: “Most of us call _this_ ‘red’”? This expedient is of no use to us. The difficulty we feel here with “red” then recurs with “same”
+<span class="series-number">312</span> When he first learns the colour names, – what is he taught? Well, he learns, for example, to exclaim “Red” when he sees something red. – Is this a correct description, or should it have said: “He learns to call ‘red’ _what we too_ call ‘red’”? Both descriptions are correct. How does the language-game “How does it strike you?” differ from this? One could teach someone the colour words by having him look at white objects through coloured glasses. But what I teach him must be an _ability_. He _can_ now, on command, bring something red; or arrange objects according to their colours. But what is something red? “Well, _this_ (pointing)”. Or should he have said: “_This_; because most of us call it ‘red’”? Or simply: “Most of us call _this_ ‘red’”? This expedient is of no use to us. The difficulty we feel here with “red” then recurs with “same”.
 
 ### [Ts-232](/ts-232/#686.2) <span class="fac">[686\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/686.webp)</span>
 
@@ -1398,7 +1400,9 @@ Writing is certainly a voluntary movement, and yet an automatic one. And of cour
 
 ### [Ts-232](/ts-232/#693.2) <span class="fac">[693\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/693.webp)</span>
 
-<span class="series-number">343</span> b One can doubt only once one has learned certain things; just as one can miscalculate only once one has learned to calculate. Then, however, it is involuntary. How does it come about that doubt is not subject to the will? a – And if that is so, – could not a child, through its peculiar disposition, doubt everything?
+<span class="series-number">343</span> <span class="series-number">b</span> One can doubt only once one has learned certain things; just as one can miscalculate only once one has learned to calculate. Then, however, it is involuntary.
+
+<span class="series-number">a</span> How does it come about that doubt is not subject to the will? – And if that is so, – could not a child, through its peculiar disposition, doubt everything?
 
 ### [Ts-232](/ts-232/#693.3) <span class="fac">[693\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/693.webp)</span>
 
@@ -1446,7 +1450,7 @@ Writing is certainly a voluntary movement, and yet an automatic one. And of cour
 
 ### [Ts-232](/ts-232/#696.2) <span class="fac">[696\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/696.webp)</span>
 
-<span class="series-number">355</span> Now let us suppose I have seen someone’s F, which he writes like this: <img class="math math-inline math-drawing" src="../math/2c75ad6ae59455ca.svg" alt="Ŧ with the middle arm to the left" style="width:0.777em;height:0.720em;vertical-align:-0.020em">, and have always _taken_ it for a mirror-image F; i.e., I have assumed a _certain_ connection between his letter and the correctly written one. Now you draw my attention to the fact that this connection does _not_ exist, but rather a different one (that of the shifted strokes). I understand this, and now say: “Then, of course, it also looks different.” When asked “_How_ different?” I might say: “Before, it looked clumsy, but now it looks bold and energetic.”
+<span class="series-number">355</span> Now let us suppose I have seen someone’s F, which he writes like this: <img class="math math-inline math-drawing" src="../math/232,696-1.svg" alt="Ŧ with the middle arm to the left" style="width:0.777em;height:0.720em;vertical-align:-0.020em">, and have always _taken_ it for a mirror-image F; i.e., I have assumed a _certain_ connection between his letter and the correctly written one. Now you draw my attention to the fact that this connection does _not_ exist, but rather a different one (that of the shifted strokes). I understand this, and now say: “Then, of course, it also looks different.” When asked “_How_ different?” I might say: “Before, it looked clumsy, but now it looks bold and energetic.”
 
 ### [Ts-232](/ts-232/#696.3) <span class="fac">[696\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/696.webp)</span>
 
@@ -1550,7 +1554,7 @@ Writing is certainly a voluntary movement, and yet an automatic one. And of cour
 
 ### [Ts-232](/ts-232/#702.3) <span class="fac">[702\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/702.webp)</span>
 
-<span class="series-number">381</span> On the one hand, these two representations are copies of what is seen, and on the other hand, a conceptual explanation is also required. – If, for example, I see the cross figure <img class="math math-inline" src="../math/b0a58311ee85aa15.svg" alt="+" style="width:0.760em;height:0.600em;vertical-align:-0.050em"> once as a cross lying down, once as an upright cross, once as an oblique diagonal cross, – what are the corresponding copies? A cross lying down is one that has been laid down and should be standing. The copy will therefore be something that has a cross shape and of which we know whether it is lying or standing. It would therefore also be possible to use as a copy a picture in which the cross shape appears and plays such-and-such a role. That is, there is a picture that expresses what I see as an aspect. And this makes the aspect resemble something perceived by sight.
+<span class="series-number">381</span> On the one hand, these two representations are copies of what is seen, and on the other hand, a conceptual explanation is also required. – If, for example, I see the cross figure <img class="math math-inline" src="../math/232,702-1.svg" alt="+" style="width:0.760em;height:0.600em;vertical-align:-0.050em"> once as a cross lying down, once as an upright cross, once as an oblique diagonal cross, – what are the corresponding copies? A cross lying down is one that has been laid down and should be standing. The copy will therefore be something that has a cross shape and of which we know whether it is lying or standing. It would therefore also be possible to use as a copy a picture in which the cross shape appears and plays such-and-such a role. That is, there is a picture that expresses what I see as an aspect. And this makes the aspect resemble something perceived by sight.
 
 ### [Ts-232](/ts-232/#702.4) <span class="fac">[702\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/702.webp)</span>
 
@@ -1654,7 +1658,7 @@ it is a seeing only insofar as …
 
 ### [Ts-232](/ts-232/#709.2) <span class="fac">[709\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/709.webp)</span>
 
-<span class="series-number">405</span> For where one says “But don’t you _see_ …!” the rule is of no use; it is what is explained, not what explains. it
+<span class="series-number">405</span> For where one says “But don’t you _see_ …!” the rule is of no use; it is what is explained, not what explains.
 
 ### [Ts-232](/ts-232/#709.3) <span class="fac">[709\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/709.webp)</span>
 
@@ -1682,7 +1686,7 @@ it is a seeing only insofar as …
 
 ### [Ts-232](/ts-232/#710.4) <span class="fac">[710\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/710.webp)</span>
 
-<span class="series-number">412</span> How can one describe what someone who continues that rule is doing? – One can state the rule; namely, to the one who can already use it. And who can use it? The one who writes 1 + 1 + 1 after 1 + 1, and after that 1 + 1 + 1 + 1 – And can I now end with “etc.”? That would mean: “and in general continues according to this rule.”
+<span class="series-number">412</span> How can one describe what someone who continues that rule is doing? – One can state the rule; namely, to the one who can already use it. And who can use it? The one who writes 1 + 1 + 1 after 1 + 1, and after that 1 + 1 + 1 + 1 – And can I now end with “etc.”? That would mean: “and in general continues according to this rule.”
 
 ### [Ts-232](/ts-232/#710.5) <span class="fac">[710\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/710.webp)</span>
 
@@ -2086,7 +2090,7 @@ It is clear that for the pupil who has only just become acquainted with the conc
 
 ### [Ts-232](/ts-232/#732.2) <span class="fac">[732\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/732.webp)</span>
 
-<span class="series-number">510</span> One could not understand “See F as <img class="math math-inline math-drawing" src="../math/2c75ad6ae59455ca.svg" alt="Ŧ with the middle arm to the left" style="width:0.777em;height:0.720em;vertical-align:-0.020em">” unless something quite different had also been said. For would I understand “See this triangle as that triangle”? A conceptual connection must first exist.
+<span class="series-number">510</span> One could not understand “See F as <img class="math math-inline math-drawing" src="../math/232,732-1.svg" alt="Ŧ with the middle arm to the left" style="width:0.777em;height:0.720em;vertical-align:-0.020em">” unless something quite different had also been said. For would I understand “See this triangle as that triangle”? A conceptual connection must first exist.
 
 ### [Ts-232](/ts-232/#732.3) <span class="fac">[732\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/732.webp)</span>
 
@@ -2098,7 +2102,9 @@ It is clear that for the pupil who has only just become acquainted with the conc
 
 ### [Ts-232](/ts-232/#732.5) <span class="fac">[732\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/732.webp)</span>
 
-<span class="series-number">513</span> Someone might, upon seeing a rock, exclaim “A man!” and then perhaps show the other how he sees the man in the rock – where the face is, where the feet are, etc. (Another person might see a man in the same form in a different way.) One would say that imagination is required for this. But not for recognizing a realistic picture of a dog as such.
+<span class="series-number">513</span> Someone might, upon seeing a rock, exclaim “A man!” and then perhaps show the other how he sees the man in the rock – where the face is, where the feet are, etc. (Another person might see a man in the same form in a different way.)
+
+One would say that imagination is required for this. But not for recognizing a realistic picture of a dog as such.
 
 ### [Ts-232](/ts-232/#732.6) <span class="fac">[732\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/732.webp)</span>
 
@@ -2186,7 +2192,7 @@ It is clear that for the pupil who has only just become acquainted with the conc
 
 ### [Ts-232](/ts-232/#735.6) <span class="fac">[735\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/735.webp)</span>
 
-<span class="series-number">535</span> How does one play the game “It could also be _that_”? _That_ which the figure could also be – and this is what it can be seen as – is not simply another figure. It therefore made no sense to say: F could also be a <img class="math math-inline math-drawing" src="../math/2c75ad6ae59455ca.svg" alt="Ŧ with the middle arm to the left" style="width:0.777em;height:0.720em;vertical-align:-0.020em">. Or also: – this could mean quite different things. But one could play that game, for example, with a child. Together we look at a figure; or at any object (a piece of furniture) – and now one says: “This is to be a house now” – and now one reports on it and tells stories about it, and one acts towards it as if it were a house, and it is interpreted entirely as such. Then the same thing represents something else, a different fiction is woven around it.
+<span class="series-number">535</span> How does one play the game “It could also be _that_”? _That_ which the figure could also be – and this is what it can be seen as – is not simply another figure. It therefore made no sense to say: F could also be a <img class="math math-inline math-drawing" src="../math/232,735-1.svg" alt="Ŧ with the middle arm to the left" style="width:0.777em;height:0.720em;vertical-align:-0.020em">. Or also: – this could mean quite different things. But one could play that game, for example, with a child. Together we look at a figure; or at any object (a piece of furniture) – and now one says: “This is to be a house now” – and now one reports on it and tells stories about it, and one acts towards it as if it were a house, and it is interpreted entirely as such. Then the same thing represents something else, a different fiction is woven around it.
 
 ### [Ts-232](/ts-232/#735.7+736.1) <span class="fac">[735\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/735.webp),[736\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/736.webp)</span>
 
@@ -2680,7 +2686,25 @@ But some might not understand this question. Just as some people don’t underst
 
 ### [Ts-232](/ts-232/#760.5+761.1) <span class="fac">[760\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/760.webp),[761\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/761.webp)</span>
 
-<span class="series-number">658</span> Colours could play a different role in another world than in ours. Think of different cases. 1) Certain colours are linked to certain shapes. Circular red, quadrangular green, etc. 2) Dyes cannot be produced. One cannot colour things. 3) _One_ colour is always linked to an unpleasant smell or to toxicity. 4) Colour blindness is much more common than with us. 5) Different shades of grey are common, all other colours extremely rare. 6) We can reproduce a large number of colour tones from memory. If our number system is related to the number of our fingers, why should our system of colours not be related to the particular way colours occur? 7) A colour always appears only in gradual transition into another. 8) Colours always appear in the colour progression of the rainbow.
+<span class="series-number">658</span> Colours could play a different role in another world than in ours. Think of different cases.
+
+1) Certain colours are linked to certain shapes. Circular red, quadrangular green, etc.
+
+2) Dyes cannot be produced. One cannot colour things.
+
+3) _One_ colour is always linked to an unpleasant smell or to toxicity.
+
+4) Colour blindness is much more common than with us.
+
+5) Different shades of grey are common, all other colours extremely rare.
+
+6) We can reproduce a large number of colour tones from memory.
+
+If our number system is related to the number of our fingers, why should our system of colours not be related to the particular way colours occur?
+
+7) A colour always appears only in gradual transition into another.
+
+8) Colours always appear in the colour progression of the rainbow.
 
 ### [Ts-232](/ts-232/#761.2) <span class="fac">[761\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/761.webp)</span>
 

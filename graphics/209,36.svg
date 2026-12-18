@@ -8,9 +8,9 @@
    version="1.1"
    id="svg5"
    inkscape:version="1.2.1 (9c6d41e410, 2022-07-14)"
-   sodipodi:docname="108,54.svg"
+   sodipodi:docname="209,36.svg"
    xml:space="preserve"
-   inkscape:export-filename="108,54.png"
+   inkscape:export-filename="209,36.png"
    inkscape:export-xdpi="600"
    inkscape:export-ydpi="600"
    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
@@ -20,7 +20,7 @@
    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
    xmlns:cc="http://creativecommons.org/ns#"
    xmlns:dc="http://purl.org/dc/elements/1.1/"><title
-     id="title11">Ms-108,54</title><sodipodi:namedview
+     id="title11">Ts-209,36</title><desc>Adapted for Ts-209,36. Left the pointer at the fourth mark and cleared the word and numeral. Source drawing: Ms-108,54. See the original attribution below.</desc><sodipodi:namedview
      id="namedview7"
      pagecolor="#ffffff"
      bordercolor="#111111"
@@ -736,11 +736,11 @@
          id="path2960"
          sodipodi:nodetypes="cc" /><path
          style="fill:none;stroke:#000000;stroke-width:0.264583px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-         d="M 59.406307,95.598228 V 139.9406"
+         d="M 59.406307,95.598228 V 126.27 M 59.406307,128.28 V 139.9406"
          id="path3291"
          sodipodi:nodetypes="cc" /><g
          aria-label="Zeiger"
-         transform="matrix(0.26458333,0,0,0.26458333,-16.479039,-1.5404933)"
+         transform="translate(4.4 0) matrix(0.26458333,0,0,0.26458333,-16.479039,-1.5404933)"
          id="text3719"
          style="font-weight:bold;font-size:12px;line-height:1.25;font-family:'TeX Gyre Pagella';-inkscape-font-specification:'TeX Gyre Pagella';white-space:pre;shape-inside:url(#rect3721);display:inline"><path
            d="M276.3977 379.5951C277.6457 379.5711 278.8937 379.5591 280.1417 379.5591C281.3657 379.5591 282.5777 379.5711 283.8017 379.5951C283.8017 378.5631 283.8137 378.1431 283.8737 377.4831L283.4657 377.4831L283.3937 378.1671C283.3097 378.9591 283.1417 379.0311 281.3057 379.0311L278.0297 379.0311L283.8617 371.6031L283.8137 371.2551C283.8137 371.2551 282.6737 371.2911 281.9417 371.2911C280.8617 371.2911 280.2377 371.2551 279.1577 371.2551L277.1777 371.2551C277.2017 371.6991 277.2137 371.8431 277.2137 372.2271C277.2137 372.6111 277.2017 372.7551 277.1777 373.1991L277.5857 373.1991L277.6577 372.3471C277.6937 371.8791 278.0177 371.7831 279.4817 371.7831L282.2177 371.7831C281.9177 372.2871 281.6297 372.6351 281.1857 373.1991L277.5617 377.8551C277.3937 378.0831 276.3977 379.2591 276.3977 379.2591Z"

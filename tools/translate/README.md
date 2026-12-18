@@ -26,7 +26,7 @@ Options:
 - `--context-ratio` -- fraction of context window for history vs. new remarks (default: `0.5`)
 - `--emphasis-tolerance` -- allowed mismatch in emphasis markers before flagging (default: `4`)
 - `--no-verify` -- skip verification and fixing of existing translations (still detects changed remarks)
-- `--auto-fix-only` -- apply mechanical fixes, [image substitutions](../../overrides/README.md#translated-images), English overrides and headings, then rebuild the works without calling Ollama (`make fix` at the repository root)
+- `--auto-fix-only` -- apply mechanical fixes, [English SVGs](../../overrides/README.md#translated-images), English overrides and headings, then rebuild the works without calling Ollama (`make fix` at the repository root)
 - `--verbose` -- log prompts and translations to stderr
 
 ### verify

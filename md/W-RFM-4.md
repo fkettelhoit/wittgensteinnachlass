@@ -364,7 +364,7 @@ Oder auch so: Er hat keinen klaren Begriff davon, wie es aussähe, wenn es ander
 
 ### [Ms-125](/ms-125/#43v.2+44r.1) <span class="fac">[43v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/43v.webp),[44r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/44r.webp)</span>
 
-<span class="series-number">30</span> Was zwingt uns den Begriff der Gleichheit _so_ zu formen, daß wir etwa sagen: “wenn Du beidemale wirklich das Gleiche tust, muß auch dasselbe herauskommen”? – Was zwingt uns, nach einer Regel vorzugehen, etwas als Regel aufzufassen? Was zwingt uns mit uns selbst in den Formen der von uns gelernten Sprache zu reden
+<span class="series-number">30</span> Was zwingt uns den Begriff der Gleichheit _so_ zu formen, daß wir etwa sagen: “wenn Du beidemale wirklich das Gleiche tust, muß auch dasselbe herauskommen”? – Was zwingt uns, nach einer Regel vorzugehen, etwas als Regel aufzufassen? Was zwingt uns mit uns selbst in den Formen der von uns gelernten Sprache zu reden?
 
 ### [Ms-125](/ms-125/#44r.2) <span class="fac">[44r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/44r.webp)</span>
 
@@ -408,7 +408,7 @@ Unsre Anschauung wird umgemodelt.
 
 ### [Ms-125](/ms-125/#47r.2) <span class="fac">[47r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/47r.webp)</span>
 
-Der Beweis leitet unsere Erfahrungen sozusagen in bestimmte Kanäle. Wer das & das immer wieder versucht hat gibt den Versuch Beweis auf.
+Der Beweis leitet unsere Erfahrungen sozusagen in bestimmte Kanäle. Wer das & das immer wieder versucht hat gibt den Versuch nach dem Beweis auf.
 
 ### [Ms-125](/ms-125/#47r.3+47v.1) <span class="fac">[47r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/47r.webp),[47v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/47v.webp)</span>
 
@@ -720,7 +720,7 @@ Und was wir mit Sicherheit erwarten, ist für unser ganzes Leben wesentlich.
 
 ### [Ms-125](/ms-125/#78r.2+78v.1+79r.1) <span class="fac">[78r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/78r.webp),[78v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/78v.webp),[79r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/79r.webp)</span>
 
-<span class="series-number">54</span> Es ist schwer den Tatsachenkörper auf die richtige Fläche zu stellen: das Gegebene als gegeben zu betrachten. Es ist schwer den Körper anders aufzustellen als man gewohnt ist, ihn zu sehen. Ein Tisch in einer Rumpelkammer mag immer auf der Tischplatte liegen, aus Gründen der Raumersparnis, etwa So habe ich den Tatsachenkörper immer _so_ aufgestellt gesehen, aus mancherlei Gründen; & nun soll ich etwas anderes als seinen Anfang & etwas anderes als sein Ende ansehen. Das ist schwer. Er will gleichsam nicht so stehen, es sei denn daß man ihn in dieser Lage durch andere Vorrichtungen unterstützt.
+<span class="series-number">54</span> Es ist schwer den Tatsachenkörper auf die richtige Fläche zu stellen: das Gegebene als gegeben zu betrachten. Es ist schwer den Körper anders aufzustellen als man gewohnt ist, ihn zu sehen. Ein Tisch in einer Rumpelkammer mag immer auf der Tischplatte liegen, aus Gründen der Raumersparnis, etwa. So habe ich den Tatsachenkörper immer _so_ aufgestellt gesehen, aus mancherlei Gründen; & nun soll ich etwas anderes als seinen Anfang & etwas anderes als sein Ende ansehen. Das ist schwer. Er will gleichsam nicht so stehen, es sei denn daß man ihn in dieser Lage durch andere Vorrichtungen unterstützt.
 
 ![](../graphics/125,79r.svg)
 

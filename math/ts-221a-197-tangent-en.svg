@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16.450em" height="6.750em" viewBox="0 0 329 135" role="img"><title>One solid black segment on the tangent above the alternating black and white segments of the arc.</title>
+<g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+<path d="M52.919 121.152A136 136 0 0 1 284.405 106.994" stroke-width="1.2" fill="none" />
+<path d="M42.324 115.518A148 148 0 0 1 294.235 100.111" stroke-width="1.2" fill="none" />
+<path d="M95.661 65.909A142.0 142.0 0 0 1 109.862 57.809" stroke-width="12" fill="none" style="stroke-linecap:butt"/>
+<path d="M124.433 51.564A142.0 142.0 0 0 1 140.092 46.866" stroke-width="12" fill="none" style="stroke-linecap:butt"/>
+<path d="M155.695 44.058A142.0 142.0 0 0 1 172.009 43.003" stroke-width="12" fill="none" style="stroke-linecap:butt"/>
+<path d="M187.843 43.778A142.0 142.0 0 0 1 203.976 46.42" stroke-width="12" fill="none" style="stroke-linecap:butt"/>
+<path d="M219.231 50.736A142.0 142.0 0 0 1 234.356 56.94" stroke-width="12" fill="none" style="stroke-linecap:butt"/>
+<path d="M248.249 64.577A142.0 142.0 0 0 1 261.591 74.024" stroke-width="12" fill="none" style="stroke-linecap:butt"/>
+<path d="M-151 0H168 M-151 -12H168 M-42 -12H66V0H-42Z" stroke-width="1.3" fill="currentColor" transform="translate(154.963 38.103) rotate(-7)"/>
+</g></svg>

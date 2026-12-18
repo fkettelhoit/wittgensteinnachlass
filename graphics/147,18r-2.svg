@@ -20,7 +20,7 @@
    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
    xmlns:cc="http://creativecommons.org/ns#"
    xmlns:dc="http://purl.org/dc/elements/1.1/"><title
-     id="title11">Ms-147,18r-2</title><sodipodi:namedview
+     id="title11">Ms-147,18r-2</title><desc>Adapted for Ms-147,18r-2. Placed the smaller circle and a in the upper left as in the manuscript. Source drawing: Ms-147,18r-2. See the original attribution below.</desc><sodipodi:namedview
      id="namedview7"
      pagecolor="#ffffff"
      bordercolor="#111111"
@@ -67,14 +67,14 @@
          id="path385"
          cx="129.42496"
          cy="36.704002"
-         r="19.788115" /><circle
+         r="19.788115" /><circle transform="translate(0.79 -6.8)"
          style="fill:none;stroke:#000000;stroke-width:0.529167;stroke-linecap:square;stroke-linejoin:round;stroke-miterlimit:2.6;stroke-dasharray:none;stroke-opacity:1"
          id="circle1196"
          cx="120.06571"
          cy="36.704002"
          r="7.2199883" /><g
          aria-label="a"
-         transform="matrix(0.26458333,0,0,0.26458333,23.018236,9.1809736)"
+         transform="translate(0.79 -6.8) matrix(0.26458333,0,0,0.26458333,23.018236,9.1809736)"
          id="text1250"
          style="font-size:26.6667px;line-height:1.25;font-family:'TeX Gyre Pagella';-inkscape-font-specification:'TeX Gyre Pagella';white-space:pre;shape-inside:url(#rect1252)"><path style="fill-rule:nonzero;font-family:'TeX Gyre Pagella'"
            d="M360.9392 107.9793C360.9391 110.0592 362.1925 111.2591 364.2993 111.2589C364.7793 111.2589 365.2326 111.1789 365.4193 111.0455L368.7263 108.752L368.5929 111.0186C369.2862 110.9652 369.9796 110.9385 370.673 110.9384C371.3397 110.9384 371.9797 110.965 372.6464 111.0183L372.6465 110.2183L371.6064 110.1651C370.9664 110.1384 370.8597 109.9251 370.8598 108.6185L370.86 103.7386C370.8602 99.8454 369.7402 98.4322 366.6467 98.4324C365.5 98.4325 364.4332 98.7259 363.4198 99.3393L362.0063 100.1928L362.0062 101.926L362.6996 102.1127L363.0463 101.286C363.5798 100.0326 363.8731 99.846 365.0999 99.8459C367.6067 99.8457 368.6467 100.8322 368.7266 103.2588L366.0864 103.739C362.4595 104.4059 360.9393 105.6594 360.9392 107.9793ZM363.2327 107.6058C363.2328 106.6192 363.7662 105.6858 364.5662 105.1791C365.233 104.779 366.6997 104.4056 368.7265 104.1121L368.7264 107.632C367.9529 108.7254 366.2728 109.7388 365.2327 109.7389C364.166 109.739 363.2327 108.7524 363.2327 107.6058Z"

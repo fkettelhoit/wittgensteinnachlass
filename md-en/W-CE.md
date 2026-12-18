@@ -90,7 +90,7 @@ What, then, are we to make of “one cannot begin with doubt”? Such a “can�
 
 14.10.1937
 
-One can say: doubt cannot be a _necessary_ addition to the game, as if the game could not be in order without it. Because there are criteria for whether doubt is warranted, just as there are criteria, for example, for there being a chair here.
+One can say: doubt cannot be a _necessary_ addition to the game, as if the game could not be in order without it. Because there are criteria for whether doubt is warranted, just as there are criteria, for example, for there being a chair here. And so the game that includes doubt is merely a still more complicated one than the game that does not include it.
 
 ### [Ms-119](/ms-119/#109.2) <span class="fac">[109\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-119/109.webp)</span>
 
@@ -142,7 +142,7 @@ Imagine this question: “Can a game _begin_ with one of the players winning (or
 
 We say: if such & such a thing does not happen, then we have made a _mistake_, made a false assumption. The mistake is an error; we are blamed for it, we blame ourselves. Compare the following (with this): We determine the midpoint between two points (in space) A & B by estimating it repeatedly in _this_ way: we say:
 
-<img class="math math-block" src="../math/44d48b73ce27afa2.svg" alt="\begin{array}{l}A\hspace{9.5em}C\hspace{0.3em}C'\hspace{8.5em}B\\ \vert\rule[0.3em]{9.8em}{0.06em}\vert\hspace{0.1em}\vert\hspace{0.1em}\vert\hspace{0.1em}\vert\rule[0.3em]{9.1em}{0.06em}\vert\end{array}" style="display:block;width:22.295em;height:2.650em">
+<img class="math math-block math-drawing" src="../math/ms-119-119-midpoint.svg" alt="A ─── C │ C′ ─── B" style="display:block;width:15.900em;height:2.100em">
 
 “I assume it is at C” & mark a point more or less close to the midpoint. – Let us then lay off the length <span class="barover">AC</span> from B & obtain C'. Now we repeat the process towards the midpoint of <span class="barover">CC'</span>. – Was the first assumption a mistake? You can call it that – but this ‘mistake’ is not treated as an error here.
 
@@ -182,7 +182,12 @@ In one instance, “_He_ is the cause” simply means: _he_ pulled the string. I
 
 17.10.1937
 
-Intuition. To know the cause by intuition. What game does one play with the word “intuition”? What kind of trick is being performed with it? We have here the view that knowledge of this state of affairs is a state of mind; & _how_ this state came about is secondary, if we are only interested in the fact that someone _knows_ such and such a thing. Just as headaches can arise from various causes, so too can knowledge. It is then, of course, remarkable that we are interested in this state at all in logic. What have such states got to do with us? – Recall the question: “_When_ does one know that (e.g.) someone is in the next room?” – While one is thinking the thought? And if one is thinking it: during all the parts (words) of the thought? If I say: “I know that someone is in the room” & it turns out that I was mistaken, then I didn’t _know_ it – did I make a mistake in my introspection into my state of mind? I looked in & mistook something for _knowledge_ that wasn’t knowledge! – Or can I not _actually_ know such a thing? But rather such facts as: “I see something red”, “I am in pain”, etc. So one should apply the word “know” only where no one applies it; where “I know that p” means nothing except perhaps the same as “p”, & the form “I do not know that p” is nonsense. Just don’t look at the actual use of the words “I know …”! Just look at the words & speculate about what use they might fit. – How does the language-game work – when do we say that we ‘_know_’? When we find ourselves in a certain _state_? – Is it not when we have some evidence? – And so, without the evidence, there is no knowledge! What then is intuition? Is it a way of finding things out, of acquiring knowledge, that is known only from everyday life? Or is it a chimera, of which we make use only in philosophy? – Is the opinion that intuition is at play in such-and-such a case comparable to the opinion that such-and-such a disease is caused by the sting of an insect? (This opinion can be right or wrong, but we do know of diseases that are caused in this way.) Or do we have here a case where the saying applies: “for just where concepts are lacking, a word comes along at the right time.” (One could imagine a linguistic usage in which one does not say “it is unknown who did it”, but: “Mr Unknown did it” – so that one does not have to say that one does not know something.)
+Intuition. To know the cause by intuition. What game does one play with the word “intuition”? What kind of trick is being performed with it? We have here the view that knowledge of this state of affairs is a state of mind; & _how_ this state came about is secondary, if we are only interested in the fact that someone _knows_ such and such a thing. Just as headaches can arise from various causes, so too can knowledge. It is then, of course, remarkable that we are interested in this state at all in logic. What have such states got to do with us? – Recall the question: “_When_ does one know that (e.g.) someone is in the next room?” – While one is thinking the thought? And if one is thinking it: during all the parts (words) of the thought? If I say: “I know that someone is in the room” & it turns out that I was mistaken, then I didn’t _know_ it – did I make a mistake in my introspection into my state of mind? I looked in & mistook something for _knowledge_ that wasn’t knowledge! – Or can I not _actually_ know such a thing? But rather such facts as: “I see something red”, “I am in pain”, etc. So one should apply the word “know” only where no one applies it; where “I know that p” means nothing except perhaps the same as “p”, & the form “I do not know that p” is nonsense. Just don’t look at the actual use of the words “I know …”! Just look at the words & speculate about what use they might fit. – How does the language-game work – when do we say that we ‘_know_’? When we find ourselves in a certain _state_? – Is it not when we have some evidence? – And so, without the evidence, there is no knowledge! What then is intuition? Is it a way of finding things out, of acquiring knowledge, that is known only from everyday life? Or is it a chimera, of which we make use only in philosophy? – Is the opinion that intuition is at play in such-and-such a case comparable to the opinion that such-and-such a disease is caused by the sting of an insect? (This opinion can be right or wrong, but we do know of diseases that are caused in this way.) Or do we have here a case where the saying applies:
+
+“for just where concepts are lacking,\
+a word comes along at the right time.”
+
+(One could imagine a linguistic usage in which one does not say “it is unknown who did it”, but: “Mr Unknown did it” – so that one does not have to say that one does not know something.)
 
 ### [Ms-119](/ms-119/#137.3+138.1+139.1) <span class="fac">[137\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-119/137.webp),[138\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-119/138.webp),[139\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-119/139.webp)</span>
 
@@ -202,7 +207,9 @@ Knowledge only interests us in the game.
 
 19.10.1937
 
-20.10.1937 Why ‘must doubt eventually come to an end somewhere’? – Because the game could not begin if it began with doubt? That is: the _basic form_ of the game is one into which doubt does not enter. Or: we could not know what ‘cause’ is if we did not recognize one thing & another as the cause of an effect without doubt. – But these expressions are all unsatisfactory. – ‘At some point he must instinctively come to recognize a cause.’ He must have a model of the ‘cause’ before he can doubt whether something is the cause. At some point he must simply call something ‘cause’, otherwise he will never get around to thinking about whether something is the cause. – Just imagine it starts with him racking his brain about whether _this_ is the cause of _that_. How would one have to imagine this racking of the brain, this thinking? In a simple way. So it is something like a _search_, & finally a finding of some object (the cause). What, then, is there in the claim that the game cannot begin with doubt? Doubt must have a face of some kind. When he doubts, the question is: what does his doubt look like? What does, for example, the investigation he is conducting look like? – Does one only want to say: the game cannot begin with someone saying: ‘One can never _know_ what the cause of something is’? – But why shouldn’t he say _that_ too, if he then only takes a bold step? – But then we don’t need to talk about the _beginnings_ of the game, but we can say: the game ‘searching for the cause’ consists first & foremost in our engaging in a certain practice. Something that we can call doubt & uncertainty also appears in it, but this is a feature of the second order. Just as it is characteristic of the functioning of the sewing machine that its parts wear out & bend, & the axles can rattle in the bearings, but it is still a characteristic of the second order compared to the normal operation of the machine.
+20.10.1937
+
+Why ‘must doubt eventually come to an end somewhere’? – Because the game could not begin if it began with doubt? That is: the _basic form_ of the game is one into which doubt does not enter. Or: we could not know what ‘cause’ is if we did not recognize one thing & another as the cause of an effect without doubt. – But these expressions are all unsatisfactory. – ‘At some point he must instinctively come to recognize a cause.’ He must have a model of the ‘cause’ before he can doubt whether something is the cause. At some point he must simply call something ‘cause’, otherwise he will never get around to thinking about whether something is the cause. – Just imagine it starts with him racking his brain about whether _this_ is the cause of _that_. How would one have to imagine this racking of the brain, this thinking? In a simple way. So it is something like a _search_, & finally a finding of some object (the cause). What, then, is there in the claim that the game cannot begin with doubt? Doubt must have a face of some kind. When he doubts, the question is: what does his doubt look like? What does, for example, the investigation he is conducting look like? – Does one only want to say: the game cannot begin with someone saying: ‘One can never _know_ what the cause of something is’? – But why shouldn’t he say _that_ too, if he then only takes a bold step? – But then we don’t need to talk about the _beginnings_ of the game, but we can say: the game ‘searching for the cause’ consists first & foremost in our engaging in a certain practice. Something that we can call doubt & uncertainty also appears in it, but this is a feature of the second order. Just as it is characteristic of the functioning of the sewing machine that its parts wear out & bend, & the axles can rattle in the bearings, but it is still a characteristic of the second order compared to the normal operation of the machine.
 
 ### [Ms-119](/ms-119/#146.2) <span class="fac">[146\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-119/146.webp)</span>
 
@@ -258,7 +265,8 @@ The essential thing about the language-game is a practical method (a way of acti
 
 ### [Ms-119](/ms-119/#28.1+29.1+30.1+31.1) <span class="fac">[28\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-119/28.webp),[29\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-119/29.webp),[30\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-119/30.webp),[31\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-119/31.webp)</span>
 
-The machine (its construction) as a symbol for its mode of operation: The machine – I might say at first – ‘seems already to have its mode of operation within itself’. What does that mean? Once we know the machine, everything else, namely the movements that it will make, seems to be completely determined. “We speak as if these parts _could_ only move in this way, as if they could do nothing else.” How is it then – do we forget the possibility that they can bend, break off, melt, etc.? _Yes_; in _many_ cases, we do not even think about it. We use a machine, or a picture of a machine, as a symbol for a particular mode of operation. For example, we convey this picture to someone & assume that he will derive the phenomena of the movement of the parts from it. (Just as we can communicate a number to someone by saying that it is the 25<sup>th</sup> in the sequence: 1, 4, 9, 16 …) “The machine seems already to have its mode of operation within itself” means: You are inclined to compare the future movements of the machine, in their determinacy, with things that all already lie in a drawer & are now being taken out by us one by one. But that is not how we speak when it comes to predicting the actual behaviour of a machine; in general, we do not forget the possibilities of deformation of the parts, etc. etc. But we do forget them when we wonder how we can use the machine as a symbol of a mode of movement – since it could also move in a completely _different_ way. Well, we might say that the machine, or its picture, stands here for us at the beginning of a series of pictures that we have learnt to derive from this picture. But if we consider that the machine could also have moved differently, then it can easily seem to us that its mode of movement must be contained in the machine as a symbol in a much more determinate way than in the actual machine. It would not be enough that these are the movements that are empirically predetermined; rather, they would even have to be – in a mysterious sense – already _present_. And that is true: the movement of the machine symbol is predetermined in a different way than that of a given actual machine.
+The machine (its construction) as a symbol for its mode of operation: The machine – I might say at first – ‘seems already to have its mode of operation within itself’. What does that mean? Once we know the machine, everything else, namely the movements that it will make, seems to be completely determined. “We speak as if these parts _could_ only move in this way, as if they could do nothing else.” How is it then – do we forget the possibility that they can bend, break off, melt, etc.? _Yes_; in _many_ cases, we do not even think about it. We use a machine, or a picture of a machine, as a symbol for a particular mode of operation. For example, we convey this picture to someone & assume that he will derive the phenomena of the movement of the parts from it. (Just as we can communicate a number to someone by saying that it is the 25<sup>th</sup> in the sequence: 1, 4, 9, 16 …) “The machine seems already to have its mode of operation within itself” means: You are inclined to compare the future movements of the machine, in their determinacy, with things that all already lie in a drawer & are now being taken out by us one by one. But that is not how we speak when it comes to predicting the actual behaviour of a machine; in general, we do not forget the possibilities of deformation of the parts, etc. etc. But we do forget them when we wonder how we can use the machine as a symbol of a mode of movement – since it could also move in a completely _different_ way. Well, we might say that the machine, or its picture, stands here for us at the beginning of a series of pictures that we have learnt to derive from this picture.\
+But if we consider that the machine could also have moved differently, then it can easily seem to us that its mode of movement must be contained in the machine as a symbol in a much more determinate way than in the actual machine. It would not be enough that these are the movements that are empirically predetermined; rather, they would even have to be – in a mysterious sense – already _present_. And that is true: the movement of the machine symbol is predetermined in a different way than that of a given actual machine.
 
 ### [Ms-119](/ms-119/#43.2) <span class="fac">[43\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-119/43.webp)</span>
 
@@ -476,9 +484,7 @@ We identify knowing & data.
 
 ### [Ms-159](/ms-159/#31v.1) <span class="fac">[31v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-159/31v.webp)</span>
 
-![](../graphics/159,31v-1.svg)![](../graphics/159,31v-2.svg)
-
-“This↑ fits this↑”
+<img class="math math-block math-drawing" src="../math/ms-159-31v-joined.svg" alt="Two forks meeting in a diamond. “This ↗ fits ↖ this”" style="display:block;width:9.100em;height:4.350em">
 
 Not _any_ sequence of puzzles is beneficial. Language idles
 
@@ -488,25 +494,21 @@ Information
 
 “This colour matches this very nicely”.
 
-![](../graphics/159,31v-3.svg) fits ![](../graphics/159,31v-4.svg)
+<img class="math math-block math-drawing" src="../math/ms-159-31v-combs.svg" alt="Two inward-facing combs, with “fits” between them." style="display:block;width:9.000em;height:3.600em">
 
-![](../graphics/159,31v-5.svg)
+<img class="math math-block math-drawing" src="../math/ms-159-31v-return.svg" alt="Both arrows return to one fork. “this ↗ fits this ⤴”" style="display:block;width:8.950em;height:4.300em">
 
-this↑ fits this↑ “Things being as they are”. ‘Can we imagine it not fitting?’
+“Things being as they are”. ‘Can we imagine it not fitting?’
 
 ### [Ms-159](/ms-159/#32r.1) <span class="fac">[32r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-159/32r.webp)</span>
 
-![](../graphics/159,32r-1.svg) ![](../graphics/159,32r-2.svg)
-
-“This↑ does not fit this↑”
+<img class="math math-block math-drawing" src="../math/ms-159-32r-forks.svg" alt="Two offset forks. “This ↗ does not fit ↖ this”" style="display:block;width:11.050em;height:5.150em">
 
 How do you know whether this is a statement or a rule? Is it _meant_ as one or the other?
 
 ### [Ms-159](/ms-159/#32r.2) <span class="fac">[32r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-159/32r.webp)</span>
 
-─────┼─────
-
-This↑ fits this↑
+<img class="math math-block math-drawing" src="../math/ms-159-32r-segment.svg" alt="─────┼─────   /   This ↑ fits this ↑" style="display:block;width:7.800em;height:3.450em">
 
 ### [Ms-159](/ms-159/#32r.4) <span class="fac">[32r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-159/32r.webp)</span>
 

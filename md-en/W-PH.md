@@ -10,7 +10,7 @@
 
 ### [Ts-213](/ts-213/#405r.1) <span class="fac">[405r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/405r.webp)</span>
 
-**_**Philosophy**._**
+**_Philosophy._**
 
 ### [Ts-213](/ts-213/#406r.1) <span class="fac">[406r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/406r.webp)</span>
 
@@ -180,7 +180,9 @@ A philosophical question is like a question about the constitution of a particul
 
 ### [Ts-213](/ts-213/#415r.4+416r.1) <span class="fac">[415r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/415r.webp),[416r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/416r.webp)</span>
 
-When one asks philosophy: “_what is_ – for example – substance?” one is asking for a rule. A general rule that _holds_ for the word “substance”, i.e. one by which I am resolved to play. – What I mean is: the question “what is …” does not relate to a particular – practical – case; we ask it from our desks. Just recall the case of the law of identity to see that settling a philosophical difficulty is not a matter of stating new truths about the object of the investigation (identity). The difficulty is only to understand how laying down a rule helps us. Why it puts us at ease after we have been so _deeply_ troubled. What puts us at ease is evidently that we see a system that (_systematically_) excludes those constructions that have always troubled us, that we didn’t know what to do with and yet thought we had to respect. In this respect, isn’t laying down such a grammatical rule like discovering an explanation in physics? e.g. the Copernican system? There is a similarity. – The strange thing about philosophical uneasiness and its resolution, _it might seem_, is that it is like the _torment_ of the ascetic who stood there groaning as he held up a heavy ball, and whom a man released by saying to him: “let it drop”. One asks oneself: If these sentences trouble you and you didn’t know what to do with them, why didn’t you let them drop earlier, what stopped you? Well, I think it was the false system he thought he had to conform to, etc. Hen & chalk line
+When one asks philosophy: “_what is_ – for example – substance?” one is asking for a rule. A general rule that _holds_ for the word “substance”, i.e. one by which I am resolved to play. – What I mean is: the question “what is …” does not relate to a particular – practical – case; we ask it from our desks. Just recall the case of the law of identity to see that settling a philosophical difficulty is not a matter of stating new truths about the object of the investigation (identity). The difficulty is only to understand how laying down a rule helps us. Why it puts us at ease after we have been so _deeply_ troubled. What puts us at ease is evidently that we see a system that (_systematically_) excludes those constructions that have always troubled us, that we didn’t know what to do with and yet thought we had to respect. In this respect, isn’t laying down such a grammatical rule like discovering an explanation in physics? e.g. the Copernican system? There is a similarity. – The strange thing about philosophical uneasiness and its resolution, _it might seem_, is that it is like the _torment_ of the ascetic who stood there groaning as he held up a heavy ball, and whom a man released by saying to him: “let it drop”. One asks oneself: If these sentences trouble you and you didn’t know what to do with them, why didn’t you let them drop earlier, what stopped you? Well, I think it was the false system he thought he had to conform to, etc.
+
+Hen & chalk line
 
 ### [Ts-213](/ts-213/#416r.2) <span class="fac">[416r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/416r.webp)</span>
 
@@ -434,7 +436,7 @@ When philosophers use a word and inquire into its meaning, one must always ask o
 
 ### [Ts-213](/ts-213/#431r.2) <span class="fac">[431r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/431r.webp)</span>
 
-The real discovery is the one that enables me to stop philosophizing whenever I want to. The one that brings philosophy to rest, so that it is no longer lashed by questions that call _philosophy itself_ into question. Rather, a method is now demonstrated through examples, and the series of examples can be broken off
+The real discovery is the one that enables me to stop philosophizing whenever I want to. The one that brings philosophy to rest, so that it is no longer lashed by questions that call _philosophy itself_ into question. Rather, a method is now demonstrated through examples, and the series of examples can be broken off.
 
 ### [Ts-213](/ts-213/#431r.3) <span class="fac">[431r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/431r.webp)</span>
 

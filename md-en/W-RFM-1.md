@@ -18,17 +18,25 @@ y = (x² + z)² ‒ z(2x² + z).
 
 ### [Ts-222](/ts-222/#2.2) <span class="fac">[2\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/2.webp)</span>
 
-<span class="series-number">2</span> “How the formula is meant determines which transitions are to be made.” What is the criterion for how the formula is meant? Surely it is the way in which we constantly use it, the way in which we were taught to use it. We say, for example, to someone who is using a sign unknown to us: “If you mean x² by ‘<img class="math math-inline math-stacked" src="../math/2f9e71f1fec1632f.svg" alt="\wavyfrac{x}{2}" style="width:1.238em;height:2.615em;vertical-align:-0.640em;margin:-0.478em 0 -0.418em">’, then you will get _this_ value for y; if you mean √x, then you will get _that_.” – Now ask yourself: how does one do it, how does one _mean_ one thing or the other by ‘<img class="math math-inline math-stacked" src="../math/2f9e71f1fec1632f.svg" alt="\wavyfrac{x}{2}" style="width:1.238em;height:2.615em;vertical-align:-0.640em;margin:-0.478em 0 -0.418em">’? _This_, then, is how meaning something can determine the transitions in advance.
+<span class="series-number">2</span> “How the formula is meant determines which transitions are to be made.” What is the criterion for how the formula is meant? Surely it is the way in which we constantly use it, the way in which we were taught to use it. We say, for example, to someone who is using a sign unknown to us: “If you mean x² by ‘<img class="math math-inline math-stacked" src="../math/222,2-1.svg" alt="\wavyfrac{x}{2}" style="width:1.238em;height:2.615em;vertical-align:-0.640em;margin:-0.478em 0 -0.418em">’, then you will get _this_ value for y; if you mean √x, then you will get _that_.” – Now ask yourself: how does one do it, how does one _mean_ one thing or the other by ‘<img class="math math-inline math-stacked" src="../math/222,2-1.svg" alt="\wavyfrac{x}{2}" style="width:1.238em;height:2.615em;vertical-align:-0.640em;margin:-0.478em 0 -0.418em">’? _This_, then, is how meaning something can determine the transitions in advance.
 
 ### [Ts-222](/ts-222/#3.1+4.1) <span class="fac">[3\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/3.webp),[4\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/4.webp)</span>
 
 <span class="series-number">3</span> _How do I know_ that in continuing the series +2 I must write
 
-_“20004, 20006”_
+<table class="correspondence-table">
+<tr><td></td> <td>
 
-and not
+_“20004, 20006”_
 
-_“20004, 20008”? –_
+</td></tr>
+<tr><td>and not</td> <td></td></tr>
+<tr><td></td> <td>
+
+_“20004, 20008”? –_
+
+</td></tr>
+</table>
 
 (The question is similar: “How do I know that this colour is ‘red’?”) “But you do know, for example, that you always have to write the _same_ sequence of numbers in the units column: 2, 4, 6, 8, 0, 2, 4, etc.” – Quite right! the problem must also already occur in this sequence of numbers, indeed even in _this one_: 2, 2, 2, 2, etc. – For how do I know that after the 500th “2” I should write “2”? that “2” at this point is ‘the same digit’? And if I know it _before_, how does this knowledge help me later? I mean: how do I then know, when the step really has to be taken, what to do with that earlier knowledge? (If intuition is needed to continue the series +1, then it is also needed to continue the series +0.)
 
@@ -102,7 +110,9 @@ How would we come into conflict with the truth if our measuring rules were made 
 
 ### [Ts-222](/ts-222/#18.2) <span class="fac">[18\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/18.webp)</span>
 
-<span class="series-number">19</span> Surface use & use in a language-game. One is often unclear about what it actually is for something to follow and for someone to infer; what kind of state of affairs, and what kind of process, this is. The peculiar use of these verbs suggests that for one sentence to follow from another is for there to be a connection between them that we follow up when we infer. This is very instructively shown in Russell’s representation (‘Principia Mathematica’). That a sentence ⊢q follows from a sentence ⊢p⊃q.p is here a basic law of logic:
+<span class="series-number">19</span> Surface use & use in a language-game.
+
+One is often unclear about what it actually is for something to follow and for someone to infer; what kind of state of affairs, and what kind of process, this is. The peculiar use of these verbs suggests that for one sentence to follow from another is for there to be a connection between them that we follow up when we infer. This is very instructively shown in Russell’s representation (‘Principia Mathematica’). That a sentence ⊢q follows from a sentence ⊢p⊃q.p is here a basic law of logic:
 
 ⊢p⊃q.p․⊃․⊢q
 
@@ -130,21 +140,13 @@ This, it is said, entitles us to infer ⊢q from ⊢p⊃q.p. But what does ‘in
 
 ### [Ts-222](/ts-222/#25.1) <span class="fac">[25\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/25.webp)</span>
 
-<span class="series-number">25</span> But what if I convince myself that the schema of these strokes | | | | |
+<span class="series-number">25</span> But what if I convince myself that the schema of these strokes | | | | |   _(a_ is equal in number to the schema of these vertices:
 
-_(a_
-
-is equal in number to the schema of these vertices:
-
-![](../graphics/222,25-1.svg)
-
-_(b_
+![](../graphics/222,25-1.svg)<span class="post-block-punct">   _(b_</span>
 
 (I have intentionally made the schemata memorable), by matching them up:
 
-![](../graphics/222,25-2.svg)
-
-_(c_
+![](../graphics/222,25-2.svg)<span class="post-block-punct">   _(c_</span>
 
 Now, what do I convince myself of when I look at this figure? I see a star with thread-like extensions. –
 
@@ -156,7 +158,7 @@ Now, what do I convince myself of when I look at this figure? I see a star with 
 
 <span class="series-number">27</span> For if I first draw any polygon
 
-![](../graphics/222,25-3.svg)
+<img class="math math-block math-drawing" src="../math/ts-222-25-polygon.svg" alt="Vieleck / polygon" style="display:block;width:7.100em;height:7.000em">
 
 and then any row of strokes
 
@@ -182,7 +184,7 @@ then I can now find out by matching them up whether I have as many corners above
 
 Proof by induction
 
-<img class="math math-block" src="../math/2e5e05e5e668b602.svg" alt="\begin{array}{l} \underline{1}\,:\,\underline{3}\,=\,\underline{0.3} \\ \hspace{0.5em}1 \end{array}" style="display:block;width:6.039em;height:2.760em">
+<img class="math math-block" src="../math/222,28-1.svg" alt="\begin{array}{l} \underline{1}\,:\,\underline{3}\,=\,\underline{0.3} \\ \hspace{0.5em}1 \end{array}" style="display:block;width:6.039em;height:2.760em">
 
 Triangle in the Euclidean proof.
 
@@ -214,11 +216,11 @@ Triangle in the Euclidean proof.
 
 <span class="series-number">38</span> “You only have to look at the figure
 
-![](../graphics/222,32-1.svg)
+<img class="math math-block math-drawing" src="../math/ts-222-32-1.svg" alt="(+ +) (× ×)" style="display:block;width:5.600em;height:4.850em">
 
 to see that 2 + 2 = 4.” – Then I only have to look at the figure
 
-![](../graphics/222,32-2.svg)
+<img class="math math-block math-drawing" src="../math/ts-222-32-2.svg" alt="(× ×) (× ×) / (× ×)" style="display:block;width:5.600em;height:4.850em">
 
 to see that 2 + 2 + 2 = 4.
 
@@ -230,17 +232,17 @@ to see that 2 + 2 + 2 = 4.
 
 ### [Ts-222](/ts-222/#34.1) <span class="fac">[34\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/34.webp)</span>
 
-<span class="series-number">40</span> And so, the proof (238) by drawing the projection lines impresses a process on the mind, that of putting H. and D. into one-to-one correspondence. – “But doesn't it also _convince_ me that this correspondence is _possible_?” – Does “this correspondence” here refer to the correspondence between the figures of the proof itself? Something cannot be both a measure & something being measured at the same time. If this is meant to say that you can always execute it, then that does not necessarily have to be true. But the drawing of the projection lines convinces us that there are as many strokes above as there are corners below; and it provides a template for matching such figures up. – “But doesn't the template thereby show that it is possible? not that it was possible this time! In the sense that it would not be possible if, instead of ❘ ❘ ❘ ❘ ❘ above, the figure ❘ ❘ ❘ ❘ ❘ ❘ stood” – Why? Is it not possible then? _Thus_, for example:
+<span class="series-number">40</span> And so, the proof (238) by drawing the projection lines impresses a process on the mind, that of putting H. and D. into one-to-one correspondence. – “But doesn't it also _convince_ me that this correspondence is _possible_?” – Does “this correspondence” here refer to the correspondence between the figures of the proof itself? Something cannot be both a measure & something being measured at the same time. If this is meant to say that you can always execute it, then that does not necessarily have to be true. But the drawing of the projection lines convinces us that there are as many strokes above as there are corners below; and it provides a template for matching such figures up. – “But doesn't the template thereby show that it is possible? not that it was possible this time! In the sense that it would not be possible if, instead of ❘ ❘ ❘ ❘ ❘ above, the figure ❘ ❘ ❘ ❘ ❘ ❘ stood” – Why? Is it not possible then? _Thus_, for example:
 
 ![](../graphics/222,34.svg)
 
-This figure could also be used as a proof for something! Namely, to show that one can _not_ put groups of these shapes into 1–1 correspondence. A 1–1 correspondence is impossible here means roughly: the figure – – –, the figure – – – & 1–1 correspondence do not fit together. “That is not what I meant!” – Then show me how you mean it, and I will do it. I will, for example, try to establish one correspondence on the figure here, but not the other & I will say that the other one is not possible. But can I not say that the figure shows _how_ such a correspondence is possible – and must it not therefore also show _that_ it is possible? –
+This figure could also be used as a proof for something! Namely, to show that one can _not_ put groups of these shapes into 1⁠–⁠1 correspondence. A 1⁠–⁠1 correspondence is impossible here means roughly: the figure – – –, the figure – – – & 1⁠–⁠1 correspondence do not fit together. “That is not what I meant!” – Then show me how you mean it, and I will do it. I will, for example, try to establish one correspondence on the figure here, but not the other & I will say that the other one is not possible. But can I not say that the figure shows _how_ such a correspondence is possible – and must it not therefore also show _that_ it is possible? –
 
 ### [Ts-222](/ts-222/#34.2+35.1+36.1) <span class="fac">[34\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/34.webp),[35\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/35.webp),[36\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/36.webp)</span>
 
 <span class="series-number">41</span> What was the sense of our suggestion back then that we give names to the shapes of the 5 parallel strokes and the pentagonal star? What has happened as a result of their being given names? This indicates something about how these figures are used. Namely – that one recognizes them at a glance as such-and-such; one does not count their strokes or corners to do so; they are for us types of shape, like knife and fork, the letters and digits. So I can, upon the command: “Draw an H.” (for example), immediately reproduce this shape. – Now the proof shows me a way of putting the two shapes into correspondence. (I would like to say that it is not only these individual figures that are put into correspondence in the proof, but the _shapes themselves_; but that only means that I memorize those shapes well; memorize them as paradigms.) If I want to put the shapes H. and D. into correspondence in this way, can I not get into difficulties – if, for example, there is one corner too many at the bottom, or one stroke too many at the top? – “But not if you have really drawn H. and D. again! – And that can be proved; look at this figure!”
 
-![](../graphics/222,35.svg)
+<img class="math math-block math-drawing" src="../math/ts-222-35-stars.svg" alt="☆ ↔ ☆" style="display:block;width:15.850em;height:9.050em">
 
 – This figure teaches me a new way of checking that I have really drawn the same figures; but if I now want to follow this template, can I not still get into difficulties? But I say, I am sure that I will normally not get into any difficulties.
 
@@ -342,7 +344,7 @@ as proof that 100 parallelograms, when put together in this way, must form a str
 
 ### [Ts-222](/ts-222/#46.2) <span class="fac">[46\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/46.webp)</span>
 
-<span class="series-number">62</span> ![](../graphics/222,46.svg)
+<span class="series-number">62</span> <img class="math math-block math-drawing" src="../math/ts-222-46-groups.svg" alt="(∣∣∣) (∣∣)" style="display:block;width:5.600em;height:2.550em">
 
 Here we have something that looks inexorable. And yet: ‘inexorable’ it can only be in its consequences! Because otherwise it is only a picture. What is the action at a distance – as one might call it – of this diagram?
 
@@ -352,7 +354,7 @@ Here we have something that looks inexorable. And yet: ‘inexorable’ it can o
 
 ### [Ts-222](/ts-222/#46.4+47.1) <span class="fac">[46\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/46.webp),[47\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/47.webp)</span>
 
-<span class="series-number">64</span> ‘If I have _five_, then I have _three_, and _two_.’ ‒ ‒ But how do I know that I have five? – Well, if it looks like this: ❘ ❘ ❘ ❘ ❘. – And is it certain that, if it looks _like that_, I can always divide it into _such_ groups? It is a fact that we can play the following game: I teach someone what a group of two, three, four, or five looks like, and I teach him to put the strokes into one-to-one correspondence; then I always have him carry out the command twice: “Draw a group of five” – and then the command: “Match up the two groups”; it turns out that he, almost _always_, matches the strokes with none left over. Or also: it is a fact that, when I put what I draw as groups of five into one-to-one correspondence, I _almost never_ encounter difficulties.
+<span class="series-number">64</span> ‘If I have _five_, then I have _three_, and _two_.’ ‒ ‒ But how do I know that I have five? – Well, if it looks like this: ❘ ❘ ❘ ❘ ❘. – And is it certain that, if it looks _like that_, I can always divide it into _such_ groups? It is a fact that we can play the following game: I teach someone what a group of two, three, four, or five looks like, and I teach him to put the strokes into one-to-one correspondence; then I always have him carry out the command twice: “Draw a group of five” – and then the command: “Match up the two groups”; it turns out that he, almost _always_, matches the strokes with none left over. Or also: it is a fact that, when I put what I draw as groups of five into one-to-one correspondence, I _almost never_ encounter difficulties.
 
 ### [Ts-222](/ts-222/#47.2) <span class="fac">[47\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/47.webp)</span>
 
@@ -410,11 +412,23 @@ It also shows that two such pieces give a rectangle. “But that is uninterestin
 
 ### [Ts-222](/ts-222/#56.2+57.1+58.1) <span class="fac">[56\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/56.webp),[57\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/57.webp),[58\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/58.webp)</span>
 
-<span class="series-number">76</span> Imagine that one says: we unfold the properties of a polygon by grouping its sides in threes, taking each group together by means of a diagonal. It then presents itself to me as a 15-sided figure. Do I want to say that I have unfolded a property of the 15-sided figure? No. I want to say that I have unfolded a property of this polygon (drawn here). I now know that there is a trick involved. I didn't know it before. Is this an experiment? It shows me, for example, what kind of mistake is there now. One could call what I have done an experiment in counting. Yes, but what if I do such an experiment on a pentagon, which I can already survey? – Well, let's assume for a moment that I couldn't survey it – which can happen, for example, if it is very large, and I am too close. Then drawing the diagonal would be a means of convincing myself that it is a pentagon. Have I shown that there is a 5-sided figure here, & was it merely superfluous to do so? [Metre stick] I could say again that I have unfolded the properties of the polygon that is drawn there. – If I can now survey it, then surely _that_ cannot make any difference. It was perhaps superfluous to unfold this property, just as it is superfluous to count two apples that are in front of me. Should I say: “it was an experiment again, but I was sure of the outcome”? But what is the outcome here? But am I sure of the outcome in the same way as I am of the outcome of the electrolysis of a quantity of water? No, but differently! If the electrolysis of the liquid did not produce H<sub>2</sub>O, I would not consider myself a fool, or say that I now have no idea at all what to say. Do I still see how many strokes there are when I point to this stroke & say “_One_” (i.e., count it). Imagine that I said: “Yes, there is a square here – but let's see whether a diagonal divides it into two triangles!” I then draw it and say: “Yes, here we have two triangles.” Then one would ask me: Didn't you _see_ that it could be divided into two triangles? Are you only now convinced that there is a quadrilateral here, and why do you trust your eyes more now than before?
+<span class="series-number">76</span> Imagine that one says: we unfold the properties of a polygon by grouping its sides in threes, taking each group together by means of a diagonal. It then presents itself to me as a 15-sided figure. Do I want to say that I have unfolded a property of the 15-sided figure? No. I want to say that I have unfolded a property of this polygon (drawn here). I now know that there is a trick involved. I didn't know it before.
+
+Is this an experiment? It shows me, for example, what kind of mistake is there now. One could call what I have done an experiment in counting.
+
+Yes, but what if I do such an experiment on a pentagon, which I can already survey? – Well, let's assume for a moment that I couldn't survey it – which can happen, for example, if it is very large, and I am too close. Then drawing the diagonal would be a means of convincing myself that it is a pentagon.\
+Have I shown that there is a 5-sided figure here, & was it merely superfluous to do so? [Metre stick] I could say again that I have unfolded the properties of the polygon that is drawn there. – If I can now survey it, then surely _that_ cannot make any difference. It was perhaps superfluous to unfold this property, just as it is superfluous to count two apples that are in front of me.
+
+Should I say: “it was an experiment again, but I was sure of the outcome”? But what is the outcome here? But am I sure of the outcome in the same way as I am of the outcome of the electrolysis of a quantity of water? No, but differently! If the electrolysis of the liquid did not produce H<sub>2</sub>O, I would not consider myself a fool, or say that I now have no idea at all what to say.\
+Do I still see how many strokes there are when I point to this stroke & say “_One_” (i.e., count it).
+
+Imagine that I said: “Yes, there is a square here – but let's see whether a diagonal divides it into two triangles!” I then draw it and say: “Yes, here we have two triangles.” Then one would ask me: Didn't you _see_ that it could be divided into two triangles? Are you only now convinced that there is a quadrilateral here, and why do you trust your eyes more now than before?
 
 ### [Ts-222](/ts-222/#58.2) <span class="fac">[58\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/58.webp)</span>
 
-<span class="series-number">77</span> \* Tasks: the number of notes, the internal property of a melody; the number of leaves, an external property of a tree. How does this relate to the identity of the concept? *Ramsey
+<span class="series-number">77</span> \* Tasks: the number of notes, the internal property of a melody; the number of leaves, an external property of a tree. How does this relate to the identity of the concept?
+
+\* Ramsey
 
 ### [Ts-222](/ts-222/#59.1) <span class="fac">[59\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/59.webp)</span>
 
@@ -492,7 +506,7 @@ It also shows that two such pieces give a rectangle. “But that is uninterestin
 
 <span class="series-number">96</span> Examine the sentence: I once wrote that it is not an _empirical fact_: that the tangent of a visual curve coincides with it for a stretch; and if a figure shows this, it does not show it as the result of an experiment.
 
-![](../graphics/222,71.svg)
+<img class="math math-block math-drawing" src="../math/ts-222-71-tangent.svg" alt="Tangente / tangent" style="display:block;width:16.000em;height:5.300em">
 
 One could also say: You see here that portions of a continuous visual curve are straight. – But shouldn’t I say: – “You call this a ‘curve’. – And do you now call this little piece ‘curved’ or ‘straight’? – You call this a ‘straight line’, and it contains this piece.” But why shouldn’t one use a new name for visual segments of a curve that do not show any curvature on their own? “The experiment of drawing these lines has shown that they do not touch at a _point_.” – That _they_ do not touch at a point? How are ‘_they_’ defined? Or: can you show me a picture of what it is like when they ‘touch at a point’? For why shouldn’t I simply say: the experiment has shown that they – namely a curved and a straight line – _touch_ each other? For is this _not_ what I call “contact” between such lines?
 
@@ -510,15 +524,17 @@ One could also say: You see here that portions of a continuous visual curve are 
 
 ![](../graphics/222,72-2.svg)
 
-is curved”? – One would have to say that here the words “this line” mean the _stroke_ drawn on the paper. One can, in fact, conduct the experiment and show this stroke to different people, and ask: “What do you see; a straight line or a curved line?” – Remark about identity. But if someone said: “I am now imagining a curved line,” and we said to him: “So you see that this line is curved” – what sense would that have? Now one can also say: “I am imagining a circle made up of black and white pieces, one is large and curved, the following ones get smaller and smaller, the sixth one is already straight.” Where does the experiment lie here? In the imagination, I can calculate, but not experiment.
+is curved”? – One would have to say that here the words “this line” mean the _stroke_ drawn on the paper. One can, in fact, conduct the experiment and show this stroke to different people, and ask: “What do you see; a straight line or a curved line?”
+
+– Remark about identity.
+
+But if someone said: “I am now imagining a curved line,” and we said to him: “So you see that this line is curved” – what sense would that have? Now one can also say: “I am imagining a circle made up of black and white pieces, one is large and curved, the following ones get smaller and smaller, the sixth one is already straight.” Where does the experiment lie here? In the imagination, I can calculate, but not experiment.
 
 ### [Ts-222](/ts-222/#73.1+74.1) <span class="fac">[73\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/73.webp),[74\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/74.webp)</span>
 
 <span class="series-number">99</span> What is the characteristic use of the process of derivation as _calculation_ – as opposed to the use of the process as an experiment? We consider the calculation as a demonstration of an _internal property_ (a property of the _essence_) of the structures. But what does that mean? This could serve as a prototype for the ‘internal property’:
 
-![](../graphics/222,73.svg)
-
-10 = 3 × 3 + 1
+<img class="graphic graphic-inline" src="../graphics/222,73.svg" alt="" style="width:10.400em;height:5.029em;vertical-align:-2.234em">  10 = 3 × 3 + 1
 
 If I now say that 10 strokes necessarily consist of 3 times 3 strokes and one stroke – that doesn’t mean: if 10 strokes are there, then the digits and arcs around them are always there. – But if I add them to the strokes, then I say that I am only demonstrating the essence of that group of strokes. – But are you sure that the group hasn’t changed now that those signs have been written in? – “I don’t know; but _a_ certain number of strokes was there; and if not 10, then another, and then that other had different properties. –”
 
@@ -600,13 +616,21 @@ No matter how many rules you give me – I’ll give you a rule that justifies _
 
 ### [Ts-222](/ts-222/#90.1) <span class="fac">[90\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/90.webp)</span>
 
-<span class="series-number">117</span> In what way is a logical argument a compulsion? “You do admit _that_, and you admit _that_; then you must also admit _that_!” That is the way to compel someone. I.e., one can actually compel people to admit something in this way. – Just as one can, for example, compel someone to go there by pointing commandingly in that direction with a finger. See Inexorable law. Imagine that in such a case I point with two fingers at once in two different directions, thus leaving the other person free to choose which of the two directions to go in – on another occasion I point in only _one_ direction; one can also express it like this: my first command did not compel him to go in _one_ direction, but the second did. However, this is a statement meant to indicate what kind of commands mine were, not how they work: whether they actually compel this or that person, i.e., whether he obeys them.
+<span class="series-number">117</span> In what way is a logical argument a compulsion? “You do admit _that_, and you admit _that_; then you must also admit _that_!” That is the way to compel someone. I.e., one can actually compel people to admit something in this way. – Just as one can, for example, compel someone to go there by pointing commandingly in that direction with a finger.
+
+See Inexorable law.
+
+Imagine that in such a case I point with two fingers at once in two different directions, thus leaving the other person free to choose which of the two directions to go in – on another occasion I point in only _one_ direction; one can also express it like this: my first command did not compel him to go in _one_ direction, but the second did. However, this is a statement meant to indicate what kind of commands mine were, not how they work: whether they actually compel this or that person, i.e., whether he obeys them.
 
 ### [Ts-222](/ts-222/#91.1+92.1) <span class="fac">[91\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/91.webp),[92\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/92.webp)</span>
 
-<span class="series-number">118</span> It initially seemed as though these considerations were meant to show that ‘what appears to be logical compulsion is in reality only psychological’ – and this raised the question: do I then know both kinds of compulsion?! – Imagine that the expression is used: “The law, § ‥‥, punishes the murderer with death.” This could only mean that the law states: and so on. Yet that form of expression might suggest itself to us because the law serves as a means when the guilty party is brought to punishment. – Now, we speak of ‘inexorability’ in those who punish someone. It might occur to us to say: “The law is _inexorable_ – people may let the guilty party go free, but the law executes him.” (Yes, also: “the law _always_ executes him”.) – What can such a form of expression be used for? – To begin with, the sentence only says that the law states this and that, and people sometimes do not abide by it. But then it does present the picture of one inexorable judge – and many lax ones. It therefore serves as an expression of respect for the law. Finally, one can also use the form of expression to call a law ‘inexorable’ if it makes no provision for a pardon, and perhaps ‘understanding’ in the opposite case. Remark: “‥‥ the waves of language ‥․”
+<span class="series-number">118</span> It initially seemed as though these considerations were meant to show that ‘what appears to be logical compulsion is in reality only psychological’ – and this raised the question: do I then know both kinds of compulsion?! – Imagine that the expression is used: “The law, § ‥‥, punishes the murderer with death.” This could only mean that the law states: and so on. Yet that form of expression might suggest itself to us because the law serves as a means when the guilty party is brought to punishment. – Now, we speak of ‘inexorability’ in those who punish someone. It might occur to us to say: “The law is _inexorable_ – people may let the guilty party go free, but the law executes him.” (Yes, also: “the law _always_ executes him”.) – What can such a form of expression be used for? – To begin with, the sentence only says that the law states this and that, and people sometimes do not abide by it. But then it does present the picture of one inexorable judge – and many lax ones. It therefore serves as an expression of respect for the law. Finally, one can also use the form of expression to call a law ‘inexorable’ if it makes no provision for a pardon, and perhaps ‘understanding’ in the opposite case.
 
-See remarks towards the end, Vol. XIII. Now we are talking about the ‘inexorability’ of logic; and we imagine the logical laws as inexorable, even more so than the laws of nature. We now point out how the word “inexorable” is applied in various ways. Very general facts of everyday experience correspond to our logical laws. These are the facts that make it possible for us to demonstrate those laws again and again in a simple way (with ink on paper, for example). They are comparable to the facts that make measurement with a metre rule easy and useful. This suggests the use of precisely these laws of inference, and now _we_ are inexorable in the application of these laws. Because we ‘_measure_’; and it is part of measuring that everyone has the same standard. Furthermore, one can distinguish inexorable, i.e. _unambiguous_, rules of inference from rules that are not unambiguous, by which I mean those that leave us free to choose an alternative.
+Remark: “‥‥ the waves of language ‥․”
+
+See remarks towards the end, Vol. XIII.
+
+Now we are talking about the ‘inexorability’ of logic; and we imagine the logical laws as inexorable, even more so than the laws of nature. We now point out how the word “inexorable” is applied in various ways. Very general facts of everyday experience correspond to our logical laws. These are the facts that make it possible for us to demonstrate those laws again and again in a simple way (with ink on paper, for example). They are comparable to the facts that make measurement with a metre rule easy and useful. This suggests the use of precisely these laws of inference, and now _we_ are inexorable in the application of these laws. Because we ‘_measure_’; and it is part of measuring that everyone has the same standard. Furthermore, one can distinguish inexorable, i.e. _unambiguous_, rules of inference from rules that are not unambiguous, by which I mean those that leave us free to choose an alternative.
 
 ### [Ts-222](/ts-222/#93.1) <span class="fac">[93\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/93.webp)</span>
 
@@ -688,7 +712,7 @@ See also p. 173
 
 ### [Ts-222](/ts-222/#110.2) <span class="fac">[110\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/110.webp)</span>
 
-<span class="series-number">137</span> Imagine someone is so bewitched that he calculates: <img class="graphic graphic-inline" src="../graphics/222,110.svg" alt="" style="width:6.275em;height:2.527em;vertical-align:-0.640em;margin:-0.406em 0 -0.401em"> therefore 4 × 3 + 2 = 10
+<span class="series-number">137</span> Imagine someone is so bewitched that he calculates: <img class="graphic graphic-inline" src="../graphics/222,110.svg" alt="" style="width:6.275em;height:2.527em;vertical-align:-0.640em;margin:-0.406em 0 -0.401em"> therefore 4 × 3 + 2 = 10
 
 Now he is to apply his calculation. He takes four times 3 nuts and 2 more, and distributes them among 10 people; and each receives _one_ nut: because he distributes them in accordance with the arcs in the calculation, and whenever he gives someone a second nut, it vanishes.
 
@@ -764,7 +788,9 @@ Contradiction
 
 ### [Ts-222](/ts-222/#122.1) <span class="fac">[122\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/122.webp)</span>
 
-<span class="series-number">155</span> Would it be possible for people today to go through one of our calculations and be satisfied with the conclusions, but tomorrow want to draw completely different conclusions, and on another day draw different ones again? Yes, can one not imagine that this would happen with a _regularity_; that, when he once makes _this_ transition, he ‘_precisely for that reason_’ makes a different one next time, and therefore (perhaps) the first one again next time? (Similar to how, in a language, the colour that is once called “red” would for that very reason be called something else the next time and “red” again the time after, and so on; this could be natural to people. One could call it a need for variety.) Are our laws of inference eternal & unchanging?
+<span class="series-number">155</span> Would it be possible for people today to go through one of our calculations and be satisfied with the conclusions, but tomorrow want to draw completely different conclusions, and on another day draw different ones again? Yes, can one not imagine that this would happen with a _regularity_; that, when he once makes _this_ transition, he ‘_precisely for that reason_’ makes a different one next time, and therefore (perhaps) the first one again next time? (Similar to how, in a language, the colour that is once called “red” would for that very reason be called something else the next time and “red” again the time after, and so on; this could be natural to people. One could call it a need for variety.)
+
+Are our laws of inference eternal & unchanging?
 
 ### [Ts-222](/ts-222/#124.1+125.1) <span class="fac">[124\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/124.webp),[125\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/125.webp)</span>
 
@@ -832,13 +858,13 @@ Mathematics laid down among the primary standards of measurement
 
 ### [Ts-222](/ts-222/#134.5+135.1) <span class="fac">[134\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/134.webp),[135\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/135.webp)</span>
 
-<span class="series-number">169</span> Experience teaches that when counting out, if we use the fingers of one hand, or any group of things that looks like this: ❘ ❘ ❘ ❘ ❘, and count out on them: me, you, me, you, etc., the first word is also the last. “But _must_ it not be so?” – – Is it so unimaginable that someone should see the group ❘ ❘ ❘ ❘ ❘ (e.g.) as a group ❘ ❘ ❘❘ ❘ ❘, in which the two middle strokes have merged, and should accordingly count the middle stroke twice? (Yes, it is not the usual case. –)
+<span class="series-number">169</span> Experience teaches that when counting out, if we use the fingers of one hand, or any group of things that looks like this: ❘ ❘ ❘ ❘ ❘, and count out on them: me, you, me, you, etc., the first word is also the last. “But _must_ it not be so?” – – Is it so unimaginable that someone should see the group ❘ ❘ ❘ ❘ ❘ (e.g.) as a group ❘ ❘ ❘❘ ❘ ❘, in which the two middle strokes have merged, and should accordingly count the middle stroke twice? (Yes, it is not the usual case. –)
 
 ### [Ts-222](/ts-222/#135.2) <span class="fac">[135\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/135.webp)</span>
 
 <span class="series-number">170</span> But what if I first draw someone’s attention to the fact that the result of counting out is predetermined by the beginning, and he now understands it and says: “Yes, of course, – it must be so!” What kind of insight is that? – He has, perhaps, written down the following schema:
 
-<img class="math math-block" src="../math/2a000a7e0eb88bbd.svg" alt="\rule{0pt}{3em}" style="display:block;width:0.016em;height:3.000em">
+<img class="math math-block" src="../math/222,135-1.svg" alt="\rule{0pt}{3em}" style="display:block;width:0.016em;height:3.000em">
 
 And his reasoning would be something like: “It is _so_ when I count out. – Therefore, it must be ‥‥‥”
 

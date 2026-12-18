@@ -358,11 +358,11 @@ Moore’s paradox can be put like this: The utterance “I believe this is the c
 
 ### [Ms-144](/ms-144/#21v.2) <span class="fac">[21v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-144/21v.webp)</span>
 
-[] It seems as if the assertion “I believe” is not the assertion of what the assumption “I believe” assumes!
+It seems as if the assertion “I believe” is not the assertion of what the assumption “I believe” assumes!
 
 ### [Ms-144](/ms-144/#21r.3) <span class="fac">[21r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-144/21r.webp)</span>
 
-Likewise: The statement “I believe it will rain” has a sense, i.e. a use, similar to that of “It will rain”, but “I believed then that it would rain” does not have a sense similar to that of “It rained then”. “But surely ‘I believed’ must state _that_ in the past which ‘I believe’ states in the present!” – Surely <img class="math math-inline" src="../math/1ed7c7c63b0e50f8.svg" alt="\sqrt{-1}" style="width:1.993em;height:1.210em;vertical-align:-0.185em"> must mean exactly the same for ‒ 1 as √1 means for 1! That means absolutely nothing.
+Likewise: The statement “I believe it will rain” has a sense, i.e. a use, similar to that of “It will rain”, but “I believed then that it would rain” does not have a sense similar to that of “It rained then”. “But surely ‘I believed’ must state _that_ in the past which ‘I believe’ states in the present!” – Surely <img class="math math-inline" src="../math/144,21r-1.svg" alt="\sqrt{-1}" style="width:1.993em;height:1.210em;vertical-align:-0.185em"> must mean exactly the same for ‒ 1 as √1 means for 1! That means absolutely nothing.
 
 ### [Ms-144](/ms-144/#21r.4+21v.1) <span class="fac">[21r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-144/21r.webp),[21v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-144/21v.webp)</span>
 
@@ -568,7 +568,8 @@ And that alone disposes of the comparison of the ‘organization’ with colour 
 
 ### [Ms-144](/ms-144/#27r.4) <span class="fac">[27r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-144/27r.webp)</span>
 
-If I saw the duck-rabbit as an H., then I saw: these forms & colours (I reproduce them exactly) – & besides, something like this: I now point to a collection of different rabbit pictures. – This shows the difference between the concepts. ‘Seeing as …’ does not belong to perception.
+If I saw the duck-rabbit as an H., then I saw: these forms & colours (I reproduce them exactly) – & besides, something like this: I now point to a collection of different rabbit pictures. – This shows the difference between the concepts.\
+‘Seeing as …’ does not belong to perception.
 
 And that is why it is like seeing & yet not like seeing.
 
@@ -626,7 +627,7 @@ Hold a drawing of a face upside down & you cannot recognize the expression of th
 
 ### [Ms-144](/ms-144/#28v.1) <span class="fac">[28v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-144/28v.webp)</span>
 
-Figure a) <img class="graphic graphic-inline" src="../graphics/144,28v-1.svg" alt="" style="width:1.431em;height:2.279em;vertical-align:-0.640em;margin:-0.309em 0 -0.249em"> is the reversal of figure b) <img class="graphic graphic-inline" src="../graphics/144,28v-2.svg" alt="" style="width:1.431em;height:2.279em;vertical-align:-0.640em;margin:-0.309em 0 -0.249em">, as figure c) <img class="math math-inline math-drawing" src="../math/d2ad9738e820c070-en.svg" alt="“Joy” in mirror writing, boxed" style="width:1.635em;height:1.175em;vertical-align:-0.383em"> is the reversal of d) <img class="math math-inline math-drawing" src="../math/b37852609f8fd3ee-en.svg" alt="Joy, boxed" style="width:1.635em;height:1.175em;vertical-align:-0.383em">. But the difference between my impressions of c & d is of a different kind – I would like to say – from that between my impressions of a & b. (For example, d looks neater than c. Compare a remark by Lewis Carroll.) d is easy to copy, c difficult.
+Figure a) <img class="graphic graphic-inline" src="../graphics/144,28v-1.svg" alt="" style="width:1.431em;height:2.279em;vertical-align:-0.640em;margin:-0.309em 0 -0.249em"> is the reversal of figure b) <img class="graphic graphic-inline" src="../graphics/144,28v-2.svg" alt="" style="width:1.431em;height:2.279em;vertical-align:-0.640em;margin:-0.309em 0 -0.249em">, as figure c) <img class="math math-inline math-drawing" src="../math/144,28v-1-en.svg" alt="“Joy” in mirror writing, boxed" style="width:1.635em;height:1.175em;vertical-align:-0.383em"> is the reversal of d) <img class="math math-inline math-drawing" src="../math/144,28v-2-en.svg" alt="Joy, boxed" style="width:1.635em;height:1.175em;vertical-align:-0.383em">. But the difference between my impressions of c & d is of a different kind – I would like to say – from that between my impressions of a & b. (For example, d looks neater than c. Compare a remark by Lewis Carroll.) d is easy to copy, c difficult.
 
 ### [Ms-144](/ms-144/#28v.2) <span class="fac">[28v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-144/28v.webp)</span>
 
@@ -672,7 +673,7 @@ The immense danger for us here is that we shall want to make fine distinctions. 
 
 ### [Ms-144](/ms-144/#29v.5+30r.1) <span class="fac">[29v\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-144/29v.webp),[30r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-144/30r.webp)</span>
 
-Consider now, as an example, the aspects of the triangle. The triangle <img class="graphic graphic-inline" src="../graphics/144,29v.svg" alt="" style="width:4.084em;height:2.015em;vertical-align:-0.640em;margin:-0.178em 0 -0.118em"> can be seen: as a triangular hole, as a body, as a geometric drawing; standing on its base, hanging from its tip; as a mountain, as a wedge, as an arrow or pointer; as an overturned body that should (e.g.) stand on the shorter leg, as half a parallelogram, & various other things.
+Consider now, as an example, the aspects of the triangle. The triangle <img class="graphic graphic-inline" src="../graphics/144,29v.svg" alt="" style="width:4.084em;height:1.934em;vertical-align:-0.640em"> can be seen: as a triangular hole, as a body, as a geometric drawing; standing on its base, hanging from its tip; as a mountain, as a wedge, as an arrow or pointer; as an overturned body that should (e.g.) stand on the shorter leg, as half a parallelogram, & various other things.
 
 ### [Ms-144](/ms-144/#30r.2) <span class="fac">[30r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-144/30r.webp)</span>
 
@@ -848,7 +849,7 @@ The duck-rabbit. One wonders: How is it possible that the eye, this _point_, gaz
 
 ### [Ms-144](/ms-144/#34v.3) <span class="fac">[34v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-144/34v.webp)</span>
 
-“I see it now as a…” goes together with “I try to see it as a…” or “I cannot yet see it as a…”. But I cannot try to see the conventional picture of a lion _as_ a lion, just as I cannot try to see <img class="math math-inline math-drawing" src="../math/886e6be3af062816.svg" alt="Ŧ (F with its mirror image)" style="width:0.777em;height:0.720em;vertical-align:-0.020em"> as this letter. (But I can try to see it as a gallows, for example.)
+“I see it now as a…” goes together with “I try to see it as a…” or “I cannot yet see it as a…”. But I cannot try to see the conventional picture of a lion _as_ a lion, just as I cannot try to see <img class="math math-inline math-drawing" src="../math/144,34v-1.svg" alt="Ŧ (F with its mirror image)" style="width:0.777em;height:0.720em;vertical-align:-0.020em"> as this letter. (But I can try to see it as a gallows, for example.)
 
 
 
@@ -858,7 +859,7 @@ Now, do not ask yourself “How is it with _me_?” – Ask: “What do I know a
 
 ### [Ms-144](/ms-144/#34v.4) <span class="fac">[34v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-144/34v.webp)</span>
 
-How does one play the game: “It could also be _that_”? (_What_ the figure could also be – & that is what it can be seen as – is not simply another figure. Whoever says “I see <img class="graphic graphic-inline" src="../graphics/144,34v-2.svg" alt="" style="width:4.084em;height:2.015em;vertical-align:-0.640em;margin:-0.178em 0 -0.118em"> as <img class="graphic graphic-inline" src="../graphics/144,34v-2.svg" alt="" style="width:4.084em;height:2.015em;vertical-align:-0.640em;margin:-0.178em 0 -0.118em">” might mean all sorts of different things.) Children play this game. They say of a box, for example, that it is now a house; & it is then entirely interpreted as a house & a story is woven around it.
+How does one play the game: “It could also be _that_”? (_What_ the figure could also be – & that is what it can be seen as – is not simply another figure. Whoever says “I see <img class="graphic graphic-inline" src="../graphics/144,34v-2.svg" alt="" style="width:4.084em;height:2.015em;vertical-align:-0.640em;margin:-0.178em 0 -0.118em"> as ↘” might mean all sorts of different things.) Children play this game. They say of a box, for example, that it is now a house; & it is then entirely interpreted as a house & a story is woven around it.
 
 ### [Ms-144](/ms-144/#34v.5) <span class="fac">[34v\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-144/34v.webp)</span>
 
@@ -988,7 +989,7 @@ When someone feels the seriousness of a melody, what does he perceive? – Nothi
 
 ### [Ms-144](/ms-144/#36r.2) <span class="fac">[36r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-144/36r.webp)</span>
 
-Of any written character – this one, for example <img class="math math-inline math-drawing" src="../math/c39a9ba86adf525c.svg" alt="𝖄" style="width:0.766em;height:0.737em;vertical-align:-0.047em"> – I can imagine that it is a letter of some foreign alphabet written with perfect correctness. Or, it is a poorly written one; & in this case, poorly written in one way or another: e.g., hastily, or in a typically childishly awkward way, or bureaucratically ornate. It could deviate from the correctly written one in various ways. – And depending on the fiction with which I surround it, I can see it in different aspects. And here there is a close kinship with ‘experiencing the meaning of a word’.
+Of any written character – this one, for example <img class="math math-inline math-drawing" src="../math/144,36r-1.svg" alt="𝖄" style="width:0.766em;height:0.737em;vertical-align:-0.047em"> – I can imagine that it is a letter of some foreign alphabet written with perfect correctness. Or, it is a poorly written one; & in this case, poorly written in one way or another: e.g., hastily, or in a typically childishly awkward way, or bureaucratically ornate. It could deviate from the correctly written one in various ways. – And depending on the fiction with which I surround it, I can see it in different aspects. And here there is a close kinship with ‘experiencing the meaning of a word’.
 
 ### [Ms-144](/ms-144/#36v.2) <span class="fac">[36v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-144/36v.webp)</span>
 

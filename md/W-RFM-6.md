@@ -78,11 +78,11 @@ Der Beweis ist also auch eine Anweisung zur Benutzung der Regel.
 
 ### [Ms-164](/ms-164/#7.4+8.1) <span class="fac">[7\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/7.webp),[8\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/8.webp)</span>
 
-Der Läufer des Königs zeigt uns _wie_ 8 × 9 72 ergibt – aber da ist die Regel des Zählens nicht als Regel anerkannt. Der Läufer des Königs zeigt uns, _daß_ 8 × 9 72 ergibt: Nun erkennen wir die Regel an.
+Der Läufer des Königs zeigt uns _wie_ 8 × 9   72 ergibt – aber da ist die Regel des Zählens nicht als Regel anerkannt. Der Läufer des Königs zeigt uns, _daß_ 8 × 9   72 ergibt: Nun erkennen wir die Regel an.
 
 ### [Ms-164](/ms-164/#8.2) <span class="fac">[8\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/8.webp)</span>
 
-Oder sollte ich sagen: Der Läufer des Königs zeigt mir wie 9 × 8 72 ergeben _kann_, d.h. er zeigt mir _eine_ Weise.
+Oder sollte ich sagen: Der Läufer des Königs zeigt mir wie 9 × 8   72 ergeben _kann_, d.h. er zeigt mir _eine_ Weise.
 
 ### [Ms-164](/ms-164/#8.3+9.1) <span class="fac">[8\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/8.webp),[9\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/9.webp)</span>
 
@@ -122,7 +122,7 @@ Das Bild zeigt mir natürlich nicht daß etwas geschieht, aber daß was immer ge
 
 Wir werden dazu gebracht, diese Technik in diesem Falle zu verwenden. Ich werde dazu gebracht – & in*sofern* von etwas, überzeugt.
 
-Sieh, so geben 3 und 2 5. Merke Dir diesen Vorgang. “Du merkst Dir dabei die Regel auch gleich.”
+Sieh, so geben 3 und 2   5. Merke Dir diesen Vorgang. “Du merkst Dir dabei die Regel auch gleich.”
 
 ### [Ms-164](/ms-164/#12.2+13.1) <span class="fac">[12\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/12.webp),[13\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/13.webp)</span>
 
@@ -196,7 +196,7 @@ Begriff heißt hier Methode. Im Gegensatz zu der Anwendung der Methode.
 
 ### [Ms-164](/ms-164/#20.2) <span class="fac">[20\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/20.webp)</span>
 
-<span class="series-number">9</span> Sieh _so_ gibt 50 und 50 100. Man hat etwa sukzessive fünf mal 10 zu 50 addiert.
+<span class="series-number">9</span> Sieh _so_ gibt 50 und 50   100. Man hat etwa sukzessive fünf mal 10 zu 50 addiert.
 
 Und man verfolgt das Anwachsen der Zahl bis sie zu 100 wird. Hier wird natürlich der beobachtete Vorgang ein Vorgang der Rechnung in irgendeiner Weise (auf dem Abakus, etwa), ein Beweis.
 
@@ -206,7 +206,7 @@ Die Bedeutung des “so” ist natürlich nicht der Satz “50 + 50 = 100” sag
 
 ### [Ms-164](/ms-164/#21.2) <span class="fac">[21\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/21.webp)</span>
 
-Man könnte aber sagen: “Siehst Du, _darum_ sage ich ‘50 + 50 = 100’”.
+Man könnte aber sagen: “Siehst Du, _darum_ sage ich ‘50 + 50 = 100’”.
 
 ### [Ms-164](/ms-164/#21.3) <span class="fac">[21\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/21.webp)</span>
 
@@ -214,7 +214,7 @@ Oder: “Siehst Du, _so_ erhalte ich (oder: erhält man) den Satz, daß 50 + 50 
 
 ### [Ms-164](/ms-164/#21.4+22.1+23.1) <span class="fac">[21\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/21.webp),[22\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/22.webp),[23\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/23.webp)</span>
 
-Wenn ich nun aber sage: “Sieh' _so_ ergibt 3 + 2 5” & lege dabei 3 Äpfel auf den Tisch & dann 2 dazu; so will ich etwa sagen: 3 Äpfel & 2 Äpfel geben 5 Äpfel, wenn keiner wegkommt, oder dazu kommt. – Oder man könnte Einem auch sagen: Wenn Du (wie ich jetzt) 3 Äpfel & dann noch 2 auf den Tisch legst so geschieht fast immer das, was Du jetzt siehst & es liegen nun 5 Äpfel da. Ich will ihm etwa zeigen, daß 3 Äpfel & 2 Äpfel nicht _so_ 5 Äpfel ergeben, wie sie 6 Äpfel ergeben können (indem etwa plötzlich einer erscheint). Das ist eigentlich eine Erklärung, Definition der Operation des Addierens. So könnte man ja wirklich das Addieren mit dem Abakus erklären.
+Wenn ich nun aber sage: “Sieh' _so_ ergibt 3 + 2   5” & lege dabei 3 Äpfel auf den Tisch & dann 2 dazu; so will ich etwa sagen: 3 Äpfel & 2 Äpfel geben 5 Äpfel, wenn keiner wegkommt, oder dazu kommt. – Oder man könnte Einem auch sagen: Wenn Du (wie ich jetzt) 3 Äpfel & dann noch 2 auf den Tisch legst so geschieht fast immer das, was Du jetzt siehst & es liegen nun 5 Äpfel da. Ich will ihm etwa zeigen, daß 3 Äpfel & 2 Äpfel nicht _so_ 5 Äpfel ergeben, wie sie 6 Äpfel ergeben können (indem etwa plötzlich einer erscheint). Das ist eigentlich eine Erklärung, Definition der Operation des Addierens. So könnte man ja wirklich das Addieren mit dem Abakus erklären.
 
 ### [Ms-164](/ms-164/#23.2) <span class="fac">[23\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/23.webp)</span>
 
@@ -222,11 +222,11 @@ Wenn ich nun aber sage: “Sieh' _so_ ergibt 3 + 2 5” & lege dabei 3 Äpfel au
 
 ### [Ms-164](/ms-164/#23.3+24.1) <span class="fac">[23\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/23.webp),[24\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/24.webp)</span>
 
-Könnte man dem Kind nicht sagen: “Zeig mir wie 3 + 2 5 ergeben”. Und das Kind hätte daraufhin auf dem Abakus 3 + 2 zu rechnen.
+Könnte man dem Kind nicht sagen: “Zeig mir wie 3 + 2   5 ergeben”. Und das Kind hätte daraufhin auf dem Abakus 3 + 2 zu rechnen.
 
 ### [Ms-164](/ms-164/#24.2) <span class="fac">[24\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/24.webp)</span>
 
-Wenn man das Kind im Rechenunterricht fragte “wie ergeben 3 + 3 5?” – was soll es da zeigen? Nun, es soll offenbar 3 Kugeln zu 2 Kugeln schieben + die Kugeln zählen (oder dergleichen).
+Wenn man das Kind im Rechenunterricht fragte “wie ergeben 3 + 2   5?” – was soll es da zeigen? Nun, es soll offenbar 3 Kugeln zu 2 Kugeln schieben + die Kugeln zählen (oder dergleichen).
 
 ### [Ms-164](/ms-164/#24.3+25.1) <span class="fac">[24\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/24.webp),[25\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/25.webp)</span>
 
@@ -234,7 +234,7 @@ Könnte man nicht fragen: “Zeig mir wie dieses Thema einen Kanon gibt”. Und 
 
 ### [Ms-164](/ms-164/#25.2) <span class="fac">[25\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/25.webp)</span>
 
-Und wenn das Kind nun zeigt, wie 3 + 2 5 geben, so zeigt es einen Vorgang, der als Grund der Regel “2 + 3 = 5” betrachtet werden kann.
+Und wenn das Kind nun zeigt, wie 3 + 2   5 geben, so zeigt es einen Vorgang, der als Grund der Regel “2 + 3 = 5” betrachtet werden kann.
 
 ### [Ms-164](/ms-164/#25.3+26.1) <span class="fac">[25\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/25.webp),[26\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/26.webp)</span>
 
@@ -322,9 +322,7 @@ Wir kopieren das Zeichen “2” rechts herum immer von dem zuletzt geschriebene
 
 Ein Sprachspiel
 
-![](../graphics/164,37-2.svg)
-
-![](../graphics/164,37-3.svg)<span class="post-block-punct">.</span>
+<img class="graphic graphic-inline" src="../graphics/164,37-2.svg" alt="" style="width:4.419em;height:3.962em;vertical-align:-0.230em">  <img class="graphic graphic-inline" src="../graphics/164,37-3.svg" alt="" style="width:4.928em;height:4.494em;vertical-align:-0.230em;margin-right:0.18em">.
 
 Einer sagt dem Andern das Resultat voraus. Der Andre zieht die Pfeile & ist gespannt darauf, wie sie ihn führen werden & er freut sich daran, wie sie ihn endlich zum vorausgesagten Resultat hin führen. Er reagiert _etwa_ ähnlich darauf, wie man auf einen Witz reagiert.
 
@@ -526,7 +524,7 @@ Ist die Hauptsache nicht die, daß beim _Rechnen_ das Hauptgewicht darauf gelegt
 
 ### [Ms-164](/ms-164/#64.2+65.1) <span class="fac">[64\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/64.webp),[65\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/65.webp)</span>
 
-Die Rechtfertigung des Satzes 25 × 25 = 625 ist natürlich, daß das Multiplizieren von 25 mit 25 625 ergibt. Aber 25 × 25 = 625 ist nicht diese Aussage, sondern die, daß 25 × 25 625 ergeben _soll_.
+Die Rechtfertigung des Satzes 25 × 25 = 625 ist natürlich, daß das Multiplizieren von 25 mit 25   625 ergibt. Aber 25 × 25 = 625 ist nicht diese Aussage, sondern die, daß 25 × 25   625 ergeben _soll_.
 
 ### [Ms-164](/ms-164/#66.1+67.1) <span class="fac">[66\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/66.webp),[67\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/67.webp)</span>
 
@@ -676,7 +674,7 @@ Könnte ich sagen: “Sieh da, wenn ich dem Befehl folge ziehe ich diese Linie�
 
 ### [Ms-164](/ms-164/#85.4+86.1) <span class="fac">[85\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/85.webp),[86\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/86.webp)</span>
 
-Kann ich sagen: “Erfahrung lehrt mich: wenn ich die Regel _so_ auffasse, daß ich dann _das_ tun muß.”? Man kann es nicht sagen wenn ich das So-Auffassen & So-Fortsetzen als Eins betrachte .
+Kann ich sagen: “Erfahrung lehrt mich: wenn ich die Regel _so_ auffasse, daß ich dann _das_ tun muß.”? Man kann es nicht sagen wenn ich das So-Auffassen & So-Fortsetzen als Eins betrachte.
 
 ### [Ms-164](/ms-164/#86.2) <span class="fac">[86\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/86.webp)</span>
 
@@ -876,11 +874,10 @@ Statt “Das Wort … hat … Laute – im zeitlosen Sinne” könnte man auch s
 
 ### [Ms-164](/ms-164/#113.3) <span class="fac">[113\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/113.webp)</span>
 
-<span class="series-number">37</span> p❘p ∙ ❘ ∙ q❘q = p ∙ q
+<span class="series-number">37</span> p❘p ∙ ❘ ∙ q❘q = p ∙ q\
+p ❘ q ∙ ❘ ∙ p ❘ q = p⌵q
 
-p ❘ q ∙ ❘ ∙ p ❘ q = p⌵q
-
-x❘y ∙ ❘ ∙ z❘u = ≝ ∣∣ (x,y,z,u)
+<img class="math math-block" src="../math/ms-164-113-definition.svg" alt="x\vert y\cdot\vert\cdot z\vert u\overset{\text{Def}}{=}\Vert\,(x,y,z,u)" style="display:block;width:10.391em;height:1.481em">
 
 ### [Ms-164](/ms-164/#114.1) <span class="fac">[114\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/114.webp)</span>
 
@@ -1034,7 +1031,7 @@ Der Begriff “regelmäßiges Klopfen”, “regelmäßige Figur” wird uns so 
 
 ### [Ms-164](/ms-164/#133.2+134.1) <span class="fac">[133\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/133.webp),[134\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/134.webp)</span>
 
-Was ist nun der Unterschied zwischen dem Vorgang nach einer Regel (etwa einem algebraischen Ausdruck) Zahl auf Zahl der Reihe nach abzuleiten & diesem Vorgang: Wenn wir jemandem ein gewisses Zeichen etwa <img class="math math-inline math-drawing" src="../math/3767bbadc3268d64.svg" alt="𝖄" style="width:1.481em;height:0.923em;vertical-align:-0.233em"> zeigen so fällt ihm eine Ziffer ein; schaut er auf die Ziffer & das Zeichen so fällt ihm wieder eine Ziffer ein u.s.f.. Und jedes mal wenn wir dies Experiment vornehmen fällt ihm die gleiche Reihe von Ziffern ein. Ist der Unterschied zwischen diesem Vorgang & dem Vorgehen nach der Regel der psychologische daß im zweiten Fall ein Einfallen stattfindet? Könnte ich nicht sagen: Wenn er der Regel “∣– –∣” folgte fiel ihm immer wieder “∣– –∣”ein?
+Was ist nun der Unterschied zwischen dem Vorgang nach einer Regel (etwa einem algebraischen Ausdruck) Zahl auf Zahl der Reihe nach abzuleiten & diesem Vorgang: Wenn wir jemandem ein gewisses Zeichen etwa <img class="math math-inline math-drawing" src="../math/164,133-1.svg" alt="𝖄" style="width:1.481em;height:0.923em;vertical-align:-0.233em"> zeigen so fällt ihm eine Ziffer ein; schaut er auf die Ziffer & das Zeichen so fällt ihm wieder eine Ziffer ein u.s.f.. Und jedes mal wenn wir dies Experiment vornehmen fällt ihm die gleiche Reihe von Ziffern ein. Ist der Unterschied zwischen diesem Vorgang & dem Vorgehen nach der Regel der psychologische daß im zweiten Fall ein Einfallen stattfindet? Könnte ich nicht sagen: Wenn er der Regel “∣– –∣” folgte fiel ihm immer wieder “∣– –∣”ein?
 
 ### [Ms-164](/ms-164/#134.2+135.1) <span class="fac">[134\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/134.webp),[135\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/135.webp)</span>
 

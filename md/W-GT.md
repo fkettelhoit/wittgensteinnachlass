@@ -48,9 +48,7 @@ Auf der „Goplana”. Nochmals: Die Dummheit, Frechheit & Bosheit dieser Mensch
 
 17.08.1914
 
-Ein Gaunerpack! Die Offiziere nur sind nette Menschen & zum Teil wirklich
-
-_sehr_ fein. Müssen auf der bloßen Erde schlafen & ohne Decken. Sind jetzt in Rußland. Durch die schwere Arbeit bin ich ganz unsinnlich geworden. Heute noch nicht gearbeitet. G.S. Auf dem Deck ist es zu kalt & unten sind zu viel Menschen die sprechen, schreien, stinken etc. etc.
+Ein Gaunerpack! Die Offiziere nur sind nette Menschen & zum Teil wirklich _sehr_ fein. Müssen auf der bloßen Erde schlafen & ohne Decken. Sind jetzt in Rußland. Durch die schwere Arbeit bin ich ganz unsinnlich geworden. Heute noch nicht gearbeitet. G.S. Auf dem Deck ist es zu kalt & unten sind zu viel Menschen die sprechen, schreien, stinken etc. etc.
 
 ### [Ms-101](/ms-101/#6r.2+7r.1) <span class="fac">[6r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/6r.webp),[7r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/7r.webp)</span>
 
@@ -174,9 +172,7 @@ Nach Krakau. Gestern abends mußte ich auf einem anderen Schiff bei der Arbeit b
 
 20.09.1914
 
-Ja, nochmals: Es ist unendlich schwer sich der Bosheit der Menschen nicht
-
-zu widersetzen! Denn die Bosheit der Menschen schlägt einem jedes Mal eine Wunde. —
+Ja, nochmals: Es ist unendlich schwer sich der Bosheit der Menschen nicht zu widersetzen! Denn die Bosheit der Menschen schlägt einem jedes Mal eine Wunde. —
 
 Die Russen sind von der Grenze soweit vertrieben worden daß wir bis jetzt noch nicht belästigt worden sind.
 
@@ -270,7 +266,7 @@ Heute erhielt ich einen Brief von Keynes der über Norwegen an's hiesige Regimen
 
 Gestern ziemlich viel gearb.. Der Mensch darf nicht vom Zufall abhängen. Weder von günstigen noch von ungünstigen. Gestern kam der neue Kommandant auf's Schiff. — Jetzt schicken sie Leute von der Beleuchtungsabteilung hierher auf's Schiff die beim Reflektor herumpatzen. Sorge dich nicht!! Soeben kam Befehl nach Rußland abzufahren. Also wird es wieder ernst! Gott mit mir.
 
-### [Ms-101](/ms-101/#34v.3+35v.1) <span class="fac">[34v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/34v.webp),[35v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/35v.webp)</span>
+### [Ms-101](/ms-101/#34v.3+35v.1) <span class="fac">[34v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/34v.webp),[35v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/35v.webp)</span> [35r](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/35r.webp)
 
 07.10.1914
 
@@ -298,9 +294,7 @@ Ruhige Nacht. Früh die Kanonade wieder aufgenommem. Sollen jetzt weiter nach Za
 
 11.10.1914
 
-Ruhige Nacht. — Trage die „Darlegung des
-
-Evangeliums” von Tolstoi _immer_ mit mir herum, wie einen Talisman. Ich belausche wieder ein Gespräch unseres Kommandanten mit dem eines anderen Schiffes: heute sollen wir hier in Nadbrzezie bleiben und erst morgen vielleicht hinunter fahren. Soeben erlausche ich die Nachricht daß Antwerpen gefallen ist! Und irgendwo haben unsere Truppen eine große Schlacht gewonnen. Die Gnade die ich genieße indem ich jetzt denken & arbeiten kann ist unbeschreiblich. Ich muß Gleichgültigkeit gegen die Schwierigkeiten des _äußeren_ Lebens erlangen. Heute nacht sollen wir nach Zawichost fahren um Truppen & Material zu landen; wir müssen gerade vor die russischen Stellungen hinfahren. Gott mit mir. —.
+Ruhige Nacht. — Trage die „Darlegung des Evangeliums” von Tolstoi _immer_ mit mir herum, wie einen Talisman. Ich belausche wieder ein Gespräch unseres Kommandanten mit dem eines anderen Schiffes: heute sollen wir hier in Nadbrzezie bleiben und erst morgen vielleicht hinunter fahren. Soeben erlausche ich die Nachricht daß Antwerpen gefallen ist! Und irgendwo haben unsere Truppen eine große Schlacht gewonnen. Die Gnade die ich genieße indem ich jetzt denken & arbeiten kann ist unbeschreiblich. Ich muß Gleichgültigkeit gegen die Schwierigkeiten des _äußeren_ Lebens erlangen. Heute nacht sollen wir nach Zawichost fahren um Truppen & Material zu landen; wir müssen gerade vor die russischen Stellungen hinfahren. Gott mit mir. —.
 
 ### [Ms-101](/ms-101/#38v.2+39v.1+40v.1) <span class="fac">[38v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/38v.webp),[39v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/39v.webp),[40v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/40v.webp)</span>
 
@@ -388,7 +382,8 @@ Schlecht geschlafen. (Zu wenig Bewegung!). Unser Kommandant ist sehr mäßig; ho
 
 25.10.1914
 
-Früh nach Sandomierz. Gestern abends kam uns die unsinnige Nachricht zu Paris sei gefallen. Auch ich war übrigens zuerst erfreut bis ich die Unmöglichkeit der Nachricht einsah. Solche unmöglichen Nachrichten sind immer ein sehr schlechtes Zeichen. Wenn wirklich etwas für uns Günstiges vorfällt dann wird _das_ berichtet & niemand verfällt auf solche Absurditäten. Fühle darum heute mehr als je die furchtbare Traurigkeit unserer – der deutschen Rasse – Lage! Denn daß wir gegen England nicht aufkommen können scheint mir so gut wie gewiß: Die Engländer – die beste Rasse der Welt – _können_ nicht verlieren! Wir aber können verlieren & werden verlieren, wenn nicht in diesem Jahr so im nächsten! Der Gedanke daß unsere Rasse geschlagen werden soll deprimiert mich furchtbar denn ich bin ganz & gar deutsch! Werden plötzlich durch Gewehrfeuer von den Russen Gott mit mir! — Es war nichts als ein russischer Aeroplan. —, —. Sehr viel gearbeitet. Stehen die Nacht über in Tarnobrzeg & fahren morgen früh gegen Szczucin. Gegen Mittag wich meine Depression —.
+Früh nach Sandomierz. Gestern abends kam uns die unsinnige Nachricht zu Paris sei gefallen. Auch ich war übrigens zuerst erfreut bis ich die Unmöglichkeit der Nachricht einsah. Solche unmöglichen Nachrichten sind immer ein sehr schlechtes Zeichen. Wenn wirklich etwas für uns Günstiges vorfällt dann wird _das_ berichtet & niemand verfällt auf solche Absurditäten. Fühle darum heute mehr als je die furchtbare Traurigkeit unserer – der deutschen Rasse – Lage! Denn daß wir gegen England nicht aufkommen können scheint mir so gut wie gewiß: Die Engländer – die beste Rasse der Welt – _können_ nicht verlieren! Wir aber können verlieren & werden verlieren, wenn nicht in diesem Jahr so im nächsten! Der Gedanke daß unsere Rasse geschlagen werden soll deprimiert mich furchtbar denn ich bin ganz & gar deutsch! Werden plötzlich durch Gewehrfeuer von den Russen\
+Gott mit mir! — Es war nichts als ein russischer Aeroplan. —, —. Sehr viel gearbeitet. Stehen die Nacht über in Tarnobrzeg & fahren morgen früh gegen Szczucin. Gegen Mittag wich meine Depression —.
 
 ### [Ms-101](/ms-101/#48v.2) <span class="fac">[48v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/48v.webp)</span>
 
@@ -432,7 +427,7 @@ aRb . aRc . bSc = aR [bSc] Def
 
 21.08.1914
 
-φ(x) (x).φx (∃x).φx φ(p) φ((ζ) ψζ)
+<img class="math math-block" src="../math/ms-101-7r-lists.svg" alt="\begin{array}{ll}\varphi(x)&amp;(x).\varphi x\quad(\exists x).\varphi x\\\varphi(p)&amp;\varphi((\zeta)\;\psi\zeta)\end{array}" style="display:block;width:11.431em;height:2.702em">
 
 ### [Ms-102](/ms-102/#1v.1) <span class="fac">[1v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/1v.webp)</span>
 
@@ -1096,13 +1091,17 @@ Nicht gearbeitet. Trübe Stimmung. Sehr sinnlich. Fühle mich vereinsamt. Das Zi
 
 28.02.1915
 
-01.03.1915 Nicht gearbeitet. Keine Nachricht von David! Unentschiedener und wechselnder Stimmung.
+01.03.1915
+
+Nicht gearbeitet. Keine Nachricht von David! Unentschiedener und wechselnder Stimmung.
 
 ### [Ms-102](/ms-102/#63v.3) <span class="fac">[63v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/63v.webp)</span>
 
 02.03.1915
 
-03.03.1915 Nicht gearbeitet. Gestern abend einen momentanen Lichtblick. Keine Nachricht von David! – Abends gemütlich bei Scholz. Sonst im allgemeinen trüber Stimmung.
+03.03.1915
+
+Nicht gearbeitet. Gestern abend einen momentanen Lichtblick. Keine Nachricht von David! – Abends gemütlich bei Scholz. Sonst im allgemeinen trüber Stimmung.
 
 ### [Ms-102](/ms-102/#63v.4+64v.1) <span class="fac">[63v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/63v.webp),[64v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/64v.webp)</span>
 
@@ -1254,7 +1253,9 @@ Wechselnder Stimmung.
 
 04.04.1915
 
-05.04.1915 Wechselnder Stimmung.
+05.04.1915
+
+Wechselnder Stimmung.
 
 ### [Ms-102](/ms-102/#69v.7+70v.1) <span class="fac">[69v\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/69v.webp),[70v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/70v.webp)</span>
 
@@ -1332,13 +1333,17 @@ Die Gnade der Arbeit! —
 
 05.05.1915
 
-07.05.1915 Noch immer nicht ernannt! Immer wieder wegen meiner unklaren Stellung Unanehmlichkeiten. Wenn das noch lange so geht werde ich von hier wegzukommen trachten.
+07.05.1915
+
+Noch immer nicht ernannt! Immer wieder wegen meiner unklaren Stellung Unanehmlichkeiten. Wenn das noch lange so geht werde ich von hier wegzukommen trachten.
 
 ### [Ms-102](/ms-102/#72v.2) <span class="fac">[72v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/72v.webp)</span>
 
 08.05.1915
 
-10.05.1915 _Viel_ Aufregung! War nahe am _Weinen_!!!! Fühle mich wie gebrochen & krank! Von Gemeinheit umgeben.
+10.05.1915
+
+_Viel_ Aufregung! War nahe am _Weinen_!!!! Fühle mich wie gebrochen & krank! Von Gemeinheit umgeben.
 
 ### [Ms-102](/ms-102/#72v.3) <span class="fac">[72v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/72v.webp)</span>
 
@@ -1362,7 +1367,9 @@ Lernte heute den alten Logiker Dziewicki kennen von dem mir Russell in seinem Br
 
 25.05.1915
 
-08.06.1915 Erneuerte Schwierigkeit wegen meiner Beförderung. Werde wahrscheinlich von hier wegkommen. Vielfach _sehr_ niedergedrückt. Durch die Gemeinheit meiner Umgebung die mich auf's Schändlichste ausnützt. —.
+08.06.1915
+
+Erneuerte Schwierigkeit wegen meiner Beförderung. Werde wahrscheinlich von hier wegkommen. Vielfach _sehr_ niedergedrückt. Durch die Gemeinheit meiner Umgebung die mich auf's Schändlichste ausnützt. —.
 
 ### [Ms-102](/ms-102/#73v.3) <span class="fac">[73v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/73v.webp)</span>
 
@@ -1406,7 +1413,7 @@ War krank. Heute noch sehr schwach. Heute sagte mir mein Kommandant er wolle mic
 
 06.04.1916
 
-Das Leben ist eine 07.04.1916 Tortur von der man nur zeitweise heruntergespannt wird um für weitere Qualen empfänglich zu bleiben. Ein furchtbares Sortiment von Qualen. Ein erschöpfender Marsch, eine durchhustete Nacht, eine Gesellschaft von Besoffenen, eine Gesellschaft von gemeinen und dummen Leuten. Tue Gutes und freue dich über deine Tugend. Bin krank und habe ein schlechtes Leben. Gott helfe mir. Ich bin ein armer unglücklicher Mensch. Gott erlöse mich und schenke mir den Frieden! Amen.
+Das Leben ist eine _[07.04.1916]_ Tortur von der man nur zeitweise heruntergespannt wird um für weitere Qualen empfänglich zu bleiben. Ein furchtbares Sortiment von Qualen. Ein erschöpfender Marsch, eine durchhustete Nacht, eine Gesellschaft von Besoffenen, eine Gesellschaft von gemeinen und dummen Leuten. Tue Gutes und freue dich über deine Tugend. Bin krank und habe ein schlechtes Leben. Gott helfe mir. Ich bin ein armer unglücklicher Mensch. Gott erlöse mich und schenke mir den Frieden! Amen.
 
 ### [Ms-103](/ms-103/#3v.2+4v.1) <span class="fac">[3v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/3v.webp),[4v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/4v.webp)</span>
 

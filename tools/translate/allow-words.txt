@@ -1304,3 +1304,9 @@ Ms-114.md:47v.3 format
 Ms-114.md:121r.2 format
 
 Ms-157b.md:14v.3+15r.1 typescript
+
+# The handwritten instruction on 86 reads “Insert after 103 (p. 82)” in English.
+Ts-227b.md:86.4+85a.1 insert
+
+# Ms-152, p. 7 gives the reverse writing “Lese nie nib hci.” as an example. Its first word is part of the reversal.
+Ms-152.md:7.2+8.1+9.1 lese

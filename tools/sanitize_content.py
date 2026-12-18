@@ -21,7 +21,7 @@ import sys
 
 # In a formula's alt text, these chars must never be parsed as Markdown (emphasis/code).
 MATH_ENTITIES = {"*": "&#42;", "_": "&#95;", "`": "&#96;"}
-# Rendered LaTeX formulas: <img class="math ..." src="../math/<hash>.svg" alt="<latex>" ...>
+# Rendered LaTeX formulas: <img class="math ..." src="../math/115,153-1.svg" alt="<latex>" ...>
 MATH_ALT = re.compile(r'(<img class="math[^"]*"[^>]*? alt=")([^"]*)(")')
 ASSET_PATH = re.compile(r'(src="|\]\()\.\./(math|graphics)/')
 

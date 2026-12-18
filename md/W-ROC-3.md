@@ -256,7 +256,7 @@ Wir sind im gewöhnlichen Leben beinahe von lauter unreinen Farben umgeben. Um s
 
 ### [Ms-173](/ms-173/#14v.3+15r.1+15r.2) <span class="fac">[14v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/14v.webp),[15r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/15r.webp),[15r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/15r.webp)</span>
 
-<span class="series-number">60</span> Warum reden wir nicht von einem ‘reinen’ Braun? Ist der Grund davon bloß die Stellung des Braun zu den andern ‘reinen’ Farben, seine Verwandtschaft mit ihnen allen? – Braun ist vor allem nur Oberflächenfarbe. D.h.: es gibt kein _klares_ Braun, sondern nur ein trübes. Auch: Braun enthält Schwarz. – () – Wie müßte sich ein Mensch benehmen, daß man von ihm sagen könnte, er kenne ein _reines_, _primäres_, Braun?
+<span class="series-number">60</span> Warum reden wir nicht von einem ‘reinen’ Braun? Ist der Grund davon bloß die Stellung des Braun zu den andern ‘reinen’ Farben, seine Verwandtschaft mit ihnen allen? – Braun ist vor allem nur Oberflächenfarbe. D.h.: es gibt kein _klares_ Braun, sondern nur ein trübes. Auch: Braun enthält Schwarz. – – Wie müßte sich ein Mensch benehmen, daß man von ihm sagen könnte, er kenne ein _reines_, _primäres_, Braun?
 
 ### [Ms-173](/ms-173/#15r.3) <span class="fac">[15r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/15r.webp)</span>
 

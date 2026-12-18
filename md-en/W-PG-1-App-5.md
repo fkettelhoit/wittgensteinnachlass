@@ -68,4 +68,14 @@ That all propositions contain time in some way seems accidental to us, compared 
 
 ### [Ts-213](/ts-213/#116r.3) <span class="fac">[116r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/116r.webp)</span>
 
-A proposition can contain time in very different senses. You’re hurting me! The weather is glorious outside. The Inn flows into the Danube. Water freezes at 0˚. I often make slips in writing. Some time ago … I hope he will come. At 5 o’clock … This grade of steel is very good. Our earth was once a ball of gas.
+A proposition can contain time in very different senses.\
+ You’re hurting me!\
+ The weather is glorious outside.\
+ The Inn flows into the Danube.\
+ Water freezes at 0˚.\
+ I often make slips in writing.\
+ Some time ago …\
+ I hope he will come.\
+ At 5 o’clock …\
+ This grade of steel is very good.\
+ Our earth was once a ball of gas.

@@ -374,7 +374,7 @@ How do I know that I have found _what_ I was searching for before? (That what I 
 
 ### [Ts-209](/ts-209/#11.4) <span class="fac">[11\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/11.webp)</span>
 
-But could we even imagine a language in which the expectation that p will come to pass would not be described with the help of “p”? Is that not _just as_ impossible as a language that expressed non-p without the help of “p”?
+But could we even imagine a language in which the expectation that p will come to pass would not be described with the help of “p”? Is that not _just as_ impossible as a language that expressed non‑p without the help of “p”?
 
 ### [Ts-209](/ts-209/#11.5) <span class="fac">[11\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/11.webp)</span>
 
@@ -514,7 +514,7 @@ But how are these different directions expressed in grammar? Is this not the sam
 
 ### [Ts-209](/ts-209/#15.4) <span class="fac">[15\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/15.webp)</span>
 
-<span class="series-number">41</span> It feels as if non-p, in order to negate p, first had to make it true in a certain sense. One asks “_what_ is not the case”. This must be represented, but it cannot be represented in such a way that p is actually made true.
+<span class="series-number">41</span> It feels as if non‑p, in order to negate p, first had to make it true in a certain sense. One asks “_what_ is not the case”. This must be represented, but it cannot be represented in such a way that p is actually made true.
 
 ### [Ts-209](/ts-209/#15.5) <span class="fac">[15\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/15.webp)</span>
 
@@ -1034,7 +1034,7 @@ If, for example, I say that a patch is both light red and dark red at the same t
 
 ### [Ts-209](/ts-209/#32.7) <span class="fac">[32\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/32.webp)</span>
 
-<span class="series-number">78</span> If f(r) and f(g) contradict one another, that is because r and g each fill f completely and cannot both be in it. But this does not show itself in our signs. It must, however, show itself if we consider not the sign but the symbol. For since the symbol includes the form of the objects, the impossibility of frfg must show itself there, in that form.
+<span class="series-number">78</span> If f(r) and f(g) contradict one another, that is because r and g each fill f completely and cannot both be in it. But this does not show itself in our signs. It must, however, show itself if we consider not the sign but the symbol. For since the symbol includes the form of the objects, the impossibility of fr & fg must show itself there, in that form.
 
 ### [Ts-209](/ts-209/#33.1) <span class="fac">[33\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/33.webp)</span>
 
@@ -1062,7 +1062,7 @@ The two propositions collide in the object.
 
 ### [Ts-209](/ts-209/#33.7) <span class="fac">[33\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/33.webp)</span>
 
-The proposition f(g) & f(r) is not nonsense, for not _all_ truth-possibilities drop out, even though they are all rejected. But one can say that “ & ” has a different meaning here, for in general “x & y” means (TFFF), whereas here it means (FFF). And something analogous holds for x⌵y, etc.
+The proposition f(g) & f(r) is not nonsense, for not _all_ truth-possibilities drop out, even though they are all rejected. But one can say that “ & ” has a different meaning here, for in general “x & y” means (TFFF), whereas here it means (FFF). And something analogous holds for x⌵y, etc.
 
 ### [Ts-209](/ts-209/#33.8) <span class="fac">[33\[8\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/33.webp)</span>
 
@@ -1150,7 +1150,7 @@ Every statement would then consist, as it were, in setting a number of scales, a
 
 ### [Ts-209](/ts-209/#36.4) <span class="fac">[36\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/36.webp)</span>
 
-![](../graphics/108,54-en.svg)
+![](../graphics/209,36-en.svg)
 
 That would be, for example, the statement that a coloured circle of colour … and radius … lies at position … . One might think of the signals on a ship: “Stop”, “Full speed”, etc.
 
@@ -1304,7 +1304,7 @@ Suppose my visual image consists of two red circles of equal size on a blue back
 
 ### [Ts-209](/ts-209/#42.2) <span class="fac">[42\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/42.webp)</span>
 
-What about the sentence “(∃x,y,z)․aRx & xRy & yRz & zRb ․⌵․ aRy & yRx & xRz & zRb․⌵․ etc.” (All the combinations follow)? Can I not write it intelligibly in the form “<img class="math math-inline" src="../math/fbc3bfbaa13961ce.svg" alt="(\exists 3)&#95;{x}\cdot aRxRb" style="width:5.890em;height:0.897em;vertical-align:-0.164em">”, something like “3 links are inserted between a and b”. Here we have formed the concept “link between a and b”. (Things between these walls.)
+What about the sentence “(∃x,y,z)․aRx & xRy & yRz & zRb ․⌵․ aRy & yRx & xRz & zRb․⌵․ etc.” (All the combinations follow)? Can I not write it intelligibly in the form “<img class="math math-inline" src="../math/209,42-1.svg" alt="(\exists 3)&#95;{x}\cdot aRxRb" style="width:5.890em;height:0.897em;vertical-align:-0.164em">”, something like “3 links are inserted between a and b”. Here we have formed the concept “link between a and b”. (Things between these walls.)
 
 ### [Ts-209](/ts-209/#42.3) <span class="fac">[42\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/42.webp)</span>
 
@@ -1320,7 +1320,9 @@ One might now regard the extension of a concept as an object, whose name likewis
 
 ### [Ts-209](/ts-209/#42.6) <span class="fac">[42\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/42.webp)</span>
 
-<img class="math math-inline" src="../math/24712470e9460621.svg" alt="(\exists 1)&#95;{x}Fx \;\&amp;\;" style="width:4.815em;height:0.864em;vertical-align:-0.164em"><img class="math math-inline" src="../math/48361485e5dfc666.svg" alt="(\exists 1)&#95;{x}Gx \;\&amp;\;" style="width:4.981em;height:0.870em;vertical-align:-0.164em"><img class="math math-inline" src="../math/c35fdbab0eb72ccd.svg" alt="(x).\text{non}\,(Fx \;\&amp;\;" style="width:6.456em;height:0.856em;vertical-align:-0.164em"><img class="math math-inline" src="../math/cfcf01dabf36054e.svg" alt="Gx) \,.\supset.\," style="width:3.591em;height:0.870em;vertical-align:-0.164em"><img class="math math-inline" src="../math/a26cd40e27bf9a07.svg" alt="(\exists 2)&#95;{x}.Fx\,.\vee.\,Gx" style="width:7.047em;height:0.870em;vertical-align:-0.164em"> If F and G here are the forms x = a ․⌵․ x = b, etc., then the whole sentence has become a device for ensuring that the addition is done correctly.
+<img class="math math-block-part" src="../math/ts-209-42-0.svg" alt="(\exists 1)&#95;{x}Fx \;\&amp;\;(\exists 1)&#95;{x}Gx \;\&amp;\;" style="width:9.795em;height:0.870em;vertical-align:-0.164em"> <img class="math math-block-part" src="../math/ts-209-42-2.svg" alt="(x).\text{non}\,(Fx \;\&amp;\;Gx) \,.\supset.\," style="width:9.880em;height:0.870em;vertical-align:-0.164em"> <img class="math math-block-part" src="../math/ts-209-42-4.svg" alt="(\exists 2)&#95;{x}.Fx\,.\vee.\,Gx" style="width:7.047em;height:0.870em;vertical-align:-0.164em">
+
+If F and G here are the forms x = a ․⌵․ x = b, etc., then the whole sentence has become a device for ensuring that the addition is done correctly.
 
 ### [Ts-209](/ts-209/#42.7) <span class="fac">[42\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/42.webp)</span>
 
@@ -1338,7 +1340,7 @@ The Axiom of infinity is nonsense if only because the possibility of expressing 
 
 <span class="series-number">101</span> (3)xFx & (4)xGx & non (∃x)Fx & Gx ․⊃․ (3 + 4)x․Fx ․⌵․ Gx
 
-This expression is not the same as the substitution rule 3 + 4 = 7.
+This expression is not the same as the substitution rule 3 + 4 = 7.
 
 ### [Ts-209](/ts-209/#42.11) <span class="fac">[42\[11\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/42.webp)</span>
 
@@ -1386,7 +1388,7 @@ So the addition theorem can be discerned in it (among other things), not _throug
 
 ### [Ts-209](/ts-209/#44.2) <span class="fac">[44\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/44.webp)</span>
 
-<span class="series-number">104</span> One might reply: What I perceive in the sign A and call the relationship between the numerical signs is again nothing but the grouping together of extensions of concepts: I combine the first 5 strokes in the bracket on the right, which stand in a 1-1 relation to the 5 in one bracket on the left, and the next 7 strokes in the bracket on the right, which stand in a 1-1 relation to the 7 in the other bracket on the left, into 12 strokes that do either the one or the other. But even if I went through this process of thought, the fundamental insight would still be that the 5 strokes and the 7 combine to make _exactly_ 12 (thus giving, for instance, the same structure as 4 and 4 and 4). – What teaches us this is always just insight into the internal relationship between the structures, not any sentence or consideration of logic. And for this insight everything about the tautology apart from the number structures is incidental; these alone matter for the arithmetical sentence. (Everything else belongs to the _application_ of the arithmetical sentence.)
+<span class="series-number">104</span> One might reply: What I perceive in the sign A and call the relationship between the numerical signs is again nothing but the grouping together of extensions of concepts: I combine the first 5 strokes in the bracket on the right, which stand in a 1‑1 relation to the 5 in one bracket on the left, and the next 7 strokes in the bracket on the right, which stand in a 1‑1 relation to the 7 in the other bracket on the left, into 12 strokes that do either the one or the other. But even if I went through this process of thought, the fundamental insight would still be that the 5 strokes and the 7 combine to make _exactly_ 12 (thus giving, for instance, the same structure as 4 and 4 and 4). – What teaches us this is always just insight into the internal relationship between the structures, not any sentence or consideration of logic. And for this insight everything about the tautology apart from the number structures is incidental; these alone matter for the arithmetical sentence. (Everything else belongs to the _application_ of the arithmetical sentence.)
 
 ### [Ts-209](/ts-209/#44.3) <span class="fac">[44\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/44.webp)</span>
 
@@ -1620,7 +1622,7 @@ Now it must be quite analogous with permutations. The permutations (without repe
 
 When one says that A B admits of 2 permutations, it sounds as if one were making a _general_ statement, analogous to “there are 2 people in the room”, where nothing further is said or need be known about the people. But it is not like that in the case of A B. I cannot describe A B, B A more generally, and so the proposition that 2 permutations are possible cannot say less than that the permutations A B and B A are possible. To say that 6 permutations of 3 elements are possible cannot say less, i.e. say something more general, than the schema shows:
 
-<img class="math math-block" src="../math/2cb62d88591d4caf.svg" alt="\begin{array}{ccc} A &amp; B &amp; C \\ A &amp; C &amp; B \\ B &amp; A &amp; C \\ B &amp; C &amp; A \\ C &amp; A &amp; B \\ C &amp; B &amp; A \end{array}" style="display:block;width:5.166em;height:8.250em">
+<img class="math math-block" src="../math/209,51-1.svg" alt="\begin{array}{ccc} A &amp; B &amp; C \\ A &amp; C &amp; B \\ B &amp; A &amp; C \\ B &amp; C &amp; A \\ C &amp; A &amp; B \\ C &amp; B &amp; A \end{array}" style="display:block;width:5.166em;height:8.250em">
 
 For it is _impossible_ to know the number of possible permutations without knowing the permutations themselves. And if that were not so, combinatorics could not arrive at its general formulae. The law we recognize in the formation of the permutations is represented by the equation p = n!. In the same sense, I believe, in which a circle is represented by the equation of a circle. – I can of course assign the number 2 to the permutations A B, B A, and likewise 6 to the permutations of A, B, C that have been worked out, but that does not give me the proposition of combinatorics. – What I see in A B, B A is an internal relation, which therefore cannot be described. I.e. _that_ which makes this class of permutations complete cannot be described. – I can only count what is actually there, not the possibilities. But I can, e.g., calculate how many lines a person has to write if he puts a permutation of 3 elements on each line and goes on permuting until he cannot go any further without repetition. And that means he needs 6 lines to write down the permutations A B C, A C B etc. in this way, for these are precisely “_the_ permutations of A, B, C”. But it makes no sense to say that these are all the permutations of A B C.
 
@@ -1638,11 +1640,11 @@ The sentence that there are 6 permutations of 3 elements is identical with the p
 
 ### [Ts-209](/ts-209/#51.5) <span class="fac">[51\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/51.webp)</span>
 
-One can also say that the sentence “there are 6 permutations of 3 elements” stands in exactly the same relation to the sentence “there are 6 people in the room” as does the sentence 3 + 3 = 6, which one could also express in the form “there are 6 units in 3 + 3”. And just as in the one case I count the rows in the permutation schema, so in the other I can count the strokes in <img class="math math-inline" src="../math/d25c4af015996719.svg" alt="\begin{array}{ccc}|&amp;|&amp;|\\|&amp;|&amp;|\end{array}" style="width:3.624em;height:2.650em;vertical-align:-0.640em;margin:-0.495em 0 -0.435em">.
+One can also say that the sentence “there are 6 permutations of 3 elements” stands in exactly the same relation to the sentence “there are 6 people in the room” as does the sentence 3 + 3 = 6, which one could also express in the form “there are 6 units in 3 + 3”. And just as in the one case I count the rows in the permutation schema, so in the other I can count the strokes in <img class="math math-inline" src="../math/209,51-2.svg" alt="\begin{array}{ccc}|&amp;|&amp;|\\|&amp;|&amp;|\end{array}" style="width:3.624em;height:2.650em;vertical-align:-0.640em;margin:-0.495em 0 -0.435em">.
 
 ### [Ts-209](/ts-209/#51.6) <span class="fac">[51\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/51.webp)</span>
 
-Just as I can prove 4 × 3 = 12 by means of the schema: <img class="math math-block math-display" src="../math/e513cb45b15381c9.svg" alt="\begin{array}{ccc}\text{o}&amp;\text{o}&amp;\text{o}\\\text{o}&amp;\text{o}&amp;\text{o}\\\text{o}&amp;\text{o}&amp;\text{o}\\\text{o}&amp;\text{o}&amp;\text{o}\end{array}" style="display:block;width:4.638em;height:5.450em">, so I can prove 3! = 6 by means of the permutation schema.
+Just as I can prove 4 × 3 = 12 by means of the schema: <img class="math math-inline" src="../math/209,51-3.svg" alt="\begin{array}{ccc}\text{o}&amp;\text{o}&amp;\text{o}\\\text{o}&amp;\text{o}&amp;\text{o}\\\text{o}&amp;\text{o}&amp;\text{o}\\\text{o}&amp;\text{o}&amp;\text{o}\end{array}" style="width:4.638em;height:5.450em;vertical-align:-4.500em;margin-right:0.09em">, so I can prove 3! = 6 by means of the permutation schema.
 
 ### [Ts-209](/ts-209/#51.7) <span class="fac">[51\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/51.webp)</span>
 
@@ -1656,7 +1658,7 @@ The symbol for a class is a list.
 
 Can I know that there are as many apples as pears on this table and not know how many? And what does it mean not to know how many? And how can I find out? Presumably by counting. It is evident that one can recognize equality of number by establishing a correspondence, without counting the classes.
 
-<img class="math math-block" src="../math/3b434c4006b85f1c.svg" alt="\struck{\vert\vert\vert\vert\vert\vert\vert\vert\vert\vert\vert\vert\vert\vert}" style="display:block;width:3.312em;height:0.800em">
+<img class="math math-block" src="../math/209,52-1.svg" alt="\struck{\vert\vert\vert\vert\vert\vert\vert\vert\vert\vert\vert\vert\vert\vert}" style="display:block;width:3.312em;height:0.800em">
 
 ### [Ts-209](/ts-209/#52.2) <span class="fac">[52\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/52.webp)</span>
 
@@ -1672,7 +1674,7 @@ The cardinal number is an internal property of a list.
 
 ### [Ts-209](/ts-209/#52.5) <span class="fac">[52\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/52.webp)</span>
 
-<img class="math math-block" src="../math/3b434c4006b85f1c.svg" alt="\struck{\vert\vert\vert\vert\vert\vert\vert\vert\vert\vert\vert\vert\vert\vert}" style="display:block;width:3.312em;height:0.800em">
+<img class="math math-block math-drawing" src="../math/ts-209-52-pairing.svg" alt="○ ○ ○ / × ×" style="display:block;width:5.600em;height:4.550em">
 
 Of what kind is the _impossibility_ of putting, e.g., 3 circles and 2 crosses into 1–1 correspondence? One could also ask – and it would evidently be the same kind of question – of what kind is the impossibility of establishing the correspondence by drawing parallel straight lines, given the arrangement shown?
 
@@ -1706,9 +1708,12 @@ What relation, then, holds between the sign “≝” and that equality sign whi
 
 ### [Ts-209](/ts-209/#53.4) <span class="fac">[53\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/53.webp)</span>
 
-So one should not write the explanation of the equality sign like this: x = x is a taut.
+So one should not write the explanation of the equality sign like this:
 
-x = y a contr. Rather, one would have to say: If, and _only_ if, “x” and “y” have the same meaning according to the rules for the signs, then “x = y” is a taut.; if “x” and “y” do not have the same meaning according to the rules for the signs, then “x = y” is a contr. It would then be expedient to write the equality sign so explained differently, to distinguish it from “x = y”, which represents a rule for the signs and says that we may replace x by y. For I cannot tell this from the sign explained above, but only from the fact that it is a tautology, and even that I know only if I already know the substitution rules.
+x = x is a taut.\
+x = y is a contr.
+
+Rather, one would have to say: If, and _only_ if, “x” and “y” have the same meaning according to the rules for the signs, then “x = y” is a taut.; if “x” and “y” do not have the same meaning according to the rules for the signs, then “x = y” is a contr. It would then be expedient to write the equality sign so explained differently, to distinguish it from “x = y”, which represents a rule for the signs and says that we may replace x by y. For I cannot tell this from the sign explained above, but only from the fact that it is a tautology, and even that I know only if I already know the substitution rules.
 
 ### [Ts-209](/ts-209/#53.5) <span class="fac">[53\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/53.webp)</span>
 
@@ -1732,7 +1737,11 @@ Ramsey’s theory of identity makes the mistake one would make if one said that 
 
 ### [Ts-209](/ts-209/#54.2) <span class="fac">[54\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/54.webp)</span>
 
-Weyl’s contradiction “Heterological”: nonf(“f”) ≝ “f” is heterological = F(“f”) ≝. F(“F”) = nonF(“F”) = non[non (nonf̂(“f̂”)) (“nonf̂ (“f̂”)”)]
+Weyl’s contradiction “Heterological”:
+
+nonf(“f”) ≝ “f” is heterological = F(“f”) ≝.
+
+F(“F”) = nonF(“F”) = non[non (nonf̂(“f̂”)) (“nonf̂ (“f̂”)”)]
 
 ### [Ts-209](/ts-209/#54.3) <span class="fac">[54\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/54.webp)</span>
 
@@ -1860,7 +1869,7 @@ It would have been a good question for the Scholastics: “Can God know all the 
 
 ### [Ts-209](/ts-209/#57.5) <span class="fac">[57\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/57.webp)</span>
 
-<span class="series-number">129</span> A sentence that deals with all sentences, or all functions, is an impossibility from the outset: what such a sentence would be meant to express would have to be shown by an induction. (For example, that _all_ sentences <img class="math math-inline" src="../math/15196b389da571a8.svg" alt="\text{non}^{2n}p" style="width:3.040em;height:1.126em;vertical-align:-0.276em"> say the same thing.) This induction is not itself a sentence, and therefore a vicious circle is ruled out.
+<span class="series-number">129</span> A sentence that deals with all sentences, or all functions, is an impossibility from the outset: what such a sentence would be meant to express would have to be shown by an induction. (For example, that _all_ sentences <img class="math math-inline" src="../math/209,57-1.svg" alt="\text{non}^{2n}p" style="width:3.040em;height:1.126em;vertical-align:-0.276em"> say the same thing.) This induction is not itself a sentence, and therefore a vicious circle is ruled out.
 
 ### [Ts-209](/ts-209/#57.6) <span class="fac">[57\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/57.webp)</span>
 
@@ -1880,7 +1889,7 @@ I have always said: one cannot speak of _all_ numbers because there is no such t
 
 ### [Ts-209](/ts-209/#57.10) <span class="fac">[57\[10\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/57.webp)</span>
 
-<span class="series-number">130</span> It is hard to free oneself entirely from the extensional conception: One always thinks: “Yes, but there must be an internal relation between x³ + y³ and z³, since the extension, if only I knew it, would have to represent the result of such a relation”. Something like: “Surely it must be the case that either _by their very nature all_ n have the property or not, since _all_ n do have the property or not, even if I cannot know this.”
+<span class="series-number">130</span> It is hard to free oneself entirely from the extensional conception: One always thinks: “Yes, but there must be an internal relation between x³ + y³ and z³, since the extension, if only I knew it, would have to represent the result of such a relation”. Something like: “Surely it must be the case that either _by their very nature all_ <img class="math math-inline" src="../math/under-n.svg" alt="\underline{n}" style="width:0.556em;height:0.831em;vertical-align:-0.349em"> have the property or not, since _all_ <img class="math math-inline" src="../math/under-n.svg" alt="\underline{n}" style="width:0.556em;height:0.831em;vertical-align:-0.349em"> do have the property or not, even if I cannot know this.”
 
 ### [Ts-209](/ts-209/#58.1) <span class="fac">[58\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/58.webp)</span>
 
@@ -1916,7 +1925,7 @@ To understand the sense of a question, let us consider: What does the answer to 
 
 ### [Ts-209](/ts-209/#59.3) <span class="fac">[59\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/59.webp)</span>
 
-If I ask how many consecutive 9s immediately follow 3,1415 in the expansion of π, and the question is meant to concern the extension, then the answer is either that in expanding the extension as far as the last place worked out (the Nth), one has got beyond the run of 9s, or that the 9s continue in succession up to the Nth place. But then the question too could have had no other sense than “are the first N-5 places of π all 9s or not?” – But that, of course, is not the question that interests us.
+If I ask how many consecutive 9s immediately follow 3,1415 in the expansion of π, and the question is meant to concern the extension, then the answer is either that in expanding the extension as far as the last place worked out (the Nth), one has got beyond the run of 9s, or that the 9s continue in succession up to the Nth place. But then the question too could have had no other sense than “are the first N‑5 places of π all 9s or not?” – But that, of course, is not the question that interests us.
 
 ### [Ts-209](/ts-209/#59.4) <span class="fac">[59\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/59.webp)</span>
 
@@ -1938,11 +1947,11 @@ stages in the transition from t' to t''. If, say, I see a ruler roll along the c
 
 <span class="series-number">135</span> Ramsey proposed expressing the proposition that infinitely many objects satisfy a function by negating all sentences of the form:
 
-non (∃x)fx
+non (∃x)fx
 
-(∃x)fx & non(∃x,y)fx & fy etc.
+(∃x)fx & non(∃x,y)fx & fy etc.
 
-But now let us suppose that there are only three objects, i.e. that only three names have meaning. Then we cannot even write down the fourth sentence in the series, for it makes no sense then to write: non (∃x,y,z,u) fx & fy&fz&fu. So by negating all the sentences in that series I do not arrive at the infinite.
+But now let us suppose that there are only three objects, i.e. that only three names have meaning. Then we cannot even write down the fourth sentence in the series, for it makes no sense then to write: non (∃x,y,z,u) fx & fy & fz & fu. So by negating all the sentences in that series I do not arrive at the infinite.
 
 ### [Ts-209](/ts-209/#60.3) <span class="fac">[60\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/60.webp)</span>
 
@@ -2254,7 +2263,7 @@ Does the question of relevance have a sense? If so, one must always be able to s
 
 ### [Ts-209](/ts-209/#70.4) <span class="fac">[70\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/70.webp)</span>
 
-What drives us, apart from Fermat’s alleged proof, to concern ourselves with the formula <img class="math math-inline math-stacked" src="../math/29bdc609a41e0609.svg" alt="{x}^{n}+{y}^{n}=" style="width:4.472em;height:0.980em;vertical-align:-0.276em"><img class="math math-inline math-stacked" src="../math/cca91af456350c0a.svg" alt="{z}^{n}\;…(F)" style="width:3.796em;height:0.868em;vertical-align:-0.164em"> is the fact that one has never come across cardinal numbers that satisfy the equation; but that gives the general proposition _no_ support (probability) whatsoever and is thus no good reason to concern ourselves with this formula. One can, however, simply regard it as a way of writing a particular general form and ask whether the syntax deals with this form in _any_ way.
+What drives us, apart from Fermat’s alleged proof, to concern ourselves with the formula <img class="math math-inline math-stacked" src="../math/209,70-1.svg" alt="{x}^{n}+{y}^{n}=" style="width:4.472em;height:0.980em;vertical-align:-0.276em"><img class="math math-inline math-stacked" src="../math/209,70-2.svg" alt="{z}^{n}\;…(F)" style="width:3.796em;height:0.868em;vertical-align:-0.164em"> is the fact that one has never come across cardinal numbers that satisfy the equation; but that gives the general proposition _no_ support (probability) whatsoever and is thus no good reason to concern ourselves with this formula. One can, however, simply regard it as a way of writing a particular general form and ask whether the syntax deals with this form in _any_ way.
 
 ### [Ts-209](/ts-209/#70.5) <span class="fac">[70\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/70.webp)</span>
 
@@ -2302,13 +2311,13 @@ The question “Is the equation satisfied by any numbers?” has no sense, any m
 
 ### [Ts-209](/ts-209/#71.6) <span class="fac">[71\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/71.webp)</span>
 
-The important thing is that even if I am given 3² + 4² = 5², I must _not_ say “<img class="math math-inline math-stacked" src="../math/5a21272ef470557d.svg" alt="(∃x,y,z,\;" style="width:4.036em;height:0.976em;vertical-align:-0.276em"><img class="math math-inline math-stacked" src="../math/6619846e551b0c58.svg" alt="n).{x}^{n}+{y}^{n}=" style="width:5.869em;height:0.980em;vertical-align:-0.276em"><img class="math math-inline math-stacked" src="../math/ef6e10eaf21d479e.svg" alt="{z}^{n}" style="width:0.920em;height:0.715em;vertical-align:-0.011em">”, for extensionally it means nothing and intensionally it is not thereby proved. Rather, all I may state then is the first equation.
+The important thing is that even if I am given 3² + 4² = 5², I must _not_ say “<img class="math math-inline" src="../math/ts-209-71-powers.svg" alt="(∃x,y,z,\;n).{x}^{n}+{y}^{n}={z}^{n}" style="width:10.825em;height:0.980em;vertical-align:-0.276em">”, for extensionally it means nothing and intensionally it is not thereby proved. Rather, all I may state then is the first equation.
 
 ### [Ts-209](/ts-209/#71.7) <span class="fac">[71\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/71.webp)</span>
 
 Clearly, I can write down the general proposition (with the general constant) only where it is analogous to the proposition 25 × 25 = 625, and that is where I know the rules of calculation for a and b just as I know the rules of calculation for 6, 2, and 5. This illustrates exactly what it means for a and b to be constants here. Constant forms, that is.
 
-### [Ts-209](/ts-209/#71.8) <span class="fac">[71\[8\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/71.webp)</span>
+### [Ts-209](/ts-209/#71.8) <span class="fac">[71\[8\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/71.webp)</span> [72](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/72.webp)
 
 Is it like this: I cannot apply the word “yields” as long as I know no method of solution, because _yields_ means a structure that I cannot designate without knowing it. Because the structure must be _represented_.
 
@@ -2338,7 +2347,7 @@ One can search only within a system: so there is necessarily something one _cann
 
 ### [Ts-209](/ts-209/#72.5) <span class="fac">[72\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/72.webp)</span>
 
-<span class="series-number">151</span> Only where the answer is “I have to calculate it” can one ask (or conjecture) in mathematics. But can I not also say that in the case of <img class="math math-inline math-stacked" src="../math/5ec33aaee1979a57.svg" alt="1:3=0{,}\dot{3}" style="width:4.371em;height:1.149em;vertical-align:-0.155em">, even if the result is not an extension but the emergence of that inductive relation? To do so, however, we must have a clear idea of this inductive relation if we are to expect it. I.e. here too we cannot simply conjecture or expect at random.
+<span class="series-number">151</span> Only where the answer is “I have to calculate it” can one ask (or conjecture) in mathematics. But can I not also say that in the case of <img class="math math-inline math-stacked" src="../math/209,72-1.svg" alt="1:3=0{,}\dot{3}" style="width:4.371em;height:1.149em;vertical-align:-0.155em">, even if the result is not an extension but the emergence of that inductive relation? To do so, however, we must have a clear idea of this inductive relation if we are to expect it. I.e. here too we cannot simply conjecture or expect at random.
 
 ### [Ts-209](/ts-209/#72.6) <span class="fac">[72\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/72.webp)</span>
 
@@ -2346,7 +2355,7 @@ What the “mathematical question” has in common with a question proper is pre
 
 ### [Ts-209](/ts-209/#72.7) <span class="fac">[72\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/72.webp)</span>
 
-If the <img class="math math-inline math-stacked" src="../math/7bac758f57469ad8.svg" alt="\dot{3}" style="width:0.500em;height:1.014em;vertical-align:-0.020em"> in <img class="math math-inline math-stacked" src="../math/5ec33aaee1979a57.svg" alt="1:3=0{,}\dot{3}" style="width:4.371em;height:1.149em;vertical-align:-0.155em"> points to a particular method, then <img class="math math-inline math-stacked" src="../math/5e8def20bdd29f67.svg" alt="0{,}11\dot{0}" style="width:2.250em;height:1.149em;vertical-align:-0.155em"> means nothing in connection with F, since here there is no method.
+If the <img class="math math-inline math-stacked" src="../math/209,72-2.svg" alt="\dot{3}" style="width:0.500em;height:1.014em;vertical-align:-0.020em"> in <img class="math math-inline math-stacked" src="../math/209,72-1.svg" alt="1:3=0{,}\dot{3}" style="width:4.371em;height:1.149em;vertical-align:-0.155em"> points to a particular method, then <img class="math math-inline math-stacked" src="../math/209,72-3.svg" alt="0{,}11\dot{0}" style="width:2.250em;height:1.149em;vertical-align:-0.155em"> means nothing in connection with F, since here there is no method.
 
 ### [Ts-209](/ts-209/#72.8) <span class="fac">[72\[8\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/72.webp)</span>
 
@@ -2378,7 +2387,7 @@ Only where there can be a problem can anything be asserted!
 
 ### [Ts-209](/ts-209/#73.3) <span class="fac">[73\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/73.webp)</span>
 
-If I know the rules of elementary trigonometry, I can check the proposition sin 2x = 2sinx․cos x, but not the proposition <img class="math math-inline" src="../math/3debd067ce6a4ffa.svg" alt="\text{sin}\,x=" style="width:3.280em;height:0.662em;vertical-align:-0.020em"><img class="math math-inline" src="../math/fe921242a752c5f2.svg" alt="1-\frac{x^{3}}{3!}+\ldots" style="width:4.871em;height:1.354em;vertical-align:-0.359em">. But that means that the sine of elementary trigonometry and that of higher trigonometry are _different_ concepts. If we give them the same name, there is indeed a good reason for this: the second concept includes the multiplicity of the first. But for the system of elementary trigonometry the second proposition has _no_ sense, and the question whether sin x = 1 ‒ etc. is of course also senseless here.
+If I know the rules of elementary trigonometry, I can check the proposition sin 2x = 2 sin x․cos x, but not the proposition <img class="math math-inline" src="../math/ts-209-73-sine.svg" alt="\text{sin}\,x=1-\frac{x^{3}}{3!}+\ldots" style="width:8.151em;height:1.354em;vertical-align:-0.359em">. But that means that the sine of elementary trigonometry and that of higher trigonometry are _different_ concepts. If we give them the same name, there is indeed a good reason for this: the second concept includes the multiplicity of the first. But for the system of elementary trigonometry the second proposition has _no_ sense, and the question whether sin x = 1 ‒ etc. is of course also senseless here.
 
 ### [Ts-209](/ts-209/#73.5) <span class="fac">[73\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/73.webp)</span>
 
@@ -2490,7 +2499,7 @@ If I had a method for separating equations that have a solution from those that 
 
 ### [Ts-209](/ts-209/#76.1) <span class="fac">[76\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/76.webp)</span>
 
-I can ask “what solution does the equation x² = 2x have”, but I cannot ask “does it have a solution”. For what would it look like if it did not have one? Only when I know what is the case if a proposition is false does it have a sense. – But what if that other case were, say, that of the equation “(∃x)․ x² ‒ 2x ‒ x(x ‒ 2) = 0”? Then the proposition (∃x)․x² = 2x would indeed have sense, and its proof would be that the rules do not allow the sides to be cancelled against each other. To the question “is there a solution to the equation <img class="math math-inline math-stacked" src="../math/3f826c7e2b1ffcc9.svg" alt="{x}^{n}+" style="width:2.181em;height:0.754em;vertical-align:-0.050em"><img class="math math-inline math-stacked" src="../math/a299f43f932daf4f.svg" alt="ax^{n-1}+…+" style="width:5.580em;height:0.904em;vertical-align:-0.050em"><img class="math math-inline math-stacked" src="../math/1c0fb76ee73b937d.svg" alt="z=" style="width:1.760em;height:0.493em;vertical-align:-0.011em"><img class="math math-inline math-stacked" src="../math/b0a57811ee859764.svg" alt="0" style="width:0.500em;height:0.709em;vertical-align:-0.020em">?” one can always reply with the question “as opposed to what?”.
+I can ask “what solution does the equation x² = 2x have”, but I cannot ask “does it have a solution”. For what would it look like if it did not have one? Only when I know what is the case if a proposition is false does it have a sense. – But what if that other case were, say, that of the equation “(∃x)․ x² ‒ 2x ‒ x(x ‒ 2) = 0”? Then the proposition (∃x)․x² = 2x would indeed have sense, and its proof would be that the rules do not allow the sides to be cancelled against each other. To the question “is there a solution to the equation <img class="math math-inline" src="../math/ts-209-76-polynomial.svg" alt="{x}^{n}+ax^{n-1}+…+z=0" style="width:10.020em;height:0.904em;vertical-align:-0.050em">?” one can always reply with the question “as opposed to what?”.
 
 ### [Ts-209](/ts-209/#76.2) <span class="fac">[76\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/76.webp)</span>
 
@@ -2670,7 +2679,7 @@ The concept “prime number” is the general form of testing a number for the p
 
 ### [Ts-209](/ts-209/#81.5) <span class="fac">[81\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/81.webp)</span>
 
-<span class="series-number">162</span> What kind of discovery was Scheffer’s discovery that p․ ⌵ ․q and non-p can be expressed by means of p ❘ q? – One had no method of searching for p ❘ q, and if one found one today, that could make no difference. What was it that we did not know before the discovery? It was not something we did not know, but something we were not acquainted with. One sees this very clearly if one imagines the objection being raised that p ❘ p is not at all what non-p says. The answer, of course, is that all that matters is that the system p ❘ q etc. has the requisite multiplicity. So Scheffer found a symbolic system that has the requisite multiplicity. Is it a search if I am not acquainted with Scheffer’s system and say that I would like to construct a system with only _one_ logical constant? No! After all, the systems are not in a _single_ space, so that I could say: There are systems with 3 and 2 logical constants and now I am trying to reduce the number of constants _in the same way_. Here there is no _same way_.
+<span class="series-number">162</span> What kind of discovery was Scheffer’s discovery that p․ ⌵ ․q and non‑p can be expressed by means of p ❘ q? – One had no method of searching for p ❘ q, and if one found one today, that could make no difference. What was it that we did not know before the discovery? It was not something we did not know, but something we were not acquainted with. One sees this very clearly if one imagines the objection being raised that p ❘ p is not at all what non‑p says. The answer, of course, is that all that matters is that the system p ❘ q etc. has the requisite multiplicity. So Scheffer found a symbolic system that has the requisite multiplicity. Is it a search if I am not acquainted with Scheffer’s system and say that I would like to construct a system with only _one_ logical constant? No! After all, the systems are not in a _single_ space, so that I could say: There are systems with 3 and 2 logical constants and now I am trying to reduce the number of constants _in the same way_. Here there is no _same way_.
 
 ### [Ts-209](/ts-209/#81.6) <span class="fac">[81\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/81.webp)</span>
 
@@ -2714,7 +2723,7 @@ What is striking about proof by recursion is above all that what it purports to 
 
 ### [Ts-209](/ts-209/#82.8) <span class="fac">[82\[8\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/82.webp)</span>
 
-The proof shows that from the form 1) “A(c)”, by means of the rule 2) “A(1)”, the form “A(c + 1)” follows. Or, what amounts to the same thing, the form can be transformed into “(a + b) + (c + 1)” with the help of rules 1) and 2). “a + (b) + (c + 1))”
+The proof shows that from the form 1) “A(c)”, by means of the rule 2) “A(1)”, the form “A(c + 1)” follows. Or, what amounts to the same thing, the form “a + (b + (c + 1))” can be transformed into “(a + b) + (c + 1)” with the help of rules 1) and 2).
 
 That is the whole reality of the proof. Everything else and the whole usual interpretation lie in the possibility of its application. And the usual error lies in confusing the extension of its application with what it actually contains.
 
@@ -2744,7 +2753,7 @@ Can there be no proof that merely shows that every multiplication in the decimal
 
 ### [Ts-209](/ts-209/#83.4) <span class="fac">[83\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/83.webp)</span>
 
-It would have to be analogous to a proof that adding forms (1 + 1) + 1) etc. always produces numerals of this form again. Now can one prove that? The proof evidently lies in the rule for adding such expressions, i.e. in the definition and in nothing else. After all, to the question this proof is supposed to answer one could also say: Well, what _is_ the addition supposed to yield?
+It would have to be analogous to a proof that adding forms ((1 + 1) + 1) etc. always produces numerals of this form again. Now can one prove that? The proof evidently lies in the rule for adding such expressions, i.e. in the definition and in nothing else. After all, to the question this proof is supposed to answer one could also say: Well, what _is_ the addition supposed to yield?
 
 ### [Ts-209](/ts-209/#83.5) <span class="fac">[83\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/83.webp)</span>
 
@@ -2758,7 +2767,7 @@ In what sense, then, can one call such an instruction directing one to proofs th
 
 I know a proof with endless possibility, which, e.g., starts with “A(1)” and goes on through “A(2)” etc. etc. The “recursive proof” is the general form of progression in this series. But it must itself prove something, after all, for it actually saves me having to prove each proposition of the form “A(7)”. But how could it have proved this proposition? Evidently it points along that series of proofs.
 
-<img class="math math-block math-drawing" src="../math/863a2a663ae92481.svg" alt="a+(b+(x+d)) = (a+(b+x))+d = ((a+b)+x)+d = (a+b)+(x+d); below it a+(b+((x+d)+d)) = (a+(b+(x+d)))+d = ((a+b)+(x+d))+d = (a+b)+((x+d)+d); one arrow runs from x+d in the first term of the upper row to x+d in the second term of the lower row, another from the last term of the upper row to x+d in the third term of the lower row" style="display:block;width:44.022em;height:4.150em">
+<img class="math math-block math-drawing" src="../math/209,83-1.svg" alt="a+(b+(x+d)) = (a+(b+x))+d = ((a+b)+x)+d = (a+b)+(x+d); below it a+(b+((x+d)+d)) = (a+(b+(x+d)))+d = ((a+b)+(x+d))+d = (a+b)+((x+d)+d); one arrow runs from x+d in the first term of the upper row to x+d in the second term of the lower row, another from the last term of the upper row to x+d in the third term of the lower row" style="display:block;width:44.022em;height:4.150em">
 
 This is a piece of the spiral taken from the middle. x holds the place open for what only emerges as it is developed.
 
@@ -2908,7 +2917,7 @@ An algebraic proposition acquires arithmetical meaning only when we substitute n
 
 ### [Ts-209](/ts-209/#87.6) <span class="fac">[87\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/87.webp)</span>
 
-(Е 24x)․Fx & (Е 18x)․Gx & Ind:⊃: (Е 24 + 18x)․Fx․ ⌵ ․Gx How do I know that this is so if I have not introduced the concept of addition in connection with this application? I can arrive at this proposition only through induction. I.e. to the general proposition – or rather, the tautology – (Еnx)․Fx & (Еmx)․Gx & Ind :⊃: (Е n + m x)․Fx․ ⌵ ․Gx there corresponds an induction, and this induction is the proof of the proposition above, “(Е 24x)․ etc.”, even before we have actually calculated 24 + 18 and tested whether it is a tautology.
+(Е 24x)․Fx & (Е 18x)․Gx & Ind:⊃: (Е 24 + 18x)․Fx․ ⌵ ․Gx How do I know that this is so if I have not introduced the concept of addition in connection with this application? I can arrive at this proposition only through induction. I.e. to the general proposition – or rather, the tautology – (Еnx)․Fx & (Еmx)․Gx & Ind :⊃: (Е n + m x)․Fx․ ⌵ ․Gx there corresponds an induction, and this induction is the proof of the proposition above, “(Е 24x)․ etc.”, even before we have actually calculated 24 + 18 and tested whether it is a tautology.
 
 ### [Ts-209](/ts-209/#87.7) <span class="fac">[87\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/87.webp)</span>
 
@@ -2920,7 +2929,7 @@ If the proof that every equation has a root is a recursive proof, then that mean
 
 ### [Ts-209](/ts-209/#87.9) <span class="fac">[87\[9\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/87.webp)</span>
 
-<span class="series-number">169</span> If I want to know what “<img class="math math-inline math-stacked" src="../math/5ec33aaee1979a57.svg" alt="1:3=0{,}\dot{3}" style="width:4.371em;height:1.149em;vertical-align:-0.155em">” means, then a relevant question is: “How can I know that?” For the proof comes in answer to this “how”, and I know no more than it shows.
+<span class="series-number">169</span> If I want to know what “<img class="math math-inline math-stacked" src="../math/209,87-1.svg" alt="1:3=0{,}\dot{3}" style="width:4.371em;height:1.149em;vertical-align:-0.155em">” means, then a relevant question is: “How can I know that?” For the proof comes in answer to this “how”, and I know no more than it shows.
 
 ### [Ts-209](/ts-209/#88.1) <span class="fac">[88\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/88.webp)</span>
 
@@ -2936,7 +2945,7 @@ Is it not that alone that I cannot reflect in the algebraic proposition?
 
 ### [Ts-209](/ts-209/#88.4) <span class="fac">[88\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/88.webp)</span>
 
-An equation can be proved only by reducing it to equations. The last equations in this process are definitions. If an equation cannot be reduced to other equations, it is a definition. An induction cannot justify an equation. Hence, for example, the introduction of the notation <img class="math math-inline math-stacked" src="../math/7bac758f57469ad8.svg" alt="\dot{3}" style="width:0.500em;height:1.014em;vertical-align:-0.020em"> cannot relate to the induction of which it seems to be the sign. It must be similar to the relation of “A(c)” to its proof by induction. Or rather, it presumably relates to the mere facts of the induction, but not to the generality that is its proper sense.
+An equation can be proved only by reducing it to equations. The last equations in this process are definitions. If an equation cannot be reduced to other equations, it is a definition. An induction cannot justify an equation. Hence, for example, the introduction of the notation <img class="math math-inline math-stacked" src="../math/209,88-1.svg" alt="\dot{3}" style="width:0.500em;height:1.014em;vertical-align:-0.020em"> cannot relate to the induction of which it seems to be the sign. It must be similar to the relation of “A(c)” to its proof by induction. Or rather, it presumably relates to the mere facts of the induction, but not to the generality that is its proper sense.
 
 ### [Ts-209](/ts-209/#88.5) <span class="fac">[88\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/88.webp)</span>
 
@@ -3024,7 +3033,7 @@ It does not say “among _all_ the points there is only one at which it intersec
 
 ### [Ts-209](/ts-209/#90.5) <span class="fac">[90\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/90.webp)</span>
 
-<span class="series-number">173</span> But what then of a proper – not amorphous – explanation of <img class="math math-inline math-stacked" src="../math/698437a0444fd117.svg" alt="{R}&#95;{&#42;}" style="width:1.133em;height:0.807em;vertical-align:-0.115em">? Here I do need “(n) …”. In this case this expression seems to be permissible. But “(∃x)․Fx” also says “there are a number of x that satisfy Fx”, and yet the expression “(∃x)․Fx” must not presuppose the totality of numbers.
+<span class="series-number">173</span> But what then of a proper – not amorphous – explanation of <img class="math math-inline math-stacked" src="../math/209,90-1.svg" alt="{R}&#95;{&#42;}" style="width:1.133em;height:0.807em;vertical-align:-0.115em">? Here I do need “(n) …”. In this case this expression seems to be permissible. But “(∃x)․Fx” also says “there are a number of x that satisfy Fx”, and yet the expression “(∃x)․Fx” must not presuppose the totality of numbers.
 
 ### [Ts-209](/ts-209/#90.6) <span class="fac">[90\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/90.webp)</span>
 
@@ -3036,7 +3045,7 @@ But is it unthinkable that I should know that someone is my ancestor but have _n
 
 ### [Ts-209](/ts-209/#90.8) <span class="fac">[90\[8\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/90.webp)</span>
 
-But how does the sentence “F is satisfied by as many objects as ψ” read? One would think: “(∃n):(Е nx)․Fx․(Е nx) ψx”.
+But how does the sentence “F is satisfied by as many objects as ψ” read? One would think: “(∃n):(Е nx)․Fx․(Е nx) ψx”.
 
 ### [Ts-209](/ts-209/#91.1) <span class="fac">[91\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/91.webp)</span>
 
@@ -3128,15 +3137,15 @@ But I can establish that after all – or it can be established after all – if
 
 ### [Ts-209](/ts-209/#93.4) <span class="fac">[93\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/93.webp)</span>
 
-“(x)․x² = x + x” seems to be false because examining the equation yields <img class="math math-inline" src="../math/bb4e9d8588d7a3d7.svg" alt="x=\left(\stack{0}{2}\right)" style="width:3.471em;height:1.410em;vertical-align:-0.455em">, not that the two sides cancel out. Trying to substitute 3, for example, also yields the general result – (∃x)․x² ≠ 2x – and must therefore itself coincide with the general method in so far as its result coincides with that of the general solution.
+“(x)․x² = x + x” seems to be false because examining the equation yields <img class="math math-inline" src="../math/209,93-1.svg" alt="x=\left(\stack{0}{2}\right)" style="width:3.471em;height:1.410em;vertical-align:-0.455em">, not that the two sides cancel out. Trying to substitute 3, for example, also yields the general result – (∃x)․x² ≠ 2x – and must therefore itself coincide with the general method in so far as its result coincides with that of the general solution.
 
 ### [Ts-209](/ts-209/#93.5) <span class="fac">[93\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/93.webp)</span>
 
-If the equation x² + 2x + 2 = 0 yields x = ‒ 1 ± <img class="math math-inline" src="../math/1ed7c7c63b0e50f8.svg" alt="\sqrt{-1}" style="width:1.993em;height:1.210em;vertical-align:-0.185em"> according to the rules of algebra, that is quite all right as long as we do not want the rules for x to accord with the rules for the real numbers. In that case the result of the algebraic calculation means that the equation has no solution.
+If the equation x² + 2x + 2 = 0 yields x = ‒ 1 ± <img class="math math-inline" src="../math/209,93-2.svg" alt="\sqrt{-1}" style="width:1.993em;height:1.210em;vertical-align:-0.185em"> according to the rules of algebra, that is quite all right as long as we do not want the rules for x to accord with the rules for the real numbers. In that case the result of the algebraic calculation means that the equation has no solution.
 
 ### [Ts-209](/ts-209/#93.6) <span class="fac">[93\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/93.webp)</span>
 
-My difficulty is this: When I solve equations according to the rules in the domain of real numbers, rational numbers, or integers, in certain cases I arrive at apparent nonsense. Now if this happens: Am I to say that this proves that the original equation was nonsensical? So that only after I had finished applying the rules could I see whether it was nonsensical or had sense?! Must it not rather be put like this: The result of the apparently nonsensical equation does show something about the general form and does indeed connect the forbidden equation with ones that have a normal solution. The solution always shows how far the abnormal solution is from the normal one. If, e.g., <img class="math math-inline" src="../math/1ed7c7c63b0e50f8.svg" alt="\sqrt{-1}" style="width:1.993em;height:1.210em;vertical-align:-0.185em"> is the result, I know that <img class="math math-inline" src="../math/1ed7c7c63b0e50f8.svg" alt="\sqrt{-1}" style="width:1.993em;height:1.210em;vertical-align:-0.185em"> ÷ 1 would already be a normal root. The continuity, the connection with the normal solution, is not broken. Would that mean that the concept of imaginary numbers is already presupposed in the concept of real numbers as we represent it by our symbolism and its rules? That would be rather like saying of the straight line g that it falls short of intersecting the circle by a, instead of simply saying that it does not intersect it. One could say “it fails to intersect it by a certain amount” and would thereby represent its continuity with normal intersection. “It misses it by a definite amount”.
+My difficulty is this: When I solve equations according to the rules in the domain of real numbers, rational numbers, or integers, in certain cases I arrive at apparent nonsense. Now if this happens: Am I to say that this proves that the original equation was nonsensical? So that only after I had finished applying the rules could I see whether it was nonsensical or had sense?! Must it not rather be put like this: The result of the apparently nonsensical equation does show something about the general form and does indeed connect the forbidden equation with ones that have a normal solution. The solution always shows how far the abnormal solution is from the normal one. If, e.g., <img class="math math-inline" src="../math/209,93-2.svg" alt="\sqrt{-1}" style="width:1.993em;height:1.210em;vertical-align:-0.185em"> is the result, I know that <img class="math math-inline" src="../math/ts-209-93-radical.svg" alt="\sqrt{-1}\div 1" style="width:3.697em;height:1.210em;vertical-align:-0.185em"> would already be a normal root. The continuity, the connection with the normal solution, is not broken. Would that mean that the concept of imaginary numbers is already presupposed in the concept of real numbers as we represent it by our symbolism and its rules? That would be rather like saying of the straight line g that it falls short of intersecting the circle by a, instead of simply saying that it does not intersect it. One could say “it fails to intersect it by a certain amount” and would thereby represent its continuity with normal intersection. “It misses it by a definite amount”.
 
 ### [Ts-209](/ts-209/#94.1) <span class="fac">[94\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/94.webp)</span>
 
@@ -3254,7 +3263,7 @@ What in arithmetic is analogous to the geometrical process of bisection? It must
 
 ### [Ts-209](/ts-209/#96.9) <span class="fac">[96\[9\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/96.webp)</span>
 
-Specifically, it would correspond to the endless process of choosing between 0 and 1 in an infinite binary fraction <img class="math math-inline" src="../math/91d49bb8e3d67ac9-en.svg" alt="0{\cdot}\stack{000}{111}…\;\text{to infinity}" style="width:7.926em;height:1.278em;vertical-align:-0.347em">. The law would read here, “you must put 0 or 1 at each step ad infinitum, each gives a law, each a different one”.
+Specifically, it would correspond to the endless process of choosing between 0 and 1 in an infinite binary fraction <img class="math math-inline" src="../math/209,96-1-en.svg" alt="0{\cdot}\stack{000}{111}…\;\text{to infinity}" style="width:7.926em;height:1.278em;vertical-align:-0.347em">. The law would read here, “you must put 0 or 1 at each step ad infinitum, each gives a law, each a different one”.
 
 ### [Ts-209](/ts-209/#96.10) <span class="fac">[96\[10\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/96.webp)</span>
 
@@ -3266,7 +3275,7 @@ What is arithmetical about the process of tossing is not the actual result but t
 
 ### [Ts-209](/ts-209/#97.2) <span class="fac">[97\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/97.webp)</span>
 
-If I indicate a law like this “0˙001001001… ad inf.”, what I want to show is not the finite series as a specimen of a part of an infinite one, but the kind of regularity that can be gathered from it. But from <img class="math math-inline math-stacked" src="../math/5e3ab2487848b048.svg" alt="0{\cdot}\stack{00}{11}…" style="width:2.754em;height:1.278em;vertical-align:-0.347em"> I gather _no_ law at all, but precisely the lack of a law. Unless perhaps it is the law that only “0” and “1”, and no other signs, represent the results of the particular laws.
+If I indicate a law like this “0˙001001001… ad inf.”, what I want to show is not the finite series as a specimen of a part of an infinite one, but the kind of regularity that can be gathered from it. But from <img class="math math-inline math-stacked" src="../math/209,97-1.svg" alt="0{\cdot}\stack{00}{11}…" style="width:2.754em;height:1.278em;vertical-align:-0.347em"> I gather _no_ law at all, but precisely the lack of a law. Unless perhaps it is the law that only “0” and “1”, and no other signs, represent the results of the particular laws.
 
 ### [Ts-209](/ts-209/#97.3) <span class="fac">[97\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/97.webp)</span>
 
@@ -3350,7 +3359,7 @@ My view, however, is this: One can only ever lay finite series side by side and 
 
 ### [Ts-209](/ts-209/#99.6) <span class="fac">[99\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/99.webp)</span>
 
-<span class="series-number">182</span> <img class="math math-block math-display" src="../math/3c8c61a4173b9e0d.svg" alt="\overset{\scriptstyle 5\to 3}{\sqrt{2}}" style="display:block;width:1.358em;height:1.997em"> One would like to say that the individual digits are always only the results, the bark of the fully grown tree. What matters, or what something new can still grow from, is inside the trunk, where the forces that drive the growth are. A change to the outside does not change the tree at all. To change it one must go into the still living trunk.
+<span class="series-number">182</span> <img class="math math-block math-display" src="../math/209,99-1.svg" alt="\overset{\scriptstyle 5\to 3}{\sqrt{2}}" style="display:block;width:1.358em;height:1.997em"> One would like to say that the individual digits are always only the results, the bark of the fully grown tree. What matters, or what something new can still grow from, is inside the trunk, where the forces that drive the growth are. A change to the outside does not change the tree at all. To change it one must go into the still living trunk.
 
 ### [Ts-209](/ts-209/#99.7) <span class="fac">[99\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/99.webp)</span>
 
@@ -3370,11 +3379,11 @@ The rules for the digits belong at the beginning, as preparation for the express
 
 ### [Ts-209](/ts-209/#100.2) <span class="fac">[100\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/100.webp)</span>
 
-One could then also put it quite naively like this: I understand what <img class="math math-inline" src="../math/c0c884846c50b6a7.svg" alt="{}&#95;{4}\sqrt{2\text{'}}" style="width:1.948em;height:1.210em;vertical-align:-0.154em"> means, but not √2', since √2 has no digits at all, so I cannot replace any of them with others.
+One could then also put it quite naively like this: I understand what <img class="math math-inline math-drawing" src="../math/root-stage-prime-four.svg" alt="{}&#95;{4}\sqrt{2\text{'}}" style="width:1.700em;height:2.100em;vertical-align:-0.995em"> means, but not <img class="math math-inline" src="../math/root-prime-two.svg" alt="\sqrt{2\text{'}}" style="width:1.511em;height:1.210em;vertical-align:-0.154em">, since √2 has no digits at all, so I cannot replace any of them with others.
 
 ### [Ts-209](/ts-209/#100.3) <span class="fac">[100\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/100.webp)</span>
 
-What about ⅐ (5→3)? Of course <img class="math math-inline math-stacked" src="../math/6629053a26a90bda.svg" alt="0{,}14283\dot{7}" style="width:3.750em;height:1.149em;vertical-align:-0.155em"> is not an infinite extension but again an infinite rule by means of which an extension can be formed. But it is the sort of rule that can, so to speak, digest the “(5→3)”.
+What about ⅐ (5→3)? Of course <img class="math math-inline math-stacked" src="../math/209,100-1.svg" alt="0{,}14283\dot{7}" style="width:3.750em;height:1.149em;vertical-align:-0.155em"> is not an infinite extension but again an infinite rule by means of which an extension can be formed. But it is the sort of rule that can, so to speak, digest the “(5→3)”.
 
 ### [Ts-209](/ts-209/#100.4) <span class="fac">[100\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/100.webp)</span>
 
@@ -3450,7 +3459,7 @@ We call the approach of x² to 2 the approach of x to √2.
 
 ### [Ts-209](/ts-209/#101.10) <span class="fac">[101\[10\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/101.webp)</span>
 
-<span class="series-number">186</span> The letter π stands for a law. The sign π' means nothing if the law for π makes no mention of a 7 that one can replace with a 3. The same applies, by analogy, to <img class="math math-inline" src="../math/eb3720d1fe462a7f.svg" alt="\stack{\sqrt{2}}{\scriptstyle 3\to 5}" style="width:1.598em;height:1.542em;vertical-align:-0.359em;margin:-0.103em 0 -0.000em">. (By contrast, <img class="math math-inline" src="../math/3f18560b534eafd8.svg" alt="\stack{\sqrt{2}}{\scriptstyle 2\to 5}" style="width:1.598em;height:1.542em;vertical-align:-0.359em;margin:-0.103em 0 -0.000em"> could mean √5.)
+<span class="series-number">186</span> The letter π stands for a law. The sign π' means nothing if the law for π makes no mention of a 7 that one can replace with a 3. The same applies, by analogy, to <img class="math math-inline" src="../math/209,101-1.svg" alt="\stack{\sqrt{2}}{\scriptstyle 3\to 5}" style="width:1.598em;height:1.542em;vertical-align:-0.359em;margin:-0.103em 0 -0.000em">. (By contrast, <img class="math math-inline" src="../math/209,101-2.svg" alt="\stack{\sqrt{2}}{\scriptstyle 2\to 5}" style="width:1.598em;height:1.542em;vertical-align:-0.359em;margin:-0.103em 0 -0.000em"> could mean √5.)
 
 ### [Ts-209](/ts-209/#101.11) <span class="fac">[101\[11\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/101.webp)</span>
 
@@ -3474,7 +3483,7 @@ It is clear that if I could apply x', all doubts about its warrant would be remo
 
 ### [Ts-209](/ts-209/#102.6) <span class="fac">[102\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/102.webp)</span>
 
-Even if I did not already know the rule for forming √2 and took <img class="math math-block math-display" src="../math/d60bf41518ce09ce.svg" alt="\overset{{\scriptstyle 7→3}}{\sqrt{2}}" style="display:block;width:1.358em;height:1.997em"> to be the primary rule, I would still ask: What is the point of this curious ceremony of replacing 7 with 3? Is 7 perhaps taboo, so that one is not allowed to write it down? For replacing 7 with 3 adds nothing at all to the law and is not an arithmetical operation in this system at all.
+Even if I did not already know the rule for forming √2 and took <img class="math math-inline" src="../math/209,102-1.svg" alt="\overset{{\scriptstyle 7→3}}{\sqrt{2}}" style="width:1.358em;height:1.997em;vertical-align:-0.164em"> to be the primary rule, I would still ask: What is the point of this curious ceremony of replacing 7 with 3? Is 7 perhaps taboo, so that one is not allowed to write it down? For replacing 7 with 3 adds nothing at all to the law and is not an arithmetical operation in this system at all.
 
 ### [Ts-209](/ts-209/#102.7) <span class="fac">[102\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/102.webp)</span>
 
@@ -3494,9 +3503,9 @@ What I mean might be expressed by saying that for a real number a construction, 
 
 ### [Ts-209](/ts-209/#103.1) <span class="fac">[103\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/103.webp)</span>
 
-<span class="series-number">187</span> <img class="math math-block" src="../math/44e0bc1b19e2ae3d.svg" alt="\begin{array}{l} {\cdot}10:3=0{,}3 \\ \phantom{{\cdot}1}10 \end{array}" style="display:block;width:6.151em;height:2.650em">
+<span class="series-number">187</span> <img class="math math-block" src="../math/209,103-1.svg" alt="\begin{array}{l} {\cdot}10:3=0{,}3 \\ \phantom{{\cdot}1}10 \end{array}" style="display:block;width:6.151em;height:2.650em">
 
-What I actually see and express by <img class="math math-inline math-stacked" src="../math/7bac758f57469ad8.svg" alt="\dot{3}" style="width:0.500em;height:1.014em;vertical-align:-0.020em"> is that the circle closes. <img class="math math-inline math-stacked" src="../math/7bac758f57469ad8.svg" alt="\dot{3}" style="width:0.500em;height:1.014em;vertical-align:-0.020em"> does not mean “nothing but 3s occur”, but “a 3 must occur again and again”.
+What I actually see and express by <img class="math math-inline math-stacked" src="../math/209,103-2.svg" alt="\dot{3}" style="width:0.500em;height:1.014em;vertical-align:-0.020em"> is that the circle closes. <img class="math math-inline math-stacked" src="../math/209,103-2.svg" alt="\dot{3}" style="width:0.500em;height:1.014em;vertical-align:-0.020em"> does not mean “nothing but 3s occur”, but “a 3 must occur again and again”.
 
 ### [Ts-209](/ts-209/#103.2) <span class="fac">[103\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/103.webp)</span>
 
@@ -3536,7 +3545,7 @@ Arithmetical operations use the decimal system only as a means to an end; the ru
 
 ### [Ts-209](/ts-209/#104.1) <span class="fac">[104\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/104.webp)</span>
 
-A general rule of operation derives its generality from the generality of the change it produces in the numbers. This is why x' will not do as a general rule of operation: the result of a x'b depends not only on the essence of the numbers a and b; the decimal system also comes into play. Now of course it would not matter if this system were taken as a further constant underlying the operation <img class="math math-inline" src="../math/8a854810f340f667.svg" alt="\left(\Sigma\,\frac{1}{10^{n}}\right)" style="width:3.343em;height:1.278em;vertical-align:-0.393em"> and one can presumably find an operation that corresponds to x' and then has not only a and b but also the decimal system as its _object_. This operation will be written in a number system that withdraws into the role of servant and _of which_ there is no mention in the operation.
+A general rule of operation derives its generality from the generality of the change it produces in the numbers. This is why x' will not do as a general rule of operation: the result of a x'b depends not only on the essence of the numbers a and b; the decimal system also comes into play. Now of course it would not matter if this system were taken as a further constant underlying the operation <img class="math math-inline" src="../math/209,104-1.svg" alt="\left(\Sigma\,\frac{1}{10^{n}}\right)" style="width:3.343em;height:1.278em;vertical-align:-0.393em"> and one can presumably find an operation that corresponds to x' and then has not only a and b but also the decimal system as its _object_. This operation will be written in a number system that withdraws into the role of servant and _of which_ there is no mention in the operation.
 
 ### [Ts-209](/ts-209/#104.2) <span class="fac">[104\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/104.webp)</span>
 
@@ -3552,7 +3561,7 @@ It is like this: The number π is represented in the decimal system. One cannot 
 
 ### [Ts-209](/ts-209/#104.5) <span class="fac">[104\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/104.webp)</span>
 
-<span class="series-number">189</span> But what about a law <img class="math math-inline math-stacked" src="../math/0736b9852fe374ed.svg" alt="\Sigma\frac{1}{{10}^{p}}" style="width:2.166em;height:1.278em;vertical-align:-0.393em"> (where p runs through the series of prime numbers), or the case where p runs through the series of integers, except those for which Fermat’s proposition does not hold? – Do these instructions determine real numbers?
+<span class="series-number">189</span> But what about a law <img class="math math-inline math-stacked" src="../math/209,104-2.svg" alt="\Sigma\frac{1}{{10}^{p}}" style="width:2.166em;height:1.278em;vertical-align:-0.393em"> (where p runs through the series of prime numbers), or the case where p runs through the series of integers, except those for which Fermat’s proposition does not hold? – Do these instructions determine real numbers?
 
 ### [Ts-209](/ts-209/#104.6) <span class="fac">[104\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/104.webp)</span>
 
@@ -3564,11 +3573,11 @@ A proof proves what it proves, and no more.
 
 ### [Ts-209](/ts-209/#104.8) <span class="fac">[104\[8\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/104.webp)</span>
 
-The number F wants to use the spiral <img class="math math-inline" src="../math/87037e7d4414fb0e.svg" alt="\mathrm{S}\,\frac{1}{10^{n}}" style="width:2.176em;height:1.278em;vertical-align:-0.393em"> and then select turns of that spiral according to a principle. But this principle does not belong to the spiral. If I imagine turns of the spiral <img class="math math-inline" src="../math/c39d8db9a30639f0.svg" alt="\frac{1}{10^{0}}" style="width:1.456em;height:1.381em;vertical-align:-0.496em">, <img class="math math-inline" src="../math/5624fcf1801a306e.svg" alt="\frac{1}{10^{0}}+\frac{1}{10^{1}}" style="width:4.116em;height:1.384em;vertical-align:-0.499em">, etc., written down, then F makes a remark on each turn, confirming it or crossing it out; thus making a selection _whose law we do not know_.
+The number F wants to use the spiral <img class="math math-inline" src="../math/ts-209-104-spiral.svg" alt="\Sigma\,\frac{1}{10^{n}}" style="width:2.361em;height:1.278em;vertical-align:-0.393em"> and then select turns of that spiral according to a principle. But this principle does not belong to the spiral. If I imagine turns of the spiral <img class="math math-inline" src="../math/209,104-3.svg" alt="\frac{1}{10^{0}}" style="width:1.456em;height:1.381em;vertical-align:-0.496em">, <img class="math math-inline" src="../math/209,104-4.svg" alt="\frac{1}{10^{0}}+\frac{1}{10^{1}}" style="width:4.116em;height:1.384em;vertical-align:-0.499em">, etc., written down, then F makes a remark on each turn, confirming it or crossing it out; thus making a selection _whose law we do not know_.
 
 ### [Ts-209](/ts-209/#105.1) <span class="fac">[105\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/105.webp)</span>
 
-This is also how the paradox arises that it becomes nonsensical to ask whether F = 0,11. For the assumption of F rests after all on the assumption of a law, an infinite law, according to which the numbers in Fermat’s formula behave. – But what does the infinity of the law mean to us? Only induction. And where does that lie here? In the infinite possibility of the exponent n in <img class="math math-inline math-stacked" src="../math/5a51e41ce7b43b19.svg" alt="{x}^{n}+{y}^{n}={z}^{n}" style="width:5.393em;height:0.980em;vertical-align:-0.276em">, that is, in the infinite possibility of making trials. But for us this is worth no more than the infinite possibility of throwing dice, since we know of no law to which the _results_ of these trials correspond.
+This is also how the paradox arises that it becomes nonsensical to ask whether F = 0,11. For the assumption of F rests after all on the assumption of a law, an infinite law, according to which the numbers in Fermat’s formula behave. – But what does the infinity of the law mean to us? Only induction. And where does that lie here? In the infinite possibility of the exponent n in <img class="math math-inline math-stacked" src="../math/209,105-1.svg" alt="{x}^{n}+{y}^{n}={z}^{n}" style="width:5.393em;height:0.980em;vertical-align:-0.276em">, that is, in the infinite possibility of making trials. But for us this is worth no more than the infinite possibility of throwing dice, since we know of no law to which the _results_ of these trials correspond.
 
 ### [Ts-209](/ts-209/#105.2) <span class="fac">[105\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/105.webp)</span>
 
@@ -3576,7 +3585,7 @@ There is a law there already (and hence an arithmetical interest too), but it do
 
 ### [Ts-209](/ts-209/#105.3) <span class="fac">[105\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/105.webp)</span>
 
-So does it make no sense, even when Fermat’s proposition has been proved, to say that <img class="math math-inline math-stacked" src="../math/ec4035b37d458010.svg" alt="F=0{,}11\dot{0}" style="width:4.122em;height:1.149em;vertical-align:-0.155em">? (If, say, I read about it in the newspaper.)
+So does it make no sense, even when Fermat’s proposition has been proved, to say that <img class="math math-inline math-stacked" src="../math/209,105-2.svg" alt="F=0{,}11\dot{0}" style="width:4.122em;height:1.149em;vertical-align:-0.155em">? (If, say, I read about it in the newspaper.)
 
 ### [Ts-209](/ts-209/#105.4) <span class="fac">[105\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/105.webp)</span>
 
@@ -3588,7 +3597,7 @@ Only what I see is a law; not what I _describe_. I think that alone prevents me 
 
 ### [Ts-209](/ts-209/#105.6) <span class="fac">[105\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/105.webp)</span>
 
-<span class="series-number">190</span> Here we keep coming up against something one might call an “arithmetical experiment”. What comes out is determined by what is given, but I cannot see _how_ it is determined by it. (Rather as it is, for example, with the occurrence of 7 in π.) That is how prime numbers too come out of the method of searching for them, as results of an experiment. I can satisfy myself that 7 is a prime number, but I do not see the connection between it and the condition to which it corresponds. – I have merely found it, not generated it. I search for it, but do not generate it. I do see a law in the rule that teaches me how to find prime numbers, but not in the numbers that come out of it. So it is not as in <img class="math math-inline math-stacked" src="../math/49e3b8ba6e53fecc.svg" alt="+\frac{1}{1!},-\frac{1}{3!},+\frac{1}{5!}" style="width:6.084em;height:1.244em;vertical-align:-0.359em">, etc., where I see a law _in the numbers_.
+<span class="series-number">190</span> Here we keep coming up against something one might call an “arithmetical experiment”. What comes out is determined by what is given, but I cannot see _how_ it is determined by it. (Rather as it is, for example, with the occurrence of 7 in π.) That is how prime numbers too come out of the method of searching for them, as results of an experiment. I can satisfy myself that 7 is a prime number, but I do not see the connection between it and the condition to which it corresponds. – I have merely found it, not generated it. I search for it, but do not generate it. I do see a law in the rule that teaches me how to find prime numbers, but not in the numbers that come out of it. So it is not as in <img class="math math-inline math-stacked" src="../math/209,105-3.svg" alt="+\frac{1}{1!},-\frac{1}{3!},+\frac{1}{5!}" style="width:6.084em;height:1.244em;vertical-align:-0.359em">, etc., where I see a law _in the numbers_.
 
 ### [Ts-209](/ts-209/#105.7) <span class="fac">[105\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/105.webp)</span>
 
@@ -3644,7 +3653,7 @@ The expansion proper is precisely the method of comparison with the rational num
 
 ### [Ts-209](/ts-209/#107.2) <span class="fac">[107\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/107.webp)</span>
 
-<span class="series-number">193</span> If I say that <img class="math math-inline math-stacked" src="../math/00a7fb98119a1860.svg" alt="{(}&#95;{n}\sqrt{2})^{2}" style="width:2.994em;height:1.210em;vertical-align:-0.165em"> approaches 2 and therefore reaches the numbers 1,9, 1,99, 1,999 _at some point_, this is nonsensical if I cannot specify within how many steps these values will be reached, for “_at some point_” means nothing.
+<span class="series-number">193</span> If I say that <img class="math math-inline math-drawing" src="../math/root-stage-square-n.svg" alt="\left({}&#95;{n}\sqrt{2}\right)^2" style="width:3.100em;height:2.500em;vertical-align:-0.977em"> approaches 2 and therefore reaches the numbers 1,9, 1,99, 1,999 _at some point_, this is nonsensical if I cannot specify within how many steps these values will be reached, for “_at some point_” means nothing.
 
 ### [Ts-209](/ts-209/#107.3) <span class="fac">[107\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/107.webp)</span>
 
@@ -3712,7 +3721,7 @@ Decimal expansion is a method of comparison with rational numbers if it is deter
 
 ### [Ts-209](/ts-209/#108.7) <span class="fac">[108\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/108.webp)</span>
 
-I _cannot_ compare F with <img class="math math-inline" src="../math/a90d7d9b02fa51d1.svg" alt="\frac{11}{100}" style="width:1.501em;height:1.244em;vertical-align:-0.359em">, so it is not a number.
+I _cannot_ compare F with <img class="math math-inline" src="../math/209,108-1.svg" alt="\frac{11}{100}" style="width:1.501em;height:1.244em;vertical-align:-0.359em">, so it is not a number.
 
 ### [Ts-209](/ts-209/#108.9) <span class="fac">[108\[9\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/108.webp)</span>
 
@@ -3720,7 +3729,7 @@ If the real number is a rational number a, then comparison of its law with a mus
 
 ### [Ts-209](/ts-209/#108.10) <span class="fac">[108\[10\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/108.webp)</span>
 
-It would not do, for example, if one could not be certain whether <img class="math math-inline" src="../math/097d1ec6c02e1471.svg" alt="\sqrt{25}" style="width:1.733em;height:1.210em;vertical-align:-0.173em"> really stops at 5 (or whether perhaps something else follows).
+It would not do, for example, if one could not be certain whether <img class="math math-inline" src="../math/209,108-2.svg" alt="\sqrt{25}" style="width:1.733em;height:1.210em;vertical-align:-0.173em"> really stops at 5 (or whether perhaps something else follows).
 
 ### [Ts-209](/ts-209/#108.11) <span class="fac">[108\[11\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/108.webp)</span>
 
@@ -3728,7 +3737,7 @@ One could also put it this way: The law must be such that any rational number ca
 
 ### [Ts-209](/ts-209/#108.12) <span class="fac">[108\[12\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/108.webp)</span>
 
-But what then of the number P = 0,1110101 etc. Suppose someone asserted that it would become periodic, and at some point it did seem to do so; then I would have to be able to try out the assumed number directly in the law, just as I can see directly by multiplication whether <img class="math math-inline" src="../math/87669199c06f149c.svg" alt="1{,}414" style="width:2.250em;height:0.849em;vertical-align:-0.155em"> is √2. But that is not possible.
+But what then of the number P = 0,1110101 etc. Suppose someone asserted that it would become periodic, and at some point it did seem to do so; then I would have to be able to try out the assumed number directly in the law, just as I can see directly by multiplication whether <img class="math math-inline" src="../math/209,108-3.svg" alt="1{,}414" style="width:2.250em;height:0.849em;vertical-align:-0.155em"> is √2. But that is not possible.
 
 ### [Ts-209](/ts-209/#108.13) <span class="fac">[108\[13\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/108.webp)</span>
 
@@ -3756,7 +3765,7 @@ The question must make sense: “Can this number be π?”
 
 ### [Ts-209](/ts-209/#109.6+110) <span class="fac">[109\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/109.webp),[110](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/110.webp)</span>
 
-<span class="series-number">198</span> F is not the interval <img class="math math-inline math-stacked" src="../math/27f85eb5e2995659.svg" alt="0-0{,}\dot{1}" style="width:2.954em;height:1.154em;vertical-align:-0.155em">, for I can also reach a certain decision within this interval, but it is not a number in this interval, since we cannot make the decisions that would be needed for that. Could one say, then: F is presumably an arithmetical construct, only not a number (nor an interval). That is, I cannot compare F with a point, nor with a segment. Is there a geometrical construct to which it corresponds? The law, i.e. the method of comparison, says only that it will yield either the answers “less, greater or equal” or “greater” (but not equal). It is similar when I walk in a dark room and say: I can only establish whether it is lower than I am or the same height – or – higher. And here one could say: So you cannot establish a height; what, then, is it that you can establish? The comparison falls short only because if I bump into the ceiling I can after all determine the height, whereas in the case of F I cannot in principle ask “is it this point”. I know no method for determining whether it is this point, so it is not a point. If the question of comparing F with a rational number makes no sense because all our work on the expansion has still not given us the answer, then this question makes no sense before one has tried, at random, to decide the matter by means of the extension either. If it makes no sense now to ask “is F = 0,11”, then it made no sense before one had examined 100 places of the extension, and so neither did it before one had examined just _one_. But then it would make no sense at all in this case to ask whether the number is equal to _any_ rational number. That is, as long as one has no method that decides the matter unconditionally.
+<span class="series-number">198</span> F is not the interval <img class="math math-inline math-stacked" src="../math/209,109-1.svg" alt="0-0{,}\dot{1}" style="width:2.954em;height:1.154em;vertical-align:-0.155em">, for I can also reach a certain decision within this interval, but it is not a number in this interval, since we cannot make the decisions that would be needed for that. Could one say, then: F is presumably an arithmetical construct, only not a number (nor an interval). That is, I cannot compare F with a point, nor with a segment. Is there a geometrical construct to which it corresponds? The law, i.e. the method of comparison, says only that it will yield either the answers “less, greater or equal” or “greater” (but not equal). It is similar when I walk in a dark room and say: I can only establish whether it is lower than I am or the same height – or – higher. And here one could say: So you cannot establish a height; what, then, is it that you can establish? The comparison falls short only because if I bump into the ceiling I can after all determine the height, whereas in the case of F I cannot in principle ask “is it this point”. I know no method for determining whether it is this point, so it is not a point. If the question of comparing F with a rational number makes no sense because all our work on the expansion has still not given us the answer, then this question makes no sense before one has tried, at random, to decide the matter by means of the extension either. If it makes no sense now to ask “is F = 0,11”, then it made no sense before one had examined 100 places of the extension, and so neither did it before one had examined just _one_. But then it would make no sense at all in this case to ask whether the number is equal to _any_ rational number. That is, as long as one has no method that decides the matter unconditionally.
 
 ![](../graphics/209,110-interval-en.svg)
 
@@ -3764,11 +3773,11 @@ The given rational number is either equal to, less than, or greater than the int
 
 ### [Ts-209](/ts-209/#110.1) <span class="fac">[110\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/110.webp)</span>
 
-<span class="series-number">199</span> <img class="math math-inline math-stacked" src="../math/94517192a819b186.svg" alt="0{,}\dot{3}" style="width:1.250em;height:1.149em;vertical-align:-0.155em"> is not a result of 1 : 3 in the same sense as, say, 0,25 is of 1 : 4; it points to a different arithmetical fact.
+<span class="series-number">199</span> <img class="math math-inline math-stacked" src="../math/209,110-1.svg" alt="0{,}\dot{3}" style="width:1.250em;height:1.149em;vertical-align:-0.155em"> is not a result of 1 : 3 in the same sense as, say, 0,25 is of 1 : 4; it points to a different arithmetical fact.
 
 ### [Ts-209](/ts-209/#110.2) <span class="fac">[110\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/110.webp)</span>
 
-Suppose the division kept yielding the same digit 3, without one seeing in it any necessity for this; would it then make sense to voice the conjecture that the result would be <img class="math math-inline math-stacked" src="../math/94517192a819b186.svg" alt="0{,}\dot{3}" style="width:1.250em;height:1.149em;vertical-align:-0.155em">? That is, does <img class="math math-inline math-stacked" src="../math/94517192a819b186.svg" alt="0{,}\dot{3}" style="width:1.250em;height:1.149em;vertical-align:-0.155em"> not designate just an induction that is seen, and not – an extension.
+Suppose the division kept yielding the same digit 3, without one seeing in it any necessity for this; would it then make sense to voice the conjecture that the result would be <img class="math math-inline math-stacked" src="../math/209,110-1.svg" alt="0{,}\dot{3}" style="width:1.250em;height:1.149em;vertical-align:-0.155em">? That is, does <img class="math math-inline math-stacked" src="../math/209,110-1.svg" alt="0{,}\dot{3}" style="width:1.250em;height:1.149em;vertical-align:-0.155em"> not designate just an induction that is seen, and not – an extension.
 
 ### [Ts-209](/ts-209/#110.3) <span class="fac">[110\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/110.webp)</span>
 
@@ -3784,7 +3793,7 @@ The expansion in the decimal system does not give me that, since I cannot know h
 
 ### [Ts-209](/ts-209/#110.6) <span class="fac">[110\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/110.webp)</span>
 
-The question “is <img class="math math-inline math-stacked" src="../math/513447f612ac3df9.svg" alt="e\;2{,}7\dot{3}" style="width:2.417em;height:1.149em;vertical-align:-0.155em">” is nonsensical, for it asks not about an extension but about a law, namely an induction of which, however, we have no conception here. In the case of division one can ask this question; only because we know the form of induction that we call <img class="math math-inline math-stacked" src="../math/7bac758f57469ad8.svg" alt="\dot{3}" style="width:0.500em;height:1.014em;vertical-align:-0.020em">.
+The question “is <img class="math math-inline math-stacked" src="../math/209,110-2.svg" alt="e\;2{,}7\dot{3}" style="width:2.417em;height:1.149em;vertical-align:-0.155em">” is nonsensical, for it asks not about an extension but about a law, namely an induction of which, however, we have no conception here. In the case of division one can ask this question; only because we know the form of induction that we call <img class="math math-inline math-stacked" src="../math/209,110-3.svg" alt="\dot{3}" style="width:0.500em;height:1.014em;vertical-align:-0.020em">.
 
 ### [Ts-209](/ts-209/#110.7) <span class="fac">[110\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/110.webp)</span>
 
@@ -3880,7 +3889,7 @@ It is clear to me that arithmetic does not need false equations for its construc
 
 ### [Ts-209](/ts-209/#113.1) <span class="fac">[113\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/113.webp)</span>
 
-Is an inequality not a perfectly intelligible rule for signs, just like an equation? One permits a substitution, the other forbids a substitution. √( ) = ²√( ), √( ) ≠ ∛( )
+Is an inequality not a perfectly intelligible rule for signs, just like an equation? One permits a substitution, the other forbids a substitution. √( ) = ²√( ), √( ) ≠ ∛( )
 
 ### [Ts-209](/ts-209/#113.2) <span class="fac">[113\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/113.webp)</span>
 
@@ -3896,7 +3905,7 @@ Negation in arithmetic cannot be the same as the negation of propositions, for o
 
 ### [Ts-209](/ts-209/#113.5) <span class="fac">[113\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/113.webp)</span>
 
-<span class="series-number">204</span> “ = 5”, “divisible by 5”, “not divisible by 5”, “prime” could be called arithmetical predicates, and one could say: Arithmetical predicates always correspond to the application of a particular, generally defined method. One can also define a predicate like this: (n × 3 = 25) = F(n) Def.
+<span class="series-number">204</span> “ = 5”, “divisible by 5”, “not divisible by 5”, “prime” could be called arithmetical predicates, and one could say: Arithmetical predicates always correspond to the application of a particular, generally defined method. One can also define a predicate like this: (n × 3 = 25) = F⁠(n) Def.
 
 ### [Ts-209](/ts-209/#113.6) <span class="fac">[113\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/113.webp)</span>
 
@@ -3924,13 +3933,7 @@ Can one say: If one sees a figure in the visual field, say a red triangle, one c
 
 ### [Ts-209](/ts-209/#116.2) <span class="fac">[116\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/116.webp)</span>
 
-As for the composition of spatial configurations out of their smaller spatial constituents, it is like this: the larger geometrical configuration is not composed of smaller _geometrical_ configurations, any more than one can say that 5 is composed of 3 and 2, or indeed that 2 is composed of 5 and ‒ 3. For here the larger entails the smaller just as the smaller entails the larger. The quadrilateral <img class="graphic graphic-inline" src="../graphics/209,116-1.svg" alt="" style="width:2.200em;height:1.325em;vertical-align:-0.412em"> is not composed of the quadrilaterals
-
-![](../graphics/209,116-2.svg)
-
-![](../graphics/209,116-3.svg).
-
-Rather, the first geometrical figure entails the other two and vice versa. So here Nicod would be right in saying that the larger figure does not contain the smaller ones as constituents. But things are different in filled space: the figure <img class="graphic graphic-inline" src="../graphics/209,116-4.svg" alt="" style="width:2.200em;height:1.325em;vertical-align:-0.412em"> does in fact consist of the constituents <img class="graphic graphic-inline" src="../graphics/209,116-5.svg" alt="" style="width:1.325em;height:1.325em;vertical-align:-0.412em"> and <img class="graphic graphic-inline" src="../graphics/209,116-6.svg" alt="" style="width:1.325em;height:1.325em;vertical-align:-0.412em">, although the purely geometrical figure of the large square does _not_ consist of the figures of the two rectangles. These “purely geometrical figures” are after all only logical possibilities. – Now one can in fact see a physical chessboard as a unity – not as composed of its squares – by seeing it as one large quadrilateral and disregarding its squares. – But if one does not disregard its squares, then it is a complex and the squares are its constituents, which constitute it, to use Nicod’s way of speaking. (Incidentally, I cannot understand what it is supposed to mean for something to be “determined” but not “constituted” by certain objects. If these two expressions have any sense at all, they have the same sense.) An intellect that surveys the constituents and their relations but not the whole is an absurdity. If each point in visual space is a distinguished point, then it certainly makes sense to speak of Here and There in visual space, and this now seems to me to make the representation of visual states of affairs simpler. But is this property of distinguished points really essential to visual space? I mean, could we not conceive of a visual space in which one perceived only certain relations of position but no absolute position, that is, could we picture such an experience? In much the same sense as we can imagine the experiences of someone with one eye –? I do not think so. One could not, for example, perceive a rotation of the whole visual image, or rather, it would not be conceivable. What, for instance, would the hand of a clock look like as it moved round the dial? (I assume that the dial, as on some large clocks, has only dots and no numerals.) We would then indeed perceive the movement from one dot to the next – provided it did not happen in _one_ jerk – but once the hand had reached a dot, we could not distinguish its position from the one at the previous dot. I think it turns out that such a thing is unimaginable with our sense of sight.
+As for the composition of spatial configurations out of their smaller spatial constituents, it is like this: the larger geometrical configuration is not composed of smaller _geometrical_ configurations, any more than one can say that 5 is composed of 3 and 2, or indeed that 2 is composed of 5 and ‒ 3. For here the larger entails the smaller just as the smaller entails the larger. The quadrilateral <img class="graphic graphic-inline" src="../graphics/209,116-1.svg" alt="" style="width:2.200em;height:1.325em;vertical-align:-0.412em"> is not composed of the quadrilaterals <img class="math math-inline math-drawing" src="../math/two-square-outlines.svg" alt="□  □" style="width:2.993em;height:1.325em;vertical-align:-0.420em">. Rather, the first geometrical figure entails the other two and vice versa. So here Nicod would be right in saying that the larger figure does not contain the smaller ones as constituents. But things are different in filled space: the figure <img class="graphic graphic-inline" src="../graphics/209,116-4.svg" alt="" style="width:2.200em;height:1.325em;vertical-align:-0.412em"> does in fact consist of the constituents <img class="graphic graphic-inline" src="../graphics/209,116-5.svg" alt="" style="width:1.325em;height:1.325em;vertical-align:-0.412em"> and <img class="graphic graphic-inline" src="../graphics/209,116-6.svg" alt="" style="width:1.325em;height:1.325em;vertical-align:-0.412em;margin-right:0.14em">, although the purely geometrical figure of the large square does _not_ consist of the figures of the two rectangles. These “purely geometrical figures” are after all only logical possibilities. – Now one can in fact see a physical chessboard as a unity – not as composed of its squares – by seeing it as one large quadrilateral and disregarding its squares. – But if one does not disregard its squares, then it is a complex and the squares are its constituents, which constitute it, to use Nicod’s way of speaking. (Incidentally, I cannot understand what it is supposed to mean for something to be “determined” but not “constituted” by certain objects. If these two expressions have any sense at all, they have the same sense.) An intellect that surveys the constituents and their relations but not the whole is an absurdity. If each point in visual space is a distinguished point, then it certainly makes sense to speak of Here and There in visual space, and this now seems to me to make the representation of visual states of affairs simpler. But is this property of distinguished points really essential to visual space? I mean, could we not conceive of a visual space in which one perceived only certain relations of position but no absolute position, that is, could we picture such an experience? In much the same sense as we can imagine the experiences of someone with one eye –? I do not think so. One could not, for example, perceive a rotation of the whole visual image, or rather, it would not be conceivable. What, for instance, would the hand of a clock look like as it moved round the dial? (I assume that the dial, as on some large clocks, has only dots and no numerals.) We would then indeed perceive the movement from one dot to the next – provided it did not happen in _one_ jerk – but once the hand had reached a dot, we could not distinguish its position from the one at the previous dot. I think it turns out that such a thing is unimaginable with our sense of sight.
 
 ### [Ts-209](/ts-209/#114.3) <span class="fac">[114\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/114.webp)</span>
 
@@ -4008,7 +4011,7 @@ _If_ I can say: “_This_ segment I _have_ measured and it was three times as lo
 
 ### [Ts-209](/ts-209/#117.3) <span class="fac">[117\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/117.webp)</span>
 
-<img class="math math-block" src="../math/e1097c1f8b929a70.svg" alt="\begin{array}{cccccc} A &amp; B &amp; C &amp; C &amp; B &amp; A \\ \vert &amp; \vert &amp; \vert &amp; \vert &amp; \vert &amp; \vert \end{array}" style="display:block;width:10.000em;height:2.650em">
+<img class="math math-block" src="../math/209,117-1.svg" alt="\begin{array}{cccccc} A &amp; B &amp; C &amp; C &amp; B &amp; A \\ \vert &amp; \vert &amp; \vert &amp; \vert &amp; \vert &amp; \vert \end{array}" style="display:block;width:10.000em;height:2.650em">
 
 From “CC between BB” follows “CC between AA”, but only if the division is actually given by colour boundaries.
 
@@ -4288,9 +4291,7 @@ If I am given 2 shades close to one another – reddish, say – it is impossibl
 
 If one asks whether the musical scale admits of infinite continuation, the answer is not given by the fact that one no longer perceives vibrations of the air above a certain frequency as notes, for it might be possible to produce sensations of higher notes in some other way. Rather, the finitude of the musical scale can follow only from its internal properties. For instance, one might recognize from a note _itself_ that it is the endpoint – that is, that this last note, or the last notes, exhibit internal properties that the middle ones do not have. Just as thin lines in our visual field exhibit internal properties that thicker ones do not have, so that there is a line in our visual field which is not a boundary between colours but itself has colour and yet in a certain sense has no width, so that when it intersects another such line one does not see 4 points A, B, C, D.
 
-![](../graphics/209,129-1.svg)
-
-![](../graphics/209,129-2.svg)
+<img class="graphic graphic-inline" src="../graphics/209,129-1.svg" alt="" style="width:4.513em;height:5.294em;vertical-align:-2.367em">  <img class="graphic graphic-inline" src="../graphics/209,129-2.svg" alt="" style="width:4.841em;height:4.841em;vertical-align:-2.140em">
 
 ### [Ts-209](/ts-209/#129.3) <span class="fac">[129\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/129.webp)</span>
 
@@ -4356,7 +4357,7 @@ Thus one might try to represent the course of an experience, as depicted in the 
 
 ![](../graphics/209,130.svg)
 
-The line is the actual course, insofar as it was observed at all. The lines a, b, c are attempts at representation based on a larger or smaller portion of the entire body of observations.
+The line ␣ is the actual course, insofar as it was observed at all. The lines a, b, c<sup>[cf. [Ms-107, 251](/ms-107/#251.5)]</sup> are attempts at representation based on a larger or smaller portion of the entire body of observations.
 
 ### [Ts-209](/ts-209/#131.1) <span class="fac">[131\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/131.webp)</span>
 
@@ -4426,7 +4427,7 @@ What is the difference between the logical multiplicity of an explanation of the
 
 If, for instance, a regularly ticking sound were to be represented in physics, the multiplicity of the picture
 
-<img class="math math-block" src="../math/dd9647b8a0f46ea7.svg" alt="├───┼───┼───┼───┼-→" style="display:block;width:12.158em;height:0.800em">
+<img class="math math-block" src="../math/209,132-1.svg" alt="├───┼───┼───┼───┼-→" style="display:block;width:12.158em;height:0.800em">
 
 would suffice for that, but what is at issue here is not the logical multiplicity of the sound but that of the regularity of the observed phenomenon. And so the theory of relativity represents not the logical multiplicity of the phenomena themselves, but the multiplicity of the observed regularities.
 
@@ -4506,7 +4507,7 @@ If we draw conclusions from the relative frequency of an event about its relativ
 
 When the gambler or the insurance company goes by probability, they do not go by the calculus of probability, for one cannot go by that alone, since _whatever_ happens can be brought into agreement with it; rather, the insurance company goes by an actually observed frequency. And this is of course an absolute frequency.
 
-### [Ts-209](/ts-209/#136.2) <span class="fac">[136\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/136.webp)</span>
+### [Ts-209](/ts-209/#136.2) <span class="fac">[136\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/136.webp)</span> [137](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/137.webp)
 
 <span class="series-number">235</span> ![](../graphics/209,136-1.svg)
 
@@ -4526,7 +4527,7 @@ If I assert “that is the rule”, this makes sense only so long as I have stip
 
 ### [Ts-209](/ts-209/#136.6) <span class="fac">[136\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/136.webp)</span>
 
-<span class="series-number">236</span> I can say of a line that the general impression is that of a straight line, but not of the line <img class="graphic graphic-inline" src="../graphics/209,136-2.svg" alt="" style="width:11.749em;height:2.221em;vertical-align:-0.640em;margin:-0.281em 0 -0.221em">, although it would be possible to see this segment as part of the course of a long stretch of line in which its deviation from a straight line would be lost. I mean: It makes sense to say only of the segment actually seen, and not of one hypothetically assumed, that it gives the general impression of a straight line.
+<span class="series-number">236</span> I can say of a line that the general impression is that of a straight line, but not of the line <img class="graphic graphic-inline" src="../graphics/209,136-2.svg" alt="" style="width:3.550em;height:1.118em;vertical-align:-0.220em;margin-right:0.14em">, although it would be possible to see this segment as part of the course of a long stretch of line in which its deviation from a straight line would be lost. I mean: It makes sense to say only of the segment actually seen, and not of one hypothetically assumed, that it gives the general impression of a straight line.
 
 ### [Ts-209](/ts-209/#136.7) <span class="fac">[136\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/136.webp)</span>
 
@@ -4542,7 +4543,7 @@ So if, e.g., I toss a coin for heads and tails and find in the results of the ex
 
 ### [Ts-209](/ts-209/#136.10) <span class="fac">[136\[10\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/136.webp)</span>
 
-I cannot say, “The line <img class="math math-inline math-drawing" src="../math/79b643253286de96.svg" alt="wavy line" style="width:4.600em;height:0.850em;vertical-align:-0.000em"> looks straight”, for it may be part of a line that, taken as a whole, gives me the impression of being straight.
+I cannot say, “The line <img class="math math-inline math-drawing" src="../math/209,136-1.svg" alt="wavy line" style="width:4.600em;height:0.850em;vertical-align:-0.000em"> looks straight”, for it may be part of a line that, taken as a whole, gives me the impression of being straight.
 
 ### [Ts-209](/ts-209/#137.2) <span class="fac">[137\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/137.webp)</span>
 
@@ -4570,7 +4571,7 @@ To say that it is probable that an event will occur means: _Something speaks in 
 
 ### [Ts-209](/ts-209/#137.8) <span class="fac">[137\[8\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/137.webp)</span>
 
-<span class="series-number">238</span> ![](../graphics/209,137-1.svg)
+<span class="series-number">238</span> <img class="math math-block math-drawing" src="../math/ts-209-137-ray.svg" alt="Q, AB, AB′, M, M′, m, m′" style="display:block;width:12.800em;height:9.550em">
 
 A ray of light is emitted from the light source Q; it strikes the disc AB and produces a spot of light there, then strikes the disc AB' and produces a spot of light on it. We have no grounds for assuming that the spot on AB is to the right or to the left of M, but no grounds either for assuming that the spot on AB' is to the right or to the left of m; this gives apparently contradictory probabilities. But suppose I have made an assumption about the probability that the spot on AB lies in AM: how is this assumption verified? Surely by an experiment to determine frequencies. Suppose this confirms one of the views, then that view is thereby recognized as correct and thus proves to be a _physical_ hypothesis. The geometrical construction shows only that the equality of the segments AM and BM was _no_ ground for assuming equal probability.
 
@@ -4580,7 +4581,7 @@ I give someone this information and no other: At such and such a time you will s
 
 ![](../graphics/209,137-2.svg)
 
-“is it more probable that this spot will appear in the interval A C than in C B”? I think the answer is clearly no. – I can, of course, stipulate that the ratio of the probability of the event occurring in C B to that of its occurring in AC is to be <img class="math math-inline" src="../math/e15464fd0b1cd1b5.svg" alt="\frac{\text{CB}}{\text{AC}}" style="width:1.492em;height:1.254em;vertical-align:-0.359em">, but that is a stipulation for which I can have empirical grounds; nothing, however, can be said about it a priori. The observed distribution of events cannot lead to this assumption. Where infinitely many possibilities come into consideration, probability must of course be regarded as a limit. For if I divide the segment AB into as many parts as I please, as unequal as I please, and regard the probabilities of the event occurring in any of these parts as equal to one another, we immediately have before us the simple case of the die. And now I can lay down a law – arbitrarily – according to which parts of equal probability are to be formed. E.g., the law that equal lengths of the parts entail equal probabilities. But any other law is equally permissible. Could I not also, in the case of the die, take, say, 5 faces together as one possibility and set them against the sixth as the second possibility? And what, apart from experience, can prevent me from regarding these two possibilities as equally probable? Imagine, say, a red ball being thrown that has only a very small green cap. In this case is it not much more probable that it will land on the red part than on the green? – But how would one justify this sentence? Presumably by the fact that the ball, when one throws it, lands much more often on the red surface than on the green. But that has nothing to do with logic. – One could always project the red and green surfaces and the events that occur on them onto a surface in such a way that the projection of the green surface would be as large as or larger than that of the red; so that the events, considered in this projection, appear to stand in quite a different ratio of probabilities from that on the original surface. If, e.g., I let the events be reflected in a suitably curved mirror and then consider which event I would have taken to be the more probable if I saw only the image in the mirror. What the mirror cannot change is the number of clearly delineated possibilities. So if I have n patches of colour on my ball, the mirror also shows n, and if I have _stipulated_ that these are to count as equally probable, I can retain this stipulation for the mirror image too. To make myself clearer still: If I carry out the experiment in the concave mirror, i.e. make the _observations_ in the concave mirror, it may look as though the ball lands more often on the small surface than on the much larger one, and it is clear that neither experiment – in the concave mirror or outside it – deserves preference.
+“is it more probable that this spot will appear in the interval A C than in C B”? I think the answer is clearly no. – I can, of course, stipulate that the ratio of the probability of the event occurring in C B to that of its occurring in AC is to be <img class="math math-inline" src="../math/209,137-1.svg" alt="\frac{\text{CB}}{\text{AC}}" style="width:1.492em;height:1.254em;vertical-align:-0.359em">, but that is a stipulation for which I can have empirical grounds; nothing, however, can be said about it a priori. The observed distribution of events cannot lead to this assumption. Where infinitely many possibilities come into consideration, probability must of course be regarded as a limit. For if I divide the segment AB into as many parts as I please, as unequal as I please, and regard the probabilities of the event occurring in any of these parts as equal to one another, we immediately have before us the simple case of the die. And now I can lay down a law – arbitrarily – according to which parts of equal probability are to be formed. E.g., the law that equal lengths of the parts entail equal probabilities. But any other law is equally permissible. Could I not also, in the case of the die, take, say, 5 faces together as one possibility and set them against the sixth as the second possibility? And what, apart from experience, can prevent me from regarding these two possibilities as equally probable? Imagine, say, a red ball being thrown that has only a very small green cap. In this case is it not much more probable that it will land on the red part than on the green? – But how would one justify this sentence? Presumably by the fact that the ball, when one throws it, lands much more often on the red surface than on the green. But that has nothing to do with logic. – One could always project the red and green surfaces and the events that occur on them onto a surface in such a way that the projection of the green surface would be as large as or larger than that of the red; so that the events, considered in this projection, appear to stand in quite a different ratio of probabilities from that on the original surface. If, e.g., I let the events be reflected in a suitably curved mirror and then consider which event I would have taken to be the more probable if I saw only the image in the mirror. What the mirror cannot change is the number of clearly delineated possibilities. So if I have n patches of colour on my ball, the mirror also shows n, and if I have _stipulated_ that these are to count as equally probable, I can retain this stipulation for the mirror image too. To make myself clearer still: If I carry out the experiment in the concave mirror, i.e. make the _observations_ in the concave mirror, it may look as though the ball lands more often on the small surface than on the much larger one, and it is clear that neither experiment – in the concave mirror or outside it – deserves preference.
 
 ### [Ts-209](/ts-209/#138.2) <span class="fac">[138\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/138.webp)</span>
 
@@ -4712,7 +4713,7 @@ The infinity of time is not an extension.
 
 ### [Ts-215a](/ts-215a/#7.3+8.1) <span class="fac">[7\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-215a/7.webp),[8\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-215a/8.webp)</span>
 
-If we ask: “what does the infinity of time consist in”, one will tell us: “in the fact that no day is the last, that each day is followed by another day”. But here again we are led by an analogy to see the matter wrongly. For we compare, say, the succession of days with the succession of events (_in time_), e.g. the strokes of a clock. We then sometimes have the experience that 4 strokes are followed by a 5th. Does it also make sense to speak of the experience of four days being followed by a fifth? And can one say: “you see, I told you in advance: another one will follow the fourth”? One might as well say that it is an experience that the fourth is followed by precisely the fifth and no other.) But we are not speaking here of the prediction that the sun will move after the fourth day as it has up to now; _that_ is a genuine prediction. No, in our case there is no question of a prediction, no event is prophesied; rather, we are saying something like this: that it makes sense to speak, with reference to each sunrise and sunset, of a next one. For the meaning of the designation of a measure of time is tied to an event: the revolution of a hand, the movement of the earth, etc. etc.; but if we say “each hour is followed by another”, and have defined the hour, say, by the revolution of a particular hand (as a paradigm), we still do not (after all) mean by each statement to prophesy that this hand will go on turning in this way for all eternity; – but we do want to say that it “_can_ always go on turning in this way”; and that is precisely a statement about the grammar of our specifications of time.
+If we ask: “what does the infinity of time consist in”, one will tell us: “in the fact that no day is the last, that each day is followed by another day”. But here again we are led by an analogy to see the matter wrongly. For we compare, say, the succession of days with the succession of events (_in time_), e.g. the strokes of a clock. We then sometimes have the experience that 4 strokes are followed by a 5th. Does it also make sense to speak of the experience of four days being followed by a fifth? And can one say: “you see, I told you in advance: another one will follow the fourth”? (One might as well say that it is an experience that the fourth is followed by precisely the fifth and no other.) But we are not speaking here of the prediction that the sun will move after the fourth day as it has up to now; _that_ is a genuine prediction. No, in our case there is no question of a prediction, no event is prophesied; rather, we are saying something like this: that it makes sense to speak, with reference to each sunrise and sunset, of a next one. For the meaning of the designation of a measure of time is tied to an event: the revolution of a hand, the movement of the earth, etc. etc.; but if we say “each hour is followed by another”, and have defined the hour, say, by the revolution of a particular hand (as a paradigm), we still do not (after all) mean by each statement to prophesy that this hand will go on turning in this way for all eternity; – but we do want to say that it “_can_ always go on turning in this way”; and that is precisely a statement about the grammar of our specifications of time.
 
 ### [Ts-215a](/ts-215a/#9.3+10.1+11.1) <span class="fac">[9\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-215a/9.webp),[10\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-215a/10.webp),[11\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-215a/11.webp)</span>
 
@@ -4744,8 +4745,4 @@ Grammar is not infinitely complicated just because it allows the endless formati
 
 ### [Ts-215b](/ts-215b/#20.1) <span class="fac">[20\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-215b/20.webp)</span>
 
-To _explain_ the infinite possibility, it must be enough to point to the features of the sign that lead us to the _assumption_ of this infinite possibility, or rather: from which we discern this infinite possibility. That is (_only_) to say that what is actually there in the sign must suffice, and that the possibilities of the sign, which could in turn show themselves only in a description of signs, must not come into consideration. So everything must already be contained in the sign “[1, x, x + 1]” – the expression of the rule of formation. I must not use the infinite possibility to introduce a mythical element into _logic_ again. If one describes the process of division
-
-<img class="math math-block" src="../math/436f35222aec1f6f.svg" alt="\begin{array}{l} 1{,}0:3=0{,}3 \\ \phantom{1{,}}1 \end{array}" style="display:block;width:6.121em;height:2.650em"><span class="post-block-punct">,</span>
-
-which yields the quotient 0,3 and the remainder 1, then the infinite possibility of continuing with the same result every time must already lie in this description, for nothing else is given to us when we see “that it must always go on like this”. And when we “see the infinite possibility of continuing”, we surely cannot see anything that is not described when we describe the very sign we see.
+To _explain_ the infinite possibility, it must be enough to point to the features of the sign that lead us to the _assumption_ of this infinite possibility, or rather: from which we discern this infinite possibility. That is (_only_) to say that what is actually there in the sign must suffice, and that the possibilities of the sign, which could in turn show themselves only in a description of signs, must not come into consideration. So everything must already be contained in the sign “[1, x, x + 1]” – the expression of the rule of formation. I must not use the infinite possibility to introduce a mythical element into _logic_ again. If one describes the process of division <img class="math math-inline" src="../math/215b,20-1.svg" alt="\begin{array}{l} 1{,}0:3=0{,}3 \\ \phantom{1{,}}1 \end{array}" style="width:6.121em;height:2.650em;vertical-align:-0.320em;margin-right:0.22em">, which yields the quotient 0,3 and the remainder 1, then the infinite possibility of continuing with the same result every time must already lie in this description, for nothing else is given to us when we see “that it must always go on like this”. And when we “see the infinite possibility of continuing”, we surely cannot see anything that is not described when we describe the very sign we see.

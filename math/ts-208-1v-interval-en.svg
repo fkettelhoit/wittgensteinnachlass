@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2.850em" height="3.900em" viewBox="0 0 57 78" role="img"><title>Two equal intervals, the upper one containing a black bar, the lower one empty</title>
+<g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+<path d="M3 3L3 28" stroke-width="1.52" fill="none" />
+<path d="M54 3L54 28" stroke-width="1.52" fill="none" />
+<path d="M3 50L3 75" stroke-width="1.52" fill="none" />
+<path d="M54 50L54 75" stroke-width="1.52" fill="none" />
+<path d="M31 3h10v25H31Z" stroke-width="0" fill="currentColor" />
+</g></svg>

@@ -559,6 +559,12 @@ pub fn run(args: &TranslateArgs) {
     // assembly, so assembled works inherit them.
     let repo_root = args.input.parent().unwrap_or(Path::new(".."));
     let images = crate::images::Images::load(&args.input);
+    // Refuse to apply a translation to a different formula at the same path.
+    let problems = images.check_sources(repo_root);
+    if !problems.is_empty() {
+        eprintln!("{}", problems.join("\n"));
+        std::process::exit(1);
+    }
     let reviews = crate::reviews::Reviews::load(repo_root);
     let mut en_overrides = load_remark_overrides(&repo_root.join("overrides/en"));
     for body in en_overrides.values_mut() {

@@ -186,7 +186,7 @@ So eine Entdeckung würde man geneigt sein, als Beweis dafür zu betrachten, da�
 
 ### [Ts-229](/ts-229/#199.3) <span class="fac">[199\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/199.webp)</span>
 
-<span class="series-number">44</span> Aber ist der Widerspruch nicht durch das Gesetz vom Widerspruch verboten? – “~ (p ∙ ~ p)” verbietet jedenfalls nichts. Es ist eine Tautologie. Verbieten wir aber einen Widerspruch, so schließen wir Widerspruchsformen aus unserer Sprache aus. Wir beseitigen diese Formen.
+<span class="series-number">44</span> Aber ist der Widerspruch nicht durch das Gesetz vom Widerspruch verboten? – “~ (p ∙ ~ p)” verbietet jedenfalls nichts. Es ist eine Tautologie. Verbieten wir aber einen Widerspruch, so schließen wir Widerspruchsformen aus unserer Sprache aus. Wir beseitigen diese Formen.
 
 ### [Ts-229](/ts-229/#199.4+200.1) <span class="fac">[199\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/199.webp),[200\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/200.webp)</span>
 
@@ -1074,7 +1074,7 @@ wenn der Maßstab, in welchem das kleine Quadrat aufzufassen ist nicht bestimmt 
 
 ### [Ts-229](/ts-229/#252.2) <span class="fac">[252\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/252.webp)</span>
 
-<span class="series-number">263</span> Wem die Bedeutung einfiel, und wer sie nicht wieder _vergaß_, kann nun das Wort in dieser Weise anwenden. Wem die Bedeutung einfiel, der _weiß_ sie nun, und der Einfall war einfach der Anfang des Wissens. Hier ist keine Analogie mit dem Erleben eines Vorstellungsbildes
+<span class="series-number">263</span> Wem die Bedeutung einfiel, und wer sie nicht wieder _vergaß_, kann nun das Wort in dieser Weise anwenden. Wem die Bedeutung einfiel, der _weiß_ sie nun, und der Einfall war einfach der Anfang des Wissens. Hier ist keine Analogie mit dem Erleben eines Vorstellungsbildes.
 
 ### [Ts-229](/ts-229/#252.3) <span class="fac">[252\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/252.webp)</span>
 
@@ -1438,7 +1438,7 @@ Ja, man könnte auch so fühlen: “Es gehört alles zu allem.” (Interne und E
 
 ### [Ts-229](/ts-229/#270.6+271.1) <span class="fac">[270\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/270.webp),[271\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/271.webp)</span>
 
-<span class="series-number">352</span> Könnte nicht Einer sagen: “Ich habe ein Gefühl des Ortes beim Denken Ich kann z.B. den Gedanken ‥‥einmal im Kopf und einmal im Herzen denken.” – Und würde das zeigen, daß ein Gedanke einen Ort hat? Ich meine: würde es das Erlebnis des Denkens näher beschreiben? Nicht viel mehr ein _neues_ Erlebnis? “Ich möchte sagen: ‘ich habe im Kopf gedacht’”.
+<span class="series-number">352</span> Könnte nicht Einer sagen: “Ich habe ein Gefühl des Ortes beim Denken. Ich kann z.B. den Gedanken ‥‥einmal im Kopf und einmal im Herzen denken.” – Und würde das zeigen, daß ein Gedanke einen Ort hat? Ich meine: würde es das Erlebnis des Denkens näher beschreiben? Nicht viel mehr ein _neues_ Erlebnis? “Ich möchte sagen: ‘ich habe im Kopf gedacht’”.
 
 ### [Ts-229](/ts-229/#271.2) <span class="fac">[271\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/271.webp)</span>
 
@@ -1510,7 +1510,7 @@ Ja, man könnte auch so fühlen: “Es gehört alles zu allem.” (Interne und E
 
 ### [Ts-229](/ts-229/#277.1) <span class="fac">[277\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/277.webp)</span>
 
-<span class="series-number">370</span> Denke, jemand fragte: Ist die Struktur des Wassers <img class="graphic graphic-inline" src="../graphics/131,191.svg" alt="" style="width:4.787em;height:2.780em;vertical-align:-0.640em;margin:-0.530em 0 -0.530em"> oder <img class="math math-inline" src="../math/14f0efdc17e7d49e.svg" alt="\text{H}-\text{O}-\text{H}" style="width:4.859em;height:0.759em;vertical-align:-0.050em">? Hat es Sinn? – Wenn Du ihm Sinn gibst, hat es Sinn.
+<span class="series-number">370</span> Denke, jemand fragte: Ist die Struktur des Wassers <img class="graphic graphic-inline" src="../graphics/131,191.svg" alt="" style="width:4.787em;height:2.780em;vertical-align:-0.640em;margin:-0.530em 0 -0.530em"> oder <img class="math math-inline" src="../math/229,277-1.svg" alt="\text{H}-\text{O}-\text{H}" style="width:4.859em;height:0.759em;vertical-align:-0.050em">? Hat es Sinn? – Wenn Du ihm Sinn gibst, hat es Sinn.
 
 ### [Ts-229](/ts-229/#277.2) <span class="fac">[277\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/277.webp)</span>
 
@@ -2076,7 +2076,7 @@ Man könnte hier fragen: “Wie denkst Du Dir denn, daß ich über diesen meinen
 
 ### [Ts-229](/ts-229/#306.1) <span class="fac">[306\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/306.webp)</span>
 
-<span class="series-number">511</span> Denk dir zwei Leute: der eine hat in der Jugend das “F” so gelernt <img class="math math-inline math-drawing" src="../math/d72ad8687c6935f9.svg" alt="ꟻ (mirrored F)" style="width:0.556em;height:0.720em;vertical-align:-0.020em">, – der Andere, wie wir <img class="math math-inline math-drawing" src="../math/b15d88f808818351.svg" alt="F" style="width:0.556em;height:0.720em;vertical-align:-0.020em">. Wenn nun die Beiden das Wort “Figur” lesen, – muß ich sagen, habe ich Grund zu sagen, sie sähen Jeder das “F” anders? Offenbar nein. Und könnte es nicht doch sein, daß der Eine von ihnen, wenn er hört, wie der Andere diesen Buchstaben schreiben und lesen gelernt hat, sagt: “_So_ hab ich ihn nie angesehen, sondern immer _so_”? Und ferner wird es wohl Situationen geben, in denen ich, was einer dieser Leute tut, oder sagt, _so_ erklären werde: “Er betrachtet nämlich diesen Buchstaben als Variante von ‥‥”
+<span class="series-number">511</span> Denk dir zwei Leute: der eine hat in der Jugend das “F” so gelernt <img class="math math-inline math-drawing" src="../math/229,306-1.svg" alt="ꟻ (mirrored F)" style="width:0.556em;height:0.720em;vertical-align:-0.020em">, – der Andere, wie wir <img class="math math-inline math-drawing" src="../math/229,306-2.svg" alt="F" style="width:0.556em;height:0.720em;vertical-align:-0.020em">. Wenn nun die Beiden das Wort “Figur” lesen, – muß ich sagen, habe ich Grund zu sagen, sie sähen Jeder das “F” anders? Offenbar nein. Und könnte es nicht doch sein, daß der Eine von ihnen, wenn er hört, wie der Andere diesen Buchstaben schreiben und lesen gelernt hat, sagt: “_So_ hab ich ihn nie angesehen, sondern immer _so_”? Und ferner wird es wohl Situationen geben, in denen ich, was einer dieser Leute tut, oder sagt, _so_ erklären werde: “Er betrachtet nämlich diesen Buchstaben als Variante von ‥‥”
 
 ### [Ts-229](/ts-229/#306.2) <span class="fac">[306\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/306.webp)</span>
 
@@ -2084,11 +2084,11 @@ Man könnte hier fragen: “Wie denkst Du Dir denn, daß ich über diesen meinen
 
 ### [Ts-229](/ts-229/#306.3) <span class="fac">[306\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/306.webp)</span>
 
-<span class="series-number">513</span> Denke, Du wüßtest, daß das Zeichen <img class="math math-inline math-drawing" src="../math/886e6be3af062816.svg" alt="Ŧ (F with its mirror image)" style="width:0.777em;height:0.720em;vertical-align:-0.020em"> eine Kombination eines <img class="math math-inline math-drawing" src="../math/994d91c97b10679e.svg" alt="T" style="width:0.613em;height:0.720em;vertical-align:-0.020em"> mit einem <img class="math math-inline math-drawing" src="../math/0fc7f02133f27020.svg" alt="small T" style="width:0.429em;height:0.510em;vertical-align:-0.020em"> ist. – – Das erinnert an das Traumphänomen, das man in einer Traumerzählung mit den Worten beschreibt: “und ich wußte, daß …”. Und es hat auch Ähnlichkeit mit dem, was man “Halluzination” nennt.
+<span class="series-number">513</span> Denke, Du wüßtest, daß das Zeichen <img class="math math-inline math-drawing" src="../math/229,306-3.svg" alt="Ŧ (F with its mirror image)" style="width:0.777em;height:0.720em;vertical-align:-0.020em"> eine Kombination eines <img class="math math-inline math-drawing" src="../math/229,306-4.svg" alt="T" style="width:0.613em;height:0.720em;vertical-align:-0.020em"> mit einem <img class="math math-inline math-drawing" src="../math/229,306-5.svg" alt="small T" style="width:0.429em;height:0.510em;vertical-align:-0.020em"> ist. – – Das erinnert an das Traumphänomen, das man in einer Traumerzählung mit den Worten beschreibt: “und ich wußte, daß …”. Und es hat auch Ähnlichkeit mit dem, was man “Halluzination” nennt.
 
 ### [Ts-229](/ts-229/#307.1) <span class="fac">[307\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/307.webp)</span>
 
-<span class="series-number">514</span> Es ist, als wäre in meinem Geist ein Paradigma, eine Vorlage gegenwärtig, wenn ich das Zeichen sehe. Aber was für eine Vorlage?? wie sieht sie aus? Doch nicht eben, wie das Zeichen selbst! – Also wie das Zeichen, _so_ gesehen? – Aber _wie_ gesehen? Wie soll ich den Aspekt notieren? Nun, wie notieren wir ihn denn; wie verständigen wir uns über ihn? Ich sage etwa: “Das Zeichen, wie ich's sehe, schaut nach rechts”. Ich könnte sogar von einer Art visuellem Schwerpunkt reden, – sagen: Der Schwerpunkt des Zeichens <img class="math math-inline math-drawing" src="../math/730ae5c195571da2.svg" alt="Ŧ with the middle arm to the right" style="width:0.777em;height:0.720em;vertical-align:-0.020em"> befindet sich _hier_. Kann ich erklären, was ich damit meine? Nein. – Aber diese meine Reaktion kann ich mit Reaktionen Anderer vergleichen.
+<span class="series-number">514</span> Es ist, als wäre in meinem Geist ein Paradigma, eine Vorlage gegenwärtig, wenn ich das Zeichen sehe. Aber was für eine Vorlage?? wie sieht sie aus? Doch nicht eben, wie das Zeichen selbst! – Also wie das Zeichen, _so_ gesehen? – Aber _wie_ gesehen? Wie soll ich den Aspekt notieren? Nun, wie notieren wir ihn denn; wie verständigen wir uns über ihn? Ich sage etwa: “Das Zeichen, wie ich's sehe, schaut nach rechts”. Ich könnte sogar von einer Art visuellem Schwerpunkt reden, – sagen: Der Schwerpunkt des Zeichens <img class="math math-inline math-drawing" src="../math/229,307-1.svg" alt="Ŧ with the middle arm to the right" style="width:0.777em;height:0.720em;vertical-align:-0.020em"> befindet sich _hier_. Kann ich erklären, was ich damit meine? Nein. – Aber diese meine Reaktion kann ich mit Reaktionen Anderer vergleichen.
 
 ### [Ts-229](/ts-229/#307.2) <span class="fac">[307\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/307.webp)</span>
 
@@ -2108,7 +2108,7 @@ Man könnte hier fragen: “Wie denkst Du Dir denn, daß ich über diesen meinen
 
 ### [Ts-229](/ts-229/#308.2) <span class="fac">[308\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/308.webp)</span>
 
-<span class="series-number">519</span> Angenommen Einer sagte mir: “Es hat sich jetzt etwas an dem _Bild_ verändert – ich kann's nicht anders ausdrücken – obwohl die Form die gleiche ist wie früher. Ich kann nur sagen: früher war es eine Art <img class="math math-inline math-drawing" src="../math/b15d88f808818351.svg" alt="F" style="width:0.556em;height:0.720em;vertical-align:-0.020em">, jetzt ist es eine Art <img class="math math-inline math-drawing" src="../math/d72ad8687c6935f9.svg" alt="ꟻ (mirrored F)" style="width:0.556em;height:0.720em;vertical-align:-0.020em">”. Wenn er _das_ sagte, könnte ich nicht doch bezweifeln, daß er die Figur immer, ununterbrochen, so _gesehen_ und sie nicht nur nie anders aufgefaßt hat?
+<span class="series-number">519</span> Angenommen Einer sagte mir: “Es hat sich jetzt etwas an dem _Bild_ verändert – ich kann's nicht anders ausdrücken – obwohl die Form die gleiche ist wie früher. Ich kann nur sagen: früher war es eine Art <img class="math math-inline math-drawing" src="../math/229,308-1.svg" alt="F" style="width:0.556em;height:0.720em;vertical-align:-0.020em">, jetzt ist es eine Art <img class="math math-inline math-drawing" src="../math/229,308-2.svg" alt="ꟻ (mirrored F)" style="width:0.556em;height:0.720em;vertical-align:-0.020em">”. Wenn er _das_ sagte, könnte ich nicht doch bezweifeln, daß er die Figur immer, ununterbrochen, so _gesehen_ und sie nicht nur nie anders aufgefaßt hat?
 
 ### [Ts-229](/ts-229/#308.3) <span class="fac">[308\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/308.webp)</span>
 
@@ -2164,7 +2164,7 @@ Man könnte hier fragen: “Wie denkst Du Dir denn, daß ich über diesen meinen
 
 ### [Ts-229](/ts-229/#311.2) <span class="fac">[311\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/311.webp)</span>
 
-<span class="series-number">533</span> Wenn ich z.B. das <img class="math math-inline math-drawing" src="../math/730ae5c195571da2.svg" alt="Ŧ with the middle arm to the right" style="width:0.777em;height:0.720em;vertical-align:-0.020em"> einmal als ein T mit einem hinzugefügten Strich sehe, so ist es, als ob die _Gruppierung_ sich änderte. Fragt man mich aber: “Du hast also früher diese Figur immer mit der Gruppierung eines F gesehen?” so könnte ich nicht sagen, es sei so.
+<span class="series-number">533</span> Wenn ich z.B. das <img class="math math-inline math-drawing" src="../math/229,311-1.svg" alt="Ŧ with the middle arm to the right" style="width:0.777em;height:0.720em;vertical-align:-0.020em"> einmal als ein T mit einem hinzugefügten Strich sehe, so ist es, als ob die _Gruppierung_ sich änderte. Fragt man mich aber: “Du hast also früher diese Figur immer mit der Gruppierung eines F gesehen?” so könnte ich nicht sagen, es sei so.
 
 ### [Ts-229](/ts-229/#311.3) <span class="fac">[311\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/311.webp)</span>
 
@@ -2556,7 +2556,7 @@ Man könnte hier fragen: “Wie denkst Du Dir denn, daß ich über diesen meinen
 
 ### [Ts-229](/ts-229/#333.6+334.1) <span class="fac">[333\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/333.webp),[334\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/334.webp)</span>
 
-<span class="series-number">631</span> Wir beurteilen das Motiv einer Tat nach dem, was der Mensch, der sie verübt hat, uns sagt, nach dem Bericht von Augenzeugen, nach der Vorgeschichte. So _beurteilen_ wir die Motive eines Menschen. Aber das scheint uns nicht auffallend,, daß es so etwas wie die ‘Beurteilung der Motive’ gibt. Daß dies ein ganz eigentümliches Sprachspiel ist – daß der Tisch und der Stein keine Motive haben. Daß es zwar auch die Frage gibt: “Ist das eine zuverlässige Art, die Motive eines Menschen zu beurteilen?” – aber uns schon bekannt sein muß, was denn überhaupt die “Beurteilung von Motiven” heißt. Es muß schon eine Technik geben, an die wir hier denken, damit wir von einer _Abänderung dieser Technik_ reden können, die wir als zuverlässigere Beurteilung eines Motivs bezeichnen.
+<span class="series-number">631</span> Wir beurteilen das Motiv einer Tat nach dem, was der Mensch, der sie verübt hat, uns sagt, nach dem Bericht von Augenzeugen, nach der Vorgeschichte. So _beurteilen_ wir die Motive eines Menschen. Aber das scheint uns nicht auffallend, daß es so etwas wie die ‘Beurteilung der Motive’ gibt. Daß dies ein ganz eigentümliches Sprachspiel ist – daß der Tisch und der Stein keine Motive haben. Daß es zwar auch die Frage gibt: “Ist das eine zuverlässige Art, die Motive eines Menschen zu beurteilen?” – aber uns schon bekannt sein muß, was denn überhaupt die “Beurteilung von Motiven” heißt. Es muß schon eine Technik geben, an die wir hier denken, damit wir von einer _Abänderung dieser Technik_ reden können, die wir als zuverlässigere Beurteilung eines Motivs bezeichnen.
 
 ### [Ts-229](/ts-229/#334.2) <span class="fac">[334\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/334.webp)</span>
 
@@ -2572,7 +2572,7 @@ Man könnte hier fragen: “Wie denkst Du Dir denn, daß ich über diesen meinen
 
 ### [Ts-229](/ts-229/#335.2) <span class="fac">[335\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/335.webp)</span>
 
-<span class="series-number">635</span> Denke, Du solltest beschreiben, wie Menschen das Zählen (im Dezimalsystem z.B.) lernen. Du beschreibst, was der Lehrer sagt und tut, und wie der Schüler darauf reagiert In dem, was der Lehrer sagt und tut, werden sich z.B. Worte und Gebärden finden, die den Schüler zum Fortsetzen einer Reihe aufmuntern sollen; auch Worte wie “Er kann jetzt zählen”. Soll nun die Beschreibung, die ich von dem Vorgang des Lehrens und Lernens gebe, außer den Worten des Lehrers auch mein eigenes Urteil enthalten: der Schüler könne jetzt zählen, oder: der Schüler habe nun das System der Zahlworte verstanden? Wenn ich so ein Urteil nicht in die Beschreibung aufnehme, – ist sie dann unvollständig? Und wenn ich es aufnehme, gehe ich über die bloße Beschreibung hinaus? – Kann ich mich jener Urteile enthalten mit der Begründung: “_Das ist alles was geschieht_!”
+<span class="series-number">635</span> Denke, Du solltest beschreiben, wie Menschen das Zählen (im Dezimalsystem z.B.) lernen. Du beschreibst, was der Lehrer sagt und tut, und wie der Schüler darauf reagiert. In dem, was der Lehrer sagt und tut, werden sich z.B. Worte und Gebärden finden, die den Schüler zum Fortsetzen einer Reihe aufmuntern sollen; auch Worte wie “Er kann jetzt zählen”. Soll nun die Beschreibung, die ich von dem Vorgang des Lehrens und Lernens gebe, außer den Worten des Lehrers auch mein eigenes Urteil enthalten: der Schüler könne jetzt zählen, oder: der Schüler habe nun das System der Zahlworte verstanden? Wenn ich so ein Urteil nicht in die Beschreibung aufnehme, – ist sie dann unvollständig? Und wenn ich es aufnehme, gehe ich über die bloße Beschreibung hinaus? – Kann ich mich jener Urteile enthalten mit der Begründung: “_Das ist alles was geschieht_!”
 
 ### [Ts-229](/ts-229/#335.3) <span class="fac">[335\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/335.webp)</span>
 
@@ -3932,7 +3932,7 @@ so oder so _ansehen_ kann, daß der Aspekt, wenigstens bis zu einem gewissen Gra
 
 ### [Ts-229](/ts-229/#416.3) <span class="fac">[416\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/416.webp)</span>
 
-<span class="series-number">974</span> [→ ((Zu Nr. 1638))] Das _könnte_ man daraus erklären, daß der Aspekt mit der Augenbewegung zusammenhängt.
+<span class="series-number">974</span> [→ ((Zu Nr. 1638))](/ts-229/#415.7) Das _könnte_ man daraus erklären, daß der Aspekt mit der Augenbewegung zusammenhängt.
 
 ### [Ts-229](/ts-229/#416.4) <span class="fac">[416\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/416.webp)</span>
 
@@ -4136,7 +4136,7 @@ kann nicht nur auf zwei, sondern auf sehr viele verschiedene Arten gesehen werde
 
 ### [Ts-229](/ts-229/#426.4+427.1) <span class="fac">[426\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/426.webp),[427\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/427.webp)</span>
 
-<span class="series-number">1022</span> Beim Umschnappen des Aspekts erlebt man die zweite Phase in akuter Weise (entsprechend etwa dem Ausruf “Ach, es ist ein ‥‥!” und hier _beschäftigt_ man sich ja mit dem Aspekt. Im chronischen Sinne ist er nur die Art und Weise, wie wir die Figur wieder und wieder behandeln.
+<span class="series-number">1022</span> Beim Umschnappen des Aspekts erlebt man die zweite Phase in akuter Weise (entsprechend etwa dem Ausruf “Ach, es ist ein ‥‥!”) und hier _beschäftigt_ man sich ja mit dem Aspekt. Im chronischen Sinne ist er nur die Art und Weise, wie wir die Figur wieder und wieder behandeln.
 
 ### [Ts-229](/ts-229/#427.2+428.1) <span class="fac">[427\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/427.webp),[428\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/428.webp)</span>
 
@@ -4284,7 +4284,7 @@ kann nicht nur auf zwei, sondern auf sehr viele verschiedene Arten gesehen werde
 
 ### [Ts-229](/ts-229/#437.4) <span class="fac">[437\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/437.webp)</span>
 
-<span class="series-number">1059</span> Aber wie ist es: Wenn ich ein Gedicht, oder ausdrucksvolle Prosa lese, besonders wenn ich sie laut lese, so geht doch beim Lesen etwas vor, was nicht vorgeht, wenn ich die Sätze nur ihrer Information wegen lese. Ich kann doch, z.B., einen Satz mehr, oder weniger eindringlich lesen. Ich bemühe mich den Ton genau zu treffen. Dabei sehe ich oft ein Bild, gleichsam eine Illustration, vor mir. Ja ich kann auch einem _Wort_ einen Ton verleihen, der seine Bedeutung, beinahe als wäre das Wort ein Bild, hervortreten läßt. . Man könnte sich selbst eine Schreibweise denken, in der gewisse Wörter durch bildliche Zeichen ersetzt und so hervorgehoben werden. Ja dies geschieht manchmal, wenn wir ein Wort unterstreichen, oder es im Satz förmlich auf ein Postament stellen. ((“‥‥ there lay a something ‥‥”))
+<span class="series-number">1059</span> Aber wie ist es: Wenn ich ein Gedicht, oder ausdrucksvolle Prosa lese, besonders wenn ich sie laut lese, so geht doch beim Lesen etwas vor, was nicht vorgeht, wenn ich die Sätze nur ihrer Information wegen lese. Ich kann doch, z.B., einen Satz mehr, oder weniger eindringlich lesen. Ich bemühe mich den Ton genau zu treffen. Dabei sehe ich oft ein Bild, gleichsam eine Illustration, vor mir. Ja ich kann auch einem _Wort_ einen Ton verleihen, der seine Bedeutung, beinahe als wäre das Wort ein Bild, hervortreten läßt. Man könnte sich selbst eine Schreibweise denken, in der gewisse Wörter durch bildliche Zeichen ersetzt und so hervorgehoben werden. Ja dies geschieht manchmal, wenn wir ein Wort unterstreichen, oder es im Satz förmlich auf ein Postament stellen. ((“‥‥ there lay a something ‥‥”))
 
 ### [Ts-229](/ts-229/#437.5+438.1) <span class="fac">[437\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/437.webp),[438\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/438.webp)</span>
 
@@ -4308,7 +4308,7 @@ kann nicht nur auf zwei, sondern auf sehr viele verschiedene Arten gesehen werde
 
 ### [Ts-229](/ts-229/#439.2) <span class="fac">[439\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/439.webp)</span>
 
-<span class="series-number">1065</span> “Wenn Du Dein F so schreibst <img class="math math-inline math-drawing" src="../math/2c75ad6ae59455ca.svg" alt="Ŧ with the middle arm to the left" style="width:0.777em;height:0.720em;vertical-align:-0.020em">, meinst Du es als ‘verschobenes’ F, oder als Spiegel-F? – _Willst_ Du, daß es nach rechts, oder daß es nach links schaue? – Die zweite Frage bezieht sich _offenbar_ nicht auf einen Vorgang, der das Schreiben begleitet. Bei der ersten Frage _könnte_ man an so einen Vorgang denken.
+<span class="series-number">1065</span> “Wenn Du Dein F so schreibst <img class="math math-inline math-drawing" src="../math/229,439-1.svg" alt="Ŧ with the middle arm to the left" style="width:0.777em;height:0.720em;vertical-align:-0.020em">, meinst Du es als ‘verschobenes’ F, oder als Spiegel-F? – _Willst_ Du, daß es nach rechts, oder daß es nach links schaue? – Die zweite Frage bezieht sich _offenbar_ nicht auf einen Vorgang, der das Schreiben begleitet. Bei der ersten Frage _könnte_ man an so einen Vorgang denken.
 
 ### [Ts-229](/ts-229/#439.3) <span class="fac">[439\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/439.webp)</span>
 
@@ -4438,11 +4438,11 @@ kann nicht nur auf zwei, sondern auf sehr viele verschiedene Arten gesehen werde
 
 <span class="series-number">1097</span> Eine Variante des Cantor'schen Diagonalbeweises:
 
-N = F (k,n) sei die Form der Gesetze für die Entwicklung von Dezimalbrüchen. _N_ ist die n-te Dezimalstelle der k-ten Entwicklung. Das Gesetz der Diagonale ist dann: <img class="math math-inline" src="../math/561038dd9166ea59.svg" alt="N=" style="width:2.120em;height:0.703em;vertical-align:-0.011em"><img class="math math-inline" src="../math/9b2da8e43a2af53c.svg" alt="F\,(n,n)\overset{\text{Def.}}{=}" style="width:4.954em;height:1.369em;vertical-align:-0.164em"><img class="math math-inline" src="../math/c8e4304f6ffb20ce.svg" alt="F'(n)." style="width:2.538em;height:0.893em;vertical-align:-0.164em"> Zu beweisen ist, daß F'n nicht eine der Regeln F(k,n) sein kann. Angenommen, es sei die 100ste. Dann lautet die Regel zur Bildung
+N = F (k,n) sei die Form der Gesetze für die Entwicklung von Dezimalbrüchen. _N_ ist die n-te Dezimalstelle der k-ten Entwicklung. Das Gesetz der Diagonale ist dann: <img class="math math-inline" src="../math/ts-229-diagonal.svg" alt="N=F\,(n,n)\overset{\text{Def.}}{=}F'(n)." style="width:9.611em;height:1.369em;vertical-align:-0.164em"> Zu beweisen ist, daß F′n nicht eine der Regeln F(k,n) sein kann. Angenommen, es sei die 100ste. Dann lautet die Regel zur Bildung
 
-<img class="math math-block" src="../math/25668126a80d59ab.svg" alt="\begin{array}{l@{\quad}l@{\qquad\quad}l@{\quad}l} \text{von} &amp; F'(1) &amp; F(1,1) &amp; \\ \text{von} &amp; F'(2) &amp; F(2,2) &amp; \text{etc.} \end{array}" style="display:block;width:14.245em;height:2.650em">
+<img class="math math-block" src="../math/229,448-1.svg" alt="\begin{array}{l@{\quad}l@{\qquad\quad}l@{\quad}l} \text{von} &amp; F'(1) &amp; F(1,1) &amp; \\ \text{von} &amp; F'(2) &amp; F(2,2) &amp; \text{etc.} \end{array}" style="display:block;width:14.245em;height:2.650em">
 
-aber die Regel zur Bildung der 100sten Stelle von F'(n) wird F(100,100); d.h., sie sagt uns nur, daß die 100ste Stelle sich selber gleich sein soll, ist also für n = 100 _keine_ Regel. Die Spielregel lautet “Tu das Gleiche, wie ‥‥!” – und im besondern Fall wird sie nun “Tu das Gleiche, wie das, was Du tust!”
+aber die Regel zur Bildung der 100sten Stelle von F′(n) wird F(100,100); d.h., sie sagt uns nur, daß die 100ste Stelle sich selber gleich sein soll, ist also für n = 100 _keine_ Regel. Die Spielregel lautet “Tu das Gleiche, wie ‥‥!” – und im besondern Fall wird sie nun “Tu das Gleiche, wie das, was Du tust!”
 
 ### [Ts-229](/ts-229/#449.1) <span class="fac">[449\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/449.webp)</span>
 

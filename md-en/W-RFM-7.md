@@ -768,7 +768,7 @@ One infers _logically_ when no experience can contradict the conclusion, unless 
 
 06.03.1944
 
-A language-game in which one person calculates according to a rule & lays the stones of a building according to the results of his calculations. He has learned to operate with written characters according to rules. – Whoever describes the process of this teaching & learning has said everything that can be said about acting correctly according to the rule. We cannot go further. It is, for example, useless to go back to the concept of agreement, because it is not more certain that one action agrees with another than that the action has taken place according to a rule. For proceeding according to a rule is itself based on an agreement
+A language-game in which one person calculates according to a rule & lays the stones of a building according to the results of his calculations. He has learned to operate with written characters according to rules. – Whoever describes the process of this teaching & learning has said everything that can be said about acting correctly according to the rule. We cannot go further. It is, for example, useless to go back to the concept of agreement, because it is not more certain that one action agrees with another than that the action has taken place according to a rule. For proceeding according to a rule is itself based on an agreement.
 
 ### [Ms-124](/ms-124/#102.2) <span class="fac">[102\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/102.webp)</span>
 
@@ -826,7 +826,7 @@ What forces me? – The expression of the rule? – Yes; if I have been brought 
 
 ### [Ms-124](/ms-124/#107.4+108.1) <span class="fac">[107\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/107.webp),[108\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/108.webp)</span>
 
-<span class="series-number">28</span> Why shouldn’t one say that the contradiction, e.g. ‘heteronomous’ ∊ heteronomous ≡ = ~ (‘heteronomous’ ∊ heteronomous), shows a logical property of the concept ‘heteronomous’?
+<span class="series-number">28</span> Why shouldn’t one say that the contradiction, e.g. ‘heteronomous’ ∊ heteronomous ≡ = ~ (‘heteronomous’ ∊ heteronomous), shows a logical property of the concept ‘heteronomous’?
 
 ### [Ms-124](/ms-124/#108.2) <span class="fac">[108\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/108.webp)</span>
 
@@ -1060,7 +1060,7 @@ An undecided sentence of mathematics is something that is recognized neither as 
 
 ### [Ms-124](/ms-124/#135.3) <span class="fac">[135\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/135.webp)</span>
 
-Imagine <img class="math math-inline math-stacked" src="../math/3c47eeb31a95a6ca.svg" alt="\lim\limits&#95;{n→∞}\;\varphi n=ℓ" style="width:5.044em;height:1.435em;vertical-align:-0.640em;margin:-0.000em 0 -0.069em"> as a property of a piece of music (for example). But of course not _in such a way_ that the piece would continue endlessly, but as a property recognizable to the ear (as it were, an _algebraic_ property) of the piece.
+Imagine <img class="math math-inline math-stacked" src="../math/124,135-1.svg" alt="\lim\limits&#95;{n→∞}\;\varphi n=ℓ" style="width:5.044em;height:1.435em;vertical-align:-0.640em;margin:-0.000em 0 -0.069em"> as a property of a piece of music (for example). But of course not _in such a way_ that the piece would continue endlessly, but as a property recognizable to the ear (as it were, an _algebraic_ property) of the piece.
 
 ### [Ms-124](/ms-124/#137.2) <span class="fac">[137\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/137.webp)</span>
 
@@ -1100,7 +1100,7 @@ Of course, one says, “that is all already contained in our concept” of the r
 
 ### [Ms-124](/ms-124/#140.4+141.1) <span class="fac">[140\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/140.webp),[141\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/141.webp)</span>
 
-The number is, as Frege says, a property of a concept—but in mathematics it is a characteristic of a mathematical concept. <img class="math math-inline math-stacked" src="../math/4ed88f39525aca3f.svg" alt="{ℵ}&#95;{o}" style="width:1.060em;height:0.888em;vertical-align:-0.158em"> is a _characteristic_ of the concept of (the) cardinal number; & the _property_ of a technique. <img class="math math-inline math-stacked" src="../math/e2feafeeacfbffbd.svg" alt="{2}^{{ℵ}&#95;{o}}" style="width:1.333em;height:0.882em;vertical-align:-0.003em"> is a characteristic of the concept of the infinite decimal fraction, but of what is this number a property? That is: of what kind of concept can it be predicated empirically?
+The number is, as Frege says, a property of a concept—but in mathematics it is a characteristic of a mathematical concept. <img class="math math-inline math-stacked" src="../math/124,141-1.svg" alt="{ℵ}&#95;{o}" style="width:1.060em;height:0.888em;vertical-align:-0.158em"> is a _characteristic_ of the concept of (the) cardinal number; & the _property_ of a technique. <img class="math math-inline math-stacked" src="../math/124,141-2.svg" alt="{2}^{{ℵ}&#95;{o}}" style="width:1.333em;height:0.882em;vertical-align:-0.003em"> is a characteristic of the concept of the infinite decimal fraction, but of what is this number a property? That is: of what kind of concept can it be predicated empirically?
 
 ---
 
@@ -1198,7 +1198,9 @@ But the fact that everything can (also) be _interpreted_ as following does not m
 
 ### [Ms-124](/ms-124/#150.3) <span class="fac">[150\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/150.webp)</span>
 
-But how, then, does the teacher interpret the rule for the pupil? (For surely he is to give it a specific interpretation.) – Well, how else but through words & training? And the pupil has grasped the rule (interpreted _in this way_) when he reacts to it in such & such a way. But what is important is _this_: this reaction, which assures us of the pupil's understanding, presupposes certain circumstances, certain forms of life & language as its environment. (Just as there is no facial expression without a face.) This is an important movement of thought.)
+But how, then, does the teacher interpret the rule for the pupil? (For surely he is to give it a specific interpretation.) – Well, how else but through words & training? And the pupil has grasped the rule (interpreted _in this way_) when he reacts to it in such & such a way. But what is important is _this_: this reaction, which assures us of the pupil's understanding, presupposes certain circumstances, certain forms of life & language as its environment. (Just as there is no facial expression without a face.)
+
+(This is an important movement of thought.)
 
 ### [Ms-124](/ms-124/#151.3+152.1) <span class="fac">[151\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/151.webp),[152\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/152.webp)</span>
 
@@ -1222,7 +1224,9 @@ Here we would (perhaps) actually say: “The template seems to be _suggesting_ t
 
 ### [Ms-124](/ms-124/#153.3) <span class="fac">[153\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/153.webp)</span>
 
-<span class="series-number">50</span> Suppose someone follows the sequence x = 1, 3, 5, 7, … by writing down the sequence of x² + 1; & suppose he asks himself: “But am I always doing the same thing, or something different each time?” If someone promises “Tomorrow I will give up smoking” from one day to the next – does he say the same thing each day, or something different each day?
+<span class="series-number">50</span> Suppose someone follows the sequence x = 1, 3, 5, 7, … by writing down the sequence of x² + 1; & suppose he asks himself: “But am I always doing the same thing, or something different each time?”
+
+If someone promises “Tomorrow I will give up smoking” from one day to the next – does he say the same thing each day, or something different each day?
 
 ### [Ms-124](/ms-124/#153.4+154.1) <span class="fac">[153\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/153.webp),[154\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/154.webp)</span>
 
@@ -1452,11 +1456,20 @@ Someone counts apples in a box; he counts to 100. Another says: “so there are 
 
 ### [Ms-124](/ms-124/#172.4+173.1) <span class="fac">[172\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/172.webp),[173\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/173.webp)</span>
 
-<span class="series-number">64</span> An area, divided into a number of strips, is observed by several people. The colours of the strips change, all
+<span class="series-number">64</span> An area, divided into a number of strips, is observed by several people.
 
-![](../graphics/124,172-en.svg)
+<img class="graphic graphic-inline" src="../graphics/124,172-en.svg" alt="" style="width:7.150em;height:2.991em;float:left;margin-right:0.88em;margin-top:0.23em;margin-bottom:0.32em"> The colours of the strips change, all at the same time, every minute. _Now_ the colours are: red, green, blue, black, black, blue.
 
-at the same time, every minute. _Now_ the colours are: red, green, blue, black, black, blue. It is observed: red ∙ blue ⊃ black ․⊃․ white It is also observed: ~ green ⊃ ~ white and someone draws the conclusion: ~ green ⊃ red ∙ blue ∙ ~ black And these implications are ‘material implications’ in Russell’s sense.
+It is observed:\
+   red ∙ blue ⊃ black ․⊃․ white
+
+It is also observed:\
+   ~ green ⊃ ~ white
+
+and someone draws the conclusion:\
+   ~ green ⊃ red ∙ blue ∙ ~ black
+
+And these implications are ‘material implications’ in Russell’s sense.
 
 ### [Ms-124](/ms-124/#173.2+174.1) <span class="fac">[173\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/173.webp),[174\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/174.webp)</span>
 
@@ -1504,13 +1517,7 @@ Remember that a rhombus, when viewed as a diamond, does not look like a parallel
 
 He had, for example, figures in front of him, such as these:
 
-![](../graphics/124,177-1-en.svg)
-
-![](../graphics/124,177-2-en.svg)
-
-![](../graphics/124,177-3.svg)
-
-![](../graphics/124,177-4.svg)
+<img class="math math-block math-drawing" src="../math/ms-124-177-stars-en.svg" alt="Two stars at different angles, each with five red points (r) and a yellow centre (y), a red pentagon (r) and a blue triangle (b)." style="display:block;width:17.333em;height:4.000em">
 
 Asked whether he sees a red pentagon, he would say ‘yes’; asked whether he sees a yellow one: ‘no’. Similarly, he says he sees a blue triangle, but no red one. – When his attention was drawn to it, he might say something like: “Yes, now I see it; I hadn’t considered the stars in that way.” And so it might also seem to him that one cannot separate the colours in the star because one cannot separate the shapes.
 
@@ -1694,7 +1701,7 @@ The proof belongs to the background of the sentence. To the system in which the 
 
 ### [Ms-124](/ms-124/#199.4) <span class="fac">[199\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/199.webp)</span>
 
-See, _this is how_ 3 and 2 make 5. Remember this process!
+See, _this is how_ 3 and 2 make 5. Remember this process!
 
 ### [Ms-124](/ms-124/#199.5+200.1) <span class="fac">[199\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/199.webp),[200\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/200.webp)</span>
 

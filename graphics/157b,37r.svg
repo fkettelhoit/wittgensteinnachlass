@@ -20,7 +20,7 @@
    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
    xmlns:cc="http://creativecommons.org/ns#"
    xmlns:dc="http://purl.org/dc/elements/1.1/"><title
-     id="title11">Ms-157b</title><sodipodi:namedview
+     id="title11">Ms-157b,37r</title><desc>Adapted for Ms-157b,37r. Extended the first and last arrow paths to their terminal dots. Source drawing: Ms-157b. See the original attribution below.</desc><sodipodi:namedview
      id="namedview7"
      pagecolor="#ffffff"
      bordercolor="#111111"
@@ -141,7 +141,7 @@
          id="circle19"
          cx="35.157871"
          cy="128.37553"
-         r="0.93754786" /></g></g><metadata
+         r="0.93754786" /><path d="M63.7766 53.4591L68.1987 50.1312M102.9542 228.4524L102.0166 235.429" fill="none" stroke="#000000" stroke-width="0.56" stroke-linecap="round"/></g></g><metadata
      id="metadata9"><rdf:RDF><cc:Work
          rdf:about=""><cc:license
            rdf:resource="http://creativecommons.org/licenses/by/4.0/" /><dc:creator><cc:Agent><dc:title>Michele Lavazza</dc:title></cc:Agent></dc:creator><dc:publisher><cc:Agent><dc:title>Wittgenstein Archives at the University of Bergen</dc:title></cc:Agent></dc:publisher><dc:title>Ms-157b</dc:title><dc:date>2023</dc:date><dc:subject><rdf:Bag><rdf:li>Wittgenstein</rdf:li></rdf:Bag></dc:subject></cc:Work><cc:License

@@ -132,9 +132,7 @@ The _complete_ destruction by fire, as opposed to smashing, tearing, etc., must 
 
 ### [Ms-143](/ms-143/#25.3) <span class="fac">[25\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-143/25.webp)</span>
 
-Even if one
-
-knew nothing of such a connection between the ideas of cleansing & the sun, one could assume that it had occurred somewhere.
+Even if one knew nothing of such a connection between the ideas of cleansing & the sun, one could assume that it had occurred somewhere.
 
 ### [Ms-143](/ms-143/#26.1) <span class="fac">[26\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-143/26.webp)</span>
 

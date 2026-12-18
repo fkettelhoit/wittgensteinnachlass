@@ -48,9 +48,7 @@ On the “Goplana”. Once again: the stupidity, insolence & malice of these peo
 
 17.08.1914
 
-A pack of rogues! Only the officers are nice people, & some of them are really
-
-_very_ fine. Have to sleep on the bare ground & without blankets. Are now in Russia. The hard work has left me altogether devoid of sensual feeling. Have not worked yet today. G.S. It is too cold on deck & below there are too many people talking, shouting, stinking etc. etc.
+A pack of rogues! Only the officers are nice people, & some of them are really _very_ fine. Have to sleep on the bare ground & without blankets. Are now in Russia. The hard work has left me altogether devoid of sensual feeling. Have not worked yet today. G.S. It is too cold on deck & below there are too many people talking, shouting, stinking etc. etc.
 
 ### [Ms-101](/ms-101/#6r.2+7r.1) <span class="fac">[6r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/6r.webp),[7r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/7r.webp)</span>
 
@@ -174,9 +172,7 @@ To Krakau. Last night I had to provide light for the work until 11 o’clock, wh
 
 20.09.1914
 
-Yes, once again: It is infinitely hard not
-
-to resist people’s malice! For people’s malice wounds one every time. —
+Yes, once again: It is infinitely hard not to resist people’s malice! For people’s malice wounds one every time. —
 
 The Russians have been driven far enough back from the border that we have not been troubled so far.
 
@@ -270,7 +266,7 @@ Today I received a letter from Keynes which came via Norway to the regimental he
 
 Worked quite a lot yesterday. Man must not depend on chance. Neither on favourable nor on unfavourable chance. Yesterday the new commander came aboard. — Now they are sending men from the lighting section aboard who are making a mess of things at the searchlight. Do not worry!! Orders have just come to leave for Russia. So things are getting serious again! God be with me.
 
-### [Ms-101](/ms-101/#34v.3+35v.1) <span class="fac">[34v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/34v.webp),[35v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/35v.webp)</span>
+### [Ms-101](/ms-101/#34v.3+35v.1) <span class="fac">[34v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/34v.webp),[35v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/35v.webp)</span> [35r](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/35r.webp)
 
 07.10.1914
 
@@ -298,9 +294,7 @@ Quiet night. The cannonade resumed early. We are now to go on to Zawichost. Stat
 
 11.10.1914
 
-Quiet night. — I _always_ carry Tolstoy’s “Exposition of the
-
-Gospel” about with me, like a talisman. Once again I overhear our commanding officer talking to the commander of another ship: today we are to stay here at Nadbrzezie and perhaps go downriver tomorrow, but not before then. I have just overheard the news that Antwerp has fallen! And somewhere our troops have won a great battle. The grace I enjoy in being able to think & work now is indescribable. I must attain indifference to the difficulties of _outward_ life. Tonight we are to go to Zawichost to land troops & matériel; we have to go right up in front of the Russian positions. God be with me. —.
+Quiet night. — I _always_ carry Tolstoy’s “Exposition of the Gospel” about with me, like a talisman. Once again I overhear our commanding officer talking to the commander of another ship: today we are to stay here at Nadbrzezie and perhaps go downriver tomorrow, but not before then. I have just overheard the news that Antwerp has fallen! And somewhere our troops have won a great battle. The grace I enjoy in being able to think & work now is indescribable. I must attain indifference to the difficulties of _outward_ life. Tonight we are to go to Zawichost to land troops & matériel; we have to go right up in front of the Russian positions. God be with me. —.
 
 ### [Ms-101](/ms-101/#38v.2+39v.1+40v.1) <span class="fac">[38v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/38v.webp),[39v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/39v.webp),[40v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/40v.webp)</span>
 
@@ -388,7 +382,8 @@ Slept badly. (Too little exercise!). Our commanding officer is very mediocre; ha
 
 25.10.1914
 
-Early to Sandomierz. Yesterday evening we received the nonsensical news that Paris had fallen. I too was pleased at first, as it happens, until I saw that the news could not possibly be true. Such impossible reports are always a very bad sign. When something favourable to us really happens, then _that_ is reported & no one hits upon such absurdities. So today I feel more than ever the terrible sadness of our situation – that of the German race! For it seems to me as good as certain that we cannot get the better of England: the English – the best race in the world – _cannot_ lose! But we can lose & will lose, if not this year then next! The thought that our race is to be defeated depresses me terribly, for I am German through & through! Suddenly under rifle fire from the Russians God be with me! — It was nothing but a Russian aeroplane. —, —. Worked a great deal. Staying at Tarnobrzeg overnight & setting off towards Szczucin tomorrow morning. Towards midday my depression lifted —.
+Early to Sandomierz. Yesterday evening we received the nonsensical news that Paris had fallen. I too was pleased at first, as it happens, until I saw that the news could not possibly be true. Such impossible reports are always a very bad sign. When something favourable to us really happens, then _that_ is reported & no one hits upon such absurdities. So today I feel more than ever the terrible sadness of our situation – that of the German race! For it seems to me as good as certain that we cannot get the better of England: the English – the best race in the world – _cannot_ lose! But we can lose & will lose, if not this year then next! The thought that our race is to be defeated depresses me terribly, for I am German through & through! Suddenly under rifle fire from the Russians\
+God be with me! — It was nothing but a Russian aeroplane. —, —. Worked a great deal. Staying at Tarnobrzeg overnight & setting off towards Szczucin tomorrow morning. Towards midday my depression lifted —.
 
 ### [Ms-101](/ms-101/#48v.2) <span class="fac">[48v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/48v.webp)</span>
 
@@ -432,7 +427,7 @@ aRb . aRc . bSc = aR [bSc] Def
 
 21.08.1914
 
-φ(x) (x).φx (∃x).φx φ(p) φ((ζ) ψζ)
+<img class="math math-block" src="../math/ms-101-7r-lists.svg" alt="\begin{array}{ll}\varphi(x)&amp;(x).\varphi x\quad(\exists x).\varphi x\\\varphi(p)&amp;\varphi((\zeta)\;\psi\zeta)\end{array}" style="display:block;width:11.431em;height:2.702em">
 
 ### [Ms-102](/ms-102/#1v.1) <span class="fac">[1v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/1v.webp)</span>
 
@@ -1096,13 +1091,17 @@ Did not work. Low spirits. Very sensual. Feel isolated. The goal of my work seem
 
 28.02.1915
 
-01.03.1915 Did not work. No word from David! In an uncertain and changeable mood.
+01.03.1915
+
+Did not work. No word from David! In an uncertain and changeable mood.
 
 ### [Ms-102](/ms-102/#63v.3) <span class="fac">[63v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/63v.webp)</span>
 
 02.03.1915
 
-03.03.1915 Did not work. A momentary glimmer of light yesterday evening. No word from David! – A pleasant evening at Scholz’s. Otherwise generally in low spirits.
+03.03.1915
+
+Did not work. A momentary glimmer of light yesterday evening. No word from David! – A pleasant evening at Scholz’s. Otherwise generally in low spirits.
 
 ### [Ms-102](/ms-102/#63v.4+64v.1) <span class="fac">[63v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/63v.webp),[64v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/64v.webp)</span>
 
@@ -1254,7 +1253,9 @@ In a changeable mood.
 
 04.04.1915
 
-05.04.1915 In a changeable mood.
+05.04.1915
+
+In a changeable mood.
 
 ### [Ms-102](/ms-102/#69v.7+70v.1) <span class="fac">[69v\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/69v.webp),[70v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/70v.webp)</span>
 
@@ -1332,13 +1333,17 @@ The grace of work! —
 
 05.05.1915
 
-07.05.1915 Still not appointed! Trouble time and again because of the uncertainty of my position. If this goes on much longer I shall try to get away from here.
+07.05.1915
+
+Still not appointed! Trouble time and again because of the uncertainty of my position. If this goes on much longer I shall try to get away from here.
 
 ### [Ms-102](/ms-102/#72v.2) <span class="fac">[72v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/72v.webp)</span>
 
 08.05.1915
 
-10.05.1915 A _lot_ of agitation! Was close to _tears_!!!! Feel as though I were broken & ill! Surrounded by vileness.
+10.05.1915
+
+A _lot_ of agitation! Was close to _tears_!!!! Feel as though I were broken & ill! Surrounded by vileness.
 
 ### [Ms-102](/ms-102/#72v.3) <span class="fac">[72v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/72v.webp)</span>
 
@@ -1362,7 +1367,9 @@ Today met the old logician Dziewicki, whom Russell wrote to me about in his lett
 
 25.05.1915
 
-08.06.1915 Renewed difficulty over my promotion. Shall probably get away from here. Often _very_ dejected. Because of the vileness of those around me, who are taking the most shameful advantage of me. —.
+08.06.1915
+
+Renewed difficulty over my promotion. Shall probably get away from here. Often _very_ dejected. Because of the vileness of those around me, who are taking the most shameful advantage of me. —.
 
 ### [Ms-102](/ms-102/#73v.3) <span class="fac">[73v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/73v.webp)</span>
 
@@ -1406,7 +1413,7 @@ Was ill. Still very weak today. Today my commander told me he wanted to have me 
 
 06.04.1916
 
-Life is a 07.04.1916 rack from which one is unstrapped only from time to time so as to remain susceptible to further torments. A dreadful assortment of torments. An exhausting march, a night spent coughing, the company of drunkards, the company of vile and stupid people. Do good and take joy in your virtue. Am ill and have a bad life. God help me. I am a poor unhappy man. God redeem me and grant me peace! Amen.
+Life is a _[07.04.1916]_ rack from which one is unstrapped only from time to time so as to remain susceptible to further torments. A dreadful assortment of torments. An exhausting march, a night spent coughing, the company of drunkards, the company of vile and stupid people. Do good and take joy in your virtue. Am ill and have a bad life. God help me. I am a poor unhappy man. God redeem me and grant me peace! Amen.
 
 ### [Ms-103](/ms-103/#3v.2+4v.1) <span class="fac">[3v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/3v.webp),[4v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/4v.webp)</span>
 

@@ -96,7 +96,7 @@ _Kürnberger_
 
 ### [Ms-104](/ms-104/#3.15) <span class="fac">[3\[15\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/3.webp)</span>
 
-<span class="series-number">6</span> Die allgemeine Form der Wahrheitsfunktion ist: <img class="math math-inline" src="../math/e7583ee24f66cf7e.svg" alt="\vert N(\overline{p}&#95;{o}),\;\overline{\alpha},\;N(\overline{\alpha})\vert" style="width:7.080em;height:1.141em;vertical-align:-0.319em">
+<span class="series-number">6</span> Die allgemeine Form der Wahrheitsfunktion ist: <img class="math math-inline" src="../math/104,3-1.svg" alt="\vert N(\overline{p}&#95;{o}),\;\overline{\alpha},\;N(\overline{\alpha})\vert" style="width:7.080em;height:1.141em;vertical-align:-0.319em">
 
 ### [Ms-104](/ms-104/#4.1) <span class="fac">[4\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/4.webp)</span>
 
@@ -272,7 +272,7 @@ _Kürnberger_
 
 ### [Ms-104](/ms-104/#6.12) <span class="fac">[6\[12\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/6.webp)</span>
 
-<span class="series-number">4˙41</span> Die Übereinstimmung mit den Wahrheitsmöglichkeiten können wir dadurch ausdrücken indem wir ihnen im Schema etwa das Abzeichen „W” („Wahr”) zuordnen.
+<span class="series-number">4˙41</span> Die Übereinstimmung mit den Wahrheitsmöglichkeiten können wir dadurch ausdrücken indem wir ihnen im Schema etwa das Abzeichen „_W_” („Wahr”) zuordnen.
 
 ### [Ms-104](/ms-104/#6.13) <span class="fac">[6\[13\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/6.webp)</span>
 
@@ -284,7 +284,9 @@ _Kürnberger_
 
 ### [Ms-104](/ms-104/#7.2) <span class="fac">[7\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/7.webp)</span>
 
-<span class="series-number">4˙431</span> Also ist z.B. ›‹
+<span class="series-number">4˙431</span> Also ist z.B.
+
+<img class="math math-block math-drawing" src="../math/ms-104-7-truth.svg" alt="› p q | FF W, WF W, FW ␣, WW W ‹" style="display:block;width:6.050em;height:5.900em">
 
 ein Satzzeichen.
 
@@ -292,7 +294,7 @@ ein Satzzeichen.
 
 <span class="series-number">4˙432</span> Der Deutlichkeit halber schreiben wir dieses Zeichen nun so:
 
-<img class="math math-block" src="../math/772a90cf7cbb220a.svg" alt="\begin{array}{c}›\end{array}\begin{array}{cc|c} p &amp; q &amp; \\ F &amp; F &amp; W \\ W &amp; F &amp; W \\ F &amp; W &amp; F \\ W &amp; W &amp; W \end{array}\begin{array}{c}‹\end{array}" style="display:block;width:8.672em;height:6.876em">
+<img class="math math-block" src="../math/104,7-1.svg" alt="\begin{array}{c}›\end{array}\begin{array}{cc|c} p &amp; q &amp; \\ F &amp; F &amp; W \\ W &amp; F &amp; W \\ F &amp; W &amp; F \\ W &amp; W &amp; W \end{array}\begin{array}{c}‹\end{array}" style="display:block;width:8.672em;height:6.876em">
 
 Die nach §4˙43 auf diese Weise gebauten Satzzeichen nennen wir Satzzeichen der ersten Art.
 
@@ -410,7 +412,7 @@ Was denkbar ist, ist auch möglich.
 
 ### [Ms-104](/ms-104/#9.7) <span class="fac">[9\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/9.webp)</span>
 
-<span class="series-number">4˙24</span> Bezüglich des Bestehens und nicht Bestehens von n Sachverhalten gibt es <img class="math math-inline" src="../math/0ab545a690312dce.svg" alt="K&#95;{n}=\sum\limits&#95;{0}^{n}\nu\,(\stack{n}{\nu})" style="width:5.774em;height:2.409em;vertical-align:-0.640em;margin:-0.311em 0 -0.378em"> Möglichkeiten.
+<span class="series-number">4˙24</span> Bezüglich des Bestehens und nicht Bestehens von _n_ Sachverhalten gibt es <img class="math math-inline" src="../math/104,9-1.svg" alt="K&#95;{n}=\sum\limits&#95;{0}^{n}\nu\,(\stack{n}{\nu})" style="width:5.774em;height:2.409em;vertical-align:-0.640em;margin:-0.311em 0 -0.378em"> Möglichkeiten.
 
 ### [Ms-104](/ms-104/#9.8) <span class="fac">[9\[8\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/9.webp)</span>
 
@@ -424,7 +426,7 @@ Was denkbar ist, ist auch möglich.
 
 <span class="series-number">4˙31</span> Die Wahrheitsmöglichkeiten können wir durch ein Schema folgender Art darstellen: („p”, „q”, „r” sind Elementarsätze. „W” bedeutet „wahr”, „F” „falsch” die Reihen der „W” und „F” unter der Reihe der Elementarsätze bedeuten in leicht verständlicher Symbolik deren Wahrheitsmöglichkeiten.)
 
-<img class="math math-block" src="../math/a48cb6144a37896d.svg" alt="\begin{array}[t]{c|c|c} p &amp; q &amp; r \\ \hline W &amp; W &amp; W \\ F &amp; W &amp; W \\ W &amp; F &amp; W \\ W &amp; W &amp; F \\ F &amp; F &amp; W \\ F &amp; W &amp; F \\ W &amp; F &amp; F \\ F &amp; F &amp; F \end{array}\qquad\qquad\begin{array}[t]{c|c} p &amp; q \\ \hline W &amp; W \\ F &amp; W \\ W &amp; F \\ F &amp; F \end{array}\qquad\qquad\begin{array}[t]{c} p \\ \hline W \\ F \end{array}" style="display:block;width:20.090em;height:12.546em">
+<img class="math math-block" src="../math/104,10-1.svg" alt="\begin{array}[t]{c|c|c} p &amp; q &amp; r \\ \hline W &amp; W &amp; W \\ F &amp; W &amp; W \\ W &amp; F &amp; W \\ W &amp; W &amp; F \\ F &amp; F &amp; W \\ F &amp; W &amp; F \\ W &amp; F &amp; F \\ F &amp; F &amp; F \end{array}\qquad\qquad\begin{array}[t]{c|c} p &amp; q \\ \hline W &amp; W \\ F &amp; W \\ W &amp; F \\ F &amp; F \end{array}\qquad\qquad\begin{array}[t]{c} p \\ \hline W \\ F \end{array}" style="display:block;width:20.090em;height:12.546em">
 
 Wir nennen dies das Schema I.
 
@@ -544,7 +546,7 @@ Wir nennen es das Schema II.
 
 ### [Ms-104](/ms-104/#12.13+13.1) <span class="fac">[12\[13\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/12.webp),[13\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/13.webp)</span>
 
-<span class="series-number">4˙401</span> Bezüglich der Übereinstimmung und nicht Übereinstimung eines Satzes mit den Wahrheitsmöglichkeiten von n Elementarsätzen gibt es <img class="math math-inline math-stacked" src="../math/6c99d06a8c41193c.svg" alt="{L}&#95;{n}=" style="width:2.070em;height:0.848em;vertical-align:-0.156em"> Möglichkeiten.
+<span class="series-number">4˙401</span> Bezüglich der Übereinstimmung und nicht Übereinstimung eines Satzes mit den Wahrheitsmöglichkeiten von _n_ Elementarsätzen gibt es <img class="math math-inline math-stacked" src="../math/104,13-1.svg" alt="{L}&#95;{n}=" style="width:2.070em;height:0.848em;vertical-align:-0.156em"> Möglichkeiten.
 
 ### [Ms-104](/ms-104/#13.2) <span class="fac">[13\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/13.webp)</span>
 
@@ -566,7 +568,7 @@ Im zweiten Fall ist der Satz für sämtliche Wahrheitsmöglichkeiten falsch; die
 
 ### [Ms-104](/ms-104/#13.6) <span class="fac">[13\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/13.webp)</span>
 
-<span class="series-number">4˙443</span> Für n Elementarsätze gibt es <img class="math math-inline math-stacked" src="../math/e3a2c1058a9f0be9.svg" alt="{L}&#95;{n}" style="width:1.032em;height:0.848em;vertical-align:-0.156em"> mögliche Gruppen von Wahrheitsbedingungen.
+<span class="series-number">4˙443</span> Für _n_ Elementarsätze gibt es <img class="math math-inline math-stacked" src="../math/104,13-2.svg" alt="{L}&#95;{n}" style="width:1.032em;height:0.848em;vertical-align:-0.156em"> mögliche Gruppen von Wahrheitsbedingungen.
 
 ### [Ms-104](/ms-104/#13.7) <span class="fac">[13\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/13.webp)</span>
 
@@ -582,11 +584,11 @@ Im zweiten Fall ist der Satz für sämtliche Wahrheitsmöglichkeiten falsch; die
 
 ### [Ms-104](/ms-104/#13.10) <span class="fac">[13\[10\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/13.webp)</span>
 
-<span class="series-number">5˙32</span> Sind die Werte von α sämtliche Werte einer Funktion φ(x) für alle Werte von x so bedeutet „N(ᾱ)” ~(∃x) ∙ φ(x).
+<span class="series-number">5˙32</span> Sind die Werte von α sämtliche Werte einer Funktion φ(x) für alle Werte von x so bedeutet „N(ᾱ)” ~⁠(∃x) ∙ φ(x).
 
 ### [Ms-104](/ms-104/#13.11) <span class="fac">[13\[11\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/13.webp)</span>
 
-<span class="series-number">4˙4011</span> <img class="math math-inline" src="../math/38da5b15e6063496.svg" alt="L&#95;{n}=\sum\limits&#95;{0}^{K&#95;{n}}{}^{\mu}\left(\stack{K&#95;{n}}{\mu}\right)" style="width:6.363em;height:2.579em;vertical-align:-0.640em;margin:-0.481em 0 -0.378em">
+<span class="series-number">4˙4011</span> <img class="math math-inline" src="../math/104,13-3.svg" alt="L&#95;{n}=\sum\limits&#95;{0}^{K&#95;{n}}{}^{\mu}\left(\stack{K&#95;{n}}{\mu}\right)" style="width:6.363em;height:2.579em;vertical-align:-0.640em;margin:-0.481em 0 -0.378em">
 
 ### [Ms-104](/ms-104/#13.12) <span class="fac">[13\[12\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/13.webp)</span>
 
@@ -850,7 +852,7 @@ Das räumliche Bild alles Räumliche etc.
 
 ### [Ms-104](/ms-104/#18.13+19.1) <span class="fac">[18\[13\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/18.webp),[19\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/19.webp)</span>
 
-<span class="series-number">5˙3321</span> Statt „(x) ∙ Fx⊃x = a” schreiben wir also z.B. „Fa: ~(∃x,y) ∙ Fx ∙ Fy”. Und der Satz „_Nur_ ein x befriedigt F(x̂)” lautet: „(∃x) ∙ Fx: ~(∃x,y) ∙ Fx ∙ Fy”.
+<span class="series-number">5˙3321</span> Statt „(x) ∙ Fx⊃x = a” schreiben wir also z.B. „Fa: ~⁠(∃x,y) ∙ Fx ∙ Fy”. Und der Satz „_Nur_ ein x befriedigt F(x̂)” lautet: „(∃x) ∙ Fx: ~⁠(∃x,y) ∙ Fx ∙ Fy”.
 
 ### [Ms-104](/ms-104/#19.2) <span class="fac">[19\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/19.webp)</span>
 
@@ -1030,7 +1032,7 @@ Das räumliche Bild alles Räumliche etc.
 
 ### [Ms-104](/ms-104/#23.5) <span class="fac">[23\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/23.webp)</span>
 
-<span class="series-number">4˙1022725</span> So kann man z.B. nicht sagen „Es gibt Gegenstände”, wie man etwa sagt „Es gibt Bücher”. Und ebensowenig: „Es gibt 100 Gegenstände.” oder „Es gibt <img class="math math-inline" src="../math/e3d5c9d5569bd401.svg" alt="\aleph&#95;{0}" style="width:1.100em;height:0.887em;vertical-align:-0.164em"> Gegenstände.”.
+<span class="series-number">4˙1022725</span> So kann man z.B. nicht sagen „Es gibt Gegenstände”, wie man etwa sagt „Es gibt Bücher”. Und ebensowenig: „Es gibt 100 Gegenstände.” oder „Es gibt <img class="math math-inline" src="../math/104,23-1.svg" alt="\aleph&#95;{0}" style="width:1.100em;height:0.887em;vertical-align:-0.164em"> Gegenstände.”.
 
 ### [Ms-104](/ms-104/#23.6) <span class="fac">[23\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/23.webp)</span>
 
@@ -1350,7 +1352,7 @@ Der Punkt an dem das Gleichnis hinkt ist nun der: Wir können auf einen Punkt de
 
 ### [Ms-104](/ms-104/#32.8+33.1) <span class="fac">[32\[8\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/32.webp),[33\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/33.webp)</span>
 
-<span class="series-number">5˙301</span> Hat die Logik Grundbegriffe, so müssen sie von einander unabhängig sein. Ist ein Grundbegriff eingeführt so muß er in allen Verbindungen eingeführt sein worin er überhaupt vorkommt. Man kann ihn also nicht zuerst für eine Verbindung, dann nocheinmal für eine andere einführen. Z.B.: Ist die Verneinung eingeführt so müssen wir sie jetzt in Sätzen von der Form ~p ebenso verstehen, wie in Sätzen wie ~(p ⌵ q) (oder (Еx).~φx) u.a.. Wir dürfen sie nicht erst für die eine Klasse von Fällen, dann für die andere einführen denn es bliebe dann zweifelhaft ob ihre Bedeutung in beiden Fällen die gleiche wäre und es wäre kein Grund vorhanden in beiden Fällen die selbe Art der Zeichenverbindung zu benützen.
+<span class="series-number">5˙301</span> Hat die Logik Grundbegriffe, so müssen sie von einander unabhängig sein. Ist ein Grundbegriff eingeführt so muß er in allen Verbindungen eingeführt sein worin er überhaupt vorkommt. Man kann ihn also nicht zuerst für eine Verbindung, dann nocheinmal für eine andere einführen. Z.B.: Ist die Verneinung eingeführt so müssen wir sie jetzt in Sätzen von der Form ~p ebenso verstehen, wie in Sätzen wie ~⁠(p ⌵ q) (oder (Еx).~φx) u.a.. Wir dürfen sie nicht erst für die eine Klasse von Fällen, dann für die andere einführen denn es bliebe dann zweifelhaft ob ihre Bedeutung in beiden Fällen die gleiche wäre und es wäre kein Grund vorhanden in beiden Fällen die selbe Art der Zeichenverbindung zu benützen.
 
 (Kurz, für die Einführung der Urzeichen gilt mutatis mutandis dasselbe was Frege (Grundgesetze der Arithmetik) für die Einführung von Zeichen durch Definitionen gesagt hat.)
 
@@ -1412,7 +1414,7 @@ Man könnte nun freilich sagen daß eben _nur a_ diese Beziehung zu a habe, aber
 
 ### [Ms-104](/ms-104/#35.4) <span class="fac">[35\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/35.webp)</span>
 
-<span class="series-number">5˙012</span> Es liegt nahe die Argumente von Funktionen mit den Indexen von Namen zu verwechseln. Ich erkenne nämlich sowohl am Argument wie am Index die Bedeutung des sie enthaltenden Zeichens. In Russells „<img class="math math-inline math-stacked" src="../math/471beaa05c623a4b.svg" alt="{+}&#95;{c}" style="width:1.131em;height:0.708em;vertical-align:-0.158em">” ist z.B. „c” ein Index der darauf hinweist daß das ganze Zeichen das Additionszeichen für Kardinalzahlen ist. Aber dies beruht auf einer willkürlichen Übereinkunft und man könnte statt „<img class="math math-inline math-stacked" src="../math/471beaa05c623a4b.svg" alt="{+}&#95;{c}" style="width:1.131em;height:0.708em;vertical-align:-0.158em">” auch ein einfaches Zeichen wählen: in „~p” aber ist „p” nicht ein Index sondern ein Argument; der Sinn von „~p” _kann nicht_ verstanden werden ohne daß vorher der Sinn von p verstanden worden wäre. Im Namen „Julius Cäsar” ist „Julius” ein Index. (Der Index ist immer ein Teil einer Beschreibung des Gegenstandes dessen Namen wir ihm anhängen. (_Der_ Cäsar aus dem Geschlecht der Julier.))
+<span class="series-number">5˙012</span> Es liegt nahe die Argumente von Funktionen mit den Indexen von Namen zu verwechseln. Ich erkenne nämlich sowohl am Argument wie am Index die Bedeutung des sie enthaltenden Zeichens. In Russells „<img class="math math-inline math-stacked" src="../math/104,35-1.svg" alt="{+}&#95;{c}" style="width:1.131em;height:0.708em;vertical-align:-0.158em">” ist z.B. „c” ein Index der darauf hinweist daß das ganze Zeichen das Additionszeichen für Kardinalzahlen ist. Aber dies beruht auf einer willkürlichen Übereinkunft und man könnte statt „<img class="math math-inline math-stacked" src="../math/104,35-1.svg" alt="{+}&#95;{c}" style="width:1.131em;height:0.708em;vertical-align:-0.158em">” auch ein einfaches Zeichen wählen: in „~p” aber ist „p” nicht ein Index sondern ein Argument; der Sinn von „~p” _kann nicht_ verstanden werden ohne daß vorher der Sinn von p verstanden worden wäre. Im Namen „Julius Cäsar” ist „Julius” ein Index. (Der Index ist immer ein Teil einer Beschreibung des Gegenstandes dessen Namen wir ihm anhängen. (_Der_ Cäsar aus dem Geschlecht der Julier.))
 
 ### [Ms-104](/ms-104/#35.5) <span class="fac">[35\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/35.webp)</span>
 
@@ -1682,7 +1684,7 @@ Man könnte nun freilich sagen daß eben _nur a_ diese Beziehung zu a habe, aber
 
 ### [Ms-104](/ms-104/#43.10+44.1) <span class="fac">[43\[10\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/43.webp),[44\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/44.webp)</span>
 
-<span class="series-number">5˙3344</span> Ebenso wollte man „Es gibt keine _Dinge_” ausdrücken durch „~(Еx) ∙ x = x”. Aber selbst wenn dies ein Satz wäre, wäre nicht auch wahr, wenn es zwar „Dinge gäbe” aber diese nicht mit sich selbst identisch wären?
+<span class="series-number">5˙3344</span> Ebenso wollte man „Es gibt keine _Dinge_” ausdrücken durch „~⁠(Еx) ∙ x = x”. Aber selbst wenn dies ein Satz wäre, wäre nicht auch wahr, wenn es zwar „Dinge gäbe” aber diese nicht mit sich selbst identisch wären?
 
 ### [Ms-104](/ms-104/#44.2) <span class="fac">[44\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/44.webp)</span>
 
@@ -1922,13 +1924,13 @@ Jede richtige Zeichensprache muß sich in jede andere nach solchen Regeln übers
 
 ### [Ms-104](/ms-104/#51.6) <span class="fac">[51\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/51.webp)</span>
 
-<span class="series-number">5˙2331</span> Dieses Verschwinden der scheinbaren logischen Konstanten tritt auch ein, wenn „~(Еx) ∙ ~φx” dasselbe sagt wie „(x).φx” oder „(Еx) ∙ φx ∙ x = a” dasselbe wie „φa”.
+<span class="series-number">5˙2331</span> Dieses Verschwinden der scheinbaren logischen Konstanten tritt auch ein, wenn „~⁠(Еx) ∙ ~φx” dasselbe sagt wie „(x).φx” oder „(Еx) ∙ φx ∙ x = a” dasselbe wie „φa”.
 
 ---
 
 ### [Ms-104](/ms-104/#51.7) <span class="fac">[51\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/51.webp)</span>
 
-<span class="series-number">5˙3031</span> [] Sind ja schon im Elementarsatz alle logischen Operationen enthalten. Denn φa = (Еx) ∙ φx ∙ x = a.
+<span class="series-number">5˙3031</span> Sind ja schon im Elementarsatz alle logischen Operationen enthalten. Denn φa = (Еx) ∙ φx ∙ x = a.
 
 ### [Ms-104](/ms-104/#51.8+52.1) <span class="fac">[51\[8\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/51.webp),[52\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/52.webp)</span>
 
@@ -2076,7 +2078,7 @@ Jede richtige Zeichensprache muß sich in jede andere nach solchen Regeln übers
 
 ### [Ms-104](/ms-104/#57.7+58.1) <span class="fac">[57\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/57.webp),[58\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/58.webp)</span>
 
-<span class="series-number">5˙422</span> Elementarsätze bezeichnen wir mit <img class="math math-inline" src="../math/452f7428c28b089c.svg" alt="p&#95;{0},\;q&#95;{0},\;r&#95;{0}," style="width:4.301em;height:0.758em;vertical-align:-0.276em"> etc. oder mit <img class="math math-inline math-stacked" src="../math/8bdd5cc2aefc18ac.svg" alt="{f}&#95;{0}(a),{f}&#95;{0}(a,b)," style="width:5.559em;height:1.009em;vertical-align:-0.276em"> etc. wobei wir es dahingestellt sein lassen ob a = b ist oder nicht.
+<span class="series-number">5˙422</span> Elementarsätze bezeichnen wir mit <img class="math math-inline" src="../math/104,57-1.svg" alt="p&#95;{0},\;q&#95;{0},\;r&#95;{0}," style="width:4.301em;height:0.758em;vertical-align:-0.276em"> etc. oder mit <img class="math math-inline math-stacked" src="../math/104,57-2.svg" alt="{f}&#95;{0}(a),{f}&#95;{0}(a,b)," style="width:5.741em;height:1.009em;vertical-align:-0.276em"> etc. wobei wir es dahingestellt sein lassen ob a = b ist oder nicht.
 
 ### [Ms-104](/ms-104/#58.2) <span class="fac">[58\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/58.webp)</span>
 
@@ -2354,7 +2356,7 @@ Und dies ist auch der Fall, denn das Symbol „p” und „q” setzt ja selbst 
 
 ### [Ms-104](/ms-104/#67.2) <span class="fac">[67\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/67.webp)</span>
 
-<span class="series-number">6˙1121</span> Daß z.B. p und ~p einander widersprechen zeigt sich an der Tautologie „~(p ∙ ~p)”.
+<span class="series-number">6˙1121</span> Daß z.B. p und ~p einander widersprechen zeigt sich an der Tautologie „~⁠(p ∙ ~p)”.
 
 ### [Ms-104](/ms-104/#67.3) <span class="fac">[67\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/67.webp)</span>
 
@@ -2454,7 +2456,7 @@ Und dies ist auch der Fall, denn das Symbol „p” und „q” setzt ja selbst 
 
 ### [Ms-104](/ms-104/#70.7) <span class="fac">[70\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/70.webp)</span>
 
-<span class="series-number">6˙01</span> Die allgemeine Form der Operation ist: <img class="math math-inline" src="../math/263d17cc2ca2b674.svg" alt="\vert\overline{\sigma},\;\overline{\alpha},\;N(\overline{\alpha})\vert\text{'}(\overline{\sigma})" style="width:6.935em;height:0.998em;vertical-align:-0.164em">.
+<span class="series-number">6˙01</span> Die allgemeine Form der Operation ist: <img class="math math-inline" src="../math/104,70-1.svg" alt="\vert\overline{\sigma},\;\overline{\alpha},\;N(\overline{\alpha})\vert\text{'}(\overline{\sigma})" style="width:6.935em;height:0.998em;vertical-align:-0.164em">.
 
 ### [Ms-104](/ms-104/#70.8) <span class="fac">[70\[8\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/70.webp)</span>
 
@@ -2592,7 +2594,7 @@ Ein Gebiet in dem der Satz gilt: simplex sigillum veri.
 
 <span class="series-number">4˙0742</span> Wollten wir das, was wir durch „(x) ∙ fx” ausdrücken, z.B. durch Vorsetzen eines Indexes vor „fx” ausdrücken – etwa so „Alg ∙ fx”, es würde nicht genügen – wir wüßten nicht was verallgemeinert wurde.
 
-Wollten wir es durch einen Index am „x” anzeigen – etwa so <img class="math math-inline math-stacked" src="../math/fa6cf1d4e86d701c.svg" alt="\text{„}f({x}&#95;{a})\text{”}" style="width:3.158em;height:1.009em;vertical-align:-0.276em"> – es würde auch nicht genügen – wir wüßten nicht den Bereich der Allgemeinheitsbezeichnung.
+Wollten wir es durch einen Index am „x” anzeigen – etwa so <img class="math math-inline math-stacked" src="../math/104,77-1.svg" alt="\text{„}f({x}&#95;{a})\text{”}" style="width:3.158em;height:1.009em;vertical-align:-0.276em"> – es würde auch nicht genügen – wir wüßten nicht den Bereich der Allgemeinheitsbezeichnung.
 
 Wollten wir es durch Einführen einer Marke in die Argumentstellen versuchen – etwa so „(A,A) ∙ F(A,A)” – es würde nicht genügen – wir könnten die Identität der Variablen nicht feststellen. U.s.w.
 
@@ -2612,7 +2614,7 @@ Alle diese Bezeichnungsweisen genügen nicht, weil sie nicht die notwendige math
 
 ### [Ms-104](/ms-104/#77.5) <span class="fac">[77\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/77.webp)</span>
 
-<span class="series-number">5˙023</span> Sei in einem Schema II <img class="math math-inline" src="../math/ada5f96d6cd4a6ba.svg" alt="{W}&#95;{r}" style="width:1.302em;height:0.856em;vertical-align:-0.156em"> die Anzahl der „W” in der Kolonne des Satzes r; Wrs die Anzahl derjenigen „W” in der Kolonne des Satzes s die in gleichen Reihen mit „W” in der Kolonne von r stehen. Der Satz „r” gibt dann dem Satz s die Wahrscheinlichkeit <img class="math math-inline" src="../math/aa007ab20d74d51b.svg" alt="\frac{W&#95;{rs}}{W&#95;{r}}" style="width:1.555em;height:1.402em;vertical-align:-0.456em">.
+<span class="series-number">5˙023</span> Sei in einem Schema II <img class="math math-inline" src="../math/104,77-2.svg" alt="{W}&#95;{r}" style="width:1.302em;height:0.856em;vertical-align:-0.156em"> die Anzahl der „W” in der Kolonne des Satzes r; <img class="math math-inline" src="../math/ms-104-77-count.svg" alt="W&#95;{rs}" style="width:1.577em;height:0.858em;vertical-align:-0.158em"> die Anzahl derjenigen „W” in der Kolonne des Satzes s die in gleichen Reihen mit „W” in der Kolonne von r stehen. Der Satz „r” gibt dann dem Satz s die Wahrscheinlichkeit <img class="math math-inline" src="../math/104,77-3.svg" alt="\frac{W&#95;{rs}}{W&#95;{r}}" style="width:1.555em;height:1.402em;vertical-align:-0.456em">.
 
 ### [Ms-104](/ms-104/#78.1) <span class="fac">[78\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/78.webp)</span>
 
@@ -3298,21 +3300,23 @@ Denn die Gleichungen drücken die Ersetzbarkeit zweier Ausdrücke aus und wir sc
 
 ### [Ms-104](/ms-104/#102.2) <span class="fac">[102\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/102.webp)</span>
 
-<span class="series-number">5˙005351</span> Schreiben wir das allgemeine Glied der Formenreihe _so_: <img class="math math-inline math-stacked" src="../math/1dc37b9fc7619b73.svg" alt="\vert{\overline{x}}&#95;{0},\overline{x},\;O\text{'}\;(\overline{x})\vert" style="width:5.646em;height:0.986em;vertical-align:-0.164em">.
+<span class="series-number">5˙005351</span> Schreiben wir das allgemeine Glied der Formenreihe _so_: <img class="math math-inline math-stacked" src="../math/104,102-1.svg" alt="\vert{\overline{x}}&#95;{0},\overline{x},\;O\text{'}\;(\overline{x})\vert" style="width:5.646em;height:0.986em;vertical-align:-0.164em">.
 
-Die <img class="math math-inline math-stacked" src="../math/955548a242d3246f.svg" alt="{\overline{x}}&#95;{0}" style="width:0.937em;height:0.986em;vertical-align:-0.164em"> sind die Anfangsglieder der Reihe, die <img class="math math-inline math-stacked" src="../math/2c6132b4bf2c25da.svg" alt="\overline{x}" style="width:0.500em;height:0.833em;vertical-align:-0.011em"> beliebige ihrer Glieder und <img class="math math-inline math-stacked" src="../math/ba3ebd53675e1fa4.svg" alt="O\text{'}(\overline{x})" style="width:2.404em;height:0.986em;vertical-align:-0.164em"> dasjenige Glied welches beim Fortschreiten in der Reihe durch die Operation O'(ᾱ) aus den <img class="math math-inline math-stacked" src="../math/1d1a57b851ff5d29.svg" alt="(\overline{x})" style="width:1.348em;height:0.986em;vertical-align:-0.164em"> entsteht.
+Die <img class="math math-inline math-stacked" src="../math/104,102-2.svg" alt="{\overline{x}}&#95;{0}" style="width:0.937em;height:0.986em;vertical-align:-0.164em"> sind die Anfangsglieder der Reihe, die <img class="math math-inline math-stacked" src="../math/104,102-3.svg" alt="\overline{x}" style="width:0.500em;height:0.833em;vertical-align:-0.011em"> beliebige ihrer Glieder und <img class="math math-inline math-stacked" src="../math/104,102-4.svg" alt="O\text{'}(\overline{x})" style="width:2.404em;height:0.986em;vertical-align:-0.164em"> dasjenige Glied welches beim Fortschreiten in der Reihe durch die Operation O'(ᾱ) aus den <img class="math math-inline math-stacked" src="../math/104,102-5.svg" alt="(\overline{x})" style="width:1.348em;height:0.986em;vertical-align:-0.164em"> entsteht.
 
 ### [Ms-104](/ms-104/#102.3) <span class="fac">[102\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/102.webp)</span>
 
-<span class="series-number">6˙011</span> Ich definiere nun: <img class="math math-inline math-stacked" src="../math/6f1c42e51b1dda9c.svg" alt="x={O}^{0}\text{'}x\text{Def}." style="width:5.644em;height:0.870em;vertical-align:-0.020em"> und
+<span class="series-number">6˙011</span> Ich definiere nun:
 
-<img class="math math-inline math-stacked" src="../math/75a54eef4c5e72b5.svg" alt="\;\vert x,\;" style="width:1.681em;height:0.805em;vertical-align:-0.155em"><img class="math math-inline math-stacked" src="../math/0923da3264176e7c.svg" alt="\xi,\;" style="width:1.235em;height:0.937em;vertical-align:-0.226em"><img class="math math-inline math-stacked" src="../math/b282f10f865ad7de.svg" alt="O\text{'}\xi\vert=" style="width:3.120em;height:0.937em;vertical-align:-0.226em"><img class="math math-inline math-stacked" src="../math/c3cf07c81213ca48.svg" alt="\vert{O}^{0}\text{'}x,{O}^{\nu}\text{'}\xi,{O}^{\nu+1}\text{'}\;\xi\vert" style="width:8.500em;height:1.080em;vertical-align:-0.226em"> und O + 1 = 1 Def.
+<img class="math math-inline" src="../math/ms-104-102-zero.svg" alt="x={O}^{0}\text{'}x\;\;\text{Def.}" style="width:6.200em;height:0.870em;vertical-align:-0.020em"> und\
+<img class="math math-inline" src="../math/ms-104-102-rules-l.svg" alt="\vert x,\;\xi,\;O\text{'}\xi\vert=" style="width:5.479em;height:0.937em;vertical-align:-0.226em"> <img class="math math-inline" src="../math/ms-104-102-rules-r.svg" alt="\vert{O}^{0}\text{'}x,{O}^{\nu}\text{'}\xi,{O}^{\nu+1}\text{'}\;\xi\vert" style="width:8.500em;height:1.080em;vertical-align:-0.226em"> und\
+O + 1 = 1 Def.
 
 also schreibe ich statt „x, O'x, O'O'x, O'O'O'x etc.”
 
-„<img class="math math-inline math-stacked" src="../math/6c157ed1da680004.svg" alt="{O}^{0}\text{'}x,{O}^{1}\text{'}x,{O}^{1+1}\text{'}x,{O}^{1+1+1}\text{'}x,\text{etc}." style="width:13.809em;height:1.009em;vertical-align:-0.155em">”
+„<img class="math math-inline math-stacked" src="../math/104,102-6.svg" alt="{O}^{0}\text{'}x,{O}^{1}\text{'}x,{O}^{1+1}\text{'}x,{O}^{1+1+1}\text{'}x,\text{etc}." style="width:13.809em;height:1.009em;vertical-align:-0.155em">”
 
-1 + 1 = 2 Def. 1 + 1 + 1 = 3 Def. u.s.w.
+<img class="math math-inline" src="../math/ms-104-102-three.svg" alt="\begin{aligned}1+1&amp;=2\quad\text{Def.}\\1+1+1&amp;=3\quad\text{Def.}\end{aligned}" style="width:8.560em;height:2.300em;vertical-align:-0.900em"> u.s.w.
 
 ### [Ms-104](/ms-104/#102.4) <span class="fac">[102\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/102.webp)</span>
 
@@ -3320,7 +3324,7 @@ also schreibe ich statt „x, O'x, O'O'x, O'O'O'x etc.”
 
 ### [Ms-104](/ms-104/#102.5) <span class="fac">[102\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/102.webp)</span>
 
-<span class="series-number">4˙22122</span> Führe ich durch eine Gleichung ein neues Zeichen α ein indem ich sage es solle ein bereits bekanntes Zeichen β ersetzen so schreibe ich die Gleichung – Definition – (nach Russell) in der Form α = β Def.
+<span class="series-number">4˙22122</span> Führe ich durch eine Gleichung ein neues Zeichen α ein indem ich sage es solle ein bereits bekanntes Zeichen β ersetzen so schreibe ich die Gleichung – Definition – (nach Russell) in der Form α = β Def.
 
 ### [Ms-104](/ms-104/#102.6) <span class="fac">[102\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/102.webp)</span>
 
@@ -3430,7 +3434,7 @@ Oder ich deute ihn durch die Buchstaben p, q, r an.
 
 ### [Ms-104](/ms-104/#106.3) <span class="fac">[106\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/106.webp)</span>
 
-<span class="series-number">5˙15</span> Ist Wr die Anzahl der Wahrheitsgründe des Satzes „r”, Wrs die Anzahl der Wahrheitsgründe des Satzes „s”, die zugleich Wahrheitsgründe von „r” sind, dann nennen wir das Verhältnis: <img class="math math-inline math-stacked" src="../math/76012e1d8a4aaadf.svg" alt="\frac{\text{Wrs}}{\text{Wr}}" style="width:1.726em;height:1.240em;vertical-align:-0.351em"> das Maß der _Wahrscheinlichkeit_, welche der Satz „r” dem Satz „s” gibt.
+<span class="series-number">5˙15</span> Ist Wr die Anzahl der Wahrheitsgründe des Satzes „r”, Wrs die Anzahl der Wahrheitsgründe des Satzes „s”, die zugleich Wahrheitsgründe von „r” sind, dann nennen wir das Verhältnis: <img class="math math-inline math-stacked" src="../math/104,106-1.svg" alt="\frac{\text{Wrs}}{\text{Wr}}" style="width:1.726em;height:1.240em;vertical-align:-0.351em"> das Maß der _Wahrscheinlichkeit_, welche der Satz „r” dem Satz „s” gibt.
 
 ### [Ms-104](/ms-104/#106.4) <span class="fac">[106\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/106.webp)</span>
 
@@ -3630,7 +3634,7 @@ Hat sich aber die Einführung eines neuen Behelfes an einer Stelle als nötig er
 
 ### [Ms-104](/ms-104/#114.2+115.1) <span class="fac">[114\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/114.webp),[115\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/115.webp)</span>
 
-<span class="series-number">5˙501</span> Einen Klammerausdruck, dessen Glieder Sätze sind, deute ich – wenn die Reihenfolge der Glieder in der Klammer gleichgültig ist – durch ein Zeichen der Form <img class="math math-inline math-stacked" src="../math/575b0cb149785519.svg" alt="\text{„}(\overline{\xi})\text{”}" style="width:2.388em;height:1.277em;vertical-align:-0.226em"> an. „ξ” ist eine Variable deren Werte die Glieder des Klammerausdruckes sind; und der Strich über der Variablen deutet an, daß sie ihre sämtlichen Werte in der Klammer vertritt. (Hat also ξ etwa die 3 Werte „P”, „Q”, „R” so ist <img class="math math-inline math-stacked" src="../math/816c4918e56e5dd6.svg" alt="(\overline{\xi})=(P,Q,\;R)" style="width:6.719em;height:1.277em;vertical-align:-0.226em">.) Die Werte der Variablen werden festgesetzt.
+<span class="series-number">5˙501</span> Einen Klammerausdruck, dessen Glieder Sätze sind, deute ich – wenn die Reihenfolge der Glieder in der Klammer gleichgültig ist – durch ein Zeichen der Form <img class="math math-inline math-stacked" src="../math/104,114-1.svg" alt="\text{„}(\overline{\xi})\text{”}" style="width:2.388em;height:1.277em;vertical-align:-0.226em"> an. „ξ” ist eine Variable deren Werte die Glieder des Klammerausdruckes sind; und der Strich über der Variablen deutet an, daß sie ihre sämtlichen Werte in der Klammer vertritt. (Hat also ξ etwa die 3 Werte „P”, „Q”, „R” so ist <img class="math math-inline math-stacked" src="../math/104,114-2.svg" alt="(\overline{\xi})=(P,Q,\;R)" style="width:6.719em;height:1.277em;vertical-align:-0.226em">.) Die Werte der Variablen werden festgesetzt.
 
 Die Festsetzung ist die Beschreibung der Sätze, welche die Variable vertritt.
 
@@ -3660,7 +3664,7 @@ Diese Operation verneint sämtliche Sätze in der rechten Klammer und ich nenne 
 
 ### [Ms-104](/ms-104/#116.4) <span class="fac">[116\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/116.webp)</span>
 
-<span class="series-number">5˙502</span> Ich schreibe also statt „(–W) (ξ, ....)” „<img class="math math-inline math-stacked" src="../math/a651cfb90ab95fec.svg" alt="N(\overline{\xi})" style="width:2.192em;height:1.277em;vertical-align:-0.226em">”. <img class="math math-inline math-stacked" src="../math/a651cfb90ab95fec.svg" alt="N(\overline{\xi})" style="width:2.192em;height:1.277em;vertical-align:-0.226em"> ist die Negation sämtlicher Werte der Satzvariablen ξ.
+<span class="series-number">5˙502</span> Ich schreibe also statt „(–W) (ξ, ....)” „<img class="math math-inline math-stacked" src="../math/104,116-1.svg" alt="N(\overline{\xi})" style="width:2.192em;height:1.277em;vertical-align:-0.226em">”. <img class="math math-inline math-stacked" src="../math/104,116-1.svg" alt="N(\overline{\xi})" style="width:2.192em;height:1.277em;vertical-align:-0.226em"> ist die Negation sämtlicher Werte der Satzvariablen ξ.
 
 ### [Ms-104](/ms-104/#116.5) <span class="fac">[116\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/116.webp)</span>
 
@@ -3668,9 +3672,7 @@ Diese Operation verneint sämtliche Sätze in der rechten Klammer und ich nenne 
 
 ### [Ms-104](/ms-104/#116.7+117.1) <span class="fac">[116\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/116.webp),[117\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/117.webp)</span>
 
-<span class="series-number">6˙1201</span> Daß z.B. die Sätze „p” und „~p” in der Verbindung „~(p ∙ ~p)” eine Tautologie ergeben, zeigt daß sie einander widersprechen. Daß die Sätze „p⊃q”, „p” und „q” in der Form „(p⊃q) ∙ (p):⊃:(q)” mit einander
-
-verbunden eine Tautologie ergeben, zeigt daß q aus p und p⊃q folgt. Daß „(x) ∙ fx:⊃:fa” eine Tautologie ist, zeigt daß fa aus (x) ∙ fx folgt. etc. etc..
+<span class="series-number">6˙1201</span> Daß z.B. die Sätze „p” und „~p” in der Verbindung „~⁠(p ∙ ~p)” eine Tautologie ergeben, zeigt daß sie einander widersprechen. Daß die Sätze „p⊃q”, „p” und „q” in der Form „(p⊃q) ∙ (p):⊃:(q)” mit einander verbunden eine Tautologie ergeben, zeigt daß q aus p und p⊃q folgt. Daß „(x) ∙ fx:⊃:fa” eine Tautologie ist, zeigt daß fa aus (x) ∙ fx folgt. etc. etc..
 
 ### [Ms-104](/ms-104/#117.2) <span class="fac">[117\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/117.webp)</span>
 
@@ -3720,7 +3722,7 @@ Das Wesentliche an der Gleichung ist aber, daß sie nicht notwendig ist, um zu z
 
 ### [Ms-104](/ms-104/#118.5+118.6) <span class="fac">[118\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/118.webp),[118\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/118.webp)</span>
 
-<span class="series-number">6˙241</span> So lautet der Beweis des Satzes 2 × 2 = 4:
+<span class="series-number">6˙241</span> So lautet der Beweis des Satzes 2 × 2 = 4:
 
 Der Begriff der Operation ist äquivalent mit dem Begriff „und so weiter”.
 

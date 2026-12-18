@@ -68,9 +68,10 @@ If you had any unanalysable proposition in which particular names & relations oc
 
 ### [Ms-301](/ms-301/#10.2) <span class="fac">10\[2\]</span>
 
-(2) The point can here be brought out as follows. Take φa, & _φA_: & ask what is meant by saying “There is a thing in φa, & a complex in φA”? (1) means: (∃x). φx . x = a
+(2) The point can here be brought out as follows. Take φa, & _φA_: & ask what is meant by saying “There is a thing in φa, & a complex in φA”?
 
-(2) (∃x,ψξ). φA = ψx . φx
+(1) means: (∃x). φx . x = a\
+(2) (∃x,ψξ). φA = ψx . φx
 
 ### [Ms-301](/ms-301/#11.1) <span class="fac">11\[1\]</span>
 
@@ -84,7 +85,7 @@ We want to explain the relation of propositions to reality. The relation is as f
 
 ### [Ms-301](/ms-301/#14.1) <span class="fac">14\[1\]</span>
 
-There seems at first sight to be a certain ambiguity in what is meant by saying that a proposition is ‘true’, owing to the fact that it seems as if in the case of different propositions the way in which they correspond to the facts to which they correspond is quite different. But what is really common to all cases is that they must have _the general form of a proposition_. In giving the general form of a proposition you are explaining what kind of way of putting together the symbols of things & relations will correspond to (be analogous to) the things having those relations in reality. In doing this you are saying what is meant by saying that a proposition is true; & you must do it once for all. To say “This proposition has sense” means ““This proposition is true” means …” (“p” is true = “p” . p . Def. : only instead of “p”, we must have introduced the general form of a proposition.)
+There seems at first sight to be a certain ambiguity in what is meant by saying that a proposition is ‘true’, owing to the fact that it seems as if in the case of different propositions the way in which they correspond to the facts to which they correspond is quite different. But what is really common to all cases is that they must have _the general form of a proposition_. In giving the general form of a proposition you are explaining what kind of way of putting together the symbols of things & relations will correspond to (be analogous to) the things having those relations in reality. In doing this you are saying what is meant by saying that a proposition is true; & you must do it once for all. To say “This proposition has sense” means ““This proposition is true” means …” (“p” is true = “p” . p . Def. : only instead of “p”, we must have introduced the general form of a proposition.)
 
 ### [Ms-301](/ms-301/#15.1) <span class="fac">15\[1\]</span>
 
@@ -100,7 +101,7 @@ It seems at first sight as if the _a–b notation_ must be wrong, because it see
 
 ### [Ms-301](/ms-301/#17.1) <span class="fac">17\[1\]</span>
 
-Take p.q & q. When you write p.q in the a–b notation, it is impossible to see from the symbol alone that q follows from it; for if you were to interpret the true-pole as the false, the same symbol would stand for p⌵q, from which q doesn't follow. But the moment you say _which_ symbols are tautologies, it at once becomes possible to see from _the_ fact, that they are & the original symbol that q does follow.
+Take p.q & q. When you write p.q in the a⁠–⁠b notation, it is impossible to see from the symbol alone that q follows from it; for if you were to interpret the true-pole as the false, the same symbol would stand for p⌵q, from which q doesn't follow. But the moment you say _which_ symbols are tautologies, it at once becomes possible to see from _the_ fact, that they are & the original symbol that q does follow.
 
 ### [Ms-301](/ms-301/#17.2) <span class="fac">17\[2\]</span>
 
@@ -120,13 +121,11 @@ The point is: that the process of reasoning by which we arrive at the result tha
 
 ### [Ms-301](/ms-301/#20.1+21.1+22.1) <span class="fac">20\[1\],21\[1\],22\[1\]</span>
 
-Logical constants can't be made into variables: because in them _what_ symbolises is _not_ the same; all symbols for which a variable can be substituted symbolise in the _same_ way. We describe a symbol, & say arbitrarily ‘A symbol of this description is a tautology’. And then, it follows at once, both that any other symbol which answers to the same description is a tautology; & that any symbol which does _not_ isn't. That is, we have arbitrarily fixed that any symbol of that description is to be a tautology; & this being fixed it is no longer arbitrary with regard to any other symbol whether it is a tautology or not. Having thus fixed what is a tautology & what is not, we can then, having fixed arbitrarily again that the relation a – b is transitive [unreadable] get from the 2 facts together that ‘p ≡ ~(~p)’ is a taut. For ~(~p) = a – b – apb – a – b. It follows from the fact that a – b is transitive, that where we have a – b – a, the first a has to the second the same relation that it has to b. It is just as from the fact that a–true implies b–false, & b–false implies c–true, we get that a–true implies c–true. And we shall be able to see, having fixed the description of a tautology that p≡~(~p) is a tautology. That, when a certain rule is given, a symbol is tautological _shews_ a logical truth.
+Logical constants can't be made into variables: because in them _what_ symbolises is _not_ the same; all symbols for which a variable can be substituted symbolise in the _same_ way. We describe a symbol, & say arbitrarily ‘A symbol of this description is a tautology’. And then, it follows at once, both that any other symbol which answers to the same description is a tautology; & that any symbol which does _not_ isn't. That is, we have arbitrarily fixed that any symbol of that description is to be a tautology; & this being fixed it is no longer arbitrary with regard to any other symbol whether it is a tautology or not. Having thus fixed what is a tautology & what is not, we can then, having fixed arbitrarily again that the relation a – b is transitive [unreadable] get from the 2 facts together that ‘p ≡ ~⁠(~p)’ is a taut. For ~⁠(~p) = a – b – apb – a – b. It follows from the fact that a – b is transitive, that where we have a – b – a, the first a has to the second the same relation that it has to b. It is just as from the fact that a–true implies b–false, & b–false implies c–true, we get that a–true implies c–true. And we shall be able to see, having fixed the description of a tautology that p≡~⁠(~p) is a tautology. That, when a certain rule is given, a symbol is tautological _shews_ a logical truth.
 
 ![](../graphics/301,21.svg)
 
-This symbol might be interpreted either as a tautology or as a contradiction. In settling that it is to be interpreted as a tautology & not as a contradiction, I am not assigning a _meaning_ to a & b; i.e. saying that they symbolise different things but in the same way. What I am doing is to say that the way in which the a–pole is connected with the whole symbol symbolises in _a different way_ from that in which it would symbolise if the symbol were interpreted as a contradiction. And I add the scratches a & b merely in order to shew in which way the connection is symbolising, so that it may be evident that wherever the same scratch occurs in the corresponding place in another symbol, there also the connection is symbolising in the same way. We could, of course, symbolise any a – b function without using 2 _outside_ poles at all, merely, e.g., omitting the b–pole; & here what would symbolise would be that the 3 pairs of inside poles of the propositions were connected in a certain way with the a–pole, while the other pair was _not_ connected with it. And thus the difference between the scratches a & b, where we do use them, merely shews that it is a different state of things that is symbolising in the one case & the other: in the one case _that_ certain inside poles _are_
-
-connected in a certain way with an outside pole, in the other _that_ they're _not_. The symbol for a tautology, in whatever form we put it, e.g. whether by omitting the a–pole or by omitting the b, would always be capable of being used as the symbol for a contradiction; only _not_ in the same language.
+This symbol might be interpreted either as a tautology or as a contradiction. In settling that it is to be interpreted as a tautology & not as a contradiction, I am not assigning a _meaning_ to a & b; i.e. saying that they symbolise different things but in the same way. What I am doing is to say that the way in which the a–pole is connected with the whole symbol symbolises in _a different way_ from that in which it would symbolise if the symbol were interpreted as a contradiction. And I add the scratches a & b merely in order to shew in which way the connection is symbolising, so that it may be evident that wherever the same scratch occurs in the corresponding place in another symbol, there also the connection is symbolising in the same way. We could, of course, symbolise any a – b function without using 2 _outside_ poles at all, merely, e.g., omitting the b–pole; & here what would symbolise would be that the 3 pairs of inside poles of the propositions were connected in a certain way with the a–pole, while the other pair was _not_ connected with it. And thus the difference between the scratches a & b, where we do use them, merely shews that it is a different state of things that is symbolising in the one case & the other: in the one case _that_ certain inside poles _are_ connected in a certain way with an outside pole, in the other _that_ they're _not_. The symbol for a tautology, in whatever form we put it, e.g. whether by omitting the a–pole or by omitting the b, would always be capable of being used as the symbol for a contradiction; only _not_ in the same language.
 
 ### [Ms-301](/ms-301/#23.1+24.1) <span class="fac">23\[1\],24\[1\]</span>
 
@@ -144,7 +143,7 @@ There are _internal_ relations between one proposition & another; but a proposit
 
 ### [Ms-301](/ms-301/#26.1) <span class="fac">26\[1\]</span>
 
-The proposition (∃x)φx . x = a :≡: φa can be seen to be a tautology, if one expresses the _conditions_ of the truth of (∃x).φx . x = a, successively, e.g. by saying: This is true _if_ so & so; & this again is true, _if_ so & so etc. for (∃x).φx . x = a; and then also for φy. To express the matter in this way is itself a cumbrous notation, of which the a–b notation is a neater translation.
+The proposition (∃x)φx . x = a :≡: φa can be seen to be a tautology, if one expresses the _conditions_ of the truth of (∃x).φx . x = a, successively, e.g. by saying: This is true _if_ so & so; & this again is true, _if_ so & so etc. for (∃x).φx . x = a; and then also for φy. To express the matter in this way is itself a cumbrous notation, of which the a⁠–⁠b notation is a neater translation.
 
 ### [Ms-301](/ms-301/#26.2) <span class="fac">26\[2\]</span>
 
@@ -154,15 +153,17 @@ What symbolises in a symbol, is that which is common to all the symbols which co
 
 The question whether a proposition has sense can never depend on the _truth_ of another proposition about a constituent of the first. E.g. the question whether (x). x = x has meaning can't depend on the question whether (∃x). x = x is _true_. It doesn't describe reality at all, & deals therefore solely with symbols; it says that they must _symbolise_, but not _what_ they symbolise. It's obvious that the dots & brackets are symbols, & obvious also that they haven't any _independent_ meaning. You must therefore, in order to introduce so-called “logical constants” properly, introduce the general notion of _all possible_ combinations of them
 
-= the general form of a proposition You thus introduce both a–b functions, identity & universality (the 3 fundamental constants) simultaneously.
+= the general form of a proposition.
+
+You thus introduce both a–b functions, identity & universality (the 3 fundamental constants) simultaneously.
 
 ### [Ms-301](/ms-301/#27.2) <span class="fac">27\[2\]</span>
 
-The _variable-proposition_ p ⊃ p is not identical with the _variable-proposition_ ~(p . ~p). The corresponding universals _would_ be identical. But the variable proposition ~(p . ~p) shews that out of ~(p . q) you get a tautology by substituting ~p for q, whereas the other does not say this.
+The _variable-proposition_ p ⊃ p is not identical with the _variable-proposition_ ~⁠(p . ~p). The corresponding universals _would_ be identical. But the variable proposition ~⁠(p . ~p) shews that out of ~⁠(p . q) you get a tautology by substituting ~p for q, whereas the other does not say this.
 
 ### [Ms-301](/ms-301/#27.3+28.1) <span class="fac">27\[3\],28\[1\]</span>
 
-It's very important to realise that when you have 2 different relations <img class="math math-inline math-stacked" src="../math/c1dcc639236c575b.svg" alt="{(a,b)}&#95;{R}{(c,d)}&#95;{S}" style="width:5.374em;height:0.945em;vertical-align:-0.212em"> this does _not_ establish a correlation between a & c, & b & d, or a & d, & b & c: there is no correlation whatsoever thus established. Of course, in the case of 2 pairs of terms united by the _same_ relation, there is a correlation. This shews that the theory which held that a relational fact contained the terms & relations united by a _copula_ <img class="math math-inline math-stacked" src="../math/79c367555932bc05.svg" alt="({\varepsilon}&#95;{2})" style="width:1.729em;height:0.828em;vertical-align:-0.164em"> is untrue; for if this were so there would be a correspondence between the terms of different relations.
+It's very important to realise that when you have 2 different relations <img class="math math-inline math-stacked" src="../math/301,27-1.svg" alt="{(a,b)}&#95;{R}{(c,d)}&#95;{S}" style="width:5.374em;height:0.945em;vertical-align:-0.212em"> this does _not_ establish a correlation between a & c, & b & d, or a & d, & b & c: there is no correlation whatsoever thus established. Of course, in the case of 2 pairs of terms united by the _same_ relation, there is a correlation. This shews that the theory which held that a relational fact contained the terms & relations united by a _copula_ <img class="math math-inline math-stacked" src="../math/301,27-2.svg" alt="({\varepsilon}&#95;{2})" style="width:1.729em;height:0.828em;vertical-align:-0.164em"> is untrue; for if this were so there would be a correspondence between the terms of different relations.
 
 ### [Ms-301](/ms-301/#28.2) <span class="fac">28\[2\]</span>
 

@@ -122,7 +122,7 @@ A blind man touches an object & asks me, “What is that?” – I answer, “A 
 
 What is the purpose of the statement “He knows” & “I know”? How does it become apparent that someone knows something? For only when that is clear is the concept of knowledge clear.
 
-### [Ms-171](/ms-171/#10.3) <span class="fac">[10\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-171/10.webp)</span>
+### [Ms-171](/ms-171/#10.3) <span class="fac">[10\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-171/10.webp)</span> [12](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-171/12.webp)
 
 If someone says, “Yes, now I know that it is a tree,” & even if he says it on the right occasion, that alone is not yet a sign that he uses the word “know” as we do.
 

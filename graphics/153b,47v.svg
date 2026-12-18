@@ -9,8 +9,8 @@
    id="svg5"
    xml:space="preserve"
    inkscape:version="1.2.1 (9c6d41e410, 2022-07-14)"
-   sodipodi:docname="113,38v.svg"
-   inkscape:export-filename="113,38v.png"
+   sodipodi:docname="153b,47v.svg"
+   inkscape:export-filename="153b,47v.png"
    inkscape:export-xdpi="600"
    inkscape:export-ydpi="600"
    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
@@ -20,7 +20,7 @@
    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
    xmlns:cc="http://creativecommons.org/ns#"
    xmlns:dc="http://purl.org/dc/elements/1.1/"><title
-     id="title1025">Ms-113,38v</title><sodipodi:namedview
+     id="title1025">Ms-153b,47v</title><desc>Adapted for Ms-153b,47v. Recovered the inner triangle and the lines meeting the four sides on 47v. Source drawing: Ms-113,38v. See the original attribution below.</desc><sodipodi:namedview
      id="namedview7"
      pagecolor="#ffffff"
      bordercolor="#111111"
@@ -43,23 +43,15 @@
      id="defs2" /><g
      inkscape:label="Layer 1"
      inkscape:groupmode="layer"
-     id="layer1"><g
-       id="g966"
-       transform="translate(-0.9507795,19.512335)"><path
-         style="fill:none;stroke:#000000;stroke-width:0.47625;stroke-linecap:butt;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1"
-         d="m 95.235949,122.14908 v 13.67717 h 21.429661 v -13.67717 z"
-         id="path299"
-         sodipodi:nodetypes="ccccc" /><path
-         style="fill:none;stroke:#000000;stroke-width:0.47625;stroke-linecap:butt;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1"
-         d="m 95.235947,129.73694 11.905103,-7.58786"
-         id="path902" /><path
-         style="fill:none;stroke:#000000;stroke-width:0.47625;stroke-linecap:butt;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1"
-         d="M 113.69253,122.14908 98.160638,135.82625"
-         id="path904" /><path
-         style="fill:none;stroke:#000000;stroke-width:0.47625;stroke-linecap:butt;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1"
-         d="m 99.873492,126.78114 4.883188,9.04511"
-         id="path906"
-         sodipodi:nodetypes="cc" /></g></g><metadata
+     id="layer1">
+<g stroke="#000000" fill="none" stroke-linecap="round" stroke-linejoin="round" transform="translate(93.03 136.53) scale(0.18)">
+<path d="M1 1h131v131h-131Z" stroke-width="1.9" fill="none" />
+<path d="M1 93L65 1" stroke-width="1.24" fill="none" />
+<path d="M40 36.938L58 132" stroke-width="1.16" fill="none" />
+<path d="M46.75 72.59L132 42" stroke-width="1.54" fill="none" />
+<path d="M54.5 113.5L86 58.5" stroke-width="1.35" fill="none" />
+</g>
+</g><metadata
      id="metadata1023"><rdf:RDF><cc:Work
          rdf:about=""><dc:title>Ms-113,38v</dc:title><dc:date>2023</dc:date><dc:creator><cc:Agent><dc:title>Michele Lavazza</dc:title></cc:Agent></dc:creator><dc:publisher><cc:Agent><dc:title>Wittgenstein Archives at the University of Bergen</dc:title></cc:Agent></dc:publisher><dc:subject><rdf:Bag><rdf:li>Wittgenstein</rdf:li></rdf:Bag></dc:subject><cc:license
            rdf:resource="http://creativecommons.org/licenses/by/4.0/" /></cc:Work><cc:License

@@ -78,7 +78,13 @@
 
 ### [Ts-233a](/ts-233a/#4.2) <span class="fac">[4\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233a/4.webp)</span>
 
-<span class="series-number">18</span> How does _he_ enter into these processes: I stabbed at him, I spoke to him, I called him, I spoke about him, I imagined him, I respect him?
+<span class="series-number">18</span> How does _he_ enter into these processes:\
+ I stabbed at him,\
+ I spoke to him,\
+ I called him,\
+ I spoke about him,\
+ I imagined him,\
+ I respect him?
 
 ### [Ts-233a](/ts-233a/#4.3) <span class="fac">[4\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233a/4.webp)</span>
 
@@ -114,7 +120,7 @@
 
 You can show that you understand the expression “to allude to N” by describing examples of alluding. What will you describe? Primarily, the circumstances. Then, what someone says. Perhaps also his gaze, etc. Then, what the person making the allusion wants to do. And if I also communicate to someone the feelings, images, etc., I had while making the remark, these may complete the typical image of the allusion (or _an_ image of this kind). But it does not follow from this that the expression “to allude to N” means: behaving in this way, feeling this, imagining this, etc. And here some will say: “Of course not! We have always seen that. And there must simply be a common thread running through all these phenomena. It is, as it were, wound round with them, and therefore difficult to find.” – And that is not true either.
 
-But it would also be wrong to say that “alluding” denotes a family of mental and other processes. – For one can ask “What was your allusion to N?”, “How did you make it clear to the others that you meant N?”; but not: “How did you mean this utterance as an allusion to N?” “I alluded to him in my speech.” – “With which words?” – “I alluded to him when I spoke of a man who…” “I alluded to him” means approximately: I _wanted_ someone to think of him when hearing these words. But “I wanted” is not a description of a state of mind, nor is “understanding that N was meant”
+But it would also be wrong to say that “alluding” denotes a family of mental and other processes. – For one can ask “What was your allusion to N?”, “How did you make it clear to the others that you meant N?”; but not: “How did you mean this utterance as an allusion to N?” “I alluded to him in my speech.” – “With which words?” – “I alluded to him when I spoke of a man who…” “I alluded to him” means approximately: I _wanted_ someone to think of him when hearing these words. But “I wanted” is not a description of a state of mind, nor is “understanding that N was meant”.
 
 One does, however, ask: “With which remark did you allude to him?”, “With which remark did you mean him?”.
 
@@ -154,13 +160,13 @@ It often seems to us as if the mind makes small rudimentary movements in underst
 
 <span class="series-number">34</span> Imagine people who, from childhood, scribble very rapidly while they talk, as if to illustrate what they are saying. Must I assume that whoever draws, describes, or imitates something from imagination or memory _reads_ his representation _off_ something?! – What speaks for it?
 
-### [Ts-233a](/ts-233a/#10.5) <span class="fac">[10\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233a/10.webp)</span>
+### [Ts-233a](/ts-233a/#10.5) <span class="fac">[10\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233a/10a.webp)</span>
 
 <span class="series-number">35</span> Guessing thoughts. Playing cards are lying on a table. I want the other person to touch one of them. I close my eyes and think of one of these cards; the other person is to guess which one I mean. – He may then let a card come to mind, hoping to hit on the one I mean. He touches the card, and I say, “Yes, that was it,” or it was not. A variant of this game would be for me to _look_ at a specific card, in such a way that the other person does not see the direction of my gaze, and for him now to have to guess which card I am looking at. The fact that this is a variant of the first game is important. It may be important _how_ I think of the card, because it may turn out that the reliability of the guessing depends on it. But in everyday life, if I say, “I was just thinking of N,”
 
 ### [Ts-233a](/ts-233a/#12.1) <span class="fac">[12\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233a/12.webp)</span>
 
-one does not ask “_How_ did you think of him?”
+one does not ask me “_How_ did you think of him?”
 
 ### [Ts-233a](/ts-233a/#12.2) <span class="fac">[12\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233a/12.webp)</span>
 
@@ -168,7 +174,7 @@ one does not ask “_How_ did you think of him?”
 
 ### [Ts-233a](/ts-233a/#12.3) <span class="fac">[12\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233a/12.webp)</span>
 
-<span class="series-number">37</span> (Above a piece of music, the composer has written <img class="math math-inline" src="../math/1104e96edee7dff0.svg" alt="♩" style="width:0.600em;height:0.950em;vertical-align:-0.200em"> = 88, but in order to play it correctly today, it must be played at <img class="math math-inline" src="../math/1104e96edee7dff0.svg" alt="♩" style="width:0.600em;height:0.950em;vertical-align:-0.200em"> = 94; which is _the tempo intended by the composer_?)
+<span class="series-number">37</span> (Above a piece of music, the composer has written <img class="math math-inline" src="../math/233a,12-1.svg" alt="♩" style="width:0.600em;height:0.950em;vertical-align:-0.200em"> = 88, but in order to play it correctly today, it must be played at <img class="math math-inline" src="../math/233a,12-1.svg" alt="♩" style="width:0.600em;height:0.950em;vertical-align:-0.200em"> = 94; which is _the tempo intended by the composer_?)
 
 ### [Ts-233a](/ts-233a/#12.4) <span class="fac">[12\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233a/12.webp)</span>
 
@@ -224,7 +230,23 @@ one does not ask “_How_ did you think of him?”
 
 ### [Ts-233a](/ts-233a/#16.1) <span class="fac">[16\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233a/16.webp)</span>
 
-<span class="series-number">51</span> The application of the imperative. Compare the commands: Raise your arm! Imagine …! Calculate … in your head! Consider …! Concentrate your attention on …! See this figure as a cube! with these: Intend …! Mean … by these words! Surmise that this is the case! Believe that it is so! Be firmly convinced …! Remember that this happened! Doubt whether it happened! Hope for his return!
+<span class="series-number">51</span> The application of the imperative. Compare the commands:\
+ Raise your arm!\
+ Imagine …!\
+ Calculate … in your head!\
+ Consider …!\
+ Concentrate your attention on …!\
+ See this figure as a cube!
+
+with these:\
+ Intend …!\
+ Mean … by these words!\
+ Surmise that this is the case!\
+ Believe that it is so!\
+ Be firmly convinced …!\
+ Remember that this happened!\
+ Doubt whether it happened!\
+ Hope for his return!
 
 Is _that_ the difference, that the first are voluntary, the second involuntary movements of the mind? I can more readily say that the verbs of the second group do not denote actions. (Compare this with the command: “Laugh heartily at this joke!”)
 
@@ -310,7 +332,11 @@ If we substitute the word “kill” for the word “imagine” in this argument
 
 ### [Ts-233a](/ts-233a/#16.3) <span class="fac">[16\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233a/16.webp)</span>
 
-<span class="series-number">71</span> Compare the applications of: “I have been in pain since yesterday.” “I have been expecting him since yesterday.” “I have known since yesterday.” “I have been able to integrate since yesterday.”
+<span class="series-number">71</span> Compare the applications of:\
+ “I have been in pain since yesterday.”\
+ “I have been expecting him since yesterday.”\
+ “I have known since yesterday.”\
+ “I have been able to integrate since yesterday.”
 
 ### [Ts-233a](/ts-233a/#16.4) <span class="fac">[16\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233a/16.webp)</span>
 
@@ -474,7 +500,9 @@ If we substitute the word “kill” for the word “imagine” in this argument
 
 ### [Ts-233a](/ts-233a/#24.3) <span class="fac">[24\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233a/24.webp)</span>
 
-<span class="series-number">111</span> We are not at all _prepared_ for the task of describing the use of the word “thinking”, for example. (And why should we be? What is the use of such a description?) And the naive idea that one has of it does not correspond to reality at all. We expect a smooth, regular contour, and we see a ragged one. Here, one could really say that we have formed a false picture. – It is almost as if there were … Remark about fragment.
+<span class="series-number">111</span> We are not at all _prepared_ for the task of describing the use of the word “thinking”, for example. (And why should we be? What is the use of such a description?) And the naive idea that one has of it does not correspond to reality at all. We expect a smooth, regular contour, and we see a ragged one. Here, one could really say that we have formed a false picture. – It is almost as if there were …
+
+Remark about fragment.
 
 ### [Ts-233a](/ts-233a/#24.4) <span class="fac">[24\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233a/24.webp)</span>
 
@@ -710,7 +738,10 @@ If we substitute the word “kill” for the word “imagine” in this argument
 
 ### [Ts-233a](/ts-233a/#34.4+35.1.2) <span class="fac">[34\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233a/34.webp),[35\[1\].2](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233a/35.webp)</span>
 
-<span class="series-number">170</span> A poem makes an impression on us while we are reading it. “Do you feel the same thing while reading it as when you read something that leaves you indifferent?” – How have I learned to answer this question? I might say: “Of course not!” – which means something like: _this_ moves me, and the other does not. “I experience something different in the process.” – And what is the nature of this? – I cannot give a satisfactory answer. For what I mention is nothing important. – “But didn’t you enjoy it _while_ reading?” Of course – – For the opposite answer would mean that I enjoyed it earlier or later; and that is not what I want to say. But now you do remember sensations and images while reading, specifically ones connected with enjoyment, with the impression – But they owed their importance solely to their surroundings: to the reading of the poem, to my _familiarity_ with the language, the metre and _countless_ other connections. But you must ask yourself: how did we learn the expression “Isn’t that wonderful!” in the first place? – No one explained it to us by referring to sensations, images, or thoughts that accompany listening! Indeed, we would not doubt that he enjoyed it if he could not name any such experiences; but we would doubt it if it turned out that he did not understand certain connections.
+<span class="series-number">170</span> A poem makes an impression on us while we are reading it. “Do you feel the same thing while reading it as when you read something that leaves you indifferent?” – How have I learned to answer this question? I might say: “Of course not!” – which means something like: _this_ moves me, and the other does not.\
+“I experience something different in the process.” – And what is the nature of this? – I cannot give a satisfactory answer. For what I mention is nothing important. – “But didn’t you enjoy it _while_ reading?” Of course – – For the opposite answer would mean that I enjoyed it earlier or later; and that is not what I want to say. But now you do remember sensations and images while reading, specifically ones connected with enjoyment, with the impression – But they owed their importance solely to their surroundings: to the reading of the poem, to my _familiarity_ with the language, the metre and _countless_ other connections.
+
+But you must ask yourself: how did we learn the expression “Isn’t that wonderful!” in the first place? – No one explained it to us by referring to sensations, images, or thoughts that accompany listening! Indeed, we would not doubt that he enjoyed it if he could not name any such experiences; but we would doubt it if it turned out that he did not understand certain connections.
 
 ### [Ts-233a](/ts-233a/#35.2) <span class="fac">[35\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233a/35.webp)</span>
 
@@ -792,7 +823,9 @@ If you assume that someone cannot do _this_, then what about _that_? Is he to be
 
 ### [Ts-233a](/ts-233a/#38.6) <span class="fac">[38\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233a/38.webp)</span>
 
-<span class="series-number">190</span> Intention. In what way am I conscious of the lie while I am lying? Only insofar as I do not first become conscious of it _later_, and yet I know later that I lied. Being conscious of the lie is an _ability_. That there are characteristic feelings of lying does not contradict this. Intention.
+<span class="series-number">190</span> In what way am I conscious of the lie while I am lying? Only insofar as I do not first become conscious of it _later_, and yet I know later that I lied. Being conscious of the lie is an _ability_. That there are characteristic feelings of lying does not contradict this.
+
+Intention.
 
 ### [Ts-233a](/ts-233a/#38.7) <span class="fac">[38\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233a/38.webp)</span>
 
@@ -820,7 +853,41 @@ If you assume that someone cannot do _this_, then what about _that_? Is he to be
 
 ### [Ts-233a](/ts-233a/#40.1+41.1) <span class="fac">[40\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233a/40.webp),[41\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233a/41.webp)</span>
 
-<span class="series-number">197</span> I want to assume that as soon as it is solved, I make the solution recognizable by tracing over certain lines of the picture heavily and perhaps adding shadows. Why do you now call the picture you have drawn into it a solution? a) Because it is the clear representation of a group of spatial objects. b) Because it is the representation of a regular solid. c) Because it is a symmetrical figure. d) Because it is a figure that makes a decorative impression on me. e) Because it is the representation of a body that seems familiar to me. f) Because there is a list of solutions and this figure (this body) is on the list. g) Because it represents a kind of object that I know well: for it gives me an immediate impression of familiarity, it immediately evokes all sorts of associations in me; I know what its name is; I know that I have often seen it; I know what it is used for: etc. h) Because I seem to know the object well: a word immediately occurs to me as its name (although the word does not belong to any existing language); I say to myself “Of course, it is a …” and give myself a nonsensical explanation that seems meaningful to me at this moment. (As in a dream.) i) Because it represents a face that is familiar to me. j) Because it represents a face that I recognize: it is the face of my friend N; it is a face that I have often seen depicted. etc. k) Because it represents an object that I remember seeing once. l) Because it is an ornament that I know well (although I don’t know where I saw it). m) Because it is an ornament that I know well: I know its name, I know where I have seen it before. n) Because it represents an item of furniture in my room. o) Because I instinctively traced over these lines and now feel at ease. p) Because I remember that this object has been described to me. And so on. (Whoever does not understand why we are talking about these things must regard what we say as idle play.)
+<span class="series-number">197</span> I want to assume that as soon as it is solved, I make the solution recognizable by tracing over certain lines of the picture heavily and perhaps adding shadows. Why do you now call the picture you have drawn into it a solution?
+
+a) Because it is the clear representation of a group of spatial objects.
+
+b) Because it is the representation of a regular solid.
+
+c) Because it is a symmetrical figure.
+
+d) Because it is a figure that makes a decorative impression on me.
+
+e) Because it is the representation of a body that seems familiar to me.
+
+f) Because there is a list of solutions and this figure (this body) is on the list.
+
+g) Because it represents a kind of object that I know well: for it gives me an immediate impression of familiarity, it immediately evokes all sorts of associations in me; I know what its name is; I know that I have often seen it; I know what it is used for: etc.
+
+h) Because I seem to know the object well: a word immediately occurs to me as its name (although the word does not belong to any existing language); I say to myself “Of course, it is a …” and give myself a nonsensical explanation that seems meaningful to me at this moment. (As in a dream.)
+
+i) Because it represents a face that is familiar to me.
+
+j) Because it represents a face that I recognize: it is the face of my friend N; it is a face that I have often seen depicted. etc.
+
+k) Because it represents an object that I remember seeing once.
+
+l) Because it is an ornament that I know well (although I don’t know where I saw it).
+
+m) Because it is an ornament that I know well: I know its name, I know where I have seen it before.
+
+n) Because it represents an item of furniture in my room.
+
+o) Because I instinctively traced over these lines and now feel at ease.
+
+p) Because I remember that this object has been described to me.
+
+And so on. (Whoever does not understand why we are talking about these things must regard what we say as idle play.)
 
 ### [Ts-233a](/ts-233a/#41.2) <span class="fac">[41\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233a/41.webp)</span>
 
@@ -866,7 +933,7 @@ If you assume that someone cannot do _this_, then what about _that_? Is he to be
 
 <span class="series-number">208</span> It is useful to consider what one says about a phenomenon, such as this one:
 
-To see the figure <img class="math math-inline math-drawing" src="../math/886e6be3af062816.svg" alt="Ŧ (F with its mirror image)" style="width:0.777em;height:0.720em;vertical-align:-0.020em"> now as an F, now as the mirror image of an F. Now I want to ask: What does seeing the figure now one way, now another, consist in? – Do I really see something different each time? or do I only _interpret_ what I see in different ways? – I am inclined to say the former. _But why?_ Well, interpreting is an action. It can, for example, consist in someone saying “This is meant to be an F,” or not saying it, but replacing the sign with an F when copying; or considering: “What might this be? It’s probably an F that didn’t come out right for the writer.” – Seeing is not an action, but a state. (Grammatical remark.) And if I have never taken it to be anything other than an F, never considered what it might be, then one will say that I _see_ it as an F, namely, if one knows that it can also be seen differently. I would call it “interpreting” if I said: “This is surely meant to be an ‘F’; the writer writes all his ‘F’s like this.” How did one come to the concept of seeing this as that in the first place? On what occasions was there a need for it? (Very often in art.) There, for example, where it is a matter of phrasing through the eye or ear. We say “You must hear these bars as an introduction,” “You must listen for this key,” “Once one has seen this figure as …, it is difficult to see it differently,” “I hear the French ‘ne … pas’ as a two-part negation, but not as ‘not a step’”, etc. etc. Is it really seeing or hearing, then? Well: that is what we call it; with these words we react in certain situations. And in turn we react _to_ these words with certain actions.
+To see the figure <img class="math math-inline math-drawing" src="../math/233a,43-1.svg" alt="Ŧ (F with its mirror image)" style="width:0.777em;height:0.720em;vertical-align:-0.020em"> now as an F, now as the mirror image of an F. Now I want to ask: What does seeing the figure now one way, now another, consist in? – Do I really see something different each time? or do I only _interpret_ what I see in different ways? – I am inclined to say the former. _But why?_ Well, interpreting is an action. It can, for example, consist in someone saying “This is meant to be an F,” or not saying it, but replacing the sign with an F when copying; or considering: “What might this be? It’s probably an F that didn’t come out right for the writer.” – Seeing is not an action, but a state. (Grammatical remark.) And if I have never taken it to be anything other than an F, never considered what it might be, then one will say that I _see_ it as an F, namely, if one knows that it can also be seen differently. I would call it “interpreting” if I said: “This is surely meant to be an ‘F’; the writer writes all his ‘F’s like this.” How did one come to the concept of seeing this as that in the first place? On what occasions was there a need for it? (Very often in art.) There, for example, where it is a matter of phrasing through the eye or ear. We say “You must hear these bars as an introduction,” “You must listen for this key,” “Once one has seen this figure as …, it is difficult to see it differently,” “I hear the French ‘ne … pas’ as a two-part negation, but not as ‘not a step’”, etc. etc. Is it really seeing or hearing, then? Well: that is what we call it; with these words we react in certain situations. And in turn we react _to_ these words with certain actions.
 
 ### [Ts-233a](/ts-233a/#44.2) <span class="fac">[44\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233a/44.webp)</span>
 
@@ -1038,7 +1105,9 @@ To see the figure <img class="math math-inline math-drawing" src="../math/886e6b
 
 ### [Ts-233a](/ts-233a/#53.2) <span class="fac">[53\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233a/53.webp)</span>
 
-<span class="series-number">250</span> Are roses red in the dark? – One can think of the rose in the dark as red. – The fact that one can ‘think’ of something does not mean that it makes sense to say it.
+<span class="series-number">250</span> Are roses red in the dark? – One can think of the rose in the dark as red.
+
+[– The fact that one can ‘think’ of something does not mean that it makes sense to say it.]
 
 ### [Ts-233a](/ts-233a/#53.3) <span class="fac">[53\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233a/53.webp)</span>
 
@@ -1074,7 +1143,7 @@ As one learns to see a face better by drawing it.
 
 <span class="series-number">258</span> In logic, one cannot extend generality any further than our logical foresight allows. Or rather: than our logical vision allows.
 
-### [Ts-233a](/ts-233a/#54.5) <span class="fac">[54\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233a/54.webp)</span>
+### [Ts-233a](/ts-233a/#54.5) <span class="fac">[54\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233a/54a.webp)</span>
 
 <span class="series-number">259</span> “But how can the human mind fly ahead of reality, and even _think_ the unverifiable?” – Why shouldn’t we _say_ the unverifiable? After all, we ourselves made it unverifiable. Is a false _appearance_ produced? And how can it even _seem_ so? Don’t you want to say that this _‘so’_ isn’t even a description? Well, then it isn’t a _false_ appearance, but rather one that deprives us of our bearings, so that we clutch our heads and simply ask: How is it possible?
 
@@ -1162,13 +1231,13 @@ Ramsey used to answer such questions by saying that it is _after all_ possible t
 
 <span class="series-number">279</span> When do we say: “The line suggests this to me _as a rule_ – always the same thing.” And on the other hand: “It keeps suggesting to me what I have to do – it is not a rule.” In the first case, it means: I have no further authority to appeal to about what I have to do. The rule does it all alone; I only have to follow it (and following is just _one thing_). I don’t feel, for example: it is strange that the line always tells me something. – The other sentence says: I don’t know what I will do; the line will tell me.
 
-### [Ts-233a](/ts-233a/#58.2) <span class="fac">[58\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233a/58.webp)</span>
+### [Ts-233a](/ts-233a/#58.2) <span class="fac">[58\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233a/58a.webp)</span>
 
 <span class="series-number">280</span> One might imagine that someone, with such feelings, multiplies, multiplies correctly; keeps saying “I don’t know – now the rule suddenly suggests _this_ to me!” – and that we reply: “Of course; you are, after all, proceeding entirely in accordance with the rule.”
 
 ### [Ts-233a](/ts-233a/#58.3) <span class="fac">[58\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233a/58.webp)</span>
 
-<span class="series-number">281</span> To say that the points that this experiment yields lie on average on this line, e.g., a straight line, says something similar to: “Seen from this distance, they seem to lie on a straight line.” I can say of a line segment that the general impression is that of a straight line; but not of the line <img class="graphic graphic-inline" src="../graphics/233a,58.svg" alt="" style="width:5.434em;height:0.862em;vertical-align:-0.181em">; although it would be possible to see it as a piece of a longer line, in which the deviations from the straight line would be lost. I cannot say: “This line segment looks straight, for it may be part of a line that, taken as a whole, gives me the impression of being straight.” (Mountains on the Earth and on the Moon. Earth a sphere.)
+<span class="series-number">281</span> To say that the points that this experiment yields lie on average on this line, e.g., a straight line, says something similar to: “Seen from this distance, they seem to lie on a straight line.” I can say of a line segment that the general impression is that of a straight line; but not of the line <img class="graphic graphic-inline" src="../graphics/233a,58.svg" alt="" style="width:4.350em;height:1.015em;vertical-align:-0.230em;margin-right:0.14em">; although it would be possible to see it as a piece of a longer line, in which the deviations from the straight line would be lost. I cannot say: “This line segment looks straight, for it may be part of a line that, taken as a whole, gives me the impression of being straight.” (Mountains on the Earth and on the Moon. Earth a sphere.)
 
 ### [Ts-233a](/ts-233a/#58.4) <span class="fac">[58\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233a/58.webp)</span>
 
@@ -1252,9 +1321,7 @@ Ramsey used to answer such questions by saying that it is _after all_ possible t
 
 ### [Ts-233a](/ts-233a/#62.5) <span class="fac">[62\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233a/62.webp)</span>
 
-<span class="series-number">302</span> For where one says “But don’t you _see_ …!”
-
-the rule is of no use; it is what is explained, not what explains.
+<span class="series-number">302</span> For where one says “But don’t you _see_ …!” the rule is of no use; it is what is explained, not what explains.
 
 ### [Ts-233a](/ts-233a/#62.6) <span class="fac">[62\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233a/62.webp)</span>
 
@@ -1324,7 +1391,7 @@ and not how he should continue now?
 
 ### [Ts-233a](/ts-233a/#66.4) <span class="fac">[66\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233a/66.webp)</span>
 
-<span class="series-number">319</span> I can now, for example, record such a lesson on sound film. The teacher will sometimes say, “That is correct.” If the pupil asks him, “Why?” – he will say nothing in reply, or at any rate nothing relevant, not even this: “Well, because we…
+<span class="series-number">319</span> I can now, for example, record such a lesson on sound film. The teacher will sometimes say, “That is correct.” If the pupil asks him, “Why?” – he will say nothing in reply, or at any rate nothing relevant, not even this: “Well, because we[…](/w-rpp-2/#ts-232-710.6+711.1 'Remarks on the Philosophy of Psychology II, §414')
 
 ### [Ts-233a](/ts-233a/#66.5+67.1) <span class="fac">[66\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233a/66.webp),[67\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233a/67.webp)</span>
 
@@ -1524,7 +1591,9 @@ The important question here is never: how does he know what he should abstract f
 
 ### [Ts-233b](/ts-233b/#3.2.2) <span class="fac">[3\[2\].2](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233b/3.webp)</span>
 
-<span class="series-number">368</span> Let us imagine people who express an intermediate colour, between red and yellow, for example, by means of a kind of binary decimal fraction _like this_: R,LLRL, etc., where, say, yellow is on the right and red on the left. – These people learn as early as kindergarten to describe shades of colour in this way, to select colours according to these descriptions, to mix them, etc. They would relate to us in much the same way as people with absolute pitch relate to people who lack it. _They can do_ what we cannot do. Questionable.
+<span class="series-number">368</span> Let us imagine people who express an intermediate colour, between red and yellow, for example, by means of a kind of binary decimal fraction _like this_: R,LLRL, etc., where, say, yellow is on the right and red on the left. – These people learn as early as kindergarten to describe shades of colour in this way, to select colours according to these descriptions, to mix them, etc. They would relate to us in much the same way as people with absolute pitch relate to people who lack it. _They can do_ what we cannot do.
+
+Questionable.
 
 ### [Ts-233b](/ts-233b/#3.3) <span class="fac">[3\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233b/3.webp)</span>
 
@@ -1554,11 +1623,11 @@ The important question here is never: how does he know what he should abstract f
 
 <span class="series-number">375</span> These are the fixed rails on which all our thinking proceeds, and so our judging and acting follow them too.
 
-### [Ts-233b](/ts-233b/#4a.1) <span class="fac">[4a\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233b/4a.webp)</span>
+### [Ts-233b](/ts-233b/#4a.1) <span class="fac">[4a\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233b/4.webp)</span>
 
 <span class="series-number">376</span> There, for example, where a type occurs only rarely, the concept of this type is not formed. It does not strike people that this syndrome forms a unit.
 
-### [Ts-233b](/ts-233b/#4a.1.2) <span class="fac">[4a\[1\].2](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233b/4a.webp)</span>
+### [Ts-233b](/ts-233b/#4a.1.2) <span class="fac">[4a\[1\].2](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233b/4.webp)</span>
 
 <span class="series-number">377</span> They do not form a picture of it & recognize it from case to case.
 
@@ -1680,7 +1749,7 @@ Different. – But then it is as if his word could not _designate the same thing
 
 ### [Ts-233b](/ts-233b/#8.5.2) <span class="fac">[8\[5\].2](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233b/8.webp)</span>
 
-<span class="series-number">406</span> But “to know” is not usually used in this sense. “I know how much 97 × 78 is.” “I know that 97 × 78 is 432.” In the first case, I tell someone that I can do something, that I possess something; in the second, I simply assert that 97 × 78 is 432. Doesn’t the sentence “97 × 78 is definitely 432!” mean, _I know_ that it is so? The first sentence is not an arithmetical one, nor can an arithmetical sentence replace it; in place of the second, one could use an arithmetical sentence.
+<span class="series-number">406</span> But “to know” is not usually used in this sense. “I know how much 97 × 78 is.” “I know that 97 × 78 is 432.” In the first case, I tell someone that I can do something, that I possess something; in the second, I simply assert that 97 × 78 is 432. Doesn’t the sentence “97 × 78 is definitely 432!” mean, _I know_ that it is so? The first sentence is not an arithmetical one, nor can an arithmetical sentence replace it; in place of the second, one could use an arithmetical sentence.
 
 ### [Ts-233b](/ts-233b/#8.6) <span class="fac">[8\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233b/8.webp)</span>
 
@@ -2062,7 +2131,9 @@ Extension of a concept in a _theory_ (e.g. ‘wish-dream’).
 
 ### [Ts-233b](/ts-233b/#26.4) <span class="fac">[26\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233b/26.webp)</span>
 
-<span class="series-number">499</span> If anxiety is terrible, and if, while experiencing it, I am aware of my breathing and a tension in my facial muscles, – does that mean that _these feelings_ are terrible to me? Could they not even be a relief? Dostoevsky
+<span class="series-number">499</span> If anxiety is terrible, and if, while experiencing it, I am aware of my breathing and a tension in my facial muscles, – does that mean that _these feelings_ are terrible to me? Could they not even be a relief?
+
+[Dostoevsky]
 
 ### [Ts-233b](/ts-233b/#26.5) <span class="fac">[26\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233b/26.webp)</span>
 
@@ -2176,7 +2247,7 @@ Extension of a concept in a _theory_ (e.g. ‘wish-dream’).
 
 <span class="series-number">527</span> Is it not as if one wanted to imagine a facial expression that would not be capable of gradual, subtle changes, but, say, only had five positions; at each change it would pass with a single jerk from one position to the next. Would this rigid smile, for example, really be a smile? And why not? – We call a “smile” a facial expression in a normal sequence of facial expressions. – (Perhaps) I could not behave towards it in the same way as towards a smile. It would not, for example, make me smile myself. “No wonder,” one wants to say, “that we have this concept under _these_ circumstances.”
 
-### [Ts-233b](/ts-233b/#30.3) <span class="fac">[30\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233b/30.webp)</span>
+### [Ts-233b](/ts-233b/#30.3) <span class="fac">[30\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233b/30.webp)</span> [30a](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233b/30a.webp)
 
 <span class="series-number">528</span> An auxiliary construction. A tribe that we want to enslave. The government and science declare that the people of this
 
@@ -2186,7 +2257,9 @@ tribe have no minds; so they can be used for any purpose. Of course, their langu
 
 ### [Ts-233b](/ts-233b/#31.2) <span class="fac">[31\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233b/31.webp)</span>
 
-<span class="series-number">529</span> These beings now learn, for example, to do arithmetic, either in writing or orally. However, we somehow bring them to the point where they can tell us the result of a multiplication after spending a while in a ‘thoughtful’ posture without writing or speaking. Here the picture readily suggests itself that the process of calculation has, as it were, gone under and now takes place _under_ the surface of the water.) For various purposes we must, of course, have a command of the kind “Calculate this in your head!”; a question “Have you calculated it?”; yes, even: “How far along are you?”; a statement from the automaton “I have calculated …”: etc. In short: everything that _we_, among ourselves, say about mental arithmetic is also of interest to us when they say it. And what applies to mental arithmetic also applies to other _forms_ of thinking. – – If one of us expresses the opinion that these beings _must_ have some kind of mind in which this and that is going on, we laugh at him.
+<span class="series-number">529</span> These beings now learn, for example, to do arithmetic, either in writing or orally. However, we somehow bring them to the point where they can tell us the result of a multiplication after spending a while in a ‘thoughtful’ posture without writing or speaking. Here the picture readily suggests itself that the process of calculation has, as it were, gone under and now takes place _under_ the surface of the water.
+
+For various purposes we must, of course, have a command of the kind “Calculate this in your head!”; a question “Have you calculated it?”; yes, even: “How far along are you?”; a statement from the automaton “I have calculated …”: etc. In short: everything that _we_, among ourselves, say about mental arithmetic is also of interest to us when they say it. And what applies to mental arithmetic also applies to other _forms_ of thinking. – – If one of us expresses the opinion that these beings _must_ have some kind of mind in which this and that is going on, we laugh at him.
 
 ### [Ts-233b](/ts-233b/#32.1) <span class="fac">[32\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233b/32b.webp)</span>
 
@@ -2774,7 +2847,7 @@ If someone asks me, “Do you know the alphabet?” and I now run through the al
 
 ### [Ts-233b](/ts-233b/#57.1) <span class="fac">[57\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233b/57.webp)</span>
 
-<span class="series-number">672</span> “As long as the temperature of the rod does not drop below…, one can forge it.” It therefore makes sense to say: “I can forge it from 5 to 6 o’clock.” Or: “I can play chess from 5 to 6,” that is, I have time from 5 to 6. – “As long as my pulse does not drop below…, I can perform the calculation.” This calculation takes 1 1/2 minutes; how long does it take, however, to be able to perform it? And if you _can_ perform it for an hour, do you keep starting afresh?
+<span class="series-number">672</span> “As long as the temperature of the rod does not drop below…, one can forge it.” It therefore makes sense to say: “I can forge it from 5 to 6 o’clock.” Or: “I can play chess from 5 to 6,” that is, I have time from 5 to 6. – “As long as my pulse does not drop below…, I can perform the calculation.” This calculation takes 1 1/2 minutes; how long does it take, however, to be able to perform it? And if you _can_ perform it for an hour, do you keep starting afresh?
 
 ### [Ts-233b](/ts-233b/#57.2) <span class="fac">[57\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233b/57.webp)</span>
 
@@ -2822,7 +2895,7 @@ If someone asks me, “Do you know the alphabet?” and I now run through the al
 
 ### [Ts-233b](/ts-233b/#59.5) <span class="fac">[59\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233b/59.webp)</span>
 
-<span class="series-number">684</span> Perhaps the important sense of Frege’s assertion sign is best grasped by saying: it clearly designates the _beginning of the sentence_. That is _important_: for our philosophical difficulties, concerning the nature of ‘negation’ and ‘thinking’, are connected with the fact that a sentence “⊢ not p”, or “⊢ I believe p”, certainly contains the sentence “p”, but not “⊢p”. (For if I hear someone say: “it is raining”, I do not know what he has said if I do not know whether I have heard the _beginning_ of the sentence.)
+<span class="series-number">684</span> Perhaps the important sense of Frege’s assertion sign is best grasped by saying: it clearly designates the _beginning of the sentence_. That is _important_: for our philosophical difficulties, concerning the nature of ‘negation’ and ‘thinking’, are connected with the fact that a sentence “⊢ not p”, or “⊢ I believe p”, certainly contains the sentence “p”, but not “⊢p”. (For if I hear someone say: “it is raining”, I do not know what he has said if I do not know whether I have heard the _beginning_ of the sentence.)
 
 ### [Ts-233b](/ts-233b/#60.1) <span class="fac">[60\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233b/60.webp)</span>
 
@@ -2864,11 +2937,11 @@ If someone asks me, “Do you know the alphabet?” and I now run through the al
 
 <span class="series-number">694</span> A variant of Cantor’s diagonal proof:
 
-Let N = F(k,n) be the form of the laws for the expansion of decimal fractions. _N_ is the n-th decimal digit of the k-th expansion. The law of the diagonal is then: <img class="math math-inline" src="../math/907dfed93bc5602d.svg" alt="N =" style="width:2.120em;height:0.703em;vertical-align:-0.011em"><img class="math math-inline" src="../math/4f00348e34410026.svg" alt="F\,(n,n) \overset{\text{Def.}}{=}" style="width:4.954em;height:1.369em;vertical-align:-0.164em"><img class="math math-inline" src="../math/94f03f184fb4a8d4.svg" alt="F'(n)" style="width:2.288em;height:0.893em;vertical-align:-0.164em">. It is to be proved that F'n cannot be one of the rules F(k,n). Suppose it is the 100th. Then the rule for forming the digits runs as follows
+Let N = F⁠(k,n) be the form of the laws for the expansion of decimal fractions. _N_ is the n-th decimal digit of the k-th expansion. The law of the diagonal is then: <img class="math math-inline" src="../math/ts-233b-diagonal.svg" alt="N =F\,(n,n) \overset{\text{Def.}}{=}F'(n)" style="width:9.361em;height:1.369em;vertical-align:-0.164em">. It is to be proved that F′n cannot be one of the rules F(k,n). Suppose it is the 100th. Then the rule for forming the digits runs as follows
 
-<img class="math math-block" src="../math/25668126a80d59ab-en.svg" alt="\begin{array}{l@{\quad}l@{\qquad\quad}l@{\quad}l} \text{for} &amp; F'(1) &amp; F(1,1) &amp; \\ \text{for} &amp; F'(2) &amp; F(2,2) &amp; \text{etc.} \end{array}" style="display:block;width:13.826em;height:2.650em">
+<img class="math math-block" src="../math/233b,61-1-en.svg" alt="\begin{array}{l@{\quad}l@{\qquad\quad}l@{\quad}l} \text{for} &amp; F'(1) &amp; F(1,1) &amp; \\ \text{for} &amp; F'(2) &amp; F(2,2) &amp; \text{etc.} \end{array}" style="display:block;width:13.826em;height:2.650em">
 
-but the rule for the formation of the 100th digit of F'(n) is F(100,100); that is, it only tells us that the 100th digit should be equal to itself, so for n = 100 it is _not_ a rule. The rule of the game is “Do the same as …!” – and in the specific case it now becomes “Do the same as what you are doing!”
+but the rule for the formation of the 100th digit of F′(n) is F(100,100); that is, it only tells us that the 100th digit should be equal to itself, so for n = 100 it is _not_ a rule. The rule of the game is “Do the same as …!” – and in the specific case it now becomes “Do the same as what you are doing!”
 
 ### [Ts-233b](/ts-233b/#61.3) <span class="fac">[61\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233b/61.webp)</span>
 

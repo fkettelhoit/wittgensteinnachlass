@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="8.450em" height="7.700em" viewBox="0 0 169 154" role="img"><title>Six outer corners, two intersecting triangles and diagonals</title>
+<g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+<path d="M48 6L117 7L163 75L123 147L52 143L6 79L48 6" stroke-width="1.05" fill="none" />
+<path d="M48 6L52 143L163 75L48 6L123 147L6 79L117 7L123 147" stroke-width="1.75" fill="none" />
+<path d="M52 143L117 7" stroke-width="1.1" fill="none" />
+</g></svg>

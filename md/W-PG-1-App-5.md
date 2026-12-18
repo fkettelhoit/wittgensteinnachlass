@@ -68,4 +68,14 @@ Daß alle Sätze die Zeit in irgend einer Weise enthalten, scheint uns zufällig
 
 ### [Ts-213](/ts-213/#116r.3) <span class="fac">[116r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/116r.webp)</span>
 
-Ein Satz kann in sehr verschiedenem Sinne die Zeit enthalten. Du tust mir weh! Es ist herrliches Wetter draußen. Der Inn fließt in die Donau. Wasser gefriert bei 0˚. Ich verschreibe mich oft. Vor einiger Zeit … Ich hoffe er wird kommen. Um 5 Uhr … Diese Stahlsorte ist sehr gut. Unsere Erde war einmal ein Gasball.
+Ein Satz kann in sehr verschiedenem Sinne die Zeit enthalten.\
+ Du tust mir weh!\
+ Es ist herrliches Wetter draußen.\
+ Der Inn fließt in die Donau.\
+ Wasser gefriert bei 0˚.\
+ Ich verschreibe mich oft.\
+ Vor einiger Zeit …\
+ Ich hoffe er wird kommen.\
+ Um 5 Uhr …\
+ Diese Stahlsorte ist sehr gut.\
+ Unsere Erde war einmal ein Gasball.
