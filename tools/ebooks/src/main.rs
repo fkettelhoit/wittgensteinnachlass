@@ -103,6 +103,7 @@ fn main() {
         // Write prepared markdown to temp file
         let tmp_md = cli.output.join(format!("_tmp_{}.md", stem));
         let content = editions::with_note(&prepared.content, &stem, &cli.editions);
+        let content = editions::site_links(&content, &stem, &cli.input);
         let content = prepare::with_title_heading(&content, &prepared.title);
         fs::write(&tmp_md, &content).expect("Failed to write temp markdown");
 

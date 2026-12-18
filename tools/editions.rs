@@ -6,8 +6,10 @@
 //! site/data/editions.yaml, the wording in site/data/edition_note.yaml next to it — the
 //! same files the site's layouts/partials/edition-note.html reads.
 
+use regex::{Captures, Regex};
 use std::collections::HashMap;
 use std::path::Path;
+use std::sync::LazyLock;
 
 /// The editorial criteria on the site, for {about} in the wording.
 const ABOUT: &str = "https://www.wittgensteinnachlass.com/about/#editorial-criteria";
@@ -48,6 +50,40 @@ pub fn part_link(line: &str) -> Option<(&str, &str)> {
         return None;
     }
     Some((label, slug))
+}
+
+fn site_root(input: &Path) -> &'static str {
+    if input.ends_with("md-en") {
+        "https://www.wittgensteinnachlass.com/en/"
+    } else {
+        "https://www.wittgensteinnachlass.com/"
+    }
+}
+
+/// Local paths have no host in a downloaded book. Resolve remark links
+/// in prose and PDF margins to the same addresses as render-link.html.
+/// Fragment-only links already contain the final id (including case).
+pub fn site_links(content: &str, stem: &str, input: &Path) -> String {
+    static LINK: LazyLock<Regex> = LazyLock::new(|| {
+        Regex::new(
+            r#"(\]\(|href=")(?:/(?:en/)?((?:ms|ts|w)-[a-z0-9-]+)/)?#([A-Za-z0-9.+-]+)([")\s])"#,
+        )
+        .unwrap()
+    });
+    let root = site_root(input);
+    LINK.replace_all(content, |m: &Captures| {
+        let (slug, id) = match m.get(2) {
+            Some(page) => (
+                page.as_str().to_string(),
+                m[3].to_ascii_lowercase()
+                    .replace('.', "-")
+                    .replace('+', "--"),
+            ),
+            None => (stem.to_ascii_lowercase(), m[3].to_string()),
+        };
+        format!("{}{root}{slug}/#{id}{}", &m[1], &m[4])
+    })
+    .into_owned()
 }
 
 /// Pandoc uses the edition's language for EPUB metadata and PDF hyphenation.
@@ -221,6 +257,26 @@ mod tests {
         for line in lines {
             assert!(html.contains(&format!("<p>{line}</p>")), "{html}");
         }
+    }
+
+    #[test]
+    fn book_links_use_site_anchors_and_preserve_local_images() {
+        let src = r#"[…](/w-rpp-2/#ts-232-710.6+711.1 '§414') [page](#fac-Ts-237-92top)
+<a href="/ts-212/#III-25-6.1">Ts-212</a> ![](../graphics/1.svg)"#;
+        let got = site_links(src, "Ts-237", Path::new("../../md-en"));
+        assert!(got.contains(
+            "[…](https://www.wittgensteinnachlass.com/en/w-rpp-2/#ts-232-710-6--711-1 '§414')"
+        ));
+        assert!(got
+            .contains("[page](https://www.wittgensteinnachlass.com/en/ts-237/#fac-Ts-237-92top)"));
+        assert!(
+            got.contains(r#"href="https://www.wittgensteinnachlass.com/en/ts-212/#iii-25-6-1""#)
+        );
+        assert!(got.ends_with("![](../graphics/1.svg)"));
+        assert_eq!(
+            site_links("[page](#29v-4)", "Ms-144", Path::new("md")),
+            "[page](https://www.wittgensteinnachlass.com/ms-144/#29v-4)"
+        );
     }
 
     #[test]
