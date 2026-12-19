@@ -247,6 +247,14 @@ h3 .long-fac {{
   break-inside: avoid;
 }}
 
+/* At the end of the book there is no following remark to clear the
+   page label. Make room for all its lines before the final page break. */
+.content > .remark:last-child::after {{
+  content: "";
+  display: block;
+  clear: left;
+}}
+
 p {{
   margin: 0 0 1em 0;
   text-indent: 0;

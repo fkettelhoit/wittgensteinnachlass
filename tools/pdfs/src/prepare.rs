@@ -113,11 +113,7 @@ pub fn prepare(raw: &str, author: &str, input: &Path) -> PreparedMarkdown {
             continue;
         }
 
-        // Rewrite graphics paths to use bbox-adjusted epub versions
-        body_lines.push(
-            line.replace("../graphics/", "../graphics-cropped/")
-                .to_string(),
-        );
+        body_lines.push(print_line(line));
     }
 
     // Remove leading empty lines
@@ -125,7 +121,7 @@ pub fn prepare(raw: &str, author: &str, input: &Path) -> PreparedMarkdown {
         body_lines.remove(0);
     }
 
-    // Wrap h3 + first content line to keep them on the same page
+    // Keep the margin reference on the same page as the opening block.
     let body_lines = wrap_h3_with_next(&body_lines);
 
     let mut content = editions::front_matter(&title, author, input);
@@ -169,10 +165,7 @@ fn extract_part(link_re: &Regex, raw: &str) -> (String, String) {
             continue;
         }
 
-        body_lines.push(
-            line.replace("../graphics/", "../graphics-cropped/")
-                .to_string(),
-        );
+        body_lines.push(print_line(line));
     }
 
     // Remove leading empty lines
@@ -185,8 +178,22 @@ fn extract_part(link_re: &Regex, raw: &str) -> (String, String) {
     (title, body)
 }
 
-/// Wrap each <h3> and the first following non-empty line in a
-/// <div class="remark"> so they stay on the same page.
+/// WeasyPrint can put the words before and after a mid-line float on top
+/// of each other. Start its line with the figure, keeping it with its text.
+fn print_line(line: &str) -> String {
+    static FLOAT: LazyLock<Regex> =
+        LazyLock::new(|| Regex::new(r#" <img ([^>]*style="[^"]*float:[^"]*"[^>]*>)"#).unwrap());
+    let line = line.replace("../graphics/", "../graphics-cropped/");
+    if line.contains("float:") {
+        return FLOAT
+            .replace_all(&line, "\n\n<img data-continuation=\"\" $1")
+            .into_owned();
+    }
+    line
+}
+
+/// Keep the opening table or group of lines with its margin reference.
+/// A closing div inside a table leaves the remaining rows outside the group.
 fn wrap_h3_with_next(lines: &[String]) -> Vec<String> {
     let mut out: Vec<String> = Vec::new();
     let mut i = 0;
@@ -195,17 +202,25 @@ fn wrap_h3_with_next(lines: &[String]) -> Vec<String> {
             out.push("<div class=\"remark\">".to_string());
             out.push(lines[i].clone());
             out.push(String::new());
-            // Include lines until the first non-empty content line after the h3
             i += 1;
             // Skip blank lines
             while i < lines.len() && lines[i].trim().is_empty() {
                 out.push(lines[i].clone());
                 i += 1;
             }
-            // Include the first non-empty line (the start of the remark text)
-            if i < lines.len() {
-                out.push(lines[i].clone());
+            let table = lines.get(i).is_some_and(|s| s.starts_with("<table "));
+            while i < lines.len() && !lines[i].starts_with("<h3>") {
+                let line = &lines[i];
+                out.push(line.clone());
                 i += 1;
+                let complete = if table {
+                    line.contains("</table>")
+                } else {
+                    !line.ends_with('\\')
+                };
+                if complete {
+                    break;
+                }
             }
             out.push(String::new());
             out.push("</div>".to_string());
@@ -279,26 +294,33 @@ fn convert_h3(link_re: &Regex, line: &str) -> Option<String> {
     if let Some(span_start) = rest.find(SPAN_OPEN) {
         let prefix = &rest[..span_start];
         let after = &rest[span_start + SPAN_OPEN.len()..];
-        let fac_part = match after.find("</span>") {
-            Some(end) => &after[..end],
-            None => after,
-        };
+        let (fac_part, suffix) = after.split_once("</span>").unwrap_or((after, ""));
 
-        let prefix_links = collect_links(link_re, prefix);
+        // A supplementary scan can precede or follow the canonical page label.
+        // Preserve the order of the scans and keep work titles on their own line.
+        let (mut fac_links, prefix_links): (Vec<_>, Vec<_>) = collect_links(link_re, prefix)
+            .into_iter()
+            .partition(|(_, url)| url.ends_with(".webp"));
         // The parser emits a plain label wherever no page image is available.
         // Keeping only links would drop that page from a mixed reference.
-        let fac_links: Vec<_> = fac_part
-            .split(',')
-            .map(str::trim)
-            .filter(|page| !page.is_empty())
-            .map(|page| {
-                let (text, url) = match link_re.captures(page) {
-                    Some(link) => (link[1].to_string(), link[2].to_string()),
-                    None => (page.to_string(), String::new()),
-                };
-                (text.replace("\\[", "[").replace("\\]", "]"), url)
-            })
-            .collect();
+        fac_links.extend(
+            fac_part
+                .split(',')
+                .map(str::trim)
+                .filter(|page| !page.is_empty())
+                .map(|page| {
+                    let (text, url) = match link_re.captures(page) {
+                        Some(link) => (link[1].to_string(), link[2].to_string()),
+                        None => (page.to_string(), String::new()),
+                    };
+                    (text.replace("\\[", "[").replace("\\]", "]"), url)
+                }),
+        );
+        fac_links.extend(
+            collect_links(link_re, suffix)
+                .into_iter()
+                .filter(|(_, url)| url.ends_with(".webp")),
+        );
 
         if prefix_links.is_empty() && fac_links.is_empty() {
             return None;
@@ -337,6 +359,54 @@ fn convert_h3(link_re: &Regex, line: &str) -> Option<String> {
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn only_a_mid_line_float_starts_a_new_line() {
+        let inline = r#"<img src="../graphics/1.svg" style="width:2em">"#;
+        let figure = r#"<img src="../graphics/2.svg" style="float:right">"#;
+        let line = format!("Look {inline} here. {figure} Next.");
+        let cropped = line.replace("../graphics/", "../graphics-cropped/");
+        assert_eq!(
+            print_line(&line),
+            cropped.replace("here. <img", "here.\n\n<img data-continuation=\"\"")
+        );
+        assert_eq!(print_line(figure), figure.replace("../graphics/", "../graphics-cropped/"));
+    }
+
+    #[test]
+    fn opening_table_and_broken_lines_stay_inside_the_remark() {
+        let lines = [
+            "<h3>1</h3>",
+            "",
+            r#"<table class="correspondence-table">"#,
+            "<tr><td>",
+            "",
+            "_a_",
+            "",
+            "</td></tr>",
+            "</table>",
+            "<h3>2</h3>",
+            "<s>first\\",
+            "second</s>",
+            "",
+            "New paragraph",
+        ]
+        .map(String::from);
+        let html = wrap_h3_with_next(&lines).join("\n");
+        assert!(html.contains("</table>\n\n</div>"));
+        assert!(html.contains("<s>first\\\nsecond</s>\n\n</div>"));
+        assert!(html.ends_with("New paragraph"));
+    }
+
+    #[test]
+    fn supplementary_scans_keep_their_order_in_the_margin() {
+        let line =
+            r#"### [Work](/w/) [7](7.webp) <span class="fac">8\[1\]</span> [9](9.webp) {#8-1}"#;
+        assert_eq!(
+            convert_h3(&link_re(), line).unwrap(),
+            r#"<h3><a href="/w/">Work</a><br><a href="7.webp">7</a>&nbsp;&amp;<br>8[1]&nbsp;&amp;<br><a href="9.webp">9</a></h3>"#
+        );
+    }
 
     #[test]
     fn both_editions_assemble_parts_in_index_order() {

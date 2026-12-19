@@ -148,7 +148,8 @@ fn main() {
 
         // Write prepared markdown to temp file
         let tmp_md = cli.output.join(format!("_tmp_{}.md", stem));
-        let mut content = editions::with_note(&prepared.content, &stem, &cli.editions);
+        let content = editions::with_note(&prepared.content, &stem, &cli.editions);
+        let mut content = editions::site_links(&content, &stem, &cli.input);
         // Pagella draws ᾱ as two glyphs. If WeasyPrint sees it before α,
         // the PDF maps every plain α to empty text on copy. Give it the
         // equivalent decomposed spelling in the temporary input only.

@@ -14,17 +14,22 @@ s {
   text-decoration: line-through;
 }
 
-/* Math: LaTeX formulas rendered to SVG by the parser. Inline formulas carry
-   their own em-based width/height/vertical-align, so they scale with the text,
-   and taller ones negative vertical margins (inline style, overriding the margin
-   below) so they never change the line spacing; block formulas sit on their own line and shrink (keeping their aspect ratio)
-   when wider than the text column. Long formulas are broken by the parser into pieces set
-   side by side (no space between them), so that lines can wrap between the pieces. */
+/* Inline formulas use the dimensions and baseline set by the renderer. Long
+   formulas can wrap between adjacent pieces. Block formulas shrink to fit. */
 img.math {
   display: inline;
   max-width: none;
   border: 0;
   margin: 0;
+}
+
+/* The negative margins in generated tags let neighbouring lines share the
+   same ink area. Reserve the full height of tall notes, figures and stacks.
+   The small clearance also separates two drawings on consecutive lines. */
+img.math-inline[style*="margin:"],
+img.graphic-inline[style*="margin:"] {
+  margin-top: 0.06em !important;
+  margin-bottom: 0.06em !important;
 }
 
 img.math-block {
@@ -55,13 +60,97 @@ p:has(.pre-block-punct, .post-block-punct) {
   align-items: center;
 }
 
+/* Leave room for the marks when the display fills a narrow column. */
+p:has(.pre-block-punct, .post-block-punct) > img {
+  min-width: 0;
+  margin-block: 0;
+}
+
+/* Place the gap below a punctuated display on its paragraph. An image
+   margin would move the punctuation down by half the extra height. */
+p:has(> .pre-block-punct, > .post-block-punct) {
+  column-gap: 0.24em;
+}
+
+/* Clear the interior of diagrams. The baseline of a trailing stop belongs
+   near the foot of the drawing, beyond the last point or line. */
+p:not(:has(> .pre-block-punct)) > img:not([class]) + .post-block-punct {
+  align-self: flex-end;
+  line-height: 1;
+}
+
+.pre-block-punct,
+.post-block-punct {
+  flex: none;
+  white-space: nowrap;
+}
+
 /* …except next to a long block formula broken into pieces: a flex row wouldn't wrap between
    them, and the punctuation can follow the last piece on the baseline. */
-p:has(> img.math-block-part) {
+p:has(img.math-block-part) {
   display: block;
 }
 
 /* Overline (e.g. line segments) */
 .barover {
   text-decoration: overline;
+}
+
+/* Lists of corresponding expressions and page references can wrap inside
+   each cell. Keep a second line beside the same row as its first. */
+table.correspondence-table {
+  border-collapse: collapse;
+  max-width: 100%;
+  line-height: 1.4;
+  text-align: left;
+}
+
+.correspondence-table th,
+.correspondence-table td {
+  text-align: left;
+  padding: 0.12em 0;
+  vertical-align: top;
+  overflow-wrap: anywhere;
+  hyphens: auto;
+}
+
+.correspondence-table :is(td, th) + :is(td, th) {
+  padding-left: 0.65em;
+}
+
+.correspondence-table tr:has(> td:nth-child(3)) td:not(:last-child) {
+  text-align: center;
+}
+
+.correspondence-table tr:has(> th) + tr td,
+.correspondence-table tr:has(> td:nth-child(3)) + tr:has(> td:first-child:not(:empty)) td {
+  padding-top: 0.38em;
+}
+
+@media print {
+  /* The PDF exporter starts a mid-sentence float on the next line.
+     Keep its text together without inserting a paragraph gap. */
+  p:has(> img[data-continuation]) {
+    margin-top: -1em;
+    break-before: avoid;
+  }
+
+  p:has(> img[style*="float:"]) {
+    break-inside: avoid;
+  }
+
+  /* Full-page drawings must clear the footer. */
+  p > img:not([class]):only-child {
+    max-height: 45em;
+  }
+}
+
+/* An explanation and the calculation on its row belong together. */
+.correspondence-table td > p:only-child {
+  margin-block: 0;
+  line-height: inherit;
+}
+
+.correspondence-table tr {
+  break-inside: avoid;
 }
