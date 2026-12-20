@@ -20,7 +20,7 @@
    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
    xmlns:cc="http://creativecommons.org/ns#"
    xmlns:dc="http://purl.org/dc/elements/1.1/"><title
-     id="title11">Ms-108,235</title><sodipodi:namedview
+     id="title11">Ms-108,235</title><desc>Adapted for Ms-108,235. Removed the duplicate label outside the two curves. Source drawing: Ms-108,235. See the original attribution below.</desc><sodipodi:namedview
      id="namedview7"
      pagecolor="#ffffff"
      bordercolor="#111111"
@@ -68,12 +68,7 @@
          style="fill:none;stroke:#000000;stroke-width:0.396875;stroke-linecap:butt;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1"
          d="m 52.5009,98.144261 c 0,0 1.01011,-1.007234 1.671293,-1.136479 1.774408,-0.346854 3.498436,1.034936 5.303573,1.136479 3.838049,0.215899 7.632288,-1.174713 11.476215,-1.136479 3.201504,0.03184 6.33668,1.209304 9.537514,1.136479 2.318367,-0.05275 4.545172,-1.079764 6.863445,-1.136479 3.295378,-0.08062 9.110487,0.824504 9.110487,0.824504"
          id="path506"
-         sodipodi:nodetypes="csssssc" /><g id="text569" aria-label="a"><path
-         style="font-weight:bold;font-size:40px;line-height:1.25;font-family:'TeX Gyre Pagella';-inkscape-font-specification:'TeX Gyre Pagella Bold';white-space:pre;fill-rule:nonzero"
-         d="M158.3819 400.7992C158.3819 404.0391 160.0218 405.7587 163.062 405.7591C163.982 405.7591 164.6219 405.5992 165.0217 405.2791L168.7419 402.3995L168.542 404.8792L168.7419 405.1994C169.9419 405.1192 171.1816 405.0796 172.3816 405.0796C173.5419 405.0796 174.7419 405.1196 175.9019 405.1998V403.7197L174.7019 403.5999C173.7819 403.5198 173.5816 403.0398 173.582 401.1598V391.8811C173.582 388.3612 171.222 386.2413 167.1821 386.2413C165.462 386.2413 163.9022 386.6812 162.3821 387.6008L160.2622 388.8805V391.6403L161.4622 391.9204L162.342 389.9206C162.4622 389.6406 163.5821 389.3609 164.6619 389.3609C167.342 389.3609 168.6221 390.8009 168.7419 394.0804L165.222 394.8004C160.182 395.8398 158.3822 397.3996 158.3819 400.7992ZM163.262 399.7595C163.262 397.7998 164.1018 397.0001 166.9421 396.24L168.7419 395.7604V400.4799C167.9418 401.5196 166.5018 402.2797 165.3018 402.2793C164.022 402.2793 163.262 401.3197 163.262 399.7595Z"
-         id="text569-path"
-         transform="scale(0.26458333)"
-         /></g><g
+         sodipodi:nodetypes="csssssc" /><g
          aria-label="a"
          transform="matrix(0.26458333,0,0,0.26458333,6.9839778,4.1993129)"
          id="text625"

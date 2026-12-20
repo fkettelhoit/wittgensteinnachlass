@@ -8,9 +8,9 @@
    version="1.1"
    id="svg5"
    inkscape:version="1.2.1 (9c6d41e410, 2022-07-14)"
-   sodipodi:docname="137,135b.svg"
+   sodipodi:docname="144,29v.svg"
    xml:space="preserve"
-   inkscape:export-filename="137,135b.png"
+   inkscape:export-filename="144,29v.png"
    inkscape:export-xdpi="600"
    inkscape:export-ydpi="600"
    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
@@ -20,7 +20,7 @@
    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
    xmlns:cc="http://creativecommons.org/ns#"
    xmlns:dc="http://purl.org/dc/elements/1.1/"><title
-     id="title11">Ms-137,135b</title><sodipodi:namedview
+     id="title11">Ms-144,29v</title><desc>Adapted for Ms-144,29v. Narrowed the left side to match the short leg on 29v. Source drawing: Ms-137,135b. See the original attribution below.</desc><sodipodi:namedview
      id="namedview7"
      pagecolor="#ffffff"
      bordercolor="#111111"
@@ -45,8 +45,8 @@
      inkscape:label="Layer 1"
      inkscape:groupmode="layer"
      id="layer1"><path
-       style="fill:none;stroke:#000000;stroke-width:0.529167;stroke-linecap:butt;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1"
-       d="m 114.00308,153.03463 -10.58191,-8.96081 -7.575959,8.96081 z"
+       style="fill:none;stroke:#000000;stroke-width:0.529167;stroke-linecap:butt;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+       d="M 95.35,152.88 98.97,144.12 114.65,152.88 Z"
        id="path463"
        sodipodi:nodetypes="cccc" /></g><metadata
      id="metadata9"><rdf:RDF><cc:Work

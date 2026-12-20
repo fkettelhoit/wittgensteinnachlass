@@ -2,7 +2,7 @@
 
 <details>
 
-<summary>1914–1917, 1000 remarks, Ms-101, Ms-102, Ms-103</summary>
+<summary>1914–1917, 999 remarks, Ms-101, Ms-102, Ms-103</summary>
 
 <img class="viz" src="/viz/W-NB.svg">
 
@@ -16,7 +16,7 @@ Logic must take care of itself.
 
 ### [Ms-101](/ms-101/#8r.5+9r.1) <span class="fac">[8r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/8r.webp),[9r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/9r.webp)</span>
 
-φ(x) If syntactic rules for functions can be laid down _at all_, then the whole theory of things, properties, etc. is superfluous. It is also exceedingly striking that there is no mention of this theory either in the “Grundgesetze” or in the “Principia Mathematica”. Once again: for logic must take care of itself. A _possible_ sign must also be capable of designating. Everything that is possible at all is also legitimate. Let us recall the explanation of why “Socrates is Plato” is nonsensical. Namely, because _we_ have not made an arbitrary determination, but _not_ because the sign in itself is in any way illegitimate!
+φ(x) If syntactic rules for functions can be laid down _at all_, then the whole theory of things, properties, etc. is superfluous. It is also exceedingly striking that there is no mention of this theory either in the “Grundgesetze” or in the “Principia Mathematica”. Once again: for logic must take care of itself. A _possible_ sign must also be able to signify. Everything that is possible at all is also legitimate. Let us recall the explanation of why “Socrates is Plato” is nonsensical. Namely, because _we_ have not made an arbitrary determination, but _not_ because the sign in itself is in any way illegitimate!
 
 ### [Ms-101](/ms-101/#12r.2+13r.1) <span class="fac">[12r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/12r.webp),[13r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/13r.webp)</span>
 
@@ -26,7 +26,7 @@ In a certain sense it must be impossible for us to go wrong in logic. This is al
 
 ### [Ms-101](/ms-101/#13r.2) <span class="fac">[13r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/13r.webp)</span>
 
-Frege says: every legitimately formed sentence must have a sense, and I say: every possible sentence is legitimately formed & if it has no sense, that can only be because we have not _given_ a meaning to some of its constituents. Even if we believe we have done so.
+Frege says: every legitimately constructed proposition must have a sense, and I say: every possible proposition is legitimately constructed & if it has no sense this can only be because we have _given_ no meaning to some of its constituent parts. Even if we believe that we have done so.
 
 ### [Ms-101](/ms-101/#13r.3+14r.1) <span class="fac">[13r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/13r.webp),[14r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/14r.webp)</span>
 
@@ -36,29 +36,29 @@ Worked yesterday not altogether without success. Read Tolstoy with great profit.
 
 ### [Ms-101](/ms-101/#14r.2+15r.1) <span class="fac">[14r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/14r.webp),[15r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/15r.webp)</span>
 
-So we can ask ourselves: Is there the subject-predicate form? Is there the relational form? Is there any one at all of the forms Russell and I have always talked about? (Russell would say: “yes! for that is evident.” _Yees_!)
+So we can ask ourselves: Is there the subject-predicate form? Is there the relational form? Is there any one at all of the forms Russell and I have always talked about? (Russell would say: “yes! for that is self-evident.” _Yees_!)
 
 ### [Ms-101](/ms-101/#15r.2) <span class="fac">[15r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/15r.webp)</span>
 
-So: if _everything_ that needs to be shown is shown by the existence of subject-predicate _sentences_, etc., then the task of philosophy is different from what I originally assumed. But if that is not so, what is missing would have to be shown by a kind of experience, and I regard that as out of the question.
+So: if _everything_ that needs to be shown is shown by the existence of subject-predicate _propositions_, etc., then the task of philosophy is different from what I originally assumed. But if that is not so, what is missing would have to be shown by a kind of experience, and I regard that as out of the question.
 
 ### [Ms-101](/ms-101/#15r.3) <span class="fac">[15r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/15r.webp)</span>
 
-The lack of clarity _evidently_ lies in the question of what exactly the logical identity of sign and what is designated consists in! And this question is (_again_) a principal aspect of the whole philosophical problem.
+The lack of clarity _evidently_ lies in the question of what exactly the logical identity of the sign and what it designates consists in! And this question is (_again_) a principal aspect of the whole philosophical problem.
 
 ### [Ms-101](/ms-101/#16r.1+17r.1) <span class="fac">[16r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/16r.webp),[17r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/17r.webp)</span>
 
-Let a philosophical question be given: say, whether “A is good” is a subject-predicate sentence; or whether “A is brighter than B” is a relational sentence! _How can such a question be decided at all?!_ What sort of evidence can set my mind at rest that – _for example_ – the first question must be answered in the affirmative? (This is an extraordinarily important question). Is the only evidence here once again _that highly dubious “being evident”??_ Let us take a very similar question which, however, is simpler & more fundamental; namely this: is a point in our visual image a “_simple object_”, a _thing_? After all, I have always regarded such questions as the properly philosophical ones – and they certainly are in a sense – but once again: what evidence could decide such a question at all? Is there not a mistake in the way the question is put, for it seems that _nothing at all_ about this question strikes me as evident; it seems that I could say with certainty that these questions could never be decided at all.
+Let a philosophical question be given: say, whether “A is good” is a subject-predicate proposition; or whether “A is brighter than B” is a relational proposition! _How can such a question be decided at all?!_ What sort of evidence can set my mind at rest that – _for example_ – the first question must be answered in the affirmative? (This is an extraordinarily important question). Is the only evidence here once again _that highly dubious “self-evidence”??_ Let us take a very similar question which, however, is simpler & more fundamental; namely this: is a point in our visual image a “_simple object_”, a _thing_? After all, I have always regarded such questions as the properly philosophical ones – and they certainly are in a sense – but once again: what evidence could decide such a question at all? Is there not a mistake in the way the question is put, for it seems that _nothing at all_ about this question strikes me as self-evident; it seems that I could say with certainty that these questions could never be decided at all.
 
 ### [Ms-101](/ms-101/#17r.2) <span class="fac">[17r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/17r.webp)</span>
 
 04.09.1914
 
-If the existence of the subject-predicate _sentence_ does not show everything necessary, then only the existence of some particular fact of that form could show it. And knowledge of such a fact cannot be essential to logic.
+If the existence of the subject-predicate _proposition_ does not show everything necessary, then only the existence of some particular fact of that form could show it. And knowledge of such a fact cannot be essential to logic.
 
 ### [Ms-101](/ms-101/#17r.3+18r.1) <span class="fac">[17r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/17r.webp),[18r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/18r.webp)</span>
 
-Supposing we had a sign that _really_ was of S.P. form, would it be any more suitable for expressing S.P. sentences than our S.P. sentences? It seems not! Is that due to the designating relation?
+Supposing we had a sign that _really_ was of S.P. form, would it be any more suitable for expressing S.P. propositions than our S.P. propositions? It seems not! Is that due to the designating relation?
 
 ### [Ms-101](/ms-101/#18r.2) <span class="fac">[18r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/18r.webp)</span>
 
@@ -76,21 +76,21 @@ If sign & what is designated were _not_ identical in their full logical content,
 
 05.09.1914
 
-φ(a) . φ(b) . aRb ≝ φ[aRb]
+<img class="math math-block" src="../math/ms-101-18r-definition.svg" alt="\varphi(a)\cdot\varphi(b)\cdot aRb\overset{\text{Def}}{=}\varphi[aRb]" style="display:block;width:11.611em;height:1.481em">
 
 ### [Ms-101](/ms-101/#18r.6+19r.1) <span class="fac">[18r\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/18r.webp),[19r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/19r.webp)</span>
 
-Remember that the words “function” “argument” “sentence”, etc. must not occur in logic!
+Remember that the words “function” “argument” “proposition”, etc. must not occur in logic!
 
 ### [Ms-101](/ms-101/#19r.3) <span class="fac">[19r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/19r.webp)</span>
 
-<img class="math math-block-part" src="../math/77411cb900128db5.svg" alt="\Phi[\hat{z}\psi z]\cdot\overset{\text{Def}}{=}" style="width:5.161em;height:1.481em;vertical-align:-0.276em"><img class="math math-block-part" src="../math/1b554820f2890c69.svg" alt="\cdot\varphi x\equiv&#95;{x}" style="width:3.170em;height:0.776em;vertical-align:-0.276em"><img class="math math-block-part" src="../math/e50088b437ef180f.svg" alt="\psi x\cdot\supset&#95;{\varphi}" style="width:3.294em;height:0.991em;vertical-align:-0.345em"><img class="math math-block-part" src="../math/648fa4ae35340ab7.svg" alt="\cdot\Phi\varphi" style="width:1.768em;height:0.968em;vertical-align:-0.276em">
+<img class="math math-block-part" src="../math/101,19r-1.svg" alt="\Phi[\hat{z}\psi z]\cdot\overset{\text{Def}}{=}" style="width:5.161em;height:1.481em;vertical-align:-0.276em"><img class="math math-block-part" src="../math/101,19r-2.svg" alt="\cdot\varphi x\equiv&#95;{x}" style="width:3.170em;height:0.776em;vertical-align:-0.276em"><img class="math math-block-part" src="../math/101,19r-3.svg" alt="\psi x\cdot\supset&#95;{\varphi}" style="width:3.294em;height:0.991em;vertical-align:-0.345em"><img class="math math-block-part" src="../math/101,19r-4.svg" alt="\cdot\Phi\varphi" style="width:1.768em;height:0.968em;vertical-align:-0.276em">
 
 To say of two classes that they are identical says something. To say this of two things says nothing this alone shows the inadmissibility of Russell’s definition
 
 ### [Ms-101](/ms-101/#19r.5) <span class="fac">[19r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/19r.webp)</span>
 
-The last sentence is really nothing other than the age-old objection to identity in mathematics. Namely, that if 2 × 2 really were _equal_ to 4, then this sentence would say no more than a = a.
+The last proposition is really nothing other than the age-old objection to identity in mathematics. Namely, that if 2 × 2 really were _equal_ to 4, then this proposition would say no more than a = a.
 
 ### [Ms-101](/ms-101/#19r.6) <span class="fac">[19r\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/19r.webp)</span>
 
@@ -100,33 +100,31 @@ Could one say: Logic is _not_ concerned with the analysability of the functions 
 
 07.09.1914
 
-Bear in mind that even an unanalysed S.P. sentence clearly states something _quite_ _definite_.
+Bear in mind that even an unanalysed S.P. proposition clearly states something _quite_ _definite_.
 
 ### [Ms-101](/ms-101/#20r.3+21r.1) <span class="fac">[20r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/20r.webp),[21r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/21r.webp)</span>
 
-Can one not say: What matters is not that we are dealing with S.P. sentences that cannot be analysed, but that our S.P. sentences behave like such sentences in _every_ respect, that is, that the logic of _our_ S.P. sentences is the same as the logic of those others. After all, our only concern is to complete logic, and our main objection to the unanalysed S.P. sentences was that we cannot lay down their syntax as long as we do not know their analysis. But must not the logic of an apparent S.P. sentence be the same as the logic of a real one? If a definition that gives the sentence S.P. form is possible at all ‥‥?
+Can one not say: What matters is not that we are dealing with S.P. propositions that cannot be analysed, but that our S.P. propositions behave like such propositions in _every_ respect, that is, that the logic of _our_ S.P. propositions is the same as the logic of those others. After all, our only concern is to complete logic, and our main objection to the unanalysed S.P. propositions was that we cannot lay down their syntax as long as we do not know their analysis. But must not the logic of an apparent S.P. proposition be the same as the logic of a real one? If a definition that gives the proposition S.P. form is possible at all ‥‥?
 
 ### [Ms-101](/ms-101/#21r.2) <span class="fac">[21r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/21r.webp)</span>
 
 08.09.1914
 
-The “being evident” that Russell spoke of so much can be dispensed with in logic only by language itself preventing every logical error. And it is clear that this “being evident” is & always has been entirely deceptive.
+“Self-evidence”, of which Russell has said so much, can only be discarded in logic by language itself preventing every logical mistake. And it is clear that this “self-evidence” is & always has been entirely deceptive.
 
 ### [Ms-101](/ms-101/#21r.3) <span class="fac">[21r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/21r.webp)</span>
 
 19.09.1914
 
-aRb . bRc . cRd . dRe = φ(a,e)
+<img class="math math-block" src="../math/ms-101-21r-indent.svg" alt="\begin{aligned}&amp;aRb\,.\,bRc\,.\,cRd\,.\,dRe=\varphi(a,e)\\&amp;\quad\;(∃{R}^{s})\;a{R}^{s}\;e\end{aligned}" style="display:block;width:12.544em;height:2.330em">
 
-<img class="math math-block" src="../math/580198e47d127160.svg" alt="(∃{R}^{s})\;a{R}^{s}\;e" style="display:block;width:4.927em;height:0.918em">
-
-A sentence like “this armchair is brown” seems to say something enormously complicated, for if we wanted to utter this sentence in such a way that no one could raise objections to it arising from its ambiguity, it would have to be endlessly long.
+A proposition like “this chair is brown” seems to say something enormously complicated, for if we wanted to utter this proposition in such a way that no one could raise objections to it arising from its ambiguity, it would have to be endlessly long.
 
 ### [Ms-101](/ms-101/#22r.1) <span class="fac">[22r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/22r.webp)</span>
 
 20.09.1914
 
-That the sentence is a logical depiction of its meaning is evident to the unprejudiced eye.
+That the proposition is a logical depiction of its meaning is evident to the unprejudiced eye.
 
 ### [Ms-101](/ms-101/#22r.2) <span class="fac">[22r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/22r.webp)</span>
 
@@ -134,7 +132,7 @@ Are there functions of facts? E.g. “It is better if this is the case than if t
 
 ### [Ms-101](/ms-101/#22r.3) <span class="fac">[22r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/22r.webp)</span>
 
-What, then, does the connexion between the sign p and the remaining signs of the sentence “It is good that p is the case.” consist in? What does this connexion consist in??
+What, then, does the connexion between the sign p and the remaining signs of the proposition “It is good that p is the case.” consist in? What does this connexion consist in??
 
 ### [Ms-101](/ms-101/#22r.4) <span class="fac">[22r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/22r.webp)</span>
 
@@ -142,7 +140,7 @@ An unprejudiced person will say: evidently in the spatial relation of the letter
 
 ### [Ms-101](/ms-101/#22r.5+23r.1) <span class="fac">[22r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/22r.webp),[23r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/23r.webp)</span>
 
-“It is good _that_ p” can presumably be analysed into “p . it is good if p”.
+“It is good _that_ p” can presumably be analysed into “p . it is good _if_ p”.
 
 ### [Ms-101](/ms-101/#23r.2) <span class="fac">[23r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/23r.webp)</span>
 
@@ -154,21 +152,21 @@ The expression used in grammar, “One word refers to another”, is illuminated
 
 ### [Ms-101](/ms-101/#23r.4) <span class="fac">[23r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/23r.webp)</span>
 
-In the cases above the point is to specify how sentences hang together internally. How the _sentence-complex_ comes about.
+In the cases above the point is to specify how propositions hang together internally. How the _propositional connexion_ comes about.
 
 ### [Ms-101](/ms-101/#23r.5) <span class="fac">[23r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/23r.webp)</span>
 
-(α β γ) φ(α…)
+(α β γ)        φ(α…)
 
-How can a function _refer to a sentence_???? Always the age-old questions!
+How can a function _refer to a proposition_???? Always the age-old questions!
 
 ### [Ms-101](/ms-101/#24r.1) <span class="fac">[24r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/24r.webp)</span>
 
-Just don’t let oneself be swamped with questions; just make things easy for oneself!
+Just don’t let yourself be swamped with questions; just make yourself comfortable!
 
 ### [Ms-101](/ms-101/#24r.2+25r.1) <span class="fac">[24r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/24r.webp),[25r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/25r.webp)</span>
 
-“φ(ψx)”: Let us assume that we are given a function of an S.P. sentence and that we want to explain the nature of the function’s relation to the sentence by saying: The function refers directly only to the subject of the S.P. sentence and what is designated is the logical product of this relation and the S.P. sentence-sign. Now if we say that, one could ask: if you can explain the sentence in this way, why do you not also explain its meaning in the analogous way? Namely, “that it is not a function of an S.P. fact but the logical product of such a fact & a function of its subject”? Must not the objection that holds against this explanation also hold against the other?
+“<img class="math math-inline math-drawing" src="../math/ms-101-24r-relation.svg" alt="φ(ψx)  φ ↔ x" style="width:2.800em;height:1.600em;vertical-align:-0.800em">”: Let us assume that we are given a function of an S.P. proposition and that we want to explain the nature of the function’s relation to the proposition by saying: The function refers directly only to the subject of the S.P. proposition and what is designated is the logical product of this relation and the S.P. propositional sign. Now if we say that, one could ask: if you can explain the proposition in this way, why do you not also explain its meaning in the analogous way? Namely, “that it is not a function of an S.P. fact but the logical product of such a fact & a function of its subject”? Must not the objection that holds against this explanation also hold against the other?
 
 ### [Ms-101](/ms-101/#25r.2) <span class="fac">[25r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/25r.webp)</span>
 
@@ -178,7 +176,9 @@ It now suddenly seems clear to me in some sense that a property of a state of af
 
 ### [Ms-101](/ms-101/#25r.3) <span class="fac">[25r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/25r.webp)</span>
 
-φa, ψb aRb one could say that the state of affairs aRb always has a certain property if the first two sentences are true.
+φa, ψb     aRb
+
+one could say that the state of affairs aRb always has a certain property if the first two propositions are true.
 
 ### [Ms-101](/ms-101/#25r.4) <span class="fac">[25r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/25r.webp)</span>
 
@@ -196,23 +196,23 @@ One might ask: how can the state of affairs p have a property if, after all, thi
 
 24.09.1914
 
-The question of how a correlation of relations is possible is identical with the problem of truth.
+The question of how a co-ordination of relations is possible is identical with the problem of truth.
 
 ### [Ms-101](/ms-101/#26r.3) <span class="fac">[26r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/26r.webp)</span>
 
 25.09.1914
 
-For this is identical with the question of how the correlation of states of affairs is possible (a designating one & a designated one).
+For this is identical with the question of how the co-ordination of states of affairs is possible (a designating one & a designated one).
 
 ### [Ms-101](/ms-101/#26r.4) <span class="fac">[26r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/26r.webp)</span>
 
-It is possible only through the correlation of the constituents; the correlation of names & what is named provides an example. (And it is clear that a correlation of the relations also takes place in some way or other.)
+It is possible only through the co-ordination of the constituents; the co-ordination of names & what is named provides an example. (And it is clear that a co-ordination of the relations also takes place in some way or other.)
 
 ### [Ms-101](/ms-101/#26r.5) <span class="fac">[26r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/26r.webp)</span>
 
-❘aRb❘; ❘ab❘; p = aRb Def
+❘aRb❘; ❘a    b❘; p = aRb Def
 
-Here a simple sign is correlated with a state of affairs.
+Here a simple sign is co-ordinated with a state of affairs.
 
 ### [Ms-101](/ms-101/#27r.1) <span class="fac">[27r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/27r.webp)</span>
 
@@ -224,7 +224,7 @@ What is the basis of our – surely well-founded – confidence that we shall be
 
 27.09.1914
 
-A sentence can express its sense only by being a logical depiction of it!
+A proposition can express its sense only by being a logical depiction of it!
 
 ### [Ms-101](/ms-101/#27r.3) <span class="fac">[27r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/27r.webp)</span>
 
@@ -234,11 +234,11 @@ The similarity between the signs “aRb” and “aσR ∙ Rσb” is striking.
 
 29.09.1914
 
-The general concept of the sentence also brings with it a quite general concept of the correlation between sentence and state of affairs: the solution to all my questions must be _extremely_ simple!
+The general concept of the proposition also brings with it a quite general concept of the co-ordination between proposition and state of affairs: the solution to all my questions must be _extremely_ simple!
 
 ### [Ms-101](/ms-101/#28r.1) <span class="fac">[28r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/28r.webp)</span>
 
-In the sentence a world is put together by way of trial. (As when a motor-car accident is represented with dolls etc. in the Paris courtroom.)
+In the proposition a world is put together for the sake of experiment. (As when a motor-car accident is represented with dolls etc. in the Paris courtroom.)
 
 ### [Ms-101](/ms-101/#28r.2) <span class="fac">[28r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/28r.webp)</span>
 
@@ -252,7 +252,7 @@ Let us think of hieroglyphic scripts in which each word represents its meaning! 
 
 <span class="pre-block-punct">“</span>![](../graphics/101,28r.svg)<span class="post-block-punct">”:</span>
 
-If in this picture the man on the right represents the person A and the one on the left designates the person B, then the whole might, for example, say “A is fencing with B”. The sentence in pictorial script can be true or false. It has a sense independently of its truth or falsity. It must be possible to demonstrate everything essential by means of it.
+If in this picture the man on the right represents the person A and the one on the left designates the person B, then the whole might, for example, say “A is fencing with B”. The proposition in pictorial script can be true or false. It has a sense independently of its truth or falsity. It must be possible to demonstrate everything essential by means of it.
 
 ### [Ms-101](/ms-101/#29r.2) <span class="fac">[29r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/29r.webp)</span>
 
@@ -280,13 +280,13 @@ Now it seems again as though all relations had to be logical for their existence
 
 02.10.1914
 
-What connects a & c in “aRb ∙ bSc” is not the “ ∙ ” sign but _the occurrence of the same letter_ “b” in the two simple sentences.
+What connects a & c in “aRb ∙ bSc” is not the “ ∙ ” sign but _the occurrence of the same letter_ “b” in the two simple propositions.
 
 ### [Ms-101](/ms-101/#30r.5) <span class="fac">[30r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/30r.webp)</span>
 
 One can say outright:
 
-instead of “this sentence has such & such a sense”: “this sentence represents such & such a state of affairs!”
+instead of “this proposition has such & such a sense”: “this proposition represents such & such a state of affairs!”
 
 ### [Ms-101](/ms-101/#31r.1) <span class="fac">[31r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/31r.webp)</span>
 
@@ -294,13 +294,13 @@ It depicts it logically.
 
 ### [Ms-101](/ms-101/#31r.2) <span class="fac">[31r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/31r.webp)</span>
 
-Only in this way can _the sentence_ be true or false: it can agree or fail to agree with reality only by being _a picture_ of a state of affairs.
+Only in this way can _the proposition_ be true or false: it can agree or fail to agree with reality only by being _a picture_ of a state of affairs.
 
 ### [Ms-101](/ms-101/#31r.3) <span class="fac">[31r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/31r.webp)</span>
 
 03.10.1914
 
-The sentence is a picture of a state of affairs only *insofar* as it is logically articulated! (A simple – unarticulated – sign can be neither true nor false.)
+The proposition is a picture of a state of affairs only in *so far* as it is logically articulated! (A simple – unarticulated – sign can be neither true nor false.)
 
 ### [Ms-101](/ms-101/#31r.4) <span class="fac">[31r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/31r.webp)</span>
 
@@ -308,11 +308,11 @@ The _name_ is _not_ a picture of what is named!
 
 ### [Ms-101](/ms-101/#31r.5) <span class="fac">[31r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/31r.webp)</span>
 
-The sentence _says something only insofar_ as it is _a picture_!
+The proposition _only asserts something_ in so far as it is _a picture_!
 
 ### [Ms-101](/ms-101/#31r.6+32r.1) <span class="fac">[31r\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/31r.webp),[32r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/32r.webp)</span>
 
-Tautologies say nothing; they are not pictures of states of affairs: they are themselves logically completely neutral. (The logical product of a tautology and a sentence says neither more nor less than the sentence alone.)
+Tautologies say nothing; they are not pictures of states of affairs: they are themselves logically completely neutral. (The logical product of a tautology and a proposition says neither more nor less than the proposition alone.)
 
 ### [Ms-101](/ms-101/#32r.2) <span class="fac">[32r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/32r.webp)</span>
 
@@ -332,11 +332,11 @@ Can’t the _word_ “Kilo” be true or false in the meaning just given?!
 
 05.10.1914
 
-In any case, one can surely correlate a simple sign with the sense of a sentence. –
+In any case, one can surely correlate a simple sign with the sense of a proposition. –
 
 ### [Ms-101](/ms-101/#33r.2) <span class="fac">[33r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/33r.webp)</span>
 
-Logic is interested only in reality. Hence in sentences _only_ insofar as they are _pictures_ of reality.
+Logic is interested only in reality. Hence in propositions _only_ in so far as they are _pictures_ of reality.
 
 ### [Ms-101](/ms-101/#33r.3) <span class="fac">[33r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/33r.webp)</span>
 
@@ -360,13 +360,13 @@ The agreement of two complexes is evidently _internal_ and can therefore not be 
 
 “p” is true says nothing other than p!
 
-“‘p’ is true” is – according to the above – only a pseudo-sentence, like all those combinations of signs which appear to say something that can only be shown.
+“‘p’ is true” is – according to the above – only a pseudo-proposition, like all those combinations of signs which appear to say something that can only be shown.
 
 ### [Ms-101](/ms-101/#34r.4) <span class="fac">[34r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/34r.webp)</span>
 
 07.10.1914
 
-If a sentence φa is given, then all its logical functions (~φa etc.) are _already_ given with it!
+If a proposition φa is given, then all its logical functions (~φa etc.) are _already_ given with it!
 
 ### [Ms-101](/ms-101/#34r.5) <span class="fac">[34r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/34r.webp)</span>
 
@@ -390,7 +390,7 @@ The expression “not further analysable” is also one of those on the blacklis
 
 09.10.1914
 
-If there were an immediate correlation of relations, the question would be: how then are the things that stand in these relations correlated with one another?, is there a direct correlation of relations without regard to their _sense_?
+If there were an immediate co-ordination of relations, the question would be: how then are the things that stand in these relations co-ordinated with one another?, is there a direct co-ordination of relations without regard to their _sense_?
 
 ### [Ms-101](/ms-101/#36r.2) <span class="fac">[36r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/36r.webp)</span>
 
@@ -404,11 +404,11 @@ _I am making some fundamental mistake somewhere in all these considerations_.
 
 ### [Ms-101](/ms-101/#36r.4) <span class="fac">[36r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/36r.webp)</span>
 
-The question of the possibility of existential sentences comes not in the middle of logic but at its very beginning.
+The question of the possibility of existential propositions comes not in the middle of logic but at its very beginning.
 
 ### [Ms-101](/ms-101/#36r.5) <span class="fac">[36r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/36r.webp)</span>
 
-All the problems that the ax. of inf. brings with it are already to be solved in the sentence “(∃x) x = x”!
+All the problems that the ax. of inf. brings with it are already to be solved in the proposition “(∃x) x = x”!
 
 ### [Ms-101](/ms-101/#36r.6) <span class="fac">[36r\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/36r.webp)</span>
 
@@ -424,11 +424,11 @@ Our difficulty now lies in the fact that, to all appearances, analysability or i
 
 ### [Ms-101](/ms-101/#37r.2+38r.1) <span class="fac">[37r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/37r.webp),[38r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/38r.webp)</span>
 
-But what if we took no notice at all of the question of analysability? (We would then work with signs that designate nothing, but merely _help_ to express through their logical properties.) For the unanalysed sentence too mirrors logical properties of its meaning. So what if we said: that a sentence is further analysable shows itself when we analyse it further by means of definitions, and in any case we work with it just as if it were unanalysable.
+But what if we took no notice at all of the question of analysability? (We would then work with signs that designate nothing, but merely _help_ to express through their logical properties.) For the unanalysed proposition too mirrors logical properties of its meaning. So what if we said: that a proposition is further analysable shows itself when we analyse it further by means of definitions, and in any case we work with it just as if it were unanalysable.
 
 ### [Ms-101](/ms-101/#38r.2) <span class="fac">[38r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/38r.webp)</span>
 
-Remember that the “sentences about _infinite_ cardinalities” are all represented by _finite_ signs!
+Remember that the “propositions about _infinite_ cardinalities” are all represented by _finite_ signs!
 
 ### [Ms-101](/ms-101/#38r.3) <span class="fac">[38r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/38r.webp)</span>
 
@@ -436,17 +436,17 @@ But do we not need – at least on Frege’s method – a hundred million signs 
 
 ### [Ms-101](/ms-101/#38r.4+39r.1) <span class="fac">[38r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/38r.webp),[39r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/39r.webp)</span>
 
-One can obtain the sentences dealing with infinite numbers, like _all_ sentences of logic, by calculating the signs themselves (for at no point is any foreign element added to the original primitive signs), so here too the signs must themselves have all the logical properties of what is represented.
+One can obtain the propositions dealing with infinite numbers, like _all_ propositions of logic, by calculating the signs themselves (for at no point is any foreign element added to the original primitive signs), so here too the signs must themselves have all the logical properties of what is represented.
 
 ### [Ms-101](/ms-101/#39r.2) <span class="fac">[39r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/39r.webp)</span>
 
 12.10.1914
 
-The trivial fact that a completely analysed sentence contains as many names as its meaning contains things, this fact is an example of the all-encompassing representation of the world by language.
+The trivial fact that a completely analysed proposition contains as many names as its meaning contains things, this fact is an example of the all-encompassing representation of the world by language.
 
 ### [Ms-101](/ms-101/#39r.3) <span class="fac">[39r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/39r.webp)</span>
 
-One ought now to examine the definitions of the cardinal numbers more closely in order to understand the actual sense of sentences such as the ax. of inf.
+One ought now to examine the definitions of the cardinal numbers more closely in order to understand the actual sense of propositions such as the ax. of inf.
 
 ### [Ms-101](/ms-101/#39r.4) <span class="fac">[39r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/39r.webp)</span>
 
@@ -456,9 +456,9 @@ Logic takes care of itself; we need only watch how it does it.
 
 ### [Ms-101](/ms-101/#39r.5+40r.1) <span class="fac">[39r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/39r.webp),[40r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/40r.webp)</span>
 
-Let us consider the sentence: “There is a class with only one member”. Or, what comes to the same thing, the sentence: <img class="math math-inline math-stacked" src="../math/302f097cb9193925.svg" alt="(∃\varphi):.\;(∃x):\varphi x:\varphi y\;.\;\varphi z\;.{⊃}&#95;{y,z}.\;y=" style="width:16.188em;height:1.045em;vertical-align:-0.345em"><img class="math math-inline math-stacked" src="../math/b0a5b211ee85f9f2.svg" alt="z" style="width:0.444em;height:0.493em;vertical-align:-0.011em">
+Let us consider the proposition: “There is a class with only one member”. Or, what comes to the same thing, the proposition: <img class="math math-inline" src="../math/ms-101-39r-class.svg" alt="(∃\varphi):.\;(∃x):\varphi x:\varphi y\;.\;\varphi z\;.{⊃}&#95;{y,z}.\;y=z" style="width:16.632em;height:1.045em;vertical-align:-0.345em">
 
-In the case of “(∃x)x = x” one could understand that it was tautological, since it could not be written down at all if it were false, but here! _This_ sentence can be investigated in place of the ax. of inf.!
+In the case of “(∃x)x = x” one could understand that it was tautological, since it could not be written down at all if it were false, but here! _This_ proposition can be investigated in place of the ax. of inf.!
 
 ### [Ms-101](/ms-101/#40r.2) <span class="fac">[40r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/40r.webp)</span>
 
@@ -470,7 +470,7 @@ If this function will not do, then one can speak of 1 only if there is a materia
 
 ### [Ms-101](/ms-101/#41r.2) <span class="fac">[41r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/41r.webp)</span>
 
-What about sentences like:
+What about propositions like:
 
 (∃φ) . (∃x) ․φ(x)
 
@@ -478,57 +478,57 @@ and:
 
 (∃φ) . (∃x) . ~φ(x)?
 
-Is either of these a tautology? Are these sentences of a science, i.e. are these _sentences_ at all?
+Is either of these a tautology? Are these propositions of a science, i.e. are these _propositions_ at all?
 
 ### [Ms-101](/ms-101/#41r.3) <span class="fac">[41r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/41r.webp)</span>
 
-But let us remember that it is the _variable_ & _not_ the sign of generality that characterizes logic!
+But let us remember that it is the _variable_ & _not_ the notation for generality that characterizes logic!
 
 ### [Ms-101](/ms-101/#41r.4+42r.1) <span class="fac">[41r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/41r.webp),[42r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/42r.webp)</span>
 
 14.10.1914
 
-Is there, then, a science of completely generalized sentences? This sounds highly improbable. _This is clear_: if there are completely generalized _sentences_, then their sense no longer depends on any arbitrary assignment of signs! But then such a combination of signs can represent the world only through its own logical properties, i.e. it cannot be false, & cannot be true. So there are no completely generalized _sentences_. But now for the application!
+Is there, then, a science of completely generalized propositions? This sounds highly improbable. _This is clear_: if there are completely generalized _propositions_, then their sense no longer depends on any arbitrary assignment of signs! But then such a combination of signs can represent the world only through its own logical properties, i.e. it cannot be false, & cannot be true. So there are no completely generalized _propositions_. But now for the application!
 
 ### [Ms-101](/ms-101/#42r.2) <span class="fac">[42r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/42r.webp)</span>
 
-But now consider the sentences: “(∃φ,x) ․φ(x)” and “~(∃φ,x) . φ(x)”
+But now consider the propositions: “(∃φ,x) ․φ(x)” and “~⁠(∃φ,x) . φ(x)”
 
 Which of them is tautological, which contradictory?
 
 ### [Ms-101](/ms-101/#42r.3+43r.1) <span class="fac">[42r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/42r.webp),[43r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/43r.webp)</span>
 
-Again and again the need arises to set out sentences that stand in internal relations side by side for comparison. One could even make illustrative plates for this book. (The tautology _shows_ what it appears to _say_; the contradiction shows _the opposite_ of what it appears to say.)
+Again and again the need arises for a side-by-side comparison of propositions that stand in internal relations. One could even make illustrative plates for this book. (The tautology _shows_ what it appears to _say_; the contradiction shows _the opposite_ of what it appears to say.)
 
 ### [Ms-101](/ms-101/#43r.2) <span class="fac">[43r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/43r.webp)</span>
 
-It is clear that we can form all possible completely general sentences as soon as we are given just _one language_. And that is why it is scarcely credible that such combinations of signs should really say anything about the world. – But on the other hand, this gradual transition from the elementary sentence to the completely general one!!
+It is clear that we can form all possible completely general propositions as soon as we are given just _one language_. And that is why it is scarcely credible that such combinations of signs should really say anything about the world. – But on the other hand, this gradual transition from the elementary proposition to the completely general one!!
 
 ### [Ms-101](/ms-101/#43r.3) <span class="fac">[43r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/43r.webp)</span>
 
-One can say: one can form all completely general sentences _a priori_.
+One can say: one can form all completely general propositions _a priori_.
 
 ### [Ms-101](/ms-101/#43r.4+44r.1) <span class="fac">[43r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/43r.webp),[44r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/44r.webp)</span>
 
 15.10.1914
 
-It does seem as though the mere existence of the forms contained in “(∃x,φ)․φx” could _not by itself_ determine the truth or falsity of this sentence! So it does not seem *unthink*able that, for example, the negation of no elementary sentence is true. But would this statement not already concern the _sense of negation_?
+It does seem as though the mere existence of the forms contained in “(∃x,φ)․φx” could _not by itself_ determine the truth or falsity of this proposition! So it does not seem *unthink*able that, for example, the denial of no elementary proposition is true. But would this statement not already concern the _sense of denial_?
 
 ### [Ms-101](/ms-101/#44r.2) <span class="fac">[44r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/44r.webp)</span>
 
-Evidently we can construe every completely general sentence as the affirmation or negation of the existence of some kind of fact. But does this not hold of all sentences?
+Evidently we can construe every completely general proposition as the affirmation or denial of the existence of some kind of fact. But does this not hold of all propositions?
 
 ### [Ms-101](/ms-101/#44r.3) <span class="fac">[44r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/44r.webp)</span>
 
-Every combination of signs that appears to say something about its own sense is a pseudo-sentence (like all the sentences of logic).
+Every combination of signs that appears to say something about its own sense is a pseudo-proposition (like all the propositions of logic).
 
 ### [Ms-101](/ms-101/#44r.4+45r.1) <span class="fac">[44r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/44r.webp),[45r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/45r.webp)</span>
 
-The sentence is supposed to provide a logical model of a state of affairs. But surely it can do this only because objects have been arbitrarily correlated with its elements. Now, if this is not the case in the completely general sentence, one cannot see how it is supposed to represent anything outside itself.
+The proposition is supposed to provide a logical model of a state of affairs. But surely it can do this only because objects have been arbitrarily co-ordinated with its elements. Now, if this is not the case in the completely general proposition, one cannot see how it is supposed to represent anything outside itself.
 
 ### [Ms-101](/ms-101/#45r.2) <span class="fac">[45r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/45r.webp)</span>
 
-In the sentence we put things together – so to speak – _by way of trial_, in a way they need _not_ be related in reality, but we cannot put together anything _illogical_, for to do that we would have to be able to get outside logic in language. – But if the completely general sentence contains _only_ “logical constants”, it can be no more to us than – simply – a logical construction and can do no more than show us its own logical properties. – If there are completely general sentences, – _what_ do we put together in them by way of trial??
+In the proposition we put things together – so to speak – _for the sake of experiment_, in a way they need _not_ be related in reality, but we cannot put together anything _illogical_, for to do that we would have to be able to get outside logic in language. – But if the completely general proposition contains _only_ “logical constants”, it can be no more to us than – simply – a logical construction and can do no more than show us its own logical properties. – If there are completely general propositions, – _what_ do we put together in them for the sake of experiment??
 
 ### [Ms-101](/ms-101/#46r.1) <span class="fac">[46r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/46r.webp)</span>
 
@@ -536,31 +536,31 @@ If one is afraid of the truth (as I am now), one never has an inkling of the _fu
 
 ### [Ms-101](/ms-101/#46r.2) <span class="fac">[46r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/46r.webp)</span>
 
-Here I have regarded the relations of the elements of the sentence to their meanings as, so to speak, feelers by which the sentence is in contact with the external world; and generalizing a sentence then resembles drawing in the feelers, until at last the completely general sentence is completely isolated. But is this picture right? (Do I really draw in a feeler when I say (∃x).φ(x) instead of φ(a)?)
+Here I have regarded the relations of the elements of the proposition to their meanings as, so to speak, feelers by which the proposition is in contact with the external world; and generalizing a proposition then resembles drawing in the feelers, until at last the completely general proposition is completely isolated. But is this picture right? (Do I really draw in a feeler when I say (∃x).φ(x) instead of φ(a)?)
 
 ### [Ms-101](/ms-101/#46r.3+47r.1) <span class="fac">[46r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/46r.webp),[47r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/47r.webp)</span>
 
 16.10.1914
 
-But now it seems as though exactly the same grounds that I cited to show that “(∃x,φ) . φ(x)” _could_ not be false, as though these grounds also supported the view that “~ (∃x,φ) . φ(x)” could not be false; and here a fundamental mistake shows itself. For it is quite impossible to see why it should be the first sentence & not the second that is a tautology. Do not forget that the contradiction “p ∙ ~p” etc. etc. cannot be true either & yet is itself a logical construction.
+But now it seems as though exactly the same grounds that I cited to show that “(∃x,φ) . φ(x)” _could_ not be false, as though these grounds also supported the view that “~ (∃x,φ) . φ(x)” could not be false; and here a fundamental mistake shows itself. For it is quite impossible to see why it should be the first proposition & not the second that is a tautology. Do not forget that the contradiction “p ∙ ~p” etc. etc. cannot be true either & yet is itself a logical construction.
 
 ### [Ms-101](/ms-101/#47r.2) <span class="fac">[47r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/47r.webp)</span>
 
-Supposing that no negation of an elementary sentence is true, does “negation” not have a different sense in this case than in the opposite case?
+Supposing that no denial of an elementary proposition is true, does “denial” not have a different sense in this case than in the opposite case?
 
 ### [Ms-101](/ms-101/#47r.3) <span class="fac">[47r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/47r.webp)</span>
 
-_“(∃φ):(x)․φx”_ – it seems almost certain that this sentence is neither a tautology nor a contradiction. Here the problem becomes extraordinarily acute.
+_“(∃φ):(x)․φx”_ – it seems almost certain that this proposition is neither a tautology nor a contradiction. Here the problem becomes extraordinarily acute.
 
 ### [Ms-101](/ms-101/#47r.4+48r.1) <span class="fac">[47r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/47r.webp),[48r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/48r.webp)</span>
 
 17.10.1914
 
-If there are completely general sentences, it therefore seems as though such sentences were trial arrangements of “logical constants”. (!)
+If there are completely general propositions, it therefore seems as though such propositions were arrangements of “logical constants” made for the sake of experiment. (!)
 
 ### [Ms-101](/ms-101/#48r.2) <span class="fac">[48r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/48r.webp)</span>
 
-But can one not describe the whole world completely with completely general sentences? (The problem shows itself from all sides.) Yes, one could describe the world completely by means of completely general sentences, thus without using any name or any other designating sign at all. And to get to ordinary language one would only need to introduce names etc. by saying, after an “(∃x)”, “and this x is A”, and so on.
+But can one not describe the whole world completely with completely general propositions? (The problem shows itself from all sides.) Yes, one could describe the world completely by means of completely general propositions, thus without using any name or any other designating sign at all. And to get to ordinary language one would only need to introduce names etc. by saying, after an “(∃x)”, “and this x is A”, and so on.
 
 ### [Ms-101](/ms-101/#48r.3) <span class="fac">[48r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/48r.webp)</span>
 
@@ -570,39 +570,44 @@ One can thus draw up a picture of the world without saying what represents what.
 
 Let us suppose, for example, that the world consisted of the things A and B and the property F, and that F(A) was the case and F(B) was not.
 
-We could also describe this world by means of the following sentences: (∃x,y) . (∃φ) . x ≠ y . φx․~φy. φu . φz ․⊃․ u = z (∃φ)․(ψ)․ψ = φ (∃x,y)․(z).z = x⌵z = y
+We could also describe this world by means of the following propositions:
 
-And here one also needs sentences of the kind exemplified by the last two just to be able to identify the objects.
+(∃x,y) . (∃φ) . x ≠ y . φx․~φy.\
+φu . φz ․⊃․ u = z\
+(∃φ)․(ψ)․ψ = φ\
+(∃x,y)․(z).z = x⌵z = y
+
+And here one also needs propositions of the kind exemplified by the last two just to be able to identify the objects.
 
 ### [Ms-101](/ms-101/#49r.2) <span class="fac">[49r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/49r.webp)</span>
 
-From all this it follows, of course, that there _are completely general sentences_!
+From all this it follows, of course, that there _are completely general propositions_!
 
 ### [Ms-101](/ms-101/#49r.3+50r.1) <span class="fac">[49r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/49r.webp),[50r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/50r.webp)</span>
 
-Does the first sentence above, (∃x,y,φ) φx․~φy ∙ x ≠ y, not suffice? One can remove the difficulty of identification by describing the whole world in _one_ general sentence beginning “(∃x,y,z… φ,ψ…RSetc.)”, and then a logical product follows, etc.
+Does the first proposition above, (∃x,y,φ) φx․⁠~φy ∙ x ≠ y, not suffice? One can remove the difficulty of identification by describing the whole world in _one_ general proposition beginning “(∃x,y,z… φ,ψ…RSetc.)”, and then a logical product follows, etc.
 
 ### [Ms-101](/ms-101/#50r.2) <span class="fac">[50r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/50r.webp)</span>
 
-If we say “φ is a unit function and (x).φx”, this amounts to saying: “there is only one thing”! (We have thereby _apparently_ got round the sentence “(∃x) . (y) . y = x”.)
+If we say “φ is a unit function and (x).φx”, this amounts to saying: “there is only one thing”! (We have thereby _apparently_ got round the proposition “(∃x) . (y) . y = x”.)
 
 ### [Ms-101](/ms-101/#50r.3) <span class="fac">[50r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/50r.webp)</span>
 
 18.10.1914
 
-My mistake evidently lies in a false conception of logical depiction by the sentence.
+My mistake evidently lies in a false conception of logical depiction by the proposition.
 
 ### [Ms-101](/ms-101/#50r.4+51r.1) <span class="fac">[50r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/50r.webp),[51r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/51r.webp)</span>
 
-A statement cannot concern the logical structure of the world, for in order for a statement to be possible at all, for a sentence to _be able_ to have _sense_, the world must already have the logical structure it does have. The logic of the world is prior to all truth & falsity.
+A statement cannot concern the logical structure of the world, for in order for a statement to be possible at all, for a proposition to _be able_ to have _sense_, the world must already have the logical structure it does have. The logic of the world is prior to all truth & falsity.
 
-_Incidentally_: before any sentence can have sense at all, the _logical_ constants must have meaning.
+_Roughly_ speaking: before any proposition can have sense at all, the _logical_ constants must have meaning.
 
 ### [Ms-101](/ms-101/#51r.2) <span class="fac">[51r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/51r.webp)</span>
 
 19.10.1914
 
-The description of the world by sentences is possible only because what is designated is not its own sign! Application –.
+The description of the world by propositions is possible only because what is designated is not its own sign! Application –.
 
 ### [Ms-101](/ms-101/#51r.3) <span class="fac">[51r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/51r.webp)</span>
 
@@ -616,7 +621,7 @@ It is clear that one must be able to describe the structure of the world without
 
 20.10.1914
 
-From the sentence one must be able to discern the logical structure of the state of affairs that makes it true or false. (Just as a picture must show what spatial relations the things depicted in it must stand in if the picture is right (true).)
+From the proposition one must be able to discern the logical structure of the state of affairs that makes it true or false. (Just as a picture must show what spatial relations the things depicted in it must stand in if the picture is right (true).)
 
 ### [Ms-101](/ms-101/#52r.2) <span class="fac">[52r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/52r.webp)</span>
 
@@ -628,31 +633,31 @@ The theory of logical depiction by language is the first to shed light on the es
 
 ### [Ms-101](/ms-101/#52r.4+53r.1) <span class="fac">[52r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/52r.webp),[53r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/53r.webp)</span>
 
-The theory of logical depiction by language says – quite generally: in order for it to be possible for a sentence to be true or false – for it to agree with reality or not – something in the sentence must be _identical_ with reality.
+The theory of logical depiction by language says – quite generally: in order for it to be possible for a proposition to be true or false – for it to agree with reality or not – something in the proposition must be _identical_ with reality.
 
 ### [Ms-101](/ms-101/#53r.2) <span class="fac">[53r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/53r.webp)</span>
 
-What negates in “~p” is not the “~” before the “p” but what is common to all the signs that have the same meaning as “~p” in this notation; hence what is common to
+That which denies in “~p” is not the “~” before the “p” but what is common to all the signs that have the same meaning as “~p” in this notation; hence what is common to
 
-<img class="math math-block" src="../math/7f7ab3aed09b8ec2.svg" alt="\begin{array}{l} {\sim}p \\ {\sim}{\sim}{\sim}p \\ {\sim}p\vee{\sim}p \\ {\sim}p\cdot{\sim}p \\ \text{etc}.\text{etc}. \end{array}" style="display:block;width:4.720em;height:6.954em">
+<img class="math math-block" src="../math/101,53r-1.svg" alt="\begin{array}{l} {\sim}p \\ {\sim}{\sim}{\sim}p \\ {\sim}p\vee{\sim}p \\ {\sim}p\cdot{\sim}p \\ \text{etc}.\text{etc}. \end{array}" style="display:block;width:4.720em;height:6.954em">
 
-and the same holds for the sign of generality, etc..
+and the same holds for the notation for generality, etc..
 
 ### [Ms-101](/ms-101/#53r.3) <span class="fac">[53r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/53r.webp)</span>
 
-Pseudo-sentences are those that, when analysed, once again merely _show_ what they were supposed to _say_.
+Pseudo-propositions are those that, when analysed, once again merely _show_ what they were supposed to _say_.
 
 ### [Ms-101](/ms-101/#54r.1) <span class="fac">[54r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/54r.webp)</span>
 
-The feeling that the sentence describes a complex in the manner of Russell’s descriptions now proves justified: the sentence describes the complex through its logical properties.
+The feeling that the proposition describes a complex in the manner of Russell’s descriptions now proves justified: the proposition describes the complex through its logical properties.
 
 ### [Ms-101](/ms-101/#54r.2) <span class="fac">[54r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/54r.webp)</span>
 
-The sentence constructs a world with the aid of its logical scaffolding, and that is why one can also see from the sentence how everything logical would stand if it were true: one can _draw inferences_ from a false sentence, etc. Thus I can see that if “(x,φ). φ(x)” were true, this sentence would stand in contradiction to a sentence “ψ(a)”.)
+The proposition constructs a world with the help of its logical scaffolding, and therefore one can see in the proposition how everything logical would stand if it were true: one can _draw conclusions_ from a false proposition, etc. (Thus I can see that if “(x,φ). φ(x)” were true, this proposition would stand in contradiction to a proposition “ψ(a)”.)
 
 ### [Ms-101](/ms-101/#54r.3+55r.1) <span class="fac">[54r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/54r.webp),[55r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/55r.webp)</span>
 
-That one can infer completely general sentences from material sentences – that the former can stand in *meaning*ful internal relations to the latter – shows that the completely general sentences are logical constructions of states of affairs.
+That one can infer completely general propositions from material propositions – that the former can stand in *meaning*ful internal relations to the latter – shows that the completely general propositions are logical constructions of states of affairs.
 
 ### [Ms-101](/ms-101/#55r.2) <span class="fac">[55r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/55r.webp)</span>
 
@@ -662,21 +667,21 @@ Is Russell’s definition of zero not nonsensical? Can one speak at all of a cla
 
 ### [Ms-101](/ms-101/#55r.3) <span class="fac">[55r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/55r.webp)</span>
 
-0 = α̂ {(∃φ):(x)~φx ․α = û (φu)} Def
+0 = α̂ {(∃φ):(x)~φx ․⁠α = û (φu)} Def
 
-<img class="math math-block-part" src="../math/d8e7276b7144084c.svg" alt="1=" style="width:1.816em;height:0.697em;vertical-align:-0.003em"><img class="math math-block-part" src="../math/bc79307d6498c2c7.svg" alt="\hat{\alpha}\;\{(\exists\varphi)\mathbin{:}\mathbin{:}(\exists x)\cdot" style="width:7.013em;height:1.130em;vertical-align:-0.276em"><img class="math math-block-part" src="../math/ca36179956ee863a.svg" alt="\varphi x\cdot" style="width:1.862em;height:0.758em;vertical-align:-0.276em"><img class="math math-block-part" src="../math/ab2b80f5dbad5e5f.svg" alt="\varphi y\cdot" style="width:1.862em;height:0.758em;vertical-align:-0.276em"><img class="math math-block-part" src="../math/df74ab1429800978.svg" alt="\varphi z\supset&#95;{yz}" style="width:3.166em;height:0.895em;vertical-align:-0.345em"><img class="math math-block-part" src="../math/8c9529c539103a84.svg" alt="y=" style="width:1.816em;height:0.758em;vertical-align:-0.276em"><img class="math math-block-part" src="../math/e1d2cbd67d59d3c5.svg" alt="z:\alpha=" style="width:3.102em;height:0.493em;vertical-align:-0.011em"><img class="math math-block-part" src="../math/742e0e4fad53439c.svg" alt="\hat{u}(\varphi u)\}\;\text{Def}" style="width:4.877em;height:1.130em;vertical-align:-0.276em">
+<img class="math math-block-part" src="../math/101,55r-1.svg" alt="1=" style="width:1.816em;height:0.697em;vertical-align:-0.003em"><img class="math math-block-part" src="../math/101,55r-2.svg" alt="\hat{\alpha}\;\{(\exists\varphi)\mathbin{:}\mathbin{:}(\exists x)\cdot" style="width:7.013em;height:1.130em;vertical-align:-0.276em"><img class="math math-block-part" src="../math/101,55r-3.svg" alt="\varphi x\cdot" style="width:1.862em;height:0.758em;vertical-align:-0.276em"><img class="math math-block-part" src="../math/101,55r-4.svg" alt="\varphi y\cdot" style="width:1.862em;height:0.758em;vertical-align:-0.276em"><img class="math math-block-part" src="../math/101,55r-5.svg" alt="\varphi z\supset&#95;{yz}" style="width:3.166em;height:0.895em;vertical-align:-0.345em"><img class="math math-block-part" src="../math/101,55r-6.svg" alt="y=" style="width:1.816em;height:0.758em;vertical-align:-0.276em"><img class="math math-block-part" src="../math/101,55r-7.svg" alt="z:\alpha=" style="width:3.102em;height:0.493em;vertical-align:-0.011em"><img class="math math-block-part" src="../math/101,55r-8.svg" alt="\hat{u}(\varphi u)\}\;\text{Def}" style="width:4.877em;height:1.130em;vertical-align:-0.276em">
 
 [One could _avoid_ the equals sign inside the braces by writing
 
-0 = û (φu) {(∃φ) : (x)~φx}.]
+<img class="math math-block" src="../math/ms-101-55r-3.svg" alt="0=\widehat{\hat{u}\,(\varphi u)}\;\{(\exists\varphi):(x){\sim}\varphi x\}." style="display:block;width:12.114em;height:1.509em"><span class="post-block-punct">]</span>
 
 ### [Ms-101](/ms-101/#56r.1) <span class="fac">[56r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/56r.webp)</span>
 
-The sentence must _contain the possibility of its truth_ (and so show it). But no more than the _possibility_.
+The proposition must _contain the possibility of its truth_ (and so show it). But no more than the _possibility_.
 
 ### [Ms-101](/ms-101/#56r.2) <span class="fac">[56r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/56r.webp)</span>
 
-According to my definition of classes, (x).~ x̂(φx) is the statement that x̂(φx) is zero, and the definition of zero is then 0 = α̂ [(x).~α] Def.
+According to my definition of classes, (x).~ x̂(φx) is the statement that x̂(φx) is zero, and the definition of zero is then 0 = α̂ [(x).⁠~α] Def.
 
 ### [Ms-101](/ms-101/#56r.3) <span class="fac">[56r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/56r.webp)</span>
 
@@ -720,15 +725,15 @@ What if our signs were as indeterminate as the world they mirror?
 
 ### [Ms-101](/ms-101/#59r.4) <span class="fac">[59r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/59r.webp)</span>
 
-To recognize the sign in the sign one must attend to its use.
+In order to recognize the sign in the sign one must consider its use.
 
 ### [Ms-101](/ms-101/#59r.5+60r.1) <span class="fac">[59r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/59r.webp),[60r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/60r.webp)</span>
 
-If we wanted to express what we express by “(x).φ(x)” by putting an index in front of “φ(x)”, say like this: “Allg.φ(x)”, it would not suffice (we would not know what had been generalized).
+If we wanted to express what we express by “(x).φ(x)” by putting an index in front of “φ(x)”, say like this: “Allg.φ(x)”, it would not do (we should not know what was generalized).
 
-If we wanted to indicate it by an index attached to “x”, say like this: <img class="math math-inline math-stacked" src="../math/5910c6806b4514ed.svg" alt="\varphi({x}&#95;{A})" style="width:2.579em;height:0.940em;vertical-align:-0.276em"> it would not suffice either (in this way we would not know the scope of the generality.).
+If we wanted to indicate it by an index attached to “x”, say like this: <img class="math math-inline math-stacked" src="../math/101,59r-1.svg" alt="\varphi({x}&#95;{A})" style="width:2.579em;height:0.940em;vertical-align:-0.276em"> it would not do either (in this way we should not know the scope of the generality.).
 
-If we wanted to try putting a mark in the empty argument places, say like this: “(A,A)․ψ(A,A)”, it would not suffice (we could not establish the identity of the variables). All these modes of designation fail to suffice _because they do not have the necessary logical properties_. None of those combinations of signs can depict the desired sense – in the way proposed.
+If we wanted to try putting a mark in the empty argument places, say like this: “(A,A)․ψ(A,A)”, it would not do (we could not establish the identity of the variables). All these modes of designation are inadequate _because they do not have the necessary logical properties_. None of those combinations of signs can depict the desired sense – in the way proposed.
 
 ### [Ms-101](/ms-101/#60r.2) <span class="fac">[60r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/60r.webp)</span>
 
@@ -770,13 +775,13 @@ Why should “φ(x̂)” not present how things stand when (x).φx is the case? 
 
 ### [Ms-101](/ms-101/#62r.4) <span class="fac">[62r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/62r.webp)</span>
 
-Suppose I wanted to represent four pairs of men fighting; could I not do it by representing just one and saying: “_that_ is what all four _look like_”? (By adding this sentence I determine the way & manner of the representation.) (Similarly I represent (x).φx by “φ(x̂)”.)
+Suppose I wanted to represent four pairs of men fighting; could I not do it by representing just one and saying: “_that_ is what all four _look like_”? (By adding this proposition I determine the way & manner of the representation.) (Similarly I represent (x).φx by “φ(x̂)”.)
 
 ### [Ms-101](/ms-101/#62r.5+63r.1) <span class="fac">[62r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/62r.webp),[63r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/63r.webp)</span>
 
 Bear in mind that there are no hypothetical internal relations. If a structure is given and a structural relation to it, then there must be another structure which stands in that relation to the first. (This lies in the nature of structural relations.)
 
-And this speaks for the correctness of the above remark; it is thereby no evasion.
+And this speaks for the correctness of the above remark; it thereby becomes a non-evasion.
 
 ### [Ms-101](/ms-101/#63r.2) <span class="fac">[63r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/63r.webp)</span>
 
@@ -796,7 +801,7 @@ The sense of the proposition is what it presents.
 
 27.10.1914
 
-“x = y” is _not_ a sentential form. (Consequences)
+“x = y” is _not_ a propositional form. (Consequences)
 
 ### [Ms-101](/ms-101/#64r.4) <span class="fac">[64r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/64r.webp)</span>
 
@@ -804,7 +809,7 @@ It is clear that “aRa” would have the same meaning as “aRb ∙ a = b”. S
 
 ### [Ms-101](/ms-101/#64r.5+65r.1) <span class="fac">[64r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/64r.webp),[65r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/65r.webp)</span>
 
-Before my theory of logical depiction, the difficulty was to find a connection between the signs on paper & a state of affairs out in the world.
+Before my theory of logical depiction, the difficulty was to find a connexion between the signs on paper & a state of affairs out in the world.
 
 ### [Ms-101](/ms-101/#65r.2) <span class="fac">[65r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/65r.webp)</span>
 
@@ -820,7 +825,7 @@ How is the impersonal representation of the world effected?
 
 ### [Ms-101](/ms-101/#65r.5) <span class="fac">[65r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/65r.webp)</span>
 
-The proposition is a model of reality as we conceive it.
+The proposition is a model of reality as we think of it.
 
 ### [Ms-101](/ms-101/#65r.6+66r.1) <span class="fac">[65r\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/65r.webp),[66r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/66r.webp)</span>
 
@@ -830,15 +835,15 @@ What the pseudo-proposition “there are n things” seeks to express shows itse
 
 ### [Ms-101](/ms-101/#66r.2) <span class="fac">[66r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/66r.webp)</span>
 
-What the completely general propositions describe are indeed, in a certain sense, structural properties of the world. Nevertheless, these propositions can still be true or false. Even once they _have sense_, the world still has that latitude.
+What the completely general propositions describe are indeed, in a certain sense, structural properties of the world. Nevertheless, these propositions can still be true or false. Even once they _have sense_, that range is still left to the world.
 
-After all, the truth or falsity of _every_ proposition makes some difference to the general _structure_ of the world. And the latitude left to its structure by the _totality_ of all elementary propositions is precisely what the completely general propositions delimit.
+After all, the truth or falsity of _every_ proposition alters something in the general _structure_ of the world. And the range which is allowed to its structure by the _totality_ of all elementary propositions is exactly that which the completely general propositions delimit.
 
 ### [Ms-101](/ms-101/#66r.3+67r.1) <span class="fac">[66r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/66r.webp),[67r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/67r.webp)</span>
 
 29.10.1914
 
-For if an elementary proposition is true, then at any rate there is _one more_ elementary proposition that is true, and vice versa.
+For if an elementary proposition is true, then at any rate there is _one_ _more_ elementary proposition true, and vice versa.
 
 ### [Ms-101](/ms-101/#67r.2) <span class="fac">[67r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/67r.webp)</span>
 
@@ -852,11 +857,11 @@ But the logical form of the state of affairs cannot be described. –
 
 ### [Ms-101](/ms-101/#67r.4) <span class="fac">[67r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/67r.webp)</span>
 
-The internal relation between the proposition & its meaning, the mode of designation – is the system of coordinates that maps the state of affairs into the proposition. The proposition corresponds to the basic coordinates.
+The internal relation between the proposition & its meaning, the mode of designation – is the system of co-ordinates that maps the state of affairs into the proposition. The proposition corresponds to the basic co-ordinates.
 
 ### [Ms-101](/ms-101/#67r.5+68r.1) <span class="fac">[67r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/67r.webp),[68r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/68r.webp)</span>
 
-One could construe two coordinates <img class="math math-inline math-stacked" src="../math/c35b9e7509c1d5ea.svg" alt="{a}&#95;{P}\;\&amp;{b}&#95;{P}" style="width:2.993em;height:0.885em;vertical-align:-0.152em"> as a proposition stating that the material point P is at the place (ab). And for this statement to be possible, the coordinates a & b must actually determine a place. For a statement to be possible, the logical coordinates must actually determine a logical place!
+One could construe two co-ordinates <img class="math math-inline" src="../math/ms-101-67r-coordinates.svg" alt="a&#95;P\;\&amp;\;b&#95;P" style="width:3.271em;height:0.885em;vertical-align:-0.152em"> as a proposition stating that the material point P is at the place (ab). And for this statement to be possible, the co-ordinates a & b must actually determine a place. For a statement to be possible, the logical co-ordinates must actually determine a logical place!
 
 ### [Ms-101](/ms-101/#68r.2) <span class="fac">[68r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/68r.webp)</span>
 
@@ -890,7 +895,7 @@ But if we admit these methods of representation, what then is actually character
 
 ### [Ms-101](/ms-101/#70r.2) <span class="fac">[70r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/70r.webp)</span>
 
-Can one not say: There are simply different logical coordinate systems!
+Can one not say: There are simply different logical co-ordinate systems!
 
 ### [Ms-101](/ms-101/#70r.3) <span class="fac">[70r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/70r.webp)</span>
 
@@ -906,33 +911,33 @@ The two together are true or false, that is, _the picture, in a particular way &
 
 30.10.1914
 
-_Every proposition_ can be negated. And this shows that “True” & “False” mean the same thing for all propositions. (This is of the utmost importance.) (In contrast to Russell).
+_Every proposition_ can be denied. And this shows that “True” & “False” mean the same thing for all propositions. (This is of the utmost importance.) (In contrast to Russell).
 
 ### [Ms-102](/ms-102/#1r.2) <span class="fac">[1r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/1r.webp)</span>
 
-The meaning of the sentence must be pinned down to a yes or no by _the sentence itself and its representational_ mode.
+The meaning of the proposition must be pinned down to a yes or no by _the proposition itself and its mode of representation_.
 
 ### [Ms-102](/ms-102/#1r.3) <span class="fac">[1r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/1r.webp)</span>
 
-In logic there is no juxtaposition, there can be no classification!
+In logic there is no side by side, there can be no classification!
 
 ### [Ms-102](/ms-102/#1r.4+2r.1) <span class="fac">[1r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/1r.webp),[2r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/2r.webp)</span>
 
 31.10.1914
 
-A sentence like “(∃x,φ)․φx” is just as composite as an elementary one; this is shown by the fact that we have to mention “φ” & “x” _separately_ in the brackets. Both stand – independently – in designating relations to the world, just as in the case of an elementary sentence “ψ(a)”.
+A proposition like “(∃x,φ)․φx” is just as composite as an elementary one; this is shown by the fact that we have to mention “φ” & “x” _separately_ in the brackets. Both stand – independently – in designating relations to the world, just as in the case of an elementary proposition “ψ(a)”.
 
 ### [Ms-102](/ms-102/#2r.2) <span class="fac">[2r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/2r.webp)</span>
 
-Is it not like this: “the logical constants characterize the mode of representation of the elementary forms of the sentence”?
+Is it not like this: “the logical constants characterize the mode of representation of the elementary forms of the proposition”?
 
 ### [Ms-102](/ms-102/#2r.3) <span class="fac">[2r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/2r.webp)</span>
 
-The meaning of the sentence must be pinned down to a yes or no by the sentence itself and its mode of representation. For that to happen it must be completely described by the sentence.
+The meaning of the proposition must be pinned down to a yes or no by the proposition itself and its mode of representation. For that to happen it must be completely described by the proposition.
 
 ### [Ms-102](/ms-102/#2r.4+3r.1) <span class="fac">[2r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/2r.webp),[3r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/3r.webp)</span>
 
-The mode of representation does _not_ depict; only the sentence is a picture.
+The mode of representation does _not_ depict; only the proposition is a picture.
 
 ### [Ms-102](/ms-102/#3r.2) <span class="fac">[3r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/3r.webp)</span>
 
@@ -940,13 +945,13 @@ The mode of representation determines how reality must be compared with the pict
 
 ### [Ms-102](/ms-102/#3r.3) <span class="fac">[3r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/3r.webp)</span>
 
-Above all, the elementary sentential form must depict; all depiction takes place through it.
+Above all, the form of the elementary proposition must depict; all depiction takes place through it.
 
 ### [Ms-102](/ms-102/#3r.4) <span class="fac">[3r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/3r.webp)</span>
 
 01.11.1914
 
-It is very easy to confuse the representational relation of the sentence to its meaning with the truth relation. The former differs for different sentences; the latter is one and the same for all sentences.
+It is very easy to confuse the presenting relation of the proposition to its meaning with the truth-relation. The former differs for different propositions; the latter is one and the same for all propositions.
 
 ### [Ms-102](/ms-102/#3r.5+4r.1) <span class="fac">[3r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/3r.webp),[4r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/4r.webp)</span>
 
@@ -958,19 +963,19 @@ And this is precisely where my mistake must lie.
 
 ### [Ms-102](/ms-102/#4r.3) <span class="fac">[4r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/4r.webp)</span>
 
-Just examine the elementary sentence: what then is the form of “φa” & how is it related to “~φ(a)”?
+Just examine the elementary proposition: what then is the form of “φa” & how is it related to “~φ(a)”?
 
 ### [Ms-102](/ms-102/#4r.4) <span class="fac">[4r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/4r.webp)</span>
 
-That precedent to which one would always like to appeal must already lie in the sign itself.
+That precedent to which one would always like to appeal must already be present in the sign itself.
 
 ### [Ms-102](/ms-102/#4r.5) <span class="fac">[4r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/4r.webp)</span>
 
-The logical form of the sentence must already be given by the forms of its constituents. (And these have to do only with the _sense_ of the sentences, not with their truth or falsity.)
+The logical form of the proposition must already be given by the forms of its constituents. (And these have to do only with the _sense_ of the propositions, not with their truth or falsity.)
 
 ### [Ms-102](/ms-102/#5r.1) <span class="fac">[5r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/5r.webp)</span>
 
-The form of the subject & the predicate already contains the possibility of the S.-P. sentence etc.; but – as is only proper – nothing about its truth or falsity.
+The form of the subject & the predicate already contains the possibility of the S.-P. proposition etc.; but – as is only proper – nothing about its truth or falsity.
 
 ### [Ms-102](/ms-102/#5r.2) <span class="fac">[5r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/5r.webp)</span>
 
@@ -978,7 +983,7 @@ The picture has whatever relation to reality it happens to have. And what matter
 
 ### [Ms-102](/ms-102/#5r.3+6r.1) <span class="fac">[5r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/5r.webp),[6r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/6r.webp)</span>
 
-Analogy between sentence & description: _The complex which_ is congruent with this sign (just as in graphic representation).
+Analogy between proposition & description: _The complex which_ is congruent with this sign (just as in graphic representation).
 
 ### [Ms-102](/ms-102/#6r.2) <span class="fac">[6r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/6r.webp)</span>
 
@@ -986,7 +991,7 @@ It is just that one cannot _say_ that this complex is congruent with that one (o
 
 ### [Ms-102](/ms-102/#6r.3) <span class="fac">[6r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/6r.webp)</span>
 
-The method of depiction must, after all, be completely determined before one can compare reality with the sentence at all to see whether it is true or false. The method of comparison must be given to me before I can compare.
+The method of depiction must, after all, be completely determined before one can compare reality with the proposition at all to see whether it is true or false. The method of comparison must be given to me before I can compare.
 
 ### [Ms-102](/ms-102/#6r.4+7r.1) <span class="fac">[6r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/6r.webp),[7r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/7r.webp)</span>
 
@@ -1000,11 +1005,11 @@ One can represent that two people are not fighting by representing them as not f
 
 ### [Ms-102](/ms-102/#7r.3+8r.1) <span class="fac">[7r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/7r.webp),[8r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/8r.webp)</span>
 
-The sentence “‘p’ is true” has the same meaning as the logical product of ‘p’ and a sentence “‘p’”, which describes the sentence ‘p’, and a correlation of the constituents of the two sentences. – The internal relations of sentence & meaning are depicted by the internal relations between ‘p’ and “‘p’”.
+The proposition “‘p’ is true” has the same meaning as the logical product of ‘p’ and a proposition “‘p’”, which describes the proposition ‘p’, and a co-ordination of the constituents of the two propositions. – The internal relations of proposition & meaning are depicted by the internal relations between ‘p’ and “‘p’”.
 
 ### [Ms-102](/ms-102/#8r.2) <span class="fac">[8r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/8r.webp)</span>
 
-Only not to get entangled in subsidiary questions, but always to escape to where one has an unobstructed survey of the whole _one_ great problem, even if this survey is still unclear!
+Just don’t get entangled in subsidiary questions, but always escape to where one has an unobstructed view of the _one_ great problem as a whole, even if this view is still unclear!
 
 ### [Ms-102](/ms-102/#8r.3) <span class="fac">[8r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/8r.webp)</span>
 
@@ -1012,9 +1017,9 @@ Only not to get entangled in subsidiary questions, but always to escape to where
 
 ### [Ms-102](/ms-102/#8r.4+9r.1) <span class="fac">[8r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/8r.webp),[9r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/9r.webp)</span>
 
-The sentence must determine a logical place.
+The proposition must determine a logical place.
 
-The existence of this logical place is guaranteed by the existence of the constituents alone, by the existence of the sentence with sense.
+The existence of this logical place is guaranteed by the existence of the constituent parts alone, by the existence of the significant proposition.
 
 Even if there is no complex in the logical place, there is nevertheless one: not in the logical place.
 
@@ -1022,7 +1027,7 @@ Even if there is no complex in the logical place, there is nevertheless one: not
 
 02.11.1914
 
-In a tautology the conditions of agreement with the world (the truth conditions) – the relations of representation – cancel one another out, so that it stands in no representational relation to reality (says nothing).
+In the tautology the conditions of agreement with the world (the truth-conditions) – the presenting relations – cancel one another, so that it stands in no presenting relation to reality (says nothing).
 
 ### [Ms-102](/ms-102/#9r.3) <span class="fac">[9r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/9r.webp)</span>
 
@@ -1030,15 +1035,15 @@ a = a is not a tautology in the same sense as p⊃p.
 
 ### [Ms-102](/ms-102/#10r.1) <span class="fac">[10r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/10r.webp)</span>
 
-A sentence’s being true consists not in its having a _definite_ relation to reality but in its actually _having_ a definite relation to it.
+A proposition’s being true consists not in its having a _definite_ relation to reality but in its actually _having_ a definite relation to it.
 
 ### [Ms-102](/ms-102/#10r.2) <span class="fac">[10r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/10r.webp)</span>
 
-Is it not like this: a false sentence, like a true one and independently of its falsity or truth, has a sense but no meaning? (Is this not a better use of the word “meaning”?)
+Is it not like this: a false proposition, like a true one and independently of its falsity or truth, has a sense but no meaning? (Is this not a better use of the word “meaning”?)
 
 ### [Ms-102](/ms-102/#10r.3+11r.1) <span class="fac">[10r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/10r.webp),[11r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/11r.webp)</span>
 
-Could one say: as soon as I am given the subject and predicate, I am given a relation that will hold or not _hold_ between an S.-P. sentence & its meaning. As soon as I know just the subject & predicate, I can also know of that relation, which is after all an indispensable presupposition even if the S.-P. sentence is false.
+Could one say: as soon as I am given the subject and predicate, I am given a relation that will hold or not _hold_ between an S.-P. proposition & its meaning. As soon as I know just the subject & predicate, I can also know of that relation, which is after all an indispensable presupposition even if the S.-P. proposition is false.
 
 ### [Ms-102](/ms-102/#11r.2) <span class="fac">[11r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/11r.webp)</span>
 
@@ -1048,51 +1053,51 @@ For there to be a negative state of affairs, there must be a picture of the posi
 
 ### [Ms-102](/ms-102/#11r.3) <span class="fac">[11r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/11r.webp)</span>
 
-After all, knowledge of the representing relation _may_ be based only on knowledge of the constituents of the state of affairs!
+After all, knowledge of the presenting relation _may_ be based only on knowledge of the constituents of the state of affairs!
 
 ### [Ms-102](/ms-102/#11r.4+12r.1) <span class="fac">[11r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/11r.webp),[12r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/12r.webp)</span>
 
-Could one say, then: knowledge of the S.-P. sentence & of the subject and predicate gives us knowledge of an internal relation etc.?
+Could one say, then: knowledge of the S.-P. proposition & of the subject and predicate gives us knowledge of an internal relation etc.?
 
 Strictly speaking, this too is incorrect, since we need not know any particular subject or predicate.
 
 ### [Ms-102](/ms-102/#12r.2) <span class="fac">[12r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/12r.webp)</span>
 
-_Obviously_ we feel the elementary sentence to be the picture of a state of affairs – how does this come about?
+_Obviously_ we feel the elementary proposition to be the picture of a state of affairs – how does this come about?
 
 ### [Ms-102](/ms-102/#12r.3) <span class="fac">[12r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/12r.webp)</span>
 
-Must not the possibility of the representing relation be given by the sentence _itself_?
+Must not the possibility of the presenting relation be given by the proposition _itself_?
 
 ### [Ms-102](/ms-102/#12r.4+13r.1) <span class="fac">[12r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/12r.webp),[13r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/13r.webp)</span>
 
-The sentence _itself_ separates what is congruent with it from what is not. For example: if the sentence and congruence are given, then the sentence is true if the state of affairs _is_ congruent with it; or the sentence and non-congruence are given, in which case the sentence is true if the state of affairs is not congruent with it.
+The proposition _itself_ separates what is congruent with it from what is not. For example: if the proposition and congruence are given, then the proposition is true if the state of affairs _is_ congruent with it; or the proposition and non-congruence are given, in which case the proposition is true if the state of affairs is not congruent with it.
 
 ### [Ms-102](/ms-102/#13r.2+14r.1) <span class="fac">[13r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/13r.webp),[14r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/14r.webp)</span>
 
 But how are congruence or non-congruence, or the like, given to us?
 
-How can it be _communicated_ to me _how_ the sentence represents? Or can this not be _said_ to me at all? And if that is so, can I “_know_” it? If it were to be said to me, this would have to be done by means of a sentence; but that sentence could only show it.
+How can it be _communicated_ to me _how_ the proposition represents? Or can this not be _said_ to me at all? And if that is so, can I “_know_” it? If it were to be said to me, this would have to be done by means of a proposition; but that proposition could only show it.
 
 ### [Ms-102](/ms-102/#14r.2) <span class="fac">[14r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/14r.webp)</span>
 
-What can be said can only be said by means of a sentence, so nothing that is necessary for understanding _all_ sentences can be said.
+What can be said can only be said by means of a proposition, so nothing that is necessary for understanding _all_ propositions can be said.
 
 ### [Ms-102](/ms-102/#14r.3+15r.1) <span class="fac">[14r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/14r.webp),[15r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/15r.webp)</span>
 
-That arbitrary correlation of sign & thing designated which makes sentences possible and which I found lacking in completely general sentences is effected there by the designation of generality, just as it is effected by names in the elementary sentence (for the designation of generality does not belong to the _picture_). Hence one always felt that generality occurs just like an argument.
+That arbitrary co-ordination of sign & thing designated which makes propositions possible and which I found lacking in completely general propositions is effected there by the notation for generality, just as it is effected by names in the elementary proposition (for the notation for generality does not belong to the _picture_). Hence one always felt that generality occurs just like an argument.
 
 ### [Ms-102](/ms-102/#15r.2) <span class="fac">[15r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/15r.webp)</span>
 
-One can negate only a complete sentence. (Something similar holds for all ab-functions.)
+One can deny only a complete proposition. (Something similar holds for all ab-functions.)
 
 ### [Ms-102](/ms-102/#15r.3) <span class="fac">[15r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/15r.webp)</span>
 
-The sentence is the logical picture of a state of affairs.
+The proposition is the logical picture of a state of affairs.
 
 ### [Ms-102](/ms-102/#15r.4) <span class="fac">[15r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/15r.webp)</span>
 
-Negation refers to the _complete_ sense of the negated sentence and not to its mode of representation.
+Denial refers to the _complete_ sense of the proposition denied and not to its mode of representation.
 
 ### [Ms-102](/ms-102/#15r.5+16r.1) <span class="fac">[15r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/15r.webp),[16r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/16r.webp)</span>
 
@@ -1100,11 +1105,11 @@ If a picture represents what-is-not-the-case in the way mentioned earlier, this 
 
 ### [Ms-102](/ms-102/#16r.2) <span class="fac">[16r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/16r.webp)</span>
 
-For the picture says, as it were, “it is _not_ _like this_”, and the answer to the question “_how_ is it not?” is precisely the positive sentence.
+For the picture says, as it were, “it is _not_ _like this_”, and the answer to the question “_how_ is it not?” is precisely the positive proposition.
 
 ### [Ms-102](/ms-102/#16r.3) <span class="fac">[16r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/16r.webp)</span>
 
-One might say: negation already refers to the logical place determined by the negated sentence.
+One could say, the denial is already related to the logical place determined by the proposition that is denied.
 
 ### [Ms-102](/ms-102/#16r.4) <span class="fac">[16r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/16r.webp)</span>
 
@@ -1112,25 +1117,25 @@ Above all, do not lose the firm ground on which one once stood!
 
 ### [Ms-102](/ms-102/#16r.5) <span class="fac">[16r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/16r.webp)</span>
 
-The negating sentence determines a _different_ logical place from the negated one.
+The denying proposition determines a logical place _other_ than does the proposition denied.
 
 ### [Ms-102](/ms-102/#17r.1) <span class="fac">[17r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/17r.webp)</span>
 
-The negated sentence not only draws the boundary between the negated region & the rest, but also already points to the negated region.
+The denied proposition not only draws the boundary between the denied region & the rest, but also already points to the denied region.
 
 ### [Ms-102](/ms-102/#17r.2) <span class="fac">[17r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/17r.webp)</span>
 
-The negating sentence determines its logical place with the aid of the logical place of the negated sentence. By describing the former as the one lying outside the latter.
+The denying proposition determines its logical place with the help of the logical place of the proposition denied. By describing the former as the one lying outside the latter.
 
 ### [Ms-102](/ms-102/#17r.3) <span class="fac">[17r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/17r.webp)</span>
 
-The sentence is true if what it presents exists.
+The proposition is true if what it presents exists.
 
 ### [Ms-102](/ms-102/#17r.4) <span class="fac">[17r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/17r.webp)</span>
 
 04.11.1914
 
-How does the sentence determine the logical place?
+How does the proposition determine the logical place?
 
 ### [Ms-102](/ms-102/#18r.1) <span class="fac">[18r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/18r.webp)</span>
 
@@ -1142,37 +1147,37 @@ It is not itself the state of affairs, after all; indeed, the state of affairs n
 
 ### [Ms-102](/ms-102/#18r.3) <span class="fac">[18r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/18r.webp)</span>
 
-One name represents one thing, another another thing, and they themselves are linked; thus the whole – like a tableau vivant – presents the state of affairs.
+One name represents one thing, and another represents another thing, and they themselves are connected together; and so the whole – like a living picture – presents the state of affairs.
 
 ### [Ms-102](/ms-102/#18r.4+19r.1) <span class="fac">[18r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/18r.webp),[19r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/19r.webp)</span>
 
-The logical linkage must of course be possible among the things represented, and this will always be the case if the things really are represented. Mind you, that linkage is not a relation but only the _holding_ of a relation.
+The logical connexion must of course be possible among the things represented, and this will always be the case if the things really are represented. Mind you, that connexion is not a relation but only the _holding_ of a relation.
 
 ### [Ms-102](/ms-102/#19r.2) <span class="fac">[19r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/19r.webp)</span>
 
 05.11.1914
 
-Thus the sentence represents the state of affairs, as it were, on its own initiative.
+Thus the proposition represents the state of affairs, as it were, on its own initiative.
 
 ### [Ms-102](/ms-102/#19r.3) <span class="fac">[19r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/19r.webp)</span>
 
-But when I say: the linkage of the constituents of the sentence must be possible for the things represented: is this not where the whole problem lies! How can a linkage between objects be possible when it does not exist?
+But when I say: the connexion of the constituents of the proposition must be possible for the things represented: is this not where the whole problem lies! How can a connexion between objects be possible when it does not exist?
 
 ### [Ms-102](/ms-102/#19r.4+20r.1) <span class="fac">[19r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/19r.webp),[20r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/20r.webp)</span>
 
-The linkage must be possible means: the sentence & the constituents of the state of affairs must stand in a definite relation.
+The connexion must be possible means: the proposition & the constituents of the state of affairs must stand in a definite relation.
 
 ### [Ms-102](/ms-102/#20r.2) <span class="fac">[20r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/20r.webp)</span>
 
-Thus for a sentence to represent a state of affairs, all that is needed is for its constituents to represent those of the state of affairs and for the former to stand in a linkage possible for the latter.
+Thus for a proposition to represent a state of affairs, all that is needed is for its constituents to represent those of the state of affairs and for the former to be connected in a way possible for the latter.
 
 ### [Ms-102](/ms-102/#20r.3) <span class="fac">[20r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/20r.webp)</span>
 
-The sentence-sign guarantees the possibility of the fact it represents (not that this fact actually obtains); this holds for general sentences too.
+The propositional sign guarantees the possibility of the fact it represents (not that this fact actually obtains); this holds for general propositions too.
 
 ### [Ms-102](/ms-102/#20r.4+21r.1) <span class="fac">[20r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/20r.webp),[21r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/21r.webp)</span>
 
-For if the positive fact φa is given, then the _possibility_ of (x).φx, ~(∃x).φx, ~φ(a) etc. etc. is given too. (All logical constants are already contained in the elementary sentence.)
+For if the positive fact φa is given, then the _possibility_ of (x).φx, ~⁠(∃x).φx, ~φ(a) etc. etc. is given too. (All logical constants are already contained in the elementary proposition.)
 
 ### [Ms-102](/ms-102/#21r.2) <span class="fac">[21r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/21r.webp)</span>
 
@@ -1190,7 +1195,7 @@ And the case here is exactly the same as with ~φa, although the picture deals w
 
 ### [Ms-102](/ms-102/#21r.5+22r.1) <span class="fac">[21r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/21r.webp),[22r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/22r.webp)</span>
 
-The fact that one can negate the negated sentence again shows that what is negated is already a sentence and not merely the preparation for one.
+That one can deny again the denied proposition shows that what is denied is already a proposition and not merely the preliminary to a proposition.
 
 ### [Ms-102](/ms-102/#22r.2) <span class="fac">[22r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/22r.webp)</span>
 
@@ -1204,7 +1209,7 @@ The picture must now in turn cast its shadow on the world.
 
 07.11.1914
 
-The spatial & the logical place agree in that both are the possibility of an existence.
+The spatial & the logical place agree in that each is the possibility of an existence.
 
 ### [Ms-102](/ms-102/#23r.1) <span class="fac">[23r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/23r.webp)</span>
 
@@ -1228,11 +1233,11 @@ If, for example, I draw black & white balls from an urn, I cannot say before a d
 
 09.11.1914
 
-Now what I know in probability propositions are certain general properties of the un-generalized propositions of natural science, such as their symmetry in certain respects, their asymmetry in others, etc.
+Now what I know in probability propositions are certain general properties of the ungeneralized propositions of natural science, such as their symmetry in certain respects, their asymmetry in others, etc.
 
 ### [Ms-102](/ms-102/#24r.3) <span class="fac">[24r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/24r.webp)</span>
 
-Puzzle-pictures & the seeing of states of affairs.
+Puzzle pictures & the seeing of states of affairs.
 
 ### [Ms-102](/ms-102/#25r.1) <span class="fac">[25r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/25r.webp)</span>
 
@@ -1252,17 +1257,17 @@ I can construct the infinite space outside only with the aid of the picture, by 
 
 10.11.1914
 
-When I say “p is possible”, does this mean ‘“p” has a sense’? Does that sentence speak about language, so that the existence of a sentence-sign (“p”) is essential to its sense? (Then it would be quite unimportant.) But does it not rather mean to say what “p ⌵ ~p” shows?
+When I say “p is possible”, does this mean ‘“p” has a sense’? Does that proposition speak about language, so that the existence of a propositional sign (“p”) is essential to its sense? (Then it would be quite unimportant.) But does it not rather mean to say what “p ⌵ ~p” shows?
 
 ### [Ms-102](/ms-102/#26r.2+27r.1) <span class="fac">[26r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/26r.webp),[27r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/27r.webp)</span>
 
-Does not my study of sign-language correspond to the study of thought processes that philosophers always held to be so essential to the philosophy of logic? – Only they always got entangled in inessential psychological investigations & there is an analogous danger with my method too.
+Does not my study of sign-language correspond to the study of thought processes which philosophers always held to be so essential to the philosophy of logic? – Only they always got entangled in unessential psychological investigations & there is an analogous danger for my method.
 
 ### [Ms-102](/ms-102/#27r.2) <span class="fac">[27r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/27r.webp)</span>
 
 11.11.1914
 
-Since “a = b” is not a sentence and “x = y” is not a function, a ‘class x̂ (x = x)’ is an absurdity, and so is the so-called null class. (Incidentally, one had always felt that wherever one resorted to x = x, a = a, etc. in constructing sentences, one was in all such cases cheating one’s way out of a difficulty; as when one said that “a exists” means “(∃x) x = a”.)
+Since “a = b” is not a proposition and “x = y” is not a function, a ‘class x̂ (x = x)’ is an absurdity, and so is the so-called null class. (Incidentally, one had always felt that wherever one resorted to x = x, a = a, etc. in constructing propositions, one was in all such cases cheating one’s way out of a difficulty; as when one said that “a exists” means “(∃x) x = a”.)
 
 _This is false: for the definition of the classes itself guarantees the existence of the actual functions._
 
@@ -1272,17 +1277,17 @@ If I now seem to assert a function of the null class, what I say is that this fu
 
 ### [Ms-102](/ms-102/#28r.2) <span class="fac">[28r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/28r.webp)</span>
 
-Is <img class="math math-inline math-stacked" src="../math/993c613682069638.svg" alt="x≠x\;.{≡}&#95;{x}.\;\varphi x" style="width:6.039em;height:0.926em;vertical-align:-0.276em"> identical with (x).~φx? Certainly!
+Is <img class="math math-inline math-stacked" src="../math/102,28r-1.svg" alt="x≠x\;.{≡}&#95;{x}.\;\varphi x" style="width:6.039em;height:0.926em;vertical-align:-0.276em"> identical with (x).~φx? Certainly!
 
 ### [Ms-102](/ms-102/#28r.3) <span class="fac">[28r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/28r.webp)</span>
 
-The sentence points to the possibility that things are thus & so.
+The proposition points to the possibility that things are thus & so.
 
 ### [Ms-102](/ms-102/#28r.4) <span class="fac">[28r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/28r.webp)</span>
 
 12.11.1914
 
-Negation is _a description_ in the same sense as the elementary sentence itself.
+Denial is _a description_ in the same sense as the elementary proposition itself.
 
 ### [Ms-102](/ms-102/#29r.1) <span class="fac">[29r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/29r.webp)</span>
 
@@ -1290,25 +1295,25 @@ One might call the truth of a proposition possible, that of a tautology certain,
 
 ### [Ms-102](/ms-102/#29r.2) <span class="fac">[29r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/29r.webp)</span>
 
-In a tautology the elementary sentence – of course – still depicts, but it is so loosely connected with reality that it leaves reality unrestricted freedom. Contradiction, on the other hand, sets bounds within which no reality can exist.
+In a tautology the elementary proposition – of course – still depicts, but it is so loosely connected with reality that the latter has unrestricted freedom. Contradiction, on the other hand, sets bounds within which no reality can exist.
 
 ### [Ms-102](/ms-102/#30r.1) <span class="fac">[30r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/30r.webp)</span>
 
-It is as if the logical constants projected the picture of the elementary sentence onto reality – which can then agree or fail to agree with this projection.
+It is as if the logical constants projected the picture of the elementary proposition onto reality – which can then agree or fail to agree with this projection.
 
-Although all logical constants already occur in the simple sentence, its own prototype _must_ also occur in it whole & undissected!
+Although all logical constants already occur in the simple proposition, its own prototype _must_ also occur in it whole & unanalysed!
 
 ### [Ms-102](/ms-102/#30r.2) <span class="fac">[30r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/30r.webp)</span>
 
-So is it perhaps not the simple sentence that is the picture but rather its prototype, which must occur in it?
+So is it perhaps not the simple proposition that is the picture but rather its prototype, which must occur in it?
 
 ### [Ms-102](/ms-102/#30r.3+31r.1) <span class="fac">[30r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/30r.webp),[31r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/31r.webp)</span>
 
-This prototype is then really not a sentence (but has the form of a sentence), and _it_ might correspond to Frege’s “assumption”.
+This prototype is then really not a proposition (but has the form of a proposition), and _it_ might correspond to Frege’s “assumption”.
 
 ### [Ms-102](/ms-102/#31r.2) <span class="fac">[31r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/31r.webp)</span>
 
-The sentence would then consist of proto*types* projected onto the world.
+The proposition would then consist of proto*types* projected onto the world.
 
 ### [Ms-102](/ms-102/#31r.3) <span class="fac">[31r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/31r.webp)</span>
 
@@ -1320,7 +1325,7 @@ In this work more than in any other, it is worth looking again and again from ne
 
 14.11.1914
 
-Think of the representation of _negative_ facts by models. For instance: two trains must not stand on the tracks thus & so. The sentence, the picture, the model are – in a negative sense – like a solid body that limits the freedom of movement of other bodies, in a positive sense like the space bounded by solid matter in which a body has room.
+Think of the representation of _negative_ facts by models. For instance: two trains must not stand on the tracks thus & so. The proposition, the picture, the model are – in a negative sense – like a solid body which restricts the free movement of the others, in a positive sense like the space limited by solid substance in which a body may be placed.
 
 ![](../graphics/102,32r-1.svg)
 
@@ -1332,9 +1337,7 @@ This image is _very_ clear and ought to lead to a solution.
 
 Projection of the picture onto reality
 
-![](../graphics/102,32r-2.svg)
-
-RealityModel (picture)
+<img class="math math-block math-drawing" src="../math/ms-102-32r-projection-en.svg" alt="a — Reality, “a” — Model (picture)" style="display:block;width:15.250em;height:4.750em">
 
 (Maxwell’s method of mechanical models)
 
@@ -1352,7 +1355,7 @@ It is the mystery of negation: things are not like that, and yet we can say _how
 
 ### [Ms-102](/ms-102/#33r.4+34r.1) <span class="fac">[33r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/33r.webp),[34r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/34r.webp)</span>
 
-The sentence is simply the _description_ of a state of affairs. (But this is all still on the surface.) _One_ insight at the source is worth more than any number somewhere in the middle.
+The proposition is simply the _description_ of a state of affairs. (But this is all still on the surface.) _One_ insight at the source is worth more than any number somewhere in the middle.
 
 ### [Ms-102](/ms-102/#34r.2) <span class="fac">[34r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/34r.webp)</span>
 
@@ -1366,7 +1369,7 @@ Introduction of the sign “0” to make decimal notation possible: the logical 
 
 Suppose “φ(a)” is true: what does it mean to say that ~φa is possible?
 
-(φa itself has the same meaning as ~(~φa).)
+(φa itself has the same meaning as ~⁠(~φa).)
 
 ### [Ms-102](/ms-102/#34r.4) <span class="fac">[34r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/34r.webp)</span>
 
@@ -1380,17 +1383,17 @@ But what – the devil – is this “logical place”!?
 
 19.11.1914
 
-The sentence & the logical coordinates: that is the logical place.
+The proposition & the logical co-ordinates: that is the logical place.
 
 ### [Ms-102](/ms-102/#35r.2) <span class="fac">[35r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/35r.webp)</span>
 
 20.11.1914
 
-The reality that corresponds to the sense of the sentence cannot be anything other than its constituents, since we do not _know_ _anything_ else.
+The reality that corresponds to the sense of the proposition cannot be anything other than its constituents, since we do not _know_ _anything_ else.
 
 ### [Ms-102](/ms-102/#35r.3) <span class="fac">[35r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/35r.webp)</span>
 
-If reality consists in something else as well, then in any case this can be neither designated nor expressed, for in the first case it would be a further constituent; in the second the expression would be a sentence for which the same problem would arise again as for the original one.
+If reality consists in something else as well, then in any case this can be neither designated nor expressed, for in the first case it would be a further constituent; in the second the expression would be a proposition for which the same problem would arise again as for the original one.
 
 ### [Ms-102](/ms-102/#35r.4+36r.1) <span class="fac">[35r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/35r.webp),[36r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/36r.webp)</span>
 
@@ -1400,7 +1403,7 @@ What do I actually know when I understand the sense of “φa” but do not know
 
 ### [Ms-102](/ms-102/#36r.2) <span class="fac">[36r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/36r.webp)</span>
 
-Since the realities that correspond to the sense of the sentence are only its constituents, the logical coordinates too can refer only to those constituents.
+Since the realities that correspond to the sense of the proposition are only its constituents, the logical co-ordinates too can refer only to those constituents.
 
 ### [Ms-102](/ms-102/#36r.3) <span class="fac">[36r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/36r.webp)</span>
 
@@ -1412,45 +1415,45 @@ At this point I am again trying to express something that cannot be expressed.
 
 23.11.1914
 
-Although the sentence may point to only one place in logical space, the whole of logical space must _already_ be given by it. – Otherwise negation, disjunction etc. would keep introducing _new_ elements – and specifically in coordination – which of course must not happen.
+Although the proposition may point to only one place in logical space, the whole logical space must _already_ be given by it. – Otherwise denial, disjunction etc. would always introduce _new_ elements – and specifically in co-ordination – which of course must not happen.
 
 ### [Ms-102](/ms-102/#37r.2) <span class="fac">[37r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/37r.webp)</span>
 
 24.11.1914
 
-The sentence and the state of affairs are related to one another as the metre rule is to the length to be measured.
+The proposition and the state of affairs are related to one another as the metre rule is to the length to be measured.
 
 ### [Ms-102](/ms-102/#37r.3+38r.1) <span class="fac">[37r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/37r.webp),[38r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/38r.webp)</span>
 
-That one can infer the _sentence_ “φa” from the _sentence_ “(x) φx” shows how generality is present in the _sign_ “(x) φx” too.
+That one can infer the _proposition_ “φa” from the _proposition_ “(x) φx” shows how generality is present in the _sign_ “(x) φx” too.
 
-And the same of course holds for the designation of generality in general.
+And the same of course holds for the notation for generality in general.
 
 ### [Ms-102](/ms-102/#38r.2) <span class="fac">[38r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/38r.webp)</span>
 
-In the sentence we lay a prototype against reality.
+In the proposition we lay a prototype against reality.
 
 ### [Ms-102](/ms-102/#38r.3) <span class="fac">[38r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/38r.webp)</span>
 
-(In investigating negative facts, one gets the impression again and again that they presuppose the existence of the sentence-sign.)
+(In investigating negative facts, one gets the impression again and again that they presuppose the existence of the propositional sign.)
 
 ### [Ms-102](/ms-102/#38r.4+39r.1) <span class="fac">[38r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/38r.webp),[39r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/39r.webp)</span>
 
-_Must_ the sign of the negative sentence be formed using the sign of the positive one? (I believe so!) Why should one not be able to express the negative sentence by means of a negative fact?! It is as if, instead of taking the metre rule as the object of comparison, one took the space outside it.
+_Must_ the sign of the negative proposition be constructed by means of the sign of the positive? (I believe so!) Why should one not be able to express the negative proposition by means of a negative fact?! It is as if, instead of taking the metre rule as the object of comparison, one took the space outside it.
 
 ### [Ms-102](/ms-102/#39r.2) <span class="fac">[39r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/39r.webp)</span>
 
-How exactly does the _sentence_ “~p” contradict the _sentence_ “p”? The internal relations of the two signs must mean contradiction.
+How exactly does the _proposition_ “~p” contradict the _proposition_ “p”? The internal relations of the two signs must mean contradiction.
 
 ### [Ms-102](/ms-102/#39r.3) <span class="fac">[39r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/39r.webp)</span>
 
-Of course, after every negative sentence it must be possible to ask: _How_ are things _not_? But the answer to this is only another sentence.
+Of course, after every negative proposition it must be possible to ask: _How_ are things _not_? But the answer to this is only another proposition.
 
 ### [Ms-102](/ms-102/#39r.4) <span class="fac">[39r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/39r.webp)</span>
 
 25.11.1914
 
-That negative circumstance which serves as a sign can presumably obtain without a sentence that in turn expresses it.
+That negative circumstance which serves as a sign can presumably obtain without a proposition that in turn expresses it.
 
 ### [Ms-102](/ms-102/#39r.5+40r.1) <span class="fac">[39r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/39r.webp),[40r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/40r.webp)</span>
 
@@ -1466,7 +1469,7 @@ The question here is: is the positive fact primary and the negative fact seconda
 
 ### [Ms-102](/ms-102/#41r.2) <span class="fac">[41r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/41r.webp)</span>
 
-It is clear, after all, that all the ab-functions are just so many different methods of measuring reality. – And certainly the methods of measuring by means of p and ~p have something distinctive that sets them apart from all the others. –
+It is clear, after all, that all the ab-functions are just so many different methods of measuring reality. – And certainly the methods of measuring by means of p and ~p have a special advantage over all the others. –
 
 ### [Ms-102](/ms-102/#41r.3+42r.1) <span class="fac">[41r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/41r.webp),[42r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/42r.webp)</span>
 
@@ -1474,7 +1477,7 @@ It is the _dualism_, positive & negative facts, that gives me no peace. There ca
 
 ### [Ms-102](/ms-102/#42r.2) <span class="fac">[42r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/42r.webp)</span>
 
-All this would resolve itself if one understood the essence of the sentence!
+All this would resolve itself if one understood the essence of the proposition!
 
 ### [Ms-102](/ms-102/#42r.3) <span class="fac">[42r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/42r.webp)</span>
 
@@ -1488,15 +1491,15 @@ The dreaded dualism of positive & negative does not exist, for (x).φx etc., etc
 
 ### [Ms-102](/ms-102/#42r.5+43r.1) <span class="fac">[42r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/42r.webp),[43r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/43r.webp)</span>
 
-Even if the positive sentence does not _have_ to occur in the negative one, must not the prototype of the positive sentence occur in the negative one in every case?
+Even if the positive proposition does not _have_ to occur in the negative one, must not the prototype of the positive proposition occur in the negative one in every case?
 
 ### [Ms-102](/ms-102/#43r.2) <span class="fac">[43r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/43r.webp)</span>
 
-In distinguishing – in every possible notation – between ~aRb & ~bRa, we presuppose in each notation a definite correlation of argument & argument-place in the negative sentence; this is what constitutes the prototype of the negated positive sentence.
+In distinguishing – in every possible notation – between ~aRb & ~bRa, we presuppose in each notation a definite co-ordination of argument & argument-place in the negative proposition; this is what constitutes the prototype of the positive proposition denied.
 
 ### [Ms-102](/ms-102/#43r.3) <span class="fac">[43r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/43r.webp)</span>
 
-So is not that correlation of the constituents of the sentence, by which nothing is yet _said_, the picture proper in the sentence?
+So is not that co-ordination of the constituents of the proposition, by which nothing is yet _said_, the picture proper in the proposition?
 
 ### [Ms-102](/ms-102/#44r.1) <span class="fac">[44r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/44r.webp)</span>
 
@@ -1504,29 +1507,29 @@ Might my lack of clarity be due to my failure to understand the essence of relat
 
 ### [Ms-102](/ms-102/#44r.2) <span class="fac">[44r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/44r.webp)</span>
 
-Can one negate a _picture_? No. And that is where the difference between picture & sentence lies. The picture can serve as a sentence. But then something is added to it that makes it _say_ something. In short: I can only negate that the picture is right; I cannot negate the _picture_.
+Can one deny a _picture_? No. And that is where the difference between picture & proposition lies. The picture can serve as a proposition. But then something is added to it that makes it _say_ something. In short: I can only deny that the picture is right; I cannot deny the _picture_.
 
 ### [Ms-102](/ms-102/#44r.3+45r.1) <span class="fac">[44r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/44r.webp),[45r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/45r.webp)</span>
 
-By my correlating objects with the constituents of the picture, _by that_ it comes to represent a state of affairs and is now either right or not. (For example, a picture represents the interior of a room, etc.)
+By my co-ordinating objects with the constituents of the picture, _by that very fact_ it comes to represent a state of affairs and is now either right or not. (For example, a picture represents the interior of a room, etc.)
 
 ### [Ms-102](/ms-102/#45r.2+46r.1) <span class="fac">[45r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/45r.webp),[46r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/46r.webp)</span>
 
 27.11.1914
 
-“~p” is true if p is false. So in the true sentence “~p” the part is a false sentence. How, then, can the hook “~” bring it into agreement with reality? We have, of course, already said that it is not the hook “~” alone, but everything the different negation signs have in common. And what all of them have in common must obviously follow from the meaning of negation itself. And so the negation sign must after all reflect its own meaning.
+“~p” is true if p is false. So in the true proposition “~p” the part is a false proposition. How, then, can the hook “~” bring it into agreement with reality? We have, of course, already said that it is not the hook “~” alone, but everything the different signs of denial have in common. And what all of them have in common must obviously follow from the meaning of denial itself. And so the negation sign must after all reflect its own meaning.
 
 ### [Ms-102](/ms-102/#46r.2) <span class="fac">[46r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/46r.webp)</span>
 
 28.11.1914
 
-Negation combines with the ab-functions of the elementary sentence. And the logical functions of the elementary sentence, like all the others, must reflect their meaning.
+Negation combines with the ab-functions of the elementary proposition. And the logical functions of the elementary proposition, like all the others, must reflect their meaning.
 
 ### [Ms-102](/ms-102/#46r.3) <span class="fac">[46r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/46r.webp)</span>
 
 29.11.1914
 
-The ab-function does not stop _in front of_ the elementary sentence but permeates it.
+The ab-function does not stop _in front of_ the elementary proposition but permeates it.
 
 ### [Ms-102](/ms-102/#46r.4) <span class="fac">[46r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/46r.webp)</span>
 
@@ -1534,29 +1537,31 @@ What _can_ be shown cannot be said.
 
 ### [Ms-102](/ms-102/#46r.5+47r.1) <span class="fac">[46r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/46r.webp),[47r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/47r.webp)</span>
 
-I believe one could remove the equality sign from our notation altogether and indicate equality only by the sameness of the signs (and vice versa). Then, of course, φ(a, a) would not be a special case of (x,y)․φ(x,y), nor φa of (∃x,y)․φx․φy. But then instead of <img class="math math-inline" src="../math/62b9e8fb239113fb.svg" alt="\varphi x \cdot \varphi y \supset&#95;{x,y} x = y" style="width:7.616em;height:0.895em;vertical-align:-0.345em"> one could simply write ~(∃x,y) . φx․φy.
+I believe one could remove the equality sign from our notation altogether and indicate equality only by the sameness of the signs (and vice versa). Then, of course, φ(a, a) would not be a special case of (x,y)․φ(x,y), nor φa of (∃x,y)․φx․φy. But then instead of <img class="math math-inline" src="../math/102,47r-1.svg" alt="\varphi x \cdot \varphi y \supset&#95;{x,y} x = y" style="width:7.616em;height:0.895em;vertical-align:-0.345em"> one could simply write ~⁠(∃x,y) . φx․φy.
 
 ### [Ms-102](/ms-102/#47r.2) <span class="fac">[47r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/47r.webp)</span>
 
-With this notation the pseudo-sentence (x)x = a or others like it would also lose all semblance of warrant.
+With this notation the pseudo-proposition (x)x = a or others like it would also lose all semblance of warrant.
 
 ### [Ms-102](/ms-102/#47r.3+48r.1) <span class="fac">[47r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/47r.webp),[48r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/48r.webp)</span>
 
 30.11.1914
 
-01.12.1914 The sentence says, as it were: this picture cannot (or can) represent a state of affairs in this way.
+01.12.1914
+
+The proposition says, as it were: this picture cannot (or can) represent a state of affairs in this way.
 
 ### [Ms-102](/ms-102/#48r.2) <span class="fac">[48r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/48r.webp)</span>
 
 02.12.1914
 
-The point is precisely to establish what distinguishes the sentence from the mere picture.
+The point is precisely to establish what distinguishes the proposition from the mere picture.
 
 ### [Ms-102](/ms-102/#48r.3) <span class="fac">[48r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/48r.webp)</span>
 
 04.12.1914
 
-Let us look, for example, at the equation ~ ~p = p: together with others, it determines the sign for p by saying that this sign is something that “p” & “~~p” have in common. This gives that sign properties which reflect the fact that double negation is affirmation.
+Let us look, for example, at the equation ~ ~p = p: together with others, it determines the sign for p by saying that this sign is something that “p” & “~~p” have in common. This gives that sign properties which reflect the fact that double denial is affirmation.
 
 ### [Ms-102](/ms-102/#48r.4) <span class="fac">[48r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/48r.webp)</span>
 
@@ -1568,19 +1573,19 @@ How does “p ․⌵․ ~p” say nothing?
 
 06.12.1914
 
-Newtonian mechanics brings the description of the world into a uniform form.
+Newtonian mechanics brings the description of the world to a unified form.
 
-Let us imagine a white surface with irregular black patches on it. Now we say: whatever picture results from this, I will always be able to come as close as I like to a description of it by covering the surface with a suitably fine square grid and then saying of each square that it is white or black. In this way I will have brought the description of this surface into a uniform form. This form is arbitrary, for I could have used a triangular or hexagonal grid with the same success. It may be that the description would have been simpler with a triangular grid, i.e. that we could describe the surface more accurately with a coarser triangular grid than with a finer square one (or vice versa) etc. Different grids correspond to different systems for describing the world.
+Let us imagine a white surface with irregular black spots. We now say: Whatever kind of picture these make I shall always be able to get as near as I like to its description, if I cover the surface with a sufficiently fine square network and now say of every square that it is white or black. In this way I shall have brought the description of this surface to a unified form. This form is arbitrary, because I could have applied with equal success a triangular or hexagonal net. It can happen that the description would have been simpler with the aid of a triangular net; that is to say we might have described the surface more accurately with a coarser triangular net than with a finer square one (or vice versa) etc. To the different networks correspond different systems of describing the world.
 
-Mechanics determines the form for describing the world by saying: all the propositions describing the world must be obtainable from a number of given propositions – the axioms of mechanics – in a given way & manner. It thereby supplies the building blocks for the construction of the scientific edifice and says: whatever edifice you want to erect, you must somehow put it together with these & only these building blocks. Just as one must be able to write down any number with the number system, so one must be able to write down any proposition of physics with the system of mechanics.
+Mechanics determines the form of description of the world by saying: All propositions in the description of the world must be obtainable in a given way & manner from a number of given propositions – the mechanical axioms. It thus provides the bricks for building the edifice of science, and says: Whatever building thou wouldst erect, thou shalt construct it in some manner with these bricks & these alone. As with the system of numbers one must be able to write down any arbitrary number, so with the system of mechanics one must be able to write down any arbitrary physical proposition.
 
-And here we now see how logic & mechanics stand in relation to one another.
+And here we now see the relative position of logic & mechanics.
 
-(One could also make the grid out of figures of different kinds.)
+(One could also construct the network out of figures of different kinds.)
 
-That a picture like the one just mentioned can be described by a grid of a given form tells us nothing about the picture (for this holds for every such picture). But what characterizes the picture is that it can be described by a particular grid of a _particular_ fineness. Likewise, that the world can be described by Newtonian mechanics tells us nothing about the world; what does tell us something is that it can be described by that mechanics in just the way it actually can. (I have felt this for a _long_ time.) – And that it can be described more simply by one system of mechanics than by another also tells us something about the world.
+That a picture like that instanced above can be described by a network of a given form asserts nothing about the picture (for this holds of every such picture). But this does characterize the picture, the fact, namely, that it can be described by a definite net of _definite_ fineness. So too the fact that it can be described by Newtonian mechanics asserts nothing about the world; but this asserts something, namely, that it can be described in that particular way in which as a matter of fact it is described. (I have felt this for a _long_ time.) – The fact, too, that it can be described more simply by one system of mechanics than by another says something about the world.
 
-Mechanics is _one_ attempt to construct all the propositions we need to describe the world according to _one_ plan. (Hertz’s invisible masses.)
+Mechanics is _one_ attempt to construct according to _one_ plan all propositions which we need for the description of the world. (Hertz’s invisible masses.)
 
 Hertz’s invisible masses are _admittedly_ pseudo-objects.
 
@@ -1588,7 +1593,7 @@ Hertz’s invisible masses are _admittedly_ pseudo-objects.
 
 07.12.1914
 
-The logical constants of a sentence are the conditions of its truth.
+The logical constants of a proposition are the conditions of its truth.
 
 ### [Ms-102](/ms-102/#54r.2) <span class="fac">[54r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/54r.webp)</span>
 
@@ -1616,17 +1621,19 @@ One thing is certain: given these two equations, χ can no longer express affirm
 
 14.12.1914
 
-15.12.1914 It is obvious: we can introduce whatever written signs we like for the ab-functions; the actual sign will form automatically. And what properties will emerge of themselves in the process?
+15.12.1914
+
+It is obvious: we can introduce whatever written signs we like for the ab-functions; the actual sign will form automatically. And what properties will emerge of themselves in the process?
 
 ### [Ms-102](/ms-102/#55r.3) <span class="fac">[55r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/55r.webp)</span>
 
-The logical scaffolding around the picture (of the sentence) determines logical space.
+The logical scaffolding round the picture (of the proposition) determines the logical space.
 
 ### [Ms-102](/ms-102/#55r.4) <span class="fac">[55r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/55r.webp)</span>
 
 16.12.1914
 
-The sentence must reach through the whole of logical space.
+The proposition must reach through the whole logical space.
 
 ### [Ms-102](/ms-102/#56r.1) <span class="fac">[56r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/56r.webp)</span>
 
@@ -1638,7 +1645,7 @@ The ab-function signs are not material, otherwise they could not disappear.
 
 18.12.1914
 
-It must be possible to distinguish just as much in the actual sentential sign as there is to distinguish in the state of affairs. Their identity consists in this.
+It must be possible to distinguish just as much in the actual propositional sign as there is to distinguish in the state of affairs. Their identity consists in this.
 
 ### [Ms-102](/ms-102/#56r.3) <span class="fac">[56r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/56r.webp)</span>
 
@@ -1658,33 +1665,33 @@ One could also ask it this way: If I wanted to invent _Language_ for the purpose
 
 23.12.1914
 
-A characteristic example for my theory of the meaning of the physical description of nature: the two theories of heat; heat conceived in the one as a substance, in the other as a motion.
+A characteristic example illustrating my theory of the meaning of the physical description of nature: the two theories of heat; heat conceived in the one as a substance, in the other as a motion.
 
 ### [Ms-102](/ms-102/#57r.3+58r.1) <span class="fac">[57r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/57r.webp),[58r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/58r.webp)</span>
 
 25.12.1914
 
-The sentence says something, is identical with: It has a determinate relation to reality, _whatever reality may be_. And if _it_ and that relation are given, then the sense of the sentence is known. “p ⌵ q” has a different relation to reality from “p.q”, etc.
+The proposition says something, is identical with: It has a determinate relation to reality, _whatever reality may be_. And if _it_ and that relation are given, then the sense of the proposition is known. “p ⌵ q” has a different relation to reality from “p.q”, etc.
 
 ### [Ms-102](/ms-102/#58r.2) <span class="fac">[58r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/58r.webp)</span>
 
-The possibility of the sentence rests, of course, on the principle of signs _standing for_ objects.
+The possibility of propositions is based, of course, upon the principle of the _representation_ of objects by signs.
 
 ### [Ms-102](/ms-102/#58r.3) <span class="fac">[58r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/58r.webp)</span>
 
-In the sentence, then, we have _something else_ standing for something.
+In the proposition, then, we have the representation of something by _something else_.
 
-But also the _common_ means of connection.
+But also the _common_ means of connexion.
 
 ### [Ms-102](/ms-102/#58r.4) <span class="fac">[58r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/58r.webp)</span>
 
-My fundamental thought is that the logical constants do not stand for anything. That nothing _can_ stand for the _logic_ of the fact.
+My fundamental thought is that the logical constants do not represent. That the _logic_ of the fact _cannot_ be represented.
 
 ### [Ms-102](/ms-102/#58r.5+59r.1) <span class="fac">[58r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/58r.webp),[59r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/59r.webp)</span>
 
 29.12.1914
 
-In the sentence the name stands for the object.
+In the proposition the name represents the object.
 
 ### [Ms-102](/ms-102/#59r.2) <span class="fac">[59r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/59r.webp)</span>
 
@@ -1706,13 +1713,15 @@ Could one not ask: what must be added to that metre rule for it to _say_ somethi
 
 14.01.1915
 
-15.01.1915 The sentential sign “p ⌵ q” is correct if p is the case, if q is the case and if both are the case; otherwise it is not correct: this seems infinitely simple; and the solution will be _that_ simple.
+15.01.1915
+
+The propositional sign “p ⌵ q” is correct if p is the case, if q is the case and if both are the case; otherwise it is not correct: this seems infinitely simple; and the solution will be _that_ simple.
 
 ### [Ms-102](/ms-102/#60r.2) <span class="fac">[60r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/60r.webp)</span>
 
 16.01.1914
 
-The sentence is correlated with a hypothetical state of affairs.
+The proposition is co-ordinated with a hypothetical state of affairs.
 
 ### [Ms-102](/ms-102/#60r.3) <span class="fac">[60r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/60r.webp)</span>
 
@@ -1720,31 +1729,31 @@ This state of affairs is given by its description.
 
 ### [Ms-102](/ms-102/#60r.4) <span class="fac">[60r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/60r.webp)</span>
 
-The sentence is the description of a state of affairs.
+A proposition is the description of a state of affairs.
 
 ### [Ms-102](/ms-102/#60r.5+61r.1) <span class="fac">[60r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/60r.webp),[61r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/61r.webp)</span>
 
-Just as a description describes an object in terms of its external properties, so the sentence describes the fact in terms of its internal properties.
+As the description of an object describes it by its external properties so the proposition describes the fact by its internal properties.
 
 ### [Ms-102](/ms-102/#61r.2) <span class="fac">[61r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/61r.webp)</span>
 
-The description is correct if the object has the properties in question: the sentence is correct if the state of affairs has the internal properties required by the sentence.
+The description is correct if the object has the properties in question: the proposition is correct if the state of affairs has the internal properties required by the proposition.
 
 ### [Ms-102](/ms-102/#61r.3) <span class="fac">[61r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/61r.webp)</span>
 
 17.01.1915
 
-The state of affairs p.q _falls under_ the sentence “p⌵q”.
+The state of affairs p.q _falls under_ the proposition “p⌵q”.
 
 ### [Ms-102](/ms-102/#61r.4+62r.1) <span class="fac">[61r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/61r.webp),[62r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/62r.webp)</span>
 
-On the grid simile for physics: Although the patches are geometrical figures, geometry can of course tell us nothing at all about their shape & position. The grid, however, is _purely_ geometrical; all its properties can be specified a priori.
+On the simile of the network in physics: Although the spots are geometrical figures, geometry can obviously say nothing about their form & position. But the network is _purely_ geometrical, and all its properties can be given a priori.
 
 ### [Ms-102](/ms-102/#62r.2) <span class="fac">[62r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/62r.webp)</span>
 
 18.01.1915
 
-The comparison between sentence & description is purely logical and _must_ therefore be carried further.
+The comparison between proposition & description is purely logical and _must_ therefore be carried further.
 
 ### [Ms-102](/ms-102/#62r.3) <span class="fac">[62r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/62r.webp)</span>
 
@@ -1758,13 +1767,13 @@ How is _All_ a concept of form??
 
 ### [Ms-102](/ms-102/#62r.5) <span class="fac">[62r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/62r.webp)</span>
 
-How is it that _All_ can occur in every sentence?
+How is it that _All_ can occur in every proposition?
 
 For this is the characteristic of a concept of form!
 
 ### [Ms-102](/ms-102/#62r.6+63r.1) <span class="fac">[62r\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/62r.webp),[63r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/63r.webp)</span>
 
-_All seems_ to be closer to the content of the sentence than to its form. All: things, All: functions, All: relations: It is as if All were a connecting *link* between the concept of the thing, the function etc. and the individual thing, the individual function.
+_All seems_ to be closer to the content of the proposition than to its form. All: things, All: functions, All: relations: It is as if All were a connecting *link* between the concept of the thing, the function etc. and the individual thing, the individual function.
 
 ### [Ms-102](/ms-102/#63r.2) <span class="fac">[63r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/63r.webp)</span>
 
@@ -1772,19 +1781,19 @@ Generality is essentially connected with elementary _form_.
 
 ### [Ms-102](/ms-102/#63r.3) <span class="fac">[63r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/63r.webp)</span>
 
-The word that brings release –?!
+The redeeming word –?!
 
 ### [Ms-102](/ms-102/#63r.4) <span class="fac">[63r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/63r.webp)</span>
 
 21.01.1915
 
-The transition from the general consideration of sentential form: _Infinitely difficult_, _fabulous_.
+The transition from the general consideration of propositional form: _Infinitely difficult_, _fabulous_.
 
 ### [Ms-102](/ms-102/#63r.5+64r.1) <span class="fac">[63r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/63r.webp),[64r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/64r.webp)</span>
 
 22.01.1915
 
-My _whole_ task consists in explaining the essence of the sentence. That is, in specifying the essence of all the facts of which the sentence _is_ a picture.
+My _whole_ task consists in explaining the essence of the proposition. That is, in specifying the essence of all the facts of which the proposition _is_ a picture.
 
 ### [Ms-102](/ms-102/#64r.2) <span class="fac">[64r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/64r.webp)</span>
 
@@ -1798,7 +1807,7 @@ To specify the essence of all being.
 
 23.01.1915
 
-Negation is an operation.
+Denial is an operation.
 
 ### [Ms-102](/ms-102/#64r.5) <span class="fac">[64r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/64r.webp)</span>
 
@@ -1810,9 +1819,11 @@ The word is a probe; some words reach deep, some only a little way.
 
 ### [Ms-102](/ms-102/#64r.7+65r.1) <span class="fac">[64r\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/64r.webp),[65r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/65r.webp)</span>
 
-An operation of course says nothing; only its result does, and this depends on its object.
+An operation of course does not assert anything; only its result does, and this depends on its object.
 
-24.01.1915 The logical pseudo-functions _are_ operations.
+24.01.1915
+
+The logical pseudo-functions _are_ operations.
 
 ### [Ms-102](/ms-102/#65r.2) <span class="fac">[65r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/65r.webp)</span>
 
@@ -1820,11 +1831,11 @@ Only operations can disappear!
 
 ### [Ms-102](/ms-102/#65r.3) <span class="fac">[65r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/65r.webp)</span>
 
-The negative sentence excludes reality.
+The negative proposition excludes reality.
 
 ### [Ms-102](/ms-102/#65r.4) <span class="fac">[65r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/65r.webp)</span>
 
-How can the all-encompassing logic that mirrors the world make use of such particular hooks & manipulations?! Only by all of these linking up together into an _infinitely_ fine network, into the great mirror!
+How can the all-embracing logic which mirrors the world use such special hooks & manipulations?! Only because all these are connected together into an _infinitely_ fine network, to the great mirror!
 
 ### [Ms-102](/ms-102/#65r.5) <span class="fac">[65r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/65r.webp)</span>
 
@@ -1842,17 +1853,17 @@ Language is articulated.
 
 07.02.1915
 
-Musical themes are in a certain sense sentences. Knowledge of the essence of logic will therefore lead to knowledge of the essence of music.
+Musical themes are in a certain sense propositions. Knowledge of the essence of logic will therefore lead to knowledge of the essence of music.
 
 ### [Ms-102](/ms-102/#66r.3) <span class="fac">[66r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/66r.webp)</span>
 
 14.02.1915
 
-If there were mathematical objects – logical constants – then the sentence “I eat 5 plums” would be a proposition of mathematics. Nor is it a proposition of applied mathematics.
+If there were mathematical objects – logical constants – then the proposition “I eat 5 plums” would be a proposition of mathematics. Nor is it a proposition of applied mathematics.
 
 ### [Ms-102](/ms-102/#66r.4) <span class="fac">[66r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/66r.webp)</span>
 
-The sentence must describe its meaning _completely_.
+The proposition must describe its meaning _completely_.
 
 ### [Ms-102](/ms-102/#67r.2) <span class="fac">[67r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/67r.webp)</span>
 
@@ -1862,7 +1873,7 @@ The melody is a kind of tautology; it is complete in itself; it satisfies itself
 
 05.03.1915
 
-Humanity has always surmised that there must be a domain of questions in which the answers – a priori – lie symmetrically arranged and united in a closed, regular structure.
+Humanity has always thought that there must be a sphere of questions in which the answers – a priori – are symmetrical and united into a closed regular structure.
 
 ### [Ms-102](/ms-102/#67r.4) <span class="fac">[67r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/67r.webp)</span>
 
@@ -1872,7 +1883,7 @@ Humanity has always surmised that there must be a domain of questions in which t
 
 06.03.1914
 
-The problems of negation, of disjunction, of True & False – are only reflections of the one great problem in the variously positioned large and small mirrors of philosophy.
+The problems of denial, of disjunction, of True & False – are only mirror-images of the one great problem in the variously positioned large and small mirrors of philosophy.
 
 ### [Ms-102](/ms-102/#68r.2) <span class="fac">[68r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/68r.webp)</span>
 
@@ -1890,7 +1901,7 @@ My difficulty is only an – enormous – difficulty of expression.
 
 18.03.1915
 
-It is clear that the most exact investigation of the sentential sign cannot reveal what it says – but it can reveal what it _can_ say.
+It is clear that the most exact investigation of the propositional sign cannot reveal what it says – but it can reveal what it _can_ say.
 
 ### [Ms-102](/ms-102/#69r.1) <span class="fac">[69r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/69r.webp)</span>
 
@@ -1906,17 +1917,17 @@ The law of causality is not a law but the form of _a_ law.
 
 ### [Ms-102](/ms-102/#69r.3) <span class="fac">[69r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/69r.webp)</span>
 
-“Law of causality” is a generic name. And just as there are in mechanics – say – minimum laws – that of least action, for example – so there is _a_ law of causality in physics, a law of the causal form.
+“Law of Causality” is a class name. And as in mechanics there are, for instance, minimum-laws, such as that of least action, so in physics there is _a_ law of causality, a law of the causality form.
 
 ### [Ms-102](/ms-102/#69r.4+70r.1) <span class="fac">[69r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/69r.webp),[70r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/70r.webp)</span>
 
-Just as people also had an inkling that there must be _a_ “law of least action” before they knew exactly what it said. (Here, as so often, what is a priori turns out to be something purely logical.)
+Just as people also had an inkling that there must be _a_ “law of least action” before they knew exactly how it ran. (Here, as so often, what is a priori turns out to be something purely logical.)
 
 ### [Ms-102](/ms-102/#70r.2) <span class="fac">[70r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/70r.webp)</span>
 
 03.04.1915
 
-The sentence is a measure of the world.
+The proposition is a measure of the world.
 
 ### [Ms-102](/ms-102/#70r.3) <span class="fac">[70r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/70r.webp)</span>
 
@@ -1930,25 +1941,25 @@ That “a” _can_ stand for a & “b” _can_ stand for b when “a” stands i
 
 05.04.1915
 
-A sentence is not a jumble of words.
+The proposition is not a mixture of words.
 
 ### [Ms-102](/ms-102/#71r.3) <span class="fac">[71r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/71r.webp)</span>
 
 10.04.1915
 
-Nor is a melody a jumble of tones, contrary to what all unmusical people believe.
+Nor is a melody a mixture of tones, contrary to what all unmusical people believe.
 
 ### [Ms-102](/ms-102/#71r.4) <span class="fac">[71r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/71r.webp)</span>
 
 12.04.1915
 
-I _can_ _not_ get from the essence of the sentence to the individual logical operations!!!
+I _can_ _not_ get from the essence of the proposition to the individual logical operations!!!
 
 ### [Ms-102](/ms-102/#71r.5+72r.1) <span class="fac">[71r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/71r.webp),[72r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/72r.webp)</span>
 
 15.04.1915
 
-I simply cannot make out in what respect the sentence is the _picture_ of the state of affairs! I am almost ready to give up all my efforts. — ——
+I simply cannot make out in what respect the proposition is the _picture_ of the state of affairs! I am almost ready to give up all my efforts. — ——
 
 ### [Ms-102](/ms-102/#72r.2) <span class="fac">[72r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/72r.webp)</span>
 
@@ -1958,7 +1969,7 @@ Description too is, as it were, an operation whose base is its means of descript
 
 ### [Ms-102](/ms-102/#72r.3) <span class="fac">[72r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/72r.webp)</span>
 
-The sign “Not” is the class of all negating signs.
+The sign “Not” is the class of all denying signs.
 
 ### [Ms-102](/ms-102/#72r.4) <span class="fac">[72r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/72r.webp)</span>
 
@@ -1968,15 +1979,15 @@ The subjective universe.
 
 ### [Ms-102](/ms-102/#72r.5+73r.1) <span class="fac">[72r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/72r.webp),[73r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/73r.webp)</span>
 
-Instead of carrying out the logical operations within the sentence on its constituent sentences, we can also correlate _marks_ with them and operate with these. Then with _one_ sentence-picture there is correlated a constellation of marks connected with it in the most complicated way.
+Instead of carrying out the logical operations within the proposition on its constituent propositions, we can also co-ordinate _marks_ with them and operate with these. Then with _one_ propositional picture there is co-ordinated a constellation of marks connected with it in the most complicated way.
 
-<img class="math math-block-part" src="../math/ada027157276694f.svg" alt="(\stack{aRb}{p},\ " style="width:2.905em;height:2.371em;vertical-align:-0.962em"><img class="math math-block-part" src="../math/2ba0b3aaadd5ceff.svg" alt="\stack{cSd}{q},\ " style="width:2.370em;height:2.371em;vertical-align:-0.962em"><img class="math math-block-part" src="../math/7af1a1d83304527a.svg" alt="\stack{\varphi e}{r})\ ((p\vee" style="width:4.493em;height:1.853em;vertical-align:-0.695em"><img class="math math-block-part" src="../math/71630c22133d0b38.svg" alt="q)\cdot" style="width:1.611em;height:0.940em;vertical-align:-0.276em"><img class="math math-block-part" src="../math/2fd50930d28f27f0.svg" alt="r:\supset:" style="width:2.223em;height:0.600em;vertical-align:-0.050em"><img class="math math-block-part" src="../math/15a967fe3c4fcdcf.svg" alt="q\cdot r\equiv" style="width:2.892em;height:0.776em;vertical-align:-0.276em"><img class="math math-block-part" src="../math/dac199db5ff377af.svg" alt="p\vee r)" style="width:2.517em;height:0.940em;vertical-align:-0.276em">
+<img class="math math-block-part" src="../math/102,73r-1.svg" alt="(\stack{aRb}{p},\ " style="width:2.905em;height:2.371em;vertical-align:-0.962em"><img class="math math-block-part" src="../math/102,73r-2.svg" alt="\stack{cSd}{q},\ " style="width:2.370em;height:2.371em;vertical-align:-0.962em"><img class="math math-block-part" src="../math/102,73r-3.svg" alt="\stack{\varphi e}{r})\ ((p\vee" style="width:4.493em;height:1.853em;vertical-align:-0.695em"><img class="math math-block-part" src="../math/102,73r-4.svg" alt="q)\cdot" style="width:1.611em;height:0.940em;vertical-align:-0.276em"><img class="math math-block-part" src="../math/102,73r-5.svg" alt="r:\supset:" style="width:2.223em;height:0.600em;vertical-align:-0.050em"><img class="math math-block-part" src="../math/102,73r-6.svg" alt="q\cdot r\equiv" style="width:2.892em;height:0.776em;vertical-align:-0.276em"><img class="math math-block-part" src="../math/102,73r-7.svg" alt="p\vee r)" style="width:2.517em;height:0.940em;vertical-align:-0.276em">
 
 ### [Ms-102](/ms-102/#73r.2) <span class="fac">[73r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/73r.webp)</span>
 
 18.04.1915
 
-The transition from p to ~p is _not_ characteristic of the operation of negation. (The _best proof_: it also leads from ~p to p.)
+The transition from p to ~p is _not_ characteristic of the operation of denial. (The _best proof_: it also leads from ~p to p.)
 
 ### [Ms-102](/ms-102/#73r.3) <span class="fac">[73r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/73r.webp)</span>
 
@@ -1988,15 +1999,15 @@ What is mirrored in language I cannot express with it.
 
 23.04.1915
 
-We do not believe a priori in a conservation law; rather, we _know_ a priori that its logical form is possible.
+We do not believe a priori in a law of conservation, but we _know_ a priori the possibility of its logical form.
 
 ### [Ms-102](/ms-102/#74r.2) <span class="fac">[74r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/74r.webp)</span>
 
-All those propositions that are certain a priori, such as the principle of sufficient reason, the principle of continuity in nature, etc. etc., are all a priori insights into the possible ways of giving form to the propositions of science.
+All those propositions that are certain a priori, such as the principle of sufficient reason, the principle of continuity in nature, etc. etc., all these are a priori insights into the possible ways of giving form to the propositions of science.
 
 ### [Ms-102](/ms-102/#74r.3+75r.1) <span class="fac">[74r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/74r.webp),[75r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/75r.webp)</span>
 
-“Ockham’s maxim” is _of course_ not an arbitrary rule, nor one justified by its practical success. It says that unnecessary sign-units mean nothing.
+“Occam’s razor” is, _of course_, not an arbitrary rule nor one justified by its practical success. It says that unnecessary sign-units mean nothing.
 
 ### [Ms-102](/ms-102/#75r.2) <span class="fac">[75r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/75r.webp)</span>
 
@@ -2006,7 +2017,7 @@ It is clear that signs that serve the same purpose are logically identical. The 
 
 24.04.1915
 
-In logic (mathematics), process & result are equivalent. (Hence no surprises.)
+In logic (mathematics), process & result are equivalent. (Therefore no surprises.)
 
 ### [Ms-102](/ms-102/#75r.4+76r.1) <span class="fac">[75r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/75r.webp),[76r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/76r.webp)</span>
 
@@ -2016,7 +2027,7 @@ Since language stands in _internal_ relations to the world, _it_ and these relat
 
 ### [Ms-102](/ms-102/#76r.2) <span class="fac">[76r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/76r.webp)</span>
 
-But cannot any so-called thing be correlated with any such thing in one and the same way? It is quite clear, for example, that we feel – and use – the words of language as logically equivalent units.
+But cannot any so-called thing be co-ordinated with any such thing in one and the same way? It is quite clear, for example, that we feel – and use – the words of language as logically equivalent units.
 
 ### [Ms-102](/ms-102/#76r.3) <span class="fac">[76r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/76r.webp)</span>
 
@@ -2028,13 +2039,13 @@ It is clear: neither a pencil stroke nor a steamship is simple. Is there really 
 
 ### [Ms-102](/ms-102/#77r.2) <span class="fac">[77r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/77r.webp)</span>
 
-“Laws” such as the principle of sufficient reason, etc., deal with the grid, not with what the grid describes.
+“Laws”, like the principle of sufficient reason, etc., treat of the network and not of what the network describes.
 
 ### [Ms-102](/ms-102/#77r.3) <span class="fac">[77r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/77r.webp)</span>
 
 26.04.1915
 
-It must be through generality that the sentences in common use acquire their simple character.
+It must be through generality that the propositions in common use acquire their simple character.
 
 ### [Ms-102](/ms-102/#77r.4) <span class="fac">[77r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/77r.webp)</span>
 
@@ -2042,13 +2053,13 @@ We must recognize _how_ language takes care of itself.
 
 ### [Ms-102](/ms-102/#77r.5+78r.1) <span class="fac">[77r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/77r.webp),[78r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/78r.webp)</span>
 
-The sentence that deals with the “complex” stands in an internal relation to the sentence that deals with its constituent.
+The proposition about the “complex” stands in internal relation to the proposition about its constituent part.
 
 ### [Ms-102](/ms-102/#78r.2) <span class="fac">[78r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/78r.webp)</span>
 
 27.04.1915
 
-Free will consists in the fact that future events _can_ not be _known_ now. We could know them only if causality were an _internal_ necessity – like that of logical inference, for example. – The connection between knowledge & what is known is _that_ of logical necessity.
+The freedom of the will consists in the fact that future events _cannot_ be _known_ now. We could only know them if causality were an _inner_ necessity – like that of logical deduction, for instance. – The connexion of knowledge & what is known is _that_ of logical necessity.
 
 ### [Ms-102](/ms-102/#78r.3) <span class="fac">[78r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/78r.webp)</span>
 
@@ -2062,11 +2073,11 @@ Not being correct is akin to non-identity.
 
 ### [Ms-102](/ms-102/#79r.2) <span class="fac">[79r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/79r.webp)</span>
 
-The operation of negating does not consist in, say, prefixing ~, but in the class of all negating operations.
+The operation of denying does not consist in, say, prefixing ~, but in the class of all denying operations.
 
 ### [Ms-102](/ms-102/#79r.3) <span class="fac">[79r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/79r.webp)</span>
 
-But what properties does this ideal negating operation actually have, then?
+But what properties does this ideal denying operation actually have, then?
 
 ### [Ms-102](/ms-102/#79r.4) <span class="fac">[79r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/79r.webp)</span>
 
@@ -2080,7 +2091,7 @@ Does the sign p.q also belong among those that affirm p? – Is p one of the sig
 
 ### [Ms-102](/ms-102/#80r.2) <span class="fac">[80r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/80r.webp)</span>
 
-Can one put it this way: All signs that do _not_ affirm p, are _not_ affirmed by p and do _not_ contain p as a tautology or contradiction, all these signs negate p.
+Can one put it this way: All signs that do _not_ affirm p, are _not_ affirmed by p and do _not_ contain p as a tautology or contradiction, all these signs deny p.
 
 ### [Ms-102](/ms-102/#80r.3) <span class="fac">[80r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/80r.webp)</span>
 
@@ -2096,7 +2107,7 @@ The occurrence of an _operation_ alone can _of course_ say nothing!
 
 ### [Ms-102](/ms-102/#81r.2) <span class="fac">[81r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/81r.webp)</span>
 
-p is affirmed by all sentences from which it follows. Every sentence that contradicts p negates p.
+p is affirmed by all propositions from which it follows. Every proposition that contradicts p denies p.
 
 ### [Ms-102](/ms-102/#81r.3) <span class="fac">[81r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/81r.webp)</span>
 
@@ -2106,11 +2117,11 @@ That p․~p is a contradiction shows that ~p contradicts p.
 
 ### [Ms-102](/ms-102/#81r.4) <span class="fac">[81r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/81r.webp)</span>
 
-Scepticism is _not_ irrefutable but _obviously nonsensical_ when it seeks to doubt where no question can be asked.
+Scepticism is _not_ irrefutable, but _palpably nonsensical_, if it would doubt where a question cannot be asked.
 
 ### [Ms-102](/ms-102/#81r.5+82r.1) <span class="fac">[81r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/81r.webp),[82r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/82r.webp)</span>
 
-For doubt can exist only where there is a question; a question can exist only where there is an answer, and an answer only where something _can_ be _said_.
+For doubt can only exist where there is a question; a question can only exist where there is an answer, and this only where something _can_ be _said_.
 
 ### [Ms-102](/ms-102/#82r.2) <span class="fac">[82r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/82r.webp)</span>
 
@@ -2132,7 +2143,7 @@ Russell’s method in his “Scientific Method in Philosophy” is positively a 
 
 02.05.1915
 
-The class of all signs that affirm both p and q is the sign for p.q. The class of all signs that affirm either p or q is the sentence “p⌵q”.
+The class of all signs that affirm both p and q is the sign for p.q. The class of all signs that affirm either p or q is the proposition “p⌵q”.
 
 ### [Ms-102](/ms-102/#83r.3) <span class="fac">[83r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/83r.webp)</span>
 
@@ -2152,7 +2163,7 @@ One thus thinks of propositions as classes of signs – the propositions “p”
 
 04.05.1915
 
-The so-called law of induction cannot in any case be a logical law, for it is evidently a proposition.
+The so-called law of induction cannot in any case be a logical law, for it is obviously a proposition.
 
 ### [Ms-102](/ms-102/#84r.4+85r.1) <span class="fac">[84r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/84r.webp),[85r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/85r.webp)</span>
 
@@ -2162,7 +2173,7 @@ The class of all propositions of the form F(x) is the proposition (x) φx.
 
 05.05.1915
 
-Is there such a thing as the general sentential form?
+Is there such a thing as the general form of proposition?
 
 Yes, if what is meant by it is the one “logical constant”!
 
@@ -2174,11 +2185,11 @@ Again and again the question “Are there simple things?” seems to have a sens
 
 06.05.1915
 
-One would try in vain to express the pseudo-sentence “are there simple things?” in the signs of the concept-script.
+One would try in vain to express the pseudo-proposition “are there simple things?” in signs of logical symbolism.
 
 ### [Ms-102](/ms-102/#86r.1) <span class="fac">[86r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/86r.webp)</span>
 
-It is surely clear that I have a concept of the thing, of simple correlation, before me when I think about this matter. But how do I imagine what is simple? Here all I can ever say is “‘x’ has meaning”. – Here is a great riddle!
+It is surely clear that I have a concept of the thing, of simple co-ordination, before me when I think about this matter. But how do I imagine what is simple? Here all I can ever say is “‘x’ has meaning”. – Here is a great riddle!
 
 ### [Ms-102](/ms-102/#86r.2) <span class="fac">[86r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/86r.webp)</span>
 
@@ -2196,7 +2207,7 @@ But what does a uniformly coloured part of my visual image consist of, for examp
 
 ### [Ms-102](/ms-102/#87r.2) <span class="fac">[87r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/87r.webp)</span>
 
-Even if the sentences we use all contain generalizations, the prototypes of the constituents of their special cases must still occur in them. So the question remains how we arrive at those prototypes.
+Even if the propositions we use all contain generalizations, the prototypes of the constituents of their special cases must still occur in them. So the question remains how we arrive at those prototypes.
 
 ### [Ms-102](/ms-102/#87r.3+88r.1) <span class="fac">[87r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/87r.webp),[88r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/88r.webp)</span>
 
@@ -2212,11 +2223,11 @@ A question: Can we do without simple objects in _logic_?
 
 ### [Ms-102](/ms-102/#88r.3+89r.1) <span class="fac">[88r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/88r.webp),[89r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/89r.webp)</span>
 
-_Obviously_ sentences are possible that contain no simple signs, i.e. no signs that have a meaning directly. And these really are _sentences_ that have a sense, and the definitions of their constituents need not stand alongside them either.
+_Obviously_ propositions are possible that contain no simple signs, i.e. no signs that have a meaning directly. And these really are _propositions_ that have a sense, and the definitions of their constituents need not stand alongside them either.
 
 ### [Ms-102](/ms-102/#89r.2) <span class="fac">[89r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/89r.webp)</span>
 
-It is surely clear that constituents of our sentences can be broken down by means of definitions, and must be, if we want to get closer to the actual structure of the sentence. _In any case, then, there is a process of analysis_. And can one not now ask whether this process eventually comes to an end? And if so: What will the end be??
+It is surely clear that constituents of our propositions can be broken down by means of definitions, and must be, if we want to get closer to the actual structure of the proposition. _In any case, then, there is a process of analysis_. And can one not now ask whether this process eventually comes to an end? And if so: What will the end be??
 
 ### [Ms-102](/ms-102/#89r.3+90r.1) <span class="fac">[89r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/89r.webp),[90r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/90r.webp)</span>
 
@@ -2224,51 +2235,53 @@ If it is true that every defined sign designates via its definitions, then presu
 
 ### [Ms-102](/ms-102/#90r.2) <span class="fac">[90r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/90r.webp)</span>
 
-The analysed sentence speaks of more than the unanalysed one.
+The analysed proposition speaks of more than the unanalysed one.
 
 ### [Ms-102](/ms-102/#90r.3) <span class="fac">[90r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/90r.webp)</span>
 
-Analysis makes the sentence more complicated than it was, but cannot & must not make it more complicated than its meaning was to begin with.
+Analysis makes the proposition more complicated than it was, but cannot & must not make it more complicated than its meaning was to begin with.
 
 ### [Ms-102](/ms-102/#90r.4) <span class="fac">[90r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/90r.webp)</span>
 
-If the sentence is exactly as complex as its meaning, then it is _fully_ analysed.
+If the proposition is exactly as complex as its meaning, then it is _fully_ analysed.
 
 ### [Ms-102](/ms-102/#90r.5) <span class="fac">[90r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/90r.webp)</span>
 
-But the meaning of our sentences is not infinitely complicated.
+But the meaning of our propositions is not infinitely complicated.
 
 ### [Ms-102](/ms-102/#91r.1) <span class="fac">[91r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/91r.webp)</span>
 
-The sentence is the picture of the facts. I can devise different pictures of a fact. (The logical operations serve this purpose.) But what is characteristic of the _fact_ in these pictures will be the same in all of them and will not depend on me.
+The proposition is the picture of the facts. I can devise different pictures of a fact. (The logical operations serve this purpose.) But what is characteristic of the _fact_ in these pictures will be the same in all of them and will not depend on me.
 
 ### [Ms-102](/ms-102/#91r.2) <span class="fac">[91r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/91r.webp)</span>
 
-With the class of signs for the sentence “p”, the class “~p” etc. etc. is already given. As it must be.
+With the class of signs for the proposition “p”, the class “~p” etc. etc. is already given. As it must be.
 
 ### [Ms-102](/ms-102/#91r.3+92r.1) <span class="fac">[91r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/91r.webp),[92r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/92r.webp)</span>
 
-_But_ does this not already presuppose that the class of all sentences is given to us? And how do we arrive at _it_?
+_But_ does this not already presuppose that the class of all propositions is given to us? And how do we arrive at _it_?
 
 ### [Ms-102](/ms-102/#92r.2) <span class="fac">[92r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/92r.webp)</span>
 
 10.05.1915
 
-11.05.1915 Is the logical sum of two tautologies a tautology in the first sense? Is there really the duality: tautology – contradiction?
+11.05.1915
+
+Is the logical sum of two tautologies a tautology in the first sense? Is there really the duality: tautology – contradiction?
 
 ### [Ms-102](/ms-102/#92r.3) <span class="fac">[92r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/92r.webp)</span>
 
-Our simple _is_: the simplest thing we know. – The simplest thing that our analysis can reach – it need only appear as a prototype, as a variable in our sentences – _this_ is the simple that we mean and are looking for.
+Our simple _is_: the simplest thing we know. – The simplest thing that our analysis can reach – it need only appear as a prototype, as a variable in our propositions – _this_ is the simple that we mean and are looking for.
 
 ### [Ms-102](/ms-102/#93r.1) <span class="fac">[93r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/93r.webp)</span>
 
 12.05.1915
 
-The general concept of depiction and _that_ of coordinates.
+The general concept of depiction and _that_ of co-ordinates.
 
 ### [Ms-102](/ms-102/#93r.2) <span class="fac">[93r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/93r.webp)</span>
 
-Supposing the expression “~(∃x) x = x” were a sentence, namely something like “There are no things”, it would be very surprising that, in order to express this sentence in symbols, we should have to use a relation ( = ) that the sentence does not really speak of at all.
+Supposing the expression “~⁠(∃x) x = x” were a proposition, namely something like “There are no things”, it would be very surprising that, in order to express this proposition in symbols, we should have to use a relation ( = ) that the proposition does not really speak of at all.
 
 ### [Ms-102](/ms-102/#93r.3) <span class="fac">[93r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/93r.webp)</span>
 
@@ -2312,15 +2325,15 @@ The old problem of complex and fact!
 
 15.05.1915
 
-The theory of complexes finds expression in sentences like this: “If a sentence is true, then something exists”; there seems to be a difference between the fact that the sentence expresses: a stands in the relation R to b, and the complex: _a in the relation R to b_, which is precisely what “exists” if that sentence is true. It seems as though we could _designate_ this something, and do so with a genuine “composite sign”. – The feelings expressed in these sentences are quite natural and unaffected; so there must be a truth underlying them. But which one?
+The theory of complexes finds expression in propositions like this: “If a proposition is true, then something exists”; there seems to be a difference between the fact that the proposition expresses: a stands in the relation R to b, and the complex: _a in the relation R to b_, which is precisely what “exists” if that proposition is true. It seems as though we could _designate_ this something, and do so with a genuine “composite sign”. – The feelings expressed in these propositions are quite natural and unaffected; so there must be a truth underlying them. But which one?
 
 ### [Ms-102](/ms-102/#97r.3) <span class="fac">[97r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/97r.webp)</span>
 
-This much is clear: a complex can be given only by its description; and this will be correct or not.
+This much is clear: a complex can only be given by its description; and this will either be right or wrong.
 
 ### [Ms-102](/ms-102/#97r.4) <span class="fac">[97r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/97r.webp)</span>
 
-The sentence that speaks of a complex will, if the complex does not exist, be simply false, not nonsensical!
+The proposition in which there is mention of a complex, if this does not exist, will not be nonsensical but simply false!
 
 ### [Ms-102](/ms-102/#97r.5+98r.1) <span class="fac">[97r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/97r.webp),[98r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/98r.webp)</span>
 
@@ -2330,17 +2343,19 @@ When I see space, do I see all its points?
 
 ### [Ms-102](/ms-102/#98r.2) <span class="fac">[98r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/98r.webp)</span>
 
-One can no more represent in language something “that contradicts logic” than one can represent in geometry, by its coordinates, a figure that contradicts the laws of space, or, say, give the coordinates of a point that does not exist.
+To present in language anything which “contradicts logic” is as impossible as in geometry to present by its co-ordinates a figure which contradicts the laws of space, or, say, to give the co-ordinates of a point which does not exist.
 
 ### [Ms-102](/ms-102/#98r.3+99r.1) <span class="fac">[98r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/98r.webp),[99r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/99r.webp)</span>
 
-If there were sentences that asserted the existence of prototypes, they would be unique and a kind of “logical sentences”, and the number of these sentences would give logic an impossible reality. There would be co-ordination in logic.
+If there were propositions that asserted the existence of prototypes, they would be unique and a kind of “logical propositions”, and the number of these propositions would give logic an impossible reality. There would be co-ordination in logic.
 
 ### [Ms-102](/ms-102/#99r.2) <span class="fac">[99r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/99r.webp)</span>
 
 17.05.1915
 
-18.05.1915 The possibility of all similes, of the whole pictorial character of our way of expressing ourselves, rests on the logic of depiction.
+18.05.1915
+
+The possibility of all similes, of all the imagery of our language, rests on the logic of representation.
 
 ### [Ms-102](/ms-102/#99r.3+100r.1) <span class="fac">[99r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/99r.webp),[100r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/100r.webp)</span>
 
@@ -2364,13 +2379,13 @@ A complex is, after all, a thing!
 
 21.05.1915
 
-We can, to be sure, represent spatially a situation that would run counter to the laws of physics, but not one that would run counter to the laws of geometry.
+We could present spatially a situation which contradicted the laws of physics, but not one which contradicted the laws of geometry.
 
 ### [Ms-102](/ms-102/#101r.2) <span class="fac">[101r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/101r.webp)</span>
 
 22.05.1915
 
-The mathematical notation for infinite series such as <img class="math math-inline math-stacked" src="../math/f7c97e70028b3c7f.svg" alt="\text{„}1+" style="width:2.204em;height:0.847em;vertical-align:-0.153em"><img class="math math-inline math-stacked" src="../math/cbfbd624f2007189.svg" alt="\frac{x}{1!}+" style="width:2.195em;height:1.083em;vertical-align:-0.349em"><img class="math math-inline math-stacked" src="../math/6e485f9c661c95d4.svg" alt="\frac{x^{2}}{2!}+....\text{”}" style="width:4.029em;height:1.344em;vertical-align:-0.348em"> _with the dots_ is an example of that extended generality. A law is given, and the terms that are written down serve as an illustration.
+The mathematical notation for infinite series such as <img class="math math-inline" src="../math/ms-102-101r-series.svg" alt="\text{„}1+\frac{x}{1!}+\frac{x^{2}}{2!}+....\text{”}" style="width:8.428em;height:1.344em;vertical-align:-0.348em"> _with the dots_ is an example of that extended generality. A law is given, and the terms that are written down serve as an illustration.
 
 Thus one could write “f(x).f(y) ‥‥” instead of (x) fx.
 
@@ -2402,11 +2417,11 @@ Do we not have just that feeling of a simple relation which we always have in mi
 
 ### [Ms-102](/ms-102/#103r.2) <span class="fac">[103r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/103r.webp)</span>
 
-Suppose the complex object is this book. Let it be called “A”. Then surely the occurrence of “A” in the sentence indicates the occurrence of the book in the fact. _Even in analysis it does not resolve itself arbitrarily, so that, say, it would resolve quite differently in each sentential structure._ –
+Suppose the complex object is this book. Let it be called “A”. Then surely the occurrence of “A” in the proposition indicates the occurrence of the book in the fact. _Even in the analysis it is not arbitrarily resolved, in such a way that its resolution would be entirely different in every propositional structure._ –
 
 ### [Ms-102](/ms-102/#103r.3+104r.1) <span class="fac">[103r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/103r.webp),[104r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/104r.webp)</span>
 
-And just as the occurrence of the name of a thing in different sentences does, so the occurrence of the name of composite objects shows that a form and a content are shared.
+And just as the occurrence of the name of a thing in different propositions does, so the occurrence of the name of composite objects shows that a form and a content are shared.
 
 ### [Ms-102](/ms-102/#104r.2) <span class="fac">[104r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/104r.webp)</span>
 
@@ -2422,13 +2437,13 @@ Even if a turn of phrase is nonsensical, one can still use it – see the last r
 
 ### [Ms-102](/ms-102/#105r.2) <span class="fac">[105r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/105r.webp)</span>
 
-In the book “The World I Found”, it would also be necessary to report on my body and to say which limbs are subject to my will, etc. For this is a method of isolating the subject, or rather of showing that in an important sense there is no subject: it is the one thing that could _not_ be spoken of in this book. –
+In the book “The world which I found”, I should also have to report on my body and say which members obey my will, etc. This is a method of isolating the subject or rather of showing that in an important sense there is no subject: that is to say, of it alone in this book mention could _not_ be made. –
 
 ### [Ms-102](/ms-102/#105r.3+106r.1) <span class="fac">[105r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/105r.webp),[106r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/106r.webp)</span>
 
 24.05.1915
 
-Although we do not know simple objects from direct perception, we _do_ know complex objects from direct perception; we know from direct perception that they are complex. – And that they must ultimately consist of simple things? We take, for example, a part out of our visual field, and see that it is still complex, that a part of it is still complex but already simpler, and so on. –
+Although we do not know simple objects from direct perception, we _know_ complex objects from direct perception; we know from direct perception that they are complex. – And that they must ultimately consist of simple things? We take, for example, a part out of our visual field, and see that it is still complex, that a part of it is still complex but already simpler, and so on. –
 
 ### [Ms-102](/ms-102/#106r.2) <span class="fac">[106r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/106r.webp)</span>
 
@@ -2450,13 +2465,13 @@ Does the visual image of a minimum visibile really appear to us indivisible? Wha
 
 ### [Ms-102](/ms-102/#107r.3+108r.1) <span class="fac">[107r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/107r.webp),[108r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/108r.webp)</span>
 
-The urge towards the mystical comes from the failure of science to satisfy our wishes. We _feel_ that even when all _possible_ scientific questions have been answered, _our problem has not yet even been_ _touched_. Of course, there is then simply no question left; and that is precisely the answer.
+The urge towards the mystical comes from the failure of science to satisfy our wishes. We _feel_ that even if all _possible_ scientific questions be answered, _our problem has still not been_ _touched at all_. Of course there is then no question left, and just this is the answer.
 
 ### [Ms-102](/ms-102/#108r.2) <span class="fac">[108r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/108r.webp)</span>
 
-The tautology is affirmed by _every_ sentence; the contradiction is negated by every sentence. (After all, one could append any _one_ tautology to any sentence with “and”, without altering its sense, and likewise the negation of a contradiction.)
+The tautology is affirmed by _every_ proposition; the contradiction is denied by every proposition. (After all, one could append any _one_ tautology to any proposition with “and”, without altering its sense, and likewise the denial of a contradiction.)
 
-And “without altering its sense” means: without altering what is _essential_ in the sign itself. For one cannot alter the _sign_ without altering its sense.
+And “without altering its sense” means: without altering what is _essential_ in the sign itself. For; one cannot alter the _sign_ without altering its sense.
 
 ### [Ms-102](/ms-102/#109r.1) <span class="fac">[109r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/109r.webp)</span>
 
@@ -2466,29 +2481,29 @@ And “without altering its sense” means: without altering what is _essential_
 
 26.05.1915
 
-But how am I now to explain the general essence of the _sentence_? We can presumably say: everything that is the case (or is not) can be depicted by a sentence. But here we have the expression “_to be the case_”! It is just as problematic.
+But how am I now to explain the general essence of the _proposition_? We can presumably say: everything that is the case (or is not) can be depicted by a proposition. But here we have the expression “_to be the case_”! It is just as problematic.
 
 ### [Ms-102](/ms-102/#109r.3) <span class="fac">[109r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/109r.webp)</span>
 
-The objects form the counterpart to the sentence.
+The objects form the counterpart to the proposition.
 
 ### [Ms-102](/ms-102/#109r.4) <span class="fac">[109r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/109r.webp)</span>
 
-I can only _name_ the objects. Signs stand for them.
+Objects I can only _name_. Signs represent them.
 
 ### [Ms-102](/ms-102/#110r.1) <span class="fac">[110r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/110r.webp)</span>
 
 27.05.1915
 
-I can only speak _of_ them; I cannot speak them.
+I can only speak _of_ them; I cannot assert them.
 
 ### [Ms-102](/ms-102/#110r.2) <span class="fac">[110r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/110r.webp)</span>
 
-“But could there not be something that cannot be expressed by a _sentence_ (and is not an object either)?” Then it simply could not be expressed by _language_; nor can we _ask_ about it.
+“But could there not be something that cannot be expressed by a _proposition_ (and is not an object either)?” Then it simply could not be expressed by _language_; nor can we _ask_ about it.
 
 ### [Ms-102](/ms-102/#110r.3+111r.1) <span class="fac">[110r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/110r.webp),[111r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/111r.webp)</span>
 
-What if there is something outside the _facts_? Something our sentences are unable to express? But there we have, for example, the _things_, _and we feel no desire at all_ to express them in sentences. What cannot be expressed we do not express –. And how are we to _ask_ whether _what_ cannot be _expressed_ can be expressed?
+What if there is something outside the _facts_? Something our propositions are unable to express? But there we have, for example, the _things_, _and we feel no desire at all_ to express them in propositions. What cannot be expressed we do not express –. And how are we to _ask_ whether _what_ cannot be _expressed_ can be expressed?
 
 ### [Ms-102](/ms-102/#111r.2) <span class="fac">[111r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/111r.webp)</span>
 
@@ -2498,11 +2513,11 @@ _Is there no domain outside the facts_?
 
 28.05.1915
 
-“Composite sign” and “sentence” _have the same meaning_.
+“Composite sign” and “proposition” _have the same meaning_.
 
 ### [Ms-102](/ms-102/#111r.4) <span class="fac">[111r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/111r.webp)</span>
 
-Is it a tautology to say that _language_ consists of _sentences_? It seems the answer is _yes_.
+Is it a tautology to say that _language_ consists of _propositions_? It seems the answer is _yes_.
 
 ### [Ms-102](/ms-102/#111r.5+112r.1) <span class="fac">[111r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/111r.webp),[112r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/112r.webp)</span>
 
@@ -2516,7 +2531,7 @@ Suppose music were such a way of expressing oneself: then it is in any case char
 
 ### [Ms-102](/ms-102/#112r.3) <span class="fac">[112r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/112r.webp)</span>
 
-I myself write down only _sentences_ here. And why?
+I myself write down only _propositions_ here. And why?
 
 ### [Ms-102](/ms-102/#112r.4) <span class="fac">[112r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/112r.webp)</span>
 
@@ -2528,15 +2543,15 @@ _How_ is language unique?
 
 Words are like the skin on deep water.
 
-It is clear that asking what a sentence is comes to the same thing as asking what a fact is – or a complex.
+It is clear that asking what a proposition is comes to the same thing as asking what a fact is – or a complex.
 
 ### [Ms-102](/ms-102/#113r.2) <span class="fac">[113r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/113r.webp)</span>
 
-And why should one not say: “There are complexes; one can name them with names or depict them by sentences”?
+And why should one not say: “There are complexes; one can name them with names or depict them by propositions”?
 
 ### [Ms-102](/ms-102/#113r.3) <span class="fac">[113r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/113r.webp)</span>
 
-The name of a complex functions in a sentence like the name of an object that I know only through a _description_. – The sentence that depicts it functions as the description.
+The name of a complex functions in a proposition like the name of an object that I know only through a _description_. – The proposition that depicts it functions as the description.
 
 ### [Ms-102](/ms-102/#114r.1) <span class="fac">[114r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/114r.webp)</span>
 
@@ -2574,7 +2589,7 @@ Could one then get by without names?? Presumably not.
 
 ### [Ms-102](/ms-102/#117r.1) <span class="fac">[117r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/117r.webp)</span>
 
-Names are necessary for a statement that _this_ thing has _that_ property, and so on. They link the sentential form to quite particular objects. And if the general description of the world is like a template of the world, then the names nail it to the world so that it coincides with it everywhere.
+Names are necessary for a statement that _this_ thing has _that_ property, and so on. They link the propositional form to quite particular objects. And if the general description of the world is like a template of the world, then the names nail it to the world so that it coincides with it everywhere.
 
 ### [Ms-102](/ms-102/#117r.2) <span class="fac">[117r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/117r.webp)</span>
 
@@ -2592,15 +2607,15 @@ But the fog disperses and the goal is still not in sight!
 
 02.06.1915
 
-I said: “A tautology is affirmed by _every_ sentence”; but that does not yet say why it is not a _sentence_. Does that already say _why_ a sentence cannot be affirmed by p _and_ by ~p?!
+I said: “A tautology is affirmed by _every_ proposition”; but that does not yet say why it is not a _proposition_. Does that already say _why_ a proposition cannot be affirmed by p _and_ by ~p?!
 
 ### [Ms-102](/ms-102/#118r.3) <span class="fac">[118r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/118r.webp)</span>
 
-For my theory does not really bring out that a sentence _must_ have two poles.
+For my theory does not really bring out that a proposition _must_ have two poles.
 
 ### [Ms-102](/ms-102/#119r.1) <span class="fac">[119r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/119r.webp)</span>
 
-For I would now have to find, in the terminology of this theory, an expression for _how much a sentence says._ And it would then have to emerge that tautologies say _nothing_.
+For I would now have to find, in the terminology of this theory, an expression for _how much a proposition says._ And it would then have to emerge that tautologies say _nothing_.
 
 ### [Ms-102](/ms-102/#119r.2) <span class="fac">[119r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/119r.webp)</span>
 
@@ -2614,35 +2629,35 @@ It exists in any case; and our theory _must_ be able to give expression to it.
 
 03.06.1915
 
-One could presumably say: _The_ sentence that says most is the one from which most follows.
+One could presumably say: _The_ proposition that says most is the one from which most follows.
 
 ### [Ms-102](/ms-102/#119r.5+120r.1) <span class="fac">[119r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/119r.webp),[120r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/120r.webp)</span>
 
-Could one say: “from which the greatest number of mutually independent sentences follow”?
+Could one say: “from which the greatest number of mutually independent propositions follow”?
 
 ### [Ms-102](/ms-102/#120r.2) <span class="fac">[120r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/120r.webp)</span>
 
-But does it not go like this?: If p follows from q, but q does not follow from p, then q says more than p. Now nothing at all follows from a tautology. – But it follows from every sentence. The analogous thing holds for its opposite.
+But does it not go like this?: If p follows from q, but q does not follow from p, then q says more than p. Now nothing at all follows from a tautology. – But it follows from every proposition. The analogous thing holds for its opposite.
 
 ### [Ms-102](/ms-102/#120r.3+121r.1) <span class="fac">[120r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/120r.webp),[121r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/121r.webp)</span>
 
-But how so! Would not the contradiction then be the sentence that says most? After all, from “p․~p” follows not only “p” but also “~p”! Every sentence follows from them and they follow from none!? But surely I can infer nothing from a contradiction precisely because it is a contradiction! But if the contradiction is the class of _all sentences_, then the tautology becomes what all classes of sentences that have nothing in common have in common, and vanishes altogether. Thus “p⌵~p” would only appear to be a sign. In reality, however, the dissolution of the sentence.
+But how so! Would not the contradiction then be the proposition that says most? After all, from “p․~p” follows not only “p” but also “~p”! Every proposition follows from them and they follow from none!? But surely I can infer nothing from a contradiction precisely because it is a contradiction! But if the contradiction is the class of _all propositions_, then the tautology becomes what all classes of propositions that have nothing in common have in common, and vanishes altogether. Thus “p⌵~p” would only appear to be a sign. In reality, however, the dissolution of the proposition.
 
 ### [Ms-102](/ms-102/#121r.2+122r.1) <span class="fac">[121r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/121r.webp),[122r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/122r.webp)</span>
 
-The tautology vanishes, so to speak, within all sentences, the contradiction outside all sentences.
+The tautology vanishes, so to speak, within all propositions, the contradiction outside all propositions.
 
 ### [Ms-102](/ms-102/#122r.2) <span class="fac">[122r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/122r.webp)</span>
 
-– Incidentally, in these considerations I seem always to start unconsciously from the elementary sentence. –
+– Incidentally, in these considerations I seem always to start unconsciously from the elementary proposition. –
 
 ### [Ms-102](/ms-102/#122r.3) <span class="fac">[122r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/122r.webp)</span>
 
-The contradiction is the outer boundary of sentences; no sentence affirms it. The tautology is their centre without substance. (One can regard the centre of a circular area as its inner boundary.)
+The contradiction is the outer boundary of propositions; no proposition affirms it. The tautology is their substanceless centre. (One can regard the centre of a circular area as its inner boundary.)
 
 ### [Ms-102](/ms-102/#122r.4) <span class="fac">[122r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/122r.webp)</span>
 
-(Incidentally, the word that will set us free has not yet been spoken here.)
+(Incidentally, the redeeming word has not yet been spoken here.)
 
 ### [Ms-102](/ms-102/#122r.5+123r.1) <span class="fac">[122r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/122r.webp),[123r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/123r.webp)</span>
 
@@ -2650,11 +2665,11 @@ For it is very easy here to confuse logical addition with the logical product.
 
 ### [Ms-102](/ms-102/#123r.2) <span class="fac">[123r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/123r.webp)</span>
 
-For we arrive at the seemingly remarkable result that two sentences must have something in common in order to be affirmed by one sentence.
+For we arrive at the seemingly remarkable result that two propositions must have something in common in order to be affirmed by one proposition.
 
 ### [Ms-102](/ms-102/#123r.3) <span class="fac">[123r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/123r.webp)</span>
 
-(But belonging to _one_ class is also something that sentences can have _in common_!)
+(But belonging to _one_ class is also something that propositions can have _in common_!)
 
 ### [Ms-102](/ms-102/#123r.4) <span class="fac">[123r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/123r.webp)</span>
 
@@ -2674,11 +2689,11 @@ For we arrive at the seemingly remarkable result that two sentences must have so
 
 ### [Ms-102](/ms-102/#124r.3) <span class="fac">[124r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/124r.webp)</span>
 
-In this sense p and ~p would even have something in common, for example sentences such as ~p⌵q and p⌵q. That is to say: there are indeed sentences that are affirmed both by “p” and by “~p” – for example those above –; but there are none that affirm both p and ~p.
+In this sense p and ~p would even have something in common, for example propositions such as ~p⌵q and p⌵q. That is to say: there are indeed propositions that are affirmed both by “p” and by “~p” – for example those above –; but there are none that affirm both p and ~p.
 
 ### [Ms-102](/ms-102/#124r.4+125r.1) <span class="fac">[124r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/124r.webp),[125r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/125r.webp)</span>
 
-For a sentence to be capable of being true, it must also be capable of being false.
+For a proposition to be capable of being true, it must also be capable of being false.
 
 ### [Ms-102](/ms-102/#125r.2) <span class="fac">[125r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/125r.webp)</span>
 
@@ -2686,7 +2701,7 @@ Why does the tautology say nothing? Because in it every possibility is admitted 
 
 ### [Ms-102](/ms-102/#125r.3) <span class="fac">[125r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/125r.webp)</span>
 
-It must show itself _in the sentence itself_ that it says _something_, and in the tautology that it says nothing.
+It must show itself _in the proposition itself_ that it says _something_, and in the tautology that it says nothing.
 
 ### [Ms-102](/ms-102/#125r.4) <span class="fac">[125r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/125r.webp)</span>
 
@@ -2700,7 +2715,7 @@ The _proper_ sign for p really does already contain the sign “p⌵q”. (For i
 
 06.06.1915
 
-(This theory treats sentences in isolation, so to speak as a world of their own and not in connexion with what they represent.)
+(This theory treats propositions in isolation, so to speak as a world of their own and not in connexion with what they represent.)
 
 ### [Ms-102](/ms-102/#126r.3) <span class="fac">[126r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/126r.webp)</span>
 
@@ -2716,19 +2731,19 @@ It is not a picture of reality in so far as it _represents_ nothing. It is what 
 
 ### [Ms-102](/ms-102/#127r.2) <span class="fac">[127r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/127r.webp)</span>
 
-In the class theory it is not yet apparent why the sentence _needs_ its opposite. Why it is a part _cut off_ from the rest of logical space.
+In the class theory it is not yet apparent why the proposition _needs_ its opposite. Why it is a part _cut off_ from the rest of logical space.
 
 ### [Ms-102](/ms-102/#127r.3) <span class="fac">[127r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/127r.webp)</span>
 
-The sentence says that it is: _like this_, and not: _like that_. It represents a possibility and yet _evidently_ already forms part of a whole – whose features it bears – and from which it stands out.
+The proposition says that it is: _like this_, and not: _like that_. It represents a possibility and yet _evidently_ already forms part of a whole – whose features it bears – and from which it stands out.
 
 ### [Ms-102](/ms-102/#127r.4+128r.1) <span class="fac">[127r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/127r.webp),[128r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/128r.webp)</span>
 
-– p․⌵․q․⌵․~p is also a tautology. – There are presumably sentences that _allow_ both p and ~p, but _none_ that both p and ~p _affirm_.
+– p․⌵․q․⌵․~p is also a tautology. – There are presumably propositions that _allow_ both p and ~p, but _none_ that both p and ~p _affirm_.
 
 ### [Ms-102](/ms-102/#128r.2) <span class="fac">[128r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/128r.webp)</span>
 
-<img class="math math-block" src="../math/978ce8688d02cf19.svg" alt="\begin{array}{c|c|c} {\sim}p &amp; p&#95;{\circ} &amp; {\sim}p \\ \hline {\sim}q &amp; q&#95;{\circ} &amp; {\sim}q \\ \hline {\sim}r &amp; r&#95;{\circ} &amp; {\sim}r \\ \hline {\sim}s &amp; s&#95;{\circ} &amp; {\sim}s \end{array}" style="display:block;width:6.578em;height:5.712em">
+<img class="math math-block math-drawing" src="../math/ms-102-128r-negations.svg" alt="~p — p — ~p, ~q — q — ~q, ~r — r — ~r, ~s — s — ~s" style="display:block;width:9.150em;height:6.250em">
 
 The possibility of “p⌵q” when “p” is given is a possibility along a different dimension from the impossibility of “~p”.
 
@@ -2742,29 +2757,29 @@ The possibility of “p⌵q” when “p” is given is a possibility along a di
 
 ### [Ms-102](/ms-102/#128r.5) <span class="fac">[128r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/128r.webp)</span>
 
-By attaching the “~” to “p”, I make the sentence pass into a different class of sentences.
+By attaching the “~” to “p”, I make the proposition pass into a different class of propositions.
 
 ### [Ms-102](/ms-102/#129r.1) <span class="fac">[129r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/129r.webp)</span>
 
-Every sentence has only one negative; ‥‥ There is only one sentence that lies wholly outside “p”.
+Every proposition has only one negative; ‥‥ There is only one proposition that lies wholly outside “p”.
 
 ### [Ms-102](/ms-102/#129r.2) <span class="fac">[129r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/129r.webp)</span>
 
-One could also put it like this: The sentence that affirms p and ~p is negated by all sentences; the sentence that affirms p or ~p is affirmed by all sentences.
+One could also put it like this: The proposition that affirms p and ~p is denied by all propositions; the proposition that affirms p or ~p is affirmed by all propositions.
 
 ### [Ms-102](/ms-102/#129r.3) <span class="fac">[129r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/129r.webp)</span>
 
-My mistake must lie in wanting to use what follows from the essence of negation, among other things, to define it. – The fact that “p” & “~p” share a boundary does not come up at all in my attempted explanation of negation.
+My mistake must lie in wanting to use what follows from the essence of denial, among other things, to define it. – The fact that “p” & “~p” share a boundary does not come up at all in my attempted explanation of denial.
 
 ### [Ms-102](/ms-102/#130r.1) <span class="fac">[130r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/130r.webp)</span>
 
 07.06.1915
 
-If one could say, for example: all sentences that do not affirm p affirm ~p, then one would have an adequate description. – But that will not do.
+If one could say, for example: all propositions that do not affirm p affirm ~p, then one would have an adequate description. – But that will not do.
 
 ### [Ms-102](/ms-102/#130r.2) <span class="fac">[130r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/130r.webp)</span>
 
-But can one not say that “~p” is what only those sentences that do not affirm “p” have in common? – And from this the impossibility of “p․~p” already follows. (All this of course already presupposes the existence of the entire _world of sentences_, rightly?)
+But can one not say that “~p” is what only those propositions that do not affirm “p” have in common? – And from this the impossibility of “p․~p” already follows. (All this of course already presupposes the existence of the entire _world of propositions_, rightly?)
 
 ### [Ms-102](/ms-102/#130r.3+131r.1) <span class="fac">[130r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/130r.webp),[131r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/131r.webp)</span>
 
@@ -2772,23 +2787,23 @@ _It is not enough_ to point out that ~p lies outside p! One will be able to deri
 
 ### [Ms-102](/ms-102/#131r.2) <span class="fac">[131r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/131r.webp)</span>
 
-Or is it rather that we cannot “introduce” the sentence ~p at all, but that we are confronted with it as an accomplished fact and can only point out its individual formal properties, for example that it has nothing in common with p, that no sentence contains both it and p, etc. etc.?
+Or is it rather that we cannot “introduce” the proposition ~p at all, but that we are confronted with it as an accomplished fact and can only point out its individual formal properties, for example that it has nothing in common with p, that no proposition contains both it and p, etc. etc.?
 
 ### [Ms-102](/ms-102/#131r.3+132r.1) <span class="fac">[131r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/131r.webp),[132r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/132r.webp)</span>
 
 08.06.1915
 
-Every “mathematical sentence” is a modus ponens represented in signs. (And it is clear that one cannot express modus ponens in a sentence.)
+Every “mathematical proposition” is a modus ponens represented in signs. (And it is clear that one cannot express modus ponens in a proposition.)
 
 ### [Ms-102](/ms-102/#132r.2) <span class="fac">[132r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/132r.webp)</span>
 
-That p and ~p share a boundary is expressed in the fact that the negative of a sentence is determined only with the help of that very sentence. For this is just what we say: the negative of a sentence is the sentence that ‥‥․ and then comes the relation of ~p to p. –
+That p and ~p share a boundary is expressed in the fact that the negative of a proposition is determined only with the help of that very proposition. For this is just what we say: the negative of a proposition is the proposition that ‥‥․ and then comes the relation of ~p to p. –
 
 ### [Ms-102](/ms-102/#132r.3) <span class="fac">[132r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/132r.webp)</span>
 
 09.06.1915
 
-One could of course simply put it like this: The negation of p is the sentence that has no sentence in common with p.
+One could of course simply put it like this: The denial of p is the proposition that has no proposition in common with p.
 
 ### [Ms-102](/ms-102/#133r.1) <span class="fac">[133r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/133r.webp)</span>
 
@@ -2796,11 +2811,11 @@ The expression “tertium non datur” is really nonsense. (For p⌵~p does not 
 
 ### [Ms-102](/ms-102/#133r.2) <span class="fac">[133r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/133r.webp)</span>
 
-Might we not be able to apply this to our explanation of the negative of a sentence?
+Might we not be able to apply this to our explanation of the negative of a proposition?
 
 ### [Ms-102](/ms-102/#133r.3) <span class="fac">[133r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/133r.webp)</span>
 
-Can we not say: Among all the propositions that depend only on p, there are only those that affirm p and those that negate it.
+Can we not say: Among all the propositions that depend only on p, there are only those that affirm p and those that deny it.
 
 ### [Ms-102](/ms-102/#133r.4+134r.1) <span class="fac">[133r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/133r.webp),[134r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/134r.webp)</span>
 
@@ -2830,11 +2845,11 @@ This is of course because, though the combination “p⌵~p” is outwardly poss
 
 ### [Ms-102](/ms-102/#135r.2) <span class="fac">[135r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/135r.webp)</span>
 
-It follows from the last explanation of negation that all propositions that depend on p alone and do not affirm p – and only those – negate p. So “p ∙ ~p” and “p⌵~p” are not propositions, for the first sign neither affirms nor negates p, and the second would have to affirm both.
+It follows from the last explanation of denial that all propositions that depend on p alone and do not affirm p – and only those – deny p. So “p ∙ ~p” and “p⌵~p” are not propositions, for the first sign neither affirms nor denies p, and the second would have to affirm both.
 
 ### [Ms-102](/ms-102/#135r.3+136r.1) <span class="fac">[135r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/135r.webp),[136r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/136r.webp)</span>
 
-But since I can all the same write down p⌵~p and p․~p, especially in combination with other propositions, it must be made clear what role these pseudo-propositions play, particularly in those combinations. For they are of course not to be treated as a wholly meaningless appendage – like a meaningless name, for instance. Rather, they belong to the symbolism – like “0” in arithmetic.
+But since I can all the same write down p⌵~p and p․⁠~p, especially in combination with other propositions, it must be made clear what role these pseudo-propositions play, particularly in those combinations. For they are of course not to be treated as a wholly meaningless appendage – like a meaningless name, for instance. Rather, they belong to the symbolism – like “0” in arithmetic.
 
 ### [Ms-102](/ms-102/#136r.2) <span class="fac">[136r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/136r.webp)</span>
 
@@ -2852,7 +2867,7 @@ The opposite of “p․~p” follows from all propositions; does this amount to 
 
 ### [Ms-102](/ms-102/#137r.2) <span class="fac">[137r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/137r.webp)</span>
 
-<img class="math math-block" src="../math/c5e439407a10053c.svg" alt="\text{Contradiction}\,\vert\underline{\hspace{6em}}\underset{\text{Satz}}{\underline{\circ}}\underline{\hspace{6em}}\vert\,\text{Tautologie}" style="display:block;width:25.403em;height:1.653em">
+<img class="math math-block math-drawing" src="../math/ms-102-137r-positions-en.svg" alt="Contradiction  ├────○────┤  Tautology  /  ○ Proposition" style="display:block;width:18.850em;height:2.600em">
 
 ### [Ms-102](/ms-102/#137r.3) <span class="fac">[137r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/137r.webp)</span>
 
@@ -2866,7 +2881,7 @@ We said: If p follows from q but q does not follow from p, then q says more than
 
 12.06.1915
 
-One could really ask of every proposition: What does it mean if it is true, what does it mean if it is false? Now p․~p is, by assumption, only ever false, and so this means nothing; and one cannot even ask how much it means if it is true.
+One could really ask of every proposition: What does it mean if it is true, what does it mean if it is false? Now p․⁠~p is, by assumption, only ever false, and so this means nothing; and one cannot even ask how much it means if it is true.
 
 ### [Ms-102](/ms-102/#138r.3+139r.1) <span class="fac">[138r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/138r.webp),[139r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/139r.webp)</span>
 
@@ -2880,7 +2895,7 @@ Curious: The words “True” and “False” refer to the relation of the propo
 
 ### [Ms-102](/ms-102/#139r.3+140r.1) <span class="fac">[139r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/139r.webp),[140r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/140r.webp)</span>
 
-We said: If a proposition depends only on p and if it affirms “p”, then it does not negate it, and conversely. _Is_ _this the picture of that mutual exclusion of p and ~p?_ Of the fact that ~p is _that_ which lies _outside_ p?
+We said: If a proposition depends only on p and if it affirms “p”, then it does not deny it, and conversely. _Is_ _this the picture of that mutual exclusion of p and ~p?_ Of the fact that ~p is _that_ which lies _outside_ p?
 
 ### [Ms-102](/ms-102/#140r.2) <span class="fac">[140r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/140r.webp)</span>
 
@@ -2892,49 +2907,45 @@ One could, incidentally, simply say: “p․~p” says nothing in the proper sen
 
 ### [Ms-102](/ms-102/#140r.4+141r.1) <span class="fac">[140r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/140r.webp),[141r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/141r.webp)</span>
 
-If, to speak in passing, “p follows from q” means that if p is true then q must be true, then one cannot say at all that anything follows from “p․~p”, since there is no such hypothesis as that “p․~p” is true!!
+If, roughly speaking, “p follows from q” means that if p is true then q must be true, then one cannot say at all that anything follows from “p․~p”, since there is no such hypothesis as that “p․~p” is true!!
 
 ### [Ms-102](/ms-102/#141r.2) <span class="fac">[141r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/141r.webp)</span>
 
 14.06.1915
 
-So we have become clear that names stand, and may stand, for the most diverse forms, and that it is only their syntactic application that characterizes the form to be represented.
+So it has become clear to us that names stand, and may stand, for the most diverse forms, and that it is only their syntactic application that characterizes the form to be represented.
 
 What, then, is the syntactic application of names of simple objects?
 
 ### [Ms-102](/ms-102/#141r.3+142r.1+143r.1) <span class="fac">[141r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/141r.webp),[142r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/142r.webp),[143r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/143r.webp)</span>
 
-What is my underlying thought when I talk about simple objects: Do not the “composite objects”, after all, satisfy precisely the requirements I apparently impose on the former? If I give this book a name “N” and now speak of N, is not the relation of N to that “composite object”, to those forms and contents, _essentially_ the same as the one I envisaged between a name and a simple object?
+What is my fundamental thought when I talk about simple objects: Do not the “composite objects”, after all, satisfy precisely the requirements I apparently impose on the former? If I give this book a name “N” and now speak of N, is not the relation of N to that “composite object”, to those forms and contents, _essentially_ the same as the one I envisaged between a name and a simple object?
 
 For note: even if the name “N” disappears on further analysis, it still indicates _something in common_.
 
 ### [Ms-102](/ms-102/#143r.2) <span class="fac">[143r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/143r.webp)</span>
 
-But what about the meaning of names outside the context of a sentence?
+But what about the meaning of names outside the context of a proposition?
 
 ### [Ms-102](/ms-102/#143r.3+144r.1) <span class="fac">[143r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/143r.webp),[144r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/144r.webp)</span>
 
-But one could also put the question this way: It seems that the idea of the _simple_ is already contained in that of the complex and in the idea of analysis, in such a way that, quite apart from any examples of simple objects or of sentences in which such objects are spoken of, we arrive at this idea and see the existence of simple objects as a logical necessity – a priori.
+But one could also put the question this way: It seems that the idea of the _simple_ is already contained in that of the complex and in the idea of analysis, in such a way that, quite apart from any examples of simple objects or of propositions in which such objects are spoken of, we arrive at this idea and see the existence of simple objects as a logical necessity – a priori.
 
-So it appears that the existence of simple objects stands to that of complex objects as the sense of ~p stands to the sense of p: the _simple_ object would be _predetermined_ in the complex one.
+So it appears that the existence of simple objects stands to that of complex objects as the sense of ~p stands to the sense of p: the _simple_ object would be _prejudged_ in the complex one.
 
 ### [Ms-102](/ms-102/#144r.2) <span class="fac">[144r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/144r.webp)</span>
 
 15.06.1915
 
-(This must _on no account_ be confused with the _fact_ that the _constituent_ is predetermined in the complex.)
+(This must _on no account_ be confused with the _fact_ that the _constituent_ is prejudged in the complex.)
 
 ### [Ms-102](/ms-102/#144r.3) <span class="fac">[144r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/144r.webp)</span>
 
 (One of the philosopher’s hardest tasks is to find where the shoe pinches.)
 
-### [Ms-102](/ms-102/#145r.1) <span class="fac">[145r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/145r.webp)</span>
-
-I feel that it is possible simply to assign a name to this watch as it lies before me. I feel that this name will have its meaning even outside a sentence, insofar as I _ever_ feel this _at all_. And I feel that in a sentence that name will meet all the requirements for the name of a simple object.
-
 ### [Ms-102](/ms-102/#145r.2+146r.1) <span class="fac">[145r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/145r.webp),[146r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/146r.webp)</span>
 
-It is quite clear that I can in fact assign a name to this watch as it lies here before me, running, and that this name will have meaning outside any sentence in the same sense of the word as I have ever intended at all, and ‥‥․
+It is quite clear that I can in fact assign a name to this watch as it lies here before me, running, and that this name will have meaning outside any proposition in the very sense in which I have always meant it, and ‥‥․
 
 ### [Ms-102](/ms-102/#146r.2) <span class="fac">[146r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/146r.webp)</span>
 
@@ -2944,7 +2955,7 @@ Let us now see whether this watch really satisfies all the conditions for being 
 
 ### [Ms-102](/ms-102/#146r.3) <span class="fac">[146r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/146r.webp)</span>
 
-The question really is this: Must I know the composition of a name’s meaning in order to know how to treat the name syntactically? If so, the whole composition is already expressed in the unanalysed sentence. ‥‥․ –
+The question really is this: Must I know the composition of a name’s meaning in order to know how to treat the name syntactically? If so, the whole composition is already expressed in the unanalysed proposition. ‥‥․ –
 
 ### [Ms-102](/ms-102/#147r.1) <span class="fac">[147r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/147r.webp)</span>
 
@@ -2956,15 +2967,15 @@ What seems to be given to us a priori is the concept: _This_. – Identical with
 
 ### [Ms-102](/ms-102/#147r.3) <span class="fac">[147r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/147r.webp)</span>
 
-Relations and properties etc. are also _objects_.
+Relation and properties etc. are also _objects_.
 
 ### [Ms-102](/ms-102/#147r.4+148r.1+149r.1) <span class="fac">[147r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/147r.webp),[148r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/148r.webp),[149r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/149r.webp)</span>
 
-My difficulty is this: In all the sentences I encounter there occur names which, however, must disappear again on further analysis. I know that such further analysis is possible, but I am unable to carry it out completely. Yet to all appearances I know that, if the analysis were carried out completely, its result would have to be a sentence which in turn contained names, relations etc. In short, it seems as though in this way I knew only a form of which I do not know a single example. I see that the analysis can be carried further, and now I cannot, so to speak, imagine it leading to anything other than the kinds of sentence familiar to me.
+My difficulty is this: In all the propositions I encounter there occur names which, however, must disappear again on further analysis. I know that such further analysis is possible, but I am unable to carry it out completely. Yet to all appearances I know that, if the analysis were carried out completely, its result would have to be a proposition which in turn contained names, relations etc. In short, it seems as though in this way I knew only a form of which I do not know a single example. I see that the analysis can be carried further, and now I cannot, so to speak, imagine it leading to anything other than the kinds of proposition familiar to me.
 
 ### [Ms-102](/ms-102/#149r.2) <span class="fac">[149r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/149r.webp)</span>
 
-If I say that this watch is shiny and what I mean by “this watch” changes its composition in the slightest, then not only does the sense of the sentence change in content, but the _statement about this watch_ immediately changes its sense _too_. The whole form of the sentence changes.
+If I say that this watch is shiny and what I mean by “this watch” changes its composition in the slightest, then not only does the sense of the proposition change in content, but the _statement about this watch_ immediately changes its sense _too_. The whole form of the proposition changes.
 
 ### [Ms-102](/ms-102/#149r.3+150r.1) <span class="fac">[149r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/149r.webp),[150r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/150r.webp)</span>
 
@@ -2972,15 +2983,15 @@ That is, the syntactic use of the names fully characterizes the form of the comp
 
 ### [Ms-102](/ms-102/#150r.2) <span class="fac">[150r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/150r.webp)</span>
 
-Every sentence that has a sense has a _complete_ sense, and it is a picture of reality, so that what has not yet been said in it simply cannot belong to its sense. If the sentence “this watch shines” has a sense, then it must be possible to explain _how this_ sentence has _this_ sense.
+Every proposition that has a sense has a _complete_ sense, and it is a picture of reality, so that what has not yet been said in it simply cannot belong to its sense. If the proposition “this watch shines” has a sense, then it must be possible to explain _how this_ proposition has _this_ sense.
 
 ### [Ms-102](/ms-102/#150r.3+151r.1) <span class="fac">[150r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/150r.webp),[151r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/151r.webp)</span>
 
-– If a sentence says something to us, then as it stands it must be a picture of reality, and a complete one at that – Of course there will also be something it does _not_ say – but _what_ it says it says completely, and it must be possible to delimit it _sharply_.
+– If a proposition says something to us, then as it stands it must be a picture of reality, and a complete one at that – Of course there will also be something it does _not_ say – but _what_ it says it says completely, and it must be possible to delimit it _sharply_.
 
 ### [Ms-102](/ms-102/#151r.2) <span class="fac">[151r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/151r.webp)</span>
 
-So a sentence may indeed be an incomplete picture of a certain fact, but it is _always a complete picture_.
+So a proposition can, indeed, be an incomplete picture of a certain fact, but it is _always a complete picture_.
 
 ### [Ms-102](/ms-102/#151r.3+152r.1) <span class="fac">[151r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/151r.webp),[152r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/152r.webp)</span>
 
@@ -2994,7 +3005,7 @@ Let us suppose that every spatial object consists of infinitely many points. The
 
 ### [Ms-102](/ms-102/#152r.3+153r.1) <span class="fac">[152r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/152r.webp),[153r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/153r.webp)</span>
 
-It is clear, after all, that the sentences which alone mankind uses will have a sense as they stand, and will not have to wait for a future analysis to acquire a sense.
+It is clear, after all, that the propositions mankind uses exclusively, that these will have a sense as they stand, and will not have to wait for a future analysis to acquire a sense.
 
 ### [Ms-102](/ms-102/#153r.2+154r.1) <span class="fac">[153r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/153r.webp),[154r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/154r.webp)</span>
 
@@ -3018,7 +3029,7 @@ _And again and again_ the thought forces itself upon us that there is something 
 
 ### [Ms-102](/ms-102/#155r.3+156r.1) <span class="fac">[155r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/155r.webp),[156r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/156r.webp)</span>
 
-It does not go against our feeling that _we_ cannot analyse _sentences_ far enough to list the elements by name, but we feel that the _world_ must consist of elements. And it seems as though this were identical with the proposition that the world must simply be what it is, that it must be determinate. Or in other words, it is our determinations that waver, not the world. It seems as though to deny things amounted to saying: the world could, so to speak, be indeterminate in something like the sense in which our knowledge is uncertain and indeterminate.
+It does not go against our feeling that _we_ cannot analyse _propositions_ far enough to list the elements by name, but we feel that the _world_ must consist of elements. And it seems as though this were identical with the proposition that the world must simply be what it is, that it must be determinate. Or in other words, it is our determinations that waver, not the world. It seems as though to deny things amounted to saying: the world could, so to speak, be indeterminate in something like the sense in which our knowledge is uncertain and indeterminate.
 
 ### [Ms-102](/ms-102/#156r.2) <span class="fac">[156r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/156r.webp)</span>
 
@@ -3030,25 +3041,25 @@ Might representation by means of unanalysable names not be _merely a system_?
 
 ### [Ms-102](/ms-102/#156r.4+157r.1+158r.1+159r.1+160r.1) <span class="fac">[156r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/156r.webp),[157r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/157r.webp),[158r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/158r.webp),[159r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/159r.webp),[160r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/160r.webp)</span>
 
-All I want, after all, is complete analysis of _my sense!!_ In other words, the sentence must be fully articulated. Everything its sense has in common with another sense must be contained separately in the sentence. If generalizations occur, the forms of the particular cases must be apparent. – And it is clear that this requirement is warranted, otherwise the sentence cannot be a picture of _anything_ at all. For if possibilities are _left open_ in the sentence, then _this very thing must be determinate_: _what_ is left open. The generalizations of form – for instance – must be determinate. What I do not know, I do not know, but the sentence must show me _what_ I know. And is not this _determinate_ thing that I _must_ arrive at precisely what is simple in the sense I have always had in mind? It is, so to speak, what is hard. So for us “There are no composite objects” means: It must be clear in the sentence how the object is composed, insofar as we can speak of its compositeness at all. – The sense of the sentence must appear in the sentence analysed into its _simple_ constituents –. And these parts really are unanalysable, for parts analysed further would simply not be _these_ parts. In other words, the sentence can then no longer be _replaced_ by one with more constituents; rather, any sentence with more constituents does not have _this_ sense. Whenever the sense of the sentence is fully expressed in the sentence itself, the sentence is analysed into its simple constituents – further analysis is impossible and apparent analysis superfluous – and these are objects in the original sense.
+All I want, after all, is complete analysis of _my sense!!_ In other words, the proposition must be fully articulated. Everything its sense has in common with another sense must be contained separately in the proposition. If generalizations occur, the forms of the particular cases must be apparent. – And it is clear that this requirement is warranted, otherwise the proposition cannot be a picture of _anything_ at all. For if possibilities are _left open_ in the proposition, then _this very thing must be determinate_: _what_ is left open. The generalizations of form – for instance – must be determinate. What I do not know, I do not know, but the proposition must show me _what_ I know. And is not this _determinate_ thing that I _must_ arrive at precisely what is simple in the sense I have always had in mind? It is, so to speak, what is hard. So for us “There are no composite objects” means: It must be clear in the proposition how the object is composed, in so far as we can speak of its compositeness at all. – The sense of the proposition must appear in the proposition analysed into its _simple_ constituents –. And these parts really are unanalysable, for parts analysed further would simply not be _these_ parts. In other words, the proposition can then no longer be _replaced_ by one with more constituents; rather, any proposition with more constituents does not have _this_ sense. Whenever the sense of the proposition is fully expressed in the proposition itself, the proposition is analysed into its simple constituents – further analysis is impossible and apparent analysis superfluous – and these are objects in the original sense.
 
 ### [Ms-102](/ms-102/#160r.2) <span class="fac">[160r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/160r.webp)</span>
 
 18.06.1915
 
-If the compositeness of an object determines the sense of a sentence, then it must be depicted in the sentence to the extent that it determines its sense. And insofar as the composition does _not_ determine _this_ sense, the objects of this sentence are _simple_. _They can_ be analysed no further. –
+If the compositeness of an object determines the sense of a proposition, then it must be depicted in the proposition to the extent that it determines its sense. And in so far as the composition does _not_ determine _this_ sense, the objects of this proposition are _simple_. _They can_ be analysed no further. –
 
 ### [Ms-102](/ms-102/#161r.1) <span class="fac">[161r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/161r.webp)</span>
 
-The requirement for simple things _is_ the requirement that sense be determinate.
+The postulate of simple things _is_ the postulate of the determinateness of the sense.
 
 ### [Ms-102](/ms-102/#161r.2) <span class="fac">[161r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/161r.webp)</span>
 
-– For if, say, I speak of this watch and mean something complex by it, and the composition does not matter, then a generalization will occur in the sentence and its basic forms will be fully determinate _insofar as they are given at all_.
+– For if, say, I speak of this watch and mean something complex by it, and the composition does not matter, then a generalization will occur in the proposition and its basic forms will be fully determinate _in so far as they are given at all_.
 
 ### [Ms-102](/ms-102/#161r.3) <span class="fac">[161r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/161r.webp)</span>
 
-If there is a finite sense and a sentence that expresses it completely, then there are also names for simple objects.
+If there is a finite sense and a proposition that expresses it completely, then there are also names for simple objects.
 
 ### [Ms-102](/ms-102/#162r.1) <span class="fac">[162r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/162r.webp)</span>
 
@@ -3064,15 +3075,15 @@ Now of course it could _very_ easily be that in reality there are _not_ infinite
 
 ### [Ms-102](/ms-102/#164r.2) <span class="fac">[164r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/164r.webp)</span>
 
-But does this _possible_ infinite compositeness of sense impair its determinacy?
+But does this _possible_ infinite compositeness of sense impair its determinateness?
 
 ### [Ms-102](/ms-102/#164r.3+165r.1) <span class="fac">[164r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/164r.webp),[165r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/165r.webp)</span>
 
-One could also state the requirement of determinacy like this!: If a sentence is to have sense, the syntactic use of each of its parts must first be established. – One cannot, for example, _discover only afterwards_ that a proposition follows from it. Rather, for example, which propositions follow from a proposition must be completely settled before that proposition can have a sense!
+One could also formulate the demand for determinateness in this way!: If a proposition is to have sense, the syntactic use of each of its parts must first be fixed. – One cannot, for example, _discover only afterwards_ that a proposition follows from it. Rather, for example, which propositions follow from a proposition must be completely settled before that proposition can have a sense!
 
 ### [Ms-102](/ms-102/#165r.2+166r.1) <span class="fac">[165r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/165r.webp),[166r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/166r.webp)</span>
 
-It seems to me entirely possible that areas in our visual image are simple objects, since we do not perceive a single point of such an area separately; in the case of visual images of stars this even seems certain. For if, for example, I say that this watch is not in the drawer, it need by no means _follow logically_ that a wheel in the watch is not in the drawer, for perhaps _I did not know_ _at all_ that the wheel was in the watch, and so could not have meant by “this watch” a complex in which the wheel occurs. And it is certain that I do not see – to speak in passing – all the parts of my _theoretical_ visual image. Who knows _whether_ I see infinitely many points!
+It seems to me entirely possible that areas in our visual image are simple objects, since we do not perceive a single point of such an area separately; in the case of visual images of stars this even seems certain. For if, for example, I say that this watch is not in the drawer, it need by no means _follow logically_ that a wheel in the watch is not in the drawer, for perhaps _I did not know_ _at all_ that the wheel was in the watch, and so could not have meant by “this watch” a complex in which the wheel occurs. And it is certain that I do not see – roughly speaking – all the parts of my _theoretical_ visual image. Who knows _whether_ I see infinitely many points!
 
 ### [Ms-102](/ms-102/#167r.1) <span class="fac">[167r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/167r.webp)</span>
 
@@ -3080,7 +3091,7 @@ Now let us suppose we saw a circular patch: is circularity its _property?_ Certa
 
 ### [Ms-102](/ms-102/#168r.1) <span class="fac">[168r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/168r.webp)</span>
 
-Not: one proposition follows from another, but rather: the truth of one follows from the truth of the other. (That is why “If Sokrates is a man, then he is mortal” _follows_ from “All men are mortal”.)
+Not: one proposition follows from another, but rather: the truth of one follows from the truth of the other. (That is why “If Socrates is a man, then he is mortal” _follows_ from “All men are mortal”.)
 
 ### [Ms-102](/ms-102/#168r.2) <span class="fac">[168r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/168r.webp)</span>
 
@@ -3122,7 +3133,7 @@ There is presumably no such thing, after all, as drawing up the kind of logical 
 
 ### [Ms-102](/ms-102/#171r.3) <span class="fac">[171r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/171r.webp)</span>
 
-The constituents of the sentence must be simple = The sentence must be fully articulated.
+The constituents of the proposition must be simple = The proposition must be fully articulated.
 
 ### [Ms-102](/ms-102/#172r.1) <span class="fac">[172r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/172r.webp)</span>
 
@@ -3130,31 +3141,31 @@ But now this _seems_ to contradict the facts? –
 
 ### [Ms-102](/ms-102/#172r.2) <span class="fac">[172r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/172r.webp)</span>
 
-For in logic we apparently want to exhibit ideal pictures of articulated sentences. But how is that possible?
+For in logic we apparently want to exhibit ideal pictures of articulated propositions. But how is that possible?
 
 ### [Ms-102](/ms-102/#172r.3) <span class="fac">[172r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/172r.webp)</span>
 
-Or can we treat a sentence like “the watch is lying on the table” straight away according to the rules of logic? No; we say, for example, that the sentence leaves the time unstated, that it only apparently ‥‥ etc. etc.
+Or can we treat a proposition like “the watch is lying on the table” straight away according to the rules of logic? No; we say, for example, that the proposition leaves the time unstated, that it only apparently ‥‥ etc. etc.
 
 So before we can treat it, it seems we must recast it in a certain way.
 
 ### [Ms-102](/ms-102/#173r.1) <span class="fac">[173r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/173r.webp)</span>
 
-But perhaps this is not decisive, for could we not just as well adapt our customary _logical_ notation to the particular sentence?
+But perhaps this is not decisive, for could we not just as well adapt our customary _logical_ notation to the particular proposition?
 
 ### [Ms-102](/ms-102/#173r.2) <span class="fac">[173r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/173r.webp)</span>
 
 20.06.1915
 
-Yes, this is the point: Can we legitimately apply logic as it is set out, say, in “Principia Mathematica” straight away to _sentences in ordinary use_?
+Yes, this is the point: Can we legitimately apply logic as it is set out, say, in “Principia Mathematica” straight away to _propositions in ordinary use_?
 
 ### [Ms-102](/ms-102/#173r.3) <span class="fac">[173r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/173r.webp)</span>
 
-_Of course_ we must not disregard what is _expressed_ in our sentences by endings, prefixes, umlauts etc. etc.
+_Of course_ we must not disregard what is _expressed_ in our propositions by endings, prefixes, umlauts etc. etc.
 
 ### [Ms-102](/ms-102/#174r.1) <span class="fac">[174r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/174r.webp)</span>
 
-_But we do apply mathematics, and with the greatest success, to ordinary sentences, namely to those of physics!!_
+_But we do apply mathematics, and with the greatest success, to ordinary propositions, namely to those of physics!!_
 
 ### [Ms-102](/ms-102/#174r.2) <span class="fac">[174r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/174r.webp)</span>
 
@@ -3178,15 +3189,15 @@ Here we come to the question of the meaning of the variables in the propositions
 
 ### [Ms-102](/ms-102/#176r.1) <span class="fac">[176r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/176r.webp)</span>
 
-The physical sentence without an indication of its application is evidently senseless. What sense would there be in saying ‘k = m ∙ p’? So the completed physical sentence is after all about things, relations, etc. (Which was really to be expected.)
+The physical proposition without an indication of its application is evidently senseless. What sense would there be in saying ‘k = m ∙ p’? So the completed physical proposition is after all about things, relations, etc. (Which was really to be expected.)
 
 ### [Ms-102](/ms-102/#176r.2) <span class="fac">[176r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/176r.webp)</span>
 
-It all comes down to my applying numbers to ordinary things, etc., which in turn says no more than that numbers occur in our quite ordinary sentences.
+It all comes down to my applying numbers to ordinary things, etc., which in turn says no more than that numbers occur in our quite ordinary propositions.
 
 ### [Ms-102](/ms-102/#176r.3+177r.1) <span class="fac">[176r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/176r.webp),[177r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/177r.webp)</span>
 
-The difficulty is really this: that even if we want to express a _quite determinate_ sense, there is a possibility that we may miss this aim. So it seems, as it were, that we have no guarantee that our sentence really is a picture of reality.
+The difficulty is really this: that even if we want to express a _quite determinate_ sense, there is a possibility that we may miss this aim. So it seems, as it were, that we have no guarantee that our proposition really is a picture of reality.
 
 ### [Ms-102](/ms-102/#177r.2) <span class="fac">[177r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/177r.webp)</span>
 
@@ -3194,17 +3205,17 @@ The decomposition of bodies into _material points_ as we have it in physics is n
 
 ### [Ms-102](/ms-102/#177r.3+178r.1) <span class="fac">[177r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/177r.webp),[178r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/178r.webp)</span>
 
-But might it be possible that the sentences we ordinarily use have, as it were, only an imperfect sense (quite apart from their truth or falsity), and that the sentences of physics approach, so to speak, the stage where a sentence really has a perfect sense??
+But might it be possible that the propositions we ordinarily use have, as it were, only an imperfect sense (quite apart from their truth or falsity), and that the propositions of physics approach, so to speak, the stage where a proposition really has a perfect sense??
 
 ### [Ms-102](/ms-102/#178r.2) <span class="fac">[178r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/178r.webp)</span>
 
 When I say ‘the book is lying on the table’, does this really have a perfectly clear sense? (A _most_ significant question!)
 
-The sense must surely be clear, for we do mean _something_ by the sentence, and as much as we _certainly_ mean must surely be clear.
+The sense must surely be clear, for we do mean _something_ by the proposition, and as much as we _certainly_ mean must surely be clear.
 
 ### [Ms-102](/ms-102/#178r.3+179r.1) <span class="fac">[178r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/178r.webp),[179r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/179r.webp)</span>
 
-If the sentence ‘the book is lying on the table’ has a clear sense, then whatever _is the case_, I must be able to say whether the sentence is true or false. But _cases_ could very well arise in which I could not readily say whether the book could still be said to be ‘lying on the table’. So?
+If the proposition ‘the book is lying on the table’ has a clear sense, then whatever _is the case_, I must be able to say whether the proposition is true or false. But _cases_ could very well arise in which I could not readily say whether the book could still be said to be ‘lying on the table’. So?
 
 ### [Ms-102](/ms-102/#179r.2) <span class="fac">[179r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/179r.webp)</span>
 
@@ -3212,19 +3223,19 @@ Could it then be that I know exactly what I want to say but make mistakes in exp
 
 ### [Ms-102](/ms-102/#179r.3) <span class="fac">[179r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/179r.webp)</span>
 
-Or can this uncertainty _also_ be included in the sentence?
+Or can this uncertainty _also_ be included in the proposition?
 
 ### [Ms-102](/ms-102/#179r.4+180r.1) <span class="fac">[179r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/179r.webp),[180r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/180r.webp)</span>
 
-But it may also be that the sentence ‘the book is lying on the table’ does represent my sense perfectly, but that I use the words ‘lie on’, for example, in a _special_ meaning here and that the expression has a different meaning elsewhere. Perhaps what I mean by the verb is the quite special relation that the book actually bears to the table now.
+But it may also be that the proposition ‘the book is lying on the table’ does represent my sense perfectly, but that I use the words ‘lie on it’, for example, in a _special_ meaning here and that the expression has a different meaning elsewhere. Perhaps what I mean by the verb is the quite special relation that the book actually bears to the table now.
 
 ### [Ms-102](/ms-102/#180r.2) <span class="fac">[180r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/180r.webp)</span>
 
-So are the sentences of physics and the sentences of ordinary life fundamentally just as sharp as one another, and does the difference consist only in the more consistent application of signs in the language of science??
+So are the propositions of physics and the propositions of ordinary life fundamentally just as sharp as one another, and does the difference consist only in the more consistent application of signs in the language of science??
 
 ### [Ms-102](/ms-102/#180r.3) <span class="fac">[180r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/180r.webp)</span>
 
-Can one speak of a sentence having a more or less sharp sense, or not??
+Can one speak of a proposition having a more or less sharp sense, or not??
 
 ### [Ms-102](/ms-102/#181r.1) <span class="fac">[181r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/181r.webp)</span>
 
@@ -3236,7 +3247,7 @@ If, for example, I say ‘the table is a metre long’, it is highly questionabl
 
 ### [Ms-102](/ms-102/#182r.1) <span class="fac">[182r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/182r.webp)</span>
 
-We said that mathematics was already being applied successfully to ordinary sentences, but the sentences of physics are throughout about objects other than those of our ordinary language! Must our sentences be prepared _in this way_ in order to be treated mathematically? Evidently yes! If quantities are at issue, then an expression such as ‘the length of this table’ would not suffice. This length would have to be defined, say, as the distance between two surfaces, etc., etc.
+We said that mathematics was already being applied successfully to ordinary propositions, but the propositions of physics are throughout about objects other than those of our ordinary language! Must our propositions be prepared _in this way_ in order to be treated mathematically? Evidently yes! If quantities are at issue, then an expression such as ‘the length of this table’ would not suffice. This length would have to be defined, say, as the distance between two surfaces, etc., etc.
 
 ### [Ms-102](/ms-102/#182r.2+183r.1) <span class="fac">[182r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/182r.webp),[183r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/183r.webp)</span>
 
@@ -3250,7 +3261,7 @@ Our difficulty, after all, was that we kept speaking of simple objects and could
 
 ### [Ms-102](/ms-102/#183r.3) <span class="fac">[183r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/183r.webp)</span>
 
-If the point in space does not exist, then neither do its coordinates, and if the coordinates exist, then so does the point.
+If the point in space does not exist, then neither do its co-ordinates, and if the co-ordinates exist, then so does the point.
 
 That is how it is in logic.
 
@@ -3264,19 +3275,19 @@ It always seems as though there were complex objects that function as simple one
 
 ### [Ms-102](/ms-102/#184r.3+185r.1) <span class="fac">[184r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/184r.webp),[185r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/185r.webp)</span>
 
-One can see that a name designates a complex object from an indeterminacy in the sentences in which it occurs, an indeterminacy that arises precisely from the generality of such sentences. We _know_ that not everything is yet determined by this sentence. The designation of generality does, after all, _contain_ a prototype.
+That a name signifies a complex object can be seen from an indeterminateness in the propositions in which it occurs, an indeterminateness which arises precisely from the generality of such propositions. We _know_ that not everything is yet determined by this proposition. The notation for generality does _contain_ a prototype.
 
 ### [Ms-102](/ms-102/#185r.2) <span class="fac">[185r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/185r.webp)</span>
 
-All invisible masses, etc., etc., must come under the designation of generality.
+All invisible masses, etc., etc., must come under the notation for generality.
 
 ### [Ms-102](/ms-102/#185r.3) <span class="fac">[185r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/185r.webp)</span>
 
-What happens when sentences approach the truth?
+What happens when propositions approach the truth?
 
 ### [Ms-102](/ms-102/#185r.4+186r.1) <span class="fac">[185r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/185r.webp),[186r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/186r.webp)</span>
 
-But logic as it appears, for example, in the ‘Principia Mathematica’ can be applied quite well to our ordinary sentences: for example, from ‘All men are mortal’ and ‘Socrates is a man’ there follows, according to this logic, ‘Socrates is mortal’, which is evidently right, although, just as evidently, I do not know what structure the thing Socrates or the property of mortality has. Here they function precisely as simple objects.
+But logic as it appears, for example, in the ‘Principia Mathematica’ can be applied quite well to our ordinary propositions: for example, from ‘All men are mortal’ and ‘Socrates is a man’ there follows, according to this logic, ‘Socrates is mortal’, which is evidently right, although, just as evidently, I do not know what structure the thing Socrates or the property of mortality has. Here they function precisely as simple objects.
 
 ### [Ms-102](/ms-102/#186r.2) <span class="fac">[186r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/186r.webp)</span>
 
@@ -3284,29 +3295,29 @@ Evidently the very circumstance that makes it possible for certain forms to be p
 
 ### [Ms-102](/ms-102/#187r.1) <span class="fac">[187r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/187r.webp)</span>
 
-It is evident to anyone who sees clearly that a sentence such as ‘This watch is lying on the table’ contains a great deal of indeterminacy, even though its outward form appears perfectly clear and simple. So we _see_ that this simplicity is only constructed.
+It is evident to anyone who sees clearly that a proposition such as ‘This watch is lying on the table’ contains a great deal of indeterminateness, even though its outward form appears perfectly clear and simple. So we _see_ that this simplicity is only constructed.
 
 ### [Ms-102](/ms-102/#187r.2) <span class="fac">[187r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/187r.webp)</span>
 
 22.06.1915
 
-So it is clear even _to the unprejudiced_ _mind_ that the sense of the sentence ‘the watch is lying on the table’ is more complicated than the sentence itself.
+So it is clear even _to the unprejudiced_ _mind_ that the sense of the proposition ‘the watch is lying on the table’ is more complicated than the proposition itself.
 
 ### [Ms-102](/ms-102/#187r.3+188r.1) <span class="fac">[187r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/187r.webp),[188r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/188r.webp)</span>
 
-The conventions of our language are extraordinarily complicated. In the case of every sentence, an enormous amount that is not said is supplied in thought. (These conventions are just like Whitehead’s ‘Conventions’. They are presumably definitions with _a certain generality of form.)_
+The conventions of our language are extraordinarily complicated. In the case of every proposition, an enormous amount that is not said is supplied in thought. (These conventions are just like Whitehead’s ‘Conventions’. They are presumably definitions with _a certain generality of form.)_
 
 ### [Ms-102](/ms-102/#188r.2) <span class="fac">[188r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/188r.webp)</span>
 
-I want only to justify the vagueness of ordinary sentences, for it _can_ be justified.
+I want only to justify the vagueness of ordinary propositions, for it _can_ be justified.
 
 ### [Ms-102](/ms-102/#188r.3+188v.1) <span class="fac">[188r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/188r.webp),[188v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/188v.webp)</span>
 
-It is clear: _I know_ what I _mean_ by the vague sentence. But now someone else does not understand it and says: ‘Yes, but if you mean that, you ought to have added – such and such’; and now someone else again will not understand it and will ask for an even more explicit sentence. I shall then reply: Yes, but _that_ simply _goes without saying_. Suppose I say to someone ‘the watch is lying on the table’, and he then says ‘Yes, but if the watch were lying like this, would you still say “it is lying on the table”?’ And I would become unsure. That shows that I would not know what I meant by ‘lie’ _in general_. If one were to press me like this in order to show me that I did not know what I meant, I would say: ‘_I know_ what I mean; I mean just _that_’, and might at the same time point with my finger at the complex in question. And in this complex I now actually have the two objects in a relation. – But what this _really_ means is only: The fact can _somehow_ also be depicted by means of this form.
+It is clear: _I know_ what I _mean_ by the vague proposition. But now someone else does not understand it and says: ‘Yes, but if you mean that, you ought to have added – such and such’; and now someone else again will not understand it and will ask for an even more explicit proposition. I shall then reply: Yes, but _that_ simply _goes without saying_. Suppose I say to someone ‘the watch is lying on the table’, and he then says ‘Yes, but if the watch were lying like this, would you still say “it is lying on the table”?’ And I would become unsure. That shows that I would not know what I meant by ‘lie’ _in general_. If one were to press me like this in order to show me that I did not know what I meant, I would say: ‘_I know_ what I mean; I mean just _that_’, and might at the same time point with my finger at the complex in question. And in this complex I now actually have the two objects in a relation. – But what this _really_ means is only: The fact can _somehow_ also be depicted by means of this form.
 
 ### [Ms-102](/ms-102/#188v.2) <span class="fac">[188v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/188v.webp)</span>
 
-If I now do this and designate the objects by _names_, does that make them simple? Yet this sentence is a picture of that complex.
+If I now do this and designate the objects by _names_, does that make them simple? Yet this proposition is a picture of that complex.
 
 ### [Ms-102](/ms-102/#188v.3) <span class="fac">[188v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/188v.webp)</span>
 
@@ -3330,7 +3341,7 @@ And this much is clear: the object must be of a determinate logical kind; it is 
 
 ### [Ms-102](/ms-102/#189r.5+189v.1) <span class="fac">[189r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/189r.webp),[189v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/189v.webp)</span>
 
-Only the composite part of the sentence can be true or false.
+Only the composite part of the proposition can be true or false.
 
 ### [Ms-102](/ms-102/#189v.2) <span class="fac">[189v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/189v.webp)</span>
 
@@ -3340,7 +3351,9 @@ The name gathers its whole complex meaning into one.
 
 07.04.1916
 
-15.04.1916 We can foresee only what we construct ourselves!
+15.04.1916
+
+Only that which we ourselves construct can we foresee!
 
 ### [Ms-103](/ms-103/#1r.2) <span class="fac">[1r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/1r.webp)</span>
 
@@ -3368,11 +3381,11 @@ That is why one may use this form to put together all simple propositions.
 
 ### [Ms-103](/ms-103/#2r.4) <span class="fac">[2r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/2r.webp)</span>
 
-Suppose I were given _all_ the simple propositions: then one may simply ask: which propositions can I form from them? And those are _all_ the propositions, and _that_ is how they are _delimited_.
+Suppose _all_ simple propositions were given me: then one can simply ask: what propositions can I build out of them? And these are _all_ propositions and _so_ are they _limited_.
 
 ### [Ms-103](/ms-103/#2r.5+3r.1) <span class="fac">[2r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/2r.webp),[3r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/3r.webp)</span>
 
-<img class="math math-block" src="../math/2f71e163b68f4607.svg" alt="\begin{array}{l} (p):p=aRx\cdot xRy\ldots zRb \\ (p):p=aRx \\ F(\hat{x}(\varphi x))\;.=.\;\varphi\equiv\psi\supset&#95;{\psi}F\psi \\ \phi\equiv\psi\;.\supset&#95;{\psi}.\;[F(\hat{x}(\psi x))=\psi\equiv\chi\supset&#95;{\chi}F\chi]= \\ =[F(\hat{x}(\psi x))=t\,\varepsilon\,\hat{z}(\phi z)\equiv&#95;{t}\chi t\supset&#95;{\chi}F\chi] \end{array}" style="display:block;width:18.903em;height:7.464em">
+<img class="math math-block" src="../math/103,2r-1.svg" alt="\begin{array}{l} (p):p=aRx\cdot xRy\ldots zRb \\ (p):p=aRx \\ F(\hat{x}(\varphi x))\;.=.\;\varphi\equiv\psi\supset&#95;{\psi}F\psi \\ \phi\equiv\psi\;.\supset&#95;{\psi}.\;[F(\hat{x}(\psi x))=\psi\equiv\chi\supset&#95;{\chi}F\chi]= \\ =[F(\hat{x}(\psi x))=t\,\varepsilon\,\hat{z}(\phi z)\equiv&#95;{t}\chi t\supset&#95;{\chi}F\chi] \end{array}" style="display:block;width:18.903em;height:7.464em">
 
 ### [Ms-103](/ms-103/#3r.2) <span class="fac">[3r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/3r.webp)</span>
 
@@ -3392,6 +3405,8 @@ But the above definition is not about all propositions at all, for it essentiall
 
 ### [Ms-103](/ms-103/#4r.2) <span class="fac">[4r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/4r.webp)</span>
 
+26.04.1916
+
 In this way and in this way alone is it possible to proceed from one type to another.
 
 ### [Ms-103](/ms-103/#4r.3) <span class="fac">[4r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/4r.webp)</span>
@@ -3404,13 +3419,13 @@ And the hierarchy is possible only through construction by means of the operatio
 
 ### [Ms-103](/ms-103/#5r.2) <span class="fac">[5r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/5r.webp)</span>
 
-Empirical reality is bounded by the number of objects.
+Empirical reality is limited by the number of objects.
 
-The limit shows itself once more in the totality of simple propositions.
+The boundary appears again in the totality of simple propositions.
 
 ### [Ms-103](/ms-103/#5r.3) <span class="fac">[5r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/5r.webp)</span>
 
-The hierarchies are and must be independent of reality. The meanings of their members are determined only by correlating the objects with the names.
+The hierarchies are and must be independent of reality. The meanings of their members are determined only by co-ordinating the objects with the names.
 
 ### [Ms-103](/ms-103/#5r.4+6r.1) <span class="fac">[5r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/5r.webp),[6r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/6r.webp)</span>
 
@@ -3432,21 +3447,21 @@ But is logic then to speak of arguments that cannot be interchanged? If so, this
 
 06.05.1916
 
-The whole world-view of the moderns rests on this illusion, that the so-called laws of nature are the explanations of natural phenomena.
+At the basis of the whole world-view of the moderns lies this illusion, that the so-called laws of nature are the explanations of natural phenomena.
 
 ### [Ms-103](/ms-103/#7r.2) <span class="fac">[7r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/7r.webp)</span>
 
-So they stop at the laws of nature as at something _inviolable_, just as people in earlier times stopped at God and fate.
+So people stop short at natural laws as at something _unassailable_, as did the ancients at God and Fate.
 
 ### [Ms-103](/ms-103/#7r.3) <span class="fac">[7r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/7r.webp)</span>
 
-And both are right and wrong. The ancients are, however, clearer in that they acknowledged a definite stopping point, whereas the new system is meant to give the impression that _everything_ has been given a justification.
+And they both are right and wrong. But the ancients are clearer, in so far as they recognized one clear terminus, whereas the new system is meant to make it appear as though _everything_ were justified.
 
 ### [Ms-103](/ms-103/#7r.4+8r.1) <span class="fac">[7r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/7r.webp),[8r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/8r.webp)</span>
 
 11.05.1916
 
-❘p ❘(a,a)
+❘p       ❘(a,a)
 
 There are, after all, operations with two bases too. And the ‘ ❘ ’ operation is of this kind.
 
@@ -3468,7 +3483,7 @@ But what would its base be?
 
 04.07.1916
 
-What do I know about God and the purpose of life? I know that this world exists. That I stand in it as my eye stands in its visual field. That there is something problematic about it which we call its sense. That this sense lies not in it but outside it. That life is the world. That my will pervades the world. That my will is good or evil. That good and evil are therefore somehow connected with the sense of the world. We can call the sense of life, i.e. the sense of the world, God. And link to this the simile of God as a father.
+What do I know about God and the purpose of life? I know that this world is. That I stand in it as my eye stands in its field of sight. That there is something problematic about it which we call its sense. That this sense lies not in it but outside it. That life is the world. That my will pervades the world. That my will is good or evil. That good and evil are therefore somehow connected with the sense of the world. We can call the sense of life, i.e. the sense of the world, God. And link to this the simile of God as a father.
 
 Prayer is the thought of the sense of life.
 
@@ -3484,15 +3499,15 @@ The world is independent of my will.
 
 ### [Ms-103](/ms-103/#11r.2) <span class="fac">[11r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/11r.webp)</span>
 
-Even if everything we wish for were to happen, this would still be only, so to speak, a favour granted by fate, for there is no logical connection between will and world that would guarantee this, and yet we were unable in turn to will the supposed physical one.
+Even if everything we wished were to happen, this would only be, so to speak, a favour of fate, for there is no logical connexion between will and world which would guarantee this, and we could not in turn will the assumed physical one.
 
 ### [Ms-103](/ms-103/#11r.3+12r.1) <span class="fac">[11r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/11r.webp),[12r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/12r.webp)</span>
 
-If good or evil willing has an effect on the world, then it can have that effect only on the limits of the world, not on the facts, but on what cannot be depicted by language but can only be shown in language.
+If good or bad willing has an effect on the world, then it can have that effect only on the limits of the world, not on the facts, but on what cannot be depicted by language but can only be shown in language.
 
 ### [Ms-103](/ms-103/#12r.2) <span class="fac">[12r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/12r.webp)</span>
 
-In short, the _world_ must thereby become a different world altogether.
+In brief, the _world_ must then thereby become quite another.
 
 ### [Ms-103](/ms-103/#12r.3) <span class="fac">[12r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/12r.webp)</span>
 
@@ -3500,13 +3515,13 @@ It must, so to speak, wax or wane as a whole. As through the addition or loss of
 
 ### [Ms-103](/ms-103/#12r.4) <span class="fac">[12r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/12r.webp)</span>
 
-Just as in death, too, the world does not change but ceases to be.
+As in death, too, the world does not change, but ceases to be.
 
 ### [Ms-103](/ms-103/#13r.1) <span class="fac">[13r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/13r.webp)</span>
 
 06.07.1916
 
-And to that extent Dostojewski too is probably right when he says that whoever is happy fulfils the purpose of existence.
+And to that extent Dostoevsky too is probably right when he says that whoever is happy fulfils the purpose of existence.
 
 ### [Ms-103](/ms-103/#13r.2) <span class="fac">[13r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/13r.webp)</span>
 
@@ -3514,7 +3529,7 @@ Or one could also put it this way: whoever no longer needs any purpose apart fro
 
 ### [Ms-103](/ms-103/#13r.3) <span class="fac">[13r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/13r.webp)</span>
 
-One notices the solution to the problem of life by the disappearance of this problem.
+The solution of the problem of life is seen in the vanishing of this problem.
 
 ### [Ms-103](/ms-103/#13r.4+14r.1) <span class="fac">[13r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/13r.webp),[14r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/14r.webp)</span>
 
@@ -3524,7 +3539,7 @@ But can one live in such a way that life ceases to be problematic? That one _liv
 
 07.07.1916
 
-Is this not the reason why people to whom the sense of life became clear after long doubts, why they could not then say what that sense consisted in.
+Is not this the reason why men to whom the sense of life became clear after long doubts, why they could not then say wherein this sense consisted.
 
 ### [Ms-103](/ms-103/#14r.3) <span class="fac">[14r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/14r.webp)</span>
 
@@ -3546,7 +3561,7 @@ To believe in a God means to see that the facts of the world are not all there i
 
 ### [Ms-103](/ms-103/#15r.3) <span class="fac">[15r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/15r.webp)</span>
 
-To believe in God means to see that there is a sense to life.
+To believe in God means to see that life has a sense.
 
 ### [Ms-103](/ms-103/#15r.4) <span class="fac">[15r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/15r.webp)</span>
 
@@ -3566,7 +3581,7 @@ _Be that as it may_, in any case we _are_ dependent in a certain sense, and what
 
 ### [Ms-103](/ms-103/#17r.3) <span class="fac">[17r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/17r.webp)</span>
 
-In this sense God would simply be fate or, what amounts to the same thing: the – independent of our will – world.
+In this sense God would simply be fate or, what amounts to the same thing: the world – independent of our will.
 
 ### [Ms-103](/ms-103/#17r.4) <span class="fac">[17r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/17r.webp)</span>
 
@@ -3574,7 +3589,7 @@ I can make myself independent of fate.
 
 ### [Ms-103](/ms-103/#17r.5) <span class="fac">[17r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/17r.webp)</span>
 
-There are two divinities: the world and my independent self.
+There are two divinities: the world and my independent I.
 
 ### [Ms-103](/ms-103/#18r.1) <span class="fac">[18r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/18r.webp)</span>
 
@@ -3586,7 +3601,7 @@ Whoever is happy must have no fear. Not even of death.
 
 ### [Ms-103](/ms-103/#18r.3) <span class="fac">[18r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/18r.webp)</span>
 
-Only whoever lives not in time but in the present is happy.
+Only he who lives not in time but in the present is happy.
 
 ### [Ms-103](/ms-103/#18r.4) <span class="fac">[18r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/18r.webp)</span>
 
@@ -3594,11 +3609,11 @@ For life in the present there is no death.
 
 ### [Ms-103](/ms-103/#18r.5) <span class="fac">[18r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/18r.webp)</span>
 
-Death is not an event in life. It is not a fact of the world.
+Death is not an event of life. It is not a fact of the world.
 
 ### [Ms-103](/ms-103/#18r.6+19r.1) <span class="fac">[18r\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/18r.webp),[19r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/19r.webp)</span>
 
-If by eternity one means not infinite duration but timelessness, then one can say that whoever lives in the present lives eternally.
+If by eternity is understood not endless temporal duration but timelessness, then one can say that he lives eternally who lives in the present.
 
 ### [Ms-103](/ms-103/#19r.2) <span class="fac">[19r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/19r.webp)</span>
 
@@ -3636,7 +3651,7 @@ Live happily!
 
 09.07.1916
 
-If one could not give the most general sentential form, then a moment would have to come when we suddenly have a new experience, a logical one, so to speak.
+If one could not give the most general form of proposition, then a moment would have to come when we suddenly have a new experience, a logical one, so to speak.
 
 ### [Ms-103](/ms-103/#21r.2) <span class="fac">[21r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/21r.webp)</span>
 
@@ -3680,7 +3695,9 @@ For if the elementary propositions are given, then _all_ elementary propositions
 
 12.07.1916
 
-13.07.1916 Again and again one feels that the elementary proposition too speaks of all objects. (∃x) . φx . x = a
+13.07.1916
+
+Again and again one feels that the elementary proposition too speaks of all objects. (∃x) . φx . x = a
 
 ### [Ms-103](/ms-103/#23r.4+24r.1) <span class="fac">[23r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/23r.webp),[24r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/24r.webp)</span>
 
@@ -3690,7 +3707,7 @@ If two operations are given which cannot be reduced to _one_, then it must at le
 
 φx, ψy❘χz, (∃x) ∙ , (x) ∙
 
-Since it is evidently easy to explain how sentences can be formed with these operations and how they cannot be formed, it must also be possible to express this exactly _somehow_.
+As it is obviously easy to explain how propositions can be constructed by means of these operations and how propositions are not to be constructed, it must also be possible _somehow_ to give exact expression to this.
 
 ### [Ms-103](/ms-103/#24r.3) <span class="fac">[24r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/24r.webp)</span>
 
@@ -3712,13 +3729,13 @@ A human being cannot simply make himself happy.
 
 ### [Ms-103](/ms-103/#27r.4) <span class="fac">[27r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/27r.webp)</span>
 
-Whoever lives in the present lives without fear and hope.
+Whoever lives in the present lives without fear or hope.
 
 ### [Ms-103](/ms-103/#27r.5+28r.1) <span class="fac">[27r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/27r.webp),[28r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/28r.webp)</span>
 
 21.07.1916
 
-What really is the nature of the human will? I want to call above all the bearer of good and evil “will”.
+What really is the nature of the human will? Above all I want to call the bearer of good and evil “will”.
 
 ### [Ms-103](/ms-103/#28r.2) <span class="fac">[28r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/28r.webp)</span>
 
@@ -3752,13 +3769,13 @@ Ethics does not deal with the world. Ethics must be a condition of the world, li
 
 ### [Ms-103](/ms-103/#30r.4) <span class="fac">[30r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/30r.webp)</span>
 
-Ethics and aesthetics are one.
+Ethics and æsthetics are one.
 
 ### [Ms-103](/ms-103/#30r.5+31r.1) <span class="fac">[30r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/30r.webp),[31r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/31r.webp)</span>
 
 29.07.1916
 
-For it is a logical fact that the wish stands in no logical connection with its fulfilment. And it is also clear that the world of the happy is _different_ from the world of the unhappy.
+For it is a logical fact that the wish stands in no logical connexion with its fulfilment. And it is also clear that the world of the happy is _quite another_ than the world of the unhappy.
 
 ### [Ms-103](/ms-103/#31r.2) <span class="fac">[31r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/31r.webp)</span>
 
@@ -3802,7 +3819,7 @@ One seems unable to say more than: Live happily!
 
 ### [Ms-103](/ms-103/#33r.3) <span class="fac">[33r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/33r.webp)</span>
 
-The world of the happy is different from that of the unhappy.
+The world of the happy is quite another than that of the unhappy.
 
 ### [Ms-103](/ms-103/#33r.4) <span class="fac">[33r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/33r.webp)</span>
 
@@ -3816,9 +3833,9 @@ So can there be a world that is neither happy nor unhappy?
 
 30.07.1916
 
-The first thought when a general ethical law of the form “Thou shalt …” is laid down is: “And what then, if I do not do it?”
+The first thought in setting up a general ethical law of the form “Thou shalt …” is: “And what then, if I do not do it?”
 
-But it is clear that ethics has nothing to do with punishment and reward. So this question about the consequences of an action must be beside the point. At the very least, these consequences must not be events. For there must be something right about asking the question in that way. There must, to be sure, be a _kind_ of reward and ethical punishment, but they must lie in the action itself. And it is also clear that the reward must be something pleasant and the punishment something unpleasant.
+But it is clear that ethics has nothing to do with punishment and reward. This question as to the consequences of an action must therefore be irrelevant. At the very least, these consequences must not be events. For there must be something right in that formulation of the question. There must, to be sure, be a _kind_ of reward and ethical punishment, but they must lie in the action itself. And it is also clear that the reward must be something pleasant and the punishment something unpleasant.
 
 ### [Ms-103](/ms-103/#35r.2) <span class="fac">[35r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/35r.webp)</span>
 
@@ -3826,7 +3843,7 @@ Again and again I come back to the point that the happy life is simply good and 
 
 ### [Ms-103](/ms-103/#36r.1) <span class="fac">[36r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/36r.webp)</span>
 
-All this really is, in a certain sense, profoundly mysterious! _It is clear_ that ethics _cannot_ be put into words!
+All this really is, in a certain sense, profoundly mysterious! _It is clear_ that ethics _cannot_ be expressed!
 
 ### [Ms-103](/ms-103/#36r.2) <span class="fac">[36r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/36r.webp)</span>
 
@@ -3874,11 +3891,11 @@ If I am right, then for an ethical judgement it is not enough that a world be gi
 
 ### [Ms-103](/ms-103/#38r.3) <span class="fac">[38r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/38r.webp)</span>
 
-For it must make no difference to the existence of ethics whether or not there is living matter in the world. And it is clear that a world in which there is only dead matter is in itself neither good nor evil, so the world of living beings cannot in itself be either good or evil either.
+For it must make no difference to the existence of ethics whether or not there is living matter in the world. And it is clear that a world in which there is only dead matter is in itself neither good nor evil, so the world of living beings too can in itself be neither good nor evil.
 
 ### [Ms-103](/ms-103/#39r.1) <span class="fac">[39r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/39r.webp)</span>
 
-Good and evil arise only through the _subject_. And the subject does not belong to the world, but is a limit of the world.
+Good and evil arise only through the _subject_. And the subject does not belong to the world but it is a limit of the world.
 
 ### [Ms-103](/ms-103/#39r.2) <span class="fac">[39r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/39r.webp)</span>
 
@@ -3908,59 +3925,61 @@ Indeed, my work has extended from the foundations of logic to the nature of the 
 
 04.08.1916
 
-Is the representing subject not, after all, mere superstition?
+Is the presenting subject not, after all, mere superstition?
 
 ### [Ms-103](/ms-103/#41r.2) <span class="fac">[41r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/41r.webp)</span>
 
-Where in the world can a metaphysical subject be discerned?
+Where in the world is a metaphysical subject to be noted?
 
 ### [Ms-103](/ms-103/#41r.3) <span class="fac">[41r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/41r.webp)</span>
 
-You say it is just the same here as with the eye and the visual field. But you really do _not_ see the eye. And I believe that nothing about the visual field allows one to infer that it is seen by an eye.
+You say that this case is altogether like that of the eye and the field of sight. But you do _not_ really see the eye. And I believe that from nothing in the field of sight can it be concluded that it is seen by an eye.
 
 ### [Ms-103](/ms-103/#41r.4) <span class="fac">[41r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/41r.webp)</span>
 
 05.08.1916
 
-The representing subject is presumably an empty delusion. But the willing subject does exist.
+The presenting subject is presumably an empty delusion. But the willing subject does exist.
 
 ### [Ms-103](/ms-103/#42r.1) <span class="fac">[42r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/42r.webp)</span>
 
-Were there no will, there would not be that centre of the world which we call the self and which is the bearer of ethics.
+Were there no will, there would not be that centre of the world which we call the I and which is the bearer of ethics.
 
 ### [Ms-103](/ms-103/#42r.2) <span class="fac">[42r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/42r.webp)</span>
 
-It is essentially only the self that is good or evil, not the world.
+It is essentially only the I that is good or evil, not the world.
 
 ### [Ms-103](/ms-103/#42r.3) <span class="fac">[42r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/42r.webp)</span>
 
-The self, the self is what is profoundly mysterious!
+The I, the I is what is profoundly mysterious!
 
 ### [Ms-103](/ms-103/#42r.4) <span class="fac">[42r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/42r.webp)</span>
 
 07.08.1916
 
-The self is not an object.
+The I is not an object.
 
 ### [Ms-103](/ms-103/#42r.5) <span class="fac">[42r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/42r.webp)</span>
 
 08.08.1916
 
-11.08.1916 I stand in an objective relation to every object. Not to the self.
+11.08.1916
+
+I stand in an objective relation to every object. Not to the I.
 
 ### [Ms-103](/ms-103/#43r.1) <span class="fac">[43r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/43r.webp)</span>
 
-So there really is a way in which philosophy can and must speak of the self _in a non-psychological sense_.
+There is therefore really a way in which, in philosophy, we can and must talk of the I _in a non-psychological sense_.
 
 ### [Ms-103](/ms-103/#43r.2) <span class="fac">[43r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/43r.webp)</span>
 
 12.08.1916
 
-The self enters philosophy through the fact that the world is _my_ world.
+The I occurs in philosophy through the fact that the world is _my_ world.
 
 ### [Ms-103](/ms-103/#43r.3) <span class="fac">[43r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/43r.webp)</span>
 
-For the visual field does not have a shape like this: <img class="graphic graphic-inline" src="../graphics/103,43r.svg" alt="" style="width:5.867em;height:2.724em;vertical-align:-0.640em;margin:-0.530em 0 -0.474em">.
+For the field of sight has not a form like this: <img class="graphic graphic-inline" src="../graphics/103,43r-en.svg" alt="" style="width:5.867em;height:2.724em;vertical-align:-0.640em;margin:-0.530em 0 -0.474em">.
 
 ### [Ms-103](/ms-103/#43r.4+44r.1) <span class="fac">[43r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/43r.webp),[44r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/44r.webp)</span>
 
@@ -3968,7 +3987,7 @@ This is connected with the fact that no part of our experience is a priori.
 
 ### [Ms-103](/ms-103/#44r.2) <span class="fac">[44r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/44r.webp)</span>
 
-Everything we see could be otherwise. Everything we can describe at all could be otherwise.
+Everything we see could also be otherwise. Everything we can describe at all could also be otherwise.
 
 ### [Ms-103](/ms-103/#44r.3) <span class="fac">[44r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/44r.webp)</span>
 
@@ -4002,17 +4021,19 @@ At first sight, a point’s inability to be both red and green at once need not 
 
 17.08.1916
 
-An operation is the transition from one term of a series of forms to the next.
+An operation is the transition from one term of a formal series to the next.
 
 ### [Ms-103](/ms-103/#47r.3) <span class="fac">[47r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/47r.webp)</span>
 
-An operation and a series of forms are equivalents.
+An operation and a formal series are equivalents.
 
 ### [Ms-103](/ms-103/#47r.4+48r.1) <span class="fac">[47r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/47r.webp),[48r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/48r.webp)</span>
 
 19.08.1916
 
-29.08.1916 The question is whether the usual small number of basic operations suffices to generate all possible operations.
+29.08.1916
+
+The question is whether the usual small number of fundamental operations suffices to generate all possible operations.
 
 ### [Ms-103](/ms-103/#48r.2) <span class="fac">[48r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/48r.webp)</span>
 
@@ -4020,17 +4041,17 @@ It seems that this must be so.
 
 ### [Ms-103](/ms-103/#48r.3) <span class="fac">[48r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/48r.webp)</span>
 
-One can also ask whether one can go from any expression to any related expression by means of those basic operations.
+One can also ask whether one can go from any expression to any related expression by means of those fundamental operations.
 
 ### [Ms-103](/ms-103/#48r.4) <span class="fac">[48r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/48r.webp)</span>
 
 02.09.1916
 
-Here one sees that solipsism, carried through rigorously, coincides with pure realism.
+Here we see that solipsism strictly carried out coincides with pure realism.
 
 ### [Ms-103](/ms-103/#49r.1) <span class="fac">[49r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/49r.webp)</span>
 
-The self of solipsism shrinks to a point without extension, and the reality correlated with it remains.
+The I in solipsism shrinks to an extensionless point and there remains the reality co-ordinated with it.
 
 ### [Ms-103](/ms-103/#49r.2) <span class="fac">[49r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/49r.webp)</span>
 
@@ -4052,7 +4073,7 @@ _It is I_ who have to judge the world, to measure things.
 
 ### [Ms-103](/ms-103/#50r.3+51r.1) <span class="fac">[50r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/50r.webp),[51r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/51r.webp)</span>
 
-The philosophical self is not the human being, not the human body or the human mind with its psychological properties, but the metaphysical subject, the limit (not a part) of the world. The human body, however, _my_ body in particular, is a part of the world among other parts of the world, among animals, plants, stones, etc., etc.
+The philosophical I is not the man, not the human body or the human soul with its psychological properties, but the metaphysical subject, the limit (not a part) of the world. The human body, however, _my_ body in particular, is a part of the world among other parts of the world, among animals, plants, stones, etc., etc.
 
 ### [Ms-103](/ms-103/#51r.2) <span class="fac">[51r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/51r.webp)</span>
 
@@ -4078,7 +4099,7 @@ Apply this to sounds too.
 
 12.09.1916
 
-It is now clear why I thought thinking and speaking were the same. For thinking is a kind of language. For the thought is of course _also_ a logical picture of the sentence, and thus likewise a kind of sentence.
+It is now clear why I thought thinking and speaking were the same. For thinking is a kind of language. For the thought is of course _also_ a logical picture of the proposition, and thus likewise a kind of proposition.
 
 ### [Ms-103](/ms-103/#53r.2) <span class="fac">[53r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/53r.webp)</span>
 
@@ -4102,7 +4123,7 @@ The good work of art is the perfected expression.
 
 07.10.1916
 
-The work of art is the object seen sub specie aeternitatis; and the good life is the world seen sub specie aeternitatis. This is the connection between art and ethics.
+The work of art is the object seen sub specie aeternitatis; and the good life is the world seen sub specie aeternitatis. This is the connexion between art and ethics.
 
 ### [Ms-103](/ms-103/#55r.1) <span class="fac">[55r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/55r.webp)</span>
 
@@ -4118,11 +4139,11 @@ Is it perhaps that it sees the object _with_ space and time instead of _in_ spac
 
 ### [Ms-103](/ms-103/#55r.4) <span class="fac">[55r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/55r.webp)</span>
 
-Each thing conditions the whole logical world, so to speak the whole of logical space.
+Each thing conditions the whole logical world, so to speak the whole logical space.
 
 ### [Ms-103](/ms-103/#55r.5) <span class="fac">[55r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/55r.webp)</span>
 
-(The thought presses itself upon one): The thing seen sub specie aeternitatis is the thing seen with the whole of logical space.
+(The thought presses itself upon one): The thing seen sub specie aeternitatis is the thing seen with the whole logical space.
 
 ### [Ms-103](/ms-103/#56r.1) <span class="fac">[56r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/56r.webp)</span>
 
@@ -4142,7 +4163,7 @@ One can take the mere present image either as the insignificant momentary pictur
 
 09.10.1916
 
-But now, at last, the connection of ethics with the world must be made clear.
+But now, at last, the connexion of ethics with the world must be made clear.
 
 ### [Ms-103](/ms-103/#57r.3) <span class="fac">[57r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/57r.webp)</span>
 
@@ -4172,7 +4193,7 @@ But that an event cannot recur lies in the logical nature of the event, just as 
 
 ### [Ms-103](/ms-103/#59r.2) <span class="fac">[59r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/59r.webp)</span>
 
-It is true: the human being _is_ the microcosm:
+It is true: man _is_ the microcosm:
 
 I am my world.
 
@@ -4180,7 +4201,7 @@ I am my world.
 
 15.10.1916
 
-What one cannot conceive, one cannot speak about either.
+What one cannot think, one cannot speak about either.
 
 ### [Ms-103](/ms-103/#59r.4) <span class="fac">[59r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/59r.webp)</span>
 
@@ -4274,7 +4295,7 @@ It is clear that my visual space is differently constituted lengthwise and bread
 
 ### [Ms-103](/ms-103/#65r.4+66r.1) <span class="fac">[65r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/65r.webp),[66r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/66r.webp)</span>
 
-It is not that I simply notice myself wherever I see something; rather, I am also always at a particular point in my visual space, so my visual space has, as it were, a shape.
+It is not that I simply notice myself wherever I see something; rather, I am also always at a particular point in my visual space, so my visual space has, as it were, a form.
 
 ### [Ms-103](/ms-103/#66r.2) <span class="fac">[66r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/66r.webp)</span>
 
@@ -4310,7 +4331,7 @@ For there is probably something in the view that beauty is the purpose of art. A
 
 29.10.1916
 
-Could one not say that generality is no more co-ordinate with composition than fact is with thing? Both kinds of operation sign must or can occur side by side in a sentence.
+Could one not say that generality is no more co-ordinate with composition than fact is with thing? Both kinds of operation sign must or can occur side by side in a proposition.
 
 ### [Ms-103](/ms-103/#69r.2) <span class="fac">[69r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/69r.webp)</span>
 
@@ -4348,7 +4369,7 @@ It seems not!
 
 ### [Ms-103](/ms-103/#71r.3) <span class="fac">[71r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/71r.webp)</span>
 
-But then it would be conceivable that I might discover that, for example, this armchair obeys my will directly.
+But then it would be conceivable that I might discover that, for example, this chair obeys my will directly.
 
 ### [Ms-103](/ms-103/#71r.4) <span class="fac">[71r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/71r.webp)</span>
 
@@ -4392,11 +4413,11 @@ And the will must have an object.
 
 ### [Ms-103](/ms-103/#74r.3) <span class="fac">[74r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/74r.webp)</span>
 
-Otherwise we would have nothing to go on and could not know what we wanted.
+Otherwise we would have no foothold and could not know what we willed.
 
 ### [Ms-103](/ms-103/#74r.4) <span class="fac">[74r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/74r.webp)</span>
 
-And could not want different things.
+And could not will different things.
 
 ### [Ms-103](/ms-103/#74r.5+75r.1) <span class="fac">[74r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/74r.webp),[75r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/75r.webp)</span>
 
@@ -4452,7 +4473,7 @@ But of course it is undeniable that, in an everyday sense, there are certain thi
 
 ### [Ms-103](/ms-103/#77r.4+78r.1) <span class="fac">[77r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/77r.webp),[78r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/78r.webp)</span>
 
-So the will would not stand in the same relation to every part of the world, which must be impossible.
+So the will would not stand over against the world as its equivalent, which must be impossible.
 
 ### [Ms-103](/ms-103/#78r.2) <span class="fac">[78r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/78r.webp)</span>
 
@@ -4496,23 +4517,23 @@ Does not _my world_ suffice, once again, for individuation?
 
 21.11.1916
 
-That it is possible to set out the general sentential form amounts to no more than this: It must be _possible to foresee_ every possible sentential form.
+That it is possible to set out the general propositional form amounts to no more than this: It must be _possible to foresee_ every possible propositional form.
 
 ### [Ms-103](/ms-103/#80r.2) <span class="fac">[80r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/80r.webp)</span>
 
-And _that_ means: We can never arrive at a sentential form of which we could say: Well, it was impossible to foresee that there is such a thing. For that would mean that we had had a new experience which first made this sentential form possible.
+And _that_ means: We can never arrive at a propositional form of which we could say: Well, it was impossible to foresee that there is such a thing. For that would mean that we had had a new experience which first made this propositional form possible.
 
 ### [Ms-103](/ms-103/#80r.3+81r.1) <span class="fac">[80r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/80r.webp),[81r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/81r.webp)</span>
 
-So: It must be possible to set out the general sentential form, because the possible sentential forms must be a priori. It is because the possible sentential forms are a priori that the general sentential form exists.
+So: It must be possible to set out the general propositional form, because the possible propositional forms must be a priori. It is because the possible propositional forms are a priori that the general propositional form exists.
 
 ### [Ms-103](/ms-103/#81r.2) <span class="fac">[81r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/81r.webp)</span>
 
-In this connection it is a matter of complete indifference whether the given basic operations by which all sentences are to be generated lead beyond the logical levels or whether they remain within those levels.
+Here it is a matter of complete indifference whether the given fundamental operations by which all propositions are to be generated lead them beyond the logical levels or whether they remain within those levels.
 
 ### [Ms-103](/ms-103/#81r.3) <span class="fac">[81r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/81r.webp)</span>
 
-Any sentence we shall ever be able to form, we could have formed right now as well.
+Any proposition we shall ever be able to form, we could have formed right now as well.
 
 ### [Ms-103](/ms-103/#81r.4+82r.1) <span class="fac">[81r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/81r.webp),[82r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/82r.webp)</span>
 
@@ -4524,7 +4545,7 @@ The concept “And so on”, expressed by the sign “‥‥”, is one of the m
 
 ### [Ms-103](/ms-103/#82r.3) <span class="fac">[82r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/82r.webp)</span>
 
-For it alone entitles us to go “on in this way” building up logic or mathematics from the basic laws and primitive signs.
+For it alone entitles us to go “on in this way” building up logic or mathematics from the primitive propositions and primitive signs.
 
 ### [Ms-103](/ms-103/#82r.4+83r.1) <span class="fac">[82r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/82r.webp),[83r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/83r.webp)</span>
 
@@ -4540,7 +4561,7 @@ The concept “and so on” is equivalent to the concept of an operation.
 
 ### [Ms-103](/ms-103/#83r.4+84r.1) <span class="fac">[83r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/83r.webp),[84r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/84r.webp)</span>
 
-The sign “‥‥” follows the operation sign and means that the result of the operation can in turn be taken as the basis of the same operation; “and so on”.
+The sign “‥‥” follows the operation sign and means that the result of the operation can in turn be taken as the base of the same operation; “and so on”.
 
 ### [Ms-103](/ms-103/#84r.2) <span class="fac">[84r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/84r.webp)</span>
 
@@ -4584,19 +4605,21 @@ When the general form of the operation has been found, we shall also have the ge
 
 26.11.1916
 
-All operations are composed of the basic operations.
+All operations are composed of the fundamental operations.
 
 ### [Ms-103](/ms-103/#87r.2) <span class="fac">[87r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/87r.webp)</span>
 
 27.11.1916
 
-28.11.1916 Either a fact is contained in another fact, or it is independent of it.
+28.11.1916
+
+Either a fact is contained in another fact, or it is independent of it.
 
 ### [Ms-103](/ms-103/#87r.3) <span class="fac">[87r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/87r.webp)</span>
 
 02.12.1916
 
-The similarity between the designation of generality and the argument is apparent when we write (ax).φx instead of φa.
+The similarity between the notation for generality and the argument is apparent when we write (ax).φx instead of φa.
 
 ### [Ms-103](/ms-103/#87r.4+88r.1) <span class="fac">[87r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/87r.webp),[88r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/88r.webp)</span>
 
@@ -4604,21 +4627,21 @@ One could also introduce the arguments in such a way that they occur only on one
 
 ### [Ms-103](/ms-103/#88r.2) <span class="fac">[88r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/88r.webp)</span>
 
-The right method in philosophy would really be this: to say nothing except what can be said, that is, things belonging to natural science, that is, something that has nothing to do with philosophy, and then, whenever someone else wanted to say something metaphysical, to show them that they had given no meaning to certain signs in their sentences.
+The right method in philosophy would really be this: to say nothing except what can be said, i.e. things belonging to natural science, i.e. something that has nothing to do with philosophy, and then always, when someone else wished to say something metaphysical, to demonstrate to him that he had given no meaning to certain signs in his propositions.
 
 ### [Ms-103](/ms-103/#88r.3+89r.1) <span class="fac">[88r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/88r.webp),[89r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/89r.webp)</span>
 
-This method would be unsatisfying to the other person (they would not feel that we were teaching them philosophy) but it would be the only correct one.
+This method would be unsatisfying to the other (he would not have the feeling that we were teaching him philosophy) but it would be the only correct method.
 
 ### [Ms-103](/ms-103/#89r.2) <span class="fac">[89r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/89r.webp)</span>
 
 07.01.1917
 
-In the sense in which there is a hierarchy of propositions, there is, of course, also a hierarchy of truths and of negations etc..
+In the sense in which there is a hierarchy of propositions, there is, of course, also a hierarchy of truths and of denials etc..
 
 ### [Ms-103](/ms-103/#89r.3) <span class="fac">[89r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/89r.webp)</span>
 
-But in the sense in which there are propositions in the most general sense, there is only one truth and one negation.
+But in the sense in which there are propositions in the most general sense, there is only one truth and one denial.
 
 ### [Ms-103](/ms-103/#90r.1) <span class="fac">[90r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/90r.webp)</span>
 

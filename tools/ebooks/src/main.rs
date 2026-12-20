@@ -90,9 +90,9 @@ fn main() {
                 failed += 1;
                 continue;
             }
-            prepare::prepare_merged(&title, &part_bodies, &cli.author)
+            prepare::prepare_merged(&title, &part_bodies, &cli.author, &cli.input)
         } else {
-            prepare::prepare(&raw, &cli.author)
+            prepare::prepare(&raw, &cli.author, &cli.input)
         };
 
         if prepared.title.is_empty() {
@@ -103,6 +103,8 @@ fn main() {
         // Write prepared markdown to temp file
         let tmp_md = cli.output.join(format!("_tmp_{}.md", stem));
         let content = editions::with_note(&prepared.content, &stem, &cli.editions);
+        let content = editions::site_links(&content, &stem, &cli.input);
+        let content = prepare::with_title_heading(&content, &prepared.title);
         fs::write(&tmp_md, &content).expect("Failed to write temp markdown");
 
         // Convert the cover SVG to PNG. A cover that exists but fails to convert (e.g.
@@ -192,8 +194,9 @@ fn run_pandoc(
     css: &PathBuf,
 ) -> Result<(), String> {
     let mut cmd = Command::new(pandoc);
+    cmd.arg(editions::PANDOC_READER);
     cmd.arg(input);
-    cmd.args(["--mathml", "-o"]);
+    cmd.arg("-o");
     cmd.arg(output);
     cmd.arg(format!("--resource-path={}", resource_path.display()));
 
@@ -207,12 +210,7 @@ fn run_pandoc(
 
     let result = cmd.output().map_err(|e| format!("Failed to run pandoc: {}", e))?;
 
-    if result.status.success() {
-        Ok(())
-    } else {
-        let stderr = String::from_utf8_lossy(&result.stderr);
-        Err(format!("pandoc failed: {}", stderr.trim()))
-    }
+    editions::check_export("pandoc", result.status.success(), &result.stderr)
 }
 
 fn discover_files(input: &PathBuf, file: &Option<String>, all: bool) -> Vec<PathBuf> {

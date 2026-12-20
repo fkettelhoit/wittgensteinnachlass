@@ -43,7 +43,7 @@ fn translate_remark(
     verbose: bool,
     num_ctx: usize,
     emphasis_tolerance: usize,
-    ignore_words: &std::collections::HashSet<String>,
+    ignore_words: &verify::WordExceptions,
 ) -> String {
     let mut best_body = de_remark.body.clone();
     let use_em_tags = text_with_placeholders.contains('_') || text_with_placeholders.contains("**");
@@ -192,7 +192,7 @@ fn fix_instructions(issues: &[&verify::Issue], de_body: &str) -> String {
                     let re = regex::Regex::new(crate::common::MATH_PATTERN).unwrap();
                     let blocks: Vec<&str> = re.find_iter(de_body).map(|m| m.as_str()).collect();
                     if blocks.is_empty() {
-                        "Copy all math blocks (<math>...</math> or <img class=\"math\" ...>) from the original verbatim.".to_string()
+                        "Copy all math blocks (<img class=\"math\" ...>) from the original verbatim.".to_string()
                     } else {
                         format!(
                             "Your translation MUST contain these exact math blocks, \
@@ -212,6 +212,10 @@ fn fix_instructions(issues: &[&verify::Issue], de_body: &str) -> String {
                          copied verbatim: {}",
                         tags.join(", ")
                     )
+                } else if issue.description.contains("Gap") {
+                    "Copy every ␣ (a gap the typist left in the typescript) from the original \
+                     verbatim, at the same place."
+                        .to_string()
                 } else if issue.description.contains("Image") {
                     "Copy all image references (![](path)) from the original verbatim.".to_string()
                 } else {
@@ -269,7 +273,7 @@ fn fix_instructions(issues: &[&verify::Issue], de_body: &str) -> String {
 #[allow(clippy::too_many_arguments)]
 fn verify_and_fix_doc(
     filename: &str,
-    de_path: &Path,
+    de_content: &str,
     en_path: &Path,
     client: &reqwest::blocking::Client,
     ollama_url: &str,
@@ -280,10 +284,9 @@ fn verify_and_fix_doc(
     num_ctx: usize,
     emphasis_tolerance: usize,
     skip_remarks: &std::collections::HashSet<String>,
-    ignore_words: &std::collections::HashSet<String>,
+    ignore_words: &verify::WordExceptions,
 ) {
-    let de_content = fs::read_to_string(de_path).expect("Failed to read German file");
-    let (_, de_remarks) = parse_document(&de_content);
+    let (_, de_remarks) = parse_document(de_content);
 
     for doc_pass in 1..=MAX_DOC_RETRIES {
         let en_content = fs::read_to_string(en_path).expect("Failed to read translated file");
@@ -548,14 +551,25 @@ pub fn run(args: &TranslateArgs) {
 
     // Load skip list and ignore-words list from the tool directory
     let skip_remarks = load_skip_remarks(Path::new("."));
-    let ignore_words = crate::verify::load_ignore_words(Path::new("."));
+    let ignore_words = verify::WordExceptions::load(Path::new("."));
 
     // Load hand-authored English overrides (overrides/en/<DocName>_<anchor>.md), keyed by
     // (filename, anchor). These replace the generated translation verbatim and must never
     // be re-translated or auto-fixed. They are applied as a final pass below, before work
     // assembly, so assembled works inherit them.
     let repo_root = args.input.parent().unwrap_or(Path::new(".."));
-    let en_overrides = load_remark_overrides(&repo_root.join("overrides/en"));
+    let images = crate::images::Images::load(&args.input);
+    // Refuse to apply a translation to a different formula at the same path.
+    let problems = images.check_sources(repo_root);
+    if !problems.is_empty() {
+        eprintln!("{}", problems.join("\n"));
+        std::process::exit(1);
+    }
+    let reviews = crate::reviews::Reviews::load(repo_root);
+    let mut en_overrides = load_remark_overrides(&repo_root.join("overrides/en"));
+    for body in en_overrides.values_mut() {
+        *body = images.apply(body);
+    }
     if !en_overrides.is_empty() {
         eprintln!("Loaded {} English override(s).", en_overrides.len());
     }
@@ -563,41 +577,60 @@ pub fn run(args: &TranslateArgs) {
         en_overrides.contains_key(&(filename.to_string(), anchor.to_string()))
     };
 
-    // Enforce skip list on existing translations: replace skip-listed remarks
-    // with the German original (they should not have been translated)
-    if !skip_remarks.is_empty() {
-        for entry in &skip_remarks {
-            if let Some((filename, remark_id)) = entry.split_once(':') {
-                let de_path = args.input.join(filename);
-                let en_path = args.output.join(filename);
-                if !de_path.exists() || !en_path.exists() {
-                    continue;
-                }
-                let de_content = fs::read_to_string(&de_path).expect("Failed to read DE");
-                let en_content = fs::read_to_string(&en_path).expect("Failed to read EN");
-                let (_, de_remarks) = parse_document(&de_content);
-                let (en_preamble, mut en_remarks) = parse_document(&en_content);
-
-                let mut changed = false;
-                for (i, de_r) in de_remarks.iter().enumerate() {
-                    let rid = anchor_from_doc_heading(&de_r.heading);
-                    if rid == remark_id && i < en_remarks.len() && en_remarks[i].body != de_r.body {
-                        en_remarks[i] = Remark {
-                            heading: en_remarks[i].heading.clone(),
-                            body: de_r.body.clone(),
-                        };
-                        changed = true;
-                        eprintln!("  {}:{} — replaced with German original (skip list)", filename, remark_id);
-                    }
-                }
-                if changed {
-                    let mut output = en_preamble;
-                    for r in &en_remarks {
-                        output.push_str(&format!("\n{}\n\n{}\n", r.heading, r.body));
-                    }
-                    fs::write(&en_path, &output).expect("Failed to write");
-                }
+    // Skip-listed text is copied verbatim, but any illustrations still need the
+    // English labels. Read and project each document once, even for long lists.
+    let mut skipped = HashMap::<&str, std::collections::HashSet<&str>>::new();
+    for entry in &skip_remarks {
+        if let Some((file, id)) = entry.split_once(':') {
+            // A work can contain the same page number from several documents.
+            // Only apply skips to the sources, then assemble the whole work.
+            if !file.starts_with("W-") {
+                skipped.entry(file).or_default().insert(id);
             }
+        }
+    }
+    for (filename, ids) in skipped {
+        let de_path = args.input.join(filename);
+        let en_path = args.output.join(filename);
+        if !de_path.exists() || !en_path.exists() {
+            continue;
+        }
+        let de_content = images.read(&de_path);
+        let en_content = fs::read_to_string(&en_path).expect("Failed to read EN");
+        let (_, de_remarks) = parse_document(&de_content);
+        let (en_preamble, mut en_remarks) = parse_document(&en_content);
+
+        let mut changed = false;
+        for (i, de_r) in de_remarks.iter().enumerate() {
+            let rid = anchor_from_doc_heading(&de_r.heading);
+            if !ids.contains(rid.as_str()) {
+                continue;
+            }
+            // The English remark with the same id: by position when the documents
+            // line up there, else the first with that id (the English can still
+            // hold remarks the German no longer has, which shifts the positions).
+            let same_id = |j: &usize| anchor_from_doc_heading(&en_remarks[*j].heading) == rid;
+            let Some(j) = Some(i)
+                .filter(|j| *j < en_remarks.len() && same_id(j))
+                .or_else(|| (0..en_remarks.len()).find(same_id))
+            else {
+                continue;
+            };
+            if en_remarks[j].body != de_r.body {
+                en_remarks[j] = Remark {
+                    heading: en_remarks[j].heading.clone(),
+                    body: de_r.body.clone(),
+                };
+                changed = true;
+                eprintln!("  {}:{} — replaced with German original (skip list)", filename, rid);
+            }
+        }
+        if changed {
+            let mut output = en_preamble;
+            for r in &en_remarks {
+                output.push_str(&format!("\n{}\n\n{}\n", r.heading, r.body));
+            }
+            fs::write(&en_path, &output).expect("Failed to write");
         }
     }
 
@@ -637,6 +670,9 @@ pub fn run(args: &TranslateArgs) {
     // every part is assembled from its already-translated doc remarks (no LLM needed).
     let work_files = expand_work_parts(&work_files, &args.input);
 
+    // Image-only edits need no new translation or change to the German files.
+    images.sync_files(&args.input, &args.output, &doc_files);
+
     // Phase 1: Verify+fix existing translations
     if args.no_verify {
         eprintln!("Skipping verification of existing translations (--no-verify).\n");
@@ -655,7 +691,7 @@ pub fn run(args: &TranslateArgs) {
             }
             eprint!("  {}...", filename);
             // Quick check: any issues?
-            let de_content = fs::read_to_string(&de_path).expect("Failed to read German file");
+            let de_content = images.read(&de_path);
             let en_content = fs::read_to_string(&en_path).expect("Failed to read English file");
             let (_, de_remarks) = parse_document(&de_content);
             let (_, en_remarks) = parse_document(&en_content);
@@ -684,7 +720,7 @@ pub fn run(args: &TranslateArgs) {
                 eprintln!(" issues found, fixing...");
                 verify_and_fix_doc(
                     filename,
-                    &de_path,
+                    &de_content,
                     &en_path,
                     &client,
                     &args.ollama_url,
@@ -720,6 +756,13 @@ pub fn run(args: &TranslateArgs) {
                 continue;
             }
 
+            let current_de_content =
+                fs::read_to_string(&de_path).expect("Failed to read German file");
+            let en_content =
+                fs::read_to_string(&en_path).expect("Failed to read English file");
+            if reviews.matches(filename, &current_de_content, &en_content) {
+                continue;
+            }
             let en_file_rel = format!("{}/{}", en_rel.display(), filename);
             let de_file_rel = format!("{}/{}", de_rel.display(), filename);
 
@@ -731,8 +774,6 @@ pub fn run(args: &TranslateArgs) {
                 continue; // German file didn't exist at that commit
             };
 
-            let current_de_content =
-                fs::read_to_string(&de_path).expect("Failed to read German file");
             let changed = detect_changed_remarks(&old_de_content, &current_de_content);
 
             if changed.is_empty() {
@@ -745,10 +786,8 @@ pub fn run(args: &TranslateArgs) {
                 changed.len()
             );
 
-            let (_, old_de_remarks) = parse_document(&old_de_content);
-            let (_, current_de_remarks) = parse_document(&current_de_content);
-            let en_content =
-                fs::read_to_string(&en_path).expect("Failed to read English file");
+            let (_, old_de_remarks) = parse_document(&images.apply(&old_de_content));
+            let (_, current_de_remarks) = parse_document(&images.apply(&current_de_content));
             let (en_preamble, mut en_remarks) = parse_document(&en_content);
 
             // Build anchor maps for old German and English
@@ -910,6 +949,14 @@ pub fn run(args: &TranslateArgs) {
     // and full-translate paths emit them and assembled works inherit the override bodies.
     apply_en_overrides(&args.output, &en_overrides);
 
+    // Preambles and remark headings (work links, published counts) are the German's: the
+    // parser can change them without changing any remark text, which the change detection
+    // above does not see, so copy them over for every document.
+    let synced = sync_all_doc_headings(&args.input, &args.output);
+    if synced > 0 {
+        eprintln!("Synced preambles/headings of {} document(s) from the German.\n", synced);
+    }
+
     // Assemble works from current translations
     if !work_files.is_empty() {
         let url_map = build_remark_url_map(&args.output, &args.input);
@@ -989,7 +1036,7 @@ pub fn run(args: &TranslateArgs) {
             continue;
         }
 
-        let content = fs::read_to_string(&path).expect("Failed to read file");
+        let content = images.read(&path);
         let (preamble, remarks) = parse_document(&content);
         let remark_count = remarks.len();
 
@@ -999,6 +1046,7 @@ pub fn run(args: &TranslateArgs) {
                 let map = build_reuse_map(
                     &args.input.join(&sibling),
                     &args.output.join(&sibling),
+                    &images,
                 );
                 eprintln!(
                     "  Found sibling {} ({} reusable remarks)",
@@ -1395,7 +1443,7 @@ pub fn run(args: &TranslateArgs) {
         if !args.no_verify {
             verify_and_fix_doc(
                 filename,
-                &path,
+                &content,
                 &out_path,
                 &client,
                 &args.ollama_url,

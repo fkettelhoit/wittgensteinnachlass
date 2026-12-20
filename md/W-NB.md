@@ -2,7 +2,7 @@
 
 <details>
 
-<summary>1914–1917, 1000 remarks, Ms-101, Ms-102, Ms-103</summary>
+<summary>1914–1917, 999 remarks, Ms-101, Ms-102, Ms-103</summary>
 
 <img class="viz" src="/viz/W-NB.svg">
 
@@ -76,7 +76,7 @@ Wären Zeichen & Bezeichnetes _nicht_ ihrem vollen logischen Inhalte nach identi
 
 05.09.1914
 
-φ(a) . φ(b) . aRb ≝ φ[aRb]
+<img class="math math-block" src="../math/ms-101-18r-definition.svg" alt="\varphi(a)\cdot\varphi(b)\cdot aRb\overset{\text{Def}}{=}\varphi[aRb]" style="display:block;width:11.611em;height:1.481em">
 
 ### [Ms-101](/ms-101/#18r.6+19r.1) <span class="fac">[18r\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/18r.webp),[19r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/19r.webp)</span>
 
@@ -84,7 +84,7 @@ Erinnere dich daß die Worte „Funktion” „Argument” „Satz” etc. in de
 
 ### [Ms-101](/ms-101/#19r.3) <span class="fac">[19r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/19r.webp)</span>
 
-<img class="math math-block-part" src="../math/77411cb900128db5.svg" alt="\Phi[\hat{z}\psi z]\cdot\overset{\text{Def}}{=}" style="width:5.161em;height:1.481em;vertical-align:-0.276em"><img class="math math-block-part" src="../math/1b554820f2890c69.svg" alt="\cdot\varphi x\equiv&#95;{x}" style="width:3.170em;height:0.776em;vertical-align:-0.276em"><img class="math math-block-part" src="../math/e50088b437ef180f.svg" alt="\psi x\cdot\supset&#95;{\varphi}" style="width:3.294em;height:0.991em;vertical-align:-0.345em"><img class="math math-block-part" src="../math/648fa4ae35340ab7.svg" alt="\cdot\Phi\varphi" style="width:1.768em;height:0.968em;vertical-align:-0.276em">
+<img class="math math-block-part" src="../math/101,19r-1.svg" alt="\Phi[\hat{z}\psi z]\cdot\overset{\text{Def}}{=}" style="width:5.161em;height:1.481em;vertical-align:-0.276em"><img class="math math-block-part" src="../math/101,19r-2.svg" alt="\cdot\varphi x\equiv&#95;{x}" style="width:3.170em;height:0.776em;vertical-align:-0.276em"><img class="math math-block-part" src="../math/101,19r-3.svg" alt="\psi x\cdot\supset&#95;{\varphi}" style="width:3.294em;height:0.991em;vertical-align:-0.345em"><img class="math math-block-part" src="../math/101,19r-4.svg" alt="\cdot\Phi\varphi" style="width:1.768em;height:0.968em;vertical-align:-0.276em">
 
 Von zwei Klassen zu sagen sie seien identisch sagt etwas. Von zwei Dingen dies zu sagen sagt nichts dies schon zeigt die Unzulässigkeit der Russellschen Definition
 
@@ -116,9 +116,7 @@ Das „Einleuchten” von dem Russell so viel sprach kann nur dadurch in der Log
 
 19.09.1914
 
-aRb . bRc . cRd . dRe = φ(a,e)
-
-<img class="math math-block" src="../math/580198e47d127160.svg" alt="(∃{R}^{s})\;a{R}^{s}\;e" style="display:block;width:4.927em;height:0.918em">
+<img class="math math-block" src="../math/ms-101-21r-indent.svg" alt="\begin{aligned}&amp;aRb\,.\,bRc\,.\,cRd\,.\,dRe=\varphi(a,e)\\&amp;\quad\;(∃{R}^{s})\;a{R}^{s}\;e\end{aligned}" style="display:block;width:12.544em;height:2.330em">
 
 Ein Satz wie „dieser Sessel ist braun” scheint etwas enorm Kompliziertes zu sagen, denn wollten wir diesen Satz so aussprechen daß uns niemand gegen ihn Einwendungen die aus seiner Vieldeutigkeit entspringen machen könnte so würde er endlos lang werden müssen.
 
@@ -142,7 +140,7 @@ Der Unbefangene wird sagen: offenbar in der räumlichen Beziehung des Buchstaben
 
 ### [Ms-101](/ms-101/#22r.5+23r.1) <span class="fac">[22r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/22r.webp),[23r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/23r.webp)</span>
 
-„Es ist gut _daß_ p” kann wohl analysiert werden in „p . es ist gut wenn p”.
+„Es ist gut _daß_ p” kann wohl analysiert werden in „p . es ist gut _wenn_ p”.
 
 ### [Ms-101](/ms-101/#23r.2) <span class="fac">[23r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/23r.webp)</span>
 
@@ -158,7 +156,7 @@ Es handelt sich in den obigen Fällen darum anzugeben wie Sätze in sich zusamme
 
 ### [Ms-101](/ms-101/#23r.5) <span class="fac">[23r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/23r.webp)</span>
 
-(α β γ) φ(α…)
+(α β γ)        φ(α…)
 
 Wie kann sich eine Funktion _auf einen Satz beziehen_???? Immer die uralten Fragen!
 
@@ -168,7 +166,7 @@ Nur sich nicht von Fragen überhäufen lassen; nur es sich bequem machen!
 
 ### [Ms-101](/ms-101/#24r.2+25r.1) <span class="fac">[24r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/24r.webp),[25r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/25r.webp)</span>
 
-„φ(ψx)”: Nehmen wir an uns sei eine Funktion eines S.P.-Satzes gegeben und wir wollen die Art der Beziehung der Funktion zum Satz dadurch erklären daß wir sagen: Die Funktion bezieht sich unmittelbar nur auf das Subjekt des S.P.-Satzes und was bezeichnet ist das logische Produkt aus dieser Beziehung und dem S.P.-Satzzeichen. Wenn wir das nun sagen so könnte man fragen: wenn du den Satz so erklären kannst warum erklärst du dann nicht auch seine Bedeutung auf die analoge Art & Weise. Nämlich „sie sei keine Funktion einer S.P.-Tatsache sondern das logische Produkt einer solchen & einer Funktion ihres Subjektes”? Muß nicht der Einwand der gegen diese Erklärung gilt auch gegen jene gelten?
+„<img class="math math-inline math-drawing" src="../math/ms-101-24r-relation.svg" alt="φ(ψx)  φ ↔ x" style="width:2.800em;height:1.600em;vertical-align:-0.800em">”: Nehmen wir an uns sei eine Funktion eines S.P.-Satzes gegeben und wir wollen die Art der Beziehung der Funktion zum Satz dadurch erklären daß wir sagen: Die Funktion bezieht sich unmittelbar nur auf das Subjekt des S.P.-Satzes und was bezeichnet ist das logische Produkt aus dieser Beziehung und dem S.P.-Satzzeichen. Wenn wir das nun sagen so könnte man fragen: wenn du den Satz so erklären kannst warum erklärst du dann nicht auch seine Bedeutung auf die analoge Art & Weise. Nämlich „sie sei keine Funktion einer S.P.-Tatsache sondern das logische Produkt einer solchen & einer Funktion ihres Subjektes”? Muß nicht der Einwand der gegen diese Erklärung gilt auch gegen jene gelten?
 
 ### [Ms-101](/ms-101/#25r.2) <span class="fac">[25r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/25r.webp)</span>
 
@@ -178,7 +176,9 @@ Es scheint mir jetzt plötzlich in irgend einem Sinne klar daß eine Eigenschaft
 
 ### [Ms-101](/ms-101/#25r.3) <span class="fac">[25r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/25r.webp)</span>
 
-φa, ψb aRb man könnte sagen der Sachverhalt aRb habe immer eine gewisse Eigenschaft, wenn die beiden ersten Sätze wahr sind.
+φa, ψb     aRb
+
+man könnte sagen der Sachverhalt aRb habe immer eine gewisse Eigenschaft, wenn die beiden ersten Sätze wahr sind.
 
 ### [Ms-101](/ms-101/#25r.4) <span class="fac">[25r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/25r.webp)</span>
 
@@ -210,7 +210,7 @@ Sie ist nur durch die Zuordnung der Bestandteile möglich; ein Beispiel bietet d
 
 ### [Ms-101](/ms-101/#26r.5) <span class="fac">[26r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/26r.webp)</span>
 
-❘aRb❘; ❘ab❘; p = aRb Def
+❘aRb❘; ❘a    b❘; p = aRb Def
 
 Hier wird ein einfaches Zeichen einem Sachverhalt zugeordnet.
 
@@ -456,7 +456,7 @@ Die Logik sorgt für sich selbst; wir müssen ihr nur zusehen wie sie es macht.
 
 ### [Ms-101](/ms-101/#39r.5+40r.1) <span class="fac">[39r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/39r.webp),[40r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/40r.webp)</span>
 
-Betrachten wir den Satz: „Es gibt eine Klasse mit nur einem Glied”. Oder, was auf dasselbe hinauskommt den Satz: <img class="math math-inline math-stacked" src="../math/302f097cb9193925.svg" alt="(∃\varphi):.\;(∃x):\varphi x:\varphi y\;.\;\varphi z\;.{⊃}&#95;{y,z}.\;y=" style="width:16.188em;height:1.045em;vertical-align:-0.345em"><img class="math math-inline math-stacked" src="../math/b0a5b211ee85f9f2.svg" alt="z" style="width:0.444em;height:0.493em;vertical-align:-0.011em">
+Betrachten wir den Satz: „Es gibt eine Klasse mit nur einem Glied”. Oder, was auf dasselbe hinauskommt den Satz: <img class="math math-inline" src="../math/ms-101-39r-class.svg" alt="(∃\varphi):.\;(∃x):\varphi x:\varphi y\;.\;\varphi z\;.{⊃}&#95;{y,z}.\;y=z" style="width:16.632em;height:1.045em;vertical-align:-0.345em">
 
 Bei „(∃x)x = x” konnte man verstehen daß er tautologisch sei da er überhaupt nicht hingeschrieben werden könnte wenn er falsch wäre, aber hier! _Dieser_ Satz kann an Stelle des infin. ax. untersucht werden!
 
@@ -492,7 +492,7 @@ Gibt es denn eine Wissenschaft der vollständig verallgemeinerten Sätze? Dies k
 
 ### [Ms-101](/ms-101/#42r.2) <span class="fac">[42r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/42r.webp)</span>
 
-Nun aber die Sätze: „(∃φ,x) ․φ(x)” und „~(∃φ,x) . φ(x)”
+Nun aber die Sätze: „(∃φ,x) ․φ(x)” und „~⁠(∃φ,x) . φ(x)”
 
 Welcher von ihnen ist tautologisch welcher kontradiktorisch?
 
@@ -542,7 +542,7 @@ Ich habe hier die Beziehungen der Satz-Elemente zu ihren Bedeutungen gleichsam a
 
 16.10.1914
 
-Nun scheint es aber als sprächen genau dieselben Gründe die ich anführte um zu zeigen daß „(∃x,φ) . φ(x)” nicht falsch sein _könne_, als sprächen diese Gründe auch dafür daß „~ (∃x,φ) . φ(x)” nicht falsch sein könne; und hier zeigt sich ein grundlegender Fehler. Denn es ist gar nicht einzusehen warum gerade der erste Satz & nicht der zweite eine Tautologie sein soll. Vergiß doch nicht daß auch die Kontradiktion „p ∙ ~p” etc. etc. nicht wahr sein kann & doch selbst ein logisches Gebilde ist.
+Nun scheint es aber als sprächen genau dieselben Gründe die ich anführte um zu zeigen daß „(∃x,φ) . φ(x)” nicht falsch sein _könne_, als sprächen diese Gründe auch dafür daß „~ (∃x,φ) . φ(x)” nicht falsch sein könne; und hier zeigt sich ein grundlegender Fehler. Denn es ist gar nicht einzusehen warum gerade der erste Satz & nicht der zweite eine Tautologie sein soll. Vergiß doch nicht daß auch die Kontradiktion „p ∙ ~p” etc. etc. nicht wahr sein kann & doch selbst ein logisches Gebilde ist.
 
 ### [Ms-101](/ms-101/#47r.2) <span class="fac">[47r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/47r.webp)</span>
 
@@ -570,7 +570,12 @@ Man kann also ein Bild der Welt entwerfen ohne zu sagen was was darstellt.
 
 Nehmen wir z.B. an die Welt bestünde aus den Dingen A und B und der Eigenschaft F und es wäre F(A) der Fall und nicht F(B).
 
-Diese Welt könnten wir auch durch die folgenden Sätze beschreiben: (∃x,y) . (∃φ) . x ≠ y . φx․~φy. φu . φz ․⊃․ u = z (∃φ)․(ψ)․ψ = φ (∃x,y)․(z).z = x⌵z = y
+Diese Welt könnten wir auch durch die folgenden Sätze beschreiben:
+
+(∃x,y) . (∃φ) . x ≠ y . φx․~φy.\
+φu . φz ․⊃․ u = z\
+(∃φ)․(ψ)․ψ = φ\
+(∃x,y)․(z).z = x⌵z = y
 
 Und hier braucht man auch Sätze von der Art der letzten zwei nur die Gegenstände identifizieren zu können.
 
@@ -580,7 +585,7 @@ Aus alledem folgt natürlich daß es _ganz allgemeine Sätze gibt_!
 
 ### [Ms-101](/ms-101/#49r.3+50r.1) <span class="fac">[49r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/49r.webp),[50r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/50r.webp)</span>
 
-Genügt oben nicht der erste Satz (∃x,y,φ) φx․~φy ∙ x ≠ y? Die Schwierigkeit der Identifizierung kann man dadurch wegschaffen indem man die ganze Welt in _einem_ allgemeinen Satz beschreibt welcher anfängt: „(∃x,y,z… φ,ψ…RSetc.)” und nun folgt ein logisches Produkt etc.
+Genügt oben nicht der erste Satz (∃x,y,φ) φx․⁠~φy ∙ x ≠ y? Die Schwierigkeit der Identifizierung kann man dadurch wegschaffen indem man die ganze Welt in _einem_ allgemeinen Satz beschreibt welcher anfängt: „(∃x,y,z… φ,ψ…RSetc.)” und nun folgt ein logisches Produkt etc.
 
 ### [Ms-101](/ms-101/#50r.2) <span class="fac">[50r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/50r.webp)</span>
 
@@ -634,7 +639,7 @@ Die Theorie der logischen Abbildung durch die Sprache sagt – ganz allgemein: D
 
 Das was in „~p” verneint ist nicht das „~” vor dem „p” sondern dasjenige was allen Zeichen die in dieser Notation mit „~p” gleichbedeutend sind gemeinsam ist; also das Gemeinsame von
 
-<img class="math math-block" src="../math/7f7ab3aed09b8ec2.svg" alt="\begin{array}{l} {\sim}p \\ {\sim}{\sim}{\sim}p \\ {\sim}p\vee{\sim}p \\ {\sim}p\cdot{\sim}p \\ \text{etc}.\text{etc}. \end{array}" style="display:block;width:4.720em;height:6.954em">
+<img class="math math-block" src="../math/101,53r-1.svg" alt="\begin{array}{l} {\sim}p \\ {\sim}{\sim}{\sim}p \\ {\sim}p\vee{\sim}p \\ {\sim}p\cdot{\sim}p \\ \text{etc}.\text{etc}. \end{array}" style="display:block;width:4.720em;height:6.954em">
 
 und dasselbe gilt für die Allgemeinheitsbezeichnung etc..
 
@@ -648,7 +653,7 @@ Das Gefühl daß der Satz einen Komplex auf die Art der Russellschen Beschreibun
 
 ### [Ms-101](/ms-101/#54r.2) <span class="fac">[54r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/54r.webp)</span>
 
-Der Satz konstruiert eine Welt mit Hilfe seines logischen Gerüstes und darum kann man am Satz auch sehen wie sich alles Logische verhielte wenn er wahr wäre: man kann aus einem falschen Satz _Schlüsse ziehen_ etc. So kann ich sehen daß, wenn „(x,φ). φ(x)” wahr wäre, dieser Satz im Widerspruch stünde mit einem Satze „ψ(a)”.)
+Der Satz konstruiert eine Welt mit Hilfe seines logischen Gerüstes und darum kann man am Satz auch sehen wie sich alles Logische verhielte wenn er wahr wäre: man kann aus einem falschen Satz _Schlüsse ziehen_ etc. (So kann ich sehen daß, wenn „(x,φ). φ(x)” wahr wäre, dieser Satz im Widerspruch stünde mit einem Satze „ψ(a)”.)
 
 ### [Ms-101](/ms-101/#54r.3+55r.1) <span class="fac">[54r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/54r.webp),[55r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/55r.webp)</span>
 
@@ -662,13 +667,13 @@ Ist die Russellsche Definition der Null nicht unsinnig? Kann man von einer Klass
 
 ### [Ms-101](/ms-101/#55r.3) <span class="fac">[55r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/55r.webp)</span>
 
-0 = α̂ {(∃φ):(x)~φx ․α = û (φu)} Def
+0 = α̂ {(∃φ):(x)~φx ․⁠α = û (φu)} Def
 
-<img class="math math-block-part" src="../math/d8e7276b7144084c.svg" alt="1=" style="width:1.816em;height:0.697em;vertical-align:-0.003em"><img class="math math-block-part" src="../math/bc79307d6498c2c7.svg" alt="\hat{\alpha}\;\{(\exists\varphi)\mathbin{:}\mathbin{:}(\exists x)\cdot" style="width:7.013em;height:1.130em;vertical-align:-0.276em"><img class="math math-block-part" src="../math/ca36179956ee863a.svg" alt="\varphi x\cdot" style="width:1.862em;height:0.758em;vertical-align:-0.276em"><img class="math math-block-part" src="../math/ab2b80f5dbad5e5f.svg" alt="\varphi y\cdot" style="width:1.862em;height:0.758em;vertical-align:-0.276em"><img class="math math-block-part" src="../math/df74ab1429800978.svg" alt="\varphi z\supset&#95;{yz}" style="width:3.166em;height:0.895em;vertical-align:-0.345em"><img class="math math-block-part" src="../math/8c9529c539103a84.svg" alt="y=" style="width:1.816em;height:0.758em;vertical-align:-0.276em"><img class="math math-block-part" src="../math/e1d2cbd67d59d3c5.svg" alt="z:\alpha=" style="width:3.102em;height:0.493em;vertical-align:-0.011em"><img class="math math-block-part" src="../math/742e0e4fad53439c.svg" alt="\hat{u}(\varphi u)\}\;\text{Def}" style="width:4.877em;height:1.130em;vertical-align:-0.276em">
+<img class="math math-block-part" src="../math/101,55r-1.svg" alt="1=" style="width:1.816em;height:0.697em;vertical-align:-0.003em"><img class="math math-block-part" src="../math/101,55r-2.svg" alt="\hat{\alpha}\;\{(\exists\varphi)\mathbin{:}\mathbin{:}(\exists x)\cdot" style="width:7.013em;height:1.130em;vertical-align:-0.276em"><img class="math math-block-part" src="../math/101,55r-3.svg" alt="\varphi x\cdot" style="width:1.862em;height:0.758em;vertical-align:-0.276em"><img class="math math-block-part" src="../math/101,55r-4.svg" alt="\varphi y\cdot" style="width:1.862em;height:0.758em;vertical-align:-0.276em"><img class="math math-block-part" src="../math/101,55r-5.svg" alt="\varphi z\supset&#95;{yz}" style="width:3.166em;height:0.895em;vertical-align:-0.345em"><img class="math math-block-part" src="../math/101,55r-6.svg" alt="y=" style="width:1.816em;height:0.758em;vertical-align:-0.276em"><img class="math math-block-part" src="../math/101,55r-7.svg" alt="z:\alpha=" style="width:3.102em;height:0.493em;vertical-align:-0.011em"><img class="math math-block-part" src="../math/101,55r-8.svg" alt="\hat{u}(\varphi u)\}\;\text{Def}" style="width:4.877em;height:1.130em;vertical-align:-0.276em">
 
 [Das Gleichheitszeichen in der geschweiften Klammer könnte man _vermeiden_ wenn man schriebe
 
-0 = û (φu) {(∃φ) : (x)~φx}.]
+<img class="math math-block" src="../math/ms-101-55r-3.svg" alt="0=\widehat{\hat{u}\,(\varphi u)}\;\{(\exists\varphi):(x){\sim}\varphi x\}." style="display:block;width:12.114em;height:1.509em"><span class="post-block-punct">]</span>
 
 ### [Ms-101](/ms-101/#56r.1) <span class="fac">[56r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/56r.webp)</span>
 
@@ -676,7 +681,7 @@ Der Satz muß die _Möglichkeit seiner Wahrheit enthalten_ (und so zeigen). Aber
 
 ### [Ms-101](/ms-101/#56r.2) <span class="fac">[56r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/56r.webp)</span>
 
-Nach meiner Definition der Klassen ist (x).~ x̂(φx) die Aussage daß x̂(φx) null ist und die Definition der Null ist dann 0 = α̂ [(x).~α] Def.
+Nach meiner Definition der Klassen ist (x).~ x̂(φx) die Aussage daß x̂(φx) null ist und die Definition der Null ist dann 0 = α̂ [(x).⁠~α] Def.
 
 ### [Ms-101](/ms-101/#56r.3) <span class="fac">[56r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/56r.webp)</span>
 
@@ -726,7 +731,7 @@ Um das Zeichen im Zeichen zu erkennen muß man auf den Gebrauch achten.
 
 Wollten wir dasjenige welches wir durch „(x).φ(x)” ausdrücken durch das Vorsetzen eines Index vor „φ(x)” ausdrücken etwa so „Allg.φ(x)”, es würde nicht genügen (wir wüßten nicht was verallgemeinert wurde).
 
-Wollten wir es durch einen Index am „x” anzeigen etwa so <img class="math math-inline math-stacked" src="../math/5910c6806b4514ed.svg" alt="\varphi({x}&#95;{A})" style="width:2.579em;height:0.940em;vertical-align:-0.276em"> es würde auch nicht genügen (wir wüßten auf diese Weise nicht den Bereich der Allgemeinheit.).
+Wollten wir es durch einen Index am „x” anzeigen etwa so <img class="math math-inline math-stacked" src="../math/101,59r-1.svg" alt="\varphi({x}&#95;{A})" style="width:2.579em;height:0.940em;vertical-align:-0.276em"> es würde auch nicht genügen (wir wüßten auf diese Weise nicht den Bereich der Allgemeinheit.).
 
 Wollten wir es durch Einfüllen einer Marke in die leeren Argumentstellen versuchen etwa so „(A,A)․ψ(A,A)” es würde nicht genügen (wir könnten die Identität der Variablen nicht feststellen). Alle diese Bezeichnungsweisen genügen nicht _weil sie nicht die notwendigen logischen Eigenschaften haben_. Alle jene Zeichenverbindungen vermögen den gewünschten Sinn – auf die vorgeschlagene Weise – nicht abzubilden.
 
@@ -856,7 +861,7 @@ Die interne Relation zwischen dem Satz & seiner Bedeutung, die Bezeichnungsweise
 
 ### [Ms-101](/ms-101/#67r.5+68r.1) <span class="fac">[67r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/67r.webp),[68r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/68r.webp)</span>
 
-Man könnte zwei Koordinaten <img class="math math-inline math-stacked" src="../math/c35b9e7509c1d5ea.svg" alt="{a}&#95;{P}\;\&amp;{b}&#95;{P}" style="width:2.993em;height:0.885em;vertical-align:-0.152em"> als einen Satz auffassen der aussagt der materielle Punkt P befinde sich im Ort (ab). Und damit diese Aussage möglich sei müssen also die Koordinaten a & b wirklich einen Ort bestimmen. Damit eine Aussage möglich ist müssen die logischen Koordinaten wirklich einen logischen Ort bestimmen!
+Man könnte zwei Koordinaten <img class="math math-inline" src="../math/ms-101-67r-coordinates.svg" alt="a&#95;P\;\&amp;\;b&#95;P" style="width:3.271em;height:0.885em;vertical-align:-0.152em"> als einen Satz auffassen der aussagt der materielle Punkt P befinde sich im Ort (ab). Und damit diese Aussage möglich sei müssen also die Koordinaten a & b wirklich einen Ort bestimmen. Damit eine Aussage möglich ist müssen die logischen Koordinaten wirklich einen logischen Ort bestimmen!
 
 ### [Ms-101](/ms-101/#68r.2) <span class="fac">[68r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/68r.webp)</span>
 
@@ -910,7 +915,7 @@ _Jeder Satz_ kann verneint werden. Und dies zeigt daß für alle Sätze „Wahr�
 
 ### [Ms-102](/ms-102/#1r.2) <span class="fac">[1r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/1r.webp)</span>
 
-Die Bedeutung des Satzes muß durch _ihn und seine Darstellungs_weise auf ja oder nein fixiert sein.
+Die Bedeutung des Satzes muß durch _ihn und seine Darstellungsweise_ auf ja oder nein fixiert sein.
 
 ### [Ms-102](/ms-102/#1r.3) <span class="fac">[1r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/1r.webp)</span>
 
@@ -1096,7 +1101,7 @@ Die Verneinung bezieht sich auf den _fertigen_ Sinn des verneinten Satzes und ni
 
 ### [Ms-102](/ms-102/#15r.5+16r.1) <span class="fac">[15r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/15r.webp),[16r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/16r.webp)</span>
 
-Wenn ein Bild auf die vorhin erwähnte Weise darstellt wasnicht-der-Fall-ist so geschieht dies auch nur dadurch daß es _dasjenige_ darstellt was nicht der Fall _ist_.
+Wenn ein Bild auf die vorhin erwähnte Weise darstellt was-nicht-der-Fall-ist so geschieht dies auch nur dadurch daß es _dasjenige_ darstellt was nicht der Fall _ist_.
 
 ### [Ms-102](/ms-102/#16r.2) <span class="fac">[16r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/16r.webp)</span>
 
@@ -1172,7 +1177,7 @@ Das Satzzeichen verbürgt die Möglichkeit der Tatsache welche es darstellt (nic
 
 ### [Ms-102](/ms-102/#20r.4+21r.1) <span class="fac">[20r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/20r.webp),[21r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/21r.webp)</span>
 
-Denn wenn die positive Tatsache φa gegeben ist dann ist auch die _Möglichkeit_ für (x).φx, ~(∃x).φx, ~φ(a) etc. etc. gegeben. (Alle logischen Konstanten sind bereits im Elementarsatz enthalten.)
+Denn wenn die positive Tatsache φa gegeben ist dann ist auch die _Möglichkeit_ für (x).φx, ~⁠(∃x).φx, ~φ(a) etc. etc. gegeben. (Alle logischen Konstanten sind bereits im Elementarsatz enthalten.)
 
 ### [Ms-102](/ms-102/#21r.2) <span class="fac">[21r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/21r.webp)</span>
 
@@ -1222,7 +1227,7 @@ Sie sind Verallgemeinerungen und drücken eine unvollständige Kenntnis jener Ge
 
 ### [Ms-102](/ms-102/#23r.4+24r.1) <span class="fac">[23r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/23r.webp),[24r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/24r.webp)</span>
 
-Wenn ich z.B. schwarze & weiße Ballen aus einer Urne ziehe so kann ich nicht vor einem Zug sagen ob ich einen weißen oder schwarzen Ballen ziehen werde da ich hierzu die Naturgesetze nicht genau genug kenne aber _das weiß ich doch_ daß im Falle gleich viel schwarze & weiße Ballen vorhanden sind die Zahlen der gezogenen schwarzen sich der der weißen bei fortgesetztem Ziehen nähern wird, _so_ genau kenne ich die Naturgesetze eben _doch_.
+Wenn ich z.B. schwarze & weiße Ballen aus einer Urne ziehe so kann ich nicht vor einem Zug sagen ob ich einen weißen oder schwarzen Ballen ziehen werde da ich hierzu die Naturgesetze nicht genau genug kenne aber _das weiß ich doch_ daß im Falle gleich viel schwarze & weiße Ballen vorhanden sind die Zahl der gezogenen schwarzen sich der der weißen bei fortgesetztem Ziehen nähern wird, _so_ genau kenne ich die Naturgesetze eben _doch_.
 
 ### [Ms-102](/ms-102/#24r.2) <span class="fac">[24r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/24r.webp)</span>
 
@@ -1262,7 +1267,7 @@ Entspricht nicht mein Studium der Zeichensprache dem Studium der Denkprozesse, w
 
 11.11.1914
 
-Da „a = b” kein Satz; „x = y” keine Funktion ist so ist eine ‚Klasse x̂ (x = x)’ ein Unding und ebenso die sogenannte Nullklasse. (Man hatte übrigens immer schon das Gefühl daß überall da wo man sich in Satzkonstruktionen mit x = x, a = a, etc. half, daß es sich in allen solchen Fällen um ein sich-heraus-schwindeln handelte; so wenn man sagte „a existiert” heißt „(∃x) x = a”.)
+Da „a = b” kein Satz; „x = y” keine Funktion ist so ist eine ‚Klasse x̂ (x = x)’ ein Unding und ebenso die sogenannte Nullklasse. (Man hatte übrigens immer schon das Gefühl daß überall da wo man sich in Satzkonstruktionen mit x = x, a = a, etc. half, daß es sich in allen solchen Fällen um ein sich-heraus-schwindeln handelte; so wenn man sagte „a existiert” heißt „(∃x) x = a”.)
 
 _Dies ist falsch: da die Definition der Klassen selbst die Existenz der wirklichen Funktionen verbürgt._
 
@@ -1272,7 +1277,7 @@ Wenn ich nun eine Funktion von der Nullklasse auszusagen scheine so sage ich da�
 
 ### [Ms-102](/ms-102/#28r.2) <span class="fac">[28r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/28r.webp)</span>
 
-Ist <img class="math math-inline math-stacked" src="../math/993c613682069638.svg" alt="x≠x\;.{≡}&#95;{x}.\;\varphi x" style="width:6.039em;height:0.926em;vertical-align:-0.276em"> identisch mit (x).~φx? Gewiß!
+Ist <img class="math math-inline math-stacked" src="../math/102,28r-1.svg" alt="x≠x\;.{≡}&#95;{x}.\;\varphi x" style="width:6.039em;height:0.926em;vertical-align:-0.276em"> identisch mit (x).~φx? Gewiß!
 
 ### [Ms-102](/ms-102/#28r.3) <span class="fac">[28r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/28r.webp)</span>
 
@@ -1294,7 +1299,7 @@ In der Tautologie bildet der Elementarsatz – selbstverständlich – noch imme
 
 ### [Ms-102](/ms-102/#30r.1) <span class="fac">[30r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/30r.webp)</span>
 
-Es ist als projizierten die logischen Konstanten das Bild des Elementarsatzes auf die Wirklichkeit – die dann mit dieser Projektion stimmen oder nichtstimmen kann.
+Es ist als projizierten die logischen Konstanten das Bild des Elementarsatzes auf die Wirklichkeit – die dann mit dieser Projektion stimmen oder nicht-stimmen kann.
 
 Obwohl im einfachen Satz bereits alle logischen Konstanten vorkommen so _muß_ in ihm doch auch sein eigenes Urbild ganz & unzerlegt vorkommen!
 
@@ -1332,9 +1337,7 @@ Diese Vorstellung ist _sehr_ deutlich und müßte zur Lösung führen.
 
 Projektion des Bildes auf die Wirklichkeit
 
-![](../graphics/102,32r-2.svg)
-
-WirklichkeitModell (Bild)
+<img class="math math-block math-drawing" src="../math/ms-102-32r-projection.svg" alt="a — Wirklichkeit, “a” — Modell (Bild)" style="display:block;width:16.000em;height:4.750em">
 
 (Maxwells Methode der mechanischen Modelle)
 
@@ -1366,7 +1369,7 @@ Einführung des Zeichens „0” um die Dezimalnotation möglich zu machen: Die 
 
 Angenommen „φ(a)” ist wahr: Was heißt es zu sagen ~φa ist möglich?
 
-(φa ist selber gleichbedeutend mit ~(~φa).)
+(φa ist selber gleichbedeutend mit ~⁠(~φa).)
 
 ### [Ms-102](/ms-102/#34r.4) <span class="fac">[34r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/34r.webp)</span>
 
@@ -1534,7 +1537,7 @@ Was gezeigt werden _kann_ kann nicht gesagt werden.
 
 ### [Ms-102](/ms-102/#46r.5+47r.1) <span class="fac">[46r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/46r.webp),[47r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/47r.webp)</span>
 
-Ich glaube man könnte das Gleichheitszeichen ganz aus unserer Notation entfernen und die Gleichheit immer nur durch die Gleichheit der Zeichen (u.u.) andeuten. Es wäre dann freilich φ(a, a) kein spezieller Fall von (x,y)․φ(x,y) und φa keiner von (∃x,y)․φx․φy. Dann aber könnte man statt <img class="math math-inline" src="../math/62b9e8fb239113fb.svg" alt="\varphi x \cdot \varphi y \supset&#95;{x,y} x = y" style="width:7.616em;height:0.895em;vertical-align:-0.345em"> einfach schreiben ~(∃x,y) . φx․φy.
+Ich glaube man könnte das Gleichheitszeichen ganz aus unserer Notation entfernen und die Gleichheit immer nur durch die Gleichheit der Zeichen (u.u.) andeuten. Es wäre dann freilich φ(a, a) kein spezieller Fall von (x,y)․φ(x,y) und φa keiner von (∃x,y)․φx․φy. Dann aber könnte man statt <img class="math math-inline" src="../math/102,47r-1.svg" alt="\varphi x \cdot \varphi y \supset&#95;{x,y} x = y" style="width:7.616em;height:0.895em;vertical-align:-0.345em"> einfach schreiben ~⁠(∃x,y) . φx․φy.
 
 ### [Ms-102](/ms-102/#47r.2) <span class="fac">[47r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/47r.webp)</span>
 
@@ -1544,7 +1547,9 @@ Durch diese Notation verlören auch der Scheinsatz (x)x = a oder ähnliche allen
 
 30.11.1914
 
-01.12.1914 Der Satz sagt gleichsam: Dieses Bild kann auf diese Weise keinen (oder kann einen) Sachverhalt darstellen.
+01.12.1914
+
+Der Satz sagt gleichsam: Dieses Bild kann auf diese Weise keinen (oder kann einen) Sachverhalt darstellen.
 
 ### [Ms-102](/ms-102/#48r.2) <span class="fac">[48r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/48r.webp)</span>
 
@@ -1556,7 +1561,7 @@ Es kommt eben darauf an das festzusetzen, was den Satz vom bloßen Bild untersch
 
 04.12.1914
 
-Sehen wir uns z.B. die Gleichung ~ ~p = p an: diese bestimmt mit anderen das Zeichen für p da sie besagt daß es etwas sei was „p” & „~~p” gemein haben. Dadurch erhält jenes Zeichen Eigenschaften die wiederspiegeln daß die doppelte Verneinung eine Bejahung ist.
+Sehen wir uns z.B. die Gleichung ~ ~p = p an: diese bestimmt mit anderen das Zeichen für p da sie besagt daß es etwas sei was „p” & „~~p” gemein haben. Dadurch erhält jenes Zeichen Eigenschaften die wiederspiegeln daß die doppelte Verneinung eine Bejahung ist.
 
 ### [Ms-102](/ms-102/#48r.4) <span class="fac">[48r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/48r.webp)</span>
 
@@ -1616,7 +1621,9 @@ Das ist einmal sicher daß nach diesen beiden Gleichungen χ nicht mehr die Beja
 
 14.12.1914
 
-15.12.1914 Es ist offenbar: wir können als Schriftzeichen der ab-Funktionen einführen welche wir wollen das eigentliche Zeichen wird sich automatisch bilden. Und welche Eigenschaften werden sich hiebei von selbst herausbilden?
+15.12.1914
+
+Es ist offenbar: wir können als Schriftzeichen der ab-Funktionen einführen welche wir wollen das eigentliche Zeichen wird sich automatisch bilden. Und welche Eigenschaften werden sich hiebei von selbst herausbilden?
 
 ### [Ms-102](/ms-102/#55r.3) <span class="fac">[55r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/55r.webp)</span>
 
@@ -1706,7 +1713,9 @@ Könnte man nicht fragen?: was muß zu jenem Meterstab dazukommen damit er etwas
 
 14.01.1915
 
-15.01.1915 Das Satzzeichen „p ⌵ q” stimmt wenn p der Fall ist, wenn q der Fall ist und wenn beide der Fall sind anderenfalls stimmt es nicht: dies scheint unendlich einfach zu sein; und _so_ einfach wird die Lösung sein.
+15.01.1915
+
+Das Satzzeichen „p ⌵ q” stimmt wenn p der Fall ist, wenn q der Fall ist und wenn beide der Fall sind anderenfalls stimmt es nicht: dies scheint unendlich einfach zu sein; und _so_ einfach wird die Lösung sein.
 
 ### [Ms-102](/ms-102/#60r.2) <span class="fac">[60r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/60r.webp)</span>
 
@@ -1812,7 +1821,9 @@ Das Wort ist eine Sonde, manches reicht tief; manches nur wenig tief.
 
 Eine Operation sagt natürlich nichts aus, nur ihr Resultat, und dies hängt von ihrem Gegenstand ab.
 
-24.01.1915 Die logischen Scheinfunktionen _sind_ Operationen.
+24.01.1915
+
+Die logischen Scheinfunktionen _sind_ Operationen.
 
 ### [Ms-102](/ms-102/#65r.2) <span class="fac">[65r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/65r.webp)</span>
 
@@ -1970,7 +1981,7 @@ Das subjektive Universum.
 
 Statt die logischen Operationen im Satz an dessen Teilsätzen zu vollziehen, können wir diesen auch _Marken_ zuordnen und mit ihnen operieren. Dann ist _einem_ Satzbild ein mit ihm in kompliziertester Weise zusammenhängendes Markensternbild zugeordnet.
 
-<img class="math math-block-part" src="../math/ada027157276694f.svg" alt="(\stack{aRb}{p},\ " style="width:2.905em;height:2.371em;vertical-align:-0.962em"><img class="math math-block-part" src="../math/2ba0b3aaadd5ceff.svg" alt="\stack{cSd}{q},\ " style="width:2.370em;height:2.371em;vertical-align:-0.962em"><img class="math math-block-part" src="../math/7af1a1d83304527a.svg" alt="\stack{\varphi e}{r})\ ((p\vee" style="width:4.493em;height:1.853em;vertical-align:-0.695em"><img class="math math-block-part" src="../math/71630c22133d0b38.svg" alt="q)\cdot" style="width:1.611em;height:0.940em;vertical-align:-0.276em"><img class="math math-block-part" src="../math/2fd50930d28f27f0.svg" alt="r:\supset:" style="width:2.223em;height:0.600em;vertical-align:-0.050em"><img class="math math-block-part" src="../math/15a967fe3c4fcdcf.svg" alt="q\cdot r\equiv" style="width:2.892em;height:0.776em;vertical-align:-0.276em"><img class="math math-block-part" src="../math/dac199db5ff377af.svg" alt="p\vee r)" style="width:2.517em;height:0.940em;vertical-align:-0.276em">
+<img class="math math-block-part" src="../math/102,73r-1.svg" alt="(\stack{aRb}{p},\ " style="width:2.905em;height:2.371em;vertical-align:-0.962em"><img class="math math-block-part" src="../math/102,73r-2.svg" alt="\stack{cSd}{q},\ " style="width:2.370em;height:2.371em;vertical-align:-0.962em"><img class="math math-block-part" src="../math/102,73r-3.svg" alt="\stack{\varphi e}{r})\ ((p\vee" style="width:4.493em;height:1.853em;vertical-align:-0.695em"><img class="math math-block-part" src="../math/102,73r-4.svg" alt="q)\cdot" style="width:1.611em;height:0.940em;vertical-align:-0.276em"><img class="math math-block-part" src="../math/102,73r-5.svg" alt="r:\supset:" style="width:2.223em;height:0.600em;vertical-align:-0.050em"><img class="math math-block-part" src="../math/102,73r-6.svg" alt="q\cdot r\equiv" style="width:2.892em;height:0.776em;vertical-align:-0.276em"><img class="math math-block-part" src="../math/102,73r-7.svg" alt="p\vee r)" style="width:2.517em;height:0.940em;vertical-align:-0.276em">
 
 ### [Ms-102](/ms-102/#73r.2) <span class="fac">[73r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/73r.webp)</span>
 
@@ -2254,7 +2265,9 @@ _Aber_, setzt das nicht schon voraus daß uns die Klasse aller Sätze gegeben is
 
 10.05.1915
 
-11.05.1915 Ist die logische Summe zweier Tautologien eine Tautologie im ersten Sinne? Gibt es wirklich die Dualität: Tautologie – Kontradiktion?
+11.05.1915
+
+Ist die logische Summe zweier Tautologien eine Tautologie im ersten Sinne? Gibt es wirklich die Dualität: Tautologie – Kontradiktion?
 
 ### [Ms-102](/ms-102/#92r.3) <span class="fac">[92r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/92r.webp)</span>
 
@@ -2268,7 +2281,7 @@ Der allgemeine Begriff der Abbildung und _der_ der Koordinaten.
 
 ### [Ms-102](/ms-102/#93r.2) <span class="fac">[93r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/93r.webp)</span>
 
-Angenommen der Ausdruck „~(∃x) x = x” wäre ein Satz nämlich etwa der: „Es gibt keine Dinge” dann müßte es sehr wundernehmen daß wir, um diesen Satz in Symbolen auszudrücken eine Relation ( = ) benützen müssen, von der in ihm eigentlich gar nicht die Rede ist.
+Angenommen der Ausdruck „~⁠(∃x) x = x” wäre ein Satz nämlich etwa der: „Es gibt keine Dinge” dann müßte es sehr wundernehmen daß wir, um diesen Satz in Symbolen auszudrücken eine Relation ( = ) benützen müssen, von der in ihm eigentlich gar nicht die Rede ist.
 
 ### [Ms-102](/ms-102/#93r.3) <span class="fac">[93r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/93r.webp)</span>
 
@@ -2340,7 +2353,9 @@ Gäbe es Sätze welche die Existenz von Urbildern besagten dann wären diese uni
 
 17.05.1915
 
-18.05.1915 Die Möglichkeit aller Gleichnisse, der ganzen Bildhaftigkeit unserer Ausdrucksweise, ruht in der Logik der Abbildung.
+18.05.1915
+
+Die Möglichkeit aller Gleichnisse, der ganzen Bildhaftigkeit unserer Ausdrucksweise, ruht in der Logik der Abbildung.
 
 ### [Ms-102](/ms-102/#99r.3+100r.1) <span class="fac">[99r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/99r.webp),[100r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/100r.webp)</span>
 
@@ -2370,7 +2385,7 @@ Wohl können wir einen Tatbestand räumlich darstellen welcher den Gesetzen der 
 
 22.05.1915
 
-Die mathematische Notation der unendlichen Reihen wie <img class="math math-inline math-stacked" src="../math/f7c97e70028b3c7f.svg" alt="\text{„}1+" style="width:2.204em;height:0.847em;vertical-align:-0.153em"><img class="math math-inline math-stacked" src="../math/cbfbd624f2007189.svg" alt="\frac{x}{1!}+" style="width:2.195em;height:1.083em;vertical-align:-0.349em"><img class="math math-inline math-stacked" src="../math/6e485f9c661c95d4.svg" alt="\frac{x^{2}}{2!}+....\text{”}" style="width:4.029em;height:1.344em;vertical-align:-0.348em"> _mit den Pünktchen_ ist ein Beispiel jener erweiterten Allgemeinheit. Ein Gesetz ist gegeben und die hingeschriebenen Glieder dienen als Illustration.
+Die mathematische Notation der unendlichen Reihen wie <img class="math math-inline" src="../math/ms-102-101r-series.svg" alt="\text{„}1+\frac{x}{1!}+\frac{x^{2}}{2!}+....\text{”}" style="width:8.428em;height:1.344em;vertical-align:-0.348em"> _mit den Pünktchen_ ist ein Beispiel jener erweiterten Allgemeinheit. Ein Gesetz ist gegeben und die hingeschriebenen Glieder dienen als Illustration.
 
 So könnte man statt (x) fx schreiben „f(x).f(y) ‥‥”.
 
@@ -2728,7 +2743,7 @@ Der Satz sagt, es ist: _so_, und nicht: _so_. Er stellt eine Möglichkeit dar un
 
 ### [Ms-102](/ms-102/#128r.2) <span class="fac">[128r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/128r.webp)</span>
 
-<img class="math math-block" src="../math/978ce8688d02cf19.svg" alt="\begin{array}{c|c|c} {\sim}p &amp; p&#95;{\circ} &amp; {\sim}p \\ \hline {\sim}q &amp; q&#95;{\circ} &amp; {\sim}q \\ \hline {\sim}r &amp; r&#95;{\circ} &amp; {\sim}r \\ \hline {\sim}s &amp; s&#95;{\circ} &amp; {\sim}s \end{array}" style="display:block;width:6.578em;height:5.712em">
+<img class="math math-block math-drawing" src="../math/ms-102-128r-negations.svg" alt="~p — p — ~p, ~q — q — ~q, ~r — r — ~r, ~s — s — ~s" style="display:block;width:9.150em;height:6.250em">
 
 Die Möglichkeit von „p⌵q” wenn „p” gegeben ist, ist eine Möglichkeit nach einer anderen Dimension als die Unmöglichkeit von „~p”.
 
@@ -2834,7 +2849,7 @@ Aus der letzten Erklärung der Verneinung folgt daß alle von p allein abhängig
 
 ### [Ms-102](/ms-102/#135r.3+136r.1) <span class="fac">[135r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/135r.webp),[136r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/136r.webp)</span>
 
-Da ich nun aber doch p⌵~p und p․~p hinschreiben kann, zumal in Verbindung mit anderen Sätzen so muß klar gestellt werden welche Rolle diese Scheinsätze nun, besonders in jenen Verbindungen, spielen. Denn sie sind natürlich nicht als ein völlig bedeutungsloses Anhängsel – wie etwa ein bedeutungsloser Name – zu behandeln. Sie gehören vielmehr mit in den Symbolismus – wie die „0” in der Arithmetik.
+Da ich nun aber doch p⌵~p und p․⁠~p hinschreiben kann, zumal in Verbindung mit anderen Sätzen so muß klar gestellt werden welche Rolle diese Scheinsätze nun, besonders in jenen Verbindungen, spielen. Denn sie sind natürlich nicht als ein völlig bedeutungsloses Anhängsel – wie etwa ein bedeutungsloser Name – zu behandeln. Sie gehören vielmehr mit in den Symbolismus – wie die „0” in der Arithmetik.
 
 ### [Ms-102](/ms-102/#136r.2) <span class="fac">[136r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/136r.webp)</span>
 
@@ -2852,7 +2867,7 @@ Aus allen Sätzen folgt das Gegenteil von „p․~p”, heißt das soviel daß �
 
 ### [Ms-102](/ms-102/#137r.2) <span class="fac">[137r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/137r.webp)</span>
 
-<img class="math math-block" src="../math/c5e439407a10053c.svg" alt="\text{Contradiction}\,\vert\underline{\hspace{6em}}\underset{\text{Satz}}{\underline{\circ}}\underline{\hspace{6em}}\vert\,\text{Tautologie}" style="display:block;width:25.403em;height:1.653em">
+<img class="math math-block math-drawing" src="../math/ms-102-137r-positions.svg" alt="Contradiction  ├────○────┤  Tautologie  /  ○ Satz" style="display:block;width:18.850em;height:2.600em">
 
 ### [Ms-102](/ms-102/#137r.3) <span class="fac">[137r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/137r.webp)</span>
 
@@ -2866,7 +2881,7 @@ Wir sagten: Wenn p aus q folgt aber nicht q aus p so sagt q mehr als p; wenn nun
 
 12.06.1915
 
-Man könnte eigentlich bei jedem Satz fragen: Was hat es zu bedeuten, wenn er wahr ist, was hat es zu bedeuten wenn er falsch ist. Nun ist p․~p seiner Annahme nach immer nur falsch, und dies hat also nichts zu bedeuten; und wieviel es bedeutet wenn er wahr ist kann man ja gar nicht fragen.
+Man könnte eigentlich bei jedem Satz fragen: Was hat es zu bedeuten, wenn er wahr ist, was hat es zu bedeuten wenn er falsch ist. Nun ist p․⁠~p seiner Annahme nach immer nur falsch, und dies hat also nichts zu bedeuten; und wieviel es bedeutet wenn er wahr ist kann man ja gar nicht fragen.
 
 ### [Ms-102](/ms-102/#138r.3+139r.1) <span class="fac">[138r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/138r.webp),[139r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/139r.webp)</span>
 
@@ -2927,10 +2942,6 @@ Es hat also den Anschein, daß sich die Existenz der einfachen Gegenstände zu d
 ### [Ms-102](/ms-102/#144r.3) <span class="fac">[144r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/144r.webp)</span>
 
 (Eine der schwersten Aufgaben des Philosophen ist es zu finden wo ihn der Schuh drückt.)
-
-### [Ms-102](/ms-102/#145r.1) <span class="fac">[145r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/145r.webp)</span>
-
-Ich empfinde die Möglichkeit dieser Uhr wie sie vor mir liegt einen Namen einfach zuzuordnen. Ich empfinde daß dieser Name auch außerhalb eines Satzes seine Bedeutung haben wird insoweit ich dies _überhaupt je_ empfinde. Und ich empfinde daß jener Name in einem Satze allen Anforderungen an den Namen des einfachen Gegenstandes entsprechen wird.
 
 ### [Ms-102](/ms-102/#145r.2+146r.1) <span class="fac">[145r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/145r.webp),[146r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/146r.webp)</span>
 
@@ -3340,7 +3351,9 @@ Der Name faßt seine ganze komplexe Bedeutung in Eins zusammen.
 
 07.04.1916
 
-15.04.1916 Nur was wir selbst konstruieren, können wir voraussehen!
+15.04.1916
+
+Nur was wir selbst konstruieren, können wir voraussehen!
 
 ### [Ms-103](/ms-103/#1r.2) <span class="fac">[1r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/1r.webp)</span>
 
@@ -3372,7 +3385,7 @@ Angenommen mir wären _alle_ einfachen Sätze gegeben: Dann läßt sich einfach 
 
 ### [Ms-103](/ms-103/#2r.5+3r.1) <span class="fac">[2r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/2r.webp),[3r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/3r.webp)</span>
 
-<img class="math math-block" src="../math/2f71e163b68f4607.svg" alt="\begin{array}{l} (p):p=aRx\cdot xRy\ldots zRb \\ (p):p=aRx \\ F(\hat{x}(\varphi x))\;.=.\;\varphi\equiv\psi\supset&#95;{\psi}F\psi \\ \phi\equiv\psi\;.\supset&#95;{\psi}.\;[F(\hat{x}(\psi x))=\psi\equiv\chi\supset&#95;{\chi}F\chi]= \\ =[F(\hat{x}(\psi x))=t\,\varepsilon\,\hat{z}(\phi z)\equiv&#95;{t}\chi t\supset&#95;{\chi}F\chi] \end{array}" style="display:block;width:18.903em;height:7.464em">
+<img class="math math-block" src="../math/103,2r-1.svg" alt="\begin{array}{l} (p):p=aRx\cdot xRy\ldots zRb \\ (p):p=aRx \\ F(\hat{x}(\varphi x))\;.=.\;\varphi\equiv\psi\supset&#95;{\psi}F\psi \\ \phi\equiv\psi\;.\supset&#95;{\psi}.\;[F(\hat{x}(\psi x))=\psi\equiv\chi\supset&#95;{\chi}F\chi]= \\ =[F(\hat{x}(\psi x))=t\,\varepsilon\,\hat{z}(\phi z)\equiv&#95;{t}\chi t\supset&#95;{\chi}F\chi] \end{array}" style="display:block;width:18.903em;height:7.464em">
 
 ### [Ms-103](/ms-103/#3r.2) <span class="fac">[3r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/3r.webp)</span>
 
@@ -3448,7 +3461,7 @@ Und sie haben ja beide recht und unrecht. Die Alten sind allerdings insofern kla
 
 11.05.1916
 
-❘p ❘(a,a)
+❘p       ❘(a,a)
 
 Es gibt eben auch Operationen mit zwei Basen. Und die ‘ ❘ ’-Operation ist von dieser Art.
 
@@ -3682,7 +3695,9 @@ Wenn nämlich die Elementarsätze gegeben sind, so sind damit auch _alle_ Elemen
 
 12.07.1916
 
-13.07.1916 Immer wieder fühlt man daß auch im Elementarsatz von allen Gegenständen die Rede ist. (∃x) . φx . x = a
+13.07.1916
+
+Immer wieder fühlt man daß auch im Elementarsatz von allen Gegenständen die Rede ist. (∃x) . φx . x = a
 
 ### [Ms-103](/ms-103/#23r.4+24r.1) <span class="fac">[23r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/23r.webp),[24r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/24r.webp)</span>
 
@@ -3948,7 +3963,9 @@ Das Ich ist kein Gegenstand.
 
 08.08.1916
 
-11.08.1916 Jedem Gegenstand stehe ich objektiv gegenüber. Dem Ich nicht.
+11.08.1916
+
+Jedem Gegenstand stehe ich objektiv gegenüber. Dem Ich nicht.
 
 ### [Ms-103](/ms-103/#43r.1) <span class="fac">[43r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/43r.webp)</span>
 
@@ -4014,7 +4031,9 @@ Operation und Formen-Reihe sind Äquivalente.
 
 19.08.1916
 
-29.08.1916 Die Frage ist, ob die gewöhnliche kleine Anzahl von Grundoperationen genügt um alle möglichen Operationen herzustellen.
+29.08.1916
+
+Die Frage ist, ob die gewöhnliche kleine Anzahl von Grundoperationen genügt um alle möglichen Operationen herzustellen.
 
 ### [Ms-103](/ms-103/#48r.2) <span class="fac">[48r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/48r.webp)</span>
 
@@ -4592,7 +4611,9 @@ Alle Operationen sind aus den Grundoperationen zusammengesetzt.
 
 27.11.1916
 
-28.11.1916 Entweder eine Tatsache ist in einer anderen enthalten, oder sie ist unabhängig von ihr.
+28.11.1916
+
+Entweder eine Tatsache ist in einer anderen enthalten, oder sie ist unabhängig von ihr.
 
 ### [Ms-103](/ms-103/#87r.3) <span class="fac">[87r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/87r.webp)</span>
 

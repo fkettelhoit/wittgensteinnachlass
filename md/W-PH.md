@@ -10,7 +10,7 @@
 
 ### [Ts-213](/ts-213/#405r.1) <span class="fac">[405r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/405r.webp)</span>
 
-_****Philosophie**.**_
+**_Philosophie._**
 
 ### [Ts-213](/ts-213/#406r.1) <span class="fac">[406r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/406r.webp)</span>
 
@@ -50,7 +50,7 @@ Wenn ich einen philosophischen Fehler rektifiziere und sage, man hat sich das im
 
 ### [Ts-213](/ts-213/#409r.2) <span class="fac">[409r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/409r.webp)</span>
 
-Die Wirkung einer in die Sprache aufgenommenen falschen Analogie: Sie _bedeutet_ einen ständigen Kampf und Beunruhigung (quasi einen ständigen Reiz). Es ist, wie wenn ein Ding aus der Entfernung ein Mensch zu sein scheint, weil wir dann _Gewisses_ nicht wahrnehmen, und in der Nähe sehen wir, daß es ein Baumstumpf ist. Kaum entfernen wir uns ein wenig und verlieren die Erklärung aus dem Auge, so erscheint uns _eine_ Gestalt; sehen wir daraufhin näher zu, so sehen wir eine andere; nun entfernen wir uns wieder, etc. etc..
+Die Wirkung einer in die Sprache aufgenommenen falschen Analogie: Sie _bedeutet_ einen ständigen Kampf und Beunruhigung (quasi einen ständigen Reiz). Es ist, wie wenn ein Ding aus der Entfernung ein Mensch zu sein scheint, weil wir dann _Gewisses_ nicht wahrnehmen, und in der Nähe sehen wir, daß es ein Baumstumpf ist. Kaum entfernen wir uns ein wenig und verlieren die Erklärungen aus dem Auge, so erscheint uns _eine_ Gestalt; sehen wir daraufhin näher zu, so sehen wir eine andere; nun entfernen wir uns wieder, etc. etc..
 
 ### [Ts-213](/ts-213/#409r.3) <span class="fac">[409r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/409r.webp)</span>
 
@@ -180,7 +180,9 @@ Eine philosophische Frage ist ähnlich der, nach der Verfassung einer bestimmten
 
 ### [Ts-213](/ts-213/#415r.4+416r.1) <span class="fac">[415r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/415r.webp),[416r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/416r.webp)</span>
 
-Wenn man die Philosophie fragt: “_was ist_ – z.B. – Substanz?” so wird um eine Regel gebeten. Eine allgemeine Regel, die für das Wort “Substanz” _gilt_, d.h.: nach welcher ich zu spielen entschlossen bin. – Ich will sagen: die Frage “was ist …” bezieht sich nicht auf einen besonderen – praktischen – Fall, sondern wir fragen sie von unserem Schreibtisch aus. Erinnere Dich nur an den Fall des Gesetzes der Identität, um zu sehen, daß es sich bei der Erledigung einer philosophischen Schwierigkeit nicht um das Aussprechen neuer Wahrheiten über den Gegenstand der Untersuchung (der Identität) handelt. Die Schwierigkeit besteht nur darin, zu verstehen, was uns die Festsetzung einer Regel hilft. Warum die uns beruhigt, nachdem wir so _schwer_ beunruhigt waren. Was uns beruhigt ist offenbar, daß wir ein System sehen, das diejenigen Gebilde (_systematisch_) ausschließt, die uns immer beunruhigt haben, mit denen wir nichts anzufangen wußten und die wir doch respektieren zu müssen glaubten. Ist die Festsetzung einer solchen grammatischen Regel in dieser Beziehung nicht wie die Entdeckung einer Erklärung in der Physik? z.B., des Kopernikanischen Systems? Eine Ähnlichkeit ist vorhanden. – Das Seltsame an der philosophischen Beunruhigung und ihrer Lösung _möchte scheinen_, daß sie ist, wie die _Qual_ des Asketen, der, eine schwere Kugel unter Stöhnen stemmend, da stand und den ein Mann erlöste, indem er ihm sagte: “laß' sie fallen”. Man fragt sich: Wenn Dich diese Sätze beunruhigen, Du nichts mit ihnen anzufangen wußtest, warum ließest Du sie nicht schon früher fallen, was hat Dich daran gehindert? Nun, ich glaube, es war das falsche System, dem er sich anbequemen zu müssen glaubte, etc.. Henne & Kreidestrich
+Wenn man die Philosophie fragt: “_was ist_ – z.B. – Substanz?” so wird um eine Regel gebeten. Eine allgemeine Regel, die für das Wort “Substanz” _gilt_, d.h.: nach welcher ich zu spielen entschlossen bin. – Ich will sagen: die Frage “was ist …” bezieht sich nicht auf einen besonderen – praktischen – Fall, sondern wir fragen sie von unserem Schreibtisch aus. Erinnere Dich nur an den Fall des Gesetzes der Identität, um zu sehen, daß es sich bei der Erledigung einer philosophischen Schwierigkeit nicht um das Aussprechen neuer Wahrheiten über den Gegenstand der Untersuchung (der Identität) handelt. Die Schwierigkeit besteht nur darin, zu verstehen, was uns die Festsetzung einer Regel hilft. Warum die uns beruhigt, nachdem wir so _schwer_ beunruhigt waren. Was uns beruhigt ist offenbar, daß wir ein System sehen, das diejenigen Gebilde (_systematisch_) ausschließt, die uns immer beunruhigt haben, mit denen wir nichts anzufangen wußten und die wir doch respektieren zu müssen glaubten. Ist die Festsetzung einer solchen grammatischen Regel in dieser Beziehung nicht wie die Entdeckung einer Erklärung in der Physik? z.B., des Kopernikanischen Systems? Eine Ähnlichkeit ist vorhanden. – Das Seltsame an der philosophischen Beunruhigung und ihrer Lösung _möchte scheinen_, daß sie ist, wie die _Qual_ des Asketen, der, eine schwere Kugel unter Stöhnen stemmend, da stand und den ein Mann erlöste, indem er ihm sagte: “laß' sie fallen”. Man fragt sich: Wenn Dich diese Sätze beunruhigen, Du nichts mit ihnen anzufangen wußtest, warum ließest Du sie nicht schon früher fallen, was hat Dich daran gehindert? Nun, ich glaube, es war das falsche System, dem er sich anbequemen zu müssen glaubte, etc..
+
+Henne & Kreidestrich
 
 ### [Ts-213](/ts-213/#416r.2) <span class="fac">[416r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/416r.webp)</span>
 
@@ -228,7 +230,7 @@ Wir müssen wissen, was _Erklärung_ heißt. Es ist die ständige Gefahr, dieses
 
 ### [Ts-213](/ts-213/#418r.5+419r.1) <span class="fac">[418r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/418r.webp),[419r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/419r.webp)</span>
 
-[→ ] Methodologie, wenn sie von _der_ Messung redet, sagt nicht, aus welchem Material etwa wir den Maßstab am Vorteilhaftesten herstellen, um dies und dies Resultat zu erzielen; obwohl doch das auch zur Methode des Messens gehört. Vielmehr interessiert diese Untersuchung bloß, unter welchen Umständen wir sagen, eine Länge, eine Stromstärke, (u.s.w.) sei gemessen. Sie will die, von uns bereits verwendeten, uns geläufigen, Methoden tabulieren, um dadurch die Bedeutung der Worte “Länge”, “Stromstärke”, etc. festzulegen.)
+[→ VII/7] Methodologie, wenn sie von _der_ Messung redet, sagt nicht, aus welchem Material etwa wir den Maßstab am Vorteilhaftesten herstellen, um dies und dies Resultat zu erzielen; obwohl doch das auch zur Methode des Messens gehört. Vielmehr interessiert diese Untersuchung bloß, unter welchen Umständen wir sagen, eine Länge, eine Stromstärke, (u.s.w.) sei gemessen. Sie will die, von uns bereits verwendeten, uns geläufigen, Methoden tabulieren, um dadurch die Bedeutung der Worte “Länge”, “Stromstärke”, etc. festzulegen.)
 
 ### [Ts-213](/ts-213/#419r.2) <span class="fac">[419r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/419r.webp)</span>
 
@@ -236,7 +238,7 @@ Wollte man _Thesen_ in der Philosophie aufstellen, es könnte nie über sie zur 
 
 ### [Ts-213](/ts-213/#419r.3) <span class="fac">[419r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/419r.webp)</span>
 
-[→ ] Das Lernen der Philosophie ist _wirklich_ ein Rückerinnern. Wir erinnern uns, daß wir die Worte wirklich auf diese Weise gebraucht haben.
+[→ VII/164] Das Lernen der Philosophie ist _wirklich_ ein Rückerinnern. Wir erinnern uns, daß wir die Worte wirklich auf diese Weise gebraucht haben.
 
 ### [Ts-213](/ts-213/#419r.4) <span class="fac">[419r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/419r.webp)</span>
 
@@ -314,7 +316,7 @@ _Die Klärung des Sprachgebrauches. Fallen der Sprache._
 
 ### [Ts-213](/ts-213/#422r.2) <span class="fac">[422r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/422r.webp)</span>
 
-Wie kommt es, daß die Philosophie ein so komplizierter Bau ist. Sie sollte doch gänzlich einfach sein, wenn sie jenes Letzte, von aller Erfahrung Unabhängige ist, wofür Du sie ausgibt. – Die Philosophie löst die Knoten in unserem Denken auf; daher muß ihr Resultat einfach sein, ihre Tätigkeit aber so kompliziert wie die Knoten, die sie auflöst.
+Wie kommt es, daß die Philosophie ein so komplizierter Bau ist. Sie sollte doch gänzlich einfach sein, wenn sie jenes Letzte, von aller Erfahrung Unabhängige ist, wofür Du sie ausgibst. – Die Philosophie löst die Knoten in unserem Denken auf; daher muß ihr Resultat einfach sein, ihre Tätigkeit aber so kompliziert wie die Knoten, die sie auflöst.
 
 ### [Ts-213](/ts-213/#422r.3) <span class="fac">[422r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/422r.webp)</span>
 
@@ -322,7 +324,7 @@ Lichtenberg: “Unsere ganze Philosophie ist Berichtigung des Sprachgebrauchs, a
 
 ### [Ts-213](/ts-213/#422r.4) <span class="fac">[422r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/422r.webp)</span>
 
-[→ ] (Die Fähigkeit zur Philosophie besteht in der _Fähigkeit_, von einer Tatsache der Grammatik einen starken _und_ nachhaltigen Eindruck zu empfangen.)
+[→ Zu ‘Witz’ ‘Tiefe’] (Die Fähigkeit zur Philosophie besteht in der _Fähigkeit_, von einer Tatsache der Grammatik einen starken _und_ nachhaltigen Eindruck zu empfangen.)
 
 ### [Ts-213](/ts-213/#422r.5+423r.1) <span class="fac">[422r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/422r.webp),[423r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/423r.webp)</span>
 
@@ -434,7 +436,7 @@ Wenn die Philosophen ein Wort gebrauchen und nach seiner Bedeutung forschen, mu�
 
 ### [Ts-213](/ts-213/#431r.2) <span class="fac">[431r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/431r.webp)</span>
 
-Die eigentliche Entdeckung ist die, die mich fähig macht, mit dem Philosophieren aufzuhören, wann ich will. Die die Philosophie zur Ruhe bringt, so daß sie nicht mehr von Fragen gepeitscht ist, die _sie selbst_ in Frage stellen. Sondern es wird jetzt an Beispielen eine Methode gezeigt, und die Reihe dieser Beispiele kann man abbrechen
+Die eigentliche Entdeckung ist die, die mich fähig macht, mit dem Philosophieren aufzuhören, wann ich will. Die die Philosophie zur Ruhe bringt, so daß sie nicht mehr von Fragen gepeitscht ist, die _sie selbst_ in Frage stellen. Sondern es wird jetzt an Beispielen eine Methode gezeigt, und die Reihe dieser Beispiele kann man abbrechen.
 
 ### [Ts-213](/ts-213/#431r.3) <span class="fac">[431r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/431r.webp)</span>
 
@@ -462,7 +464,7 @@ Wir müssen die ganze Sprache durchpflügen.
 
 ### [Ts-213](/ts-213/#433r.2) <span class="fac">[433r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/433r.webp)</span>
 
-In den alten Riten haben wir den Gebrauch einer äußert ausgebildeten Gebärdensprache. Und wenn ich in Frazer lese, so möchte ich auf Schritt und Tritt sagen: Alle diese Prozesse, diese Wandlungen der Bedeutung, haben wir noch in unserer Wortsprache vor uns. Wenn das, was sich in der letzten Garbe verbirgt, der ‘Kornwolf’ genannt wird, aber auch diese Garbe selbst, und auch der Mann der sie bindet, so erkennen wir hierin einen uns wohlbekannten sprachlichen Vorgang.
+In den alten Riten haben wir den Gebrauch einer äußerst ausgebildeten Gebärdensprache. Und wenn ich in Frazer lese, so möchte ich auf Schritt und Tritt sagen: Alle diese Prozesse, diese Wandlungen der Bedeutung, haben wir noch in unserer Wortsprache vor uns. Wenn das, was sich in der letzten Garbe verbirgt, der ‘Kornwolf’ genannt wird, aber auch diese Garbe selbst, und auch der Mann der sie bindet, so erkennen wir hierin einen uns wohlbekannten sprachlichen Vorgang.
 
 ### [Ts-213](/ts-213/#433r.3) <span class="fac">[433r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/433r.webp)</span>
 

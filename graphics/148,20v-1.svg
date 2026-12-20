@@ -20,7 +20,7 @@
    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
    xmlns:cc="http://creativecommons.org/ns#"
    xmlns:dc="http://purl.org/dc/elements/1.1/"><title
-     id="title11">Ms-148,20v-1</title><sodipodi:namedview
+     id="title11">Ms-148,20v-1</title><desc>Adapted for Ms-148,20v-1. Left a gap in both connectors for the numeral at the third position. Source drawing: Ms-148,20v-1. See the original attribution below.</desc><sodipodi:namedview
      id="namedview7"
      pagecolor="#ffffff"
      bordercolor="#111111"
@@ -562,11 +562,11 @@
          d="m 135.1304,100.99333 v 2.8497"
          id="path2485" /><path
          style="fill:none;stroke:#000000;stroke-width:0.396875;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
-         d="m 60.13066,108.62767 v 13.20627 l 20.700769,8.00461 v 6.55496"
+         d="M 60.13066,108.62767 V 111.05 M 60.13066,115.19 V 121.83394 l 20.700769,8.00461 v 6.55496"
          id="path2664"
          sodipodi:nodetypes="cccc" /><path
          style="fill:none;stroke:#000000;stroke-width:0.396875;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
-         d="m 95.843666,108.62767 v 13.20627 l -9.798213,8.00461 v 6.55496"
+         d="M 95.843666,108.62767 V 111.05 M 95.843666,115.19 V 121.83394 l -9.798213,8.00461 v 6.55496"
          id="path2666"
          sodipodi:nodetypes="cccc" /><g
          id="g3328"><path

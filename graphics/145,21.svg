@@ -83,14 +83,11 @@
          r="0.60166562"
          transform="scale(1,-1)" /><path
          style="fill:none;stroke:#000000;stroke-width:0.396875;stroke-linecap:butt;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1"
-         d="m 94.004684,86.383581 v 6.696771"
-         id="path2145" /><path
-         style="fill:none;stroke:#000000;stroke-width:0.396875;stroke-linecap:butt;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1"
          d="m 97.353065,89.731964 -3.348381,3.348388"
          id="path2185"
          sodipodi:nodetypes="cc" /><path
          style="fill:none;stroke:#000000;stroke-width:0.396875;stroke-linecap:butt;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1"
-         d="m 90.656296,89.731964 3.348388,3.348388"
+         d="m 90.656296,89.731964 3.348388,-3.348383"
          id="path2187"
          sodipodi:nodetypes="cc" /><circle
          style="fill:#000000;stroke:none;stroke-width:0.529167;stroke-miterlimit:2.6"

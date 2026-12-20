@@ -51,18 +51,15 @@ Ms-156a.md:7v.1
 # Ms-156b: remarks already in English
 Ms-156b.md:35r.3
 Ms-101.md:25r.7
-Ms-103.md:22v.3
 Ms-105.md:85.1
 Ms-106.md:2.2
 Ms-106.md:285.2
 Ms-107.md:156.5
-Ms-107.md:218.2
 Ms-109.md:195.3
 Ms-110.md:123.1
 Ms-113.md:121v.3
 Ms-139a.md:1r.1+1r.2+1v.1+2r.1+2v.1+3r.1+3v.1+4r.1+4v.1+5r.1+5v.1+6r.1+6v.1+7r.1+7v.1+8r.1+9r.1+10r.1+10r.3+11r.1+11v.1+12r.1+12v.1
 Ms-139a.md:8v.1
-Ms-139a.md:9v.1+10r.2
 Ms-139b.md:1.1+1.2+2.1+3.1+4.1+5.1+6.1+7.1+8.1+9.1+10.1+11.1+12.1+13.1+14.1+15.1+16.1+17.1+18.1+19.1
 Ms-147.md:FCv.1
 Ms-147.md:27r.1+27v.1+28r.1+28v.1
@@ -405,7 +402,6 @@ Ms-150.md:40.3
 Ms-150.md:40.4
 Ms-150.md:40.5+41.1
 Ms-150.md:41.2
-Ms-150.md:41.3
 Ms-150.md:42.2
 Ms-150.md:42.5+43.1
 Ms-150.md:43.3
@@ -424,7 +420,6 @@ Ms-150.md:46.2
 Ms-150.md:47.1
 Ms-150.md:47.3
 Ms-150.md:47.4
-Ms-150.md:47.5+48.1
 Ms-150.md:48.3
 Ms-150.md:48.4
 Ms-150.md:48.5+49.1
@@ -448,7 +443,6 @@ Ms-150.md:53.4+54.1
 Ms-150.md:54.2
 Ms-150.md:54.3
 Ms-150.md:56.2
-Ms-150.md:56.3
 Ms-150.md:56.4
 Ms-150.md:56.5+57.1
 Ms-150.md:57.4
@@ -567,7 +561,6 @@ Ms-150.md:86.4+87.1
 Ms-150.md:87.2
 Ms-150.md:87.3
 Ms-150.md:87.4
-Ms-150.md:88.2
 Ms-150.md:88.3
 Ms-150.md:88.4
 Ms-150.md:88.5
@@ -1507,8 +1500,6 @@ Ms-155.md:42r.3
 Ms-155.md:65v.3+66r.1
 Ms-155.md:75v.2
 Ms-155.md:84v.3+85r.1
-# Ms-112: remarks already in English
-Ms-112.md:35v.7
 # Ms-148: remarks already in English
 Ms-148.md:1r.1
 Ms-148.md:1r.2
@@ -1547,7 +1538,6 @@ Ms-148.md:6r.4
 Ms-148.md:6r.5
 Ms-148.md:6v.1
 Ms-148.md:6v.2
-Ms-148.md:6v.3
 Ms-148.md:7v.1
 Ms-148.md:8r.1
 Ms-148.md:8v.2+9r.1+9v.1+10r.1
@@ -1621,7 +1611,6 @@ Ms-148.md:22v.2
 Ms-148.md:22v.3
 Ms-148.md:22v.6
 Ms-148.md:22v.7+23r.1
-Ms-148.md:23r.3+23v.1
 Ms-148.md:24r.1
 Ms-148.md:24r.2
 Ms-148.md:24r.3
@@ -1635,7 +1624,6 @@ Ms-148.md:25r.3
 Ms-148.md:25r.4
 Ms-148.md:25r.5+25v.1
 Ms-148.md:25v.2
-Ms-148.md:25v.4+25v.5
 Ms-148.md:26r.3
 Ms-148.md:26v.2
 Ms-148.md:26v.4
@@ -1703,7 +1691,6 @@ Ms-148.md:41r.2
 Ms-148.md:41r.3
 Ms-148.md:41v.1
 Ms-148.md:41v.2
-Ms-148.md:41v.3
 Ms-148.md:41v.4
 Ms-148.md:41v.5+42r.1
 Ms-148.md:42r.2
@@ -1795,15 +1782,11 @@ W-CE.md:31v.1
 W-CE.md:32r.1
 W-CE.md:32r.2
 W-CE.md:32r.5
-Ms-116.md:200.5+201.1
 Ms-116.md:347.2
 Ms-119.md:108.2+109.1
-Ms-119.md:101r.3
-Ms-120.md:57v.2
 Ms-120.md:58r.2
 Ms-120.md:146r.4
 Ms-121.md:48v.4
-Ms-124.md:134.1
 Ms-125.md:34v.1
 # English originals (Wittgenstein's or Rhees's English; Ms-148ff, Ts-226, Ts-247 etc.): keep verbatim
 Ms-128.md:47.2
@@ -1962,3 +1945,11 @@ Ts-226.md:17.2
 Ms-166.md:12r.2
 Ms-166.md:31v.5+32r.1
 Ms-166.md:32r.2
+# Original English fragments and marginalia
+Ms-150.md:42.3
+Ms-160.md:51v.1+BCr.1
+Ts-227b.md:89.3
+Ts-227a.md:89.3
+Ts-247.md:1r.1
+Ts-310.md:77.1
+Ts-310.md:84.4

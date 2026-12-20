@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="260" height="80" viewBox="0 0 260 80">
+  <title>a, b, c</title>
+  <g font-size="19" text-anchor="middle">
+    <text x="10" y="16">A</text>
+    <text x="250" y="16">B</text>
+    <text x="25" y="76">a</text>
+    <text x="85" y="76">b</text>
+    <text x="190" y="76">c</text>
+  </g>
+  <path d="M10 34H250M10 25V43M40 25V43M70 29V39M100 29V39M130 25V43M160 29V39M190 29V39M220 29V39M250 25V43" fill="none" stroke="black" stroke-width="1.7"/>
+  <path d="M10 49q0 5 5 5H20q5 0 5 5q0-5 5-5H35q5 0 5-5M40 49q0 5 5 5H80q5 0 5 5q0-5 5-5H125q5 0 5-5M130 49q0 5 5 5H185q5 0 5 5q0-5 5-5H245q5 0 5-5" fill="none" stroke="black" stroke-width="1.5"/>
+</svg>

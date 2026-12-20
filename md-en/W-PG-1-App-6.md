@@ -26,11 +26,11 @@ If, for instance, we express the proposition that a sphere is at a certain dista
 
 ### [Ts-213](/ts-213/#118r.2) <span class="fac">[118r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/118r.webp)</span>
 
-A hypothesis is a law for forming sentences. One could also say: A hypothesis is a law for forming expectations. A sentence is, so to speak, a section through a hypothesis at a particular point.
+A hypothesis is a law for forming propositions. One could also say: A hypothesis is a law for forming expectations. A proposition is, so to speak, a section through a hypothesis at a particular point.
 
 ### [Ts-213](/ts-213/#118r.3) <span class="fac">[118r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/118r.webp)</span>
 
-According to my principle, the two assumptions must be identical in sense if all _possible_ experience that confirms the one also confirms the other. If, that is, no decision between the two by experience is conceivable.
+According to my principle, the two assumptions must be identical in sense if all _possible_ experience that confirms the one also confirms the other. That is, if it is inconceivable that experience should decide between the two.
 
 ### [Ts-213](/ts-213/#118r.4) <span class="fac">[118r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/118r.webp)</span>
 
@@ -42,15 +42,15 @@ What does it mean to be certain that one will have toothache? (If one _cannot_ b
 
 ### [Ts-213](/ts-213/#119r.1) <span class="fac">[119r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/119r.webp)</span>
 
-One says: “When I say that I see an armchair there, I say more than I know for certain.” And then what one usually says is: “But there is _one_ thing I do know for certain.” But when one tries to say what that is, one finds oneself in some difficulty. “I see something _brown_ – that is certain”; what one _really_ means to say by this is that the brown colour is seen, and is not perhaps merely surmised (as, for instance, when I surmise it from certain other indications). And one does also simply say: “I _see_ something brown.”
+One says: “When I say that I see a chair there, I say more than I know for certain.” And then what one usually says is: “But there is _one_ thing I do know for certain.” But when one tries to say what that is, one finds oneself in some difficulty. “I see something _brown_ – that is certain”; what one _really_ means to say by this is that the brown colour is seen, and is not perhaps merely surmised (as, for instance, when I surmise it from certain other indications). And one does also simply say: “I _see_ something brown.”
 
 ### [Ts-213](/ts-213/#119r.2) <span class="fac">[119r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/119r.webp)</span>
 
-If I am told: “Look through this telescope and draw what you see for me”, then what I draw is the expression of a proposition, not of a hypothesis.
+If I am told: “Look through this telescope and draw me a picture of what you see”, then what I draw is the expression of a proposition, not of a hypothesis.
 
 ### [Ts-213](/ts-213/#119r.3) <span class="fac">[119r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/119r.webp)</span>
 
-When I say “there is an armchair here”, by this – as one says – “more” is meant than a description of what I perceive. And this can only mean that this proposition need not _be true,_ even if the description of what is seen is correct. Under what circumstances, then, will I say that the proposition was not true? Clearly: when certain other propositions that were included in the first are not true. But it is not as if the first had been a logical product.
+When I say “there is a chair here”, by this – as one says – “more” is meant than a description of what I perceive. And this can only mean that this proposition _need not be true,_ even if the description of what is seen is correct. Under what circumstances, then, will I say that the proposition was not true? Clearly: when certain other propositions that were included in the first are not true. But it is not as if the first had been a logical product.
 
 ### [Ts-213](/ts-213/#119r.4) <span class="fac">[119r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/119r.webp)</span>
 
@@ -62,7 +62,7 @@ The process of coming to know something in a scientific investigation (in experi
 
 ### [Ts-213](/ts-213/#120r.2) <span class="fac">[120r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/120r.webp)</span>
 
-There is an essential difference between propositions like “that is a lion”, “the sun is larger than the earth”, which all contain a “this”, “now”, “here” and thus connect directly with reality, and propositions like “human beings have two hands”, etc. For if there happened to be no human beings around me, how would I check this proposition?
+There is an essential difference between propositions like “this is a lion”, “the sun is larger than the earth”, which all contain a “this”, “now”, “here” and thus connect directly with reality, and propositions like “human beings have two hands”, etc. For if there happened to be no human beings around me, how would I check this proposition?
 
 ### [Ts-213](/ts-213/#120r.3) <span class="fac">[120r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/120r.webp)</span>
 
@@ -70,7 +70,7 @@ It is always facets of the hypothesis that are verified.
 
 ### [Ts-213](/ts-213/#120r.4) <span class="fac">[120r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/120r.webp)</span>
 
-Now is it not perhaps the case that _what_ the hypothesis explains can itself only be expressed by a hypothesis in turn? That is, of course: are there primary propositions at all; propositions, that is, which are conclusively verifiable and are not the facets of a hypothesis? (This is rather as if one were to ask “are there surfaces that are not the surfaces of bodies?”)
+Now is it not perhaps the case that _what_ the hypothesis explains can itself only be expressed by a hypothesis in turn? That is, of course: are there primary propositions at all; propositions, that is, which are conclusively verifiable and are not the facets of a hypothesis? (This is rather as if one were to ask “are there surfaces that are not the outer surfaces of bodies?”)
 
 ### [Ts-213](/ts-213/#120r.5) <span class="fac">[120r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/120r.webp)</span>
 
@@ -98,7 +98,7 @@ Whether the body I see is a sphere may be doubtful, but that from here, say, it 
 
 ### [Ts-213](/ts-213/#121r.5+122r.1) <span class="fac">[121r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/121r.webp),[122r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/122r.webp)</span>
 
-If I said “I saw an armchair”, the sentence “there wasn’t one there” does not contradict it (in _one_ sense). For I would also _use_ the first sentence in describing a dream, and no one would then contradict me with the words of the second. But describing the dream in those words sheds light on the sense of the words “_I saw_”. In the sentence “but there wasn’t one there”, incidentally, the “there” can have different meanings.
+If I said “I saw a chair”, the sentence “there wasn’t one there” does not contradict it (in _one_ sense). For I would also _use_ the first sentence in describing a dream, and no one would then contradict me with the words of the second. But describing the dream in those words sheds light on the sense of the words “_I saw_”. In the sentence “but there wasn’t one there”, incidentally, the “there” can have different meanings.
 
 ### [Ts-213](/ts-213/#122r.2) <span class="fac">[122r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/122r.webp)</span>
 
@@ -106,4 +106,4 @@ I agree with the views of more recent physicists when they say that the signs in
 
 ### [Ts-213](/ts-213/#122r.3) <span class="fac">[122r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/122r.webp)</span>
 
-Let us imagine that chess had been invented not as a board game, but as a game to be played with digits and letters on paper, and in such a way that no one playing it had imagined a square with 64 squares, etc. But now suppose someone had discovered that this game corresponded exactly to one that could be played on a board in such and such a way. This invention would have made the game much easier to play (people who would formerly have found it too difficult could now play it). But it is clear that this new illustration of the rules of the game would only be a new, more readily surveyable symbolism, which, incidentally, would stand on the same footing as what was written. Now compare this with the talk about how physics today no longer works with mechanical models, but “only with symbols”.
+Let us imagine that chess had been invented not as a board game, but as a game to be played with digits and letters on paper, and in such a way that no one playing it had imagined a square divided into 64 squares, etc. But now suppose someone had discovered that this game corresponded exactly to one that could be played on a board in such and such a way. This invention would have made the game much easier to play (people who would formerly have found it too difficult could now play it). But it is clear that this new illustration of the rules of the game would only be a new, more readily surveyable symbolism, which, incidentally, would stand on the same footing as what was written. Now compare this with the talk about how physics today no longer works with mechanical models, but “only with symbols”.

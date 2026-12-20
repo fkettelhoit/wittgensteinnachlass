@@ -2,7 +2,7 @@
 
 <details>
 
-<summary>1914–1916, 272 remarks, Ms-101, Ms-102, Ms-103</summary>
+<summary>1914–1916, 274 remarks, Ms-101, Ms-102, Ms-103</summary>
 
 <img class="viz" src="/viz/W-GT.svg">
 
@@ -12,13 +12,13 @@
 
 09.08.1914
 
-Accepted at the recruitment examination the day before yesterday & assigned to the 2<sup>nd</sup> Fortress Artillery Regiment in Krakau. Left Wien yesterday morning. Arrive in Krakau this morning. In good spirits. Gave my large notebook to Trenkler for safekeeping. Will I be able to work now??? Very curious about the life ahead of me! The military authorities in Wien were unbelievably kind. People who are asked for advice by thousands every day gave friendly & detailed answers. That sort of thing is enormously encouraging. It reminded me of how things are in England.
+Accepted at the recruitment examination the day before yesterday & assigned to the 2<sup>nd</sup> Fortress Artillery Regiment in Krakau. Left Vienna yesterday morning. Arrive in Krakau this morning. In good spirits. Gave my large notebook to Trenkler for safekeeping. Will I be able to work now??? Very curious about the life ahead of me! The military authorities in Vienna were unbelievably kind. People who are asked for advice by thousands every day gave friendly & detailed answers. That sort of thing is enormously encouraging. It reminded me of how things are in England.
 
 ### [Ms-101](/ms-101/#1r.2+2r.1) <span class="fac">[1r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/1r.webp),[2r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/2r.webp)</span>
 
 10.08.1914
 
-Issued with my recruit’s uniform. Little hope of being able to use my technical knowledge. Need a _great_ deal of good humour & philosophy to find my feet here. When I woke up today it felt like one of those dreams in which one suddenly finds oneself back at school in quite a nonsensical way. There is of course also much humour in my situation & I perform the lowliest duties with an almost ironic smile. Did not work. This is a trial by fire for one’s character precisely because it takes so much strength not to lose one’s good spirits & energy.
+Issued with my recruit’s uniform. Little hope of being able to use my technical knowledge. Need a _great_ deal of good humour & philosophy to find my feet here. When I woke up today it felt like one of those dreams in which one suddenly finds oneself quite absurdly sitting in school again. There is of course also much humour in my situation & I perform the lowliest duties with an almost ironic smile. Did not work. This is a trial by fire for one’s character precisely because it takes so much strength not to lose one’s good spirits & energy.
 
 ### [Ms-101](/ms-101/#2r.2) <span class="fac">[2r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/2r.webp)</span>
 
@@ -30,13 +30,13 @@ Slept badly (vermin). After I had swept the room we marched over to a few old mo
 
 13.08.1914
 
-Saw the captain the day before yesterday. Was very flustered & did not stand before him in a soldierly fashion. He was somewhat ironic and I did not much take to him. Result = 0. Today it came out that I had passed my school-leaving examination etc., whereupon quite a number of the one-year volunteers addressed me as “Mr Colleague” & urged me to claim my right to serve as a one-year volunteer. This amused me(. It bucked me up). Bad catarrh yesterday & today and often felt unwell. A little depressed at times. Met a lieutenant in the canteen today who was struck by the fact that I was having lunch there; he asked me very kindly what I did in civilian life, was very surprised that they had not taken me on as a one-year volunteer & was altogether very friendly, which did me a great deal of good.
+Saw the captain the day before yesterday. Was very flustered & did not stand before him in a soldierly fashion. He was somewhat ironic and I did not much take to him. Result = 0. Today it came out that I had passed my school-leaving examination etc., whereupon quite a number of the one-year volunteers addressed me as “Mr Colleague” & urged me to claim my right to serve as a one-year volunteer. This amused me(. It bucked me up). Bad catarrh yesterday & today & frequent bouts of feeling unwell. A little depressed at times. Met a lieutenant in the canteen today who was struck by the fact that I was having lunch there; he asked me very kindly what I did in civilian life, was very surprised that they had not taken me on as a one-year volunteer & was altogether very friendly, which did me a great deal of good.
 
 ### [Ms-101](/ms-101/#3r.2+4r.1+5r.1) <span class="fac">[3r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/3r.webp),[4r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/4r.webp),[5r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/5r.webp)</span>
 
 15.08.1914
 
-So much happens that a day seems as long as a week to me. Yesterday I was ordered to operate a searchlight on a ship we had captured on the Vistula; the crew are a pack of swine! No enthusiasm, unbelievable coarseness, stupidity & malice! So it is not true after all that a great common cause _must_ ennoble people. This turns even the most irksome work into forced labour. It is remarkable how people themselves make their work into an ugly toil. Given all our outward circumstances, work on this ship could make for a magnificent, happy time, and instead! – It will presumably be impossible to communicate with the people here (except perhaps with the lieutenant, who seems a very nice person). So the thing is to do the work in _humility_ and for God’s sake not to lose oneself!!!! For one loses oneself most easily when one wants to give oneself to other people.
+So much happens that a day seems as long as a week to me. Yesterday I was ordered to operate a searchlight on a ship we had captured on the Vistula; the crew are a pack of swine! No enthusiasm, unbelievable coarseness, stupidity & malice! So it is not true after all that a great common cause _must_ ennoble people. In this way even the most irksome work becomes forced labour. It is remarkable how people themselves turn their work into such a wretched grind. Given all our outward circumstances, work on this ship could make for a magnificent, happy time, and instead! – It will presumably be impossible to communicate with the people here (except perhaps with the lieutenant, who seems a very nice person). So the thing is to do the work in _humility_ and for God’s sake not to lose oneself!!!! For one loses oneself most easily when one wants to give oneself to other people.
 
 ### [Ms-101](/ms-101/#5r.2) <span class="fac">[5r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/5r.webp)</span>
 
@@ -48,15 +48,13 @@ On the “Goplana”. Once again: the stupidity, insolence & malice of these peo
 
 17.08.1914
 
-A pack of rogues! Only the officers are nice people, & some of them are really
-
-_very_ fine. Have to sleep on the bare ground & without blankets. Are now in Russia. The hard work has left me altogether devoid of sensual feeling. Have not worked yet today. G.S. It is too cold on deck & below there are too many people talking, shouting, stinking etc. etc.
+A pack of rogues! Only the officers are nice people, & some of them are really _very_ fine. Have to sleep on the bare ground & without blankets. Are now in Russia. The hard work has left me altogether devoid of sensual feeling. Have not worked yet today. G.S. It is too cold on deck & below there are too many people talking, shouting, stinking etc. etc.
 
 ### [Ms-101](/ms-101/#6r.2+7r.1) <span class="fac">[6r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/6r.webp),[7r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/7r.webp)</span>
 
 18.08.1914
 
-At 1 in the morning I am suddenly woken; the senior lieutenant asks for me & says I must go to the searchlight at once. “Don’t get dressed”. I ran to the bridge almost naked. Icy air, rain. I was certain I was going to die now. Started up the searchlight & went back to get dressed. It was a false alarm. I was _terribly_ agitated & groaned aloud. I felt the horrors of war. Now (in the evening) I have already got over the fright. I shall do all I can to preserve my life if I do not change my present frame of mind.
+At 1 in the morning I am suddenly woken; the first lieutenant asks for me & says I must go to the searchlight at once. “Don’t get dressed”. I ran to the bridge almost naked. Icy air, rain. I was certain I was going to die now. Started up the searchlight & went back to get dressed. It was a false alarm. I was _terribly_ agitated & groaned aloud. I felt the horrors of war. Now (in the evening) I have already got over the fright. I shall do all I can to preserve my life if I do not change my present frame of mind.
 
 ### [Ms-101](/ms-101/#8r.2) <span class="fac">[8r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/8r.webp)</span>
 
@@ -72,7 +70,7 @@ Have been stuck on a sandbank for 3 days now. Often work, with many interruption
 
 25.08.1914
 
-A terrible day yesterday. In the evening the searchlight would not work. When I tried to examine it, the crew disturbed me with their shouting, bawling etc. I wanted to examine it more closely, but then the sergeant took it out of my hands. I simply cannot go on writing. It was dreadful. One thing I did see: There is not a single decent fellow in the whole crew. But how am I to deal with all this in future? Am I simply to put up with it? And if I do not want to do that? Then I shall have to live in continual struggle. Which is better? In the 2nd case I would _certainly_ wear myself out. In the first _perhaps_ not. An _enormously_ difficult time is coming for me now, for I really am once again as forsaken & betrayed as I was back at school in Linz. Only one thing is necessary: To be able to contemplate everything that happens to one; _to collect oneself_! God help me!
+A terrible day yesterday. In the evening the searchlight would not work. When I tried to examine it, the crew disturbed me with their shouting, bawling etc. I wanted to examine it more closely, but then the sergeant took it out of my hands. I simply cannot go on writing. It was dreadful. One thing I did see: There is not a single decent fellow in the whole crew. But how am I to deal with all this in future? Am I simply to put up with it? And if I do not want to do that? Then I shall have to live in continual struggle. Which is better? In the 2nd case I would _certainly_ wear myself out. In the first _perhaps_ not. An _enormously_ difficult time is coming for me now, for I really am once again as sold out & betrayed as I was back at school in Linz. Only one thing is necessary: To be able to contemplate everything that happens to one; _to collect oneself_! God help me!
 
 ### [Ms-101](/ms-101/#11r.2) <span class="fac">[11r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/11r.webp)</span>
 
@@ -84,7 +82,7 @@ Yesterday I resolved _to offer no resistance_. To make my outward self quite lig
 
 29.08.1914
 
-Every night I stand on the bridge until about 3½ a.m. I have not yet properly carried out my plan of complete passivity. My comrades’ vileness is still dreadful to me. But just to stay with oneself! Work a little every day but still without any real success. Though some things are already beginning to dawn on me.
+Every night I stand on the bridge until about 3:30 a.m. I have not yet properly carried out my plan of complete passivity. My comrades’ vileness is still dreadful to me. But just to stay with oneself! Work a little every day but still without any real success. Though some things are already beginning to dawn on me.
 
 ### [Ms-101](/ms-101/#11r.4+12r.1) <span class="fac">[11r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/11r.webp),[12r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/12r.webp)</span>
 
@@ -92,7 +90,7 @@ Every night I stand on the bridge until about 3½ a.m. I have not yet properly c
 
 At the searchlight every night except last night. During the day I sleep.
 
-I like this duty in so far as it keeps me more out of reach of my comrades’ malice. Yesterday we heard here of an enormous battle said to have been going on for 5 days already. If only this were already the decisive battle! Yesterday masturbated for the first time in 3 weeks. Almost entirely devoid of sensual feeling. Whereas I used always to imagine conversations with a friend, this now hardly ever happens. Work a tiny bit every day but am too tired and distracted. Yesterday I began reading Tolstoi’s explanations of the Gospels. A splendid work. But it is not yet for me what I expected of it.
+I like this duty in so far as it keeps me more out of reach of my comrades’ malice. Yesterday we heard here of an enormous battle said to have been going on for 5 days already. If only this were already the decisive battle! Yesterday masturbated for the first time in 3 weeks. Almost entirely devoid of sensual feeling. I used to be forever imagining conversations with a friend; now this hardly ever happens. Work a tiny bit every day but am too tired and distracted. Yesterday I began reading Tolstoy’s explanations of the Gospels. A splendid work. But it is not yet for me what I expected of it.
 
 ### [Ms-101](/ms-101/#16v.2) <span class="fac">[16v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/16v.webp)</span>
 
@@ -100,7 +98,7 @@ I like this duty in so far as it keeps me more out of reach of my comrades’ ma
 
 It’s coming along! – Take courage! – Working a lot.
 
-### [Ms-101](/ms-101/#17v.2) <span class="fac">[17v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/17v.webp)</span>
+### [Ms-101](/ms-101/#17v.2+18v.1) <span class="fac">[17v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/17v.webp),[18v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/18v.webp)</span>
 
 05.09.1914
 
@@ -116,7 +114,7 @@ Still being tormented by most of my comrades. I have still found no satisfactory
 
 08.09.1914
 
-Heard early today that Lemberg had been occupied by the Russians. Now I know we are done for! No night duty in the last 4 days because the nights were very bright. Worked a lot every day & read a great deal of Tolstoi’s explanation of the Gospels.
+Heard early today that Lemberg had been occupied by the Russians. Now I know we are done for! No night duty in the last 4 days because the nights were very bright. Worked a lot every day & read a great deal of Tolstoy’s explanation of the Gospels.
 
 ### [Ms-101](/ms-101/#20v.3) <span class="fac">[20v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/20v.webp)</span>
 
@@ -124,25 +122,25 @@ Heard early today that Lemberg had been occupied by the Russians. Now I know we 
 
 Much to do. Worked a fair amount all the same. Without any definite success but not in that familiar hopeless frame of mind.
 
-### [Ms-101](/ms-101/#20v.4) <span class="fac">[20v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/20v.webp)</span>
+### [Ms-101](/ms-101/#20v.4+21v.1) <span class="fac">[20v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/20v.webp),[21v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/21v.webp)</span>
 
 12.09.1914
 
-The news keeps getting worse. We shall be on full alert tonight. I work every day, more or less, and quite confidently. Again and again I repeat Tolstoi’s words to myself in my mind: “Man is _powerless_ in the flesh but _free_ through the spirit.” May the spirit be in me! In the afternoon the lieutenant heard shots nearby. I became very agitated. We shall probably be alerted. How shall I behave if it comes to shooting? I am not afraid of being shot but of not doing my duty properly. God give me strength! Amen. Amen. Amen.
+The news keeps getting worse. We shall be on full alert tonight. I work every day, more or less, and quite confidently. Again and again I repeat Tolstoy’s words to myself in my mind: “Man is _powerless_ in the flesh but _free_ through the spirit.” May the spirit be in me! In the afternoon the lieutenant heard shots nearby. I became very agitated. We shall probably be alerted. How shall I behave if it comes to shooting? I am not afraid of being shot but of not doing my duty properly. God give me strength! Amen. Amen. Amen.
 
-### [Ms-101](/ms-101/#21v.2) <span class="fac">[21v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/21v.webp)</span>
+### [Ms-101](/ms-101/#21v.2+22v.1) <span class="fac">[21v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/21v.webp),[22v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/22v.webp)</span>
 
 13.09.1914
 
 Very early this morning we left the ship with everything that was on board. The Russians are at our heels. Have lived through terrible scenes. Have not slept for 30 hours; feel very weak and see no outward grounds for hope. If this is the end for me now, may I die a good death, mindful of myself. May I never lose myself.
 
-### [Ms-101](/ms-101/#22v.2) <span class="fac">[22v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/22v.webp)</span>
+### [Ms-101](/ms-101/#22v.2+23v.1) <span class="fac">[22v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/22v.webp),[23v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/23v.webp)</span>
 
 15.09.1914
 
-Terrible scenes the night before last: almost everyone drunk. Yesterday back on the Goplana, which was taken into the Dunajec. Did not work yesterday & the day before. Tried in vain; the whole thing was alien to my mind. The Russians are at our heels. We are very close to the enemy. In good spirits, have worked again. I can now work best while peeling potatoes. I always volunteer for it. It is for me what grinding lenses was for Spinoza. Relations with the lieutenant are much cooler than before. But take courage! “He whom genius does not forsake – – – –”! God be with me! Now I would have a chance to be a decent human being, for I stand face to face with death. May the spirit enlighten me.
+Terrible scenes the night before last: almost everyone drunk. Yesterday back on the Goplana, which was taken into the Dunajec. Did not work yesterday & the day before. Tried in vain; the whole thing was alien to my mind. The Russians are at our heels. We are very close to the enemy. In good spirits, have worked again. I can now work best while peeling potatoes. Always volunteer for it. It is for me what grinding lenses was for Spinoza. Relations with the lieutenant are much cooler than before. But take courage! “He whom genius does not forsake – – – –”! God be with me! Now I would have a chance to be a decent human being, for I stand face to face with death. May the spirit enlighten me.
 
-### [Ms-101](/ms-101/#23v.2) <span class="fac">[23v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/23v.webp)</span>
+### [Ms-101](/ms-101/#23v.2+24v.1) <span class="fac">[23v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/23v.webp),[24v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/24v.webp)</span>
 
 16.09.1914
 
@@ -154,13 +152,13 @@ The spirit is still with me, but will it not forsake me in my utmost need? I hop
 
 17.09.1914
 
-This night too passed quietly. Was on guard. We are to go up the Vistula to Krakau. The border is said to be completely held by Cossacks, so we are probably done for. Only _one_ thing is needful! The lieutenant left the ship yesterday morning and by noon today had still not returned. Nobody knows what we are to do and there is not even enough money to buy food: But I am still in good spirits and hopefully shall remain so. I keep thinking about how I can sustain myself.
+This night too passed quietly. Was on guard. We are to go up the Vistula to Krakau. The border is said to be completely held by Cossacks, so we are probably done for. Only _one_ thing is needful! The lieutenant left the ship yesterday morning and as of noon today has still not returned. Nobody knows what we are to do and there is not even enough money to buy food: But I am still in good spirits and hopefully shall remain so. I keep thinking about how I can sustain myself.
 
-### [Ms-101](/ms-101/#24v.3) <span class="fac">[24v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/24v.webp)</span>
+### [Ms-101](/ms-101/#24v.3+25v.1+26v.1) <span class="fac">[24v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/24v.webp),[25v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/25v.webp),[26v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/26v.webp)</span>
 
 18.09.1914
 
-A terribly agitating night.
+A terribly unsettling night.
 
 Was to operate the searchlight and had to fear at every moment that it would go out. We were in a most precarious position and if the light had gone out & something had happened the whole responsibility would have fallen on me. Then a false alarm; I kept perfectly calm & had to listen to the sergeant trying to run me down to the lieutenant, as though I had been afraid. This agitated me terribly. On sentry duty from 1-3. Slept very little. Did not work yesterday. It is infinitely hard not to resist evil. It is hard to serve the spirit on an empty stomach and without enough sleep. But what would I be if I could not do it. My superiors are rude & stupid, my comrades are stupid & rude (with very few exceptions.) On the way to Krakau with galleys. The day passed quietly and not unpleasantly. Worked a little. —
 
@@ -170,21 +168,19 @@ Was to operate the searchlight and had to fear at every moment that it would go 
 
 To Krakau. Last night I had to provide light for the work until 11 o’clock, while aboard another ship. Very cold in the night. We had to sleep in our boots. Slept badly. I have not taken off my clothes & shoes for 4 days now. But that must not matter. — I cannot help being afraid of what will happen to me in Krakau. I know I ought not to worry about it, but I feel so tired that I dread any exertion. —!
 
-### [Ms-101](/ms-101/#26v.3) <span class="fac">[26v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/26v.webp)</span>
+### [Ms-101](/ms-101/#26v.3+27v.1) <span class="fac">[26v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/26v.webp),[27v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/27v.webp)</span>
 
 20.09.1914
 
-Yes, once again: It is infinitely hard not
-
-to resist people’s malice! For people’s malice wounds one every time. —
+Yes, once again: It is infinitely hard not to resist people’s malice! For people’s malice wounds one every time. —
 
 The Russians have been driven far enough back from the border that we have not been troubled so far.
 
-### [Ms-101](/ms-101/#27v.2) <span class="fac">[27v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/27v.webp)</span>
+### [Ms-101](/ms-101/#27v.2+28v.1) <span class="fac">[27v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/27v.webp),[28v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/28v.webp)</span>
 
 21.09.1914
 
-Arrived in Krakau early today. On duty at the searchlight all night. Worked a lot yesterday but not _very_ hopefully, since I lacked a proper _overview_. Had a brief talk with our sergeant yesterday which cleared the air a _little_. A little out of sorts today: I am already so _tired_ of all these upsets! No news at all from Wien! Today I received a card from Mama which she wrote on 20._8_. In the evening I received the disheartening news that the lieutenant who was our commander has been transferred. This news has left me deeply depressed. I cannot give myself an exact account of why I should necessarily be downhearted, but I am deeply sad. True, I am free through the spirit, but the spirit has forsaken me! Was able to work a little more in the evening, felt better afterwards. —.
+Arrived in Krakau early today. On duty at the searchlight all night. Worked a lot yesterday but without _very_ much hope, since I lacked a proper _overview_. Had a brief talk with our sergeant yesterday which cleared the air a _little_. A little out of sorts today: I am already so _tired_ of all these upsets! No news at all from Vienna! Today I received a card from Mama which she wrote on 20._8_. In the evening I received the disheartening news that the lieutenant who was our commander has been transferred. This news has left me deeply depressed. I cannot give myself an exact account of why I should necessarily be downhearted, but I am deeply sad. True, I am free through the spirit, but the spirit has forsaken me! Was able to work a little more in the evening, felt better afterwards. —.
 
 ### [Ms-101](/ms-101/#28v.2) <span class="fac">[28v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/28v.webp)</span>
 
@@ -226,7 +222,7 @@ Worked a little. One expects a siege of Krakau. If it comes, more hard times lie
 
 29.09.1914
 
-This morning took a corporal who has come down with dysentery to hospital. There are many cases of dysentery here now. An odd feeling comes over me when I think of all that I shall still have to go through in this war. Worked but without success. I still do not see clearly and have no overview. I see details without knowing how they will fit into the whole. That is also why I feel every new problem as a burden. Whereas a clear overview ought to show that every problem is _the main prob_lem, and the sight of the main questions does not weary one but strengthens one! Worked in the evening, not without success. Take courage! —
+This morning took a corporal who has come down with dysentery to hospital. There are many cases of dysentery here now. An odd feeling comes over me when I think of all that I shall still have to go through in this war. Worked but without success. I still do not see clearly and have no overview. I see details without knowing how they will fit into the whole. That is also why I feel every new problem as a burden. Whereas a clear overview ought to show that every problem is _the main problem_, and the sight of the main questions does not weary one but strengthens one! Worked in the evening, not without success. Take courage! —
 
 ### [Ms-101](/ms-101/#31v.2) <span class="fac">[31v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/31v.webp)</span>
 
@@ -238,7 +234,7 @@ During the night I began to feel unwell. (Stomach & head). Thy will be done!
 
 01.10.1914
 
-Yesterday I had to lie down in the morning and remain lying down all day as I felt very unwell. Worked quite a lot, but without success. It is said that we are to leave this ship tomorrow. I am curious to see what will happen to me. —!
+Yesterday morning I had to lie down and stay lying down all day as I felt very unwell. Worked quite a lot, but without success. It is said that we are to leave this ship tomorrow. I am curious to see what will happen to me. —!
 
 ### [Ms-101](/ms-101/#31v.4) <span class="fac">[31v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/31v.webp)</span>
 
@@ -246,19 +242,19 @@ Yesterday I had to lie down in the morning and remain lying down all day as I fe
 
 Worked quite a lot. Not altogether without success. It is still undecided what will happen to me, whether I stay on the ship or not etc. etc..
 
-### [Ms-101](/ms-101/#31v.5) <span class="fac">[31v\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/31v.webp)</span>
+### [Ms-101](/ms-101/#31v.5+32v.1) <span class="fac">[31v\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/31v.webp),[32v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/32v.webp)</span>
 
 03.10.1914
 
 It was decided today that the whole of this ship’s old crew, with the exception of 4 men including _me_, is to leave the ship. I am not sorry about this. Today I received a box from home containing warm underclothing, tea, rusks & chocolate. Just as if dear Mama had sent it, then; _but no_ news! Is Mama dead? And is that why one sends me no news?? Hardly worked at all.
 
-### [Ms-101](/ms-101/#32v.2) <span class="fac">[32v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/32v.webp)</span>
+### [Ms-101](/ms-101/#32v.2+33v.1) <span class="fac">[32v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/32v.webp),[33v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/33v.webp)</span>
 
 04.10.1914
 
-Did a little more work last night. Received a card today which Mama wrote to me on the 9th of last month. It contains nothing important. After a brief upswing my work stalled again today. Worked quite a lot but without hope. In the next few days we are to go back to Russia. I do not much like our new commander, a senior lieutenant, though I have only caught a glimpse of him.
+Did a little more work last night. Received a card today which Mama wrote to me on the 9th of last month. It contains nothing important. After a brief upswing my work stalled again today. Worked quite a lot but without hope. In the next few days we are to go back to Russia. I do not much like our new commander, a first lieutenant, though I have only caught a glimpse of him.
 
-### [Ms-101](/ms-101/#33v.2) <span class="fac">[33v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/33v.webp)</span>
+### [Ms-101](/ms-101/#33v.2+34v.1) <span class="fac">[33v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/33v.webp),[34v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/34v.webp)</span>
 
 05.10.1914
 
@@ -268,51 +264,49 @@ Today I received a letter from Keynes which came via Norway to the regimental he
 
 06.10.1914
 
-Worked quite a lot yesterday. Man must not depend on chance. Whether favourable or unfavourable. Yesterday the new commander came aboard. — Now they are sending men from the lighting section aboard who are making a mess of things at the searchlight. Do not worry!! Orders have just come to leave for Russia. So things are getting serious again! God be with me.
+Worked quite a lot yesterday. Man must not depend on chance. Neither on favourable nor on unfavourable chance. Yesterday the new commander came aboard. — Now they are sending men from the lighting section aboard who are making a mess of things at the searchlight. Do not worry!! Orders have just come to leave for Russia. So things are getting serious again! God be with me.
 
-### [Ms-101](/ms-101/#34v.3) <span class="fac">[34v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/34v.webp)</span>
+### [Ms-101](/ms-101/#34v.3+35v.1) <span class="fac">[34v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/34v.webp),[35v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/35v.webp)</span> [35r](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/35r.webp)
 
 07.10.1914
 
 Travelled through the night to Russia; hardly slept at all, duty at the searchlight etc. We are expected to come under fire soon. The spirit be with me. Here in Szczucin we hear that the Russians are still 80 kilometres away, but we have signs that something is already going on nearby. We are at the mouth of the Wisloka (evening). I am icy cold – from within. I have that familiar feeling: if only I could sleep my fill just once more before it all starts. ——! Feeling better. Worked little. I still do not know how to do my duty solely because it is my duty and reserve my whole being for the life of the spirit. I may die in an hour, I may die in two hours, I may die in a month or not for a few years yet; I cannot know & can do nothing for or against it: _Such is this life_. How then must I live to stand firm at that moment. To live in what is good & beautiful until life comes to an end of its own accord.
 
-### [Ms-101](/ms-101/#35v.2) <span class="fac">[35v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/35v.webp)</span>
+### [Ms-101](/ms-101/#35v.2+36v.1) <span class="fac">[35v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/35v.webp),[36v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/36v.webp)</span>
 
 08.10.1914
 
 Going on towards Sandomierz. The night was quiet; _I was very_ tired & slept soundly. We are now stopped near Tarnobrzeg & in an hour and a half we shall go on towards Sandomierz. When I am tired & cold I unfortunately soon lose the courage to bear life as it is. But I try not to lose it. —. Every hour of bodily well-being is a grace.
 
-### [Ms-101](/ms-101/#36v.2) <span class="fac">[36v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/36v.webp)</span>
+### [Ms-101](/ms-101/#36v.2+37v.1) <span class="fac">[36v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/36v.webp),[37v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/37v.webp)</span>
 
 09.10.1914
 
-Quiet night. Continuous thunder of guns in the distance. Still stationed near Tarnobrzeg. There is evidently an enormous battle going on near here, since one has been hearing the uninterrupted thunder of guns for over 12 hours now; our new crew is _much_ better (nicer & more decent) than the old one. Order: everyone to muster on deck under arms. God be with me! – Went to Sandomierz. We hear the continuous heavy thunder of guns & see the shells exploding. I am in very good spirits. —! Extremely heavy cannonade all day. Worked a lot; there is still at least _one_ fundamental thought I have yet to arrive at. —.
+Quiet night. Continuous thunder of guns in the distance. Still stationed near Tarnobrzeg. There is evidently an enormous battle going on near here, since one has been hearing the uninterrupted thunder of guns for over 12 hours now; our new crew is _much_ better (nicer & more decent) than the old one. Order: everyone to muster on deck under arms. God be with me! – Went to Sandomierz. We hear the continuous heavy thunder of guns & see the shells exploding. I am in very good spirits. —! Extremely heavy cannonade all day. Worked a lot; at least _one_ fundamental thought still eludes me. —.
 
 ### [Ms-101](/ms-101/#37v.2) <span class="fac">[37v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/37v.webp)</span>
 
 10.10.1914
 
-Quiet night. The cannonade resumed early. We are now to go on to Zawichost. Stationed at Nadbrzezie. I happen to sleep against the wall of our commanding officer’s cabin and overheard the platoon commanders talking to him: we are to help organize the crossing of the Vistula for the Germans. He said we were to expect no artillery fire, only infantry fire. Worked a lot but without positive results. I feel as though a thought were already almost on the tip of my tongue. —!
+Quiet night. The cannonade resumed early. We are now to go on to Zawichost. Stationed at Nadbrzezie. I sleep right up against the wall of our commanding officer’s cabin and have overheard the sergeants talking to him: we are to help organize the crossing of the Vistula for the Germans. He said we were to expect no artillery fire, only infantry fire. Worked a lot but without positive results. I feel as though a thought were already almost on the tip of my tongue. —!
 
-### [Ms-101](/ms-101/#37v.3) <span class="fac">[37v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/37v.webp)</span>
+### [Ms-101](/ms-101/#37v.3+38v.1) <span class="fac">[37v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/37v.webp),[38v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/38v.webp)</span>
 
 11.10.1914
 
-Quiet night. — I _always_ carry Tolstoy’s “Exposition of the
+Quiet night. — I _always_ carry Tolstoy’s “Exposition of the Gospel” about with me, like a talisman. Once again I overhear our commanding officer talking to the commander of another ship: today we are to stay here at Nadbrzezie and perhaps go downriver tomorrow, but not before then. I have just overheard the news that Antwerp has fallen! And somewhere our troops have won a great battle. The grace I enjoy in being able to think & work now is indescribable. I must attain indifference to the difficulties of _outward_ life. Tonight we are to go to Zawichost to land troops & matériel; we have to go right up in front of the Russian positions. God be with me. —.
 
-Gospel” about with me, like a talisman. Once again I overhear our commanding officer talking to the commander of another ship: today we are to stay here at Nadbrzezie and perhaps go downriver tomorrow, but not before then. I have just overheard the news that Antwerp has fallen! And somewhere our troops have won a great battle. The grace I enjoy in being able to think & work now is indescribable. I must attain indifference to the difficulties of _outward_ life. Tonight we are to go to Zawichost to land troops & matériel; we have to go right up in front of the Russian positions. God be with me. —.
-
-### [Ms-101](/ms-101/#38v.2) <span class="fac">[38v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/38v.webp)</span>
+### [Ms-101](/ms-101/#38v.2+39v.1+40v.1) <span class="fac">[38v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/38v.webp),[39v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/39v.webp),[40v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/40v.webp)</span>
 
 12.10.1914
 
-Did not go to Zawichost. Quiet night. Listening in again: a first lieutenant & 2 lieutenants with our commanding officer: they do not yet know for certain what they will do but it is likely that we shall go to Zawichost. The first lieutenant from outside is very ambitious and is determined that we should get to the front. — In me, periods of indifference to outward fortune alternate with periods in which I long again for outward freedom & peace, when I am tired of having to carry out whatever order I am given, without a will of my own. _Completely_ in the dark about the _immediate_ future! In short, there are times when I cannot live _solely_ in the present and for the spirit. One should gratefully enjoy the good hours of life as a grace and otherwise be indifferent to life. Today I struggled for a long time with depression, then masturbated again for the first time in a long while & finally wrote the preceding sentence. I hear just now that tonight we are to carry out the operation planned for yesterday. There is still no talk at all of our getting to Krakau. So tonight! —! We are to fire quick-firing guns & machine guns, I hear, more to make noise than to hit anything. I gather, too, that it will be dangerous. If I have to shine the searchlight, I am _certainly_ lost. But that does not matter, for only one thing is needful! We leave in an hour. _God is with me_!
+Did not go to Zawichost. Quiet night. Listening in again: a first lieutenant & 2 lieutenants with our commanding officer: they do not yet know for certain what they will do but it is likely that we shall go to Zawichost. The visiting first lieutenant is very ambitious and is determined that we should get to the front. — In me, periods of indifference to outward fortune alternate with periods in which I long again for outward freedom & peace, when I am tired of having to carry out whatever order I am given, without a will of my own. _Completely_ in the dark about the _immediate_ future! In short, there are times when I cannot live _solely_ in the present and for the spirit. One should gratefully enjoy the good hours of life as a grace and otherwise be indifferent to life. Today I struggled for a long time with depression, then masturbated again for the first time in a long while & finally wrote the preceding sentence. I hear just now that tonight we are to carry out the operation planned for yesterday. There is still no talk at all of our getting to Krakau. So tonight! —! We are to fire quick-firing guns & machine guns, I hear, more to make noise than to hit anything. I gather, too, that it will be dangerous. If I have to shine the searchlight, I am _certainly_ lost. But that does not matter, for only one thing is needful! We leave in an hour. _God is with me_!
 
 ### [Ms-101](/ms-101/#40v.2) <span class="fac">[40v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/40v.webp)</span>
 
 13.10.1914
 
-At 11½ the order came that we were not to go to Zawichost, or at least not _yet_. So, a quiet night. I hear just now that our ships have been ordered to go down the Vistula _immediately_. —. We are already under way.
+At 11:30 the order came that we were not to go to Zawichost, or at least not _yet_. So, a quiet night. I hear just now that our ships have been ordered to go down the Vistula _immediately_. —. We are already under way.
 
 ### [Ms-101](/ms-101/#41v.2) <span class="fac">[41v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/41v.webp)</span>
 
@@ -336,17 +330,17 @@ Quiet night. I now masturbate about once every 1½ weeks. I do little manual wor
 
 Went to Szczucin at 8 in the morning to fetch guns.
 
-### [Ms-101](/ms-101/#42v.4) <span class="fac">[42v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/42v.webp)</span>
+### [Ms-101](/ms-101/#42v.4+43v.1) <span class="fac">[42v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/42v.webp),[43v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/43v.webp)</span>
 
 17.10.1914
 
-Worked a _very_ great deal yesterday; the knot kept tightening but I found no solution. In the evening we stopped near Baranow & are now going on to Szczucin at 6 p.m. — Will the thought that frees me come to me? will it come??!! — Masturbated yesterday & today. — Arrived in Szczucin in the evening, where we will stay the night. Worked a _very_ great deal. Rather worn out by it. Amassed a _very_ great deal of material without being able to put it in order. But I take this influx of material as a good sign. Remember _how_ great a grace work is! —.
+Worked a _very_ great deal yesterday; the knot kept tightening but I found no solution. In the evening we stopped near Baranow & are now going on to Szczucin at 6 p.m. — Will the redeeming thought come to me? will it come??!! — Masturbated yesterday & today. — Arrived in Szczucin in the evening, where we will stay the night. Worked a _very_ great deal. Rather worn out by it. Amassed a _very_ great deal of material without being able to put it in order. But I take this influx of material as a good sign. Remember _how_ great a grace work is! —.
 
-### [Ms-101](/ms-101/#43v.2) <span class="fac">[43v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/43v.webp)</span>
+### [Ms-101](/ms-101/#43v.2+44v.1) <span class="fac">[43v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/43v.webp),[44v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/44v.webp)</span>
 
 18.10.1914
 
-Shopping in the morning. At midday we set off for Tarnobrzeg. 5 p.m. in Tarnobrzeg. Did little work. Towards evening some officers came aboard to look at the ship. I got talking to one who was struck by my volunteer’s badge. We chatted very agreeably for over an hour. He was very friendly & not stupid. He suggested we address each other as “Du”, which pleased me. Did little work but that does not matter! – Staying overnight at Tarnobrzeg. —.
+Shopping in the morning. At midday we set off for Tarnobrzeg. 5 p.m. in Tarnobrzeg. Did little work. Towards evening some officers came aboard to look at the ship. I got talking to one who was struck by my volunteer’s badge. We chatted very agreeably for over an hour. He was very friendly & not stupid. He suggested we use the familiar “Du” with each other, which pleased me. Did little work but that does not matter! – Staying overnight at Tarnobrzeg. —.
 
 ### [Ms-101](/ms-101/#44v.2) <span class="fac">[44v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/44v.webp)</span>
 
@@ -364,7 +358,7 @@ Unwell. Worked a _very_ great deal. Felt better in the afternoon. But I am not q
 
 21.10.1914
 
-They say we are to go back to Krakau; I would not mind that. —. Stationed here at Sandomierz all day. Worked a great deal & with confidence. A little tired in the evening & in this condition I am rather prone to depression; but take heart! —
+They say we are to go back to Krakau; I would not mind that. —. Stationed here at Sandomierz all day. Worked a great deal & with confidence. A little tired in the evening & in this condition I am rather prone to depression; but take courage! —
 
 ### [Ms-101](/ms-101/#45v.4) <span class="fac">[45v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/45v.webp)</span>
 
@@ -384,11 +378,12 @@ Going to Tarnobrzeg now, in the morning. Working _very_ diligently but still wit
 
 Slept badly. (Too little exercise!). Our commanding officer is very mediocre; haughty, unfriendly & treats everyone as his servant. In the afternoon to Tarnobrzeg, where we are staying tonight. Worked a great deal, still without success, admittedly, but with much confidence. I am now _besieging_ my problem. —.
 
-### [Ms-101](/ms-101/#46v.4) <span class="fac">[46v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/46v.webp)</span>
+### [Ms-101](/ms-101/#46v.4+47v.1+48v.1) <span class="fac">[46v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/46v.webp),[47v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/47v.webp),[48v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/48v.webp)</span>
 
 25.10.1914
 
-Early to Sandomierz. Yesterday evening we received the nonsensical news that Paris had fallen. I too was pleased at first, as it happens, until I saw that the news could not possibly be true. Such impossible reports are always a very bad sign. When something favourable to us really happens, then _that_ is reported & no one hits upon such absurdities. So today I feel more than ever the terrible sadness of our situation – that of the German race! For it seems to me as good as certain that we cannot get the better of England: the English – the best race in the world – _cannot_ lose! But we can lose & will lose, if not this year then next! The thought that our race is to be defeated depresses me terribly, for I am German through & through! Suddenly under rifle fire from the Russians God be with me! — It was nothing but a Russian aeroplane. —, —. Worked a great deal. Staying at Tarnobrzeg overnight & setting off towards Szczucin tomorrow morning. Towards midday my depression lifted —.
+Early to Sandomierz. Yesterday evening we received the nonsensical news that Paris had fallen. I too was pleased at first, as it happens, until I saw that the news could not possibly be true. Such impossible reports are always a very bad sign. When something favourable to us really happens, then _that_ is reported & no one hits upon such absurdities. So today I feel more than ever the terrible sadness of our situation – that of the German race! For it seems to me as good as certain that we cannot get the better of England: the English – the best race in the world – _cannot_ lose! But we can lose & will lose, if not this year then next! The thought that our race is to be defeated depresses me terribly, for I am German through & through! Suddenly under rifle fire from the Russians\
+God be with me! — It was nothing but a Russian aeroplane. —, —. Worked a great deal. Staying at Tarnobrzeg overnight & setting off towards Szczucin tomorrow morning. Towards midday my depression lifted —.
 
 ### [Ms-101](/ms-101/#48v.2) <span class="fac">[48v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/48v.webp)</span>
 
@@ -402,13 +397,13 @@ Early towards Szczucin. Under way all day. I have a headache & am tired. Worked 
 
 Went on towards Szczucin early. Worked a great deal. I am on watch tonight. —.
 
-### [Ms-101](/ms-101/#48v.4) <span class="fac">[48v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/48v.webp)</span>
+### [Ms-101](/ms-101/#48v.4+49v.1+50v.1) <span class="fac">[48v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/48v.webp),[49v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/49v.webp),[50v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/50v.webp)</span>
 
 28.10.1914
 
-In the morning & afternoon almost unable to work because of very great fatigue. Slept hardly at all in the night. Most of the crew were drunk, so my watch was rather unpleasant. Set off early towards Sandomierz. On the way a paddle-wheel broke. We have to be towed to Krakau by another ship. On the way to Krakau. Got a lot of post today, including the _sad_ news that Paul is badly wounded & a prisoner of the Russians – thank God he is being well looked after. Poor, poor Mama!!! — —. — Glad to hear from Ficker & Jolles too. Finally, a letter from Norway in which Draegni asks me for 1000 kroner. But can I send it to him? Now that Norway has joined our enemies!!! This too, by the way, is a terribly sad fact. Again & again I have to think of poor Paul, who has so suddenly _lost his profession_! How terrible. What philosophy it would take to get over it! If indeed it can be done other than by suicide!! — Could not work much, but am working with confidence. ——. Thy will be done. — —.
+In the morning & afternoon almost unable to work because of very great fatigue. Slept hardly at all in the night. Most of the crew were drunk, so my watch was rather unpleasant. Set off early towards Sandomierz. On the way a paddle-wheel broke. We have to be towed to Krakau by another ship. On the way to Krakau. Got a lot of post today, including the _sad_ news that Paul is badly wounded & a prisoner of the Russians – thank God he is being well looked after. Poor, poor Mama!!! — —. — Kind messages from Ficker & Jolles too. Finally, a letter from Norway in which Draegni asks me for 1000 kroner. But can I send it to him? Now that Norway has joined our enemies!!! This too, by the way, is a terribly sad fact. Again & again I have to think of poor Paul, who has so suddenly _been robbed of his vocation_! How terrible. What philosophy it would take to get over it! If indeed it can be done other than by suicide!! — Could not work much, but am working with confidence. ——. Thy will be done. — —.
 
-### [Ms-101](/ms-101/#50v.2) <span class="fac">[50v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/50v.webp)</span>
+### [Ms-101](/ms-101/#50v.2+51v.1) <span class="fac">[50v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/50v.webp),[51v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/51v.webp)</span>
 
 29.10.1914
 
@@ -432,7 +427,7 @@ aRb . aRc . bSc = aR [bSc] Def
 
 21.08.1914
 
-φ(x) (x).φx (∃x).φx φ(p) φ((ζ) ψζ)
+<img class="math math-block" src="../math/ms-101-7r-lists.svg" alt="\begin{array}{ll}\varphi(x)&amp;(x).\varphi x\quad(\exists x).\varphi x\\\varphi(p)&amp;\varphi((\zeta)\;\psi\zeta)\end{array}" style="display:block;width:11.431em;height:2.702em">
 
 ### [Ms-102](/ms-102/#1v.1) <span class="fac">[1v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/1v.webp)</span>
 
@@ -446,7 +441,7 @@ aRb . aRc . bSc = aR [bSc] Def
 
 On towards Krakau early this morning. Worked all day. I stormed the problem _in desperation_! But I would sooner shed my blood before this fortress than withdraw with nothing accomplished. The greatest difficulty is holding the forts once they have been taken, until one can sit quietly in them. And until the _city_ has fallen one _cannot_ sit quietly in any of the forts for good. —.
 
-I am on watch tonight and unfortunately am already _very_ tired from working so intensely. My work still without success! Keep at it! —. We are staying in Szczucin tonight. —.
+I am on watch tonight and unfortunately am already _very_ tired from working so intensely. My work still without success! Keep going! —. We are staying in Szczucin tonight. —.
 
 ### [Ms-102](/ms-102/#2v.2+3v.1) <span class="fac">[2v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/2v.webp),[3v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/3v.webp)</span>
 
@@ -476,7 +471,7 @@ Quiet night. On again early. Worked a great deal. We are supposed to be in Kraka
 
 05.11.1914
 
-On early to Krakau, where we are supposed to arrive late in the evening. Very keen to know whether I shall meet Trakl. I very much hope so. I sorely miss someone I can unburden myself to a little. I shall have to manage without such a person too. But it would give me a great deal of strength. A little tired all day & prone to depression. Did not work very much. In Krakau. It is already too late to visit Trakl today. —. May the spirit give me strength. —
+On early to Krakau, where we are supposed to arrive late in the evening. Very keen to know whether I shall meet Trakl. I very much hope so. I sorely miss someone I can unburden myself to a little. I shall have to manage even without such a person. But it would give me a great deal of strength. A little tired all day & prone to depression. Did not work very much. In Krakau. It is already too late to visit Trakl today. —. May the spirit give me strength. —
 
 ### [Ms-102](/ms-102/#6v.2) <span class="fac">[6v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/6v.webp)</span>
 
@@ -488,7 +483,7 @@ Early into town to the garrison hospital. Learnt there that Trakl died a few day
 
 07.11.1914
 
-Yesterday at nine in the evening the order suddenly came to use the searchlight to illuminate some work on another ship. So out of bed and shone the searchlight until 3½ in the morning. As a result I am very tired. In town on errands in the afternoon. The siege of Krakau is now regarded as a certainty. I shall try to get off this ship. Did not work. I long for a decent person, for here I am _surrounded by indecency._ May the spirit not forsake me, and may it grow more steadfast in me. ——.
+Yesterday at nine in the evening the order suddenly came to use the searchlight to illuminate some work on another ship. So out of bed and shone the searchlight until 3:30 in the morning. As a result I am very tired. In town on errands in the afternoon. The siege of Krakau is now regarded as a certainty. I shall try to get off this ship. Did not work. I long for a decent person, for here I am _surrounded by indecency._ May the spirit not forsake me, and may it grow more steadfast in me. ——.
 
 ### [Ms-102](/ms-102/#8v.1) <span class="fac">[8v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/8v.webp)</span>
 
@@ -500,13 +495,13 @@ Not really in the mood for work. Reading a lot. On watch tonight. Hardly did any
 
 08.11.1914
 
-Just overheard a conversation between our commander and another officer: What vile voices. All the wickedness in the world screeches & croaks out of them. Vilenness wherever I look. _Not one_ feeling heart as far as my eye can see!!! —— Receive a _very_ lovely card from Uncle Paul. A card like that ought to refresh & strengthen me but these last few days I have been _susceptible to depression!_! I take no real pleasure in anything. And I live in fear of the future! Because I no longer rest within myself. Every indecency in my surroundings – and there are always some – wounds me to the core, and before one wound heals there is a fresh one! Even when – as now, in the evening – I am not depressed, I still do not feel properly free. I feel like working only rarely & then only fleetingly. Because I cannot get to feel at ease. I feel dependent on the world & so must fear it even when nothing bad is happening to me at the moment. I see myself, the I in which I could rest securely, like a distant island I long for that has receded from me. – The Russians are advancing rapidly on Krakau. The entire civilian population must leave the city. Things look very bad for our cause! _God help me_!!! Worked a little.
+Just overheard a conversation between our commander and another officer: What vile voices. All the wickedness in the world screeches & croaks out of them. Vileness wherever I look. _Not one_ feeling heart as far as my eye can see!!! —— Receive a _very_ lovely card from Uncle Paul. A card like that ought to refresh & strengthen me but these last few days I have been _depressible!_! I take no real pleasure in anything. And I live in fear of the future! Because I no longer rest within myself. Every indecency in my surroundings – and there are always some – wounds me to the core, and before one wound heals there is a fresh one! Even when – as now, in the evening – I am not depressed, I still do not feel properly free. I feel like working only rarely & then only fleetingly. Because I cannot feel at ease. I feel dependent on the world & so must fear it even when nothing bad is happening to me at the moment. I see myself, the I in which I could rest securely, as a longed-for, distant island that has receded from me. – The Russians are advancing rapidly on Krakau. The entire civilian population must leave the city. Things look very bad for our cause! _God help me_!!! Worked a little.
 
 ### [Ms-102](/ms-102/#10v.2+11v.1) <span class="fac">[10v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/10v.webp),[11v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/11v.webp)</span>
 
 10.11.1914
 
-Worked more again. And in better spirits. Learnt today that I could write to England via Switzerland; I shall write tomorrow without delay to David & perhaps to Russell. Or perhaps today even. – I hope I shall be able to work better again now! —!!
+Worked more again. And in better spirits. Learnt today that I could write to England via Switzerland; I shall write tomorrow without delay to David & perhaps to Russell. Or perhaps even today. – I hope I shall be able to work better again now! —!!
 
 ### [Ms-102](/ms-102/#11v.2+12v.1) <span class="fac">[11v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/11v.webp),[12v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/12v.webp)</span>
 
@@ -518,7 +513,7 @@ Nice letter from Ficker. Worked quite a lot. We could already hear the thunder o
 
 12.11.1914
 
-Above all, not to lose oneself!!! Pull yourself together! And work not to pass the time but devoutly, in order to live! Do no one a wrong! — There is talk of a siege lasting 6-7 months! All the shops are closed & open only for a very short time. The more serious the situation becomes, the coarser the non-commissioned officers become. For they feel that they can now give vent to all their vileness with impunity, since the officers are now losing their heads & no longer exercising any control in the good sense. Every word one hears now is a piece of rudeness. For decency no longer pays in any way, and so people give up what little of it they may still possess. It is all profoundly sad. In town in the afternoon. Worked quite a lot _but without real clarity of vision_! Shall I be able to go on working?(!) Is the curtain already falling?? It would be remarkable, since I am in the middle of a problem, in the middle of a siege. —. —!
+Above all, not to lose oneself!!! Collect yourself! And work not to pass the time but devoutly, in order to live! Do no one a wrong! — There is talk of a siege lasting 6-7 months! All the shops are closed & open only for a very short time. The more serious the situation becomes, the coarser the non-commissioned officers become. For they feel that they can now give vent to all their vileness with impunity, since the officers are now losing their heads & no longer exercising any control in the good sense. Every word one hears now is an insult. For decency no longer pays in any way, and so people give up what little of it they may still possess. It is all profoundly sad. In town in the afternoon. Worked quite a lot _but without real clarity of vision_! Shall I be able to go on working?(!) Is the curtain already falling?? It would be remarkable, since I am in the middle of a problem, in the middle of a siege. —. —!
 
 ### [Ms-102](/ms-102/#13v.2+14v.1+15v.1) <span class="fac">[13v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/13v.webp),[14v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/14v.webp),[15v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/15v.webp)</span>
 
@@ -550,13 +545,13 @@ What will become of me then?? We hear loud gunfire from the fortifications. Did 
 
 17.11.1914
 
-_How hard_ it is not to get angry with people! _How hard_ it is to endure. Had all sorts of things to do in the morning & did not get to work. Whenever I come into contact with the people here in the course of my work, their vileness becomes so dreadful to me that rage threatens to get the better of me & break out. _Again and again_ I resolve to endure it quietly & _always_ I break my resolve again. And I do not really know myself how this comes about. It is tremendously difficult to work with people & yet have _nothing_ to do with them. Again and again one has to speak to them, ask them something, and they give insolent & inadequate answers – how much strength it takes just to put up with that – but you need the answer. An unclear order comes through, etc., etc., etc. And one’s nerves are already ruined in any case. It is hard to live like this if one does not know how to make things quite easy for oneself. In the afternoon a severe depression came over me. It lies like a stone on my chest. Every duty becomes an unbearable burden. Towards evening my malaise subsided. Some courage returned to my mind. Hardly worked at all. During the day, as has often been the case of late, I was in no mood for work; only in the evening was there enough inner calm! Is that because in the evening I look forward to sleep? – Yes, today’s depression was dreadful!!! —.
+_How hard_ it is not to get angry with people! _How hard_ it is to endure. Had all sorts of things to do in the morning & did not get to work. Whenever I come into contact with the people here in the course of my work, their vileness becomes so dreadful to me that rage threatens to get the better of me & break out. _Again and again_ I resolve to endure it quietly & _always_ I break my resolve again. And I do not really know myself how this comes about. It is tremendously difficult to work with people & yet have _nothing_ to do with them. Again and again one has to speak to them, ask them something, and they give insolent & inadequate answers – how much strength it takes just to put up with that – but you need the answer. An unclear order comes through, etc., etc., etc. And one’s nerves are already ruined in any case. It is hard to live like this if one does not know how to make things quite easy for oneself. In the afternoon a severe depression came over me. It lies like a stone on my chest. Every duty becomes an unbearable burden. Towards evening my malaise subsided. A little courage returned to my soul. Hardly worked at all. During the day, as has often been the case of late, I was in no mood for work; only in the evening was there enough inner calm! Is that because in the evening I look forward to sleep? – Yes, today’s depression was dreadful!!! —.
 
 ### [Ms-102](/ms-102/#20v.2+21v.1) <span class="fac">[20v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/20v.webp),[21v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/21v.webp)</span>
 
 18.11.1914
 
-Loud thunder from the fortifications. They say we are to sail again in the next few days. Our commander is leaving & Lieutenant Molé is taking his place again. This pleases me. One can hear machine-gun fire. _Heavy_ gunfire from the fortifications all day. – Worked quite a lot. In good spirits. I am toying with the idea of getting myself transferred but cannot make up my mind about it. My work has come to a standstill because I needed another significant idea in order to go forward. — ——.
+Loud thunder from the fortifications. They say we are to sail again in the next few days. Our commander is leaving & Lieutenant Molé is taking his place again. This pleases me. One can hear machine-gun fire. _Heavy_ gunfire from the fortifications all day. – Worked quite a lot. In good spirits. I am toying with the idea of getting myself transferred but cannot make up my mind about it. My work has come to a standstill because I should need another significant idea to get any further. — ——.
 
 ### [Ms-102](/ms-102/#22v.1) <span class="fac">[22v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/22v.webp)</span>
 
@@ -586,7 +581,7 @@ Bitter cold! Ice is floating on the Vistula. Incessant thunder of guns. Had no r
 
 23.11.1914
 
-Continual thunder. —. Just hear that a telegram has arrived: “Water transport suspended.”. So it must soon be decided what is to become of us. — My day now passes in reading and a little work, for which of course I always sit in my cabin. On watch every 4th-5th day; now & then peeling potatoes, carrying coal and the like. Apart from watch duty I have no _specific_ work (the searchlight has hardly been used for 1½ months). So I feel like a lazybones among the others, and even in all my free time I cannot really rest, because I feel I ought to be working for the ship but do not know what to do. The best thing for me would be regular work that I could carry out easily & surely. For work one is not equal to is the worst thing. Today I shall try to speak to our commander about a possible transfer. This is done & I may hope that I shall be transferred from here. Did a fair amount of work but still without success. At the baths in the evening. ——.
+Continual thunder. —. Just hear that a telegram has arrived: “Water transport suspended.”. So it must soon be decided what is to become of us. — My day now passes in reading and a little work, for which of course I always sit in my cabin. On watch every 4th-5th day; now & then peeling potatoes, carrying coal and the like. Apart from watch duty I have no _specific_ work (the searchlight has hardly been used for 1½ months). So I feel like a lazybones among the others, and even in all my free time I cannot really rest, because I feel I ought to be working for the ship but do not know what to do. The best thing for me would be regular work that I could carry out easily & reliably. For there is nothing worse than work to which one is unequal. Today I shall try to speak to our commander about a possible transfer. This I have done & I may hope that I shall be transferred from here. Did a fair amount of work but still without success. At the baths in the evening. ——.
 
 ### [Ms-102](/ms-102/#26v.2+27v.1) <span class="fac">[26v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/26v.webp),[27v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/27v.webp)</span>
 
@@ -606,9 +601,9 @@ In harbour since yesterday afternoon. The ship’s lavatories are closed! And on
 
 When one feels oneself getting stuck on a problem, one must stop thinking about it, otherwise one will stay stuck to it. Instead one must begin thinking somewhere one can sit quite comfortably. Just do not force it! All the hard problems must dissolve of their own accord before us. Loud thunder of guns.
 
-Whatever I do, the problems mass together like storm clouds, and I am unable to take up a permanently satisfactory standpoint in relation to them. Worked a great deal without being able to clarify the situation in any way. Rather, wherever I turn my thoughts I come upon questions I cannot answer. Today I felt as though my fertility had now come to an end. The whole subject seemed to recede into the distance again. And of course: my 3-4 months are up. And unfortunately without a really great result! But we shall see. —. They say now that we are to go into winter quarters, and if that happens I may have to sleep together with all the others; God forbid!! —
+Whatever I do, the problems gather like storm clouds, and I am unable to take up a permanently satisfactory standpoint in relation to them. Worked a great deal without being able to clarify the situation in any way. Rather, wherever I turn my thoughts I come upon questions I cannot answer. Today I felt as if my creative powers had come to an end. The whole subject seemed to recede into the distance again. And of course: my 3-4 months are up. And unfortunately without a really great result! But we shall see. —. They say now that we are to go into winter quarters, and if that happens I may have to share sleeping quarters with all the others; God forbid!! —
 
-I should like in any case not to lose my presence of mind! God be with me. ——. ———.
+May I keep my presence of mind whatever happens! God be with me. ——. ———.
 
 ### [Ms-102](/ms-102/#30v.2) <span class="fac">[30v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/30v.webp)</span>
 
@@ -632,13 +627,13 @@ Worked quite a lot. ——.
 
 30.11.1914
 
-At corps headquarters early. Spoke to our commander about my situation: If I am transferred I must go back to the cadre. If we go into winter quarters he will see to it that I get a room of my own. But the searchlight is supposed to be needed again soon & so I should stay here after all. —— Now, in the evening, as I get back from town, there is a great commotion here because a ship is to leave. There is also talk of the searchlight going with it. ——. That would be quite disagreeable for me. So our plans can be thwarted at any moment & I must have some other support if I am to be able to live _all the same_. – Was at the cadre this afternoon & spoke to an ordnance technician about whether I might be able to get into the balloon section. He said I should speak about it to an ordnance technician named Vlcek in that section. I hope I shall be able to do that! —. Did not work much, but had some stimulus. Somewhat sensual again. Live only for one’s own spirit! and leave everything to God! —.
+At corps headquarters early. Spoke to our commander about my situation: If I am transferred I must go back to the cadre. If we go into winter quarters he will see to it that I get a room of my own. But the searchlight is supposed to be needed again soon & so I should stay here after all. —— Now, in the evening, as I get back from town, there is a great commotion here because a ship is to leave. There is also talk of the searchlight going with it. ——. That would be quite disagreeable for me. So our plans can be thwarted at any moment & I must have some other support if I am to be able to live _all the same_. – Was at the cadre this afternoon & spoke to an artillery sergeant about whether I might be able to get into the balloon section. He said I should speak about it to an artillery sergeant named Vlcek in that section. I hope I shall be able to do that! —. Did not work much, but not without some inspiration. Somewhat sensual again. Live only for one’s own spirit! and leave everything to God! —.
 
 ### [Ms-102](/ms-102/#33v.2+34v.1+35v.1) <span class="fac">[33v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/33v.webp),[34v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/34v.webp),[35v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/35v.webp)</span>
 
 01.12.1914
 
-So it is December already! and still no talk of peace! Heavy gunfire last night; one could hear the shells whistling. — Yesterday evening a ship went down the Vistula and every day a different crew keeps watch on it, e.g. tomorrow _we_ do! How shall I fare?! With these comrades & these superiors! — —. In the afternoon went to look for the ordnance technician Vlcek, did not find him. Was directed to the artillery staff section. I shall probably go there the day after tomorrow, after watch. Worked very little. May the spirit protect me whatever happens! —.
+So it is December already! and still no talk of peace! Heavy gunfire last night; one could hear the shells whistling. — Yesterday evening a ship went down the Vistula and every day a different crew keeps watch on it, e.g. tomorrow _we_ do! How shall I fare?! With these comrades & these superiors! — —. In the afternoon went to look for Artillery Sergeant Vlcek, did not find him. Was directed to the artillery staff section. I shall probably go there the day after tomorrow, after watch. Worked very little. May the spirit protect me whatever happens! —.
 
 ### [Ms-102](/ms-102/#35v.2) <span class="fac">[35v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/35v.webp)</span>
 
@@ -692,7 +687,7 @@ In the morning at corps headquarters & collected my ration slip. Did not work. E
 
 10.12.1914
 
-Yesterday afternoon to the office to see my new chief, had to wait a long time for him. At last he came & gave me a job straight away: I had to compile a list of motor vehicles in a barracks here. At the same time he invited me to his flat for 8 in the evening: there would be a captain there whom he had told about me & who wanted to see me. Went to his place & found 4 officers there, with whom I had supper. The captain is an immensely likeable man (all the others were tremendously amiable too). We talked until 10½ & parted on exceedingly cordial terms. — This morning looked for lodgings & found them. In the office from 10 till 5 in the evening, then carried my things from the ship here to the new lodgings: quite a nice room, not small. For the first time in 4 months alone in a real room!! I am _enjoying_ this luxury: Did not get to work. But things will come right now. I am very tired as I have been running about a _great_ deal. What a grace to be allowed to sleep in a bed again! What a grace of the fact. —. —.
+Yesterday afternoon to the office to see my new chief, had to wait a long time for him. At last he came & gave me a job straight away: I had to compile a list of motor vehicles in a barracks here. At the same time he invited me to his flat for 8 in the evening: there would be a captain there whom he had told about me & who wanted to see me. Went to his place & found 4 officers there, with whom I had supper. The captain is an immensely likeable man (all the others were tremendously amiable too). We talked until 10:30 & parted on exceedingly cordial terms. — This morning looked for lodgings & found them. In the office from 10 till 5 in the evening, then carried my things from the ship here to the new lodgings: quite a nice room, not small. For the first time in 4 months alone in a real room!! I am _enjoying_ this luxury: Did not get to work. But things will come right now. I am very tired as I have been running about a _great_ deal. What a grace to be allowed to sleep in a bed again! What grace in the fact itself. —. —.
 
 ### [Ms-102](/ms-102/#43v.2) <span class="fac">[43v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/43v.webp)</span>
 
@@ -716,7 +711,7 @@ All day in the office. _My thoughts are **lame**_. I have muscular pains in my l
 
 14.12.1914
 
-All day in the office. Did not work. But things will come right again! A kind parcel from Jolles. —.
+All day in the office. Did not work. But things will come right again! A lovely parcel from Jolles. —.
 
 ### [Ms-102](/ms-102/#45v.2) <span class="fac">[45v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/45v.webp)</span>
 
@@ -734,7 +729,7 @@ All day in the office. Heard that we shall probably move to Lodz soon! Worked a 
 
 17.12.1914
 
-All day in the office. Did not work. Was annoyed a lot. — Very little free time. ——.
+All day in the office. Did not work. Much annoyance. — Very little free time. ——.
 
 ### [Ms-102](/ms-102/#46v.1) <span class="fac">[46v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/46v.webp)</span>
 
@@ -790,7 +785,7 @@ Hardly worked. In the afternoon met a young man who had been a university studen
 
 27.12.1914
 
-In the office until 9½ p.m. Did not work. Have been appointed adjutant to First Lieutenant Gürth. ——.
+In the office until 9:30 p.m. Did not work. Have been appointed adjutant to First Lieutenant Gürth. ——.
 
 ### [Ms-102](/ms-102/#48v.1) <span class="fac">[48v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/48v.webp)</span>
 
@@ -808,13 +803,13 @@ Worked a very little. Much else to do. Bath in the evening.
 
 30.12.1914
 
-Did not work. Only not to lose oneself. ——.
+Did not work. Above all, not to lose oneself. ——.
 
 ### [Ms-102](/ms-102/#48v.4+49v.1) <span class="fac">[48v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/48v.webp),[49v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/49v.webp)</span>
 
 02.01.1915
 
-The day before yesterday in the afternoon I suddenly learnt that I was to go to Vienna at once with my commanding officer. Yesterday morning we arrived here in Vienna. Understandably, Mama’s utmost surprise & joy. etc. Did no work yesterday but devoted myself entirely to my family. Errands this morning. Now at midday I am expecting Gürth, with whom I have some official business to attend to. I want to note that my moral state is now much lower than it was at Easter, say.
+The afternoon before last I suddenly learnt that I was to go to Vienna at once with my commanding officer. Yesterday morning we arrived here in Vienna. Mama’s immense surprise & joy, as one can imagine. etc. Did no work yesterday but devoted myself entirely to my family. Errands this morning. Now at midday I am expecting Gürth, with whom I have some official business to attend to. I want to note that my moral state is now much lower than it was at Easter, say.
 
 ### [Ms-102](/ms-102/#49v.2) <span class="fac">[49v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/49v.webp)</span>
 
@@ -888,7 +883,7 @@ Hardly did any work. Felt quite listless & without any enthusiasm. But things wi
 
 19.01.1915
 
-Worked very little. Quite dead in this respect. Only not to force oneself to do anything!!! When shall I hear from David?! —.
+Worked very little. Quite dead in this respect. Above all, not to force oneself to do anything!!! When shall I hear from David?! —.
 
 ### [Ms-102](/ms-102/#52v.4) <span class="fac">[52v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/52v.webp)</span>
 
@@ -912,7 +907,7 @@ Worked.
 
 23.01.1915
 
-Worked a little. My undeclared position is now getting me into difficulties. Only to possess oneself! —.
+Worked a little. My undefined position is now getting me into difficulties. Above all, to be in possession of oneself! —.
 
 ### [Ms-102](/ms-102/#53v.4) <span class="fac">[53v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/53v.webp)</span>
 
@@ -924,7 +919,7 @@ Worked a little. —.
 
 25.01.1915
 
-Letter from Keynes! Not very affectionate. Very sensual in the last few days. — Worked without success. I am quite in the dark about how my work will go on. _Only_ through miracles can it succeed. Only if the veil is taken from my eyes _from outside me_. I must resign myself _entirely_ to my fate. It will turn out as it has been decreed for me. I live in the hand of fate. (Only not to become small.) And in this way I cannot become small. —.
+Letter from Keynes! Not very kind. Very sensual in the last few days. — Worked without success. I am quite in the dark about how my work will go on. _Only_ through miracles can it succeed. Only if the veil is taken from my eyes _from outside me_. I must resign myself _entirely_ to my fate. It will turn out as it has been decreed for me. I live in the hand of fate. (Above all, not to become small.) And in this way I cannot become small. —.
 
 ### [Ms-102](/ms-102/#54v.2) <span class="fac">[54v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/54v.webp)</span>
 
@@ -954,7 +949,7 @@ Hardly worked.
 
 30.01.1915
 
-Did not work. Have had much cause to get upset about my outward position & shall probably soon take a decisive step in the matter. ———.
+Did not work. Have been very much upset about my external circumstances & shall probably soon take a decisive step in the matter. ———.
 
 ### [Ms-102](/ms-102/#55v.5) <span class="fac">[55v\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/55v.webp)</span>
 
@@ -1002,7 +997,7 @@ Did not work. —! —.
 
 08.02.1915
 
-Received from Ficker a posthumous work by Trakl. Probably very good. — Sensual. I have no hold at all on my work now. — ——.
+Received from Ficker a posthumous work by Trakl. Probably very good. — Sensual. I have no way at all of getting to grips with my work now. — ——.
 
 ### [Ms-102](/ms-102/#57v.4) <span class="fac">[57v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/57v.webp)</span>
 
@@ -1014,13 +1009,13 @@ Did not work. —. ——.
 
 10.02.1915
 
-Did not work. Nice letter from Ficker. Dedication from Rilke. If only I could work again now!!! Everything else would sort itself out. When will something occur to me again??! All this lies in God’s hand. Just wish and hope! Then you lose no time.— ——.
+Did not work. Nice letter from Ficker. Dedication from Rilke. If only I could work again now!!! Everything else would fall into place. When will something occur to me again??! All this lies in God’s hand. Just wish and hope! Then you lose no time.— ——.
 
 ### [Ms-102](/ms-102/#58v.2) <span class="fac">[58v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/58v.webp)</span>
 
 11.02.1915
 
-Did not work. — Relations are now very strained between me and one of the officers – Cadet Adam. It is possible that it will come to a duel between us. So keep living well & according to your conscience. May the spirit be with me! Now and at all times to come! ——.
+Did not work. — Relations are now very strained between me and one of the officers – Cadet Adam. It is possible that it will come to a duel between us. Go on living well in spite of it & according to your conscience. May the spirit be with me! Now and at all times to come! ——.
 
 ### [Ms-102](/ms-102/#58v.3+59v.1) <span class="fac">[58v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/58v.webp),[59v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/59v.webp)</span>
 
@@ -1038,7 +1033,7 @@ Worked a little yesterday. Now not a day goes by without my thinking about logic
 
 17.02.1915
 
-Worked a little yesterday & today. My position in the detachment is now thoroughly unsatisfactory; something will have to happen. — I have to endure much annoyance and hurt and squander my inner strength. Very sensual again & masturbate almost every day: Things cannot go on like this. —
+Worked a little yesterday & today. My position in the detachment is now thoroughly unsatisfactory; something will have to happen. — I have to endure much annoyance & hurt and squander my inner strength. Very sensual again & masturbate almost every day: Things cannot go on like this. —
 
 ---
 
@@ -1096,13 +1091,17 @@ Did not work. Low spirits. Very sensual. Feel isolated. The goal of my work seem
 
 28.02.1915
 
-01.03.1915 Did not work. No word from David! In an uncertain and changeable mood.
+01.03.1915
+
+Did not work. No word from David! In an uncertain and changeable mood.
 
 ### [Ms-102](/ms-102/#63v.3) <span class="fac">[63v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/63v.webp)</span>
 
 02.03.1915
 
-03.03.1915 Did not work. A momentary glimmer of light yesterday evening. No word from David! – A pleasant evening at Scholz’s. Otherwise generally in low spirits.
+03.03.1915
+
+Did not work. A momentary glimmer of light yesterday evening. No word from David! – A pleasant evening at Scholz’s. Otherwise generally in low spirits.
 
 ### [Ms-102](/ms-102/#63v.4+64v.1) <span class="fac">[63v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/63v.webp),[64v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/64v.webp)</span>
 
@@ -1188,7 +1187,7 @@ Did not work. Depression. The pressure on my chest. —. ——.
 
 15.03.1915
 
-Met a one-year volunteer I know & discussed my affair with him & shall speak further about it tomorrow. So now I have got my marks. And still I am not working. Shall I ever work again??!! — ——
+Met a one-year volunteer I know & discussed my situation with him & shall speak further about it tomorrow. So now I have caught up with my notes. And still I am not working. Shall I ever work again??!! — ——
 
 ### [Ms-102](/ms-102/#68v.1) <span class="fac">[68v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/68v.webp)</span>
 
@@ -1254,7 +1253,9 @@ In a changeable mood.
 
 04.04.1915
 
-05.04.1915 In a changeable mood.
+05.04.1915
+
+In a changeable mood.
 
 ### [Ms-102](/ms-102/#69v.7+70v.1) <span class="fac">[69v\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/69v.webp),[70v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/70v.webp)</span>
 
@@ -1296,7 +1297,7 @@ I am working. —.
 
 26.04.1915
 
-Working. Otherwise my work very unsatisfactory.
+Working. What I do otherwise very unsatisfactory.
 
 ### [Ms-102](/ms-102/#71v.2) <span class="fac">[71v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/71v.webp)</span>
 
@@ -1314,7 +1315,7 @@ _Working again!_ —.
 
 29.04.1915
 
-Working. Otherwise things are going badly for me. Only do not let those vile people work on you.
+Working. Otherwise things are going badly for me. Just do not let those vile people work on you.
 
 ### [Ms-102](/ms-102/#71v.5) <span class="fac">[71v\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/71v.webp)</span>
 
@@ -1332,13 +1333,17 @@ The grace of work! —
 
 05.05.1915
 
-07.05.1915 Still not appointed! Trouble time and again because of my unclear position. If this goes on much longer I shall try to get away from here.
+07.05.1915
+
+Still not appointed! Trouble time and again because of the uncertainty of my position. If this goes on much longer I shall try to get away from here.
 
 ### [Ms-102](/ms-102/#72v.2) <span class="fac">[72v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/72v.webp)</span>
 
 08.05.1915
 
-10.05.1915 A _lot_ of agitation! Was close to _tears_!!!! Feel as though I were broken & ill! Surrounded by vileness.
+10.05.1915
+
+A _lot_ of agitation! Was close to _tears_!!!! Feel as though I were broken & ill! Surrounded by vileness.
 
 ### [Ms-102](/ms-102/#72v.3) <span class="fac">[72v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/72v.webp)</span>
 
@@ -1362,7 +1367,9 @@ Today met the old logician Dziewicki, whom Russell wrote to me about in his lett
 
 25.05.1915
 
-08.06.1915 Renewed difficulty over my promotion. Shall probably get away from here. Often _very_ dejected. Because of the vileness of those around me, who are taking the most shameful advantage of me. —.
+08.06.1915
+
+Renewed difficulty over my promotion. Shall probably get away from here. Often _very_ dejected. Because of the vileness of those around me, who are taking the most shameful advantage of me. —.
 
 ### [Ms-102](/ms-102/#73v.3) <span class="fac">[73v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/73v.webp)</span>
 
@@ -1394,7 +1401,7 @@ _Forced_ to do many _unfamiliar things_. I need great strength to bear it. Often
 
 30.03.1916
 
-Do your best yourself! You can do no more: and be cheerful. Let yourself be enough for you. For others will not support you, or only for a short time! (Then you will become a burden to them). Help yourself and help others with all your strength. And be cheerful as you do so! But how much strength should one use for oneself, and how much for others? It is _hard_ to live well!! But the good life is beautiful. “But not my will but thine be done.”
+You do your best! You can do no more: and be cheerful. Let yourself be sufficient unto yourself. For others will not support you, or only for a short time! (Then you will become a burden to them). Help yourself and help others with all your strength. And be cheerful as you do so! But how much strength should one use for oneself, and how much for others? It is _hard_ to live well!! But the good life is beautiful. “But not my will but thine be done.”
 
 ### [Ms-103](/ms-103/#2v.2) <span class="fac">[2v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/2v.webp)</span>
 
@@ -1406,13 +1413,13 @@ Was ill. Still very weak today. Today my commander told me he wanted to have me 
 
 06.04.1916
 
-Life is a 07.04.1916 rack from which one is unstrapped only from time to time so as to remain susceptible to further torments. A dreadful assortment of torments. An exhausting march, a night spent coughing, the company of drunkards, the company of mean and stupid people. Do good and take joy in your virtue. Am ill and have a bad life. God help me. I am a poor unhappy man. God redeem me and grant me peace! Amen.
+Life is a _[07.04.1916]_ rack from which one is unstrapped only from time to time so as to remain susceptible to further torments. A dreadful assortment of torments. An exhausting march, a night spent coughing, the company of drunkards, the company of vile and stupid people. Do good and take joy in your virtue. Am ill and have a bad life. God help me. I am a poor unhappy man. God redeem me and grant me peace! Amen.
 
 ### [Ms-103](/ms-103/#3v.2+4v.1) <span class="fac">[3v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/3v.webp),[4v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/4v.webp)</span>
 
 10.04.1916
 
-Living with difficulty. Have not yet been enlightened. Saw myself in the mirror today, I have grown _quite_ haggard! After all, I have long been unable to work as well.
+Living with difficulty. Have not yet been enlightened. Saw myself in the mirror today, I have grown _quite_ haggard! I haven’t been able to work for a long time either.
 
 ### [Ms-103](/ms-103/#4v.2) <span class="fac">[4v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/4v.webp)</span>
 
@@ -1448,7 +1455,7 @@ God make me better! Then I shall grow more cheerful too. Probably in firing posi
 
 23.04.1916
 
-In firing position for a few days now. _Heavy_ physical work all day, unable to think. God help me; I have an immense amount to suffer. Today I applied to go to the observation post. Everyone in the half-platoon hates me because no one understands me. And because I am no saint! God help me!
+In firing position for a few days now. _Heavy_ physical work all day, unable to think. God help me; I have so much to suffer. Today I applied to go to the observation post. Everyone in the half-platoon hates me because no one understands me. And because I am no saint! God help me!
 
 ### [Ms-103](/ms-103/#6v.1) <span class="fac">[6v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/6v.webp)</span>
 
@@ -1484,13 +1491,13 @@ Going back to the scouts today during a sudden bombardment: Man needs _only_ God
 
 02.05.1916
 
-Constantly having to fend off people’s meanness.
+Constantly having to fend off people’s vileness.
 
 ### [Ms-103](/ms-103/#8v.2) <span class="fac">[8v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/8v.webp)</span>
 
 03.05.1916
 
-Having a hard time! God protect me and stand by me. Amen. May the hardest cup pass from me. But _Thy_ will be done. The work sleeps in my head.
+Having a hard time! God protect me and stand by me. Amen. May the bitterest cup pass from me. But _Thy_ will be done. The work sleeps in my head.
 
 ### [Ms-103](/ms-103/#8v.3+9v.1) <span class="fac">[8v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/8v.webp),[9v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/9v.webp)</span>
 
@@ -1508,7 +1515,7 @@ At the scouts’ post I am like the prince in the enchanted castle. Now in dayli
 
 06.05.1916
 
-In constant danger of death. By the grace of God the night went well. From time to time I lose heart. This is the schooling of the false conception of life! Understand people! Whenever you want to hate them, try to understand them instead. Live in inner peace! But how do you attain inner peace? _Only_ by my living in a way that pleases God! _Only_ thus is it possible to bear life.
+In constant danger of death. By the grace of God the night went well. From time to time I lose heart. That is the school of the false conception of life! Understand people! Whenever you want to hate them, try to understand them instead. Live in inner peace! But how do you attain inner peace? _Only_ if I live in a way that pleases God! _Only_ thus is it possible to bear life.
 
 ### [Ms-103](/ms-103/#10v.2) <span class="fac">[10v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/10v.webp)</span>
 
@@ -1522,7 +1529,7 @@ The night passed quietly. Thank God. Only, I am a wretch.
 
 Quiet night. God be with me!
 
-The people I am with are not so much mean as _immensely_ limited! This makes dealings with them almost impossible, because they keep misunderstanding one. They are not stupid, but limited. They are clever enough in their own circle. But they lack character and with it breadth. “The true-believing heart understands everything”. Cannot work now.
+The people I am with are not so much vile as _immensely_ limited! This makes dealings with them almost impossible, because they keep misunderstanding one. They are not stupid, but limited. They are clever enough in their own circle. But they lack character and with it breadth. “The true-believing heart understands everything”. Cannot work now.
 
 ### [Ms-103](/ms-103/#12v.2) <span class="fac">[12v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/12v.webp)</span>
 
@@ -1572,7 +1579,7 @@ Letters from Mining and Mama. There is supposed to be a Russian attack today or 
 
 28.05.1916
 
-Very restless sleep these last few weeks. Always dreaming about duty. Dreams that keep bringing me to the verge of waking. Have masturbated only 3 times in the last 2 months. My surroundings disgust me against my will. Often they appear to me not as people but as grotesque faces. Vile rabble. I do _not_ hate them but they disgust me. On strict standby today. My commander is very kind to me. Think of the goal of life. That is still the best you can do. I ought to be happier. Oh, if only my spirit were stronger!!! If only God be with me! Amen.
+Very restless sleep these last few weeks. Always dreaming about duty. Dreams that keep bringing me to the verge of waking. Have masturbated only 3 times in the last 2 months. In spite of myself I am disgusted by the people around me. Often they appear to me not as people but as grotesque faces. Vile rabble. I do _not_ hate them but they disgust me. On full alert today. My commander is very kind to me. Think of the goal of life. That is still the best you can do. I ought to be happier. Oh, if only my spirit were stronger!!! If only God be with me! Amen.
 
 ### [Ms-103](/ms-103/#15v.2) <span class="fac">[15v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/15v.webp)</span>
 
@@ -1640,7 +1647,7 @@ Under fire. And with every shot my soul recoils. I so want to go on living!
 
 26.07.1916
 
-A touching letter from David. He writes that his brother has fallen in France. Terrible! This kind, friendly letter opens my eyes to how I am living here in _exile_. It may be a salutary exile but now I feel it as exile. I am banished among nothing but masks and have to live with them in the most revolting circumstances. And in these surroundings I am to lead a good life and purify myself. But that is _terribly_ hard! I am too weak. I am too weak! God help me.
+A touching letter from David. He writes that his brother has fallen in France. Terrible! This kind, friendly letter opens my eyes to how I am living here in _exile_. It may be a salutary exile but now I feel it as exile. I am exiled among nothing but masks and have to live with them in the most revolting circumstances. And in these surroundings I am to lead a good life and purify myself. But that is _terribly_ hard! I am too weak. I am too weak! God help me.
 
 ### [Ms-103](/ms-103/#18v.2+19v.1) <span class="fac">[18v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/18v.webp),[19v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/19v.webp)</span>
 
@@ -1648,7 +1655,7 @@ A touching letter from David. He writes that his brother has fallen in France. T
 
 Came under fire yesterday. Lost heart! I was afraid of death!
 
-I have such a wish to live now! And it is hard to give up life once one has grown fond of it. That is precisely “sin”, an unreasonable life, a false conception of life. From time to time I become an _animal_. Then I can think of nothing but eating, drinking, sleeping. Terrible! And then I suffer like an animal too, without the possibility of inner salvation. I am then at the mercy of my appetites and aversions. Then a true life is out of the question.
+How I long to live now! And it is hard to give up life once one has grown fond of it. That is precisely “sin”, an unreasonable life, a false conception of life. From time to time I become an _animal_. Then I can think of nothing but eating, drinking, sleeping. Terrible! And then I suffer like an animal too, without the possibility of inner salvation. I am then at the mercy of my appetites and aversions. Then a true life is out of the question.
 
 ### [Ms-103](/ms-103/#19v.2+20v.1) <span class="fac">[19v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/19v.webp),[20v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/20v.webp)</span>
 
@@ -1662,7 +1669,7 @@ And yet I cannot master my anger at the injustice I have suffered. Again and aga
 
 06.08.1916
 
-After 3 days’ travel by rail, on the march to the firing position. Not in the best of health, and spiritually ailing from the narrow-mindedness and meanness of those around me. God give me strength, inner strength, to withstand this sickness of the soul. God keep me in good spirits.
+After 3 days’ travel by rail, on the march to the firing position. Not in the best of health, and spiritually ailing from the narrow-mindedness and vileness of those around me. God give me strength, inner strength, to withstand this sickness of the soul. God keep me in good spirits.
 
 ### [Ms-103](/ms-103/#21v.2) <span class="fac">[21v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/21v.webp)</span>
 
@@ -1688,10 +1695,18 @@ Still struggling in vain against my weak nature. God strengthen me!
 
 19.08.1916
 
-Von Gemeinheit umgeben! Soll in absehbarer Zeit zum Kader in's Hinterland abgehen. Bin froh darüber. Von Gemeinheit umgeben.
+Surrounded by vileness! Am to leave for the cadre in the rear before long. Glad of it. Surrounded by vileness.
 
-Gott wird helfen.
+God will help.
 
 ### [Ms-103](/ms-103/#52v.1) <span class="fac">[52v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/52v.webp)</span>
 
 Am depressed. Alone alone! Thank God: Loos is alive.
+
+### [Ms-103](/ms-103/#55v.1) <span class="fac">[55v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/55v.webp)</span>
+
+In pain:
+
+### [Ms-103](/ms-103/#55v.2) <span class="fac">[55v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/55v.webp)</span>
+
+Some good things in broad outline, but poor in detail.

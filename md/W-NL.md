@@ -88,7 +88,7 @@ W-F = Wahr-Falsch.
 
 ### [Ts-201a2](/ts-201a2/#a4.1) <span class="fac">[a4\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-201a2/a4.webp)</span>
 
-<span class="series-number">III</span> The symbolising fact in a-p-b is that, _say_ _a_ is on the left of _p_ and _b_ on the right of _p_; then the correlation of new poles is to be transitive, so that for instance if a new pole _a_ in whatever way i.e. via whatever poles is correlated to the inside _a_, the symbol is not changed thereby. It is therefore possible to construct all possible _ab_ functions by performing one ab operation repeatedly, and we can therefore talk of all _ab_ functions as of all those functions which can be obtained by performing this _ab_ operation repeatedly.
+<span class="series-number">III</span> The symbolising fact in a-p-b is that, _say_ _a_ is on the left of _p_ and _b_ on the right of _p_; then the correlation of new poles is to be transitive, so that for instance if a new pole _a_ in whatever way i.e. via whatever poles is correlated to the inside _a_, the symbol is not changed thereby. It is therefore possible to construct all possible _ab_ functions by performing one _ab_ operation repeatedly, and we can therefore talk of all _ab_ functions as of all those functions which can be obtained by performing this _ab_ operation repeatedly.
 
 ### [Ts-201a2](/ts-201a2/#a4.2) <span class="fac">[a4\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-201a2/a4.webp)</span>
 
@@ -120,25 +120,23 @@ This is quite arbitrary but, if we once have fixed on which order the poles have
 
 ### [Ts-201a2](/ts-201a2/#a5.4+a6.1) <span class="fac">[a5\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-201a2/a5.webp),[a6\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-201a2/a6.webp)</span>
 
-<span class="series-number">I</span> It is not strictly true to say that we understand a proposition p if we know that p is equivalent to “p is true” for this would be the case if accidentally both were true or false. What is wanted is the formal equivalence with respect to the forms of the proposition, _i.e._, all the general indefinables involved. _The sense of_ an _ab_ function of a proposition is a function of its sense. There are only unasserted propositions. I Assertion is merely psychological. In _not-p_, _p_ is exactly the same as if it stands alone; this point is absolutely fundamental. Among the facts that make “p or q” true there are also facts which make “p and q” true; if propositions have only meaning, we ought, in such a case, to say that these two propositions are identical, but in fact, their sense is different for we have introduced sense by talking of all p's and all q's. Consequently the molecular propositions will only be used in cases where their ab function stands under a generality sign or enters into another function such as “I believe that, etc.”, because then the sense enters.
+<span class="series-number">I</span> It is not strictly true to say that we understand a proposition p if we know that p is equivalent to “p is true” for this would be the case if accidentally both were true or false. What is wanted is the formal equivalence with respect to the forms of the proposition, _i.e._, all the general indefinables involved. _The sense of_ an _ab_ function of a proposition is a function of its sense. There are only unasserted propositions.
+
+<span class="series-number">I</span> Assertion is merely psychological. In _not-p_, _p_ is exactly the same as if it stands alone; this point is absolutely fundamental. Among the facts that make “p or q” true there are also facts which make “p and q” true; if propositions have only meaning, we ought, in such a case, to say that these two propositions are identical, but in fact, their sense is different for we have introduced sense by talking of all p's and all q's. Consequently the molecular propositions will only be used in cases where their _ab_ function stands under a generality sign or enters into another function such as “I believe that, etc.”, because then the sense enters.
 
 ### [Ts-201a2](/ts-201a2/#a6.2) <span class="fac">[a6\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-201a2/a6.webp)</span>
 
-<span class="series-number">I</span> In “a judges p” p cannot be replaced by a proper name. This appears if we substitute “a judges that p is true and not p is false”. The proposition “a judges p” consists of the proper name a, the proposition p with its 2 poles, and a being related to both of these poles in a certain way. This is obviously not a relation in the ordinary sense.
+<span class="series-number">I</span> In “a judges p” p cannot be replaced by a proper name. This appears if we substitute “a judges that p is true and not p is false”. The proposition “a judges p” consists of the proper name a, the proposition p with its 2 poles, and _a_ being related to both of these poles in a certain way. This is obviously not a relation in the ordinary sense.
 
 ### [Ts-201a2](/ts-201a2/#a6.3) <span class="fac">[a6\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-201a2/a6.webp)</span>
 
-<span class="series-number">III</span> IV The _ab_ notation makes it clear that _not_ and _or_ are dependent on one another and we can therefore not use them as simultaneous indefinables. Same objections in the case of apparent variables to the usual indefinables, as in the case of molecular functions. The application of the _ab_ notation to apparent variable propositions becomes clear if we consider that, for instance, the proposition “for all x, φx” is to be true when φx is true for all x's and false when φx is false for some x's. We see that _some_ and _all_ occur simultaneously in the proper apparent variable notation.
+<span class="series-number">III IV</span> The _ab_ notation makes it clear that _not_ and _or_ are dependent on one another and we can therefore not use them as simultaneous indefinables. Same objections in the case of apparent variables to the usual indefinables, as in the case of molecular functions. The application of the _ab_ notation to apparent variable propositions becomes clear if we consider that, for instance, the proposition “for all x, φx” is to be true when φx is true for all x's and false when φx is false for some x's. We see that _some_ and _all_ occur simultaneously in the proper apparent variable notation.
 
 ### [Ts-201a2](/ts-201a2/#a7.1) <span class="fac">[a7\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-201a2/a7.webp)</span>
 
 <span class="series-number">IV</span> The Notation is:
 
-for (x) φx : a - (x) - a φx b - (∃ x) - b
-
-_and_
-
-for (∃x) φx : a - (∃x) - a φx b - (x) - b
+<img class="math math-block" src="../math/ts-201a2-quantifiers.svg" alt="\begin{array}{lrll}\text{for }(x)\;\varphi x&amp;:&amp;a\,\text{-}\,(x)\,\text{-}\,a\,\varphi x\,b\,\text{-}\,(\exists\, x)\,\text{-}\,b&amp;\mathit{and}\\\text{for }(\exists x)\;\varphi x&amp;:&amp;a\,\text{-}\,(\exists x)\,\text{-}\,a\,\varphi x\,b\,\text{-}\,(x)\,\text{-}\,b&amp;\end{array}" style="display:block;width:20.135em;height:2.702em">
 
 ### [Ts-201a2](/ts-201a2/#a7.2) <span class="fac">[a7\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-201a2/a7.webp)</span>
 
@@ -174,7 +172,7 @@ What is essential in a correct apparent-variable notation is this:– (1) it mus
 
 ### [Ts-201a2](/ts-201a2/#a8.3) <span class="fac">[a8\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-201a2/a8.webp)</span>
 
-Take (φ). φ!x. Then if we describe the _kind_ of symbols, for which φ! stands and which, by the above, is enough to determine the type, then automatically “(φ). φ! x” cannot be fitted by this description, because it _**contains**_ “φ!x” and the description is to describe _**all**_ that symbolises in symbols of the φ! kind. If the description is _thus_ complete vicious circles can just as little occur as for instance <img class="math math-inline math-stacked" src="../math/3695166dff0af8f3.svg" alt="(\varphi).{(X)}&#95;{\varphi}" style="width:4.019em;height:1.087em;vertical-align:-0.395em"> (where <img class="math math-inline math-stacked" src="../math/c58b8d3adc45f1c2.svg" alt="{(X)}&#95;{\varphi}" style="width:2.116em;height:1.087em;vertical-align:-0.395em"> is a subject-predicate proposition).
+Take (φ). φ!x. Then if we describe the _kind_ of symbols, for which φ! stands and which, by the above, is enough to determine the type, then automatically “(φ). φ! x” cannot be fitted by this description, because it _**contains**_ “φ!x” and the description is to describe _**all**_ that symbolises in symbols of the φ! kind. If the description is _thus_ complete vicious circles can just as little occur as for instance <img class="math math-inline math-stacked" src="../math/201a2,a8-1.svg" alt="(\varphi).{(X)}&#95;{\varphi}" style="width:4.019em;height:1.087em;vertical-align:-0.395em"> (where <img class="math math-inline math-stacked" src="../math/201a2,a8-2.svg" alt="{(X)}&#95;{\varphi}" style="width:2.116em;height:1.087em;vertical-align:-0.395em"> is a subject-predicate proposition).
 
 ### [Ts-201a2](/ts-201a2/#b1.2) <span class="fac">[b1\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-201a2/b1.webp)</span>
 
@@ -194,11 +192,11 @@ Propositions [which are symbols having reference to facts] are themselves facts:
 
 ### [Ts-201a2](/ts-201a2/#b1.6) <span class="fac">[b1\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-201a2/b1.webp)</span>
 
-<span class="series-number">IV</span> It is easy to suppose that only such symbols are complex as contain names of objects, and that accordingly “(∃x,φ). φx” or “(∃x,y). x R y” must be simple. It is then natural to call the first of these the name of a form, the second the name of a relation. But in that case what is the meaning of (e.g.) “~(∃x,y). x R y”? Can we put “not” before a name?
+<span class="series-number">IV</span> It is easy to suppose that only such symbols are complex as contain names of objects, and that accordingly “(∃x,φ). φx” or “(∃x,y). x R y” must be simple. It is then natural to call the first of these the name of a form, the second the name of a relation. But in that case what is the meaning of (e.g.) “~⁠(∃x,y). x R y”? Can we put “not” before a name?
 
 ### [Ts-201a2](/ts-201a2/#b2.1) <span class="fac">[b2\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-201a2/b2.webp)</span>
 
-<span class="series-number">III</span> The reason why “~Socrates” means nothing is that “~x” does not express a property of x.
+<span class="series-number">III</span> The reason why “~Socrates” means nothing is that “~x” does not express a property of _x_.
 
 ### [Ts-201a2](/ts-201a2/#b2.2) <span class="fac">[b2\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-201a2/b2.webp)</span>
 
@@ -210,7 +208,7 @@ _Positive_ and _negative_ facts there are, but not _true_ and _false_ facts.
 
 ### [Ts-201a2](/ts-201a2/#b2.4+b3.1) <span class="fac">[b2\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-201a2/b2.webp),[b3\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-201a2/b3.webp)</span>
 
-<span class="series-number">I</span> If we overlook the fact that propositions have a _sense_ which is independent of their truth or falsehood, it easily seems as if true and false were two equally justified relations between the sign and what is signified. (We might then say e.g. that “q” _signifies_ in the true way what “not-q” _signifies_ in the false way). But are not true and false in fact equally justified? Could we not express ourselves by means of false propositions just as well as hitherto with true ones, so long as we know that they are meant falsely? No! For a proposition is true when it is as we assert in this proposition; and accordingly if by “_q_” we mean “_not-q_”, and it is as we mean to assert, then in the new interpretation “_q_” is actually true and _not_ false. But it is important that we _can_ mean the same by “q” as by “not-q”, for it shows that neither to the symbol “not” nor to the manner of its combination with “_q_” does a characteristic of the denotation of “_q_” correspond.
+<span class="series-number">I</span> If we overlook the fact that propositions have a _sense_ which is independent of their truth or falsehood, it easily seems as if true and false were two equally justified relations between the sign and what is signified. (We might then say e.g. that “_q_” _signifies_ in the true way what “not‑_q_” _signifies_ in the false way). But are not true and false in fact equally justified? Could we not express ourselves by means of false propositions just as well as hitherto with true ones, so long as we know that they are meant falsely? No! For a proposition is true when it is as we assert in this proposition; and accordingly if by “_q_” we mean “not‑_q_”, and it is as we mean to assert, then in the new interpretation “_q_” is actually true and _not_ false. But it is important that we _can_ mean the same by “_q_” as by “not‑q”, for it shows that neither to the symbol “not” nor to the manner of its combination with “_q_” does a characteristic of the denotation of “_q_” correspond.
 
 ### [Ts-201a2](/ts-201a2/#b4.2) <span class="fac">[b4\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-201a2/b4.webp)</span>
 
@@ -246,7 +244,7 @@ Propositions are not names.
 
 ### [Ts-201a2](/ts-201a2/#b5.1) <span class="fac">[b5\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-201a2/b5.webp)</span>
 
-<span class="series-number">II</span> Symbols are not what they seem to be. In “a R b”, “R” looks like a substantive, but is not one. What symbolizes in “a R b” is that R occurs between _a_ and _b_. Hence “R” is _not_ the indefinable in “a R b”. Similarly in “φx”, “φ” looks like a substantive but is not one; in “~p”, “~” looks like “φ” but is not like it. This is the first thing that indicates that there _may_ not be logical constants. A reason against them is the generality of logic: logic cannot treat a special set of things.
+<span class="series-number">II</span> Symbols are not what they seem to be. In “a R b”, “R” looks like a substantive, but is not one. What symbolizes in “_a_ R _b_” is that R occurs between _a_ and _b_. Hence “R” is _not_ the indefinable in “_a_ R _b_”. Similarly in “φx”, “φ” looks like a substantive but is not one; in “~p”, “~” looks like “φ” but is not like it. This is the first thing that indicates that there _may_ not be logical constants. A reason against them is the generality of logic: logic cannot treat a special set of things.
 
 ### [Ts-201a2](/ts-201a2/#b5.2) <span class="fac">[b5\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-201a2/b5.webp)</span>
 
@@ -266,7 +264,7 @@ All that is essential about molecular functions is their T-F schema [i.e. the st
 
 ### [Ts-201a2](/ts-201a2/#b6.1) <span class="fac">[b6\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-201a2/b6.webp)</span>
 
-<span class="series-number">V</span> In regard to notation, it is important to note that not every feature of a symbol symbolizes. In two molecular functions which have the same T-F schema, what symbolizes must be the same. In “not-not-p”, “not-p” does not occur; for “not-not-p” is the same as “_p_”, and therefore, if “_not-p_” occurred in “_not-not-p_”, it would occur in “_p_”.
+<span class="series-number">V</span> In regard to notation, it is important to note that not every feature of a symbol symbolizes. In two molecular functions which have the same T-F schema, what symbolizes must be the same. In “not‑not‑_p_”, “not‑_p_” does not occur; for “not‑not‑_p_” is the same as “_p_”, and therefore, if “not‑_p_” occurred in “not‑not‑_p_”, it would occur in “_p_”.
 
 ### [Ts-201a2](/ts-201a2/#b6.2) <span class="fac">[b6\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-201a2/b6.webp)</span>
 
@@ -278,9 +276,10 @@ All that is essential about molecular functions is their T-F schema [i.e. the st
 
 ### [Ts-201a2](/ts-201a2/#b6.4) <span class="fac">[b6\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-201a2/b6.webp)</span>
 
-<span class="series-number">II</span> A proposition must be understood when _all_ its indefinables are understood. The indefinables in “a R b” are introduced as follows:
-
-“_a_” is indefinable; “_b_” is indefinable; Whatever “x” and “y” may mean, “x R y” says something indefinable about their meaning.
+<span class="series-number">II</span> A proposition must be understood when _all_ its indefinables are understood. The indefinables in “a R b” are introduced as follows:\
+ “_a_” is indefinable;\
+ “_b_” is indefinable;\
+ Whatever “x” and “y” may mean, “x R y” says something indefinable about their meaning.
 
 ### [Ts-201a2](/ts-201a2/#b6.5) <span class="fac">[b6\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-201a2/b6.webp)</span>
 
@@ -308,11 +307,11 @@ The ways by which we introduce our indefinables must permit us to construct all 
 
 ### [Ts-201a2](/ts-201a2/#b9.4+b10.1) <span class="fac">[b9\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-201a2/b9.webp),[b10\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-201a2/b10.webp)</span>
 
-<span class="series-number">IV</span> In books on logic, no variables ought to occur, but only the general propositions which justify the use of variables. It follows that the so-called definitions of logic are not definitions, but only schemes of definitions, and instead of these we ought to put general propositions; and similarly the so-called primitive ideas (Urzeichen) of logic are not primitive ideas, but the schemes of them. The mistaken idea that there are things called facts or complexes and relations easily leads to the opinion that there must be a relation of _questioning_ to the facts, and then the question arises whether a relation can hold between an arbitrary number of things, since a fact can follow from arbitrary cases. It is a fact that the proposition which e.g. expresses that _q_ follows from _p_ and p ⊃ q is this: <img class="math math-inline" src="../math/5b267f2838cd7430.svg" alt="p \cdot p \supset q \cdot \supset&#95;{p \cdot q} \cdot q" style="width:6.840em;height:0.895em;vertical-align:-0.345em">.
+<span class="series-number">IV</span> In books on logic, no variables ought to occur, but only the general propositions which justify the use of variables. It follows that the so-called definitions of logic are not definitions, but only schemes of definitions, and instead of these we ought to put general propositions; and similarly the so-called primitive ideas (Urzeichen) of logic are not primitive ideas, but the schemes of them. The mistaken idea that there are things called facts or complexes and relations easily leads to the opinion that there must be a relation of _questioning_ to the facts, and then the question arises whether a relation can hold between an arbitrary number of things, since a fact can follow from arbitrary cases. It is a fact that the proposition which e.g. expresses that _q_ follows from _p_ and p ⊃ q is this: <img class="math math-inline" src="../math/201a2,b10-1.svg" alt="p \cdot p \supset q \cdot \supset&#95;{p \cdot q} \cdot q" style="width:6.840em;height:0.895em;vertical-align:-0.345em">.
 
 ### [Ts-201a2](/ts-201a2/#b10.2) <span class="fac">[b10\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-201a2/b10.webp)</span>
 
-<span class="series-number">I</span> At a pinch, one is tempted to interpret “ _not-p_” as “everything else, only not _p_”. That from a single fact _p_ an infinity of others, not-not-p etc., follow, is hardly credible. Man possesses an innate capacity for constructing symbols with which _some_ sense can be expressed, without having the slightest idea what each word signifies. The best example of this is mathematics, for man has until lately used the symbols for numbers without knowing what they signify or that they signify nothing.
+<span class="series-number">I</span> At a pinch, one is tempted to interpret “not‑_p_” as “everything else, only not _p_”. That from a single fact _p_ an infinity of others, not-not-p etc., follow, is hardly credible. Man possesses an innate capacity for constructing symbols with which _some_ sense can be expressed, without having the slightest idea what each word signifies. The best example of this is mathematics, for man has until lately used the symbols for numbers without knowing what they signify or that they signify nothing.
 
 ### [Ts-201a2](/ts-201a2/#b10.3) <span class="fac">[b10\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-201a2/b10.webp)</span>
 
@@ -330,7 +329,7 @@ The ways by which we introduce our indefinables must permit us to construct all 
 
 <span class="series-number">VI</span> If we change a constituent _a_ of a proposition φ(a) into a variable, then there is a class
 
-<img class="math math-block" src="../math/35781fc21f04026c.svg" alt="\hat{p}\{(\exists x).\varphi(x)=p\}" style="display:block;width:7.536em;height:1.130em"><span class="post-block-punct">.</span>
+<img class="math math-block" src="../math/201a2,b11-1.svg" alt="\hat{p}\{(\exists x).\varphi(x)=p\}" style="display:block;width:7.536em;height:1.130em"><span class="post-block-punct">.</span>
 
 This class in general still depends upon what, by an _arbitrary_ _convention_, we mean by “φ(x)”. But if we change into variables all those symbols whose significance was arbitrarily determined, there is still such a class. But this is now not dependent upon any convention, but only upon the nature of the symbol “φ(x)”. It corresponds to a logical type.
 
@@ -340,11 +339,11 @@ This class in general still depends upon what, by an _arbitrary_ _convention_, w
 
 ### [Ts-201a2](/ts-201a2/#b12.2) <span class="fac">[b12\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-201a2/b12.webp)</span>
 
-<span class="series-number">I</span> At a pinch we are always inclined to explanations of logical functions of propositions which aim at introducing into the function either only the constituents of these propositions, or only their form, etc. etc.; and we overlook that ordinary language would not contain the whole propositions if it did not need them: However, e.g., “_not-p_” may be explained, there must always be a meaning given to the question “what is denied?”
+<span class="series-number">I</span> At a pinch we are always inclined to explanations of logical functions of propositions which aim at introducing into the function either only the constituents of these propositions, or only their form, etc. etc.; and we overlook that ordinary language would not contain the whole propositions if it did not need them: However, e.g., “not‑_p_” may be explained, there must always be a meaning given to the question “what is denied?”
 
 ### [Ts-201a2](/ts-201a2/#b12.3) <span class="fac">[b12\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-201a2/b12.webp)</span>
 
-<span class="series-number">III</span> The very possibility of Frege's explanations of “not-p” and “if _p_ then _q_”, from which it follows that “not-not-p” denotes the same as _p_, makes it probable that there is some method of designation in which “not-not-p” corresponds to the same symbol as “_p_”. But if this method of designation suffices for logic, it must be the right one.
+<span class="series-number">III</span> The very possibility of Frege's explanations of “not-p” and “if _p_ then _q_”, from which it follows that “not-not-p” denotes the same as _p_, makes it probable that there is some method of designation in which “not‑not‑_p_” corresponds to the same symbol as “_p_”. But if this method of designation suffices for logic, it must be the right one.
 
 ### [Ts-201a2](/ts-201a2/#b12.4) <span class="fac">[b12\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-201a2/b12.webp)</span>
 
@@ -352,11 +351,11 @@ This class in general still depends upon what, by an _arbitrary_ _convention_, w
 
 ### [Ts-201a2](/ts-201a2/#b13.1) <span class="fac">[b13\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-201a2/b13.webp)</span>
 
-<span class="series-number">II</span> Just as little as we are concerned, in logic, with the relation of a name to its meaning, just so little are we concerned with the relation of a proposition to reality, but we want to know the meaning of names and the sense of propositions as we introduce an indefinable concept “A” by saying: “‘A’ denotes something indefinable”, so we introduce e.g. the form of propositions a R b by saying: “For all meanings of “x” and “y”, “x R y” expresses something indefinable about x and y”.
+<span class="series-number">II</span> Just as little as we are concerned, in logic, with the relation of a name to its meaning, just so little are we concerned with the relation of a proposition to reality, but we want to know the meaning of names and the sense of propositions as we introduce an indefinable concept “A” by saying: “‘A’ denotes something indefinable”, so we introduce e.g. the form of propositions _a_ R _b_ by saying: “For all meanings of “x” and “y”, “x R y” expresses something indefinable about x and y”.
 
 ### [Ts-201a2](/ts-201a2/#b13.2) <span class="fac">[b13\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-201a2/b13.webp)</span>
 
-<span class="series-number">III</span> In place of every proposition “p”, let us write “<img class="math math-inline math-stacked" src="../math/dbad5db93254ea13.svg" alt="\begin{array}{l} a \\ b \end{array}p" style="width:1.963em;height:2.650em;vertical-align:-0.640em;margin:-0.495em 0 -0.435em">”. Let every correlation of propositions to each other or of names to propositions be effected by a correlation of their poles “a” and “b”. Let this correlation be transitive. Then accordingly “<img class="math math-inline math-stacked" src="../math/8a45f63fb18333d8.svg" alt="\begin{array}{l} a-a \\ b-b \end{array}p" style="width:3.630em;height:2.650em;vertical-align:-0.640em;margin:-0.495em 0 -0.435em">” is the same symbol as “<img class="math math-inline math-stacked" src="../math/dbad5db93254ea13.svg" alt="\begin{array}{l} a \\ b \end{array}p" style="width:1.963em;height:2.650em;vertical-align:-0.640em;margin:-0.495em 0 -0.435em">”. Let _n_ propositions be given. I then call a “class of poles” of these propositions every class of _n_ members, of which each is a pole of one of the _n_ propositions, so that one member corresponds to each proposition. I then correlate with each class of poles one of two poles (_a_ and _b_). The sense of the symbolizing fact thus constructed I cannot define, but I know it.
+<span class="series-number">III</span> In place of every proposition “p”, let us write “<img class="math math-inline math-stacked" src="../math/201a2,b13-1.svg" alt="\begin{array}{l} a \\ b \end{array}p" style="width:1.963em;height:2.650em;vertical-align:-0.640em;margin:-0.495em 0 -0.435em">”. Let every correlation of propositions to each other or of names to propositions be effected by a correlation of their poles “a” and “b”. Let this correlation be transitive. Then accordingly “<img class="math math-inline math-stacked" src="../math/201a2,b13-2.svg" alt="\begin{array}{l} a-a \\ b-b \end{array}p" style="width:3.630em;height:2.650em;vertical-align:-0.640em;margin:-0.495em 0 -0.435em">” is the same symbol as “<img class="math math-inline math-stacked" src="../math/201a2,b13-1.svg" alt="\begin{array}{l} a \\ b \end{array}p" style="width:1.963em;height:2.650em;vertical-align:-0.640em;margin:-0.495em 0 -0.435em">”. Let _n_ propositions be given. I then call a “class of poles” of these propositions every class of _n_ members, of which each is a pole of one of the _n_ propositions, so that one member corresponds to each proposition. I then correlate with each class of poles one of two poles (_a_ and _b_). The sense of the symbolizing fact thus constructed I cannot define, but I know it.
 
 ### [Ts-201a2](/ts-201a2/#b13.3) <span class="fac">[b13\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-201a2/b13.webp)</span>
 
@@ -380,7 +379,7 @@ This class in general still depends upon what, by an _arbitrary_ _convention_, w
 
 ### [Ts-201a2](/ts-201a2/#b14.5+b15.1) <span class="fac">[b14\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-201a2/b14.webp),[b15\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-201a2/b15.webp)</span>
 
-<span class="series-number">III</span> It is easy to suppose a contradiction in the fact that on the one hand every possible complex proposition is a simple *ab*function of simple propositions, and that on the other hand the repeated application of one _ab_-function suffices to generate all these propositions. If e.g. an affirmation can be generated by double negation, is negation in any sense contained in affirmation? Does “p” deny “not-p” or assert “p”, or both? And how do matters stand with the definition of “⊃” by “⌵” and “.”, or of “⌵” by “.” and “⊃”? And how e.g. shall we introduce p❘q (i.e. ~p ⌵ ~q), if not by saying that this expression says something indefinable about all arguments _p_ and _q_? But the _ab_-functions must be introduced as follows: The function p❘q is merely a mechanical instrument for constructing all possible _symbols_ of _ab_-functions. The symbols arising by repeated application of the symbol “|” do _not_ contain the symbol “p ❘ q”. We need a rule according to which we can form all symbols of _ab_-functions, in order to be able to speak of the class of them; and we now speak of them e.g. as those symbols of functions which can be generated by repeated application of the operation “|”. And we say now: For all p's and q's, “p ❘ q” says something indefinable about the sense of those simple propositions which are contained in p and q.
+<span class="series-number">III</span> It is easy to suppose a contradiction in the fact that on the one hand every possible complex proposition is a simple _ab_-function of simple propositions, and that on the other hand the repeated application of one _ab_-function suffices to generate all these propositions. If e.g. an affirmation can be generated by double negation, is negation in any sense contained in affirmation? Does “p” deny “not-p” or assert “p”, or both? And how do matters stand with the definition of “⊃” by “⌵” and “.”, or of “⌵” by “.” and “⊃”? And how e.g. shall we introduce p❘q (i.e. ~p ⌵ ~q), if not by saying that this expression says something indefinable about all arguments _p_ and _q_? But the _ab_-functions must be introduced as follows: The function p❘q is merely a mechanical instrument for constructing all possible _symbols_ of _ab_-functions. The symbols arising by repeated application of the symbol “|” do _not_ contain the symbol “p ❘ q”. We need a rule according to which we can form all symbols of _ab_-functions, in order to be able to speak of the class of them; and we now speak of them e.g. as those symbols of functions which can be generated by repeated application of the operation “|”. And we say now: For all p's and q's, “p ❘ q” says something indefinable about the sense of those simple propositions which are contained in p and q.
 
 ### [Ts-201a2](/ts-201a2/#b15.2) <span class="fac">[b15\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-201a2/b15.webp)</span>
 
@@ -396,7 +395,7 @@ Every right theory of judgment must make it impossible for me to judge that this
 
 ### [Ts-201a2](/ts-201a2/#b16.2) <span class="fac">[b16\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-201a2/b16.webp)</span>
 
-<span class="series-number">III</span> The assumption of the existence of logical objects makes it appear remarkable that in the sciences propositions of the form “p ⌵ q”, “p ⊃ q”, etc. are only then not provisional when “⌵” and “⊃” stand within the scope of a generalitysign [apparent variable].
+<span class="series-number">III</span> The assumption of the existence of logical objects makes it appear remarkable that in the sciences propositions of the form “p ⌵ q”, “p ⊃ q”, etc. are only then not provisional when “⌵” and “⊃” stand within the scope of a generality-sign [apparent variable].
 
 ### [Ts-201a2](/ts-201a2/#b17.2) <span class="fac">[b17\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-201a2/b17.webp)</span>
 
@@ -408,7 +407,7 @@ Every right theory of judgment must make it impossible for me to judge that this
 
 ### [Ts-201a2](/ts-201a2/#b17.4) <span class="fac">[b17\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-201a2/b17.webp)</span>
 
-<span class="series-number">II</span> A false theory of relations makes it easily seem as if the relation of fact and constituent were the same as that of fact and fact which follows from it. But the similarity of the two may be expressed thus: <img class="math math-inline" src="../math/f32fc408854c66e2.svg" alt="\varphi a\,.\,\supset&#95;{\varphi,a}.\ a=a" style="width:6.506em;height:0.895em;vertical-align:-0.345em">.
+<span class="series-number">II</span> A false theory of relations makes it easily seem as if the relation of fact and constituent were the same as that of fact and fact which follows from it. But the similarity of the two may be expressed thus: <img class="math math-inline" src="../math/201a2,b17-1.svg" alt="\varphi a\,.\,\supset&#95;{\varphi,a}.\ a=a" style="width:6.506em;height:0.895em;vertical-align:-0.345em">.
 
 ### [Ts-201a2](/ts-201a2/#b17.5) <span class="fac">[b17\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-201a2/b17.webp)</span>
 
@@ -472,9 +471,9 @@ Every right theory of judgment must make it impossible for me to judge that this
 
 ### [Ts-201a2](/ts-201a2/#b21.4) <span class="fac">[b21\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-201a2/b21.webp)</span>
 
-<span class="series-number">I</span> When we say “A believes _p_”, this sounds, it is true, as if here we could substitute a proper name for “_p_”; but we can see that here a _sense_, not a meaning, is concerned, if we say “A believes that ‘_p_’ is true”; and in order to make the direction of _p_ even more explicit, we might say “A believes that ‘p’ is true and ‘not-p’ is false”. Here the bi-polarity of p is expressed and it seems that we shall only be able to express the proposition “A believes _p_” correctly by the *ab-*notation; say by making “A” have a relation to the poles “a” and “b” of a-p-b.
+<span class="series-number">I</span> When we say “A believes _p_”, this sounds, it is true, as if here we could substitute a proper name for “_p_”; but we can see that here a _sense_, not a meaning, is concerned, if we say “A believes that ‘_p_’ is true”; and in order to make the direction of _p_ even more explicit, we might say “A believes that ‘p’ is true and ‘not-p’ is false”. Here the bi-polarity of p is expressed and it seems that we shall only be able to express the proposition “A believes _p_” correctly by the *ab*-notation; say by making “A” have a relation to the poles “a” and “b” of a-p-b.
 
-<img class="math math-block-part" src="../math/83a8c077ddc56ddd.svg" alt="[\text{graphics}\&#95;\text{Zeichen};\;" style="width:8.922em;height:1.009em;vertical-align:-0.283em"><img class="math math-block-part" src="../math/c60db8b8dd49efa2.svg" alt="\text{Struktur}]" style="width:4.139em;height:0.896em;vertical-align:-0.170em">
+<img class="math math-block math-drawing" src="../math/ts-201a-poles.svg" alt="A–a, A–b; a–p–b" style="display:block;width:4.800em;height:3.050em">
 
 The epistemological questions concerning the nature of judgment and belief cannot be solved without a correct apprehension of the form of the proposition.
 
@@ -578,13 +577,13 @@ VI. Types.
 
 ### [Ts-201a2](/ts-201a2/#b27r.1) <span class="fac">[b27r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-201a2/b27r.webp)</span>
 
-<img class="math math-block-part" src="../math/f1174de65b9d7fe2.svg" alt="[\text{graphics}\&#95;\text{Klammern};\;" style="width:10.137em;height:1.009em;vertical-align:-0.283em"><img class="math math-block-part" src="../math/4b73a9cfe1463d95.svg" alt="\text{Klammernotation}\;(\text{Varia})]" style="width:11.800em;height:0.896em;vertical-align:-0.170em">
+<img class="math math-block math-drawing" src="../math/ts-201a2-b27r-brackets.svg" alt="a–p–b, a–q–b, a, b  (~p ⌵ ~q)" style="display:block;width:18.000em;height:9.200em">
 
 This is the symbol for ~p ⌵ ~q
 
 ### [Ts-201a2](/ts-201a2/#b27v.1) <span class="fac">[b27v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-201a2/b27v.webp)</span>
 
-<img class="math math-block-part" src="../math/83a8c077ddc56ddd.svg" alt="[\text{graphics}\&#95;\text{Zeichen};\;" style="width:8.922em;height:1.009em;vertical-align:-0.283em"><img class="math math-block-part" src="../math/c60db8b8dd49efa2.svg" alt="\text{Struktur}]" style="width:4.139em;height:0.896em;vertical-align:-0.170em">
+<img class="math math-block math-drawing" src="../math/ts-201a2-b27v-points.svg" alt="A, B, C · A, B—C" style="display:block;width:10.400em;height:14.500em">
 
 ### [Ts-201a1](/ts-201a1/#b18.4) <span class="fac">[b18\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-201a1/b18.webp)</span>
 

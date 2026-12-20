@@ -20,7 +20,7 @@
    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
    xmlns:cc="http://creativecommons.org/ns#"
    xmlns:dc="http://purl.org/dc/elements/1.1/"><title
-     id="title11">Ms-136,123b</title><sodipodi:namedview
+     id="title11">Ms-136,123b</title><desc>Adapted for Ms-136,123b. Interrupted hatching immediately behind the lower angle label β. Source drawing: Ms-136,123b. See the original attribution below.</desc><sodipodi:namedview
      id="namedview7"
      pagecolor="#ffffff"
      bordercolor="#111111"
@@ -71,7 +71,7 @@
      inkscape:groupmode="layer"
      id="layer1"><g
        id="g3199"
-       transform="translate(12.335849,47.800967)"><g
+       transform="translate(12.335849,47.800967)"><defs><clipPath id="clear-letters" clipPathUnits="userSpaceOnUse"><path d="M-5 -5H215V302H-5ZM91.05 115.21H94.14V121.13H91.05Z" clip-rule="evenodd" fill-rule="evenodd"/></clipPath></defs><g
          inkscape:export-ydpi="148.08119"
          inkscape:export-xdpi="148.08119"
          style="stroke:#000000;stroke-width:1.30567;stroke-linecap:round;stroke-dasharray:none;stroke-opacity:1"
@@ -185,31 +185,31 @@
          style="fill:none;stroke:#000000;stroke-width:0.264583px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
          d="m 71.063509,99.300242 2.360537,-2.360543"
          id="path1076"
-         sodipodi:nodetypes="cc" /><path
+         sodipodi:nodetypes="cc" /><path clip-path="url(#clear-letters)"
          style="fill:none;stroke:#000000;stroke-width:0.264583px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
          d="M 78.108161,122.22568 96.334065,103.99973"
          id="path1078"
-         sodipodi:nodetypes="cc" /><path
+         sodipodi:nodetypes="cc" /><path clip-path="url(#clear-letters)"
          style="fill:none;stroke:#000000;stroke-width:0.264583px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
          d="m 80.248879,122.22568 16.175053,-16.1751"
          id="path1080"
-         sodipodi:nodetypes="cc" /><path
+         sodipodi:nodetypes="cc" /><path clip-path="url(#clear-letters)"
          style="fill:none;stroke:#000000;stroke-width:0.264583px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
          d="M 82.389594,122.22568 96.402382,108.21286"
          id="path1082"
-         sodipodi:nodetypes="cc" /><path
+         sodipodi:nodetypes="cc" /><path clip-path="url(#clear-letters)"
          style="fill:none;stroke:#000000;stroke-width:0.264583px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
          d="M 84.530308,122.22568 96.380832,110.37513"
          id="path1084"
-         sodipodi:nodetypes="cc" /><path
+         sodipodi:nodetypes="cc" /><path clip-path="url(#clear-letters)"
          style="fill:none;stroke:#000000;stroke-width:0.264583px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
          d="m 86.671024,122.22568 9.766251,-9.76627"
          id="path1086"
-         sodipodi:nodetypes="cc" /><path
+         sodipodi:nodetypes="cc" /><path clip-path="url(#clear-letters)"
          style="fill:none;stroke:#000000;stroke-width:0.264583px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
          d="m 88.811742,122.22568 7.626265,-7.62628"
          id="path1088"
-         sodipodi:nodetypes="cc" /><path
+         sodipodi:nodetypes="cc" /><path clip-path="url(#clear-letters)"
          style="fill:none;stroke:#000000;stroke-width:0.264583px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
          d="m 90.952459,122.22568 5.441714,-5.44173"
          id="path1090"

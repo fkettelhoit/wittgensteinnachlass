@@ -2,7 +2,7 @@
 
 <details>
 
-<summary>1950, 61 remarks, Ms-174</summary>
+<summary>1950, 60 remarks, Ms-174</summary>
 
 <img class="viz" src="/viz/W-LW-2-MS-174.svg">
 
@@ -10,15 +10,11 @@
 
 ### [Ms-174](/ms-174/#1r.1) <span class="fac">[1r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/1r.webp)</span>
 
-The manifestation of pain is not equally connected with pain & with pretending.
+The expression of pain is not equally connected with pain & with pretending.
 
 ### [Ms-174](/ms-174/#1r.2) <span class="fac">[1r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/1r.webp)</span>
 
-Pretending is not such a simple concept as having pain.
-
-### [Ms-174](/ms-174/#1r.3) <span class="fac">[1r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/1r.webp)</span>
-
-<s>What seems remarkable to us is not that the evidence ‘only makes probable’ the experience of another, but that this difficult-to-describe thing is an important piece of evidence for us.</s>
+Pretending is not such a simple concept as being in pain.
 
 ### [Ms-174](/ms-174/#1r.4) <span class="fac">[1r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/1r.webp)</span>
 
@@ -26,13 +22,13 @@ Consider that you must _teach_ the child the _concept_. So you must teach it the
 
 ### [Ms-174](/ms-174/#2r.3) <span class="fac">[2r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/2r.webp)</span>
 
-April 24, 1950
+24.04.1950
 
 The fact that our evidence only makes the experience of another probable does not lead us very far; but the fact that this difficult-to-describe pattern of experience is an important piece of evidence for us does.
 
 ### [Ms-174](/ms-174/#2r.4+2v.1) <span class="fac">[2r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/2r.webp),[2v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/2v.webp)</span>
 
-The fact that this fluctuating thing is an important part of our lives. But how can one even say that it is something _fluctuating_? What do I measure its fluctuation against? Well, there are countless forms of smiling, for example. And smiling, which is a smile, & smiling, which is not a smile.
+The fact that this fluctuating thing is an important part of our lives. But how can one even say that it is something _fluctuating_? What do I measure its fluctuation against? Well, there are countless forms of smiling, for example. And smiling that is a smile, & smiling that is not.
 
 ### [Ms-174](/ms-174/#2v.2) <span class="fac">[2v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/2v.webp)</span>
 
@@ -48,7 +44,7 @@ But does the astronomer who calculates a lunar eclipse say that of course one ca
 
 ### [Ms-174](/ms-174/#3r.2+3v.1) <span class="fac">[3r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/3r.webp),[3v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/3v.webp)</span>
 
-“I know that he was pleased to see me.” _What_ do I know? What are the consequences of this fact? I feel secure in my relationship with him. But is that knowledge? What is the difference between suspecting & knowing that he was pleased? If I know it, I will assert it without any signs of doubt; & others will understand this statement. Well, it does have certain practical consequences; something can be inferred from it if need be, but that seems to be only its shadow. What is the interest of his inner state of joy?
+“I know that he was pleased to see me.” _What_ do I know? What are the consequences of this fact? I feel secure in my relationship with him. But is that knowledge? What is the difference between suspecting & knowing that he was pleased? If I know it, I will assert it without any signs of doubt; & others will understand this statement. Well, it does have certain practical consequences; something can be inferred from it if need be, but that seems to be only its shadow. What is of interest about his inner state of joy?
 
 ### [Ms-174](/ms-174/#3v.2) <span class="fac">[3v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/3v.webp)</span>
 
@@ -80,7 +76,7 @@ We do not _‘project’_ anything into what is inner in him; we simply offer an
 
 ### [Ms-174](/ms-174/#4r.3) <span class="fac">[4r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/4r.webp)</span>
 
-Imagine, the mind became a face, and when someone is happy, this hidden face smiles. Let it be so – but now we want to know what significance this smile (or whatever facial expression) has.
+Imagine the mind became a face, & when someone is pleased this hidden face smiles. Let it be so – but now we want to know what significance this smile (or whatever facial expression) has.
 
 ### [Ms-174](/ms-174/#4r.4+4v.1) <span class="fac">[4r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/4r.webp),[4v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/4v.webp)</span>
 
@@ -100,11 +96,11 @@ But if “I know that he was pleased” _certainly does not_ mean: I know that h
 
 ### [Ms-174](/ms-174/#5r.3) <span class="fac">[5r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/5r.webp)</span>
 
-For indeed, if necessary, one could even replace the inner smile with an outer one, & the question of its _meaning_ would still remain.
+For indeed, if necessary, one could even replace the inner smile with an outer one, & the question of its _meaning_ would (still) remain.
 
 ### [Ms-174](/ms-174/#5v.1) <span class="fac">[5v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/5v.webp)</span>
 
-“I am sure that he was pleased to see me” – this could be given as testimony in a courtroom. The possible ‘practical’ consequences are clear here. And so too if the statement were, “I am sure he was not pleased, but pretended to be.” Different things are to be expected from someone who is pleased and from someone who feigns pleasure.
+“I am certain that he was pleased to see me” – this could be given as testimony in a courtroom. The possible ‘practical’ consequences are clear here. And so too if the statement were, “I am certain he was not pleased, but pretended to be.” Different things are to be expected from someone who is pleased & from someone who feigns pleasure.
 
 ### [Ms-174](/ms-174/#5v.3+6r.1) <span class="fac">[5v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/5v.webp),[6r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/6r.webp)</span>
 
@@ -144,15 +140,15 @@ This restriction could be useful if it emphasized an important difference that o
 
 ### [Ms-174](/ms-174/#8r.2) <span class="fac">[8r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/8r.webp)</span>
 
-But isn't mathematical certainty greater than any physical certainty, and all the more so than the certainty about what the other person is feeling?
+But isn't mathematical certainty greater than any physical certainty, & all the more so than the certainty about what the other person is feeling?
 
 ### [Ms-174](/ms-174/#8v.1) <span class="fac">[8v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/8v.webp)</span>
 
-And can’t one express the greater certainty of mathematics in just this way: there would be knowledge in mathematics?
+And can’t one express the greater certainty of mathematics in just this way: there is knowledge in mathematics?
 
 ### [Ms-174](/ms-174/#8v.2) <span class="fac">[8v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/8v.webp)</span>
 
-In mathematics, a specific, clearly specifiable body of evidence leaves no room for doubt. This is not the case when we know that someone was pleased. There cannot be a prolonged dispute in the courtroom over whether a calculation yields this or that; but there can be over whether someone was angry or not. But does it follow that one can know one thing, but not the other? Rather, what follows is that in one case one almost always knows the outcome, while in the other one _often_ does not.
+In mathematics, certain evidence that can be clearly specified leaves no room for doubt. This is not the case when we know that someone was pleased. There cannot be a prolonged dispute in the courtroom over whether a calculation yields this or that; but there can be over whether someone was annoyed or not. But does it follow that one can know one thing, but not the other? Rather, what follows is that in one case one almost always knows the outcome, while in the other one _often_ does not.
 
 ### [Ms-174](/ms-174/#8v.3+9r.1) <span class="fac">[8v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/8v.webp),[9r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/9r.webp)</span>
 
@@ -168,27 +164,27 @@ There is a ‘why’ for which the answer does not allow predictions. This is th
 
 ### [Ms-174](/ms-174/#9v.3+10r.1) <span class="fac">[9v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/9v.webp),[10r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/10r.webp)</span>
 
-When someone ‘feigns friendship and finally shows or confesses his true feelings’, we usually don’t think of doubting this confession and saying, here too, that we can’t know what is really going on in him. Rather, _certainty_ now seems to have been achieved.
+When someone ‘feigns friendship & finally shows or confesses his true feelings’, we usually don’t think of doubting this confession & saying, here too, that we can’t know what is really going on in him. Rather, _certainty_ now seems to have been achieved.
 
 ### [Ms-174](/ms-174/#10r.2) <span class="fac">[10r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/10r.webp)</span>
 
-This is important: I may know, from certain signs and my knowledge of a person, that he is pleased, etc. But I cannot describe my observations to a third person and, if he trusts them, thereby convince him of the genuineness of that pleasure, etc.
+This is important: I may know, from certain signs & my knowledge of a person, that he is pleased, etc. But I cannot describe my observations to a third person &, if he trusts them, thereby convince him of the genuineness of that pleasure, etc.
 
 ### [Ms-174](/ms-174/#10r.3) <span class="fac">[10r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/10r.webp)</span>
 
-One says of an emotional expression, “It looks genuine.” And what sense would that have if there were not _convincing_ criteria for authenticity? One cannot say, “It seems genuine,” if one cannot also say, “It _is_ genuine.”
+One says of an expression of feeling, “It looks genuine.” And what sense would that have if there were not _convincing_ criteria of genuineness? One cannot say, “It seems genuine,” if one cannot also say, “It _is_ genuine.”
 
 ### [Ms-174](/ms-174/#10v.2) <span class="fac">[10v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/10v.webp)</span>
 
-“This crying gives the impression of being genuine” – so there is such a thing as _genuine_ crying. So there is a criterion for it. “But not a conclusive one!”
+“This crying gives the impression of being genuine” – so there is such a thing as _genuine_ crying. So there is a criterion for it. “But not a sure one!”
 
 ### [Ms-174](/ms-174/#10v.3) <span class="fac">[10v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/10v.webp)</span>
 
-How does one who acknowledges a conclusive criterion differ from one who does not?
+How does one who acknowledges a sure criterion differ from one who does not?
 
 ### [Ms-174](/ms-174/#10v.4+11r.1) <span class="fac">[10v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/10v.webp),[11r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/11r.webp)</span>
 
-But does acknowledging no conclusive criterion mean: never being certain that the other person feels so &? Can I not be quite certain, & yet not acknowledge a conclusive criterion? I am certain (behave with certainty) & perhaps do not know _why_ I am.
+But does acknowledging no sure criterion mean: never being sure that the other person feels such & such? Can I not be quite sure, & yet not acknowledge a sure criterion? I am sure (behave with assurance) & perhaps do not know _why_ I am.
 
 ### [Ms-174](/ms-174/#11r.2) <span class="fac">[11r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/11r.webp)</span>
 
@@ -196,15 +192,15 @@ What would it look like if all people were always uncertain about the feelings o
 
 ### [Ms-174](/ms-174/#11r.3) <span class="fac">[11r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/11r.webp)</span>
 
-There is uncertainty & there is certainty; but it does not follow that there are conclusive criteria.
+There is uncertainty & there is certainty; but it does not follow that there are sure criteria.
 
 ### [Ms-174](/ms-174/#11v.1) <span class="fac">[11v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/11v.webp)</span>
 
-What if someone now said that “I know that he is happy” means nothing other than: I am certain of his happiness, so again: _I_ react to him in such-and-such a way, & do so without uncertainty. It would then be rather like “I know that everything is for the best” – the expression of my own stance towards whatever comes. And here there would be reason to say that this is not really knowledge. But even in the courtroom, no one would be convinced by the latter statement that everything is for the best.
+What if someone now said that “I know that he is pleased” means nothing other than: I am certain of his pleasure, so again: _I_ react to him in such-and-such a way, & do so without uncertainty. It would then be rather like “I know that everything is for the best” – the expression of my own stance towards whatever comes. And here there would be reason to say that this is not really knowledge. But even in the courtroom, no one would be convinced by the latter statement that everything is for the best.
 
 ### [Ms-174](/ms-174/#11v.2+12r.1) <span class="fac">[11v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/11v.webp),[12r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/12r.webp)</span>
 
-And here lies something important: even in the courtroom, the statement “I know that he is happy” would not count as more than “I have the firm impression that he is happy”. The case would not be the same as if a physicist testified that he had carried out this experiment & it had yielded _this_ result; or as if a mathematician testified about a calculation. – If I have known the other person for a long time, the court will probably also accept my statement, give it weight. But the court will not take my absolute certainty to amount to _knowledge_. For it would have to be able to draw quite specific conclusions from knowledge.
+And here lies something important: even in the courtroom, the statement “I know that he is pleased” would not count as more than “I have the firm impression that he is pleased”. The case would not be the same as if a physicist testified that he had carried out this experiment & it had yielded _this_ result; or as if a mathematician testified about a calculation. – If I have known the other person for a long time, the court will probably also accept my statement, give it weight. But the court will not take my absolute certainty to amount to _knowledge_. For it would have to be able to draw quite specific conclusions from knowledge.
 
 ### [Ms-174](/ms-174/#12r.2) <span class="fac">[12r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/12r.webp)</span>
 
@@ -212,7 +208,7 @@ And one cannot object: “_I_ draw certain conclusions from my knowledge, even i
 
 ### [Ms-174](/ms-174/#12r.3+12v.1) <span class="fac">[12r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/12r.webp),[12v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/12v.webp)</span>
 
-The connection between the evidence & that for which it is evidence is not a necessary one here. & I mean _not_: “the connection between what is outer and what is inner”.
+The connection between the evidence & that for which it is evidence is not a necessary one here. And I do _not_ mean: “the connection between what is outer and what is inner”.
 
 ### [Ms-174](/ms-174/#12v.2) <span class="fac">[12v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/12v.webp)</span>
 
@@ -224,7 +220,7 @@ If “I know …” means: I can convince the other person if he takes my word f
 
 ### [Ms-174](/ms-174/#12v.4+13r.1) <span class="fac">[12v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/12v.webp),[13r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/13r.webp)</span>
 
-That is: ‘knowing’ is a psychological concept of a different kind than ‘being certain’, ‘being convinced’, ‘believing’, ‘guessing’, etc.. The evidence for knowledge is of a different kind.
+That is: ‘knowing’ is a psychological concept of a different kind from ‘being certain’, ‘being convinced’, ‘believing’, ‘suspecting’, etc.. The evidence for knowledge is of a different kind.
 
 ### [Ms-174](/ms-174/#13r.2) <span class="fac">[13r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/13r.webp)</span>
 
@@ -240,7 +236,7 @@ Firstly, “I cannot know his feelings” naturally does _not_ mean: …in contr
 
 ### [Ms-174](/ms-174/#13v.1) <span class="fac">[13v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/13v.webp)</span>
 
-Statement: “I know that the bottle stood there.” – “How do you know that?” – “I saw it there.” – Now, if the statement is: “I know that he was happy,” & one asks “How do you know that?” – What is the answer? It is not simply the description of a physical fact. For example, it includes the fact that I know the person in question. If a film could be shown in the courtroom in which the entire scene was reproduced, his facial expressions, his gestures, his voice, it could sometimes be very convincing. At least if he is not an actor. But it only works, for example, if those who judge the scene belong to the same culture. For example, I would not know what genuine joy looks like in Chinese people.
+Statement: “I know that the bottle stood there.” – “How do you know that?” – “I saw it there.” – Now, if the statement is: “I know that he was pleased,” & one asks “How do you know that?” – What is the answer? It is not simply the description of a physical fact. For example, it includes the fact that I know the person in question. If a film could be shown in the courtroom in which the entire scene was reproduced, his facial expressions, his gestures, his voice, it could sometimes be very convincing. At least if he is not an actor. But it only works, for example, if those who judge the scene belong to the same culture. For example, I would not know what genuine joy looks like in Chinese people.
 
 ### [Ms-174](/ms-174/#14r.1) <span class="fac">[14r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/14r.webp)</span>
 
@@ -248,7 +244,7 @@ We are not focusing on the fact that one cannot _know_ what another experiences,
 
 ### [Ms-174](/ms-174/#14r.2) <span class="fac">[14r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/14r.webp)</span>
 
-It is important, for example, that one must ‘_know_’ a person in order to be able to judge what meaning should be assigned to an expression of feeling from him, & that one nevertheless cannot describe what it is about him that one knows. Equally important is that one cannot say in what the essential observable consequences of an inner state consist. If he was really happy, for example, what is to be expected of him, & what is not? There are, of course, such characteristic consequences, but they cannot be described in the same way as the reactions that characterize the state of a physical object.
+It is important, for example, that one must ‘_know_’ a person in order to be able to judge what significance to attach to an expression of feeling on his part, & that one nevertheless cannot describe what it is about him that one knows. Equally important is that one cannot say in what the essential observable consequences of an inner state consist. If he was really pleased, for example, what is to be expected of him, & what is not? There are, of course, such characteristic consequences, but they cannot be described in the same way as the reactions that characterize the state of a physical object.
 
 ### [Ms-174](/ms-174/#14v.1) <span class="fac">[14v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/14v.webp)</span>
 

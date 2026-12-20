@@ -22,7 +22,7 @@
 
 ### [Philosophy of Psychology – A Fragment](W-PPF.md)
 
-- 1949, 384 remarks
+- 1949, 383 remarks
 
 ### [Zettel](W-Z.md)
 
@@ -34,7 +34,7 @@
 
 ### [Philosophical Investigations](W-PI.md)
 
-- 1944–1946, 717 remarks
+- 1944–1946, 711 remarks
 
 ### [Philosophical Grammar](W-PG.md)
 
@@ -70,7 +70,7 @@
 
 ### [Philosophical Remarks](W-PR.md)
 
-- 1930–1933, 1161 remarks
+- 1930–1933, 1159 remarks
 
 ### [Philosophy](W-PH.md)
 
@@ -90,19 +90,19 @@
 
 ### [Tractatus Logico-Philosophicus](W-TLP.md)
 
-- 1918–1919, 545 remarks
+- 1918–1919, 538 remarks
 
 ### [Prototractatus](W-PT.md)
 
-- 1915–1918, 866 remarks
+- 1915–1918, 867 remarks
 
 ### [Secret Diaries](W-GT.md)
 
-- 1914–1916, 272 remarks
+- 1914–1916, 274 remarks
 
 ### [Notebooks 1914–1916](W-NB.md)
 
-- 1914–1917, 1000 remarks
+- 1914–1917, 999 remarks
 
 ### [Notes Dictated to G.E. Moore in Norway](W-NM.md)
 
@@ -130,14 +130,14 @@
 
 ## 1917
 
-### [Ms-103](Ms-103.md) <span class="doc-info">(<a href="/w-nb/" title="Notebooks 1914–1916">NB</a>, <a href="/w-gt/" title="Secret Diaries">GT</a>) – 361 remarks, so-called WW1 notebooks; 1916–17</span>
+### [Ms-103](Ms-103.md) <span class="doc-info">(<a href="/w-nb/" title="Notebooks 1914–1916">NB</a>, <a href="/w-gt/" title="Secret Diaries">GT</a>) – 364 remarks, so-called WW1 notebooks; 1916–17</span>
 
 
 ## 1918
 
-### [Ms-104](Ms-104.md) <span class="doc-info">(<a href="/w-pt/" title="Prototractatus">PT</a>) – 873 remarks, 'Logisch-Philosophische Abhandlung'; 1915?–18</span>
+### [Ms-104](Ms-104.md) <span class="doc-info">(<a href="/w-pt/" title="Prototractatus">PT</a>) – 874 remarks, 'Logisch-Philosophische Abhandlung'; 1915?–18</span>
 
-### [Ts-202](Ts-202.md) <span class="doc-info">(<a href="/w-tlp/" title="Tractatus Logico-Philosophicus">TLP</a>) – 540 remarks, 'Logisch-Philosophische Abhandlung', Engelmann; 1918</span>
+### [Ts-202](Ts-202.md) <span class="doc-info">(<a href="/w-tlp/" title="Tractatus Logico-Philosophicus">TLP</a>) – 542 remarks, 'Logisch-Philosophische Abhandlung', Engelmann; 1918</span>
 
 ### [Ts-204](Ts-204.md) <span class="doc-info">(<a href="/w-tlp/" title="Tractatus Logico-Philosophicus">TLP</a>) – 546 remarks, 'Logisch-Philosophische Abhandlung', Gmunden; 1918</span>
 
@@ -163,7 +163,7 @@
 
 ## 1929
 
-### [Ms-106](Ms-106.md) <span class="doc-info">– 945 remarks, 'II.'; 1929</span>
+### [Ms-106](Ms-106.md) <span class="doc-info">– 946 remarks, 'II.'; 1929</span>
 
 ### [Ms-105](Ms-105.md) <span class="doc-info">– 431 remarks, 'I. Philosophische Bemerkungen'; 1929</span>
 
@@ -176,7 +176,7 @@
 
 ## 1930
 
-### [Ms-107](Ms-107.md) <span class="doc-info">– 1448 remarks, 'III. Philosophische Betrachtungen'; 1929–30</span>
+### [Ms-107](Ms-107.md) <span class="doc-info">– 1449 remarks, 'III. Philosophische Betrachtungen'; 1929–30</span>
 
 ### [Ts-208](Ts-208.md) <span class="doc-info">– 824 remarks, based on MSS 105, 106, 107 and first half of Ms-108; 1930</span>
 
@@ -184,14 +184,14 @@
 
 ### [Ts-210](Ts-210.md) <span class="doc-info">– 374 remarks, based on second half of Ms-108; 1930–31?</span>
 
-### [Ts-209](Ts-209.md) <span class="doc-info">(<a href="/w-pr/" title="Philosophical Remarks">PR</a>) – 1127 remarks, 'Philosophische Bemerkungen', cuttings of Ts-208; 1930</span>
+### [Ts-209](Ts-209.md) <span class="doc-info">(<a href="/w-pr/" title="Philosophical Remarks">PR</a>) – 1128 remarks, 'Philosophische Bemerkungen', cuttings of Ts-208; 1930</span>
 
 ### [Ms-305](Ms-305.md) <span class="doc-info">– 4 remarks, 'Fragen wie diese ...'; 1930?</span>
 
 
 ## 1931
 
-### [Ms-109](Ms-109.md) <span class="doc-info">(<a href="/w-pr/" title="Philosophical Remarks">PR</a>) – 1040 remarks, 'V. Bemerkungen'; 1930–31</span>
+### [Ms-109](Ms-109.md) <span class="doc-info">(<a href="/w-pr/" title="Philosophical Remarks">PR</a>) – 1041 remarks, 'V. Bemerkungen'; 1930–31</span>
 
 ### [Ms-110](Ms-110.md) <span class="doc-info">(<a href="/w-gb/" title="Remarks on Frazer's Golden Bough">GB</a>) – 1547 remarks, 'VI. Philosophische Bemerkungen'; 1930–31</span>
 
@@ -227,11 +227,11 @@
 
 ## 1933
 
-### [Ts-213](Ts-213.md) <span class="doc-info">(<a href="/w-pg/" title="Philosophical Grammar">PG</a>, <a href="/w-ph/" title="Philosophy">PH</a>, <a href="/w-gb/" title="Remarks on Frazer's Golden Bough">GB</a>) – 2752 remarks, so-called Big Typescript; 1933</span>
+### [Ts-213](Ts-213.md) <span class="doc-info">(<a href="/w-pg/" title="Philosophical Grammar">PG</a>, <a href="/w-ph/" title="Philosophy">PH</a>, <a href="/w-gb/" title="Remarks on Frazer's Golden Bough">GB</a>) – 2758 remarks, so-called Big Typescript; 1933</span>
 
 ### [Ms-156a](Ms-156a.md) <span class="doc-info">– 153 remarks, source for Ts-219 and Ms-114 (first part); 1932–33</span>
 
-### [Ms-114](Ms-114.md) <span class="doc-info">(<a href="/w-pg/" title="Philosophical Grammar">PG</a>) – 586 remarks, 'X. Philosophische Grammatik'; 1932–33</span>
+### [Ms-114](Ms-114.md) <span class="doc-info">(<a href="/w-pg/" title="Philosophical Grammar">PG</a>) – 589 remarks, 'X. Philosophische Grammatik'; 1932–33</span>
 
 ### [Ms-145](Ms-145.md) <span class="doc-info">– 245 remarks, so-called C1; 1933</span>
 
@@ -279,11 +279,11 @@
 
 ## 1935
 
-### [Ts-310](Ts-310.md) <span class="doc-info">(<a href="/w-bbb/" title="The Blue and Brown Books">BBB</a>) – 322 remarks, so-called Brown Book (von Wright's copy); 1934–35</span>
+### [Ts-310](Ts-310.md) <span class="doc-info">(<a href="/w-bbb/" title="The Blue and Brown Books">BBB</a>) – 324 remarks, so-called Brown Book (von Wright's copy); 1934–35</span>
 
 ### [Ms-148](Ms-148.md) <span class="doc-info">(<a href="/w-lpe/" title="Notes for Lectures on “Private Experience” and “Sense Data”">LPE</a>) – 331 remarks, so-called C4; 1934?–35</span>
 
-### [Ms-150](Ms-150.md) <span class="doc-info">– 401 remarks, so-called C6; 1934–35?</span>
+### [Ms-150](Ms-150.md) <span class="doc-info">– 402 remarks, so-called C6; 1934–35?</span>
 
 ### [Ms-181](Ms-181.md) <span class="doc-info">– 3 remarks, 'Privacy of sense data'; 1935?–36?</span>
 
@@ -294,7 +294,7 @@
 
 ### [Ms-151](Ms-151.md) <span class="doc-info">(<a href="/w-lpe/" title="Notes for Lectures on “Private Experience” and “Sense Data”">LPE</a>) – 84 remarks, so-called C7; 1935?–36</span>
 
-### [Ms-115](Ms-115.md) <span class="doc-info">(<a href="/w-epb/" title="Eine Philosophische Betrachtung">EPB</a>, <a href="/w-pg/" title="Philosophical Grammar">PG</a>) – 712 remarks, 'XI. Philosophische Bemerkungen'; 1933 and 1936</span>
+### [Ms-115](Ms-115.md) <span class="doc-info">(<a href="/w-epb/" title="Eine Philosophische Betrachtung">EPB</a>, <a href="/w-pg/" title="Philosophical Grammar">PG</a>) – 714 remarks, 'XI. Philosophische Bemerkungen'; 1933 and 1936</span>
 
 ### [Ms-140](Ms-140.md) <span class="doc-info">(<a href="/w-pg/" title="Philosophical Grammar">PG</a>) – 148 remarks, so-called Grosses Format; 1933? and 1936</span>
 
@@ -305,7 +305,7 @@
 
 ### [Ms-157a](Ms-157a.md) <span class="doc-info">– 223 remarks, source for Ms-142; 1934 and 1937</span>
 
-### [Ms-142](Ms-142.md) <span class="doc-info">– 211 remarks, 'Philosophische Untersuchungen'; 1936–37</span>
+### [Ms-142](Ms-142.md) <span class="doc-info">– 215 remarks, 'Philosophische Untersuchungen'; 1936–37</span>
 
 ### [Ms-178e](Ms-178e.md) <span class="doc-info">– 13 remarks, 1937?</span>
 
@@ -321,7 +321,7 @@
 
 ### [Ms-183](Ms-183.md) <span class="doc-info">(<a href="/w-db/" title="Movements of Thought">DB</a>) – 323 remarks, so-called Denkbewegungen; 1930–32 and 1936–37</span>
 
-### [Ms-157b](Ms-157b.md) <span class="doc-info">– 127 remarks, continuation of Ms-157a; source for Ms-142 and Ms-118; 1937</span>
+### [Ms-157b](Ms-157b.md) <span class="doc-info">– 128 remarks, continuation of Ms-157a; source for Ms-142 and Ms-118; 1937</span>
 
 ### [Ms-119](Ms-119.md) <span class="doc-info">(<a href="/w-ce/" title="Cause and Effect">CE</a>) – 309 remarks, 'XV.'; 1937</span>
 
@@ -334,11 +334,11 @@
 
 ### [Ts-225](Ts-225.md) <span class="doc-info">– 11 remarks, preface to prewar version of Investigations; 1938</span>
 
-### [Ts-247](Ts-247.md) <span class="doc-info">– 11 remarks, English translation of preface to prewar version of PI; 1938–39</span>
+### [Ts-247](Ts-247.md) <span class="doc-info">– 12 remarks, English translation of preface to prewar version of PI; 1938–39</span>
 
 ### [Ms-178d](Ms-178d.md) <span class="doc-info">– 9 remarks, 1938?</span>
 
-### [Ms-160](Ms-160.md) <span class="doc-info">(<a href="/w-ce/" title="Cause and Effect">CE</a>) – 66 remarks, 1938</span>
+### [Ms-160](Ms-160.md) <span class="doc-info">(<a href="/w-ce/" title="Cause and Effect">CE</a>) – 67 remarks, 1938</span>
 
 ### [Ms-158](Ms-158.md) <span class="doc-info">– 154 remarks, 1938</span>
 
@@ -368,9 +368,9 @@
 
 ## 1940
 
-### [Ms-122](Ms-122.md) <span class="doc-info">(<a href="/w-rfm/" title="Remarks on the Foundations of Mathematics">RFM</a>) – 495 remarks, 'XVIII. Philosophische Bemerkungen'; 1939–40</span>
+### [Ms-122](Ms-122.md) <span class="doc-info">(<a href="/w-rfm/" title="Remarks on the Foundations of Mathematics">RFM</a>) – 500 remarks, 'XVIII. Philosophische Bemerkungen'; 1939–40</span>
 
-### [Ms-117](Ms-117.md) <span class="doc-info">(<a href="/w-rfm/" title="Remarks on the Foundations of Mathematics">RFM</a>) – 563 remarks, 'XIII. Philosophische Bemerkungen'; 1937–38 and 1940</span>
+### [Ms-117](Ms-117.md) <span class="doc-info">(<a href="/w-rfm/" title="Remarks on the Foundations of Mathematics">RFM</a>) – 564 remarks, 'XIII. Philosophische Bemerkungen'; 1937–38 and 1940</span>
 
 ### [Ms-162b](Ms-162b.md) <span class="doc-info">– 249 remarks, continuation of Ms-162a; 1939–40</span>
 
@@ -402,21 +402,21 @@
 
 ### [Ms-127](Ms-127.md) <span class="doc-info">(<a href="/w-rfm/" title="Remarks on the Foundations of Mathematics">RFM</a>) – 474 remarks, 'F Mathematik und Logik'; 1943–44</span>
 
-### [Ms-124](Ms-124.md) <span class="doc-info">(<a href="/w-rfm/" title="Remarks on the Foundations of Mathematics">RFM</a>) – 692 remarks, 1941 and 1944</span>
+### [Ms-124](Ms-124.md) <span class="doc-info">(<a href="/w-rfm/" title="Remarks on the Foundations of Mathematics">RFM</a>) – 693 remarks, 1941 and 1944</span>
 
-### [Ms-180a](Ms-180a.md) <span class="doc-info">– 112 remarks, so-called Notebooks 1944/45 no.2; 1944</span>
+### [Ms-180a](Ms-180a.md) <span class="doc-info">– 113 remarks, so-called Notebooks 1944/45 no.2; 1944</span>
 
 ### [Ms-129](Ms-129.md) <span class="doc-info">– 374 remarks, 1944</span>
 
 ### [Ts-241a](Ts-241a.md) <span class="doc-info">– 114 remarks, based on Ms-129; 1944–45?</span>
 
-### [Ts-241b](Ts-241b.md) <span class="doc-info">– 116 remarks, based on Ms-129; 1944–45?</span>
+### [Ts-241b](Ts-241b.md) <span class="doc-info">– 115 remarks, based on Ms-129; 1944–45?</span>
 
 ### [Ms-128](Ms-128.md) <span class="doc-info">– 196 remarks, 1944</span>
 
 ### [Ms-164](Ms-164.md) <span class="doc-info">(<a href="/w-rfm/" title="Remarks on the Foundations of Mathematics">RFM</a>) – 289 remarks, 1941?–44?</span>
 
-### [Ms-165](Ms-165.md) <span class="doc-info">– 309 remarks, 1941?–44?</span>
+### [Ms-165](Ms-165.md) <span class="doc-info">– 310 remarks, 1941?–44?</span>
 
 ### [Ms-179](Ms-179.md) <span class="doc-info">– 119 remarks, so-called Notebooks 1944/45 no.1; 1944</span>
 
@@ -450,9 +450,9 @@
 
 ## 1946
 
-### [Ts-227a](Ts-227a.md) <span class="doc-info">(<a href="/w-pi/" title="Philosophical Investigations">PI</a>) – 713 remarks, 'Philosophische Untersuchungen'; 1944–46</span>
+### [Ts-227a](Ts-227a.md) <span class="doc-info">(<a href="/w-pi/" title="Philosophical Investigations">PI</a>) – 714 remarks, 'Philosophische Untersuchungen'; 1944–46</span>
 
-### [Ts-227b](Ts-227b.md) <span class="doc-info">(<a href="/w-pi/" title="Philosophical Investigations">PI</a>) – 711 remarks, 'Philosophische Untersuchungen'; 1944–46</span>
+### [Ts-227b](Ts-227b.md) <span class="doc-info">(<a href="/w-pi/" title="Philosophical Investigations">PI</a>) – 712 remarks, 'Philosophische Untersuchungen'; 1944–46</span>
 
 ### [Ms-130](Ms-130.md) <span class="doc-info">– 680 remarks, 1944? and 1946</span>
 
@@ -471,7 +471,7 @@
 
 ### [Ts-244](Ts-244.md) <span class="doc-info">(<a href="/w-rpp/" title="Remarks on the Philosophy of Psychology">RPP</a>) – 34 remarks, 1945–47</span>
 
-### [Ms-135](Ms-135.md) <span class="doc-info">– 428 remarks, 1947</span>
+### [Ms-135](Ms-135.md) <span class="doc-info">– 429 remarks, 1947</span>
 
 ### [Ms-178g](Ms-178g.md) <span class="doc-info">– 2 remarks, 1947?</span>
 
@@ -484,7 +484,7 @@
 
 ### [Ts-232](Ts-232.md) <span class="doc-info">(<a href="/w-rpp/" title="Remarks on the Philosophy of Psychology">RPP</a>, <a href="/w-z/" title="Zettel">Z</a>) – 738 remarks, based on MSS 135–137; 1948</span>
 
-### [Ms-167](Ms-167.md) <span class="doc-info">(<a href="/w-lw/" title="Last Writings on the Philosophy of Psychology">LW</a>) – 145 remarks, 1947?–48?</span>
+### [Ms-167](Ms-167.md) <span class="doc-info">(<a href="/w-lw/" title="Last Writings on the Philosophy of Psychology">LW</a>) – 146 remarks, 1947?–48?</span>
 
 ### [Ts-233a](Ts-233a.md) <span class="doc-info">(<a href="/w-z/" title="Zettel">Z</a>) – 366 remarks, so-called Zettel I; 1930–48</span>
 
@@ -497,7 +497,7 @@
 
 ### [Ms-168](Ms-168.md) <span class="doc-info">– 23 remarks, so-called Notebook no.4; 1949</span>
 
-### [Ms-169](Ms-169.md) <span class="doc-info">(<a href="/w-lw/" title="Last Writings on the Philosophy of Psychology">LW</a>) – 366 remarks, so-called Notebook no.2; 1948?–49?</span>
+### [Ms-169](Ms-169.md) <span class="doc-info">(<a href="/w-lw/" title="Last Writings on the Philosophy of Psychology">LW</a>) – 367 remarks, so-called Notebook no.2; 1948?–49?</span>
 
 ### [Ms-138](Ms-138.md) <span class="doc-info">(<a href="/w-lw/" title="Last Writings on the Philosophy of Psychology">LW</a>) – 336 remarks, 'S'; 1949</span>
 

@@ -47,7 +47,6 @@ fn extract_paragraphs(content: &str) -> Vec<Paragraph> {
     let mut paragraphs = Vec::new();
     let mut current = String::new();
     let mut in_details = false;
-    let mut in_math_block = false;
 
     for line in content.lines() {
         // Track <details> blocks to skip them
@@ -60,19 +59,6 @@ fn extract_paragraphs(content: &str) -> Vec<Paragraph> {
             continue;
         }
         if in_details {
-            continue;
-        }
-
-        // Track multi-line <math display="block"> to skip
-        if line.contains("<math") && line.contains("display=\"block\"") && !line.contains("</math>")
-        {
-            in_math_block = true;
-            continue;
-        }
-        if in_math_block {
-            if line.contains("</math>") {
-                in_math_block = false;
-            }
             continue;
         }
 

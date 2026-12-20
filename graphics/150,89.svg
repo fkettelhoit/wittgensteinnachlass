@@ -20,7 +20,7 @@
    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
    xmlns:cc="http://creativecommons.org/ns#"
    xmlns:dc="http://purl.org/dc/elements/1.1/"><title
-     id="title11">Ms-150,89</title><sodipodi:namedview
+     id="title11">Ms-150,89</title><desc>Adapted for Ms-150,89. Removed three hidden edges and moved the writing clear of the lower frame. Source drawing: Ms-150,89. See the original attribution below.</desc><sodipodi:namedview
      id="namedview7"
      pagecolor="#ffffff"
      bordercolor="#111111"
@@ -110,20 +110,10 @@
              id="path867"
              inkscape:connector-curvature="0"
              sodipodi:nodetypes="cc" /><path
-             inkscape:connector-curvature="0"
-             id="path869"
-             d="M 89.396147,73.991747 H 139.30873"
-             style="fill:none;stroke:#000000;stroke-width:2.90782;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
-             sodipodi:nodetypes="cc" /><path
              style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:2.90782;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
              d="M 139.30873,24.079162 V 73.991747"
              id="path871"
              inkscape:connector-curvature="0"
-             sodipodi:nodetypes="cc" /><path
-             inkscape:connector-curvature="0"
-             id="path873"
-             d="M 89.396147,24.079162 V 73.991747"
-             style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:2.90782;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
              sodipodi:nodetypes="cc" /></g><path
            inkscape:export-ydpi="148.08119"
            inkscape:export-xdpi="148.08119"
@@ -131,13 +121,6 @@
            style="fill:none;stroke:#000000;stroke-width:2.90782;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
            d="m 154.42778,318.69013 -36.88604,23.03219"
            id="path877"
-           inkscape:connector-curvature="0" /><path
-           inkscape:export-ydpi="148.08119"
-           inkscape:export-xdpi="148.08119"
-           sodipodi:nodetypes="cc"
-           style="fill:none;stroke:#000000;stroke-width:2.90782;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
-           d="M 104.51519,368.60272 67.74636,391.5177"
-           id="path879"
            inkscape:connector-curvature="0" /><path
            inkscape:export-ydpi="148.08119"
            inkscape:export-xdpi="148.08119"
@@ -283,7 +266,7 @@
          id="g3042"
          transform="rotate(90,88.299672,111.35223)" /><g
          aria-label="the rose is red"
-         transform="matrix(0.26458333,0,0,0.26458333,37.182524,24.536196)"
+         transform="matrix(0.26458333,0,0,0.26458333,37.182524,31.036196)"
          id="text3173"
          style="font-size:21.3333px;line-height:1.25;font-family:'TeX Gyre Pagella';-inkscape-font-specification:'TeX Gyre Pagella';letter-spacing:6px;white-space:pre;shape-inside:url(#rect3175);display:inline"><path style="fill-rule:nonzero;font-family:'TeX Gyre Pagella'"
            d="M58.2817 418.7892 59.903 418.7036 59.9027 424.8479C59.9027 426.4266 60.6066 427.1092 62.2493 427.1089C62.7399 427.1089 63.2519 427.0021 63.3799 426.8528L64.4039 425.7219L64.1266 425.3592C63.5933 425.658 63.2733 425.7647 62.868 425.7648C62.036 425.7649 61.6947 425.3383 61.6947 424.2929L61.695 418.7033L64.4256 418.7029L64.6176 417.5508L61.695 417.6793L61.695 416.8686C61.6951 415.9725 61.7591 415.2045 61.9298 413.8391L61.6738 413.6044C61.1618 413.9245 60.5218 414.202 59.8605 414.4154C59.9245 415.0555 59.9458 415.4608 59.9458 416.1008L59.9457 417.5942L58.2817 418.3412Z"
@@ -311,7 +294,7 @@
            d="M263.9563 422.2456C263.9564 423.9523 264.5326 425.3603 265.578 426.2136C266.3034 426.8322 267.3062 427.1095 268.693 427.1095C269.1197 427.1095 269.6103 427.0242 269.717 426.9389L272.085 424.9549L271.9785 426.9175C272.5332 426.8748 273.0666 426.8535 273.6213 426.8535C274.2613 426.8535 274.9227 426.8748 275.5627 426.9175L275.5627 426.2775L274.5813 426.2135C273.8559 426.1708 273.7919 426.0215 273.7918 424.6775L273.7908 411.5363L273.5988 411.3657C272.6601 411.7284 271.9561 411.899 270.2707 412.155L270.2707 412.7524L271.4654 412.7523C271.8495 412.7523 271.9988 412.987 271.9989 413.627L271.9992 417.531C270.8044 417.019 270.207 416.8483 269.4603 416.8483C268.8842 416.8483 268.3722 416.9763 267.8389 417.2537L265.9615 418.235C264.7454 418.875 263.9562 420.4323 263.9563 422.2456ZM265.8124 421.5416C265.8122 419.2163 266.9642 417.851 268.8843 417.851C269.695 417.851 270.5484 418.1283 271.2952 418.6403C271.7432 418.9389 271.9993 419.2163 271.9993 419.3869L271.9995 422.1389C271.9996 423.5255 271.9569 423.7389 271.6796 424.2295C271.0823 425.2322 270.037 425.8935 269.0342 425.8935C267.1568 425.8936 265.8126 424.0803 265.8124 421.5416Z"
            id="path4364" /></g><g
          aria-label="2 + 2 is 4"
-         transform="matrix(0.26458333,0,0,0.26458333,37.182524,31.568529)"
+         transform="matrix(0.26458333,0,0,0.26458333,37.182524,38.068529)"
          id="text3177"
          style="font-size:21.3333px;line-height:1.25;font-family:'TeX Gyre Pagella';-inkscape-font-specification:'TeX Gyre Pagella';letter-spacing:6px;white-space:pre;shape-inside:url(#rect3179);display:inline"><path style="fill-rule:nonzero;font-family:'TeX Gyre Pagella'"
            d="M58.1416 426.9172C59.7203 426.8745 61.3202 426.8531 62.8989 426.853C64.5202 426.853 66.1628 426.8743 67.7841 426.9169C67.7414 426.4689 67.7414 426.2556 67.7414 425.957C67.7414 425.6796 67.7414 425.4663 67.7841 424.997L60.4029 425.2105L64.2856 421.0932C66.3549 418.8959 66.9949 417.7226 66.9949 416.1226C66.9949 413.6694 65.331 412.1548 62.6217 412.1549C61.0858 412.1549 60.0404 412.5816 58.9951 413.6482L58.6324 416.5495L59.2511 416.5495L59.5284 415.5682C59.8698 414.3309 60.6377 413.7975 62.067 413.7975C63.9017 413.7974 65.075 414.9494 65.0749 416.7627C65.0749 418.3626 64.1789 419.9412 61.7683 422.5012L58.1416 426.3625Z"

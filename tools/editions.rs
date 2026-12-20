@@ -1,15 +1,101 @@
-//! The editor note of the published works (W-*), as on the site: "Edited by … (year).",
+//! Book metadata, part links and the editor note of the published works (W-*).
+//! The note follows the site: "Edited by … (year).",
 //! a revised edition or later title if there is one, and how the text differs from the
 //! printed book. Shared by the ebooks and pdfs tools
 //! (`#[path = "../../editions.rs"] mod editions;`). The editors are in
 //! site/data/editions.yaml, the wording in site/data/edition_note.yaml next to it — the
 //! same files the site's layouts/partials/edition-note.html reads.
 
+use regex::{Captures, Regex};
 use std::collections::HashMap;
 use std::path::Path;
+use std::sync::LazyLock;
 
 /// The editorial criteria on the site, for {about} in the wording.
 const ABOUT: &str = "https://www.wittgensteinnachlass.com/about/#editorial-criteria";
+
+/// The manuscripts use ~ for negation, | for a stroke, and (n) as a quantifier.
+/// Pandoc otherwise turns these into formatting, even reducing "~~p = p" to "p = p".
+/// Preserve literal dots and primes as on the site (see Ms-111 on four dots).
+pub const PANDOC_READER: &str = concat!(
+    "--from=markdown-fancy_lists-smart-line_blocks-definition_lists",
+    "-strikeout-subscript-superscript-fenced_code_blocks"
+);
+
+/// Both Pandoc and WeasyPrint can substitute alt text for a missing image
+/// and exit successfully. In this edition that would print raw LaTeX.
+pub fn check_export(tool: &str, success: bool, stderr: &[u8]) -> Result<(), String> {
+    let diagnostics = String::from_utf8_lossy(stderr);
+    if !success
+        || diagnostics.lines().any(|line| {
+            line.contains("Could not fetch resource")
+                || line.contains("Failed to load image")
+                || line.starts_with("ERROR:")
+        })
+    {
+        Err(format!("{tool} failed: {}", diagnostics.trim()))
+    } else {
+        Ok(())
+    }
+}
+
+/// Both editions use the same local filenames. Only English URLs have a language prefix.
+pub fn part_link(line: &str) -> Option<(&str, &str)> {
+    let (label, path) = line
+        .strip_prefix("- [")?
+        .strip_suffix("/)")?
+        .split_once("](/")?;
+    let slug = path.strip_prefix("en/").unwrap_or(path);
+    if label.is_empty() || slug.is_empty() || slug.contains('/') {
+        return None;
+    }
+    Some((label, slug))
+}
+
+fn site_root(input: &Path) -> &'static str {
+    if input.ends_with("md-en") {
+        "https://www.wittgensteinnachlass.com/en/"
+    } else {
+        "https://www.wittgensteinnachlass.com/"
+    }
+}
+
+/// Local paths have no host in a downloaded book. Resolve remark links
+/// in prose and PDF margins to the same addresses as render-link.html.
+/// Fragment-only links already contain the final id (including case).
+pub fn site_links(content: &str, stem: &str, input: &Path) -> String {
+    static LINK: LazyLock<Regex> = LazyLock::new(|| {
+        Regex::new(
+            r#"(\]\(|href=")(?:/(?:en/)?((?:ms|ts|w)-[a-z0-9-]+)/)?#([A-Za-z0-9.+-]+)([")\s])"#,
+        )
+        .unwrap()
+    });
+    let root = site_root(input);
+    LINK.replace_all(content, |m: &Captures| {
+        let (slug, id) = match m.get(2) {
+            Some(page) => (
+                page.as_str().to_string(),
+                m[3].to_ascii_lowercase()
+                    .replace('.', "-")
+                    .replace('+', "--"),
+            ),
+            None => (stem.to_ascii_lowercase(), m[3].to_string()),
+        };
+        format!("{}{root}{slug}/#{id}{}", &m[1], &m[4])
+    })
+    .into_owned()
+}
+
+/// Pandoc uses the edition's language for EPUB metadata and PDF hyphenation.
+pub fn front_matter(title: &str, author: &str, input: &Path) -> String {
+    let escape = |s: &str| s.replace('\\', "\\\\").replace('"', "\\\"");
+    let lang = if input.ends_with("md-en") { "en" } else { "de" };
+    format!(
+        "---\ntitle: \"{}\"\nauthor: \"{}\"\nlang: {lang}\n---\n\n",
+        escape(title),
+        escape(author)
+    )
+}
 
 /// site/data/edition_note.yaml: top-level `key: "value"` lines.
 fn wording(path: &Path) -> Option<HashMap<String, String>> {
@@ -97,7 +183,7 @@ pub fn note(stem: &str, editions: &Path) -> Option<String> {
     let revision = key.and_then(|k| works[k].get("revision"));
     let mut md = String::new();
     match (credit, revision) {
-        (Some(c), Some(r)) => md.push_str(&format!("<p><em>{c}</em><br><em>{r}</em></p>\n\n")),
+        (Some(c), Some(r)) => md.push_str(&format!("<p><em>{c}</em><br /><em>{r}</em></p>\n\n")),
         (Some(c), None) => md.push_str(&format!("<p><em>{c}</em></p>\n\n")),
         _ => {}
     }
@@ -116,5 +202,94 @@ pub fn with_note(content: &str, stem: &str, editions: &Path) -> String {
             format!("{}\n{note}{}", &content[..split], content[split..].trim_start_matches('\n'))
         }
         None => format!("{note}{content}"),
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn a_missing_resource_fails_even_after_a_successful_exit() {
+        for warning in [
+            "[WARNING] Could not fetch resource ../graphics-cropped/a.svg",
+            "ERROR: Failed to load image at 'file:///math/a-en.svg'",
+        ] {
+            let error = check_export("pandoc", true, warning.as_bytes()).unwrap_err();
+            assert!(error.contains(warning));
+        }
+        assert!(check_export("pandoc", false, b"").is_err());
+        assert!(check_export("pandoc", true, b"").is_ok());
+    }
+
+    #[test]
+    #[ignore = "requires the Pandoc executable used to build the books"]
+    fn pandoc_preserves_logical_notation_and_punctuation() {
+        use std::io::Write;
+        use std::process::{Command, Stdio};
+
+        let lines = [
+            "~~p = p",
+            "~(~φa)",
+            "~~~~p",
+            "f(f)",
+            "~ ∙ f(f)",
+            "(n) fn",
+            "| a",
+            "O'(p, q, ...)",
+            "1 + 1 ....",
+        ];
+        let mut pandoc = Command::new("pandoc")
+            .args([PANDOC_READER, "--to=html", "--wrap=none"])
+            .stdin(Stdio::piped())
+            .stdout(Stdio::piped())
+            .spawn()
+            .unwrap();
+        pandoc
+            .stdin
+            .take()
+            .unwrap()
+            .write_all(lines.join("\n\n").as_bytes())
+            .unwrap();
+        let result = pandoc.wait_with_output().unwrap();
+        assert!(result.status.success());
+        let html = String::from_utf8(result.stdout).unwrap();
+        for line in lines {
+            assert!(html.contains(&format!("<p>{line}</p>")), "{html}");
+        }
+    }
+
+    #[test]
+    fn book_links_use_site_anchors_and_preserve_local_images() {
+        let src = r#"[…](/w-rpp-2/#ts-232-710.6+711.1 '§414') [page](#fac-Ts-237-92top)
+<a href="/ts-212/#III-25-6.1">Ts-212</a> ![](../graphics/1.svg)"#;
+        let got = site_links(src, "Ts-237", Path::new("../../md-en"));
+        assert!(got.contains(
+            "[…](https://www.wittgensteinnachlass.com/en/w-rpp-2/#ts-232-710-6--711-1 '§414')"
+        ));
+        assert!(got
+            .contains("[page](https://www.wittgensteinnachlass.com/en/ts-237/#fac-Ts-237-92top)"));
+        assert!(
+            got.contains(r#"href="https://www.wittgensteinnachlass.com/en/ts-212/#iii-25-6-1""#)
+        );
+        assert!(got.ends_with("![](../graphics/1.svg)"));
+        assert_eq!(
+            site_links("[page](#29v-4)", "Ms-144", Path::new("md")),
+            "[page](https://www.wittgensteinnachlass.com/ms-144/#29v-4)"
+        );
+    }
+
+    #[test]
+    fn book_language_follows_the_markdown_directory() {
+        let metadata = |dir: &str| front_matter("Title", "Author", Path::new(dir));
+        assert!(metadata("../../md-en/").contains("\nlang: en\n"));
+        assert!(metadata("../../md").contains("\nlang: de\n"));
+    }
+
+    #[test]
+    fn part_links_require_one_local_slug() {
+        assert!(part_link("- [Other](https://example.org/)").is_none());
+        assert!(part_link("- [Other](/en/work/part/)").is_none());
+        assert!(part_link("- [Empty](/en//)").is_none());
     }
 }

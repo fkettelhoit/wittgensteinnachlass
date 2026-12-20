@@ -18,17 +18,25 @@ y = (x² + z)² ‒ z(2x² + z).
 
 ### [Ts-222](/ts-222/#2.2) <span class="fac">[2\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/2.webp)</span>
 
-<span class="series-number">2</span> “Wie die Formel gemeint wird, das bestimmt, welche Übergänge zu machen sind.” Was ist das Kriterium dafür, wie die Formel gemeint ist? Doch wohl die Art und Weise, wie wir sie ständig gebrauchen, wie uns gelehrt wurde, sie zu gebrauchen. Wir sagen z.B. Einem, der ein uns unbekanntes Zeichen gebraucht: “Wenn du mit “<img class="math math-inline math-stacked" src="../math/2f9e71f1fec1632f.svg" alt="\wavyfrac{x}{2}" style="width:1.238em;height:2.615em;vertical-align:-0.640em;margin:-0.478em 0 -0.418em">” meinst x², so erhältst du _diesen_ Wert für y, wenn du damit √x meinst, _jenen_.” – Frage dich nun: Wie macht man es, mit ‘<img class="math math-inline math-stacked" src="../math/2f9e71f1fec1632f.svg" alt="\wavyfrac{x}{2}" style="width:1.238em;height:2.615em;vertical-align:-0.640em;margin:-0.478em 0 -0.418em">’ das eine, oder das andere _meinen_? _So_ kann also das Meinen die Übergänge zum voraus bestimmen.
+<span class="series-number">2</span> “Wie die Formel gemeint wird, das bestimmt, welche Übergänge zu machen sind.” Was ist das Kriterium dafür, wie die Formel gemeint ist? Doch wohl die Art und Weise, wie wir sie ständig gebrauchen, wie uns gelehrt wurde, sie zu gebrauchen. Wir sagen z.B. Einem, der ein uns unbekanntes Zeichen gebraucht: “Wenn du mit “<img class="math math-inline math-stacked" src="../math/222,2-1.svg" alt="\wavyfrac{x}{2}" style="width:1.238em;height:2.615em;vertical-align:-0.640em;margin:-0.478em 0 -0.418em">” meinst x², so erhältst du _diesen_ Wert für y, wenn du damit √x meinst, _jenen_.” – Frage dich nun: Wie macht man es, mit ‘<img class="math math-inline math-stacked" src="../math/222,2-1.svg" alt="\wavyfrac{x}{2}" style="width:1.238em;height:2.615em;vertical-align:-0.640em;margin:-0.478em 0 -0.418em">’ das eine, oder das andere _meinen_? _So_ kann also das Meinen die Übergänge zum voraus bestimmen.
 
 ### [Ts-222](/ts-222/#3.1+4.1) <span class="fac">[3\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/3.webp),[4\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/4.webp)</span>
 
 <span class="series-number">3</span> _Wie weiß ich_, daß ich im Verfolg der Reihe +2 schreiben muß
 
-_“20004, 20006”_
+<table class="correspondence-table">
+<tr><td></td> <td>
 
-und nicht
+_“20004, 20006”_
 
-_“20004, 20008”? –_
+</td></tr>
+<tr><td>und nicht</td> <td></td></tr>
+<tr><td></td> <td>
+
+_“20004, 20008”? –_
+
+</td></tr>
+</table>
 
 (Ähnlich ist die Frage: “Wie weiß ich, daß diese Farbe ‘rot’ ist?”) “Aber Du weißt doch z.B., daß Du immer die _gleiche_ Zahlenfolge in den Einern schreiben mußt: 2, 4, 6, 8, 0, 2, 4, u.s.w.” – Ganz richtig! das Problem muß auch schon in dieser Zahlenfolge, ja auch schon in _der_ 2, 2, 2, 2, u.s.w. auftreten. – Denn wie weiß ich, daß ich nach der 500sten “2” “2” schreiben soll? daß nämlich an dieser Stelle “2” ‘die gleiche Ziffer’ ist? Und wenn ich es _zuvor_ weiß, was hilft mir dies Wissen für später? Ich meine: wie weiß ich dann, wenn der Schritt wirklich zu machen ist, was ich mit jenem früheren Wissen anzufangen habe? (Wenn zur Fortsetzung der Reihe +1 eine Intuition nötig ist, dann auch zur Fortsetzung der Reihe +0.)
 
@@ -102,7 +110,9 @@ Wie würden wir mit der Wahrheit in Konflikt geraten, wenn unsere Zollstäbe aus
 
 ### [Ts-222](/ts-222/#18.2) <span class="fac">[18\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/18.webp)</span>
 
-<span class="series-number">19</span> Oberflächen-Verwendung & Verwendung im Sprachspiel. Man ist sich oft im Unklaren, worin das Folgen und Folgern eigentlich besteht; was für ein Sachverhalt, und Vorgang, es ist. Die eigentümliche Verwendung dieser Verben legt uns nahe, daß Folgen das Bestehen einer Verbindung zwischen Sätzen ist, der wir beim Folgern nachgehen. Dies zeigt sich sehr lehrreich in Russell's Darstellung (‘Principia Mathematica’). Daß ein Satz ⊢q aus einem Satz ⊢p⊃q.p folgt, ist hier ein logisches Grundgesetz:
+<span class="series-number">19</span> Oberflächen-Verwendung & Verwendung im Sprachspiel.
+
+Man ist sich oft im Unklaren, worin das Folgen und Folgern eigentlich besteht; was für ein Sachverhalt, und Vorgang, es ist. Die eigentümliche Verwendung dieser Verben legt uns nahe, daß Folgen das Bestehen einer Verbindung zwischen Sätzen ist, der wir beim Folgern nachgehen. Dies zeigt sich sehr lehrreich in Russell's Darstellung (‘Principia Mathematica’). Daß ein Satz ⊢q aus einem Satz ⊢p⊃q.p folgt, ist hier ein logisches Grundgesetz:
 
 ⊢p⊃q.p․⊃․⊢q
 
@@ -130,21 +140,13 @@ Dieses berechtige uns nun, heißt es, ⊢q aus ⊢p⊃q.p zu schließen. Aber wo
 
 ### [Ts-222](/ts-222/#25.1) <span class="fac">[25\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/25.webp)</span>
 
-<span class="series-number">25</span> Wie ist es aber, wenn ich mich davon überzeuge, daß das Schema dieser Striche | | | | |
+<span class="series-number">25</span> Wie ist es aber, wenn ich mich davon überzeuge, daß das Schema dieser Striche | | | | |   _(a_ gleichzahlig ist dem Schema dieser Eckpunkte:
 
-_(a_
-
-gleichzahlig ist dem Schema dieser Eckpunkte:
-
-![](../graphics/222,25-1.svg)
-
-_(b_
+![](../graphics/222,25-1.svg)<span class="post-block-punct">   _(b_</span>
 
 (ich habe die Schemata absichtlich einprägsam gemacht), indem ich zuordne:
 
-![](../graphics/222,25-2.svg)
-
-_(c_
+![](../graphics/222,25-2.svg)<span class="post-block-punct">   _(c_</span>
 
 Nun, wovon überzeuge ich mich denn, wenn ich diese Figur ansehe? Ich sehe einen Stern mit fadenförmigen Fortsätzen. –
 
@@ -156,7 +158,7 @@ Nun, wovon überzeuge ich mich denn, wenn ich diese Figur ansehe? Ich sehe einen
 
 <span class="series-number">27</span> Wenn ich nämlich erst ein beliebiges Vieleck zeichne
 
-![](../graphics/222,25-3.svg)
+<img class="math math-block math-drawing" src="../math/ts-222-25-polygon.svg" alt="Vieleck / polygon" style="display:block;width:7.100em;height:7.000em">
 
 und dann eine beliebige Reihe von Strichen
 
@@ -166,7 +168,7 @@ so kann ich nun durch Zuordnung herausfinden, ob ich oben soviele Ecken habe, wi
 
 ### [Ts-222](/ts-222/#26.2+27.1) <span class="fac">[26\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/26.webp),[27\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/27.webp)</span>
 
-<span class="series-number">28</span> Ein Beweis – kann ich sagen – ist _eine_ Figur, an deren einem Ende gewisse Sätze stehen und an derem andern Ende ein Satz stehe (den wir den ‘bewiesenen’ nennen). Man kann als Beschreibung so einer Figur sagen: in ihr folge der Satz ‥‥․ aus ‥‥․. Das ist eine Form der Beschreibung eines _Musters_, das z.B. auch ein Ornament (Tapetenmuster) sein könnte. Ich kann also sagen: “In dem Beweise, welcher auf jener Tafel steht, folgt der Satz p aus q und r”, und das ist einfach eine Beschreibung dessen, was dort zu sehen ist. Es ist aber nicht der mathematische Satz, daß p aus q und r folgt. Dieser hat eine andere Anwendung. Er sagt – so könnte man es ausdrücken – daß es Sinn hat, von einem Beweise (Muster) zu reden, in welchem p aus q und r folgt. Wie man sagen kann, der Satz “weiß ist heller als schwarz” sage aus, es habe Sinn, von zwei Gegenständen zu reden, von denen der hellere weiß, der andere schwarz sei, aber nicht von zwei Gegenständen, von denen der hellere schwarz, der andere weiß sei.
+<span class="series-number">28</span> Ein Beweis – kann ich sagen – ist _eine_ Figur, an deren einem Ende gewisse Sätze stehen und an deren andern Ende ein Satz stehe (den wir den ‘bewiesenen’ nennen). Man kann als Beschreibung so einer Figur sagen: in ihr folge der Satz ‥‥․ aus ‥‥․. Das ist eine Form der Beschreibung eines _Musters_, das z.B. auch ein Ornament (Tapetenmuster) sein könnte. Ich kann also sagen: “In dem Beweise, welcher auf jener Tafel steht, folgt der Satz p aus q und r”, und das ist einfach eine Beschreibung dessen, was dort zu sehen ist. Es ist aber nicht der mathematische Satz, daß p aus q und r folgt. Dieser hat eine andere Anwendung. Er sagt – so könnte man es ausdrücken – daß es Sinn hat, von einem Beweise (Muster) zu reden, in welchem p aus q und r folgt. Wie man sagen kann, der Satz “weiß ist heller als schwarz” sage aus, es habe Sinn, von zwei Gegenständen zu reden, von denen der hellere weiß, der andere schwarz sei, aber nicht von zwei Gegenständen, von denen der hellere schwarz, der andere weiß sei.
 
 ### [Ts-222](/ts-222/#27.2) <span class="fac">[27\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/27.webp)</span>
 
@@ -182,7 +184,7 @@ so kann ich nun durch Zuordnung herausfinden, ob ich oben soviele Ecken habe, wi
 
 Induktionsbeweis
 
-<img class="math math-block" src="../math/2e5e05e5e668b602.svg" alt="\begin{array}{l} \underline{1}\,:\,\underline{3}\,=\,\underline{0.3} \\ \hspace{0.5em}1 \end{array}" style="display:block;width:6.039em;height:2.760em">
+<img class="math math-block" src="../math/222,28-1.svg" alt="\begin{array}{l} \underline{1}\,:\,\underline{3}\,=\,\underline{0.3} \\ \hspace{0.5em}1 \end{array}" style="display:block;width:6.039em;height:2.760em">
 
 Dreieck im euklidischen Beweis.
 
@@ -214,11 +216,11 @@ Dreieck im euklidischen Beweis.
 
 <span class="series-number">38</span> “Du brauchst ja nur auf die Figur
 
-![](../graphics/222,32-1.svg)
+<img class="math math-block math-drawing" src="../math/ts-222-32-1.svg" alt="(+ +) (× ×)" style="display:block;width:5.600em;height:4.850em">
 
 zu sehen, um zu sehen, daß 2 + 2 = 4 ist.” – Dann brauche ich nur auf die Figur
 
-![](../graphics/222,32-2.svg)
+<img class="math math-block math-drawing" src="../math/ts-222-32-2.svg" alt="(× ×) (× ×) / (× ×)" style="display:block;width:5.600em;height:4.850em">
 
 zu schauen, um zu sehen, daß 2 + 2 + 2 = 4 ist.
 
@@ -230,17 +232,17 @@ zu schauen, um zu sehen, daß 2 + 2 + 2 = 4 ist.
 
 ### [Ts-222](/ts-222/#34.1) <span class="fac">[34\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/34.webp)</span>
 
-<span class="series-number">40</span> Und so prägt der Beweis (238) durch Ziehen der Projektionslinien <img class="math math-inline" src="../math/cca9fb5112e1f6ba.svg" alt="\hphantom{MMMMMMM}" style="width:6.608em;height:0.016em;vertical-align:-0.016em"> einen Vorgang ein, den der eins-zu-eins Zuordnung der H. und des D.– “Aber _überzeugt_ er mich nicht auch davon, daß diese Zuordnung _möglich_ ist?” – heißt hier “diese Zuordnung” die der Figuren des Beweises selbst? Es kann nicht etwas zugleich Maß & gemessen sein. Wenn das heißen soll: daß Du sie immer ausführen kannst –, so muß das durchaus nicht wahr sein. Aber das Ziehen der Projektionslinien überzeugt uns davon, daß oben soviele Striche sind, wie unten Ecken; und es liefert eine Vorlage, um danach solche Figuren einander zuzuordnen. – “Aber zeigt die Vorlage dadurch nicht, daß es geht? nicht daß es diesmal ging! Im dem Sinne, in welchem es nicht ginge, wenn oben statt ❘ ❘ ❘ ❘ ❘ die Figur ❘ ❘ ❘ ❘ ❘ ❘ stünde” – Wieso? geht es denn da nicht? _So_ z.B.:
+<span class="series-number">40</span> Und so prägt der Beweis (238) durch Ziehen der Projektionslinien einen Vorgang ein, den der eins-zu-eins Zuordnung der H. und des D.– “Aber _überzeugt_ er mich nicht auch davon, daß diese Zuordnung _möglich_ ist?” – heißt hier “diese Zuordnung” die der Figuren des Beweises selbst? Es kann nicht etwas zugleich Maß & gemessen sein. Wenn das heißen soll: daß Du sie immer ausführen kannst –, so muß das durchaus nicht wahr sein. Aber das Ziehen der Projektionslinien überzeugt uns davon, daß oben soviele Striche sind, wie unten Ecken; und es liefert eine Vorlage, um danach solche Figuren einander zuzuordnen. – “Aber zeigt die Vorlage dadurch nicht, daß es geht? nicht daß es diesmal ging! In dem Sinne, in welchem es nicht ginge, wenn oben statt ❘ ❘ ❘ ❘ ❘ die Figur ❘ ❘ ❘ ❘ ❘ ❘ stünde” – Wieso? geht es denn da nicht? _So_ z.B.:
 
 ![](../graphics/222,34.svg)
 
-Diese Figur könnte doch auch als Beweis für etwas angewandt werden! Und zwar um zu zeigen daß man Gruppen dieser Formen _nicht_ 1–1 zuordnen kann. Eine 1–1 Zuordnung ist hier unmöglich heißt etwa: die Figur – – –, die Figur – – – & 1–1 Zuordnung passen nicht zusammen. “So hab' ich's nicht gemeint!” – Dann zeig' mir, wie Du's meinst, und ich werde es machen. Ich werde etwa auf die Figur hier eine Zuordnung zu machen versuchen, aber nicht die andere & werde sagen jene sei nicht möglich. Aber kann ich denn nicht sagen, die Figur zeige, _wie_ eine solche Zuordnung möglich ist – und muß sie darum nicht auch zeigen, _daß_ sie möglich ist? –
+Diese Figur könnte doch auch als Beweis für etwas angewandt werden! Und zwar um zu zeigen daß man Gruppen dieser Formen _nicht_ 1⁠–⁠1 zuordnen kann. Eine 1⁠–⁠1 Zuordnung ist hier unmöglich heißt etwa: die Figur – – –, die Figur – – – & 1⁠–⁠1 Zuordnung passen nicht zusammen. “So hab' ich's nicht gemeint!” – Dann zeig' mir, wie Du's meinst, und ich werde es machen. Ich werde etwa auf die Figur hier eine Zuordnung zu machen versuchen, aber nicht die andere & werde sagen jene sei nicht möglich. Aber kann ich denn nicht sagen, die Figur zeige, _wie_ eine solche Zuordnung möglich ist – und muß sie darum nicht auch zeigen, _daß_ sie möglich ist? –
 
 ### [Ts-222](/ts-222/#34.2+35.1+36.1) <span class="fac">[34\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/34.webp),[35\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/35.webp),[36\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/36.webp)</span>
 
-<span class="series-number">41</span> Was war denn damals der Sinn davon, daß wir vorschlugen, den Formen der 5 parallelen Striche und des Fünfecksterns Namen beizulegen? Was ist damit geschehen, daß sie Namen erhalten haben? Es wird dadurch etwas über die Art des Gebrauchs dieser Figuren angedeutet. Nämlich – daß man sie auf einen Blick als die und die erkennt; man zählt dazu nicht ihre Striche oder Ecken; sie sind für uns Gestalttypen, wie Messer und Gabel, die Buchstaben und Ziffern. Ich kann also auf den Befehl: “Zeichne eine H.” (z.B.) diese Form unmittelbar wiedergeben. – Nun lehrt mich der Beweis eine Zuordnung der beiden Formen. (Ich möchte sagen, es seien in dem Beweis nicht bloß diese individuellen Figuren zugeordnet, sondern die _Formen selbst_; aber das heißt doch nur, daß ich mir jene Formen gut einpräge. ) Kann ich nun, wenn ich die Formen H. und D. einander so zuordnen will, nicht in Schwierigkeiten geraten – indem etwa eine Ecke unten zuviel, oder oben ein Strich zuviel ist? – “Aber doch nicht, wenn Du wirklich wieder H. und D. gezeichnet hast! – Und das läßt sich ja beweisen; sieh diese Figur an!”
+<span class="series-number">41</span> Was war denn damals der Sinn davon, daß wir vorschlugen, den Formen der 5 parallelen Striche und des Fünfecksterns Namen beizulegen? Was ist damit geschehen, daß sie Namen erhalten haben? Es wird dadurch etwas über die Art des Gebrauchs dieser Figuren angedeutet. Nämlich – daß man sie auf einen Blick als die und die erkennt; man zählt dazu nicht ihre Striche oder Ecken; sie sind für uns Gestalttypen, wie Messer und Gabel, die Buchstaben und Ziffern. Ich kann also auf den Befehl: “Zeichne eine H.” (z.B.) diese Form unmittelbar wiedergeben. – Nun lehrt mich der Beweis eine Zuordnung der beiden Formen. (Ich möchte sagen, es seien in dem Beweis nicht bloß diese individuellen Figuren zugeordnet, sondern die _Formen selbst_; aber das heißt doch nur, daß ich mir jene Formen gut einpräge; als Paradigmen einpräge.) Kann ich nun, wenn ich die Formen H. und D. einander so zuordnen will, nicht in Schwierigkeiten geraten – indem etwa eine Ecke unten zuviel, oder oben ein Strich zuviel ist? – “Aber doch nicht, wenn Du wirklich wieder H. und D. gezeichnet hast! – Und das läßt sich ja beweisen; sieh diese Figur an!”
 
-![](../graphics/222,35.svg)
+<img class="math math-block math-drawing" src="../math/ts-222-35-stars.svg" alt="☆ ↔ ☆" style="display:block;width:15.850em;height:9.050em">
 
 – Diese Figur lehrt mich eine neue Art der Kontrolle dafür, daß ich wirklich die gleichen Figuren hingezeichnet habe; aber kann ich, wenn ich mich nun nach dieser Vorlage richten will, nicht dennoch in Schwierigkeiten geraten? Ich sage aber, ich bin sicher, daß ich normalerweise in keine Schwierigkeiten kommen werde.
 
@@ -258,7 +260,7 @@ Was findet der, dem die Zusammensetzung gelingt? – Er findet: eine Lage – an
 
 ### [Ts-222](/ts-222/#37.2) <span class="fac">[37\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/37.webp)</span>
 
-<span class="series-number">44</span> Denken wir uns die physikalischen Eigenschaften der Teile des Geduldspiels so, daß sie in die gesuchte Lage nicht kommen können. Aber nicht, daß man einen Widerstand empfindet, wenn man sie in diese Lage bringen will, sondern man macht einfach alle andern Versuche, nur _den_ nicht, und die Stücke kommen auch durch Zufall nicht in diese Lage. Es ist gleichsam diese Lage aus dem Raum ausgeschlossen. Als wäre hier ein ‘blinder Fleck’, etwa in unserem Gehirn. – Und _ist_ es denn nicht so, wenn ich glaube, alle _möglichen_ Stellungen versucht zu haben und an dieser, wie durch Verhexung, immer vorbeigegangen bin. Kann man nicht sagen: die Figur, die uns die Lösung zeigt, beseitigt eine Blindheit; oder auch, sie ändert Deine Geometrie? Sie zeigt Dir gleichsam eine neue Dimension des Raumes. (Wie wenn man einer Fliege den Weg aus dem Fliegenglas zeigte.)
+<span class="series-number">44</span> Denken wir uns die physikalischen Eigenschaften der Teile des Geduldspiels so, daß sie in die gesuchte Lage nicht kommen können. Aber nicht, daß man einen Widerstand empfindet, wenn man sie in diese Lage bringen will, sondern man macht einfach alle andern Versuche, nur _den_ nicht, und die Stücke kommen auch durch Zufall nicht in diese Lage. Es ist gleichsam diese Lage aus dem Raum ausgeschlossen. Als wäre hier ein ‘blinder Fleck’, etwa in unserm Gehirn. – Und _ist_ es denn nicht so, wenn ich glaube, alle _möglichen_ Stellungen versucht zu haben und an dieser, wie durch Verhexung, immer vorbeigegangen bin. Kann man nicht sagen: die Figur, die uns die Lösung zeigt, beseitigt eine Blindheit; oder auch, sie ändert Deine Geometrie? Sie zeigt Dir gleichsam eine neue Dimension des Raumes. (Wie wenn man einer Fliege den Weg aus dem Fliegenglas zeigte.)
 
 ### [Ts-222](/ts-222/#37.3+38.1) <span class="fac">[37\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/37.webp),[38\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/38.webp)</span>
 
@@ -326,7 +328,7 @@ als Beweis dafür nehmen, daß 100 Parallelogramme, so zusammengesetzt, einen ge
 
 ### [Ts-222](/ts-222/#44.3) <span class="fac">[44\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/44.webp)</span>
 
-<span class="series-number">58</span> “Ja, die Form sieht nicht so aus, als könne sie aus zwei windschiefen Teilen bestehen.” Was überrascht Dich? Doch nicht, daß Du jetzt diese Figur vor Dir siehst! Mich überrascht etwas _in_ dieser Figur. – Aber in dieser Figur geht ja nichts vor! Mich überrascht die Zusammenstellung des Schiefen mit dem Graden. Mir wird, gleichsam, schwindlig.
+<span class="series-number">58</span> “Ja, die Form sieht nicht so aus, als könnte sie aus zwei windschiefen Teilen bestehen.” Was überrascht Dich? Doch nicht, daß Du jetzt diese Figur vor Dir siehst! Mich überrascht etwas _in_ dieser Figur. – Aber in dieser Figur geht ja nichts vor! Mich überrascht die Zusammenstellung des Schiefen mit dem Graden. Mir wird, gleichsam, schwindlig.
 
 ### [Ts-222](/ts-222/#45.2) <span class="fac">[45\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/45.webp)</span>
 
@@ -342,7 +344,7 @@ als Beweis dafür nehmen, daß 100 Parallelogramme, so zusammengesetzt, einen ge
 
 ### [Ts-222](/ts-222/#46.2) <span class="fac">[46\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/46.webp)</span>
 
-<span class="series-number">62</span> ![](../graphics/222,46.svg)
+<span class="series-number">62</span> <img class="math math-block math-drawing" src="../math/ts-222-46-groups.svg" alt="(∣∣∣) (∣∣)" style="display:block;width:5.600em;height:2.550em">
 
 Hier haben wir etwas, was unerbittlich ausschaut. Und doch: ‘unerbittlich’ kann es nur in seinen Folgen sein! Denn sonst ist es nur ein Bild. Worin besteht denn die Fernwirkung – wie man's nennen könnte – dieses Diagramms?
 
@@ -352,7 +354,7 @@ Hier haben wir etwas, was unerbittlich ausschaut. Und doch: ‘unerbittlich’ k
 
 ### [Ts-222](/ts-222/#46.4+47.1) <span class="fac">[46\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/46.webp),[47\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/47.webp)</span>
 
-<span class="series-number">64</span> ‘Wenn ich _fünf_ habe, so habe ich _drei_, und _zwei_.’ ‒ ‒ Aber woher weiß ich, daß ich fünf habe? – Nun, wenn es so ❘ ❘ ❘ ❘ ❘ ausschaut. – Und ist es auch gewiß, daß, wenn es _so_ ausschaut, ich es immer in _solche_ Gruppen zerlegen kann? Es ist Tatsache, daß wir das folgende Spiel spielen können: Ich lehre Einen, wie eine Zweier-, Dreier-, Vierer-, Fünfergruppe aussieht, und ich lehre ihn, Striche einander eins-zu-eins zuzuordnen; dann lasse ich ihn immer je zweimal den Befehl ausführen: ‘Zeichne eine Fünfergruppe” – und dann den Befehl: “Ordne die beiden Gruppen einander zu”; da zeigt es sich, daß er, so gut wie _immer_, die Striche restlos einander zuordnet. Oder auch: es ist Tatsache, daß ich bei der eins-zu-eins Zuordnung dessen, was ich als Fünfergruppen hinzeichne, _so gut wie nie_ in Schwierigkeiten komme.
+<span class="series-number">64</span> ‘Wenn ich _fünf_ habe, so habe ich _drei_, und _zwei_.’ ‒ ‒ Aber woher weiß ich, daß ich fünf habe? – Nun, wenn es so ❘ ❘ ❘ ❘ ❘ ausschaut. – Und ist es auch gewiß, daß, wenn es _so_ ausschaut, ich es immer in _solche_ Gruppen zerlegen kann? Es ist Tatsache, daß wir das folgende Spiel spielen können: Ich lehre Einen, wie eine Zweier-, Dreier-, Vierer-, Fünfergruppe aussieht, und ich lehre ihn, Striche einander eins-zu-eins zuzuordnen; dann lasse ich ihn immer je zweimal den Befehl ausführen: ‘Zeichne eine Fünfergruppe” – und dann den Befehl: “Ordne die beiden Gruppen einander zu”; da zeigt es sich, daß er, so gut wie _immer_, die Striche restlos einander zuordnet. Oder auch: es ist Tatsache, daß ich bei der eins-zu-eins Zuordnung dessen, was ich als Fünfergruppen hinzeichne, _so gut wie nie_ in Schwierigkeiten komme.
 
 ### [Ts-222](/ts-222/#47.2) <span class="fac">[47\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/47.webp)</span>
 
@@ -410,11 +412,23 @@ Sie zeigt doch auch, daß zwei solche Stücke ein Rechteck geben. “Aber das is
 
 ### [Ts-222](/ts-222/#56.2+57.1+58.1) <span class="fac">[56\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/56.webp),[57\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/57.webp),[58\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/58.webp)</span>
 
-<span class="series-number">76</span> Denk Dir, man sagte: wir entfalten die Eigenschaften eines Polygons indem wir je 3 Seiten durch eine Diagonale zusammennehmen. Es zeigt sich mir dann als 15-Eck. Will ich sagen: ich habe eine Eigenschaft des 15-Ecks entfaltet? Nein. Ich will sagen, ich habe eine Eigenschaft dieses (hier gezeichneten) Vielecks entfaltet. Ich weiß jetzt daß hier ein Trick besteht. Früher wußte ich's nicht. Ist dies ein Experiment? Es zeigt mir etwa, was für ein Fehler jetzt da steht. Man kann, was ich getan habe, ein Experiment des Zählens nennen. Ja, wie aber, wenn ich so einen Versuch an einem Fünfeck anstelle, das ich ja schon übersehen kann? – Nun, nehmen wir einen Augenblick an, ich könnte es nicht übersehen, – was (z.B.) geschehen kann, wenn es sehr groß ist, und ich zu nahe bin. Dann wäre das Ziehen der Diagonalen ein Mittel, um mich davon zu überzeugen, daß das ein Fünfeck ist. Hab ich gezeigt daß hier ein 5-Eck steht, & war es nur überflüssig? [Meterstab] Ich könnte wieder sagen, ich habe die Eigenschaften des Polygons, das da gezeichnet ist, entfaltet. – Kann ich es nun übersehen, dann kann sich doch _daran_ nichts ändern. Es war etwa überflüssig, diese Eigenschaft zu entfalten, wie es überflüssig ist, zwei Äpfel, die vor mir liegen, zu zählen. Soll ich nun sagen: “es war wieder ein Experiment, aber ich war des Ausgangs sicher”? Aber was ist hier der Ausgang? Aber bin ich des Ausgangs in der Weise sicher, wie des Ausgangs der Elektrolyse einer Wassermenge? Nein, sondern anders! Ergäbe die Elektrolyse der Flüssigkeit nicht H<sub>2</sub>O, so würde ich mich für närrisch halten, oder sagen, ich wisse jetzt überhaupt nicht mehr, was ich sagen soll. Sehe ich noch wieviele Striche da stehen wenn ich auf diesen Strich zeige & sage “_Eins_” (ihn also zähle). Denk Dir, ich sagte: “Ja, hier steht ein Quadrat – aber schauen wir noch nach, ob es durch eine Diagonale in zwei Dreiecke zerlegt wird!” Ich ziehe sie dann und sage: “Ja, hier haben wir zwei Dreiecke.” Da würde man mich fragen: Hast Du denn nicht _gesehen_, daß es in zwei Dreiecke zerlegt werden kann? Bist Du erst jetzt überzeugt, daß hier ein Viereck steht; und warum traust Du jetzt Deinen Augen mehr als früher?
+<span class="series-number">76</span> Denk Dir, man sagte: wir entfalten die Eigenschaften eines Polygons indem wir je 3 Seiten durch eine Diagonale zusammennehmen. Es zeigt sich mir dann als 15-Eck. Will ich sagen: ich habe eine Eigenschaft des 15-Ecks entfaltet? Nein. Ich will sagen, ich habe eine Eigenschaft dieses (hier gezeichneten) Vielecks entfaltet. Ich weiß jetzt daß hier ein Trick besteht. Früher wußte ich's nicht.
+
+Ist dies ein Experiment? Es zeigt mir etwa, was für ein Fehler jetzt da steht. Man kann, was ich getan habe, ein Experiment des Zählens nennen.
+
+Ja, wie aber, wenn ich so einen Versuch an einem Fünfeck anstelle, das ich ja schon übersehen kann? – Nun, nehmen wir einen Augenblick an, ich könnte es nicht übersehen, – was (z.B.) geschehen kann, wenn es sehr groß ist, und ich zu nahe bin. Dann wäre das Ziehen der Diagonalen ein Mittel, um mich davon zu überzeugen, daß das ein Fünfeck ist.\
+Hab ich gezeigt daß hier ein 5-Eck steht, & war es nur überflüssig? [Meterstab] Ich könnte wieder sagen, ich habe die Eigenschaften des Polygons, das da gezeichnet ist, entfaltet. – Kann ich es nun übersehen, dann kann sich doch _daran_ nichts ändern. Es war etwa überflüssig, diese Eigenschaft zu entfalten, wie es überflüssig ist, zwei Äpfel, die vor mir liegen, zu zählen.
+
+Soll ich nun sagen: “es war wieder ein Experiment, aber ich war des Ausgangs sicher”? Aber was ist hier der Ausgang? Aber bin ich des Ausgangs in der Weise sicher, wie des Ausgangs der Elektrolyse einer Wassermenge? Nein, sondern anders! Ergäbe die Elektrolyse der Flüssigkeit nicht H<sub>2</sub>O, so würde ich mich nicht für närrisch halten, oder sagen, ich wisse jetzt überhaupt nicht mehr, was ich sagen soll.\
+Sehe ich noch wieviele Striche da stehen wenn ich auf diesen Strich zeige & sage “_Eins_” (ihn also zähle).
+
+Denk Dir, ich sagte: “Ja, hier steht ein Quadrat – aber schauen wir noch nach, ob es durch eine Diagonale in zwei Dreiecke zerlegt wird!” Ich ziehe sie dann und sage: “Ja, hier haben wir zwei Dreiecke.” Da würde man mich fragen: Hast Du denn nicht _gesehen_, daß es in zwei Dreiecke zerlegt werden kann? Bist Du erst jetzt überzeugt, daß hier ein Viereck steht; und warum traust Du jetzt Deinen Augen mehr als früher?
 
 ### [Ts-222](/ts-222/#58.2) <span class="fac">[58\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/58.webp)</span>
 
-<span class="series-number">77</span> \* Aufgaben: Zahl der Töne, die innere Eigenschaft einer Melodie; Zahl der Blätter, – äußere Eigenschaft eines Baumes. Wie hängt das mit der Identität des Begriffes zusammen? *Ramsey
+<span class="series-number">77</span> \* Aufgaben: Zahl der Töne, die innere Eigenschaft einer Melodie; Zahl der Blätter, – äußere Eigenschaft eines Baumes. Wie hängt das mit der Identität des Begriffes zusammen?
+
+\* Ramsey
 
 ### [Ts-222](/ts-222/#59.1) <span class="fac">[59\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/59.webp)</span>
 
@@ -492,7 +506,7 @@ Sie zeigt doch auch, daß zwei solche Stücke ein Rechteck geben. “Aber das is
 
 <span class="series-number">96</span> Prüfe den Satz: Ich schrieb einmal, es sei keine _Erfahrungstatsache_: daß die Tangente einer visuellen Kurve ein Stück mit dieser gemeinsam läuft; und wenn dies eine Figur zeige, so nicht als das Resultat eines Experiments.
 
-![](../graphics/222,71.svg)
+<img class="math math-block math-drawing" src="../math/ts-222-71-tangent.svg" alt="Tangente / tangent" style="display:block;width:16.000em;height:5.300em">
 
 Man könnte auch sagen: Du siehst hier, daß Stücke einer kontinuierlichen visuellen Kurve gerade sind. – Aber sollte ich nicht sagen: – “Das nennst Du doch eine ‘Kurve’. – Und nennst Du dieses Stückchen nun ‘krumm’ oder ‘gerade’? – Das nennst Du doch eine ‘Gerade’, und sie enthält dieses Stück.” Aber warum sollte man nicht für visuelle Strecken einer Kurve, die allein keine Krümmung zeigen, einen neuen Namen gebrauchen? “Das Experiment des Ziehens dieser Linien hat doch gezeigt, daß sie sich nicht in einem _Punkt_ berühren.” – Daß _sie_ sich nicht in einem Punkt berühren? Wie sind ‘_sie_’ definiert? Oder: kannst Du mir ein Bild davon zeigen, wie es ist, wenn sie sich ‘in einem Punkt berühren’? Denn warum soll ich nicht einfach sagen: das Experiment hat ergeben, daß sie – nämlich eine krumme und eine gerade Linie – einander _berühren?_ Denn ist dies _nicht_, was ich “Berührung” solcher Linien nenne?
 
@@ -510,15 +524,17 @@ Man könnte auch sagen: Du siehst hier, daß Stücke einer kontinuierlichen visu
 
 ![](../graphics/222,72-2.svg)
 
-krumm ist”? – Da wäre zu sagen, daß hier die Worte “diese Linie”, den auf dem Papier gezogenen _Strich_ bedeuten. Man kann ja tatsächlich den Versuch anstellen und diesen Strich verschiedenen Menschen zeigen, und fragen: “was siehst Du; eine gerade, oder eine krumme Linie?” – Bemerkung über Identität Wenn aber jemand sagte: “Ich stelle mir jetzt eine krumme Linie vor”, und wir ihm darauf sagen: “Da siehst Du also, daß diese Linie eine krumme ist” – was für einen Sinn hätte das? Nun kann man aber auch sagen: “Ich stelle mir einen Kreis vor aus schwarzen und weißen Stücken, eines ist groß, gekrümmt, die folgenden werden immer kleiner, das sechste ist schon gerade.” Wo liegt hier das Experiment? In der Vorstellung kann ich rechnen, aber nicht experimentieren.
+krumm ist”? – Da wäre zu sagen, daß hier die Worte “diese Linie”, den auf dem Papier gezogenen _Strich_ bedeuten. Man kann ja tatsächlich den Versuch anstellen und diesen Strich verschiedenen Menschen zeigen, und fragen: “was siehst Du; eine gerade, oder eine krumme Linie?”
+
+– Bemerkung über Identität
+
+Wenn aber jemand sagte: “Ich stelle mir jetzt eine krumme Linie vor”, und wir ihm darauf sagen: “Da siehst Du also, daß diese Linie eine krumme ist” – was für einen Sinn hätte das? Nun kann man aber auch sagen: “Ich stelle mir einen Kreis vor aus schwarzen und weißen Stücken, eines ist groß, gekrümmt, die folgenden werden immer kleiner, das sechste ist schon gerade.” Wo liegt hier das Experiment? In der Vorstellung kann ich rechnen, aber nicht experimentieren.
 
 ### [Ts-222](/ts-222/#73.1+74.1) <span class="fac">[73\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/73.webp),[74\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/74.webp)</span>
 
-<span class="series-number">99</span> 220 Was ist die charakteristische Verwendung des Vorgangs der Ableitung als _Rechnung_ – im Gegensatz zur Verwendung des Vorgangs als Experiment? Wir betrachten die Berechnung als Demonstration einer _internen Eigenschaft_ (eine Eigenschaft des _Wesens_) der Strukturen. Aber was heißt das? Als Urbild der ‘internen Eigenschaft’ könnte dieses dienen:
+<span class="series-number">99</span> Was ist die charakteristische Verwendung des Vorgangs der Ableitung als _Rechnung_ – im Gegensatz zur Verwendung des Vorgangs als Experiment? Wir betrachten die Berechnung als Demonstration einer _internen Eigenschaft_ (eine Eigenschaft des _Wesens_) der Strukturen. Aber was heißt das? Als Urbild der ‘internen Eigenschaft’ könnte dieses dienen:
 
-![](../graphics/222,73.svg)
-
-10 = 3 × 3 + 1
+<img class="graphic graphic-inline" src="../graphics/222,73.svg" alt="" style="width:10.400em;height:5.029em;vertical-align:-2.234em">  10 = 3 × 3 + 1
 
 Wenn ich nun sage: 10 Striche bestehen notwendig aus 3 mal 3 Strichen und einem Strich – das heißt doch nicht: wenn 10 Striche dastehen, so stehen immer die Ziffern und Bogen rund herum. – Setze ich sie aber zu den Strichen hinzu, so sage ich, ich demonstrierte nur das Wesen jener Gruppe von Strichen. – Aber bist Du sicher, daß sich die Gruppe beim Dazuschreiben jener Zeichen nicht verändert hat? – “Ich weiß nicht; aber _eine_ bestimmte Zahl von Strichen stand da; und wenn nicht 10, so eine andre und dann hatte die eben andre Eigenschaften. –”
 
@@ -600,13 +616,21 @@ Wieviele Regeln immer Du mir angibst – ich gebe Dir eine Regel, die _meine_ Ve
 
 ### [Ts-222](/ts-222/#90.1) <span class="fac">[90\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/90.webp)</span>
 
-<span class="series-number">117</span> Inwiefern ist das logische Argument ein Zwang? “Du gibst doch _das_ zu, – und _das_ zu; dann mußt du auch _das_ zugeben!” Das ist die Art, jemanden zu zwingen. D.h., man kann so tatsächlich Menschen zwingen, etwas zuzugeben. – Nicht anders, als wie man Einen etwa dazu zwingen kann, dorthin zu gehen, indem man gebietend mit dem Finger dorthin zeigt. Siehe Gesetz unerbittlich Denke, ich zeige in so einem Fall mit zwei Fingern zugleich in zwei verschiedenen Richtungen und stelle es damit dem Andern frei, in welcher der beiden Richtungen er gehen will – ein andermal zeige ich nur in _einer_ Richtung; so kann man das auch so ausdrücken: mein erster Befehl habe ihn nicht gezwungen, in _einer_ Richtung zu gehen, wohl aber der zweite. Das ist aber eine Aussage, die angeben soll, welcher Art meine Befehle waren; aber nicht, in welcher Art sie wirken, ob sie den und den tatsächlich zwingen, d.h., ob er ihnen gehorcht.
+<span class="series-number">117</span> Inwiefern ist das logische Argument ein Zwang? “Du gibst doch _das_ zu, – und _das_ zu; dann mußt du auch _das_ zugeben!” Das ist die Art, jemanden zu zwingen. D.h., man kann so tatsächlich Menschen zwingen, etwas zuzugeben. – Nicht anders, als wie man Einen etwa dazu zwingen kann, dorthin zu gehen, indem man gebietend mit dem Finger dorthin zeigt.
+
+Siehe Gesetz unerbittlich
+
+Denke, ich zeige in so einem Fall mit zwei Fingern zugleich in zwei verschiedenen Richtungen und stelle es damit dem Andern frei, in welcher der beiden Richtungen er gehen will – ein andermal zeige ich nur in _einer_ Richtung; so kann man das auch so ausdrücken: mein erster Befehl habe ihn nicht gezwungen, in _einer_ Richtung zu gehen, wohl aber der zweite. Das ist aber eine Aussage, die angeben soll, welcher Art meine Befehle waren; aber nicht, in welcher Art sie wirken, ob sie den und den tatsächlich zwingen, d.h., ob er ihnen gehorcht.
 
 ### [Ts-222](/ts-222/#91.1+92.1) <span class="fac">[91\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/91.webp),[92\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/92.webp)</span>
 
-<span class="series-number">118</span> Es schien zuerst, als sollten diese Überlegungen zeigen, daß, ‘was ein logischer Zwang zu sein scheint, in Wirklichkeit nur ein psychologischer ist’ – und da fragte es sich doch: kenne ich also beide Arten des Zwanges?! – Denke Dir, es würde der Ausdruck gebraucht: “Das Gesetz § ‥‥ bestraft den Mörder mit dem Tode.” Das könnte doch nur heißen, dieses Gesetz laute: u.s.w. Jene Form des Ausdrucks aber könnte sich uns aufdrängen, weil das Gesetz Mittel ist, wenn der Schuldige der Bestrafung zugeführt wird. – Nun reden wir von ‘Unerbittlichkeit’ bei denen, die jemand bestrafen. Da könnte es uns einfallen, zu sagen:das Gesetz ist _unerbittlich_– die Menschen können den Schuldigen laufen lassen, das Gesetz richtet ihn hin.” (Ja auch: “das Gesetz richtet ihn _immer_ hin”.) – Wozu ist so eine Ausdrucksform zu gebrauchen? – Zunächst sagt dieser Satz ja nur, im Gesetz stehe das und das, und die Menschen richten sich manchmal nicht danach. Dann aber zeigt er doch das Bild des einen unerbittlichen – und vieler laxer Richter. Er dient darum als Ausdruck des Respekts vor dem Gesetz. Endlich aber kann man die Ausdrucksform auch so gebrauchen, daß man ein Gesetz ‘unerbittlich’ nennt, wenn es eine Möglichkeit der Begnadigung nicht vorsieht, und im entgegengesetzten Fall etwa ‘einsichtig’. Bemerkung: “‥‥ die Wellen der Sprache ‥․”
+<span class="series-number">118</span> Es schien zuerst, als sollten diese Überlegungen zeigen, daß, ‘was ein logischer Zwang zu sein scheint, in Wirklichkeit nur ein psychologischer ist’ – und da fragte es sich doch: kenne ich also beide Arten des Zwanges?! – Denke Dir, es würde der Ausdruck gebraucht: “Das Gesetz § ‥‥ bestraft den Mörder mit dem Tode.” Das könnte doch nur heißen, dieses Gesetz laute: u.s.w. Jene Form des Ausdrucks aber könnte sich uns aufdrängen, weil das Gesetz Mittel ist, wenn der Schuldige der Bestrafung zugeführt wird. – Nun reden wir von ‘Unerbittlichkeit’ bei denen, die jemand bestrafen. Da könnte es uns einfallen, zu sagen: “das Gesetz ist _unerbittlich_ – die Menschen können den Schuldigen laufen lassen, das Gesetz richtet ihn hin.” (Ja auch: “das Gesetz richtet ihn _immer_ hin”.) – Wozu ist so eine Ausdrucksform zu gebrauchen? – Zunächst sagt dieser Satz ja nur, im Gesetz stehe das und das, und die Menschen richten sich manchmal nicht danach. Dann aber zeigt er doch das Bild des einen unerbittlichen – und vieler laxer Richter. Er dient darum als Ausdruck des Respekts vor dem Gesetz. Endlich aber kann man die Ausdrucksform auch so gebrauchen, daß man ein Gesetz ‘unerbittlich’ nennt, wenn es eine Möglichkeit der Begnadigung nicht vorsieht, und im entgegengesetzten Fall etwa ‘einsichtig’.
 
-Siehe Bemerkungen gegen das Ende, Bd. XIII Wir reden nun von der ‘Unerbittlichkeit’ der Logik; und denken uns die logischen Gesetze unerbittlich, unerbittlicher noch, als die Naturgesetze. Wir machen nun darauf aufmerksam, wie das Wort “unerbittlich” auf mehrerlei Weise angewendet wird. Es entsprechen unsern logischen Gesetzen sehr allgemeine Tatsachen der täglichen Erfahrung. Es sind die, die es uns möglich machen, jene Gesetze immer wieder auf einfache Weise (mit Tinte auf Papier z.B.) zu demonstrieren. Sie sind zu vergleichen mit jenen Tatsachen, welche die Messung mit dem Metermaß leicht ausführbar und nützlich machen. Das legt den Gebrauch gerade dieser Schlußgesetze nahe, und nun sind _wir_ unerbittlich in der Anwendung dieser Gesetze. Weil wir ‘_messen_’; und es gehört zum Messen, daß Alle das gleiche Maß haben. Außerdem aber kann man unerbittliche, d.h. _eindeutige_, von nichteindeutigen Schlußregeln unterscheiden, ich meine von solchen, die uns eine Alternative freistellen.
+Bemerkung: “‥‥ die Wellen der Sprache ‥․”
+
+Siehe Bemerkungen gegen das Ende, Bd. XIII
+
+Wir reden nun von der ‘Unerbittlichkeit’ der Logik; und denken uns die logischen Gesetze unerbittlich, unerbittlicher noch, als die Naturgesetze. Wir machen nun darauf aufmerksam, wie das Wort “unerbittlich” auf mehrerlei Weise angewendet wird. Es entsprechen unsern logischen Gesetzen sehr allgemeine Tatsachen der täglichen Erfahrung. Es sind die, die es uns möglich machen, jene Gesetze immer wieder auf einfache Weise (mit Tinte auf Papier z.B.) zu demonstrieren. Sie sind zu vergleichen mit jenen Tatsachen, welche die Messung mit dem Metermaß leicht ausführbar und nützlich machen. Das legt den Gebrauch gerade dieser Schlußgesetze nahe, und nun sind _wir_ unerbittlich in der Anwendung dieser Gesetze. Weil wir ‘_messen_’; und es gehört zum Messen, daß Alle das gleiche Maß haben. Außerdem aber kann man unerbittliche, d.h. _eindeutige_, von nichteindeutigen Schlußregeln unterscheiden, ich meine von solchen, die uns eine Alternative freistellen.
 
 ### [Ts-222](/ts-222/#93.1) <span class="fac">[93\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/93.webp)</span>
 
@@ -634,7 +658,7 @@ Denk Dir ein Material härter und fester als irgend ein anderes. Aber wenn man e
 
 ### [Ts-222](/ts-222/#100.3) <span class="fac">[100\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/100.webp)</span>
 
-<span class="series-number">124</span> Du hast kein Vorbild dieser übermäßigen Tatsache, aber Du wirst dazu verführt, einen _ÜberAusdruck_ zu gebrauchen. [→ Siehe “Ist es eine Verwechslung?”]
+<span class="series-number">124</span> Du hast kein Vorbild dieser übermäßigen Tatsache, aber Du wirst dazu verführt, einen _Über-Ausdruck_ zu gebrauchen. [→ Siehe “Ist es eine Verwechslung?”]
 
 ### [Ts-222](/ts-222/#100.4+101.1+102.1) <span class="fac">[100\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/100.webp),[101\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/101.webp),[102\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/102.webp)</span>
 
@@ -642,7 +666,7 @@ Denk Dir ein Material härter und fester als irgend ein anderes. Aber wenn man e
 
 ### [Ts-222](/ts-222/#102.1+103.1) <span class="fac">[102\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/102.webp),[103\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/103.webp)</span>
 
-<span class="series-number">126</span> “Aber ich meine nicht, daß, was ich jetzt (beim Erfassen) tue, die künftige Verwendung _kausal_ und erfahrungsgemäß bestimmt, sondern daß, in einer _seltsamen_ Weise diese Verwendung selbst in irgendeinem Sinne, gegenwärtig ist.” – Aber ‘in *irgend*einem Sinne’ ist sie es ja! (Wir sagen ja auch: “die Ereignisse der vergangenen Jahre sind mir gegenwärtig”.) Eigentlich ist an dem, was Du sagst, falsch nur der Ausdruck: “in seltsamer Weise”. Das Übrige ist richtig; und seltsam erscheint der Satz nur, wenn man sich zu ihm ein anderes Sprachspiel vorstellt, als das, worin wir ihn tatsächlich verwenden. (Jemand sagte mir, er habe sich als Kind darüber gewundert, wie denn der Schneider _‘ein Kleid nähe’_ – er dachte, dies heiße, es werde durch _bloßes_ Nähen ein Kleid erzeugt, indem nämlich Faden an Faden genäht würde.)
+<span class="series-number">126</span> “Aber ich meine nicht, daß, was ich jetzt (beim Erfassen) tue, die künftige Verwendung _kausal_ und erfahrungsmäßig bestimmt, sondern daß, in einer _seltsamen_ Weise diese Verwendung selbst in irgendeinem Sinne, gegenwärtig ist.” – Aber ‘in *irgend*einem Sinne’ ist sie es ja! (Wir sagen ja auch: “die Ereignisse der vergangenen Jahre sind mir gegenwärtig”.) Eigentlich ist an dem, was Du sagst, falsch nur der Ausdruck: “in seltsamer Weise”. Das Übrige ist richtig; und seltsam erscheint der Satz nur, wenn man sich zu ihm ein anderes Sprachspiel vorstellt, als das, worin wir ihn tatsächlich verwenden. (Jemand sagte mir, er habe sich als Kind darüber gewundert, wie denn der Schneider _‘ein Kleid nähe’_ – er dachte, dies heiße, es werde durch _bloßes_ Nähen ein Kleid erzeugt, indem nämlich Faden an Faden genäht würde.)
 
 ### [Ts-222](/ts-222/#103.2) <span class="fac">[103\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/103.webp)</span>
 
@@ -688,7 +712,7 @@ Siehe auch S. 173
 
 ### [Ts-222](/ts-222/#110.2) <span class="fac">[110\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/110.webp)</span>
 
-<span class="series-number">137</span> Denke, jemand würde so behext, daß er rechnete: <img class="graphic graphic-inline" src="../graphics/222,110.svg" alt="" style="width:6.275em;height:2.527em;vertical-align:-0.640em;margin:-0.406em 0 -0.401em"> also 4 × 3 + 2 = 10
+<span class="series-number">137</span> Denke, jemand würde so behext, daß er rechnete: <img class="graphic graphic-inline" src="../graphics/222,110.svg" alt="" style="width:6.275em;height:2.527em;vertical-align:-0.640em;margin:-0.406em 0 -0.401em"> also 4 × 3 + 2 = 10
 
 Nun soll er seine Rechnung anwenden. Er nimmt viermal 3 Nüsse und noch 2, und verteilt sie unter 10 Leute; und jeder erhält _eine_ Nuß: denn er teilt sie, den Bögen der Rechnung entsprechend, aus und so oft er Einem eine zweite Nuß gibt, ist sie verschwunden.
 
@@ -748,7 +772,7 @@ Widerspruch
 
 ### [Ts-222](/ts-222/#118.4) <span class="fac">[118\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/118.webp)</span>
 
-<span class="series-number">151</span> (Eine Gesellschaft, die so handelt, würde uns vielleicht an die “Klugen Leute” in dem Märchen erinnern.) [→ [Der Satz S. 173 “Die Logik ‥‥․” könnte vielleicht hierher kommen] ]
+<span class="series-number">151</span> (Eine Gesellschaft, die so handelt, würde uns vielleicht an die “Klugen Leute” in dem Märchen erinnern.) [→ [Der Satz S. 173 “Die Logik ‥‥․” könnte vielleicht hierher kommen]]
 
 ### [Ts-222](/ts-222/#118.3) <span class="fac">[118\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/118.webp)</span>
 
@@ -764,7 +788,9 @@ Widerspruch
 
 ### [Ts-222](/ts-222/#122.1) <span class="fac">[122\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/122.webp)</span>
 
-<span class="series-number">155</span> Wäre es möglich, daß Leute heute eine unsrer Berechnungen durchgingen und von den Schlüssen befriedigt wären, morgen aber ganz andere Schlüsse ziehen wollen, und einen andern Tag wieder andere? Ja, kann man sich nicht denken, daß dies mit einer _Gesetzmäßigkeit_ so geschähe; daß, wenn er einmal _diesen_ Übergang macht, er ‘_eben darum_’ das nächste Mal einen andern macht, und darum (etwa) das nächste Mal wieder den ersten? (Ähnlich, wie wenn in einer Sprache die Farbe, die einmal “rot” genannt wird, darum beim nächsten Male anders genannt würde und beim übernächsten wieder “rot”, u.s.f.; dies könnte Menschen so natürlich sein. Man könnte es ein Bedürfnis nach Abwechslung nennen.) Sind unsere Schlußgesetze ewig & unveränderlich?
+<span class="series-number">155</span> Wäre es möglich, daß Leute heute eine unsrer Berechnungen durchgingen und von den Schlüssen befriedigt wären, morgen aber ganz andere Schlüsse ziehen wollen, und einen andern Tag wieder andere? Ja, kann man sich nicht denken, daß dies mit einer _Gesetzmäßigkeit_ so geschähe; daß, wenn er einmal _diesen_ Übergang macht, er ‘_eben darum_’ das nächste Mal einen andern macht, und darum (etwa) das nächste Mal wieder den ersten? (Ähnlich, wie wenn in einer Sprache die Farbe, die einmal “rot” genannt wird, darum beim nächsten Male anders genannt würde und beim übernächsten wieder “rot”, u.s.f.; dies könnte Menschen so natürlich sein. Man könnte es ein Bedürfnis nach Abwechslung nennen.)
+
+Sind unsere Schlußgesetze ewig & unveränderlich?
 
 ### [Ts-222](/ts-222/#124.1+125.1) <span class="fac">[124\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/124.webp),[125\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/125.webp)</span>
 
@@ -832,13 +858,13 @@ Mathematik unter den Urmaßen niedergelegt
 
 ### [Ts-222](/ts-222/#134.5+135.1) <span class="fac">[134\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/134.webp),[135\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/135.webp)</span>
 
-<span class="series-number">169</span> Erfahrung lehrt, daß beim Auszählen, wenn wir die Finger einer Hand brauchen, oder irgend eine Gruppe von Dingen, die so ❘ ❘ ❘ ❘ ❘ ausschaut, und an ihnen abzählen: Ich, Du, Ich, Du, etc. das erste Wort auch das letzte ist. “Aber _muß_ es denn nicht so sein?” ‒ ‒ Ist es denn so unvorstellbar, daß Einer die Gruppe ❘ ❘ ❘ ❘ ❘ (z.B.) als Gruppe ❘ ❘ ❘❘ ❘ ❘ sieht, in der die beiden Mittelstriche verschmolzen sind und dementsprechend den Mittelstrich zweimal zählt. (Ja, das Gewöhnliche ist es nicht. –)
+<span class="series-number">169</span> Erfahrung lehrt, daß beim Auszählen, wenn wir die Finger einer Hand brauchen, oder irgend eine Gruppe von Dingen, die so ❘ ❘ ❘ ❘ ❘ ausschaut, und an ihnen abzählen: Ich, Du, Ich, Du, etc. das erste Wort auch das letzte ist. “Aber _muß_ es denn nicht so sein?” ‒ ‒ Ist es denn so unvorstellbar, daß Einer die Gruppe ❘ ❘ ❘ ❘ ❘ (z.B.) als Gruppe ❘ ❘ ❘❘ ❘ ❘ sieht, in der die beiden Mittelstriche verschmolzen sind und dementsprechend den Mittelstrich zweimal zählt. (Ja, das Gewöhnliche ist es nicht. –)
 
 ### [Ts-222](/ts-222/#135.2) <span class="fac">[135\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/135.webp)</span>
 
 <span class="series-number">170</span> Wie aber ist es, wenn ich Einen erst darauf aufmerksam mache, daß das Ergebnis des Auszählens durch den Anfang vorausbestimmt ist, und er es nun versteht und sagt: “Ja freilich, – es muß ja so sein!” Was ist das für eine Erkenntnis? – Er hat sich etwa das Schema aufgezeichnet:
 
-<img class="math math-block" src="../math/2a000a7e0eb88bbd.svg" alt="\rule{0pt}{3em}" style="display:block;width:0.016em;height:3.000em">
+<img class="math math-block" src="../math/222,135-1.svg" alt="\rule{0pt}{3em}" style="display:block;width:0.016em;height:3.000em">
 
 Und sein Raisonnement wäre etwa: “Es ist doch _so_, wenn ich auszähle. – Also muß ‥‥‥”
 

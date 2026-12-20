@@ -9,15 +9,15 @@ COVERS_FONT_DIR ?= ../../../sangbleu/web files
 # resolves SangBleu via fontconfig (headless Linux rejects @font-face file:// rules).
 COVERS_FLAGS ?=
 
-# Hugo environment for the `quick` and `serve` targets. Defaults to staging (translations
-# visible); set ENV=production to check the production layouts (translations hidden).
+# Hugo environment for the quick and serve targets. Set ENV=production to
+# preview the layouts with the language controls hidden.
 ENV ?= staging
 
-.PHONY: all production staging quick serve deploy content check-fonts viz covers epub pdf graphics fix translate verify check check-render index similar clean
+.PHONY: all production staging quick serve deploy content check-fonts viz covers epub pdf graphics fix translate verify check check-html check-render check-epub index similar clean
 
 # --- Full site builds -------------------------------------------------------
-# Identical asset+content pipeline; only the Hugo environment differs. Production
-# hides the English translations (hugo.IsProduction); staging keeps them visible.
+# Both environments generate the bilingual pages. Production hides the
+# German/English links and the search language switcher.
 
 all: production
 
@@ -31,13 +31,11 @@ staging: check-fonts viz covers epub pdf content
 # Both assume the generated assets (viz, covers, epub, pdf, graphics-cropped) already
 # exist from a prior full build — they only rebuild content and re-render Hugo.
 
-# Fast static rebuild into site/public. Staging by default (translations visible);
-# `make quick ENV=production` re-renders the production layouts (translations hidden).
+# Fast static rebuild into site/public. Staging by default.
 quick: content
 	hugo -s site -e $(ENV)
 
-# Live preview with auto-reload. Staging by default (translations visible);
-# `make serve ENV=production` previews the production layouts (translations hidden).
+# Live preview with auto-reload. Staging by default.
 # Loads the git-ignored repo-root .env (the same file `make index` uses) and maps its
 # MEILI_* values onto the HUGO_PARAMS_* names Hugo reads, so the /search page works locally
 # without exporting anything by hand. Only the read-only search key reaches Hugo.
@@ -97,7 +95,7 @@ graphics:
 
 # --- Translation pipeline ---------------------------------------------------
 
-# Apply mechanical fixes to translations (prefix/suffix changes only, no LLM)
+# Sync image overrides, headings and mechanical fixes, then assemble works (no LLM).
 fix:
 	cd tools/translate && cargo run --release -- translate --auto-fix-only
 
@@ -108,10 +106,10 @@ translate:
 verify:
 	cd tools/translate && cargo run --release -- verify
 
-# Build-broken gate: fail if English translations are missing, stale (German changed
-# since the translation was last committed), or fail quality verification. Read-only,
-# no LLM. Requires full git history. Docs with no md-en/ file at all are skipped.
-check:
+# Check HTML, image references, work selections and assembly, and translation quality.
+# Exact reviewed pairs replace only the Git staleness check. Missing English remarks
+# are checked within translated documents. Read-only, no LLM, needs full Git history.
+check: check-html
 	cd tools/translate && cargo run --release -- check
 
 # --- Misc -------------------------------------------------------------------
@@ -123,11 +121,26 @@ similar:
 	cd tools/similar && cargo run --release
 
 
-# Fail the build on any rendering defect (truncation, emphasis leaking into <math>,
-# stray <blockquote>). Reads the built site/public; run after `make quick` / `make
-# production` / `make staging`.
+# Check for missing local images, truncation, mangled formulas and stray <blockquote>
+# in site/public after `make quick`, `make production` or `make staging`.
 check-render:
 	python3 tools/verify_render.py
+
+# Fail the build on raw HTML in md/ or md-en/ that isn't in tools/html-whitelist.txt, or that
+# isn't well-formed enough to be copied into the EPUBs' XHTML. Part of `make check`.
+check-html:
+	python3 tools/check_html.py
+
+# Fail the build on any invalid EPUB. pandoc copies the raw HTML of the sources into the
+# EPUB's XHTML unchecked, so HTML-isms there (unclosed <img>, paragraph-spanning <s>, …)
+# yield books that strict readers refuse to open while `make epub` still succeeds. Runs
+# the official validator over every generated EPUB in parallel; set EPUBCHECK to how to
+# invoke it (e.g. `java -jar path/to/epubcheck.jar`; `brew install epubcheck` locally).
+EPUBCHECK ?= epubcheck
+check-epub:
+	@ls epub/*.epub >/dev/null || { echo "No EPUBs in epub/ (run make epub first)"; exit 1; }
+	@ls epub/*.epub | xargs -P "$$(getconf _NPROCESSORS_ONLN)" -I{} \
+		sh -c 'out=$$($(EPUBCHECK) --quiet "{}" 2>&1) || { echo "INVALID: {}"; echo "$$out"; exit 1; }'
 
 # Push every remark to Meilisearch (full atomic reindex via index swap). Reads
 # MEILI_HOST / MEILI_ADMIN_KEY / MEILI_INDEX_PREFIX from the environment or the git-ignored

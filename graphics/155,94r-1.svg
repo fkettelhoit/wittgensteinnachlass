@@ -107,21 +107,9 @@
        id="rect2010" /></defs><g
      inkscape:label="Layer 1"
      inkscape:groupmode="layer"
-     id="layer1"><g
+     id="layer1"><path id="cancellation" d="M 100,140.2 110,156.8" stroke="#000" fill="none" stroke-width="0.22" stroke-opacity="0.62"/><g
        id="g2302"
        transform="translate(30.571732,34.918895)"><path
-         style="fill:none;stroke:#000000;stroke-width:0.3175;stroke-linecap:butt;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1"
-         d="m 74.428267,104.95723 v 17.24775"
-         id="path668" /><path
-         style="fill:none;stroke:#000000;stroke-width:0.3175;stroke-linecap:butt;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1"
-         d="M 69.102413,110.97388 H 79.754122"
-         id="path1225" /><path
-         style="fill:none;stroke:#000000;stroke-width:0.3175;stroke-linecap:butt;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1"
-         d="M 69.102413,115.20782 H 79.754122"
-         id="path1227" /><path
-         style="fill:none;stroke:#000000;stroke-width:0.3175;stroke-linecap:butt;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1"
-         d="M 69.102413,119.44176 H 79.754122"
-         id="path1229" /><path
          style="fill:none;stroke:#000000;stroke-width:0.3175;stroke-linecap:butt;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#marker1675)"
          d="m 72.553172,107.73343 3.207417,9.16406"
          id="path1231"

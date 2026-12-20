@@ -8,9 +8,9 @@
    version="1.1"
    id="svg5"
    inkscape:version="1.2.1 (9c6d41e410, 2022-07-14)"
-   sodipodi:docname="111,125-2.svg"
+   sodipodi:docname="155,17r-2.svg"
    xml:space="preserve"
-   inkscape:export-filename="111,125-2.png"
+   inkscape:export-filename="155,17r-2.png"
    inkscape:export-xdpi="600"
    inkscape:export-ydpi="600"
    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
@@ -20,7 +20,7 @@
    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
    xmlns:cc="http://creativecommons.org/ns#"
    xmlns:dc="http://purl.org/dc/elements/1.1/"><title
-     id="title11">Ms-111,125-2</title><sodipodi:namedview
+     id="title11">Ms-155,17r-2</title><desc>Adapted for Ms-155,17r-2. Restored the radius, letters and angle indications on 17r. Source drawing: Ms-111,125-2. See the original attribution below.</desc><sodipodi:namedview
      id="namedview7"
      pagecolor="#ffffff"
      bordercolor="#111111"
@@ -53,131 +53,19 @@
        id="rect4992" /></defs><g
      inkscape:label="Layer 1"
      inkscape:groupmode="layer"
-     id="layer1"><g
-       id="g5807"
-       transform="translate(0.43583679,14.353404)"><circle
-         style="fill:none;stroke:#000000;stroke-width:0.396875;stroke-miterlimit:2.6"
-         id="path4202"
-         cx="104.56416"
-         cy="135.82625"
-         r="18.971556" /><path
-         style="fill:none;stroke:#000000;stroke-width:0.396875;stroke-linecap:butt;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1"
-         d="M 85.592607,135.82625 H 123.53572"
-         id="path4682"
-         sodipodi:nodetypes="cc" /><path
-         style="fill:none;stroke:#000000;stroke-width:0.396875;stroke-linecap:butt;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1"
-         d="m 99.013869,117.68474 5.550291,18.14151"
-         id="path4693" /><path
-         style="fill:none;stroke:#000000;stroke-width:0.396875;stroke-linecap:butt;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
-         d="m 123.53572,135.82625 -7.29796,-14.95483 -26.241505,12.80585 m -4.403648,2.14898 13.42126,-18.14151 24.521853,18.14151"
-         id="path4695"
-         sodipodi:nodetypes="cccccc" /><path
-         style="fill:none;stroke:#000000;stroke-width:0.3175;stroke-linejoin:round;stroke-miterlimit:2.6;stroke-dasharray:none"
-         id="path4708"
-         sodipodi:type="arc"
-         sodipodi:cx="104.56416"
-         sodipodi:cy="135.82625"
-         sodipodi:rx="3.0306122"
-         sodipodi:ry="3.0306122"
-         sodipodi:start="3.1415927"
-         sodipodi:end="0"
-         sodipodi:arc-type="arc"
-         d="m 101.53355,135.82625 a 3.0306122,3.0306122 0 0 1 3.03061,-3.03061 3.0306122,3.0306122 0 0 1 3.03062,3.03061"
-         sodipodi:open="true" /><path
-         style="fill:none;stroke:#000000;stroke-width:0.3175;stroke-linejoin:round;stroke-miterlimit:2.6;stroke-dasharray:none"
-         id="circle4740"
-         d="m 87.359615,133.36408 a 3.0306122,3.0306122 0 0 1 1.263599,2.4671"
-         sodipodi:type="arc"
-         sodipodi:arc-type="arc"
-         sodipodi:open="true"
-         sodipodi:start="5.3348712"
-         sodipodi:end="0.0016268473"
-         sodipodi:ry="3.0306122"
-         sodipodi:rx="3.0306122"
-         sodipodi:cy="135.82625"
-         sodipodi:cx="85.592606" /><path
-         style="fill:none;stroke:#000000;stroke-width:0.3175;stroke-linejoin:round;stroke-miterlimit:2.6;stroke-dasharray:none"
-         id="circle4744"
-         sodipodi:type="arc"
-         sodipodi:cx="99.01387"
-         sodipodi:cy="117.68475"
-         sodipodi:rx="3.0306122"
-         sodipodi:ry="3.0306122"
-         sodipodi:start="0.63908384"
-         sodipodi:end="2.1879333"
-         sodipodi:open="true"
-         sodipodi:arc-type="arc"
-         d="m 101.44637,119.49239 a 3.0306122,3.0306122 0 0 1 -4.186323,0.66394" /><path
-         style="fill:none;stroke:#000000;stroke-width:0.3175;stroke-linecap:butt;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1"
-         d="m 100.11921,119.24337 0.66478,0.93741 0.71761,1.01189"
-         id="path4746"
-         sodipodi:nodetypes="ccc"
-         inkscape:transform-center-x="-1.796535"
-         inkscape:transform-center-y="2.53328" /><path
-         style="fill:none;stroke:#000000;stroke-width:0.3175;stroke-linejoin:round;stroke-miterlimit:2.6;stroke-dasharray:none"
-         id="circle4748"
-         sodipodi:type="arc"
-         sodipodi:cx="123.53572"
-         sodipodi:cy="135.82625"
-         sodipodi:rx="3.0306122"
-         sodipodi:ry="3.0306122"
-         sodipodi:start="3.1415927"
-         sodipodi:end="3.7687623"
-         sodipodi:arc-type="arc"
-         d="m 120.50511,135.82625 a 3.0306122,3.0306122 0 0 1 0.57675,-1.77853"
-         sodipodi:open="true" /><path
-         style="fill:none;stroke:#000000;stroke-width:0.3175;stroke-linecap:butt;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1"
-         d="m 121.71891,135.23436 -1.09267,-0.35598 -1.1795,-0.38427"
-         id="path4750"
-         sodipodi:nodetypes="ccc"
-         inkscape:transform-center-x="2.952895"
-         inkscape:transform-center-y="-0.962015" /><g
-         id="g4820"
-         inkscape:transform-center-x="0.54299509"
-         inkscape:transform-center-y="3.0585181"><path
-           style="fill:none;stroke:#000000;stroke-width:0.3175;stroke-linecap:butt;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1"
-           d="m 98.966764,119.61795 -0.200933,1.1315 -0.216898,1.22141"
-           id="path4814"
-           sodipodi:nodetypes="ccc"
-           inkscape:transform-center-x="0.5430095"
-           inkscape:transform-center-y="3.057805" /><path
-           style="fill:none;stroke:#000000;stroke-width:0.3175;stroke-linecap:butt;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1"
-           d="m 98.392816,119.51566 -0.200933,1.1315 -0.216898,1.22141"
-           id="path4816"
-           sodipodi:nodetypes="ccc"
-           inkscape:transform-center-x="0.5430095"
-           inkscape:transform-center-y="3.057805" /></g><g
-         id="g4828"
-         inkscape:transform-center-x="-2.7767753"
-         inkscape:transform-center-y="-1.3924639"
-         transform="rotate(-126.69931,96.855493,130.1233)"><path
-           style="fill:none;stroke:#000000;stroke-width:0.3175;stroke-linecap:butt;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1"
-           d="m 98.966764,119.61795 -0.200933,1.1315 -0.216898,1.22141"
-           id="path4824"
-           sodipodi:nodetypes="ccc"
-           inkscape:transform-center-x="0.5430095"
-           inkscape:transform-center-y="3.057805" /><path
-           style="fill:none;stroke:#000000;stroke-width:0.3175;stroke-linecap:butt;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1"
-           d="m 98.392816,119.51566 -0.200933,1.1315 -0.216898,1.22141"
-           id="path4826"
-           sodipodi:nodetypes="ccc"
-           inkscape:transform-center-x="0.5430095"
-           inkscape:transform-center-y="3.057805" /></g><path
-         id="path4853"
-         style="stroke-width:0;stroke-linejoin:round;stroke-miterlimit:2.6"
-         d="m 105.11431,135.82625 a 0.55014575,0.55014575 0 0 1 -0.55015,0.55015 0.55014575,0.55014575 0 0 1 -0.55014,-0.55015 0.55014575,0.55014575 0 0 1 0.55014,-0.55015 0.55014575,0.55014575 0 0 1 0.55015,0.55015 z" /><g
-         aria-label="A"
-         transform="matrix(0.26458333,0,0,0.26458333,9.525,0.66145833)"
-         id="text4984"
-         style="font-size:16px;line-height:1.25;font-family:'TeX Gyre Pagella';-inkscape-font-specification:'TeX Gyre Pagella';white-space:pre;shape-inside:url(#rect4986)"><path style="fill-rule:nonzero;font-family:'TeX Gyre Pagella'"
-           d="M325.9079 437.2101C326.4839 437.1781 327.0759 437.1621 327.6519 437.1621C328.2919 437.1621 328.9479 437.1781 329.5879 437.2101L329.5879 436.7301L328.9959 436.6821C328.4359 436.6341 328.2279 436.5221 328.2279 436.2661C328.2279 436.0581 328.4519 435.3701 328.7879 434.5701L329.2359 433.4981L333.8439 433.4981L334.5799 435.3381C334.8519 436.0101 334.9159 436.2181 334.9159 436.3621C334.9159 436.5381 334.6599 436.6501 334.2599 436.6821L333.5079 436.7301L333.5079 437.2101C334.2439 437.1781 334.9959 437.1621 335.7319 437.1621C336.4039 437.1621 337.0919 437.1781 337.7639 437.2101L337.7639 436.7301L337.2199 436.6821C336.8039 436.6501 336.6279 436.3461 336.0679 435.0501L332.1959 425.9621L331.6839 425.9621C331.6839 425.9621 331.5079 426.5061 330.8999 427.8661L327.3639 435.8981C327.1559 436.3621 326.8519 436.6501 326.4999 436.6821L325.9079 436.7301ZM329.5079 432.8581 331.5399 428.0901 333.5559 432.8581Z"
-           id="path4994" /></g><g
-         aria-label="B"
-         transform="matrix(0.26458333,0,0,0.26458333,30.327865,4.3325521)"
-         id="text4990"
-         style="font-size:16px;line-height:1.25;font-family:'TeX Gyre Pagella';-inkscape-font-specification:'TeX Gyre Pagella';white-space:pre;shape-inside:url(#rect4992)"><path style="fill-rule:nonzero;font-family:'TeX Gyre Pagella'"
-           d="M327.5963 426.5702 328.1722 426.6182C328.9241 426.6823 328.9881 426.7943 328.9881 428.0583L328.9882 435.642C328.9882 436.234 328.8603 436.602 328.6363 436.682L328.2204 436.8419L328.2204 437.2099C328.7963 437.178 329.3882 437.162 329.9641 437.1621C330.6201 437.1622 331.292 437.2103 331.9479 437.2103C333.1317 437.2105 334.1716 436.9226 334.8915 436.3947C335.8354 435.7228 336.3953 434.6349 336.3953 433.515C336.3953 432.699 336.0753 432.043 335.4674 431.6109C334.8594 431.1629 334.3155 431.0188 333.0837 430.9227C333.8676 430.7627 334.2355 430.6188 334.6835 430.3149C335.4513 429.787 335.8513 429.099 335.8513 428.2671C335.8513 426.8591 334.9234 426.091 332.9876 426.0908C332.0277 426.0907 331.0838 426.1386 330.124 426.1385C329.2761 426.1384 328.4442 426.1223 327.5963 426.0902ZM330.5081 436.4102 330.508 431.3703C331.1319 431.3384 331.2759 431.3384 331.5799 431.3385C333.7396 431.3387 334.7475 432.1228 334.7475 433.8348C334.7475 435.5307 333.6437 436.5386 331.7399 436.5383C331.276 436.5383 330.908 436.5062 330.5081 436.4102ZM330.508 430.7464 330.5079 426.8585C330.9239 426.7625 331.2918 426.7306 331.8038 426.7306C333.5155 426.7308 334.2675 427.3069 334.2675 428.6349C334.2675 430.0268 333.3076 430.7787 331.4839 430.7785C331.2119 430.7784 331.0039 430.7784 330.508 430.7464Z"
-           id="path4997" /></g></g></g><metadata
+     id="layer1">
+<g stroke="#000000" fill="none" stroke-linecap="round" stroke-linejoin="round" transform="translate(88.98 131.22) scale(0.18)">
+<circle cx="89" cy="107" r="81" fill="none" stroke-width="1.6"/>
+<path d="M8 107L170 107" stroke-width="1.52" fill="none" />
+<path d="M8 107L137.747 42.311L170 107" stroke-width="1.42" fill="none" />
+<path d="M8 107L46.077 38.308L170 107" stroke-width="1.14" fill="none" />
+<path d="M137.747 42.311L89 107" stroke-width="1.5" fill="none" />
+<circle cx="89" cy="107" r="1.99" fill="currentColor" stroke-width="0"/>
+<path d="M42 107 Q44 101 40 91 M148 107 Q147 96 161 89 M130 54 Q137 62 143 53 M76 107 Q84 86 91 101" stroke-width="1.06" fill="none" />
+<path d="M35.766 31.365C36.336 31.327 36.925 31.308 37.495 31.308C38.521 31.308 39.528 31.365 40.554 31.365C41.466 31.365 42.359 31.156 43.252 30.624C44.753 29.731 45.589 28.439 45.589 26.995C45.589 26.178 45.323 25.551 44.81 25.133C44.316 24.734 43.746 24.563 42.435 24.373C43.518 23.993 43.974 23.746 44.582 23.233C45.437 22.473 45.893 21.599 45.893 20.63C45.893 19.072 44.354 18.16 42.891 18.16C41.941 18.16 40.991 18.217 40.041 18.217C39.072 18.217 38.122 18.198 37.172 18.16L37.115 18.692L38.122 18.73C38.578 18.749 38.787 18.901 38.787 19.243C38.787 19.509 38.711 20.117 38.616 20.687L36.963 30.263C36.906 30.605 36.659 30.738 35.861 30.871ZM38.426 30.529 39.395 24.848H41.01C42.967 24.848 43.917 25.646 43.917 27.299C43.917 29.256 42.53 30.662 40.63 30.662C40.25 30.662 39.699 30.643 39.072 30.586C38.958 30.567 38.73 30.548 38.426 30.529ZM39.509 24.164 40.44 18.958C40.953 18.958 41.447 18.863 41.96 18.863C43.499 18.863 44.259 19.547 44.259 20.972C44.259 22.967 42.853 24.164 40.497 24.164Z" fill="currentColor" stroke="none"/>
+<path d="M134.527 36.368C135.23 36.33 135.952 36.311 136.655 36.311C137.339 36.311 138.023 36.33 138.688 36.368V35.836L137.7 35.779C137.377 35.76 137.111 35.589 137.111 35.418C137.111 35.266 137.225 35.019 137.605 34.373L139.543 31.048H144.217L144.73 34.848C144.749 35.019 144.768 35.171 144.768 35.266C144.768 35.57 144.483 35.741 143.951 35.779L143.115 35.836V36.368C143.894 36.33 144.654 36.311 145.433 36.311C146.212 36.311 146.991 36.33 147.751 36.368V35.836L147.257 35.779C146.364 35.684 146.307 35.646 146.193 34.791L144.54 22.916H143.666L136.579 34.183C135.914 35.247 135.553 35.551 134.907 35.703L134.527 35.798ZM140.018 30.364 143.419 24.892 144.122 30.364Z" fill="currentColor" stroke="none"/>
+</g>
+</g><metadata
      id="metadata9"><rdf:RDF><cc:Work
          rdf:about=""><cc:license
            rdf:resource="http://creativecommons.org/licenses/by/4.0/" /><dc:creator><cc:Agent><dc:title>Michele Lavazza</dc:title></cc:Agent></dc:creator><dc:publisher><cc:Agent><dc:title>Wittgenstein Archives at the University of Bergen</dc:title></cc:Agent></dc:publisher><dc:title>Ms-111,125-2</dc:title><dc:date>2023</dc:date><dc:subject><rdf:Bag><rdf:li>Wittgenstein</rdf:li></rdf:Bag></dc:subject></cc:Work><cc:License

@@ -10,9 +10,9 @@
 
 ### [Ms-117](/ms-117/#97.3+98.1) <span class="fac">[97\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-117/97.webp),[98\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-117/98.webp)</span>
 
-<span class="series-number">1</span> ---
+---
 
-_Ansätze_
+<span class="series-number">1</span> _Ansätze_
 
 In wiefern beweist die Diagonalmethode, daß es eine Zahl gibt die – sagen wir – keine Quadratwurzel ist? –
 
@@ -22,7 +22,7 @@ Es ist natürlich äußerst leicht zu zeigen ‘daß es Zahlen gibt die keine Qu
 
 _[Ansätze]_
 
-Haben wir denn einen allgemeinen Begriff davon, was es heißt: zeigen daß es eine Zahl gibt die keine dieser unendlichen Menge ist? Denken wir, jemand hätte diese Aufgabe erhalten eine Zahl zu nennen die von allen <img class="math math-inline" src="../math/7eac4fe37619112a.svg" alt="\sqrt[2]{n}" style="width:1.276em;height:0.850em;vertical-align:-0.091em"> verschieden ist; er hätte aber vom Diagonalverfahren nichts gewußt & hätte die Zahl ∛2 als Lösung genannt; & gezeigt daß sie keine <img class="math math-inline" src="../math/7eac4fe37619112a.svg" alt="\sqrt[2]{n}" style="width:1.276em;height:0.850em;vertical-align:-0.091em"> ist. – Oder er hätte gesagt: nimm die √2 = 1˙4142 … & subtrahiere 1 von der ersten Dezimale, im übrigen aber sollen die Stellen mit √2 übereinstimmen 1˙3142 … kann keine √n sein.
+Haben wir denn einen allgemeinen Begriff davon, was es heißt: zeigen daß es eine Zahl gibt die keine dieser unendlichen Menge ist? Denken wir, jemand hätte diese Aufgabe erhalten eine Zahl zu nennen die von allen <img class="math math-inline" src="../math/117,98-1.svg" alt="\sqrt[2]{n}" style="width:1.276em;height:0.850em;vertical-align:-0.091em"> verschieden ist; er hätte aber vom Diagonalverfahren nichts gewußt & hätte die Zahl ∛2 als Lösung genannt; & gezeigt daß sie keine <img class="math math-inline" src="../math/117,98-1.svg" alt="\sqrt[2]{n}" style="width:1.276em;height:0.850em;vertical-align:-0.091em"> ist. – Oder er hätte gesagt: nimm die √2 = 1˙4142 … & subtrahiere 1 von der ersten Dezimale, im übrigen aber sollen die Stellen mit √2 übereinstimmen 1˙3142 … kann keine √n sein.
 
 ### [Ms-117](/ms-117/#98.2) <span class="fac">[98\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-117/98.webp)</span>
 
@@ -112,7 +112,7 @@ Hier haben wir eben verschiedene Bilder; & ihnen entsprechen verschiedene Redewe
 
 <span class="series-number">18</span> Die Rechnung selbst ist ja nützlich. Die Aufgabe wäre etwa: Schreibe eine Dezimalzahl an die verschieden ist von den Zahlen:
 
-<img class="math math-block" src="../math/59e84a9bcc30384e.svg" alt="\begin{array}{rlllllll} 0\cdot &amp; 1 &amp; 2 &amp; 4 &amp; 6 &amp; 7 &amp; 9 &amp; 8 \\ 0\cdot &amp; 3 &amp; 4 &amp; 6 &amp; 9 &amp; 8 &amp; 7 &amp; 6 \\ 0\cdot &amp; 0 &amp; 1 &amp; 2 &amp; 7 &amp; 6 &amp; 4 &amp; 9 \\ 0\cdot &amp; 3 &amp; 4 &amp; 2 &amp; 6 &amp; 7 &amp; 9 &amp; 4 \\  &amp; \cdot &amp; \cdot &amp; \cdot &amp; \cdot &amp; \cdot &amp; \cdot &amp; \cdot \end{array}" style="display:block;width:12.280em;height:6.850em">
+<img class="math math-block math-drawing" src="../math/ms-117-108-diagonal.svg" alt="0˙1246798  /  0˙3469876  /  0˙0127649  /  0˙3426794  ╌╌╌╌╌╌" style="display:block;width:7.100em;height:5.500em">
 
 _Man denke sich eine lange Reihe._
 
@@ -196,7 +196,7 @@ Man könnte sagen: Außer den rationalen Punkten befinden sich auf der Zahlenlin
 
 <span class="series-number">35</span> 12.07.1938
 
-‘_Diese Überlegungen können uns dahin führen, zu sagen_, daß <img class="math math-inline math-stacked" src="../math/ee69ccbf63c0d202.svg" alt="{2}^{{ℵ}&#95;{0}}&gt;{ℵ}&#95;{0}" style="width:3.783em;height:1.043em;vertical-align:-0.164em">’. D.h.: wir können die Überlegungen uns dahin führen _lassen_. Oder: Wir können _dies_ sagen, & _dies_ als Grund dafür angeben. Aber wenn wir es nun sagen – was ist weiter damit anzufangen? In welcher Praxis ist dieser Satz _verankert_?
+‘_Diese Überlegungen können uns dahin führen, zu sagen_, daß <img class="math math-inline math-stacked" src="../math/121,41v-1.svg" alt="{2}^{{ℵ}&#95;{0}}&gt;{ℵ}&#95;{0}" style="width:3.783em;height:1.043em;vertical-align:-0.164em">’. D.h.: wir können die Überlegungen uns dahin führen _lassen_. Oder: Wir können _dies_ sagen, & _dies_ als Grund dafür angeben. Aber wenn wir es nun sagen – was ist weiter damit anzufangen? In welcher Praxis ist dieser Satz _verankert_?
 
 Er ist vorläufig ein Stück mathematischen Gerüsts, das in der Luft hängt, so aussieht als wäre es, sagen wir, ein Architrav, aber von nichts getragen wird & nichts trägt.
 
@@ -210,7 +210,7 @@ Er ist vorläufig ein Stück mathematischen Gerüsts, das in der Luft hängt, so
 
 ### [Ms-121](/ms-121/#43r.1+43v.1+44r.1+44v.1) <span class="fac">[43r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-121/43r.webp),[43v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-121/43v.webp),[44r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-121/44r.webp),[44v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-121/44v.webp)</span>
 
-<span class="series-number">38</span> Eine interessante Frage ist: Welchen Zusammenhang hat ℵ<sub>0</sub> mit den Kardinalzahlen, deren Zahl es sein soll? ℵ<sub>0</sub> wäre offenbar das _Prädikat “endlose Reihe_”, in seiner Anwendung auf die Reihe der Kardinalzahlen & ähnliche mathematische Bildungen. Es ist hier wichtig, das Verhältnis zwischen einer Reihe im nicht-mathematischen Sinn & einer im mathematischen Sinn zu erfassen. Es ist natürlich klar, daß wir in der Mathematik das Wort “Zahlenreihe” _nicht_ im Sinne von “Reihe von Zahlzeichen” gebrauchen, wenn, natürlich, auch ein Zusammenhang zwischen dem Gebrauch des einen Ausdrucks & des andern besteht. Eine Eisenbahn ist nicht ein Eisenbahnzug; sie ist auch nicht etwas einem Eisenbahnzug ähnliches. Reihe im mathematischen Sinn ist eine Konstruktionsart für Reihen sprachlicher Ausdrücke. Wir haben also eine grammatische Klasse “endlose Folge” & äquivalent mit diesem Ausdruck ein Wort, dessen Grammatik (eine gewisse) Ähnlichkeit mit der eines Zahlworts hat: “endlos”, oder “<img class="math math-inline math-stacked" src="../math/4e318f3951cc8018.svg" alt="{ℵ}&#95;{0}" style="width:1.100em;height:0.894em;vertical-align:-0.164em">”. Dies hängt damit zusammen, daß wir unter den Kalkülen der Mathematik eine Technik haben, die wir ‘mit einem gewissen Recht 1-1 Zuordnung der Glieder zweier endloser Folgen’ nennen können, weil sie mit einem solchen gegenseitigen Zuordnen der Glieder sogenannter ‘endlicher’ Klassen Ähnlichkeit hat. Daraus nun, daß wir (eine) Verwendung für eine _Art von_ Zahlwort haben, welches, gleichsam, die Anzahl der Glieder einer endlosen Reihe bezeichnet, folgt nicht daß es auch irgendeinen Sinn hat von der Zahl des Begriffes “endlose Folge” zu reden, daß wir _hier_ irgendwelche Verwendung für etwas Zahlwortähnliches haben. Es gibt eben keine grammatische Technik, die die Verwendung so eines Wortes nahelegte. Denn ich kann freilich den Ausdruck bilden: “Klasse aller Klassen, die (mit) der Klasse ‘endlose Folge’ zahlengleich sind” (wie auch den: “Klasse aller Engel die auf einer Nadelspitze Platz haben”) aber dieser Ausdruck ist leer, solang es keine Verwendung für ihn gibt. Eine solche ist nicht: noch zu entdecken, sondern: erst zu _erfinden_
+<span class="series-number">38</span> Eine interessante Frage ist: Welchen Zusammenhang hat ℵ<sub>0</sub> mit den Kardinalzahlen, deren Zahl es sein soll? ℵ<sub>0</sub> wäre offenbar das _Prädikat “endlose Reihe_”, in seiner Anwendung auf die Reihe der Kardinalzahlen & ähnliche mathematische Bildungen. Es ist hier wichtig, das Verhältnis zwischen einer Reihe im nicht-mathematischen Sinn & einer im mathematischen Sinn zu erfassen. Es ist natürlich klar, daß wir in der Mathematik das Wort “Zahlenreihe” _nicht_ im Sinne von “Reihe von Zahlzeichen” gebrauchen, wenn, natürlich, auch ein Zusammenhang zwischen dem Gebrauch des einen Ausdrucks & des andern besteht. Eine Eisenbahn ist nicht ein Eisenbahnzug; sie ist auch nicht etwas einem Eisenbahnzug ähnliches. Reihe im mathematischen Sinn ist eine Konstruktionsart für Reihen sprachlicher Ausdrücke. Wir haben also eine grammatische Klasse “endlose Folge” & äquivalent mit diesem Ausdruck ein Wort, dessen Grammatik (eine gewisse) Ähnlichkeit mit der eines Zahlworts hat: “endlos”, oder “<img class="math math-inline math-stacked" src="../math/121,43v-1.svg" alt="{ℵ}&#95;{0}" style="width:1.100em;height:0.894em;vertical-align:-0.164em">”. Dies hängt damit zusammen, daß wir unter den Kalkülen der Mathematik eine Technik haben, die wir ‘mit einem gewissen Recht 1-1 Zuordnung der Glieder zweier endloser Folgen’ nennen können, weil sie mit einem solchen gegenseitigen Zuordnen der Glieder sogenannter ‘endlicher’ Klassen Ähnlichkeit hat. Daraus nun, daß wir (eine) Verwendung für eine _Art von_ Zahlwort haben, welches, gleichsam, die Anzahl der Glieder einer endlosen Reihe bezeichnet, folgt nicht daß es auch irgendeinen Sinn hat von der Zahl des Begriffes “endlose Folge” zu reden, daß wir _hier_ irgendwelche Verwendung für etwas Zahlwort-ähnliches haben. Es gibt eben keine grammatische Technik, die die Verwendung so eines Wortes nahelegte. Denn ich kann freilich den Ausdruck bilden: “Klasse aller Klassen, die (mit) der Klasse ‘endlose Folge’ zahlengleich sind” (wie auch den: “Klasse aller Engel die auf einer Nadelspitze Platz haben”) aber dieser Ausdruck ist leer, solang es keine Verwendung für ihn gibt. Eine solche ist nicht: noch zu entdecken, sondern: erst zu _erfinden_.
 
 ### [Ms-121](/ms-121/#44v.2) <span class="fac">[44v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-121/44v.webp)</span>
 
@@ -228,7 +228,7 @@ Er ist vorläufig ein Stück mathematischen Gerüsts, das in der Luft hängt, so
 
 ### [Ms-121](/ms-121/#61v.1+62r.1+62v.1+63r.1) <span class="fac">[61v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-121/61v.webp),[62r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-121/62r.webp),[62v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-121/62v.webp),[63r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-121/63r.webp)</span>
 
-<span class="series-number">42</span> Wenn ich mir bei dem Satz, die Brüche können nicht ihrer Größe nach in eine Reihe geordnet werden, das Bild einer unendlichen Reihe von Dingen mache, & zwischen je zwei Nachbarbäumen neue Bäume in die Höhe schießen & nun wieder zwischen jedem Baum & seinem Nachbar neue Bäume & so fort ohne Ende, so haben wir hier (sicher) etwas, wovor einem schwindlig werden kann. Sehen wir aber, daß dieses Bild zwar sensationell, aber ganz unzutreffend ist, daß wir uns nicht von den Worten “Reihe”, “ordnen”, “existieren” & andern fangen lassen dürfen, so werden wir auf eine Darstellung des Sachverhalts zurückgehen, in der alles wieder trivial & gewöhnlich aussieht. so werden wir (wieder) auf die (Darstellung der) Technik des Bruchrechnens zurückgreifen an der nun nichts _Seltsames_ mehr ist.
+<span class="series-number">42</span> Wenn ich mir bei dem Satz, die Brüche können nicht ihrer Größe nach in eine Reihe geordnet werden, das Bild einer unendlichen Reihe von Dingen mache, & zwischen je zwei Nachbarbäumen neue Bäume in die Höhe schießen & nun wieder zwischen jedem Baum & seinem Nachbar neue Bäume & so fort ohne Ende, so haben wir hier (sicher) etwas, wovor einem schwindlig werden kann. Sehen wir aber, daß dieses Bild zwar sensationell, aber ganz unzutreffend ist, daß wir uns nicht von den Worten “Reihe”, “ordnen”, “existieren” & andern fangen lassen dürfen, so werden wir auf eine Darstellung des Sachverhalts zurückgehen, in der alles wieder trivial & gewöhnlich aussieht. (so werden wir (wieder) auf die (Darstellung der) Technik des Bruchrechnens zurückgreifen an der nun nichts _Seltsames_ mehr ist.)
 
 ### [Ms-121](/ms-121/#63r.2) <span class="fac">[63r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-121/63r.webp)</span>
 
@@ -310,7 +310,7 @@ Wenn hier das Interesse an dem Satz haftet der ‘bewiesen wurde’, so haftet e
 
 ### [Ms-121](/ms-121/#88v.2+88v.3+88v.4+89r.1) <span class="fac">[88v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-121/88v.webp),[88v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-121/88v.webp),[88v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-121/88v.webp),[89r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-121/89r.webp)</span>
 
-<span class="series-number">60</span> So zu tun, als sei man enttäuscht, nichts Unendliches im Kalkül gefunden zu haben ist (freilich) komisch; nicht aber, die Frage zu stellen: : welches ist denn die alltägliche Verwendung des Wortes “unendlich”, die ihm seine Bedeutung für uns gibt, & was ist nun seine Verbindung mit diesen mathematischen Kalkülen?
+<span class="series-number">60</span> So zu tun, als sei man enttäuscht, nichts Unendliches im Kalkül gefunden zu haben ist (freilich) komisch; nicht aber, die Frage zu stellen: welches ist denn die alltägliche Verwendung des Wortes “unendlich”, die ihm seine Bedeutung für uns gibt, & was ist nun seine Verbindung mit diesen mathematischen Kalkülen?
 
 ### [Ms-121](/ms-121/#89r.2) <span class="fac">[89r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-121/89r.webp)</span>
 
@@ -324,4 +324,9 @@ Wenn hier das Interesse an dem Satz haftet der ‘bewiesen wurde’, so haftet e
 
 05.01.1939
 
-“Denke Dir alle Stellen der Zahl π in einer Reihe aufgeschrieben. – – Du wirst mir doch nicht sagen, Du verstehst nicht, was ich meine!” – So gut, wie ich verstehe, was es heißt, 1000 Seelen gehen in einen cm³. Daß ich Bilder mit einem Ausdruck Bilder verbinde, ist kein Beweis dafür, daß ich über seine Verwendung nicht völlig im Unklaren bin oder seine Berechtigung beurteilen kann. wenn uns die Bilder nämlich nicht den Weg zu seiner Verwendung weisen. [→ [Zu der Bemerkung 4 Seiten früher]]: Ich mache darauf aufmerksam: Man kennt seine Berechtigung – weil seine Verwendung – noch nicht, weil man Bilder mit ihm verbindet.
+“Denke Dir alle Stellen der Zahl π in einer Reihe aufgeschrieben. – – Du wirst mir doch nicht sagen, Du verstehst nicht, was ich meine!” – So gut, wie ich verstehe, was es heißt, 1000 Seelen gehen in einen cm³. Daß ich Bilder mit einem Ausdruck Bilder verbinde, ist kein Beweis dafür, daß ich über seine Verwendung nicht völlig im Unklaren bin oder seine Berechtigung beurteilen kann.
+
+wenn uns die Bilder nämlich nicht den Weg zu seiner Verwendung weisen.
+
+\[Zu der Bemerkung 4 Seiten früher]:\
+Ich mache darauf aufmerksam: Man kennt seine Berechtigung – weil seine Verwendung – noch nicht, weil man Bilder mit ihm verbindet.

@@ -148,6 +148,9 @@ fn records_for_dir(
         eprintln!("warning: {} does not exist — skipping {language}.", dir.display());
         return Ok(out);
     }
+    // The English records' work links point at the German/English page of the work where
+    // there is one, as on the reading pages (site/layouts/partials/en-links.html).
+    let en_slugs = if language == "en" { Some(page_slugs(dir)?) } else { None };
     for path in indexable_files(dir)? {
         if let Some(only) = only {
             let name = path.file_name().and_then(|n| n.to_str()).unwrap_or("");
@@ -160,7 +163,12 @@ fn records_for_dir(
         let Some((meta, remarks)) = parse::parse_file(&content, res) else {
             continue;
         };
-        for r in remarks {
+        for mut r in remarks {
+            if let Some(slugs) = &en_slugs {
+                for w in &mut r.works {
+                    w.url = en_work_url(&w.url, slugs);
+                }
+            }
             if r.content.is_empty() {
                 continue; // e.g. English section titles with no translated body
             }
@@ -219,12 +227,35 @@ fn fragment_docs(md_dir: &Path) -> Result<Option<HashSet<String>>, String> {
     Ok(Some(docs))
 }
 
+/// The page slugs of a directory's documents and works (`ms-116`, `w-pg-1-app-2`): the
+/// lowercased file stems, as Hugo's `urlize` makes them (site/layouts/partials/en-slugs.html).
+fn page_slugs(dir: &Path) -> Result<HashSet<String>, String> {
+    Ok(fs::read_dir(dir)
+        .map_err(|e| format!("reading dir {}: {e}", dir.display()))?
+        .filter_map(|e| e.ok())
+        .filter_map(|e| {
+            let name = e.file_name().into_string().ok()?;
+            Some(name.strip_suffix(".md")?.to_lowercase())
+        })
+        .collect())
+}
+
+/// A work link (`/w-rfm-3/#…`) pointed at the work's German/English page (`/en/w-rfm-3/#…`)
+/// if it has one (its slug is in `en_slugs`), else unchanged.
+fn en_work_url(url: &str, en_slugs: &HashSet<String>) -> String {
+    let slug = url.trim_start_matches('/').split('/').next().unwrap_or("");
+    if en_slugs.contains(slug) {
+        format!("/en{url}")
+    } else {
+        url.to_string()
+    }
+}
+
 /// Indexable document files: `.md`, excluding Work files and the aggregate/navigation pages.
 fn indexable_files(dir: &Path) -> Result<Vec<PathBuf>, String> {
     let skip = [
         "index.md",
         "all.md",
-        "deepl-remarks.md",
         "about.md",
     ];
     let mut files: Vec<PathBuf> = fs::read_dir(dir)
@@ -394,5 +425,18 @@ mod help_tests {
             }
         }
         check(&Cli::command());
+    }
+}
+
+#[cfg(test)]
+mod en_work_url_tests {
+    use super::en_work_url;
+    use std::collections::HashSet;
+
+    #[test]
+    fn points_at_the_english_page_where_there_is_one() {
+        let slugs: HashSet<String> = ["w-rfm-3".to_string()].into_iter().collect();
+        assert_eq!(en_work_url("/w-rfm-3/#ms-122-5r-2", &slugs), "/en/w-rfm-3/#ms-122-5r-2");
+        assert_eq!(en_work_url("/w-pi/#ms-115-1", &slugs), "/w-pi/#ms-115-1");
     }
 }

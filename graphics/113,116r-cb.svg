@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="260" height="45" viewBox="0 0 260 45">
+  <title>AC, CB</title>
+  <g font-size="19" text-anchor="middle">
+    <text x="10" y="16">A</text>
+    <text x="250" y="16">B</text>
+    <text x="70" y="16">C</text>
+  </g>
+  <path d="M10 34H250M10 25V43M40 29V39M70 29V39M100 29V39M130 25V43M160 29V39M190 25V43M220 29V39M250 25V43" fill="none" stroke="black" stroke-width="1.7"/>
+</svg>

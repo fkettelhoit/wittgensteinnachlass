@@ -7,12 +7,19 @@
   these ids by render-link.html. Other headings keep Hugo's default anchor. A class given
   in Markdown (`## Manuscript {.along-line}`) is kept. */ -}}
 {{- $id := .Anchor -}}
+{{- $text := .Text -}}
 {{- with findRESubmatch `<span class="fac">(.*?)</span>` .Text 1 -}}
   {{- $labels := index (index . 0) 1 | plainify -}}
   {{- $id = $labels | replaceRE `\]` "" | replaceRE `[\[.]` "-" | replaceRE `,` "--" | lower -}}
   {{- with findRESubmatch `^<a href="/((?:ms|ts)-[^/"]+)/#` $.Text 1 -}}
     {{- $id = printf "%s-%s" (index (index . 0) 1) $id -}}
   {{- end -}}
+  {{- /* A slip, insertion or continuation can be photographed on another page.
+    The adjacent links belong in the margin, outside the label used for the id.
+    Merge them only after computing the permanent address above. */ -}}
+  {{- $extra := `(<a href="[^"]+\.webp">[^<]+</a>(?:,<a href="[^"]+\.webp">[^<]+</a>)*)` -}}
+  {{- $text = replaceRE (printf `%s <span class="fac">` $extra) `<span class="fac">$1,` $text -}}
+  {{- $text = replaceRE (printf `</span> %s$` $extra) `,$1</span>` $text -}}
 {{- end -}}
-<h{{ .Level }} id="{{ $id }}"{{ with .Attributes.class }} class="{{ . }}"{{ end }}>{{ .Text }}</h{{ .Level }}>
+<h{{ .Level }} id="{{ $id }}"{{ with .Attributes.class }} class="{{ . }}"{{ end }}>{{ $text | safeHTML }}</h{{ .Level }}>
 {{- /* trailing newline matches Goldmark's default heading output */}}

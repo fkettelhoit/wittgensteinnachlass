@@ -1,11 +1,12 @@
 use crate::common::*;
-use std::borrow::Cow;
+use regex::Regex;
 use std::collections::{HashMap, HashSet};
 use std::fs;
 use std::path::{Path, PathBuf};
+use std::sync::LazyLock;
 
 /// Load the ignore-words list (one word per line, # comments, blank lines ok).
-pub fn load_ignore_words(tool_dir: &Path) -> HashSet<String> {
+fn load_ignore_words(tool_dir: &Path) -> HashSet<String> {
     let path = tool_dir.join("ignore-words.txt");
     let mut set = HashSet::new();
     if let Ok(content) = fs::read_to_string(&path) {
@@ -22,7 +23,7 @@ pub fn load_ignore_words(tool_dir: &Path) -> HashSet<String> {
 /// Load the per-remark allowed words (`allow-words.txt`): German words that may stay in the
 /// English of one specific remark, e.g. a German word the remark discusses. One remark per
 /// line, `<file>:<remark id> word word …`; # comments and blank lines ok.
-pub fn load_allow_words(tool_dir: &Path) -> HashMap<String, HashSet<String>> {
+fn load_allow_words(tool_dir: &Path) -> HashMap<String, HashSet<String>> {
     let path = tool_dir.join("allow-words.txt");
     let mut map: HashMap<String, HashSet<String>> = HashMap::new();
     if let Ok(content) = fs::read_to_string(&path) {
@@ -42,35 +43,44 @@ pub fn load_allow_words(tool_dir: &Path) -> HashMap<String, HashSet<String>> {
     map
 }
 
-/// The ignore set for one remark: the global ignore words plus the remark's allowed words.
-pub fn ignore_words_for<'a>(
-    global: &'a HashSet<String>,
-    allow: &HashMap<String, HashSet<String>>,
-    file_name: &str,
-    remark_id: &str,
-) -> Cow<'a, HashSet<String>> {
-    match allow.get(&format!("{}:{}", file_name, remark_id)) {
-        Some(words) => Cow::Owned(global.union(words).cloned().collect()),
-        None => Cow::Borrowed(global),
+/// Keep the global word list separate: only explicit per-remark exceptions
+/// also exempt German characters from the untranslated-text check.
+pub struct WordExceptions {
+    global: HashSet<String>,
+    by_remark: HashMap<String, HashSet<String>>,
+}
+
+impl WordExceptions {
+    pub fn load(tool_dir: &Path) -> Self {
+        Self {
+            global: load_ignore_words(tool_dir),
+            by_remark: load_allow_words(tool_dir),
+        }
     }
 }
 
 /// Extract words from plain text, lowercased, with minimum length.
 fn extract_words(text: &str) -> HashSet<String> {
-    let re = regex::Regex::new(r"[a-zA-ZäöüÄÖÜß]+").unwrap();
-    re.find_iter(text)
+    static WORD: LazyLock<Regex> =
+        LazyLock::new(|| Regex::new(r"[a-zA-ZäöüÄÖÜß]+").unwrap());
+    WORD.find_iter(text)
         .map(|m| m.as_str().to_lowercase())
         .filter(|w| w.len() >= 4)
         .collect()
 }
 
 /// Check if any words from the German original appear in the English translation.
-fn check_german_words(de_text: &str, en_text: &str, ignored: &HashSet<String>) -> Vec<String> {
+fn check_german_words(
+    de_text: &str,
+    en_text: &str,
+    ignored: &HashSet<String>,
+    allowed: Option<&HashSet<String>>,
+) -> Vec<String> {
     let de_words = extract_words(de_text);
     let en_words = extract_words(en_text);
     let mut found: Vec<String> = de_words
         .intersection(&en_words)
-        .filter(|w| !ignored.contains(w.as_str()))
+        .filter(|w| !ignored.contains(w.as_str()) && !allowed.is_some_and(|set| set.contains(w.as_str())))
         .cloned()
         .collect();
     found.sort();
@@ -90,56 +100,53 @@ pub struct Issue {
     pub description: String,
 }
 
-/// Extract all math blocks (MathML or rendered LaTeX images) from text.
+// Reuse the same patterns for every remark in both languages.
+static MATH: LazyLock<Regex> = LazyLock::new(|| Regex::new(MATH_PATTERN).unwrap());
+static HTML: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(r"</?[a-zA-Z][a-zA-Z0-9:-]*(?:\s[^<>]*)?\s*/?>").unwrap());
+
+/// Extract all math blocks (rendered LaTeX images, inline graphics) from text.
 fn extract_math_blocks(text: &str) -> Vec<String> {
-    let re = regex::Regex::new(crate::common::MATH_PATTERN).unwrap();
-    re.find_iter(text).map(|m| m.as_str().to_string()).collect()
+    MATH.find_iter(text).map(|m| m.as_str().to_string()).collect()
 }
 
 /// Extract all HTML tags (excluding math) from text.
 fn extract_html_tags(text: &str) -> Vec<String> {
-    let no_math = regex::Regex::new(crate::common::MATH_PATTERN)
-        .unwrap()
-        .replace_all(text, "")
-        .into_owned();
-    let re = regex::Regex::new(r"</?[a-zA-Z][a-zA-Z0-9:-]*(?:\s[^<>]*)?\s*/?>").unwrap();
-    re.find_iter(&no_math)
+    let no_math = MATH.replace_all(text, "");
+    HTML.find_iter(&no_math)
         .map(|m| m.as_str().to_string())
         .collect()
 }
 
 /// Extract all image references from text.
 fn extract_images(text: &str) -> Vec<String> {
-    let re = regex::Regex::new(r"!\[[^\]]*\]\([^)]+\)").unwrap();
-    re.find_iter(text).map(|m| m.as_str().to_string()).collect()
+    static DRAWING: LazyLock<Regex> = LazyLock::new(|| {
+        Regex::new(r"!\[[^\]]*\]\([^)]+\)").unwrap()
+    });
+    DRAWING.find_iter(text).map(|m| m.as_str().to_string()).collect()
 }
 
 /// Strip all markup/formatting, leaving only natural language text.
 fn plain_text(text: &str) -> String {
-    let no_math = regex::Regex::new(crate::common::MATH_PATTERN)
-        .unwrap()
-        .replace_all(text, "")
-        .into_owned();
-    let no_html = regex::Regex::new(r"</?[a-zA-Z][a-zA-Z0-9:-]*(?:\s[^<>]*)?\s*/?>")
-        .unwrap()
-        .replace_all(&no_math, "")
-        .into_owned();
-    no_html
+    let no_images = crate::images::without_images(text);
+    let no_html = HTML.replace_all(&no_images, "");
+    // Keep the label of an ordinary link, excluding the URL.
+    static LINK: LazyLock<Regex> =
+        LazyLock::new(|| Regex::new(r"\[([^\]\n]*)\]\([^)\n]*\)").unwrap());
+    LINK.replace_all(&no_html, "$1")
         .replace('_', "")
         .replace('*', "")
-        .replace("![", "")
-        .replace("](", "")
         .replace(['(', ')'], " ")
 }
 
 /// Check for undirected (straight) double quotes in prose (ignoring HTML tags and math).
 fn check_quotes(text: &str) -> Vec<String> {
-    let math_re = regex::Regex::new(crate::common::MATH_PATTERN).unwrap();
-    let tag_re = regex::Regex::new(r"<[^>]+>").unwrap();
+    static TAG: LazyLock<Regex> =
+        LazyLock::new(|| Regex::new(r"<[^>]+>").unwrap());
     let mut hits = Vec::new();
     for (i, line) in text.lines().enumerate() {
-        let no_math = math_re.replace_all(line, "");
-        let no_tags = tag_re.replace_all(&no_math, "");
+        let no_math = MATH.replace_all(line, "");
+        let no_tags = TAG.replace_all(&no_math, "");
         if no_tags.contains('"') {
             let context: String = line.chars().take(80).collect();
             hits.push(format!("line {}: {}", i + 1, context));
@@ -149,8 +156,11 @@ fn check_quotes(text: &str) -> Vec<String> {
 }
 
 /// Count German-specific characters.
-fn german_char_count(text: &str) -> usize {
-    text.chars()
+fn german_char_count(text: &str, allowed: Option<&HashSet<String>>) -> usize {
+    // Include even one-letter examples such as ß, unlike extract_words.
+    text.split(|c: char| !c.is_alphabetic())
+        .filter(|word| !allowed.is_some_and(|set| set.contains(&word.to_lowercase())))
+        .flat_map(str::chars)
         .filter(|c| matches!(*c, 'ä' | 'ö' | 'ü' | 'Ä' | 'Ö' | 'Ü' | 'ß'))
         .count()
 }
@@ -163,7 +173,7 @@ pub fn verify_remark(
     english: &Remark,
     issues: &mut Vec<Issue>,
     emphasis_tolerance: usize,
-    ignore_words: &HashSet<String>,
+    exceptions: &WordExceptions,
 ) {
     let de_body = &german.body;
     let en_body = &english.body;
@@ -204,6 +214,17 @@ pub fn verify_remark(
             remark_id: remark_id.to_string(),
             check: "structure",
             description: format!("HTML tags differ: DE {:?} vs EN {:?}", de_tags, en_tags),
+        });
+    }
+
+    // Structural check — gaps the typist left for handwritten additions (␣) are copied
+    let (de_gaps, en_gaps) = (de_body.matches('␣').count(), en_body.matches('␣').count());
+    if de_gaps != en_gaps {
+        issues.push(Issue {
+            file: file_name.to_string(),
+            remark_id: remark_id.to_string(),
+            check: "structure",
+            description: format!("Gap (␣) count mismatch: DE has {de_gaps}, EN has {en_gaps}"),
         });
     }
 
@@ -292,7 +313,8 @@ pub fn verify_remark(
 
     // 6. Untranslated detection
     // Already-verified markup can contain source-language labels in alt text.
-    let gc = german_char_count(&en_plain);
+    let allowed = exceptions.by_remark.get(&format!("{file_name}:{remark_id}"));
+    let gc = german_char_count(&en_plain, allowed);
     if gc > 3 {
         issues.push(Issue {
             file: file_name.to_string(),
@@ -306,7 +328,7 @@ pub fn verify_remark(
     }
 
     // 7. German words in English — flag any German words that appear verbatim
-    let german_words = check_german_words(&de_plain, &en_plain, ignore_words);
+    let german_words = check_german_words(&de_plain, &en_plain, &exceptions.global, allowed);
     if !german_words.is_empty() {
         issues.push(Issue {
             file: file_name.to_string(),
@@ -353,6 +375,16 @@ pub fn run(args: &VerifyArgs) -> Vec<Issue> {
     files.sort_by(|a, b| a.0.cmp(&b.0));
 
     let mut all_issues: Vec<Issue> = Vec::new();
+    let exceptions = WordExceptions::load(Path::new("."));
+    let images = crate::images::Images::load(&args.input);
+    for problem in images.check_files(&args.input, &args.translated) {
+        all_issues.push(Issue {
+            file: "images".into(),
+            remark_id: String::new(),
+            check: "image",
+            description: problem,
+        });
+    }
 
     for (base_name, en_path) in &files {
         let de_path = args.input.join(base_name);
@@ -361,7 +393,7 @@ pub fn run(args: &VerifyArgs) -> Vec<Issue> {
             continue;
         }
 
-        let de_content = fs::read_to_string(&de_path).expect("Failed to read German file");
+        let de_content = images.read(&de_path);
         let en_content = fs::read_to_string(en_path).expect("Failed to read English file");
 
         let (_, de_remarks) = parse_document(&de_content);
@@ -378,8 +410,6 @@ pub fn run(args: &VerifyArgs) -> Vec<Issue> {
         eprintln!("Checking {}{}", base_name, suffix);
 
         let skip_remarks = load_skip_remarks(std::path::Path::new("."));
-        let ignore_words = load_ignore_words(Path::new("."));
-        let allow_words = load_allow_words(Path::new("."));
         // Some source remarks share an anchor. Exact heading alignment lets us verify them
         // in order instead of comparing each with the last English remark at that anchor.
         let aligned = de_remarks.len() == en_remarks.len()
@@ -397,8 +427,7 @@ pub fn run(args: &VerifyArgs) -> Vec<Issue> {
             let Some(en) = translated else {
                 continue; // New remark not yet translated
             };
-            let ignore = ignore_words_for(&ignore_words, &allow_words, base_name, &remark_id);
-            verify_remark(base_name, i, &remark_id, de, en, &mut all_issues, args.emphasis_tolerance, &ignore);
+            verify_remark(base_name, i, &remark_id, de, en, &mut all_issues, args.emphasis_tolerance, &exceptions);
         }
     }
 
@@ -424,4 +453,39 @@ pub fn run(args: &VerifyArgs) -> Vec<Issue> {
     }
 
     all_issues
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn image_paths_and_formula_labels_are_excluded_from_prose() {
+        let body = r#"a![](../graphics/113,37r-circles.svg)b<img class="math" src="../math/a.svg" alt="Schmerzen">[c](https://example.test/)"#;
+        assert_eq!(plain_text(body), "a b c");
+    }
+
+    #[test]
+    fn only_words_allowed_for_this_remark_exempt_german_characters() {
+        let exceptions = WordExceptions {
+            global: HashSet::from(["für".to_string()]),
+            by_remark: HashMap::from([(
+                "Ts-205.md:5.2".to_string(),
+                HashSet::from(["außen".to_string()]),
+            )]),
+        };
+        let checks = |file, id, text: &str| {
+            let remark = Remark { heading: String::new(), body: text.to_string() };
+            let mut issues = Vec::new();
+            verify_remark(file, 0, id, &remark, &remark, &mut issues, 0, &exceptions);
+            issues.into_iter().map(|issue| issue.check).collect::<Vec<_>>()
+        };
+        let text = "“Außen”, ß, -sß- and -ß-";
+        assert!(checks("Ts-205.md", "5.2", text).is_empty());
+        for (file, id) in [("Ts-205.md", "5.3"), ("Ts-206.md", "5.2")] {
+            assert_eq!(checks(file, id, text), ["untranslated", "german_words"]);
+        }
+        assert_eq!(checks("Ts-205.md", "5.2", "außen für für für für"), ["untranslated"]);
+        assert_eq!(checks("Ts-205.md", "5.2", "außen außenher ß ß ß"), ["untranslated", "german_words"]);
+    }
 }

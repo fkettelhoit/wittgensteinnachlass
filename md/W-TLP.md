@@ -2,7 +2,7 @@
 
 <details>
 
-<summary>1918–1919, 545 remarks, Ts-204, Ts-202</summary>
+<summary>1918–1919, 538 remarks, Ts-204, Ts-202</summary>
 
 <img class="viz" src="/viz/W-TLP.svg">
 
@@ -120,7 +120,7 @@ Wenn die Dinge in Sachverhalten vorkommen können, so muß dies schon in ihnen l
 
 Wie wir uns räumliche Gegenstände überhaupt nicht außerhalb des Raumes, zeitliche nicht außerhalb der Zeit denken können, so können wir uns _keinen_ Gegenstand außerhalb der _Möglichkeit_ seiner Verbindung mit anderen denken.
 
-Wenn ich mir den Gegenstand im Verbande des Sachverhaltes denken kann, so kann ich ihn nicht außerhalb der Möglichkeit dieses Verbandes denken.
+Wenn ich mir den Gegenstand im Verbande des Sachverhalts denken kann, so kann ich ihn nicht außerhalb der Möglichkeit dieses Verbandes denken.
 
 ### [Ts-204](/ts-204/#1r.13) <span class="fac">[1r\[13\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/1r.webp)</span>
 
@@ -348,7 +348,7 @@ Dieser Zusammenhang der Elemente des Bildes heißt seine Struktur und ihre Mögl
 
 ### [Ts-204](/ts-204/#4r.10) <span class="fac">[4r\[10\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/4r.webp)</span>
 
-<span class="series-number">2.161</span> In Bild und Abgebildeten muß etwas identisch sein, damit das eine überhaupt ein Bild des anderen sein kann.
+<span class="series-number">2.161</span> In Bild und Abgebildetem muß etwas identisch sein, damit das eine überhaupt ein Bild des anderen sein kann.
 
 ### [Ts-204](/ts-204/#4r.11) <span class="fac">[4r\[11\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/4r.webp)</span>
 
@@ -734,7 +734,7 @@ So erscheint das Wort „ist” als Kopula, als Gleichheitszeichen und als Ausdr
 
 Nehmen wir nämlich an die Funktion F (fx) könnte ihr eigenes Argument sein; dann gäbe es also einen Satz: „F(F(fx))” und in diesem müssen die äußere Funktion F und die innere Funktion F verschiedene Bedeutungen haben, denn die innere hat die Form G (fz), die äußere, die Form H(G(fz)). Gemeinsam ist den beiden Funktionen nur der Buchstabe „F”, der aber allein nichts bezeichnet.
 
-Dies wird sofort klar, wenn wir statt „F(F(fx))” schreiben „(∃g):F(gu)․gu = Fu.”
+Dies wird sofort klar, wenn wir statt „F(F(fx))” schreiben „(∃g):F(gu)․gu = Fu.”
 
 Hiermit erledigt sich Russell's Paradox.
 
@@ -750,13 +750,13 @@ Zufällig sind die Züge, die von der besonderen Art der Hervorbringung des Satz
 
 ### [Ts-204](/ts-204/#10ar.2) <span class="fac">[10ar\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/10ar.webp)</span>
 
-<span class="series-number">3.341̇</span> Das Wesentliche am Satz ist also das, was allen Sätzen, welche den gleichen Sinn ausdrücken können, gemeinsam ist.
+<span class="series-number">3.341</span> Das Wesentliche am Satz ist also das, was allen Sätzen, welche den gleichen Sinn ausdrücken können, gemeinsam ist.
 
 Und ebenso ist allgemein das Wesentliche am Symbol das, was alle Symbole, die denselben Zweck erfüllen können, gemeinsam haben.
 
 ### [Ts-204](/ts-204/#10ar.3) <span class="fac">[10ar\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/10ar.webp)</span>
 
-<span class="series-number">3.341̇1̇</span> Man könnte also sagen: Der eigentliche Name ist das, was alle Symbole, die den Gegenstand bezeichnen, gemeinsam haben. Es würde sich so sukzessive ergeben, daß keinerlei Zusammensetzung für den Namen wesentlich ist.
+<span class="series-number">3.3411</span> Man könnte also sagen: Der eigentliche Name ist das, was alle Symbole, die den Gegenstand bezeichnen, gemeinsam haben. Es würde sich so sukzessive ergeben, daß keinerlei Zusammensetzung für den Namen wesentlich ist.
 
 ### [Ts-204](/ts-204/#10ar.4) <span class="fac">[10ar\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/10ar.webp)</span>
 
@@ -764,7 +764,7 @@ Und ebenso ist allgemein das Wesentliche am Symbol das, was alle Symbole, die de
 
 ### [Ts-204](/ts-204/#10ar.5) <span class="fac">[10ar\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/10ar.webp)</span>
 
-<span class="series-number">3.3421̇</span> Eine besondere Bezeichnungsweise mag unwichtig sein, aber wichtig ist es immer, daß diese eine _mögliche_ Bezeichnungsweise ist. Und so verhält es sich in der Philosophie überhaupt: Das Einzelne erweist sich immer wieder als unwichtig, aber die Möglichkeit jedes Einzelnen gibt uns einen Aufschluß über das Wesen der Welt.
+<span class="series-number">3.3421</span> Eine besondere Bezeichnungsweise mag unwichtig sein, aber wichtig ist es immer, daß diese eine _mögliche_ Bezeichnungsweise ist. Und so verhält es sich in der Philosophie überhaupt: Das Einzelne erweist sich immer wieder als unwichtig, aber die Möglichkeit jedes Einzelnen gibt uns einen Aufschluß über das Wesen der Welt.
 
 ### [Ts-204](/ts-204/#10ar.6) <span class="fac">[10ar\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/10ar.webp)</span>
 
@@ -776,7 +776,7 @@ Und ebenso ist allgemein das Wesentliche am Symbol das, was alle Symbole, die de
 
 ### [Ts-204](/ts-204/#10ar.8+10av.1) <span class="fac">[10ar\[8\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/10ar.webp),[10av\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/10av.webp)</span>
 
-<span class="series-number">3.3441̇</span> Man kann z.B. das Gemeinsame aller Notationen für die Wahrheitsfunktionen so ausdrücken: Es ist ihnen gemeinsam, daß sich alle, z.B., durch die Notation von „~p” (nicht p) und „pvq” (p oder q) _ersetzen lassen_. (Hiermit ist die Art und Weise gekennzeichnet, wie eine spezielle mögliche Notation uns allgemeine Aufschlüsse geben kann.)
+<span class="series-number">3.3441</span> Man kann z.B. das Gemeinsame aller Notationen für die Wahrheitsfunktionen so ausdrücken: Es ist ihnen gemeinsam, daß sich alle, z.B., durch die Notation von „~p” (nicht p) und „p⌵q” (p oder q) _ersetzen lassen_. (Hiermit ist die Art und Weise gekennzeichnet, wie eine spezielle Notation uns allgemeine Aufschlüsse geben kann.)
 
 ### [Ts-204](/ts-204/#10av.2) <span class="fac">[10av\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/10av.webp)</span>
 
@@ -788,11 +788,11 @@ Und ebenso ist allgemein das Wesentliche am Symbol das, was alle Symbole, die de
 
 ### [Ts-204](/ts-204/#10av.4) <span class="fac">[10av\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/10av.webp)</span>
 
-<span class="series-number">3.41̇</span> Das Satzzeichen und die logischen Koordinaten: das ist der logische Ort.
+<span class="series-number">3.41</span> Das Satzzeichen und die logischen Koordinaten: das ist der logische Ort.
 
 ### [Ts-204](/ts-204/#10av.5) <span class="fac">[10av\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/10av.webp)</span>
 
-<span class="series-number">3.41̇1̇</span> Der geometrische und der logische Ort stimmen darin überein, daß beide die Möglichkeit einer Existenz sind.
+<span class="series-number">3.411</span> Der geometrische und der logische Ort stimmen darin überein, daß beide die Möglichkeit einer Existenz sind.
 
 ### [Ts-204](/ts-204/#11r.1) <span class="fac">[11r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/11r.webp)</span>
 
@@ -862,15 +862,15 @@ Denn auch diese Unregelmäßigkeiten bilden das ab, was sie ausdrücken sollen; 
 
 ### [Ts-204](/ts-204/#12r.4) <span class="fac">[12r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/12r.webp)</span>
 
-<span class="series-number">4.014</span> Die Grammophonplatte, der musikalische Gedanke, die Notenschrift, die Schallwellen, stehen alle in jener abbildenden internen Beziehung zueinander, die zwischen Sprache und Welt besteht.
+<span class="series-number">4.014</span> Die Grammophonplatte, der musikalische Gedanke, die Notenschrift, die Schallwellen, stehen alle in jener abbildenden internen Beziehung zu einander, die zwischen Sprache und Welt besteht.
 
 Ihnen allen ist der logische Bau gemeinsam.
 
 (Wie im Märchen die zwei Jünglinge, ihre zwei Pferde und ihre Lilien. Sie sind alle im gewissen Sinne Eins.)
 
-### [Ts-202](/ts-202/#12r.5) <span class="fac">[12r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-202/12r.webp)</span>
+### [Ts-202](/ts-202/#12r.5) [11av ↪](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-202/11av.webp),[11bv](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-202/11bv.webp) <span class="fac">[12r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-202/12r.webp)</span>
 
-<span class="series-number">4.0141</span> Daß es eine allgemeine Regel gibt, durch die der Musiker aus der Partitur die Symphonie entnehmen kann, durch welche man aus der Linie auf der Grammophonplatte die Symphonie und nach der ersten Regel wieder die Partitur ableiten kann, darin besteht eben die innere Ähnlichkeit dieser scheinbar so ganz verschiedenen Gebilde. Und jene Regel ist das Gesetz der Projektion, welches die Symphonie in die Notensprache projiziert. Sie ist die Regel der Übersetzung der Notensprache in die Sprache der Grammophonplatte. Und doch erweisen sich diese Zeichensprachen auch im gewöhnlichen Sinne als Bilder dessen, was sie darstellen.
+<span class="series-number">4.0141</span> Daß es eine allgemeine Regel gibt, durch die der Musiker aus der Partitur die Symphonie entnehmen kann, durch welche man aus der Linie auf der Grammophonplatte die Symphonie und nach der ersten Regel wieder die Partitur ableiten kann, darin besteht eben die innere Ähnlichkeit dieser scheinbar so ganz verschiedenen Gebilde. Und jene Regel ist das Gesetz der Projektion, welches die Symphonie in die Notensprache projiziert. Sie ist die Regel der Übersetzung der Notensprache in die Sprache der Grammophonplatte.
 
 ### [Ts-204](/ts-204/#12r.5) <span class="fac">[12r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/12r.webp)</span>
 
@@ -1210,7 +1210,7 @@ Zum Beispiel in dem Satz „es gibt 2 Gegenstände, welche …” durch „(∃x
 
 Wo immer es anders, also als eigentliches Begriffswort gebraucht wird, entstehen unsinnige Scheinsätze.
 
-So kann man z.B. nicht sagen „Es gibt Gegenstände.”, wie man etwa sagt „Es gibt Bücher.”. Und ebenso wenig „Es gibt 100 Gegenstände.” oder „Es gibt <img class="math math-inline math-stacked" src="../math/4e318f3951cc8018.svg" alt="{ℵ}&#95;{0}" style="width:1.100em;height:0.894em;vertical-align:-0.164em"> Gegenstände.”
+So kann man z.B. nicht sagen „Es gibt Gegenstände.”, wie man etwa sagt „Es gibt Bücher.”. Und ebenso wenig „Es gibt 100 Gegenstände” oder „Es gibt <img class="math math-inline math-stacked" src="../math/204,18r-1.svg" alt="{ℵ}&#95;{0}" style="width:1.100em;height:0.894em;vertical-align:-0.164em"> Gegenstände.”
 
 Und es ist unsinnig von der _Anzahl aller Gegenstände_ zu sprechen. Dasselbe gilt von den Worten „Komplex”, „Tatsache”, „Funktion”, „Zahl”, etc.
 
@@ -1234,7 +1234,7 @@ Wir können das allgemeine Glied der Formenreihe bestimmen, indem wir ihr erstes
 
 <span class="series-number">4.1274</span> Die Frage nach der Existenz eines formalen Begriffes ist unsinnig. Denn kein Satz kann eine solche Frage beantworten.
 
-(Man kann also z.B. nicht fragen: „Gibt es unanalysierbare SubjektPrädikatsätze?”)
+(Man kann also z.B. nicht fragen: „Gibt es unanalysierbare Subjekt-Prädikatsätze?”)
 
 ### [Ts-204](/ts-204/#19r.5) <span class="fac">[19r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/19r.webp)</span>
 
@@ -1286,7 +1286,7 @@ Oder ich deute ihn durch die Buchstaben p, q, r, an.
 
 „a = b” heißt also, das Zeichen „a” ist durch das Zeichen „b” ersetzbar.
 
-(Führe ich durch eine Gleichung ein neues Zeichen „b” ein, indem ich bestimme, es solle ein bereits bekanntes Zeichen „a” ersetzen, so schreibe ich die Gleichung – Definition – (wie Russell) in der Form „a = b Def”. Die Definition ist eine Zeichenregel.)
+(Führe ich durch eine Gleichung ein neues Zeichen „b” ein, indem ich bestimme, es solle ein bereits bekanntes Zeichen „a” ersetzen, so schreibe ich die Gleichung – Definition – (wie Russell) in der Form „a = b Def”. Die Definition ist eine Zeichenregel.)
 
 ### [Ts-204](/ts-204/#19ar.7) <span class="fac">[19ar\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/19ar.webp)</span>
 
@@ -1308,11 +1308,11 @@ Ausdrücke wie „a = a”, oder von diesen abgeleitete, sind weder Elementarsä
 
 ### [Ts-204](/ts-204/#20r.4) <span class="fac">[20r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/20r.webp)</span>
 
-<span class="series-number">4.26</span> Die Angabe aller wahren Elementarsätze beschreibt die Welt vollständig. Die Welt ist vollständig beschrieben durch die Angaben der Elementarsätze plus der Angabe, welche von ihnen wahr und welche falsch sind.
+<span class="series-number">4.26</span> Die Angabe aller wahren Elementarsätze beschreibt die Welt vollständig. Die Welt ist vollständig beschrieben durch die Angaben aller Elementarsätze plus der Angabe, welche von ihnen wahr und welche falsch sind.
 
 ### [Ts-204](/ts-204/#20r.5) <span class="fac">[20r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/20r.webp)</span>
 
-<span class="series-number">4.27</span> Bezüglich des Bestehens und Nichtbestehens von n Sachverhalten gibt es <img class="math math-inline" src="../math/c805b41267fa1e9b.svg" alt="\sum\limits&#95;{\nu=0}^{n}\nu\binom{n}{\nu}" style="width:3.395em;height:2.409em;vertical-align:-0.640em;margin:-0.311em 0 -0.378em"> Möglichkeiten.
+<span class="series-number">4.27</span> Bezüglich des Bestehens und Nichtbestehens von n Sachverhalten gibt es <img class="math math-inline" src="../math/204,20r-1.svg" alt="\sum\limits&#95;{\nu=0}^{n}\binom{n}{\nu}" style="width:2.878em;height:2.409em;vertical-align:-0.640em;margin:-0.311em 0 -0.378em"> Möglichkeiten.
 
 Es können alle Kombinationen der Sachverhalte bestehen, die anderen nicht bestehen.
 
@@ -1328,7 +1328,7 @@ Es können alle Kombinationen der Sachverhalte bestehen, die anderen nicht beste
 
 <span class="series-number">4.31</span> Die Wahrheitsmöglichkeiten können wir durch Schemata folgender Art darstellen („W” bedeutet „wahr”, „F” „falsch”. Die Reihen der „W” und „F” unter der Reihe der Elementarsätze bedeuten in leichtverständlicher Symbolik deren Wahrheitsmöglichkeiten):
 
-<img class="math math-block" src="../math/ec892c32b78a283a.svg" alt="\begin{array}{c|c|c} p &amp; q &amp; r \\ \hline W &amp; W &amp; W \\ F &amp; W &amp; W \\ W &amp; F &amp; W \\ W &amp; W &amp; F \\ F &amp; F &amp; W \\ F &amp; W &amp; F \\ W &amp; F &amp; F \\ F &amp; F &amp; F \end{array}\begin{array}{ccc}  &amp;  &amp;  \end{array}\begin{array}{c|c} p &amp; q \\ \hline W &amp; W \\ F &amp; W \\ W &amp; F \\ F &amp; F \end{array}\begin{array}{ccc}  &amp;  &amp;  \end{array}\begin{array}{l} p \\ \hline W \\ F \end{array}" style="display:block;width:18.090em;height:12.546em">
+<img class="math math-block math-drawing" src="../math/tlp-4-31.svg" alt="\begin{array}{c|c|c} p &amp; q &amp; r \\ \hline W &amp; W &amp; W \\ F &amp; W &amp; W \\ W &amp; F &amp; W \\ W &amp; W &amp; F \\ F &amp; F &amp; W \\ F &amp; W &amp; F \\ W &amp; F &amp; F \\ F &amp; F &amp; F \end{array}\qquad\qquad\begin{array}{c|c} p &amp; q \\ \hline W &amp; W \\ F &amp; W \\ W &amp; F \\ F &amp; F \end{array}\qquad\qquad\begin{array}{c} p \\ \hline W \\ F \end{array}" style="display:block;width:12.700em;height:11.450em">
 
 ### [Ts-204](/ts-204/#21r.1) <span class="fac">[21r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/21r.webp)</span>
 
@@ -1344,7 +1344,7 @@ Es können alle Kombinationen der Sachverhalte bestehen, die anderen nicht beste
 
 ### [Ts-204](/ts-204/#21r.4) <span class="fac">[21r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/21r.webp)</span>
 
-<span class="series-number">4.42</span> Bezüglich der Übereinstimmung und Nichtübereinstimmung eines Satzes mit den Wahrheitsmöglichkeiten von n Elementarsätzen gibt es <img class="math math-inline" src="../math/fbd6b27e57d1c554.svg" alt="\sum\limits&#95;{0}^{m}\mu\left(\stack{m}{\mu}\right)" style="width:3.849em;height:2.409em;vertical-align:-0.640em;margin:-0.311em 0 -0.378em"> = L<sub>n</sub> Möglichkeiten.
+<span class="series-number">4.42</span> Bezüglich der Übereinstimmung und Nichtübereinstimmung eines Satzes mit den Wahrheitsmöglichkeiten von n Elementarsätzen gibt es <img class="math math-inline" src="../math/204,21r-1.svg" alt="\sum\limits&#95;{\mu=0}^{m}\binom{m}{\mu}" style="width:3.091em;height:2.590em;vertical-align:-0.640em;margin:-0.311em 0 -0.559em"> Möglichkeiten. <img class="math math-inline" src="../math/204,21r-2.svg" alt="(m=\sum\limits&#95;{\nu=0}^{n}\binom{n}{\nu})" style="width:5.820em;height:2.409em;vertical-align:-0.640em;margin:-0.311em 0 -0.378em">
 
 ### [Ts-204](/ts-204/#21r.5) <span class="fac">[21r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/21r.webp)</span>
 
@@ -1374,7 +1374,7 @@ Analoges gilt natürlich für alle Zeichen die dasselbe ausdrücken wie die Sche
 
 <span class="series-number">4.442</span> Es ist z.B.:
 
-<span class="pre-block-punct">„</span><img class="math math-block" src="../math/19abf6d4bc17ba77.svg" alt="\begin{array}{c|c||c} p &amp; q &amp; \\ \hline\hline W &amp; W &amp; W \\ \hline F &amp; W &amp; W \\ \hline W &amp; F &amp;  \\ \hline F &amp; F &amp; W \\ \hline \end{array}" style="display:block;width:6.317em;height:7.223em"><span class="post-block-punct">”</span>
+<img class="math math-block math-drawing" src="../math/tractatus-4.442.svg" alt="„\begin{array}{c|c||c} p &amp; q &amp; \\ \hline\hline W &amp; W &amp; W \\ \hline F &amp; W &amp; W \\ \hline W &amp; F &amp;  \\ \hline F &amp; F &amp; W \\ \hline \end{array}”" style="display:block;width:7.800em;height:7.650em">
 
 ein Satzzeichen. (Frege's Urteilsstrich „⊢” ist logisch ganz bedeutungslos; es zeigt bei Frege (und Russell) nur an, daß diese Autoren die so bezeichneten Sätze für wahr halten. „⊢” gehört daher ebenso wenig zum Satzgefüge wie etwa die Nummer des Satzes. Ein Satz kann unmöglich von sich selbst aussagen, daß er wahr ist.)
 
@@ -1386,7 +1386,7 @@ Ist die Reihenfolge der Wahrheitsmöglichkeiten im Schema durch eine Kombination
 
 ### [Ts-204](/ts-204/#22r.2) <span class="fac">[22r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/22r.webp)</span>
 
-<span class="series-number">4.45</span> Für n Elementarsätze gibt es <img class="math math-inline" src="../math/1379320491c8f7f1.svg" alt="\sum&#95;{o}^{m}\mu\left(\stack{m}{\mu}\right)" style="width:4.482em;height:1.686em;vertical-align:-0.593em;margin:-0.013em 0 -0.000em"> mögliche Gruppen von Wahrheitsbedingungen.
+<span class="series-number">4.45</span> Für n Elementarsätze gibt es <img class="math math-inline" src="../math/204,22r-1.svg" alt="\sum\limits&#95;{\mu=0}^{m}\binom{m}{\mu}" style="width:3.091em;height:2.590em;vertical-align:-0.640em;margin:-0.311em 0 -0.559em"> mögliche Gruppen von Wahrheitsbedingungen.
 
 Die Gruppen von Wahrheitsbedingungen, welche zu den Wahrheitsmöglichkeiten einer Anzahl von Elementarsätzen gehören, lassen sich in einer Reihe ordnen.
 
@@ -1484,7 +1484,7 @@ Daß es eine allgemeine Satzform gibt wird dadurch bewiesen, daß es keinen Satz
 
 ### [Ts-204](/ts-204/#24r.8+25r.1) <span class="fac">[24r\[8\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/24r.webp),[25r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/25r.webp)</span>
 
-<span class="series-number">5.02</span> Es liegt nahe, die Argumente von Funktionen mit den Indexen von Namen zu verwechseln. Ich erkenne nämlich sowohl am Argument wie am Index die Bedeutung des sie enthaltenen Zeichens. In Russell's „<img class="math math-inline math-stacked" src="../math/471beaa05c623a4b.svg" alt="{+}&#95;{c}" style="width:1.131em;height:0.708em;vertical-align:-0.158em">” ist z.B. „c” ein Index, der darauf hinweist, daß das ganze Zeichen das Additionszeichen für Kardinalzahlen ist. Aber diese Bezeichnung beruht auf willkürlicher Übereinkunft und man könnte statt „<img class="math math-inline math-stacked" src="../math/471beaa05c623a4b.svg" alt="{+}&#95;{c}" style="width:1.131em;height:0.708em;vertical-align:-0.158em">” auch ein einfaches Zeichen wählen; in „~p” aber ist „p” kein Index, sondern ein Argument: der Sinn von „~p” _kann nicht_ verstanden werden, ohne daß vorher der Sinn von „p” verstanden worden wäre. (Im Namen Julius Cäsar ist „Julius” ein Index. Der Index ist immer ein Teil einer Beschreibung des Gegenstandes, dessen Namen wir ihm anhängen. Z.B. _Der_ Cäsar aus dem Geschlechte der Julier.) Die Verwechslung von Argument und Index liegt, wenn ich mich nicht irre, der Theorie Frege's von der Bedeutung der Sätze und Funktionen zugrunde.
+<span class="series-number">5.02</span> Es liegt nahe, die Argumente von Funktionen mit den Indexen von Namen zu verwechseln. Ich erkenne nämlich sowohl am Argument wie am Index die Bedeutung des sie enthaltenden Zeichens. In Russell's „<img class="math math-inline math-stacked" src="../math/204,24r-1.svg" alt="{+}&#95;{c}" style="width:1.131em;height:0.708em;vertical-align:-0.158em">” ist z.B. „c” ein Index, der darauf hinweist, daß das ganze Zeichen das Additionszeichen für Kardinalzahlen ist. Aber diese Bezeichnung beruht auf willkürlicher Übereinkunft und man könnte statt „<img class="math math-inline math-stacked" src="../math/204,24r-1.svg" alt="{+}&#95;{c}" style="width:1.131em;height:0.708em;vertical-align:-0.158em">” auch ein einfaches Zeichen wählen; in „~p” aber ist „p” kein Index, sondern ein Argument: der Sinn von „~p” _kann nicht_ verstanden werden, ohne daß vorher der Sinn von „p” verstanden worden wäre. (Im Namen Julius Cäsar ist „Julius” ein Index. Der Index ist immer ein Teil einer Beschreibung des Gegenstandes, dessen Namen wir ihm anhängen. Z.B. _Der_ Cäsar aus dem Geschlechte der Julier.) Die Verwechslung von Argument und Index liegt, wenn ich mich nicht irre, der Theorie Frege's von der Bedeutung der Sätze und Funktionen zugrunde.
 
 Für Frege waren die Sätze der Logik Namen, und deren Argumente die Indexe dieser Namen.
 
@@ -1498,7 +1498,152 @@ Das ist die Grundlage der Wahrscheinlichkeitslehre.
 
 <span class="series-number">5.101</span> Die Wahrheitsfunktionen jeder Anzahl von Elementarsätzen lassen sich in einem Schema folgender Art hinschreiben:
 
-<img class="math math-block" src="../math/4089f1ac25d70adc.svg" alt="\begin{array}{lll}\text{(W\ W\ W\ W)}(p,q) &amp; \text{Tautologie} &amp; \text{(Wenn }p\text{ so }q\text{ und wenn }q\text{ so }p\text{)}\\\text{(F\ W\ W\ W)}(p,q) &amp; \text{in Worten:} &amp; \text{Nicht beides: }p\text{ und }q\\\text{(W\ F\ W\ W)}(p,q) &amp; \text{„ „ :} &amp; \text{Wenn }q\text{, so }p\\\text{(W\ W\ F\ W)}(p,q) &amp; \text{„ „ :} &amp; \text{Wenn }p\text{, so }q\\\text{(W\ W\ W\ F)}(p,q) &amp; \text{„ „ :} &amp; p\text{ oder }q\\\text{(F\ F\ W\ W)}(p,q) &amp; \text{„ „ :} &amp; \text{Nicht }q\\\text{(F\ W\ F\ W)}(p,q) &amp; \text{„ „ :} &amp; \text{Nicht }p\\\text{(F\ W\ W\ F)}(p,q) &amp; \text{„ „ :} &amp; p\text{ oder }q\text{, aber nicht beide.}\\\text{(W\ F\ F\ W)}(p,q) &amp; \text{„ „ :} &amp; \text{Wenn }p\text{, so }q\text{ und wenn }q\text{, so }p\\\text{(W\ F\ W\ F)}(p,q) &amp; \text{„ „ :} &amp; p\\\text{(W\ W\ F\ F)}(p,q) &amp; \text{„ „ :} &amp; q\\\text{(F\ F\ F\ W)}(p,q) &amp; \text{„ „ :} &amp; \text{Weder }p\text{ noch }q\\\text{(F\ F\ W\ F)}(p,q) &amp; \text{„ „ :} &amp; p\text{ und nicht }q\\\text{(F\ W\ F\ F)}(p,q) &amp; \text{„ „ :} &amp; q\text{ und nicht }p\\\text{(W\ F\ F\ F)}(p,q) &amp; \text{„ „ :} &amp; q\text{ und }p\\\text{(F\ F\ F\ F)}(p,q) &amp; \text{Kontradiktion} &amp; \text{(}p\text{ und nicht }p\text{ und }q\text{ und nicht }q\text{)}\end{array}" style="display:block;width:31.716em;height:22.673em">
+<table class="correspondence-table">
+<tr><td>(</td> <td>W</td> <td>W</td> <td>W</td> <td>W</td> <td>)</td> <td>
+
+(_p_,_q_)
+
+</td> <td>Tautologie</td> <td>
+
+(Wenn _p_ so _p_ und wenn _q_ so _q_)
+
+</td></tr>
+<tr><td>(</td> <td>F</td> <td>W</td> <td>W</td> <td>W</td> <td>)</td> <td>
+
+(_p_,_q_)
+
+</td> <td>in Worten:</td> <td>
+
+Nicht beides: _p_ und _q_
+
+</td></tr>
+<tr><td>(</td> <td>W</td> <td>F</td> <td>W</td> <td>W</td> <td>)</td> <td>
+
+(_p_,_q_)
+
+</td> <td>„ „ :</td> <td>
+
+Wenn _q_, so _p_
+
+</td></tr>
+<tr><td>(</td> <td>W</td> <td>W</td> <td>F</td> <td>W</td> <td>)</td> <td>
+
+(_p_,_q_)
+
+</td> <td>„ „ :</td> <td>
+
+Wenn _p_, so _q_
+
+</td></tr>
+<tr><td>(</td> <td>W</td> <td>W</td> <td>W</td> <td>F</td> <td>)</td> <td>
+
+(_p_,_q_)
+
+</td> <td>„ „ :</td> <td>
+
+_p_ oder _q_
+
+</td></tr>
+<tr><td>(</td> <td>F</td> <td>F</td> <td>W</td> <td>W</td> <td>)</td> <td>
+
+(_p_,_q_)
+
+</td> <td>„ „ :</td> <td>
+
+Nicht _q_
+
+</td></tr>
+<tr><td>(</td> <td>F</td> <td>W</td> <td>F</td> <td>W</td> <td>)</td> <td>
+
+(_p_,_q_)
+
+</td> <td>„ „ :</td> <td>
+
+Nicht _p_
+
+</td></tr>
+<tr><td>(</td> <td>F</td> <td>W</td> <td>W</td> <td>F</td> <td>)</td> <td>
+
+(_p_,_q_)
+
+</td> <td>„ „ :</td> <td>
+
+_p_ oder _q_, aber nicht beide.
+
+</td></tr>
+<tr><td>(</td> <td>W</td> <td>F</td> <td>F</td> <td>W</td> <td>)</td> <td>
+
+(_p_,_q_)
+
+</td> <td>„ „ :</td> <td>
+
+Wenn _p_, so _q_ und wenn _q_, so _p_
+
+</td></tr>
+<tr><td>(</td> <td>W</td> <td>F</td> <td>W</td> <td>F</td> <td>)</td> <td>
+
+(_p_,_q_)
+
+</td> <td>„ „ :</td> <td>
+
+_p_
+
+</td></tr>
+<tr><td>(</td> <td>W</td> <td>W</td> <td>F</td> <td>F</td> <td>)</td> <td>
+
+(_p_,_q_)
+
+</td> <td>„ „ :</td> <td>
+
+_q_
+
+</td></tr>
+<tr><td>(</td> <td>F</td> <td>F</td> <td>F</td> <td>W</td> <td>)</td> <td>
+
+(_p_,_q_)
+
+</td> <td>„ „ :</td> <td>
+
+Weder _p_ noch _q_
+
+</td></tr>
+<tr><td>(</td> <td>F</td> <td>F</td> <td>W</td> <td>F</td> <td>)</td> <td>
+
+(_p_,_q_)
+
+</td> <td>„ „ :</td> <td>
+
+_p_ und nicht _q_
+
+</td></tr>
+<tr><td>(</td> <td>F</td> <td>W</td> <td>F</td> <td>F</td> <td>)</td> <td>
+
+(_p_,_q_)
+
+</td> <td>„ „ :</td> <td>
+
+_q_ und nicht _p_
+
+</td></tr>
+<tr><td>(</td> <td>W</td> <td>F</td> <td>F</td> <td>F</td> <td>)</td> <td>
+
+(_p_,_q_)
+
+</td> <td>„ „ :</td> <td>
+
+_q_ und _p_
+
+</td></tr>
+<tr><td>(</td> <td>F</td> <td>F</td> <td>F</td> <td>F</td> <td>)</td> <td>
+
+(_p_,_q_)
+
+</td> <td>Kontradiktion</td> <td>
+
+(_p_ und nicht _p_ und _q_ und nicht _q_)
+
+</td></tr>
+</table>
 
 Diejenigen Wahrheitsmöglichkeiten seiner Wahrheitsargumente, welche den Satz bewahrheiten, will ich seine _Wahrheitsgründe_ nennen.
 
@@ -1610,11 +1755,11 @@ Die Kontradiktion ist die äußere Grenze der Sätze, die Tautologie ihr substan
 
 ### [Ts-204](/ts-204/#27r.7) <span class="fac">[27r\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/27r.webp)</span>
 
-<span class="series-number">5.15</span> Ist <img class="math math-inline math-stacked" src="../math/ada5f96d6cd4a6ba.svg" alt="{W}&#95;{r}" style="width:1.302em;height:0.856em;vertical-align:-0.156em"> die Anzahl der Wahrheitsgründe des Satzes „r”, <img class="math math-inline math-stacked" src="../math/6d757ac1c7673552.svg" alt="{W}&#95;{\text{rs}}" style="width:1.606em;height:0.864em;vertical-align:-0.164em"> die Anzahl derjenigen Wahrheitsgründe des Satzes „s”, die zugleich Wahrheitsgründe von „r” sind, dann nennen wir das Verhältnis: <img class="math math-inline math-stacked" src="../math/efb2b6239d3efffe.svg" alt="{W}&#95;{\text{rs}}:{W}&#95;{r}" style="width:3.714em;height:0.864em;vertical-align:-0.164em"> das Maß der _Wahrscheinlichkeit_, welche der Satz „r” dem Satz „s” gibt.
+<span class="series-number">5.15</span> Ist <img class="math math-inline math-stacked" src="../math/204,27r-1.svg" alt="{W}&#95;{r}" style="width:1.302em;height:0.856em;vertical-align:-0.156em"> die Anzahl der Wahrheitsgründe des Satzes „r”, <img class="math math-inline" src="../math/204,27r-2.svg" alt="W&#95;{rs}" style="width:1.577em;height:0.858em;vertical-align:-0.158em"> die Anzahl derjenigen Wahrheitsgründe des Satzes „s”, die zugleich Wahrheitsgründe von „r” sind, dann nennen wir das Verhältnis: <img class="math math-inline" src="../math/204,27r-3.svg" alt="W&#95;{rs}:W&#95;{r}" style="width:3.685em;height:0.858em;vertical-align:-0.158em"> das Maß der _Wahrscheinlichkeit_, welche der Satz „r” dem Satz „s” gibt.
 
 ### [Ts-204](/ts-204/#27r.8) <span class="fac">[27r\[8\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/27r.webp)</span>
 
-<span class="series-number">5.151</span> Sei in einem Schema wie dem obigen in [→ № 5.101] <img class="math math-inline math-stacked" src="../math/ada5f96d6cd4a6ba.svg" alt="{W}&#95;{r}" style="width:1.302em;height:0.856em;vertical-align:-0.156em"> die Anzahl der „W” im Satze r; <img class="math math-inline" src="../math/1e394736d75f1ab7.svg" alt="W&#95;{rs}" style="width:1.577em;height:0.858em;vertical-align:-0.158em"> die Anzahl derjenigen „W” im Satze s, die in gleichen Kolonnen mit „W” des Satzes r stehen. Der Satz r gibt dann dem Satze s die Wahrscheinlichkeit: <img class="math math-inline" src="../math/95dc2e2bc8e9a517.svg" alt="W&#95;{rs}:W&#95;{r}" style="width:3.685em;height:0.858em;vertical-align:-0.158em">.
+<span class="series-number">5.151</span> Sei in einem Schema wie dem obigen in [→ № 5.101] <img class="math math-inline math-stacked" src="../math/204,27r-1.svg" alt="{W}&#95;{r}" style="width:1.302em;height:0.856em;vertical-align:-0.156em"> die Anzahl der „W” im Satze r; <img class="math math-inline" src="../math/204,27r-2.svg" alt="W&#95;{rs}" style="width:1.577em;height:0.858em;vertical-align:-0.158em"> die Anzahl derjenigen „W” im Satze s, die in gleichen Kolonnen mit „W” des Satzes r stehen. Der Satz r gibt dann dem Satze s die Wahrscheinlichkeit: <img class="math math-inline" src="../math/204,27r-3.svg" alt="W&#95;{rs}:W&#95;{r}" style="width:3.685em;height:0.858em;vertical-align:-0.158em">.
 
 ### [Ts-204](/ts-204/#27r.9) <span class="fac">[27r\[9\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/27r.webp)</span>
 
@@ -1812,7 +1957,7 @@ Und gäbe es einen Gegenstand, der „~” hieße, so müßte „~~p” etwas an
 
 ### [Ts-204](/ts-204/#31r.3) <span class="fac">[31r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/31r.webp)</span>
 
-<span class="series-number">5.441</span> Dieses Verschwinden der scheinbaren logischen Konstanten tritt auch ein, wenn „~(∃x).~fx” dasselbe sagt wie „(x)․fx” oder „(∃x)․fx.x = a” dasselbe wie „fa”.
+<span class="series-number">5.441</span> Dieses Verschwinden der scheinbaren logischen Konstanten tritt auch ein, wenn „~⁠(∃x).~fx” dasselbe sagt wie „(x)․fx” oder „(∃x)․fx.x = a” dasselbe wie „fa”.
 
 ### [Ts-204](/ts-204/#31r.4) <span class="fac">[31r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/31r.webp)</span>
 
@@ -1824,7 +1969,7 @@ Und gäbe es einen Gegenstand, der „~” hieße, so müßte „~~p” etwas an
 
 ### [Ts-204](/ts-204/#31r.6) <span class="fac">[31r\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/31r.webp)</span>
 
-<span class="series-number">5.451</span> Hat die Logik Grundbegriffe, so müssen sie von einander unabhängig sein. Ist ein Grundbegriff eingeführt, so muß er in allen Verbindungen eingeführt sein, worin er überhaupt vorkommt. Man kann ihn also nicht zuerst für _eine_ Verbindung, dann noch einmal für eine andere einführen. Z.B.: Ist die Verneinung eingeführt, so müssen wir sie jetzt in Sätzen von der Form „~p” ebenso verstehen, wie in Sätzen wie „~(p⌵q)”, „(∃x).~fx” u.a. Wir dürfen sie nicht erst für die eine Klasse von Fällen, dann für die andere einführen, denn es bliebe dann zweifelhaft, ob ihre Bedeutung in beiden Fällen die gleiche wäre und es wäre kein Grund vorhanden, in beiden Fällen dieselbe Art der Zeichenverbindung zu benützen.
+<span class="series-number">5.451</span> Hat die Logik Grundbegriffe, so müssen sie von einander unabhängig sein. Ist ein Grundbegriff eingeführt, so muß er in allen Verbindungen eingeführt sein, worin er überhaupt vorkommt. Man kann ihn also nicht zuerst für _eine_ Verbindung, dann noch einmal für eine andere einführen. Z.B.: Ist die Verneinung eingeführt, so müssen wir sie jetzt in Sätzen von der Form „~p” ebenso verstehen, wie in Sätzen wie „~⁠(p⌵q)”, „(∃x).~fx” u.a. Wir dürfen sie nicht erst für die eine Klasse von Fällen, dann für die andere einführen, denn es bliebe dann zweifelhaft, ob ihre Bedeutung in beiden Fällen die gleiche wäre und es wäre kein Grund vorhanden, in beiden Fällen dieselbe Art der Zeichenverbindung zu benützen.
 
 (Kurz, für die Einführung der Urzeichen gilt, mutatis mutandis, dasselbe, was Frege (Grundgesetze der Arithmetik) für die Einführung von Zeichen durch Definitionen gesagt hat.)
 
@@ -1860,7 +2005,7 @@ Ein Gebiet, in dem der Satz gilt: simplex sigillum veri.
 
 ### [Ts-204](/ts-204/#32r.5) <span class="fac">[32r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/32r.webp)</span>
 
-<span class="series-number">5.46</span> Wenn man die logischen Zeichen richtig einführte, so hätte man damit auch schon den Sinn aller ihrer Kombinationen eingeführt; also nicht nur „p⌵q” sondern auch schon „~(p⌵~q)” etc. etc. Man hätte damit auch schon die Wirkung aller nur möglichen Kombinationen von Klammern eingeführt. Und damit wäre es klar geworden, daß die eigentlichen allgemeinen Urzeichen nicht die „p⌵q”, „(∃x)․fx”, etc. sind, sondern die allgemeinste Form ihrer Kombinationen.
+<span class="series-number">5.46</span> Wenn man die logischen Zeichen richtig einführte, so hätte man damit auch schon den Sinn aller ihrer Kombinationen eingeführt; also nicht nur „p⌵q” sondern auch schon „~⁠(p⌵~q)” etc. etc. Man hätte damit auch schon die Wirkung aller nur möglichen Kombinationen von Klammern eingeführt. Und damit wäre es klar geworden, daß die eigentlichen allgemeinen Urzeichen nicht die „p⌵q”, „(∃x)․fx”, etc. sind, sondern die allgemeinste Form ihrer Kombinationen.
 
 ### [Ts-204](/ts-204/#32r.6) <span class="fac">[32r\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/32r.webp)</span>
 
@@ -1922,7 +2067,7 @@ Zeichen, die _einen_ Zweck erfüllen sind logisch äquivalent, Zeichen die _kein
 
 <span class="series-number">5.4733</span> Frege sagt: Jeder rechtmäßig gebildete Satz muß einen Sinn haben; und ich sage: Jeder mögliche Satz ist rechtmäßig gebildet, und wenn er keinen Sinn hat, so kann das nur daran liegen, daß wir einigen seiner Bestandteile keine _Bedeutung_ gegeben haben.
 
-(Wenn wir auch glauben es getan zu haben.) So sagt „Sokrates ist identisch” darum nichts, weil wir dem Wort „identisch” als _Eigenschaftswort keine_ Bedeutung gegeben haben. Denn, wenn es als Gleichheitszeichen auftritt, so symbolisiert es auf ganz andere Art und Weise – die bezeichnende Beziehung ist ein andere, – also ist auch das Symbol in beiden Fällen ganz verschieden; die beiden Symbole haben nur das Zeichen zufällig miteinander gemein.
+(Wenn wir auch glauben es getan zu haben.) So sagt „Sokrates ist identisch” darum nichts, weil wir dem Wort „identisch” als _Eigenschaftswort keine_ Bedeutung gegeben haben. Denn, wenn es als Gleichheitszeichen auftritt, so symbolisiert es auf ganz andere Art und Weise – die bezeichnende Beziehung ist eine andere, – also ist auch das Symbol in beiden Fällen ganz verschieden; die beiden Symbole haben nur das Zeichen zufällig miteinander gemein.
 
 ### [Ts-204](/ts-204/#34r.2) <span class="fac">[34r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/34r.webp)</span>
 
@@ -1944,9 +2089,9 @@ Diese Operation verneint sämtliche Sätze in der rechten Klammer und ich nenne 
 
 ### [Ts-204](/ts-204/#34r.6) <span class="fac">[34r\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/34r.webp)</span>
 
-<span class="series-number">5.501</span> Einen Klammerausdruck, dessen Glieder Sätze sind, deute ich – wenn die Reihenfolge der Glieder in der Klammer gleichgültig ist – durch ein Zeichen der Form „<img class="math math-inline math-stacked" src="../math/f038c2b607c599c6.svg" alt="(\overline{\xi})" style="width:1.388em;height:1.277em;vertical-align:-0.226em">” an. „ξ” ist eine Variable deren Werte die Glieder des Klammerausdruckes sind; und der Strich über der Variablen deutet an, daß sie ihre sämtlichen Werte in der Klammer vertritt.
+<span class="series-number">5.501</span> Einen Klammerausdruck, dessen Glieder Sätze sind, deute ich – wenn die Reihenfolge der Glieder in der Klammer gleichgültig ist – durch ein Zeichen der Form „<img class="math math-inline math-stacked" src="../math/204,34r-1.svg" alt="(\overline{\xi})" style="width:1.388em;height:1.277em;vertical-align:-0.226em">” an. „ξ” ist eine Variable deren Werte die Glieder des Klammerausdruckes sind; und der Strich über der Variablen deutet an, daß sie ihre sämtlichen Werte in der Klammer vertritt.
 
-(Hat also ξ etwa die 3 Werte „P”, „Q”, „R” so ist <img class="math math-inline math-stacked" src="../math/bd470339ec901743.svg" alt="(\overline{\xi})=(P,Q,R)" style="width:6.441em;height:1.277em;vertical-align:-0.226em">.)
+(Hat also ξ etwa die 3 Werte „P”, „Q”, „R” so ist <img class="math math-inline math-stacked" src="../math/204,34r-2.svg" alt="(\overline{\xi})=(P,Q,R)" style="width:6.441em;height:1.277em;vertical-align:-0.226em">.)
 
 Die Werte der Variablen werden festgesetzt.
 
@@ -1958,9 +2103,9 @@ Wir _können_ drei Arten der Beschreibung unterscheiden: 1) Die direkte Aufzähl
 
 ### [Ts-204](/ts-204/#34r.7) <span class="fac">[34r\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/34r.webp)</span>
 
-<span class="series-number">5.502</span> Ich schreibe also statt „(– – –W)(ξ,…)” „<img class="math math-inline math-stacked" src="../math/a651cfb90ab95fec.svg" alt="N(\overline{\xi})" style="width:2.192em;height:1.277em;vertical-align:-0.226em">”.
+<span class="series-number">5.502</span> Ich schreibe also statt „(– – –W)(ξ,…)” „<img class="math math-inline math-stacked" src="../math/204,34r-3.svg" alt="N(\overline{\xi})" style="width:2.192em;height:1.277em;vertical-align:-0.226em">”.
 
-<img class="math math-inline math-stacked" src="../math/a651cfb90ab95fec.svg" alt="N(\overline{\xi})" style="width:2.192em;height:1.277em;vertical-align:-0.226em"> ist die Negation sämtlicher Werte der Satzvariablen ξ.
+<img class="math math-inline math-stacked" src="../math/204,34r-3.svg" alt="N(\overline{\xi})" style="width:2.192em;height:1.277em;vertical-align:-0.226em"> ist die Negation sämtlicher Werte der Satzvariablen ξ.
 
 ### [Ts-204](/ts-204/#35r.1) <span class="fac">[35r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/35r.webp)</span>
 
@@ -1968,7 +2113,7 @@ Wir _können_ drei Arten der Beschreibung unterscheiden: 1) Die direkte Aufzähl
 
 ### [Ts-204](/ts-204/#35r.2) <span class="fac">[35r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/35r.webp)</span>
 
-<span class="series-number">5.51</span> Hat ξ nur einen Wert, so ist <img class="math math-inline math-stacked" src="../math/d84659e905c8b1f5.svg" alt="N(\overline{\xi})={\sim}\xi" style="width:4.806em;height:1.277em;vertical-align:-0.226em"> (nicht ξ), hat es zwei Werte, so ist <img class="math math-inline math-stacked" src="../math/622c4b5f65b74cfc.svg" alt="N(\overline{\xi})={\sim}\xi.{\sim}\eta" style="width:6.506em;height:1.327em;vertical-align:-0.276em"> (weder ξ noch η).
+<span class="series-number">5.51</span> Hat ξ nur einen Wert, so ist <img class="math math-inline math-stacked" src="../math/204,35r-1.svg" alt="N(\overline{\xi})={\sim}\xi" style="width:4.806em;height:1.277em;vertical-align:-0.226em"> (nicht ξ), hat es zwei Werte, so ist <img class="math math-inline math-stacked" src="../math/204,35r-2.svg" alt="N(\overline{\xi})={\sim}\xi.{\sim}\eta" style="width:6.506em;height:1.327em;vertical-align:-0.276em"> (weder ξ noch η).
 
 ### [Ts-204](/ts-204/#35r.3) <span class="fac">[35r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/35r.webp)</span>
 
@@ -2010,7 +2155,7 @@ Der positive _Satz_ muß die Existenz des negativen _Satzes_ voraussetzen, und u
 
 ### [Ts-204](/ts-204/#36r.2) <span class="fac">[36r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/36r.webp)</span>
 
-<span class="series-number">5.52</span> Sind die Werte von ξ sämtliche Werte einer Funktion f(x) für alle Werte von x, so wird <img class="math math-inline math-stacked" src="../math/bde78aeee60bedea.svg" alt="N(\overline{\xi})={\sim}(∃x).fx" style="width:7.583em;height:1.327em;vertical-align:-0.276em">.
+<span class="series-number">5.52</span> Sind die Werte von ξ sämtliche Werte einer Funktion f(x) für alle Werte von x, so wird <img class="math math-inline math-stacked" src="../math/204,36r-1.svg" alt="N(\overline{\xi})={\sim}(∃x).fx" style="width:7.583em;height:1.327em;vertical-align:-0.276em">.
 
 ### [Ts-204](/ts-204/#36r.3) <span class="fac">[36r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/36r.webp)</span>
 
@@ -2078,19 +2223,19 @@ Man könnte nun freilich sagen, daß eben _nur_ a diese Beziehung zu a habe, abe
 
 ### [Ts-204](/ts-204/#37r.6) <span class="fac">[37r\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/37r.webp)</span>
 
-<span class="series-number">5.531</span> Ich schreibe also nicht „f(a,b)․a = b”, sondern „f(a,a)” (oder „f(b,b)”). und nicht „f(a,b)․~a = b”, sondern „f(a,b)”.
+<span class="series-number">5.531</span> Ich schreibe also nicht „f(a,b)․a = b”, sondern „f(a,a)” (oder „f(b,b)”). und nicht „f⁠(a,b)․⁠~a = b”, sondern „f(a,b)”.
 
 ### [Ts-204](/ts-204/#37r.7) <span class="fac">[37r\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/37r.webp)</span>
 
-<span class="series-number">5.532</span> Und analog: Nicht „(∃x,y)․f(x,y)․x = y”, sondern „(∃x).f(x,x)”. und: Nicht „(∃x,y)․f(x,y)․~x = y”, sondern „(∃x,y)․f(x,y)”.
+<span class="series-number">5.532</span> Und analog: Nicht „(∃x,y)․f(x,y)․x = y”, sondern „(∃x).f(x,x)”. und: Nicht „(∃x,y)․⁠f⁠(x,y)․⁠~x = y”, sondern „(∃x,y)․f(x,y)”.
 
 (Also statt dem Russell'schen „(∃x,y)․f(x,y)”: „(∃x,y)․f(x,y)⌵(∃x).f(x,x)”).
 
 ### [Ts-204](/ts-204/#37r.8) <span class="fac">[37r\[8\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/37r.webp)</span>
 
-<span class="series-number">5.5321</span> Statt „(x):fx⊃x = a” schreiben wir also z.B. „fa: ~∃x,y)․fx.fy”.
+<span class="series-number">5.5321</span> Statt „(x):fx⊃x = a” schreiben wir also z.B. „fa: ~⁠(∃x,y)․fx.fy”.
 
-Und der Satz „_nur_ Ein x befriedigt f()” lautet: „(∃x)․fx: ~(∃x,y)․fx.fy”.
+Und der Satz „_nur_ Ein x befriedigt f()” lautet: „(∃x)․fx: ~⁠(∃x,y)․fx.fy”.
 
 ### [Ts-204](/ts-204/#37r.9) <span class="fac">[37r\[9\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/37r.webp)</span>
 
@@ -2114,7 +2259,7 @@ Alle Probleme die Russells „Axiom of infinity” mit sich bringt, sind schon h
 
 ### [Ts-204](/ts-204/#38r.3) <span class="fac">[38r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/38r.webp)</span>
 
-<span class="series-number">5.5352</span> Ebenso wollte man „Es gibt keine _Dinge_” ausdrücken durch „~(∃x)․ x = x”. Aber selbst wenn dies ein Satz wäre, wäre er nicht auch wahr, wenn es zwar „Dinge gäbe”, aber diese nicht mit sich selbst identisch wären?
+<span class="series-number">5.5352</span> Ebenso wollte man „Es gibt keine _Dinge_” ausdrücken durch „~⁠(∃x)․ x = x”. Aber selbst wenn dies ein Satz wäre, wäre er nicht auch wahr, wenn es zwar „Dinge gäbe”, aber diese nicht mit sich selbst identisch wären?
 
 ### [Ts-204](/ts-204/#38r.4) <span class="fac">[38r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/38r.webp)</span>
 
@@ -2148,7 +2293,9 @@ Eine zusammengesetzte Seele wäre nämlich keine Seele mehr.
 
 <span class="series-number">5.5423</span> Einen Komplex wahrnehmen, heißt, wahrnehmen, daß sich seine Bestandteile so und so zu einander verhalten.
 
-Dies erklärt wohl auch, daß man die Figur <span class="gap"></span>
+Dies erklärt wohl auch, daß man die Figur
+
+![](../graphics/104,93.svg)
 
 auf zweierlei Art als Würfel sehen kann; und alle ähnlichen Erscheinungen. Denn wir sehen eben wirklich zwei verschiedene Tatsachen.
 
@@ -2314,59 +2461,9 @@ Es gibt keine Ordnung der Dinge a priori.
 
 Das Ich tritt in die Philosophie dadurch ein, daß “die Welt meine Welt ist.” Das philosophische Ich ist nicht der Mensch, nicht der menschliche Körper, oder die menschliche Seele von der die Psychologie handelt, sondern das metaphysische Subjekt, die Grenze (nicht ein Teil) der Welt.
 
-### [Ts-204](/ts-204/#42r.2) <span class="fac">[42r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/42r.webp)</span>
-
-<span class="series-number">6</span> Die allgemeine Form der Wahrheitsfunktion ist:
-
-<img class="math math-block" src="../math/85592e52974042b1.svg" alt="[\overline{p}&#95;{o},\ \overline{\xi},\ N(\overline{\xi})]" style="display:block;width:5.782em;height:1.370em">
-
-Dies ist die allgemeine Form des Satzes.
-
-### [Ts-204](/ts-204/#42r.3) <span class="fac">[42r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/42r.webp)</span>
-
-<span class="series-number">6.01</span> Die allgemeine Form der Operation ist:
-
-<img class="math math-block-part" src="../math/1d24fc8627742be6.svg" alt="[\pi,\overline{\xi},\;" style="width:2.766em;height:1.277em;vertical-align:-0.226em"><img class="math math-block-part" src="../math/f33b70ec0df45fc7.svg" alt="N(\overline{\xi})]\text{'}\pi=" style="width:4.901em;height:1.277em;vertical-align:-0.226em"><img class="math math-block-part" src="../math/0b6159cc75e890d6.svg" alt="O\text{'}\pi\text{Def}." style="width:3.597em;height:0.748em;vertical-align:-0.020em">
-
-### [Ts-204](/ts-204/#42r.4) <span class="fac">[42r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/42r.webp)</span>
-
-<span class="series-number">6.011</span> Ich definiere nun:
-
-<img class="math math-block" src="../math/95994ae0423a31a8.svg" alt="\begin{array}{l}x=O^{0}\text{'}x\ \text{Def.}\\ O\text{'}O^{\nu}\text{'}x=O^{\nu+1}\text{'}x\ \text{Def.}\end{array}" style="display:block;width:10.358em;height:2.854em">
-
-Also schreibe ich statt: „O'x” „<img class="math math-inline math-stacked" src="../math/49dd14fe90591e7e.svg" alt="O\text{'}{O}^{0}\text{'}x" style="width:3.049em;height:0.868em;vertical-align:-0.018em">” oder „<img class="math math-inline math-stacked" src="../math/4e30ef1ebe862acb.svg" alt="{O}^{0+1}\text{'}x" style="width:2.884em;height:0.872em;vertical-align:-0.018em">”
-
-statt „O'O'x” <img class="math math-inline math-stacked" src="../math/0cf5f04bda9143e1.svg" alt="\text{„}{O}^{1+1}\text{'}x{\text{”}}^{0+1=1\text{Def}.}" style="width:7.400em;height:1.104em;vertical-align:-0.153em"> 1 + 1 = 2 Def.
-
-statt „O'O'O'x” „<img class="math math-inline math-stacked" src="../math/53070bb4aacd704c.svg" alt="{O}^{1+1+1}\text{'}x" style="width:3.775em;height:0.872em;vertical-align:-0.018em">” 1 + 1 + 1 = 3 Def. u.s.w.
-
-### [Ts-204](/ts-204/#42r.5) <span class="fac">[42r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/42r.webp)</span>
-
-<span class="series-number">6.022</span> Der Zahlbegriff ist nichts anderes, als das Gemeinsame aller Zahlen, die allgemeine Form der Zahl.
-
-Der Zahlbegriff ist die variable Zahl.
-
-Und der Begriff der Zahlengleichheit ist die allgemeine Form aller speziellen Zahlengleichheiten.
-
-### [Ts-204](/ts-204/#42r.6) <span class="fac">[42r\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/42r.webp)</span>
-
-<span class="series-number">6.02</span> Die allgemeine Form der ganzen Zahl ist:
-
-[0, ξ, ξ + 1]
-
-### [Ts-204](/ts-204/#42r.7) <span class="fac">[42r\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/42r.webp)</span>
-
-<span class="series-number">6.021</span> Die Theorie der Klassen ist in der Mathematik ganz überflüssig.
-
-Dies hängt damit zusammen, daß die Allgemeinheit, die wir in der Mathematik brauchen, nicht die _zufällige_ ist.
-
-### [Ts-204](/ts-204/#42r.8) <span class="fac">[42r\[8\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/42r.webp)</span>
-
-<span class="series-number">6.1</span> Die Sätze der Logik sind Tautologien.
-
 ### [Ts-204](/ts-204/#42ar.2) <span class="fac">[42ar\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/42ar.webp)</span>
 
-<span class="series-number">6</span> Die allgemeine Form der Wahrheitsfunktion ist: <img class="math math-inline math-stacked" src="../math/4e796aa86bd20ce0.svg" alt="[\overline{p},\overline{\xi},\;N(\overline{\xi})]" style="width:5.163em;height:1.327em;vertical-align:-0.276em">
+<span class="series-number">6</span> Die allgemeine Form der Wahrheitsfunktion ist: <img class="math math-inline math-stacked" src="../math/204,42ar-1.svg" alt="[\overline{p},\overline{\xi},\;N(\overline{\xi})]" style="width:5.163em;height:1.327em;vertical-align:-0.276em">
 
 Dies ist die allgemeine Form des Satzes.
 
@@ -2380,7 +2477,9 @@ Dies ist die allgemeine Form des Satzes.
 
 ### [Ts-204](/ts-204/#42ar.5) <span class="fac">[42ar\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/42ar.webp)</span>
 
-<span class="series-number">6.01</span> Die allgemeine Form der Operation <img class="math math-inline math-stacked" src="../math/74312300f347e616.svg" alt="\Omega\text{'}(\overline{\eta})" style="width:2.491em;height:1.098em;vertical-align:-0.276em"> ist also: <img class="math math-inline math-stacked" src="../math/03bf68fb17b440eb.svg" alt="[\overline{\eta},\overline{\xi},\;" style="width:2.587em;height:1.327em;vertical-align:-0.276em"><img class="math math-inline math-stacked" src="../math/79106a1a4d751903.svg" alt="N(\overline{\xi})]\text{'}\;(\overline{\eta})\;(=" style="width:6.272em;height:1.327em;vertical-align:-0.276em"><img class="math math-inline math-stacked" src="../math/03bf68fb17b440eb.svg" alt="[\overline{\eta},\overline{\xi},\;" style="width:2.587em;height:1.327em;vertical-align:-0.276em"><img class="math math-inline math-stacked" src="../math/c8f11b97d6ec889e.svg" alt="N(\overline{\xi})])" style="width:3.026em;height:1.277em;vertical-align:-0.226em">
+<span class="series-number">6.01</span> Die allgemeine Form der Operation <img class="math math-inline math-stacked" src="../math/204,42ar-2.svg" alt="\Omega\text{'}(\overline{\eta})" style="width:2.491em;height:1.098em;vertical-align:-0.276em"> ist also:
+
+<img class="math math-inline" src="../math/tlp-601-left.svg" alt="[\overline{\eta},\overline{\xi},\;N(\overline{\xi})]\text{'}\;(\overline{\eta})\;" style="width:7.397em;height:1.327em;vertical-align:-0.276em"> <img class="math math-inline" src="../math/tlp-601-right.svg" alt="(=[\overline{\eta},\overline{\xi},\;N(\overline{\xi})])" style="width:7.075em;height:1.327em;vertical-align:-0.276em">
 
 Das ist die allgemeinste Form des Überganges von einem Satz zum anderen.
 
@@ -2388,21 +2487,24 @@ Das ist die allgemeinste Form des Überganges von einem Satz zum anderen.
 
 <span class="series-number">6.02</span> Und _so_ kommen wir zu den Zahlen: Ich definiere
 
-<img class="math math-inline math-stacked" src="../math/42ee2414536daade.svg" alt="x={\Omega}^{0}\text{'}x\text{Def}." style="width:5.705em;height:0.870em;vertical-align:-0.020em"> und
-
-<img class="math math-block-part" src="../math/99b9383aa9130e75.svg" alt="\Omega\text{'}{\Omega}^{\nu}\text{'}\;x=" style="width:4.776em;height:0.765em;vertical-align:-0.011em"><img class="math math-block-part" src="../math/c0ed72e37f528a9c.svg" alt="{\Omega}^{\nu+1}\text{'}x\text{Def}." style="width:4.793em;height:0.924em;vertical-align:-0.020em">
+<img class="math math-inline" src="../math/tlp-602-zero.svg" alt="x={\Omega}^{0}\text{'}x\;\;\text{Def.}" style="width:6.261em;height:0.870em;vertical-align:-0.020em"> und\
+<img class="math math-inline" src="../math/tlp-602-next.svg" alt="\Omega\text{'}{\Omega}^{\nu}\text{'}\;x={\Omega}^{\nu+1}\text{'}x\;\;\text{Def.}" style="width:10.125em;height:0.874em;vertical-align:-0.020em">
 
 Nach diesen Zeichenregeln schreiben wir also die Reihe
 
 x, Ω'x, Ω'Ω'x, Ω'Ω'Ω'x,… so:
 
-<img class="math math-block" src="../math/33225e26c03fd009.svg" alt="{\Omega}^{0}\text{'}x,{\Omega}^{0+1}\text{'}x,{\Omega}^{0+1+1}\text{'}x,{\Omega}^{0+1+1+1}\text{'}x,\;…" style="display:block;width:16.365em;height:1.059em">
+<img class="math math-block" src="../math/204,42ar-3.svg" alt="{\Omega}^{0}\text{'}x,{\Omega}^{0+1}\text{'}x,{\Omega}^{0+1+1}\text{'}x,{\Omega}^{0+1+1+1}\text{'}x,\;…" style="display:block;width:16.365em;height:1.059em">
 
 Also schreibe ich statt „[x, ξ, Ω'ξ]”:
 
-„<img class="math math-inline math-stacked" src="../math/b10ea8ef38da1e97.svg" alt="[{\Omega}^{0}\text{'}x,{\Omega}^{\nu}\text{'}x,{\Omega}^{\nu+1}\text{'}x]" style="width:8.729em;height:1.024em;vertical-align:-0.170em">”
+„<img class="math math-inline math-stacked" src="../math/204,42ar-4.svg" alt="[{\Omega}^{0}\text{'}x,{\Omega}^{\nu}\text{'}x,{\Omega}^{\nu+1}\text{'}x]" style="width:8.729em;height:1.024em;vertical-align:-0.170em">”
 
-Und definiere: o + 1 = 1 Def. o + 1 + 1 = 2 Def. o + 1 + 1 + 1 = 3 Def. (u.s.f.)
+Und definiere:
+
+<img class="math math-block" src="../math/tlp-602-three.svg" alt="\begin{aligned}0+1&amp;=1\quad\text{Def.}\\0+1+1&amp;=2\quad\text{Def.}\\0+1+1+1&amp;=3\quad\text{Def.}\end{aligned}" style="display:block;width:10.265em;height:3.600em">
+
+(u.s.f.)
 
 ### [Ts-204](/ts-204/#42ar.7) <span class="fac">[42ar\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/42ar.webp)</span>
 
@@ -2444,7 +2546,7 @@ Dies hängt damit zusammen, daß die Allgemeinheit, welche wir in der Mathematik
 
 ### [Ts-204](/ts-204/#43r.4) <span class="fac">[43r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/43r.webp)</span>
 
-<span class="series-number">6.113</span> Es ist das besondere Merkmal der logischen Sätze, daß man am Symbol allein erkennen kann, daß sie wahr sind, und diese Tatsache schließt die ganze Philosophie der Logik in sich. Und so ist es auch eine der wichtigsten Tatsachen, daß sich die Wahrheit oder Falschheit der nichtlogischen Sätze _nicht_ am Satz allein erkennen läßt.
+<span class="series-number">6.113</span> Es ist das besondere Merkmal der logischen Sätze, daß man am Symbol allein erkennen kann, daß sie wahr sind, und diese Tatsache schließt die ganze Philosophie der Logik in sich. Und so ist es auch eine der wichtigsten Tatsachen, daß sich die Wahrheit oder Falschheit der nicht-logischen Sätze _nicht_ am Satz allein erkennen läßt.
 
 ### [Ts-204](/ts-204/#43r.5) <span class="fac">[43r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/43r.webp)</span>
 
@@ -2456,7 +2558,7 @@ Damit Sätze auf bestimmte Art und Weise verknüpft eine Tautologie ergeben, daz
 
 ### [Ts-204](/ts-204/#43r.6) <span class="fac">[43r\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/43r.webp)</span>
 
-<span class="series-number">6.1201</span> Daß z.B. die Sätze „p” und „~p” in Verbindung „~(p.~p)” eine Tautologie ergeben, zeigt daß sie einander widersprechen. Daß die Sätze „p⊃q”, „p” und „q” in der Form „(p⊃q).(p) :⊃: (q)” miteinander verbunden eine Tautologie ergeben, zeigt daß q aus p und p⊃q folgt. Daß „(x)․fx :⊃: fa” eine Tautologie ist, daß fa aus (x)․fx folgt. etc. etc.
+<span class="series-number">6.1201</span> Daß z.B. die Sätze „p” und „~p” in der Verbindung „~⁠(p.~p)” eine Tautologie ergeben, zeigt daß sie einander widersprechen. Daß die Sätze „p⊃q”, „p” und „q” in der Form „(p⊃q).(p) :⊃: (q)” miteinander verbunden eine Tautologie ergeben, zeigt daß q aus p und p⊃q folgt. Daß „(x)․fx :⊃: fa” eine Tautologie ist, zeigt daß fa aus (x)․fx folgt. etc. etc.
 
 ### [Ts-204](/ts-204/#43r.7) <span class="fac">[43r\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/43r.webp)</span>
 
@@ -2472,7 +2574,7 @@ und die Zuordnung der Wahr- oder Falschheit des ganzen Satzes und der Wahrheitsk
 
 <span class="pre-block-punct">„</span>![](../graphics/202,43ar-2.svg)<span class="post-block-punct">”</span>
 
-Dies Zeichen würde also z.B. den Satz p⊃q darstellen. Nun will ich z.B. den Satz ~(p.~p) ( Gesetz des Widerspruchs) daraufhin untersuchen, ob er eine Tautologie ist. Die Form „~ξ” wird in unserer Notation
+Dies Zeichen würde also z.B. den Satz p⊃q darstellen. Nun will ich z.B. den Satz ~⁠(p.~p) ( Gesetz des Widerspruchs) daraufhin untersuchen, ob er eine Tautologie ist. Die Form „~ξ” wird in unserer Notation
 
 <span class="pre-block-punct">„</span>![](../graphics/202,43av-1.svg)<span class="post-block-punct">”</span>
 
@@ -2480,7 +2582,7 @@ geschrieben; die Form „ξ.η” so:
 
 ![](../graphics/202,43av-2.svg)<span class="post-block-punct">.</span>
 
-Daher lautet der Satz ~(p.~q) so:
+Daher lautet der Satz ~⁠(p.~q) so:
 
 ![](../graphics/202,43av-3.svg)<span class="post-block-punct">.</span>
 
@@ -2670,7 +2772,13 @@ Denn die Gleichungen drücken die Ersetzbarkeit zweier Ausdrücke aus und wir sc
 
 ### [Ts-204](/ts-204/#47r.9) <span class="fac">[47r\[9\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/47r.webp)</span>
 
-<span class="series-number">6.241</span> So lautet der Beweis des Satzes 2 + 2 = 4: 1 + 1 + 1 + 1 = 4 Def. 1 + 1 = 2 Def. 2 + 2 = 4
+<span class="series-number">6.241</span> So lautet der Beweis des Satzes 2 + 2 = 4:
+
+1 + 1 + 1 + 1 = 4 Def.
+
+1 + 1 = 2 Def.
+
+2 + 2 = 4
 
 ### [Ts-204](/ts-204/#47r.10) <span class="fac">[47r\[10\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/47r.webp)</span>
 
@@ -2746,11 +2854,13 @@ Aber freilich kann man das nicht sagen; es zeigt sich.
 
 Daher ist die Beschreibung des zeitlichen Verlaufs nur so möglich, daß wir uns auf einen anderen Vorgang stützen.
 
-Ganz Analoges gilt für den Raum. Wo man z.B. sagt, es könnte keines von zwei Ereignissen (die sich gegenseitig ausschließen) eintreten, weil _keine Ursache_ vorhanden sei, warum das eine eher als das andere eintreten solle, da handelt es sich in Wirklichkeit darum, daß man gar nicht _eines_ der beiden Ereignisse beschreiben kann, wenn nicht irgend eine Asymmetrie vorhanden ist. Und _wenn_ eine solche Asymmetrie vorhanden _ist_, so können wir diese als _Ursache_ des Eintreffens des einen und Nicht-Eintreffens des anderen auffassen.
+Ganz Analoges gilt für den Raum. Wo man z.B. sagt, es könne keines von zwei Ereignissen (die sich gegenseitig ausschließen) eintreten, weil _keine Ursache_ vorhanden sei, warum das eine eher als das andere eintreten solle, da handelt es sich in Wirklichkeit darum, daß man gar nicht _eines_ der beiden Ereignisse beschreiben kann, wenn nicht irgend eine Asymmetrie vorhanden ist. Und _wenn_ eine solche Asymmetrie vorhanden _ist_, so können wir diese als _Ursache_ des Eintreffens des einen und Nicht-Eintreffens des anderen auffassen.
 
 ### [Ts-204](/ts-204/#50r.2) <span class="fac">[50r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/50r.webp)</span>
 
-<span class="series-number">6.36111</span> Das Kant'sche Problem von der rechten und linken Hand die man nicht zur Deckung bringen kann, besteht schon in der Ebene, ja im eindimensionalen Raum, <span class="gap"></span>
+<span class="series-number">6.36111</span> Das Kant'sche Problem von der rechten und linken Hand die man nicht zur Deckung bringen kann, besteht schon in der Ebene, ja im eindimensionalen Raum,
+
+![](../graphics/202,50r.svg)
 
 wo die beiden kongruenten Figuren a und b auch nicht zur Deckung gebracht werden können, ohne aus diesem Raum herausbewegt zu werden. Rechte und linke Hand sind tatsächlich vollkommen kongruent. Und daß man sie nicht zur Deckung bringen kann, hat damit nichts zu tun.
 
@@ -2920,7 +3030,7 @@ Denn Zweifel kann nur bestehen, wo eine Frage besteht; eine Frage nur, wo eine A
 
 ### [Ts-204](/ts-204/#53r.4) <span class="fac">[53r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/53r.webp)</span>
 
-<span class="series-number">6.53</span> Die richtige Methode der Philosophie wäre eigentlich die: Nichts zu sagen, als was sich sagen läßt, also Sätze der Naturwissenschaften – also etwas, was mit Philosophie nichts zu tun hat –, und dann immer, wenn ein anderer etwas metaphysisches sagen wollte, ihm nachweisen, daß er gewissen Zeichen in seinen Sätzen keine Bedeutung gegeben hat. Diese Methode wäre für den anderen unbefriedigend – er hätte nicht das Gefühl, daß wir ihn Philosophie lehrten – aber _sie_ wäre die einzig streng richtige.
+<span class="series-number">6.53</span> Die richtige Methode der Philosophie wäre eigentlich die: Nichts zu sagen, als was sich sagen läßt, also Sätze der Naturwissenschaft – also etwas, was mit Philosophie nichts zu tun hat –, und dann immer, wenn ein anderer etwas metaphysisches sagen wollte, ihm nachweisen, daß er gewissen Zeichen in seinen Sätzen keine Bedeutung gegeben hat. Diese Methode wäre für den anderen unbefriedigend – er hätte nicht das Gefühl, daß wir ihn Philosophie lehrten – aber _sie_ wäre die einzig streng richtige.
 
 ### [Ts-204](/ts-204/#53r.5) <span class="fac">[53r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/53r.webp)</span>
 

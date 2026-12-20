@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2.300em" height="2.250em" viewBox="0 0 46 45" role="img"><title>Two triangles sharing a side</title>
+<g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+<path d="M8 42L3 2L28 4L8 42" stroke-width="1.53" fill="none" />
+<path d="M6.571 2.286L3.714 7.714" stroke-width="0.97" fill="none" />
+<path d="M10.143 2.571L4.429 13.429" stroke-width="0.97" fill="none" />
+<path d="M13.714 2.857L5.143 19.143" stroke-width="0.97" fill="none" />
+<path d="M17.286 3.143L5.857 24.857" stroke-width="0.97" fill="none" />
+<path d="M20.857 3.429L6.571 30.571" stroke-width="0.97" fill="none" />
+<path d="M24.429 3.714L7.286 36.286" stroke-width="0.97" fill="none" />
+<path d="M28 4L44 19L8 42" stroke-width="1.55" fill="none" />
+</g></svg>

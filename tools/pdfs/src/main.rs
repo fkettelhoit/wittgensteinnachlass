@@ -93,7 +93,8 @@ fn main() {
             // Multi-part work: collect all parts into one book
             let slugs = prepare::parse_index_parts(&raw);
             if slugs.is_empty() {
-                eprintln!("  Skipping {} (index file with no parts)", stem);
+                eprintln!("  FAILED {} (index file with no parts)", stem);
+                failed += 1;
                 continue;
             }
 
@@ -120,9 +121,9 @@ fn main() {
                 stem,
                 part_raws.len()
             );
-            prepare::prepare_book(&raw, &part_raws, &cli.author)
+            prepare::prepare_book(&raw, &part_raws, &cli.author, &cli.input)
         } else {
-            prepare::prepare(&raw, &cli.author)
+            prepare::prepare(&raw, &cli.author, &cli.input)
         };
 
         if prepared.title.is_empty() {
@@ -148,6 +149,13 @@ fn main() {
         // Write prepared markdown to temp file
         let tmp_md = cli.output.join(format!("_tmp_{}.md", stem));
         let content = editions::with_note(&prepared.content, &stem, &cli.editions);
+        let mut content = editions::site_links(&content, &stem, &cli.input);
+        // Pagella draws ᾱ as two glyphs. If WeasyPrint sees it before α,
+        // the PDF maps every plain α to empty text on copy. Give it the
+        // equivalent decomposed spelling in the temporary input only.
+        if content.contains('ᾱ') {
+            content = content.replace('ᾱ', "α\u{0304}");
+        }
         fs::write(&tmp_md, &content).expect("Failed to write temp markdown");
 
         // Check for cover image
@@ -219,18 +227,20 @@ fn run_pandoc_weasyprint(
     resource_dir: &PathBuf,
 ) -> Result<(), String> {
     let mut cmd = Command::new(pandoc);
+    cmd.arg(editions::PANDOC_READER);
     cmd.arg(input);
-    cmd.args(["--mathml", "--pdf-engine=weasyprint"]);
+    cmd.arg("--pdf-engine=weasyprint");
     cmd.arg(format!("--template={}", template.display()));
     // Pass CSS directly to weasyprint (not pandoc's --css, which only sets the $css$ variable)
     cmd.arg(format!("--pdf-engine-opt=-s={}", css.display()));
     // Resource path so pandoc resolves relative image paths from the markdown source dir
     cmd.arg(format!("--resource-path={}", resource_dir.display()));
-    // Base URL for weasyprint to resolve relative image paths in the generated HTML
-    let abs_resource_dir =
-        std::fs::canonicalize(resource_dir).unwrap_or_else(|_| resource_dir.clone());
+    // Raw HTML images are resolved by WeasyPrint. A trailing slash makes
+    // md/ a directory so ../math/ resolves inside the output repository.
+    let abs_resource_dir = fs::canonicalize(resource_dir)
+        .map_err(|e| format!("{}: {e}", resource_dir.display()))?;
     cmd.arg(format!(
-        "--pdf-engine-opt=--base-url=file://{}",
+        "--pdf-engine-opt=--base-url=file://{}/",
         abs_resource_dir.display()
     ));
 
@@ -246,12 +256,7 @@ fn run_pandoc_weasyprint(
         .output()
         .map_err(|e| format!("Failed to run pandoc: {}", e))?;
 
-    if result.status.success() {
-        Ok(())
-    } else {
-        let stderr = String::from_utf8_lossy(&result.stderr);
-        Err(format!("pandoc/weasyprint failed: {}", stderr.trim()))
-    }
+    editions::check_export("pandoc/weasyprint", result.status.success(), &result.stderr)
 }
 
 fn discover_files(input: &PathBuf, file: &Option<String>, all: bool) -> Vec<PathBuf> {

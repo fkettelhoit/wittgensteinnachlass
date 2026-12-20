@@ -2,7 +2,7 @@
 
 <details>
 
-<summary>1949, 384 remarks, Ms-144</summary>
+<summary>1949, 383 remarks, Ms-144</summary>
 
 <img class="viz" src="/viz/W-PPF.svg">
 
@@ -114,7 +114,7 @@ Der menschliche Körper ist das beste Bild der menschlichen Seele.
 
 ### [Ms-144](/ms-144/#7v.3) <span class="fac">[7v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-144/7v.webp)</span>
 
-Wie ist es aber mit so einen Ausdruck: “Als Du es sagtest, verstand ich es in meinem Herzen”? Dabei deutet man auf's Herz. Und _meint_ man diese Gebärde etwa nicht?! Freilich meint man sie. Oder ist man sich bewußt _nur_ ein Bild zu gebrauchen? Gewiß nicht. – Es ist nicht ein Bild unsrer Wahl, nicht ein Gleichnis, & doch ein bildlicher Ausdruck.
+Wie ist es aber mit so einem Ausdruck: “Als Du es sagtest, verstand ich es in meinem Herzen”? Dabei deutet man auf's Herz. Und _meint_ man diese Gebärde etwa nicht?! Freilich meint man sie. Oder ist man sich bewußt _nur_ ein Bild zu gebrauchen? Gewiß nicht. – Es ist nicht ein Bild unsrer Wahl, nicht ein Gleichnis, & doch ein bildlicher Ausdruck.
 
 ### [Ms-144](/ms-144/#8r.1) <span class="fac">[8r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-144/8r.webp)</span>
 
@@ -358,11 +358,11 @@ Moore's Paradox läßt sich so aussprechen: Die Äußerung “Ich glaube, es ver
 
 ### [Ms-144](/ms-144/#21v.2) <span class="fac">[21v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-144/21v.webp)</span>
 
-[] Da scheint es ja, als wäre die Behauptung “Ich glaube” nicht die Behauptung dessen, was die Annahme “ich glaube” annimmt!
+Da scheint es ja, als wäre die Behauptung “Ich glaube” nicht die Behauptung dessen, was die Annahme “ich glaube” annimmt!
 
 ### [Ms-144](/ms-144/#21r.3) <span class="fac">[21r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-144/21r.webp)</span>
 
-Ebenso: Die Aussage “Ich glaube, es wird regnen” hat einen ähnlichen Sinn, d.h., ähnliche Verwendung, wie “Es wird regnen”, aber “Ich glaubte damals, es werde regnen” nicht einen ähnlichen, wie “Es hat damals geregnet”. “Aber es muß doch ‘Ich glaubte’ eben _das_ in der Vergangenheit sagen, was ‘Ich glaube’ in der Gegenwart!” – Es muß doch <img class="math math-inline" src="../math/1ed7c7c63b0e50f8.svg" alt="\sqrt{-1}" style="width:1.993em;height:1.210em;vertical-align:-0.185em"> eben das für ‒ 1 bedeuten, was √1 für 1 bedeutet! Das heißt gar nichts.
+Ebenso: Die Aussage “Ich glaube, es wird regnen” hat einen ähnlichen Sinn, d.h., ähnliche Verwendung, wie “Es wird regnen”, aber “Ich glaubte damals, es werde regnen” nicht einen ähnlichen, wie “Es hat damals geregnet”. “Aber es muß doch ‘Ich glaubte’ eben _das_ in der Vergangenheit sagen, was ‘Ich glaube’ in der Gegenwart!” – Es muß doch <img class="math math-inline" src="../math/144,21r-1.svg" alt="\sqrt{-1}" style="width:1.993em;height:1.210em;vertical-align:-0.185em"> eben das für ‒ 1 bedeuten, was √1 für 1 bedeutet! Das heißt gar nichts.
 
 ### [Ms-144](/ms-144/#21r.4+21v.1) <span class="fac">[21r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-144/21r.webp),[21v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-144/21v.webp)</span>
 
@@ -423,10 +423,6 @@ Ich denke so: Glauben ist ein Zustand der Seele. Er dauert an; & unabhängig vom
 Ich habe zu meinen eigenen Worten eine ganz andre Einstellung als die Andern.
 
 ### [Ms-144](/ms-144/#23r.4) <span class="fac">[23r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-144/23r.webp)</span>
-
-Jene Fortsetzung könnte ich finden, wenn ich nur sagen könnte “Ich scheine zu glauben”.
-
-### [Ms-144](/ms-144/#23r.5) <span class="fac">[23r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-144/23r.webp)</span>
 
 Jene Fortsetzung könnte ich finden, wenn ich nur sagen könnte “Ich scheine zu glauben”.
 
@@ -572,7 +568,8 @@ Und das allein tut den Vergleich der ‘Organisation’ mit Farbe & Form im Gesi
 
 ### [Ms-144](/ms-144/#27r.4) <span class="fac">[27r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-144/27r.webp)</span>
 
-Wenn ich den H.-E.-Kopf als H. sah, so sah ich: diese Formen & Farben (ich gebe sie genau wieder) – & außerdem noch so etwas: dabei nun zeige ich auf eine Menge verschiedener Hasenbilder. – Dies zeigt die Verschiedenheit der Begriffe. Das ‘Sehen als …’ gehört nicht zur Wahrnehmung.
+Wenn ich den H.-E.-Kopf als H. sah, so sah ich: diese Formen & Farben (ich gebe sie genau wieder) – & außerdem noch so etwas: dabei nun zeige ich auf eine Menge verschiedener Hasenbilder. – Dies zeigt die Verschiedenheit der Begriffe.\
+Das ‘Sehen als …’ gehört nicht zur Wahrnehmung.
 
 Und darum ist es wie ein Sehen & wieder nicht wie ein Sehen.
 
@@ -630,7 +627,7 @@ Halte die Zeichnung eines Gesichts verkehrt & Du kannst den Ausdruck des Gesicht
 
 ### [Ms-144](/ms-144/#28v.1) <span class="fac">[28v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-144/28v.webp)</span>
 
-Die Figur a) <img class="graphic graphic-inline" src="../graphics/144,28v-1.svg" alt="" style="width:1.431em;height:2.279em;vertical-align:-0.640em;margin:-0.309em 0 -0.249em"> ist die Umkehrung der Figur b) <img class="graphic graphic-inline" src="../graphics/144,28v-2.svg" alt="" style="width:1.431em;height:2.279em;vertical-align:-0.640em;margin:-0.309em 0 -0.249em">, wie die Figur c) <img class="math math-inline math-drawing" src="../math/d2ad9738e820c070.svg" alt="“Freude” in mirror writing, boxed" style="width:3.274em;height:0.950em;vertical-align:-0.122em"> die Umkehrung von d) <img class="math math-inline math-drawing" src="../math/b37852609f8fd3ee.svg" alt="Freude, boxed" style="width:3.274em;height:0.950em;vertical-align:-0.122em">. Aber zwischen meinem Eindruck von c & d besteht ein anderer Unterschied – möchte ich sagen – als zwischen dem von a & von b. (d sieht z.B. ordentlicher aus, als c. Vergleiche eine Bemerkung von Lewis Carrol.) d ist leicht zu kopieren, c schwer.
+Die Figur a) <img class="graphic graphic-inline" src="../graphics/144,28v-1.svg" alt="" style="width:1.431em;height:2.279em;vertical-align:-0.640em;margin:-0.309em 0 -0.249em"> ist die Umkehrung der Figur b) <img class="graphic graphic-inline" src="../graphics/144,28v-2.svg" alt="" style="width:1.431em;height:2.279em;vertical-align:-0.640em;margin:-0.309em 0 -0.249em">, wie die Figur c) <img class="math math-inline math-drawing" src="../math/144,28v-1.svg" alt="“Freude” in mirror writing, boxed" style="width:3.274em;height:0.950em;vertical-align:-0.122em"> die Umkehrung von d) <img class="math math-inline math-drawing" src="../math/144,28v-2.svg" alt="Freude, boxed" style="width:3.274em;height:0.950em;vertical-align:-0.122em">. Aber zwischen meinem Eindruck von c & d besteht ein anderer Unterschied – möchte ich sagen – als zwischen dem von a & von b. (d sieht z.B. ordentlicher aus, als c. Vergleiche eine Bemerkung von Lewis Carrol.) d ist leicht zu kopieren, c schwer.
 
 ### [Ms-144](/ms-144/#28v.2) <span class="fac">[28v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-144/28v.webp)</span>
 
@@ -674,7 +671,7 @@ Es ist hier für uns die ungeheure Gefahr: feine Unterschiede machen zu wollen. 
 
 ### [Ms-144](/ms-144/#29v.5+30r.1) <span class="fac">[29v\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-144/29v.webp),[30r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-144/30r.webp)</span>
 
-Betrachte nun als Beispiel die Aspekte des Dreiecks. Das Dreieck <img class="graphic graphic-inline" src="../graphics/144,29v.svg" alt="" style="width:4.084em;height:2.015em;vertical-align:-0.640em;margin:-0.178em 0 -0.118em"> kann gesehen werden: als dreieckiges Loch, als Körper, als geometrische Zeichnung; auf seiner Grundlinie stehend, an seiner Spitze aufgehängt; als Berg, als Keil, als Pfeil oder Zeiger; als ein umgefallener Körper, der (z.B.) auf der kürzeren Kathete stehen sollte, als ein halbes Parallelogramm, & verschiedenes andres.
+Betrachte nun als Beispiel die Aspekte des Dreiecks. Das Dreieck <img class="graphic graphic-inline" src="../graphics/144,29v.svg" alt="" style="width:4.084em;height:1.934em;vertical-align:-0.640em"> kann gesehen werden: als dreieckiges Loch, als Körper, als geometrische Zeichnung; auf seiner Grundlinie stehend, an seiner Spitze aufgehängt; als Berg, als Keil, als Pfeil oder Zeiger; als ein umgefallener Körper, der (z.B.) auf der kürzeren Kathete stehen sollte, als ein halbes Parallelogramm, & verschiedenes andres.
 
 ### [Ms-144](/ms-144/#30r.2) <span class="fac">[30r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-144/30r.webp)</span>
 
@@ -766,9 +763,9 @@ Das ist doch ein Sehen! _Inwiefern_ ist es ein Sehen?
 
 ### [Ms-144](/ms-144/#32v.3) <span class="fac">[32v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-144/32v.webp)</span>
 
-“Die Erscheinung nimmt einen zuerst wunder wunder, aber es wird gewiß eine physiologische Erklärung dafür gefunden werden.” – Unser Problem ist kein kausales, sondern ein Begriffliches.
+“Die Erscheinung nimmt einen zuerst Wunder, aber es wird gewiß eine physiologische Erklärung dafür gefunden werden.” – Unser Problem ist kein kausales, sondern ein Begriffliches.
 
-### [Ms-144](/ms-144/#32v.6+33v.1) <span class="fac">[32v\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-144/32v.webp),[33v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-144/33v.webp)</span>
+### [Ms-144](/ms-144/#32v.6+33r.1) <span class="fac">[32v\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-144/32v.webp),[33r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-144/33r.webp)</span>
 
 Würde mir das Bild des durchbohrten Tiers, oder der einander durchdringenden Kristalle, für einen Augenblick nur gezeigt, & ich sollte es danach beschreiben, so wäre _das_ die Beschreibung; sollte ich's zeichnen, so würde ich gewiß eine sehr fehlerhafte Kopie hervorbringen, aber sie würde eine Art Tier von einem Pfeil durchbohrt zeigen, oder zwei Sechsecke die einander durchdringen. D.h.: Gewisse Fehler würde ich _nicht_ machen.
 
@@ -838,7 +835,7 @@ Wenn ich nun sage “Wir betrachten ein Portrait als Menschen”, – wann & wie
 
 Ich könnte sagen: Ein Bild _lebt_ nicht immer für mich, während ich es sehe. “Ihr Bild lächelt mich von der Wand an.” Das muß es nicht immer tun, wenn gerade mein Blick darauf fällt.
 
-### [Ms-144](/ms-144/#36r.4) <span class="fac">[36r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-144/36r.webp)</span>
+### [Ms-144](/ms-144/#36r.4+36v.1) <span class="fac">[36r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-144/36r.webp),[36v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-144/36v.webp)</span>
 
 Der H.-E.-Kopf. Man fragt sich: Wie ist es möglich, daß das Auge, dieser _Punkt_, in einer Richtung blickt? – “_Sieh, wie er blickt_!” (Und dabei ‘blickt’ man selbst.) Aber man sagt & tut das nicht in einem fort, während man das Bild betrachtet. Und was ist nun dieses “Sieh, wie er blickt!” – ist es der Ausdruck einer Empfindung?
 
@@ -848,7 +845,7 @@ Der H.-E.-Kopf. Man fragt sich: Wie ist es möglich, daß das Auge, dieser _Punk
 
 ### [Ms-144](/ms-144/#34v.3) <span class="fac">[34v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-144/34v.webp)</span>
 
-“Ich sehe es jetzt als ein …” geht zusammen mit “Ich versuche, es als ein … zu sehen”, oder “Ich kann es noch nicht als ein … sehen”. Ich kann aber nicht versuchen, das konventionelle Bild eines Löwen _als_ Löwen zu sehen, sowenig wie ein <img class="math math-inline math-drawing" src="../math/886e6be3af062816.svg" alt="Ŧ (F with its mirror image)" style="width:0.777em;height:0.720em;vertical-align:-0.020em"> als diesen Buchstaben. (Wohl aber z.B. als einen Galgen.)
+“Ich sehe es jetzt als ein …” geht zusammen mit “Ich versuche, es als ein … zu sehen”, oder “Ich kann es noch nicht als ein … sehen”. Ich kann aber nicht versuchen, das konventionelle Bild eines Löwen _als_ Löwen zu sehen, sowenig wie ein <img class="math math-inline math-drawing" src="../math/144,34v-1.svg" alt="Ŧ (F with its mirror image)" style="width:0.777em;height:0.720em;vertical-align:-0.020em"> als diesen Buchstaben. (Wohl aber z.B. als einen Galgen.)
 
 ### [Ms-144](/ms-144/#37r.4) <span class="fac">[37r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-144/37r.webp)</span>
 
@@ -856,7 +853,7 @@ Frage Dich nun nicht “Wie geht es mit _mir_?” – Frage: “Was weiß ich vo
 
 ### [Ms-144](/ms-144/#34v.4) <span class="fac">[34v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-144/34v.webp)</span>
 
-Wie spielt man denn das Spiel: “Es könnte auch _das_ sein”? (_Das_, was die Figur auch sein könnte – & das ist das, als was sie gesehen werden kann – ist nicht einfach eine andere Figur. Wer sagt “Ich sehe <img class="graphic graphic-inline" src="../graphics/144,34v-2.svg" alt="" style="width:4.084em;height:2.015em;vertical-align:-0.640em;margin:-0.178em 0 -0.118em"> als <img class="graphic graphic-inline" src="../graphics/144,34v-2.svg" alt="" style="width:4.084em;height:2.015em;vertical-align:-0.640em;margin:-0.178em 0 -0.118em">”, könnte noch sehr Verschiedenes meinen.) Kinder spielen dieses Spiel. Sie sagen von einer Kiste z.B., sie ist jetzt ein Haus; & sie wird darauf ganz als ein Haus ausgedeutet & eine Erfindung um sie gewoben.
+Wie spielt man denn das Spiel: “Es könnte auch _das_ sein”? (_Das_, was die Figur auch sein könnte – & das ist das, als was sie gesehen werden kann – ist nicht einfach eine andere Figur. Wer sagt “Ich sehe <img class="graphic graphic-inline" src="../graphics/144,34v-2.svg" alt="" style="width:4.084em;height:2.015em;vertical-align:-0.640em;margin:-0.178em 0 -0.118em"> als ↘”, könnte noch sehr Verschiedenes meinen.) Kinder spielen dieses Spiel. Sie sagen von einer Kiste z.B., sie ist jetzt ein Haus; & sie wird darauf ganz als ein Haus ausgedeutet & eine Erfindung um sie gewoben.
 
 ### [Ms-144](/ms-144/#34v.5) <span class="fac">[34v\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-144/34v.webp)</span>
 
@@ -984,7 +981,7 @@ Wer den Ernst einer Melodie empfindet, was nimmt der wahr? – Nichts, was sich 
 
 ### [Ms-144](/ms-144/#36r.2) <span class="fac">[36r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-144/36r.webp)</span>
 
-Von einem beliebigen Schriftzeichen – diesem etwa <img class="math math-inline math-drawing" src="../math/c39a9ba86adf525c.svg" alt="𝖄" style="width:0.766em;height:0.737em;vertical-align:-0.047em"> – kann ich mir vorstellen, es sei der streng korrekt geschriebene Buchstabe irgendeines fremden Alphabets. Oder aber, es sei ein fehlerhaft geschriebener; & zwar fehlerhaft auf die eine, oder andere Weise: z.B. schleuderhaft, oder typisch kindisch-ungeschickt, oder bürokratisch verschnörkelt. Es könnte in verschiedener Weise vom korrekt geschriebenen abweichen. – Und je nach der Erdichtung, mit der ich es umgebe, kann ich es in verschiedenen Aspekten sehen. Und hier besteht enge Verwandtschaft mit dem ‘Erleben der Bedeutung eines Wortes’.
+Von einem beliebigen Schriftzeichen – diesem etwa <img class="math math-inline math-drawing" src="../math/144,36r-1.svg" alt="𝖄" style="width:0.766em;height:0.737em;vertical-align:-0.047em"> – kann ich mir vorstellen, es sei der streng korrekt geschriebene Buchstabe irgendeines fremden Alphabets. Oder aber, es sei ein fehlerhaft geschriebener; & zwar fehlerhaft auf die eine, oder andere Weise: z.B. schleuderhaft, oder typisch kindisch-ungeschickt, oder bürokratisch verschnörkelt. Es könnte in verschiedener Weise vom korrekt geschriebenen abweichen. – Und je nach der Erdichtung, mit der ich es umgebe, kann ich es in verschiedenen Aspekten sehen. Und hier besteht enge Verwandtschaft mit dem ‘Erleben der Bedeutung eines Wortes’.
 
 ### [Ms-144](/ms-144/#36v.2) <span class="fac">[36v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-144/36v.webp)</span>
 
@@ -1556,7 +1553,7 @@ Könnte man sich diese Situation denken: Einer erinnert sich zum erstenmal im Le
 
 ### [Ms-144](/ms-144/#39v.5+40r.1.2) <span class="fac">[39v\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-144/39v.webp),[40r\[1\].2](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-144/40r.webp)</span>
 
-<span class="series-number">xiv</span> Die Verwirrung & Öde der Psychologie ist nicht damit zu erklären, daß sie eine “junge Wissenschaft” sei; ihr Zustand ist mit dem der Physik z.B. in ihrer Frühzeit nicht zu vergleichen. (Eher noch mit dem gewisser Zweige der Mathematik. Mengenlehre.) (Es bestehen nämlich, in der Psychologie, experimentelle Methoden _und Begriffsverwirrung_. (Wie im andern Fall Begriffsverwirrung & Beweismethoden.) Das Bestehen der experimentellen Methode läßt uns glauben, wir hätten das Mittel, die Probleme, die uns beunruhigen, los zu werden; obgleich Problem & Methode windschief an einander vorbei laufen.
+<span class="series-number">xiv</span> Die Verwirrung & Öde der Psychologie ist nicht damit zu erklären, daß sie eine “junge Wissenschaft” sei; ihr Zustand ist mit dem der Physik z.B. in ihrer Frühzeit nicht zu vergleichen. (Eher noch mit dem gewisser Zweige der Mathematik. Mengenlehre.) Es bestehen nämlich, in der Psychologie, experimentelle Methoden _und Begriffsverwirrung_. (Wie im andern Fall Begriffsverwirrung & Beweismethoden.) Das Bestehen der experimentellen Methode läßt uns glauben, wir hätten das Mittel, die Probleme, die uns beunruhigen, los zu werden; obgleich Problem & Methode windschief an einander vorbei laufen.
 
 ### [Ms-144](/ms-144/#40r.2) <span class="fac">[40r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-144/40r.webp)</span>
 

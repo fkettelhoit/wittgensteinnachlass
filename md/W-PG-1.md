@@ -116,7 +116,7 @@ _Verstehen_ wir Gedichte von Christian Morgenstern, oder Lewis Carroll's Gedicht
 
 ### [Ms-140](/ms-140/#6r.3) <span class="fac">[6r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-140/6r.webp)</span>
 
-Ich sage einen Satz: “ich sehe dort einen schwarzen Fleck”; aber die Wörter sind doch willkürlich ich ersetze sie also der Reihe nach durch die ersten 6 Buchstaben des Alphabets. Nun lautet er: “a b c d e f”. Aber nun zeigt es sich, daß ich – wie man sagen möchte – den Sinn des obern Satzes nicht ohne weiteres in dem neuen Ausdruck denken kann. Ich könnte es auch so sagen: ich bin nicht gewöhnt, statt ‘ich’ ‘a’ zu sagen, statt ‘sehe’ ‘b’, statt ‘dort’ ‘c’, u.s.w.. Ich meine aber nicht, ich sei nicht gewöhnt mit dem Zeichen ‘a’ sofort das Wort ‘ich’ zu assoziieren, etc.; sondern ich bin nicht gewöhnt ‘a’ an der Stelle von ‘ich’ zu gebrauchen.
+Ich sage einen Satz: “ich sehe dort einen schwarzen Fleck”; aber die Wörter sind doch willkürlich: ich ersetze sie also der Reihe nach durch die ersten 6 Buchstaben des Alphabets. Nun lautet er: “a b c d e f”. Aber nun zeigt es sich, daß ich – wie man sagen möchte – den Sinn des obern Satzes nicht ohne weiteres in dem neuen Ausdruck denken kann. Ich könnte es auch so sagen: ich bin nicht gewöhnt, statt ‘ich’ ‘a’ zu sagen, statt ‘sehe’ ‘b’, statt ‘dort’ ‘c’, u.s.w.. Ich meine aber nicht, ich sei nicht gewöhnt mit dem Zeichen ‘a’ sofort das Wort ‘ich’ zu assoziieren, etc.; sondern ich bin nicht gewöhnt ‘a’ an der Stelle von ‘ich’ zu gebrauchen.
 
 ### [Ms-140](/ms-140/#6r.4) <span class="fac">[6r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-140/6r.webp)</span>
 
@@ -166,7 +166,7 @@ Wenn “einen Satz verstehen” heißt: in irgend einer Weise nach ihm handeln, 
 
 <span class="series-number">9</span> Schreiben wir den Befehl die Quadrate einer Reihe von Zahlen zu bilden in Form einer Tabelle so:
 
-<img class="math math-block" src="../math/ff3b7fab5870f75c.svg" alt="\begin{array}{c|c|c|c|} x &amp; 1 &amp; 2 &amp; 3 \\ \hline x^{2} &amp; &amp; &amp; \\ \hline \end{array}" style="display:block;width:6.714em;height:2.887em">
+<img class="math math-block" src="../math/140,9r-1.svg" alt="\begin{array}{c|c|c|c|} x &amp; 1 &amp; 2 &amp; 3 \\ \hline x^{2} &amp; &amp; &amp; \\ \hline \end{array}" style="display:block;width:6.714em;height:2.887em">
 
 – Es scheint uns, als ob wir dem Befehl durch das Verstehen etwas hinzufügen, was die Lücke zwischen Befehl & Ausführung füllt. So daß wir Einem, der sagt “aber Du verstehst ihn ja, er ist also nicht unvollständig”, antworten könnten: “Ja ich verstehe ihn, aber nur, weil ich noch etwas hinzufüge; die Deutung nämlich”. – Aber was veranlaßt Dich gerade zu _dieser_ Deutung? Ist es der Befehl–, dann war er ja schon eindeutig, da er diese Deutung befahl. Oder hast Du die Deutung willkürlich hinzugefügt, – dann hast Du ja auch den Befehl nicht verstanden, sondern nur das, was Du aus ihm gemacht hast.
 
@@ -192,7 +192,12 @@ Es geschieht natürlich, daß ich Zeichen _deute_, Zeichen eine Deutung gebe; ab
 
 ### [Ms-140](/ms-140/#11r.2) <span class="fac">[11r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-140/11r.webp)</span>
 
-Das Wissen, das Können, die Fähigkeit, wird man einen _Zustand_ nennen wollen. Vergleichen wir Sätze mit einander, deren jeder in anderm Sinn einen Zustand beschreibt: “ich habe seit gestern Zahnschmerzen” “ich habe mich seit gestern nach ihm gesehnt” “ich habe ihn seit gestern erwartet” “ich wußte seit gestern, daß er kommen werde” “ich kann seit gestern Schach spielen”.
+Das Wissen, das Können, die Fähigkeit, wird man einen _Zustand_ nennen wollen. Vergleichen wir Sätze mit einander, deren jeder in anderm Sinn einen Zustand beschreibt:\
+ “ich habe seit gestern Zahnschmerzen”\
+ “ich habe mich seit gestern nach ihm gesehnt”\
+ “ich habe ihn seit gestern erwartet”\
+ “ich wußte seit gestern, daß er kommen werde”\
+ “ich kann seit gestern Schach spielen”.
 
 Kann man sagen: “ich wußte seit gestern ununterbrochen, daß er kommen werde”? In welche dieser Sätze kann man mit Sinn das Wort “ununterbrochen” einsetzen?
 
@@ -242,7 +247,7 @@ Es kann uns scheinen, als wären die grammatischen Regeln in irgend einem Sinne 
 
 ### [Ms-140](/ms-140/#13r.3) <span class="fac">[13r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-140/13r.webp)</span>
 
-Um uns über die Grammatik des Wortes “verstehen” klarer zu werden, fragen wir: _Wann_ verstehen wir den Satz? – Wenn wir ihn ganz ausgesprochen haben? Oder während wir ihn aussprechen? – Ist das Verstehen ein artikulierter Vorgang wie das Sprechen des Satzes; & entspricht seine Artikulation der des Satzes? Oder ist es unartikuliert& begleitet den Satz wie ein Orgelpunkt ein Thema?
+Um uns über die Grammatik des Wortes “verstehen” klarer zu werden, fragen wir: _Wann_ verstehen wir den Satz? – Wenn wir ihn ganz ausgesprochen haben? Oder während wir ihn aussprechen? – Ist das Verstehen ein artikulierter Vorgang wie das Sprechen des Satzes; & entspricht seine Artikulation der des Satzes? Oder ist es unartikuliert & begleitet den Satz wie ein Orgelpunkt ein Thema?
 
 ### [Ms-140](/ms-140/#13r.4) <span class="fac">[13r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-140/13r.webp)</span>
 
@@ -322,9 +327,7 @@ Der Würfel ist dann eine Notation der Regel. Und hätten wir eine solche Regel 
 
 ### [Ms-114](/ms-114/#47v.4) <span class="fac">[47v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/47v.webp)</span>
 
-Das Zeichen der Negation “<img class="math math-block math-display" src="../math/07e7aaa7f5a71f30.svg" alt="\begin{array}{c|c} p &amp; \\ \hline W &amp; F \\ F &amp; W \end{array}" style="display:block;width:4.030em;height:4.146em">”, z.B.,
-
-ist gleichwertig jedem andern Negationszeichen; es ist ebenso ein Komplex von Strichen, wie der Ausdruck “nicht p”, & zum Zeichen für die Negation wird es nur durch die Art, wie es ‘_wirkt_’, – ich meine: wie es im Spiel gebraucht wird.
+Das Zeichen der Negation “<img class="math math-inline" src="../math/114,47v-1.svg" alt="\begin{array}{c|c} p &amp; \\ \hline W &amp; F \\ F &amp; W \end{array}" style="width:4.030em;height:4.146em;vertical-align:-1.823em">”, z.B., ist gleichwertig jedem andern Negationszeichen; es ist ebenso ein Komplex von Strichen, wie der Ausdruck “nicht p”, & zum Zeichen für die Negation wird es nur durch die Art, wie es ‘_wirkt_’, – ich meine: wie es im Spiel gebraucht wird.
 
 (Analoges, für die W-F-Schemata der Tautologie & Kontradiktion.)
 
@@ -404,19 +407,19 @@ Vergleich der Linien mit verschiedener Funktion auf einer Landkarte (Grenzen, St
 
 Der Unterschied der Wortarten ist dem Unterschied der Spielfiguren im Schach zu vergleichen, aber auch dem noch größeren einer Spielfigur & des Schachbretts.
 
-### [Ms-114](/ms-114/#51r.3) <span class="fac">[51r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/51r.webp)</span>
-
-<span class="series-number">22</span> Wäre es nicht ähnlich, wenn ich mich entschlösse, die Formen der Schachfiguren zu ändern, oder, die Figur eines Pferdchens als König zu verwenden? Wie würde es sich nun zeigen, daß das Pferdchen Schachkönig ist? Kann ich hier nicht sehr gut von einem Wechsel der Bedeutung reden?
-
----
-
 ### [Ms-114](/ms-114/#50v.4+51r.1) <span class="fac">[50v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/50v.webp),[51r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/51r.webp)</span>
 
-Man sagt: Das Wesentliche am Wort ist seine _Bedeutung_. Man kann das Wort durch ein anderes ersetzen, das die gleiche Bedeutung hat. Damit ist ein Platz für das Wort fixiert, & man kann ein Wort für ein anderes setzen, wenn man es an den gleichen Platz setzt.
+<span class="series-number">22</span> Man sagt: Das Wesentliche am Wort ist seine _Bedeutung_. Man kann das Wort durch ein anderes ersetzen, das die gleiche Bedeutung hat. Damit ist ein Platz für das Wort fixiert, & man kann ein Wort für ein anderes setzen, wenn man es an den gleichen Platz setzt.
 
 ### [Ms-114](/ms-114/#51r.2) <span class="fac">[51r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/51r.webp)</span>
 
 Wenn ich mich entschlösse (auch in meinen Gedanken) statt “rot” ein neues Wort zu sagen, wie würde es sich zeigen daß dieses an dem Platz des Wortes “rot” steht? Wenn man übereinkäme im Deutschen statt “nicht” “non” zu sagen & dafür statt “rot” “nicht”; so bliebe das Wort “nicht” in der Sprache, & doch könnte man sagen, daß “non” jetzt _so_ gebraucht wird, wie früher “nicht”, & daß jetzt “nicht” _anders_ gebraucht wird.
+
+### [Ms-114](/ms-114/#51r.3) <span class="fac">[51r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/51r.webp)</span>
+
+Wäre es nicht ähnlich, wenn ich mich entschlösse, die Formen der Schachfiguren zu ändern, oder, die Figur eines Pferdchens als König zu verwenden? Wie würde es sich nun zeigen, daß das Pferdchen Schachkönig ist? Kann ich hier nicht sehr gut von einem Wechsel der Bedeutung reden?
+
+---
 
 ### [Ms-140](/ms-140/#15r.1) <span class="fac">[15r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-140/15r.webp)</span>
 
@@ -720,7 +723,7 @@ Die Erklärung als Teil des Kalküls kann nicht in die Ferne wirken. Sie wirkt n
 
 ### [Ms-140](/ms-140/#37r.2) <span class="fac">[37r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-140/37r.webp)</span>
 
-<span class="series-number">40</span> Nocheinmal: In welchen Fällen werden wir denn sagen, “er versteht das Wort ‘blau’”? Nun, wenn er den blauen Gegenstand auf der Stelle aus den andern auswählt; oder auch, wenn er in glaubwürdiger Weise sagt, er könne jetzt den blauen auswählen, wolle es aber nicht (vielleicht bemerken wir, daß er dabei unwillkürlich auf den blauen Gegenstand blickt; vielleicht glauben wir ihm auch bloß auf Grund seines früheren Verhaltens). Und wie weiß denn _er_, daß er das Wort versteht? d.h. unter welchen Umständen wird _er_ es sagen können? Manchmal nach irgend einem Test, manchmal auch ohne einen solchen. Aber wird er dann nicht vielleicht später sagen müssen, “ich habe mich geirrt, ich habe es doch nicht verstanden”, – wenn es sich herausstellt, daß er es nicht anwenden kann? Kann er sich in diesem Falle verteidigen & sagen, er habe das Wort wohl verstanden, als er dies behauptet habe, dann aber sei ihm die Bedeutung entfallen? Nun was kann er denn als Kriterium(Beweis) anführen, daß er damals das Wort verstanden habe? – Er sagt etwa: “ich habe damals die Farbe vor mir gesehn, aber jetzt kann ich mich an sie nicht erinnern”. Nun wenn das impliziert, daß er das Wort verstanden hat, so hat er es damals verstanden. – Oder er sagt: “ich kann nur sagen, daß ich das Wort hundertmal schon angewendet habe”, oder “daß ich es gerade vorher angewendet hatte; & als ich sagte, ich verstehe es, dachte ich an diesen Fall”. Was man als Begründung einer Behauptung auffaßt, das konstituiert den Sinn der Behauptung.
+<span class="series-number">40</span> Nocheinmal: In welchen Fällen werden wir denn sagen, “er versteht das Wort ‘blau’”? Nun, wenn er den blauen Gegenstand auf der Stelle aus den andern auswählt; oder auch, wenn er in glaubwürdiger Weise sagt, er könne jetzt den blauen auswählen, wolle es aber nicht (vielleicht bemerken wir, daß er dabei unwillkürlich auf den blauen Gegenstand blickt; vielleicht glauben wir ihm auch bloß auf Grund seines früheren Verhaltens). Und wie weiß denn _er_, daß er das Wort versteht? d.h. unter welchen Umständen wird _er_ es sagen können? Manchmal nach irgend einem Test, manchmal auch ohne einen solchen. Aber wird er dann nicht vielleicht später sagen müssen, “ich habe mich geirrt, ich habe es doch nicht verstanden”, – wenn es sich herausstellt, daß er es nicht anwenden kann? Kann er sich in diesem Falle verteidigen & sagen, er habe das Wort wohl verstanden, als er dies behauptet habe, dann aber sei ihm die Bedeutung entfallen? Nun was kann er denn als Kriterium (Beweis) anführen, daß er damals das Wort verstanden habe? – Er sagt etwa: “ich habe damals die Farbe vor mir gesehn, aber jetzt kann ich mich an sie nicht erinnern”. Nun wenn das impliziert, daß er das Wort verstanden hat, so hat er es damals verstanden. – Oder er sagt: “ich kann nur sagen, daß ich das Wort hundertmal schon angewendet habe”, oder “daß ich es gerade vorher angewendet hatte; & als ich sagte, ich verstehe es, dachte ich an diesen Fall”. Was man als Begründung einer Behauptung auffaßt, das konstituiert den Sinn der Behauptung.
 
 ### [Ms-140](/ms-140/#37r.3+38r.1) <span class="fac">[37r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-140/37r.webp),[38r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-140/38r.webp)</span>
 
@@ -786,7 +789,7 @@ Es geht mit dem psychischen Vorgang des Verstehens wie mit dem arithmetischen Ge
 
 ### [Ms-114](/ms-114/#59r.2) <span class="fac">[59r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/59r.webp)</span>
 
-<span class="series-number">43</span> [→ ]
+<span class="series-number">43</span> _[→ Bis hierher Ms. großes Format S. 39]_
 
 Ist es nicht so, daß eine Erklärung, eine Tabelle, zuerst so gebraucht wird, daß man sie “nachschlägt”, daß man sie dann gleichsam im Kopf nachschlägt, sie sich vors innere Auge ruft (oder dergleichen), & daß man endlich ohne diese Tabelle arbeitet, – also so, als wäre sie nie dagewesen. – In diesem letzteren Falle spielt man nun ein anderes Spiel. Denn es ist nicht so, daß jene Tabelle ja doch im Hintergrund steht (& man immer auf sie zurückgreifen kann); sie ist aus unserm Spiel ausgeschieden, & wenn ich auf sie “zurückgreife”, so tue ich, was der Erblindete tut, der auf den Tastsinn zurückgreift. Eine Erklärung fertigt eine Tabelle an, & sie wird zur Geschichte, wenn ich die Tabelle nicht mehr benütze.
 
@@ -808,7 +811,9 @@ Die Grammatik, das sind die Geschäftsbücher der Sprache, aus denen alles zu er
 
 ### [Ms-114](/ms-114/#60r.5) <span class="fac">[60r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/60r.webp)</span>
 
-Man könnte in gewissem Sinne sagen, daß es uns nicht auf Nuancen ankommt. (Ich könnte mir einen Philosophen denken, der glaubte, einen Satz, über das Wesen des Erkennens, etwa, in roter Farbe drucken lassen zu müssen, da er sonst nicht wirklich das ausdrücke, was er ausdrücken solle.)
+Man könnte in gewissem Sinne sagen, daß es uns nicht auf Nuancen ankommt.
+
+(Ich könnte mir einen Philosophen denken, der glaubte, einen Satz, über das Wesen des Erkennens, etwa, in roter Farbe drucken lassen zu müssen, da er sonst nicht wirklich das ausdrücke, was er ausdrücken solle.)
 
 ### [Ms-114](/ms-114/#60r.6+60v.1) <span class="fac">[60r\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/60r.webp),[60v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/60v.webp)</span>
 
@@ -854,7 +859,7 @@ Aber wie ist denn diese Vertretung möglich? Ich kann doch nicht ein beliebiges 
 
 ### [Ms-114](/ms-114/#61v.2+62r.1) <span class="fac">[61v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/61v.webp),[62r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/62r.webp)</span>
 
-<span class="series-number">47</span> Man möchte sagen: ein rotes Täfelchen, oder dergleichen, ist das primäre Zeichen für die Farbe Rot, das Wort oder ein sekundäres Zeichen: denn es erklärt die Bedeutung des Wortes “rot”, wenn ich auf ein rotes Täfelchen weise etc., aber nicht, wenn ich sage “rot” bedeute dasselbe wie “rouge”.
+<span class="series-number">47</span> Man möchte sagen: ein rotes Täfelchen, oder dergleichen, ist das primäre Zeichen für die Farbe Rot, das Wort aber ein sekundäres Zeichen: denn es erklärt die Bedeutung des Wortes “rot”, wenn ich auf ein rotes Täfelchen weise etc., aber nicht, wenn ich sage “rot” bedeute dasselbe wie “rouge”.
 
 ### [Ms-114](/ms-114/#123r.4+123v.1) <span class="fac">[123r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/123r.webp),[123v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/123v.webp)</span>
 
@@ -910,7 +915,7 @@ gegeben werden? “Wird aber dann nicht wenigstens eine zeitliche Regelmäßigke
 
 ### [Ms-114](/ms-114/#66r.2) <span class="fac">[66r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/66r.webp)</span>
 
-Die Tabelle garantiert die Gleichheit der Übergänge, die in ihr gemacht werden, nicht. Sie zwingt mich ja nicht, sie immer gleich zu gebrauchen. Sie ist da, wie ein Feld, durch das Wege führen; aber ich kann ja auch querfeldein gehen. – Ich mache den Übergang in der Tabelle bei jeder Anwendung von Neuem. Er ist nicht, quasi, ein für allemal in der Tabelle gemacht (sie verleitet mich nur ihn zu machen). (Von welcher Art sind diese Sätze? – Wohl von derselben, wie die Bemerkung, daß die Zeichenerklärungen doch einmal ein Ende haben. Und das ist etwas ähnlich, wie wenn man sagt: “was nützt Dir die Annahme eines Schöpfers, sie schiebt doch das Problem des Anfangs der Welt nur hinaus”. Diese Bemerkung hebt einen Aspekt meiner Erklärung hervor, den ich vielleicht nicht bemerkt hatte. Man könnte auch sagen: “Sieh' Deine Erklärung doch _so_ an! – bist Du jetzt noch immer von ihr befriedigt?”
+Die Tabelle garantiert die Gleichheit der Übergänge, die in ihr gemacht werden, nicht. Sie zwingt mich ja nicht, sie immer gleich zu gebrauchen. Sie ist da, wie ein Feld, durch das Wege führen; aber ich kann ja auch querfeldein gehen. – Ich mache den Übergang in der Tabelle bei jeder Anwendung von Neuem. Er ist nicht, quasi, ein für allemal in der Tabelle gemacht (sie verleitet mich nur ihn zu machen). (Von welcher Art sind diese Sätze? – Wohl von derselben, wie die Bemerkung, daß die Zeichenerklärungen doch einmal ein Ende haben. Und das ist etwas ähnlich, wie wenn man sagt: “was nützt Dir die Annahme eines Schöpfers, sie schiebt doch das Problem des Anfangs der Welt nur hinaus”. Diese Bemerkung hebt einen Aspekt meiner Erklärung hervor, den ich vielleicht nicht bemerkt hatte. Man könnte auch sagen: “Sieh' Deine Erklärung doch _so_ an! – bist Du jetzt noch immer von ihr befriedigt?”)
 
 ### [Ms-114](/ms-114/#66v.1) <span class="fac">[66v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/66v.webp)</span>
 
@@ -972,7 +977,7 @@ Es ist der Ausdruck einer unrichtigen Auffassung, wenn man sagt: die Verbindung 
 
 ### [Ms-114](/ms-114/#70r.2+70v.1) <span class="fac">[70r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/70r.webp),[70v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/70v.webp)</span>
 
-<span class="series-number">57</span> Denken wir uns, daß jemand eine Figur im Maßstab 1 : 10 kopiert; ist dann in dem Vorgang des Kopierens das Verständnis der allgemeinen Regel dieses Abbildens enthalten? – Mein Stift wurde von mir quasi ganz voraussetzungslos gehalten & nur von der Länge der Vorlage geführt (beeinflußt). – Ich würde sagen: wäre die Vorlage länger gewesen, so wäre ich mit dem Stift noch weiter gefahren & wenn kürzer, weniger weit. Aber ist, gleichsam, der Geist, der sich hierin ausspricht, schon im Nachziehen des Strichs enthalten? Ich kann mir vornehmen: “ich gehe solange, bis ich den N. finde” – ich will etwa jemand auf einer Straße treffen –; & nun gehe ich die Straße entlang & treffe ihn an einem bestimmten Punkt, & bleibe stehn. War in dem Vorgang des Gehens, oder einem andern gleichzeitigen das Handeln nach der allgemeinen Regel, die ich mir vorgesetzt hatte, enthalten? Oder war der Vorgang nur _in Übereinstimmung_ mit dieser Regel, aber also auch in Übereinstimmung mit andern Regeln? Ich gebe jemandem den Befehl von eine Linie parallel zu a zu ziehen. A <img class="graphic graphic-inline" src="../graphics/114,70r.svg" alt="" style="width:6.164em;height:2.591em;vertical-align:-0.640em;margin:-0.438em 0 -0.433em"> Er versucht (beabsichtigt) es zu tun, aber mit dem Erfolg, daß die Linie parallel zu b wird. War der Vorgang des Kopierens derselbe, als hätte er beabsichtigt eine Linie parallel zu b zu ziehen, & seine Absicht ausgeführt?
+<span class="series-number">57</span> Denken wir uns, daß jemand eine Figur im Maßstab 1 : 10 kopiert; ist dann in dem Vorgang des Kopierens das Verständnis der allgemeinen Regel dieses Abbildens enthalten? – Mein Stift wurde von mir quasi ganz voraussetzungslos gehalten & nur von der Länge der Vorlage geführt (beeinflußt). – Ich würde sagen: wäre die Vorlage länger gewesen, so wäre ich mit dem Stift noch weiter gefahren & wenn kürzer, weniger weit. Aber ist, gleichsam, der Geist, der sich hierin ausspricht, schon im Nachziehen des Strichs enthalten? Ich kann mir vornehmen: “ich gehe solange, bis ich den N. finde” – ich will etwa jemand auf einer Straße treffen –; & nun gehe ich die Straße entlang & treffe ihn an einem bestimmten Punkt, & bleibe stehn. War in dem Vorgang des Gehens, oder einem andern gleichzeitigen das Handeln nach der allgemeinen Regel, die ich mir vorgesetzt hatte, enthalten? Oder war der Vorgang nur _in Übereinstimmung_ mit dieser Regel, aber also auch in Übereinstimmung mit andern Regeln? Ich gebe jemandem den Befehl von A eine Linie parallel zu a zu ziehen. <img class="graphic graphic-inline" src="../graphics/114,70r.svg" alt="" style="width:6.164em;height:2.591em;vertical-align:-0.640em;margin:-0.438em 0 -0.433em"> Er versucht (beabsichtigt) es zu tun, aber mit dem Erfolg, daß die Linie parallel zu b wird. War der Vorgang des Kopierens derselbe, als hätte er beabsichtigt eine Linie parallel zu b zu ziehen, & seine Absicht ausgeführt?
 
 ### [Ms-114](/ms-114/#70v.2) <span class="fac">[70v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/70v.webp)</span>
 
@@ -1002,9 +1007,13 @@ Die _Beschreibung_ des Psychischen muß sich ja wieder als Symbol verwenden lass
 
 <span class="series-number">60</span> Man kann sagen daß es sich nicht durch äußere Beobachtung entscheiden läßt, ob ich _lese_ oder nur Laute hervorbringe, während ein Text an meinen Augen vorbeiläuft. Aber das Lesen kann nicht wesentlich eine _innere_ Angelegenheit sein. Das Ableiten der Übersetzung von der Vorlage kann auch ein sichtbarer Vorgang sein. Man muß z.B. den Vorgang dafür nehmen können der sich auf dem Papier abspielt, wenn die Glieder der Reihe 100, 121, 144, 169 durch die Rechnungen
 
-<img class="math math-block-part" src="../math/be62f7935a79151f.svg" alt="\begin{array}{c}10\times10\\ \underline{\phantom{0}00}\\100\end{array},\ " style="width:4.738em;height:4.160em;vertical-align:-1.830em"><img class="math math-block-part" src="../math/37912631fb43cbd8.svg" alt="\begin{array}{c}11\times11\\ \underline{\phantom{0}11}\\121\end{array},\ " style="width:4.738em;height:4.160em;vertical-align:-1.830em"><img class="math math-block-part" src="../math/ca35ff9ac8196ab9.svg" alt="\begin{array}{c}12\times12\\ \underline{\phantom{0}24}\\144\end{array},\ " style="width:4.738em;height:4.160em;vertical-align:-1.830em"><img class="math math-block-part" src="../math/3a8932a2dc0728b2.svg" alt="\begin{array}{c}13\times13\\ \underline{\phantom{0}39}\\169\end{array}" style="width:4.071em;height:4.160em;vertical-align:-1.830em">
+<img class="math math-block-part" src="../math/ms-114-71v-squares-10.svg" alt="\begin{array}{l}10\times10\\\underline{\phantom{0}00}\\100\end{array},\quad\begin{array}{l}11\times11\\\underline{\phantom{0}11}\\121\end{array}," style="width:7.500em;height:3.550em;vertical-align:-1.500em"> <img class="math math-block-part" src="../math/ms-114-71v-squares-12.svg" alt="\begin{array}{l}\underline{12\times12}\\\underline{\phantom{0}24}\\144\end{array},\quad\begin{array}{l}13\times13\\\underline{\phantom{0}39}\\169\end{array}" style="width:6.900em;height:3.550em;vertical-align:-1.500em">
 
 aus den Gliedern der Reihe 10, 11, 12, 13 abgeleitet erscheinen.
+
+### [Ms-114](/ms-114/#72r.1) <span class="fac">[72r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/72r.webp)</span>
+
+(Der Unterschied zwischen ‘innen’ & ‘außen’ interessiert uns nicht.)
 
 ### [Ms-114](/ms-114/#71v.3) <span class="fac">[71v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/71v.webp)</span>
 
@@ -1016,7 +1025,7 @@ Das Gefühl, welches man bei jeder solchen – gleichsam behaviouristischen – 
 
 ### [Ms-114](/ms-114/#72r.3) <span class="fac">[72r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/72r.webp)</span>
 
-Man kann nicht fragen: Welcher Art sind die geistigen Vorgänge, daß sie wahr & falsch sein können, was die außergeistigen nicht können. Wenn, wenn es die ‘geistigen’ können, so müssen's auch die andern können; & umgekehrt. – Denn, können es die seelischen Vorgänge, so muß es auch ihre Beschreibung können. Denn in ihrer Beschreibung muß es sich zeigen, wie es möglich ist.
+Man kann nicht fragen: Welcher Art sind die geistigen Vorgänge, daß sie wahr & falsch sein können, was die außergeistigen nicht können. Denn wenn es die ‘geistigen’ können, so müssen's auch die andern können; & umgekehrt. – Denn, können es die seelischen Vorgänge, so muß es auch ihre Beschreibung können. Denn in ihrer Beschreibung muß es sich zeigen, wie es möglich ist.
 
 ### [Ms-114](/ms-114/#72r.4) <span class="fac">[72r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/72r.webp)</span>
 
@@ -1028,17 +1037,15 @@ Wenn man sagt, der Gedanke sei eine seelische Tätigkeit, oder eine Tätigkeit d
 
 ### [Ms-114](/ms-114/#73r.2) <span class="fac">[73r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/73r.webp)</span>
 
-“Ich schreibe hierher die Zahl ‘16’, <img class="math math-block math-display" src="../math/33e7f0d934aed5e1.svg" alt="\begin{array}{c|cccc} x &amp; 1 &amp; 2 &amp; 3 &amp; 4 \\ \hline x^{2} &amp; &amp; &amp; &amp; 16 \\ \hline x^{3} &amp; &amp; &amp; &amp; 64 \end{array}" style="display:block;width:8.507em;height:4.390em"> _weil_ dort ‘x²’ steht & hier ‘64’ weil dort ‘x³’ steht”. So sieht jede Rechtfertigung aus. In gewissem Sinne bringt uns das nicht weiter. Aber es kann uns ja nicht _weiter_, d.h., zu dem Metalogischen bringen. (Die Schwierigkeit ist hier, das nicht zu rechtfertigen versuchen, was keine Rechtfertigung hat.)
+“Ich schreibe hierher die Zahl ‘16’, <img class="math math-block math-display" src="../math/114,73r-1.svg" alt="\begin{array}{c|cccc} x &amp; 1 &amp; 2 &amp; 3 &amp; 4 \\ \hline x^{2} &amp; &amp; &amp; &amp; 16 \\ \hline x^{3} &amp; &amp; &amp; &amp; 64 \end{array}" style="display:block;width:8.507em;height:4.390em"> _weil_ dort ‘x²’ steht & hier ‘64’ weil dort ‘x³’ steht”. So sieht jede Rechtfertigung aus. In gewissem Sinne bringt uns das nicht weiter. Aber es kann uns ja nicht _weiter_, d.h., zu dem Metalogischen bringen. (Die Schwierigkeit ist hier, das nicht zu rechtfertigen versuchen, was keine Rechtfertigung hat.)
 
 ### [Ms-114](/ms-114/#72v.2+73r.1) <span class="fac">[72v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/72v.webp),[73r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/73r.webp)</span>
 
-Wenn die Aufgabe ist die Quadrate, Kuben, etc., der natürlichen Zahlen zu bilden, so kann man sagen: “ich schreibe hierher die Zahl 16,
+Wenn die Aufgabe ist die Quadrate, Kuben, etc., der natürlichen Zahlen zu bilden, so kann man sagen: “ich schreibe hierher die Zahl 16, …”
 
-<img class="math math-block" src="../math/4a3b99df44d509f7.svg" alt="\begin{array}{ccccc} x &amp; 1{,} &amp; 2{,} &amp; 3{,} &amp; 4 \\ x^{2} &amp;  &amp;  &amp;  &amp; 16 \\ x^{3} &amp;  &amp;  &amp;  &amp;  \end{array}" style="display:block;width:9.187em;height:4.250em">
+<img class="math math-block" src="../math/114,72v-1.svg" alt="\begin{array}{c|cccc} x &amp; 1{,} &amp; 2{,} &amp; 3{,} &amp; 4 \\ \hline x^{2} &amp; &amp; &amp; &amp; 16 \\ \hline x^{3} &amp; &amp; &amp; &amp; \\ \hline \end{array}" style="display:block;width:9.257em;height:4.457em">
 
-Wie aber, wenn ich sagte: “ich schreibe hierhin ein “ + ”, weil dort x² steht”? Man würde fragen: “Schreibst Du überall ein “ + ” wo ein x² steht?” – – d.h., man würde nach einer allgemeinen Regel fragen; das “weil” in meinem Satze gäbe sonst keinen Sinn. Oder man könnte fragen: “
-
-Woher weißt Du denn, daß Du es _deswegen_ geschrieben hast?” Hier hat man das “weil” als Einleitung einer Angabe der Ursache aufgefaßt, statt des Grundes.
+Wie aber, wenn ich sagte: “ich schreibe hierhin ein “ + ”, weil dort x² steht”? Man würde fragen: “Schreibst Du überall ein “ + ” wo ein x² steht?” – – d.h., man würde nach einer allgemeinen Regel fragen; das “weil” in meinem Satze gäbe sonst keinen Sinn. Oder man könnte fragen: “Woher weißt Du denn, daß Du es _deswegen_ geschrieben hast?” Hier hat man das “weil” als Einleitung einer Angabe der Ursache aufgefaßt, statt des Grundes.
 
 ### [Ms-114](/ms-114/#73r.3) <span class="fac">[73r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/73r.webp)</span>
 
@@ -1096,8 +1103,6 @@ Aber auf die Antwort “Du weißt ja, wie es der Satz macht, es ist ja nichts ve
 
 Es ist uns, als ginge es uns mit dem Gedanken so, wie mit einer Landschaft, die wir gesehen haben & beschreiben sollen, aber wir erinnern uns ihrer nicht genau genug, um sie in allen ihren Zusammenhängen beschreiben zu können. So meinen wir, können wir das Denken nachträglich nicht beschreiben, weil uns die vielen feineren Vorgänge dann verloren gegangen sind. Diese feinen Verhäkelungen möchten wir sozusagen unter der Lupe sehen. (Denke an den Satz: “Alles fließt”.)
 
-]
-
 ### [Ms-114](/ms-114/#76r.3+76v.1) <span class="fac">[76r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/76r.webp),[76v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/76v.webp)</span>
 
 Wir fragen: “Was ist ein Gedanke; welcher Art muß etwas sein, um die Funktion des Gedankens verrichten zu können?” Und diese Frage ist analog der: was ist, oder, wie funktioniert eine Nähmaschine? – Aber die Antwort, die der unsern analog wäre, würde lauten: schau den Strich an, den sie nähen soll; alles, was der Maschine wesentlich ist, ist an ihm zu sehen; alles andre kann so, oder anders sein. Was ist denn die Funktion, Bestimmung, des Gedankens? – Wenn sie seine _Wirkung_ ist, dann interessiert sie uns nicht. Wir sind nicht im Bereiche der Kausalerklärungen & jede solche Erklärung klingt für uns trivial.
@@ -1130,13 +1135,13 @@ Man könnte sagen: in allen Fällen meint man mit “Gedanke” das _Lebende_ am
 
 Wenn wir vom Gedanken & seinem Ausdruck reden so ist der Gedanke nicht eine Art von Stimmung, die durch den Satz, wie durch eine Droge hervorgerufen wird. Und die Verständigung, durch die Sprache, ist nicht der Vorgang, daß ich durch ein Gift im Andern die gleichen Schmerzen hervorrufe, wie ich sie habe. (Was für einen Vorgang kann man “Gedankenübertragung” & “Gedankenlesen” nennen?)
 
-### [Ms-114](/ms-114/#77v.1) <span class="fac">[77v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/77v.webp)</span>
-
-<span class="series-number">66</span> (Niemand würde fragen, ob das schriftliche Multiplizieren zweier Zahlen im Dezimalsystem gleichläuft mit dem Gedanken der Multiplikation.)
-
 ### [Ms-114](/ms-114/#77r.4+77v.1) <span class="fac">[77r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/77r.webp),[77v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/77v.webp)</span>
 
-Ein französischer Politiker hat gesagt, die französische Sprache sei dadurch ausgezeichnet, daß in ihr die Wörter in der Reihenfolge stünden, wie man denkt. Die Idee, daß eine Sprache eine Wortfolge haben kann, die der Reihenfolge des Denkens entspricht, im Gegensatz zu anderen Sprachen, rührt von der Auffassung her, daß das Denken vom Ausdruck der Gedanken getrennt vor sich geht; & ein wesentlich anderer Vorgang ist. “Die grammatischen Möglichkeiten des Negationszeichens offenbaren sich freilich erst nach & nach im Gebrauch des Zeichens, aber ich _denke_ die Negation auf einmal. Das Zeichen ‘nicht’ ist ja nur ein Hinweis auf den Gedanken ‘nicht’; es stößt mich nur, daß ich das Rechte denke (ist nur ein Signal).”
+<span class="series-number">66</span> Ein französischer Politiker hat gesagt, die französische Sprache sei dadurch ausgezeichnet, daß in ihr die Wörter in der Reihenfolge stünden, wie man denkt. Die Idee, daß eine Sprache eine Wortfolge haben kann, die der Reihenfolge des Denkens entspricht, im Gegensatz zu anderen Sprachen, rührt von der Auffassung her, daß das Denken vom Ausdruck der Gedanken getrennt vor sich geht; & ein wesentlich anderer Vorgang ist. “Die grammatischen Möglichkeiten des Negationszeichens offenbaren sich freilich erst nach & nach im Gebrauch des Zeichens, aber ich _denke_ die Negation auf einmal. Das Zeichen ‘nicht’ ist ja nur ein Hinweis auf den Gedanken ‘nicht’; es stößt mich nur, daß ich das Rechte denke (ist nur ein Signal).”
+
+### [Ms-114](/ms-114/#77v.1) <span class="fac">[77v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/77v.webp)</span>
+
+(Niemand würde fragen, ob das schriftliche Multiplizieren zweier Zahlen im Dezimalsystem gleichläuft mit dem Gedanken der Multiplikation.)
 
 ### [Ms-114](/ms-114/#78r.1) <span class="fac">[78r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/78r.webp)</span>
 
@@ -1246,7 +1251,7 @@ Und die Philosophie hat es in demselben Sinn mit Kalkülen zu tun, wie sie es mi
 
 ### [Ms-114](/ms-114/#83v.1+84r.1) <span class="fac">[83v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/83v.webp),[84r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/84r.webp)</span>
 
-<span class="series-number">73</span> Wie gebrauchen wir denn das Wort “Regel”, wenn wir etwa von Spielen reden? Im Gegensatz wozu? – Wir sagen z.B. “das folgt aus dieser Regel”, aber dann könnten wir die betreffende Regel zitieren & so das Wort “Regel” ersetzen. Oder wir sprechen von “allen Regeln des Spiels” & haben sie dann entweder aufgezählt (& dann liebt wieder der erste Fall vor), oder wir sprechen von den Regeln als einer Gruppe von Ausdrücken, die auf bestimmte Art aus gegebenen Grundregeln erzeugt werden, & dann steht das Wort “Regel” für den Ausdruck _dieser_ Grundregeln & Operationen. Oder wir sagen: “_das_ ist eine Regel, _das_ nicht”, – wenn das zweite, etwa, nur ein einzelnes Wort ist oder ein nicht vollständiger Satz im Sinne der deutschen Grammatik, oder die Illustration einer Stellung der Spielfiguren. (Oder: “nein, das ist nach der neuen Abmachung auch eine Regel”.) – Wenn wir etwa das Regelverzeichnis des Spiels aufzuschreiben hätten, so könnte so etwas gesagt werden & dann hieße es: _das_ gehört hinein, _das_ nicht. Aber nicht vermöge einer bestimmten Eigenschaft (nämlich der, eine Regel zu sein); wie wenn man lauter Äpfel in eine Kiste packen möchte, & sagt: “nein, das gehört nicht hinein, das ist eine Birne”. Ja, aber wir nennen doch manches “Spiel”, & manches nicht, & manches “Regel”, & manches nicht! – Aber auf die Abgrenzung alles dessen, was wir Spiel nennen gegen alles Andere, kommt es ja nie an. Die Spiele sind für uns _die_ Spiele, von denen wir gehört haben, die wir aufzählen können, & etwa noch einige nach Analogie neu gebildete; & wenn jemand etwa ein Buch über die Spiele schriebe, so brauchte er eigentlich das Wort “Spiel” auch im Titel des Buches nicht zu verwenden, sondern als Titel könnte eine Aufzählung der Namen der einzelnen Spiele stehen. Und gefragt: Was ist denn aber das _Gemeinsame_ aller dieser Dinge, weswegen Du sie zusammenfaßt? – könnte er sagen: ich weiß es nicht in einem Satz anzugeben, – aber Du siehst ja viele Analogien. Im übrigen scheint mir die Frage müßig, da ich auch wieder, nach Analogien fortschreitend, durch unmerkbare Stufen zu Gebilden kommen kann, die niemand mehr im gewöhnlichen Leben “Spiel” nennen würde. Ich nenne daher “Spiel” das, was auf dieser Liste steht, wie auch, was diesen Spielen bis zu einem gewissen (von mir nicht näher bestimmten) Grade ähnlich ist. Und ich behalte mir vor, in jedem neuen Fall zu entscheiden, ob ich etwas zu den Spielen rechnen will oder nicht.
+<span class="series-number">73</span> Wie gebrauchen wir denn das Wort “Regel”, wenn wir etwa von Spielen reden? Im Gegensatz wozu? – Wir sagen z.B. “das folgt aus dieser Regel”, aber dann könnten wir die betreffende Regel zitieren & so das Wort “Regel” ersetzen. Oder wir sprechen von “allen Regeln des Spiels” & haben sie dann entweder aufgezählt (& dann liegt wieder der erste Fall vor), oder wir sprechen von den Regeln als einer Gruppe von Ausdrücken, die auf bestimmte Art aus gegebenen Grundregeln erzeugt werden, & dann steht das Wort “Regel” für den Ausdruck _dieser_ Grundregeln & Operationen. Oder wir sagen: “_das_ ist eine Regel, _das_ nicht”, – wenn das zweite, etwa, nur ein einzelnes Wort ist oder ein nicht vollständiger Satz im Sinne der deutschen Grammatik, oder die Illustration einer Stellung der Spielfiguren. (Oder: “nein, das ist nach der neuen Abmachung auch eine Regel”.) – Wenn wir etwa das Regelverzeichnis des Spiels aufzuschreiben hätten, so könnte so etwas gesagt werden & dann hieße es: _das_ gehört hinein, _das_ nicht. Aber nicht vermöge einer bestimmten Eigenschaft (nämlich der, eine Regel zu sein); wie wenn man lauter Äpfel in eine Kiste packen möchte, & sagt: “nein, das gehört nicht hinein, das ist eine Birne”. Ja, aber wir nennen doch manches “Spiel”, & manches nicht, & manches “Regel”, & manches nicht! – Aber auf die Abgrenzung alles dessen, was wir Spiel nennen gegen alles Andere, kommt es ja nie an. Die Spiele sind für uns _die_ Spiele, von denen wir gehört haben, die wir aufzählen können, & etwa noch einige nach Analogie neu gebildete; & wenn jemand etwa ein Buch über die Spiele schriebe, so brauchte er eigentlich das Wort “Spiel” auch im Titel des Buches nicht zu verwenden, sondern als Titel könnte eine Aufzählung der Namen der einzelnen Spiele stehen. Und gefragt: Was ist denn aber das _Gemeinsame_ aller dieser Dinge, weswegen Du sie zusammenfaßt? – könnte er sagen: ich weiß es nicht in einem Satz anzugeben, – aber Du siehst ja viele Analogien. Im übrigen scheint mir die Frage müßig, da ich auch wieder, nach Analogien fortschreitend, durch unmerkbare Stufen zu Gebilden kommen kann, die niemand mehr im gewöhnlichen Leben “Spiel” nennen würde. Ich nenne daher “Spiel” das, was auf dieser Liste steht, wie auch, was diesen Spielen bis zu einem gewissen (von mir nicht näher bestimmten) Grade ähnlich ist. Und ich behalte mir vor, in jedem neuen Fall zu entscheiden, ob ich etwas zu den Spielen rechnen will oder nicht.
 
 ### [Ms-114](/ms-114/#84r.2+84v.1) <span class="fac">[84r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/84r.webp),[84v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/84v.webp)</span>
 
@@ -1254,7 +1259,7 @@ Und so verhält es sich mit dem Begriff ‘Regel’, ‘Satz’, ‘Sprache’, 
 
 ### [Ms-114](/ms-114/#127r.1+127v.1) <span class="fac">[127r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/127r.webp),[127v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/127v.webp)</span>
 
-<span class="series-number">74</span> Wie haben wir denn das Wort “Pflanze” verstehen gelernt? Wenn ich davon absehe, daß wir vielleicht eine Definition des Begriffs, in der Botanik etwa, gelernt haben, die dann auch nur in der Botanik eine Rolle spielt, so ist es klar, daß wir die Bedeutung des Wortes durch Beispiele gelernt haben. Und wenn wir nun von hypothetischen Dispositionen absehen, so stehen diese Beispiele nur für sich selbst. Hypothesen über das Lernen & Gebrauchen der Sprache & kausale Zusammenhänge interessieren uns ja nicht. Wir nehmen daher nicht an, daß die Beispiele im Lernenden etwas hervorrufen, ein Wesen vor seine Seele rufen, die Bedeutung des Begriffswortes, den Begriff ‘Pflanze’. Sollten die Beispiele eine Wirkung haben indem sie, sagen wir, ein bestimmtes Gesichtsbild im Lernenden hervorrufen, so geht uns der kausale Zusammenhang zwischen den Beispielen & diesem Bild nichts an, & für uns stehen sie _nebeneinander_. Und wir können etwa dann von den Beispielen ganz absehen & nur das Bild als Symbol des Begriffs ansehen; oder auch Bild & Beispiele zusammen. Wenn man sagt “wir verstehen das Wort ‘Sessel’, weil wir wissen, was allen Sesseln gemeinsam ist” –, was heißt es, daß wir das _wissen_? Etwa daß wir bereit sind es zu sagen (wie im Fall “wir wissen, daß 6 × 6 36 ist”)? Und was ist also das Gemeinsame? Oder sagen wir hier nicht nur darum, wir wissen das Gemeinsame, weil wir das Wort “Sessel” anwenden können? Verführt uns da nicht etwa eine Analogie wie diese: Nehmen wir an, ich erklärte das Wort “rot” indem ich auf eine rote Wand, ein rotes Buch, ein rotes Tuch zeigte & jemand fertigte danach ein Muster der Farbe Rot an indem er ein Rotes Täfelchen herstellte. Man könnte in diesem Falle sagen, er habe gezeigt daß er begriffen habe, was das Gemeinsame aller Beispiele war, die ich ihm gegeben hatte.
+<span class="series-number">74</span> Wie haben wir denn das Wort “Pflanze” verstehen gelernt? Wenn ich davon absehe, daß wir vielleicht eine Definition des Begriffs, in der Botanik etwa, gelernt haben, die dann auch nur in der Botanik eine Rolle spielt, so ist es klar, daß wir die Bedeutung des Wortes durch Beispiele gelernt haben. Und wenn wir nun von hypothetischen Dispositionen absehen, so stehen diese Beispiele nur für sich selbst. Hypothesen über das Lernen & Gebrauchen der Sprache & kausale Zusammenhänge interessieren uns ja nicht. Wir nehmen daher nicht an, daß die Beispiele im Lernenden etwas hervorrufen, ein Wesen vor seine Seele rufen, die Bedeutung des Begriffswortes, den Begriff ‘Pflanze’. Sollten die Beispiele eine Wirkung haben indem sie, sagen wir, ein bestimmtes Gesichtsbild im Lernenden hervorrufen, so geht uns der kausale Zusammenhang zwischen den Beispielen & diesem Bild nichts an, & für uns stehen sie _nebeneinander_. Und wir können etwa dann von den Beispielen ganz absehen & nur das Bild als Symbol des Begriffs ansehen; oder auch Bild & Beispiele zusammen. Wenn man sagt “wir verstehen das Wort ‘Sessel’, weil wir wissen, was allen Sesseln gemeinsam ist” –, was heißt es, daß wir das _wissen_? Etwa daß wir bereit sind es zu sagen (wie im Fall “wir wissen, daß 6 × 6   36 ist”)? Und was ist also das Gemeinsame? Oder sagen wir hier nicht nur darum, wir wissen das Gemeinsame, weil wir das Wort “Sessel” anwenden können? Verführt uns da nicht etwa eine Analogie wie diese: Nehmen wir an, ich erklärte das Wort “rot” indem ich auf eine rote Wand, ein rotes Buch, ein rotes Tuch zeigte & jemand fertigte danach ein Muster der Farbe Rot an indem er ein Rotes Täfelchen herstellte. Man könnte in diesem Falle sagen, er habe gezeigt daß er begriffen habe, was das Gemeinsame aller Beispiele war, die ich ihm gegeben hatte.
 
 ### [Ms-114](/ms-114/#127v.2) <span class="fac">[127v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/127v.webp)</span>
 
@@ -1288,7 +1293,7 @@ Es will etwa jemand in das Regelverzeichnis eines Spieles schreiben, das Spiel s
 
 ### [Ms-114](/ms-114/#84v.2+85r.1) <span class="fac">[84v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/84v.webp),[85r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/85r.webp)</span>
 
-Der Gebrauch des Wortes “Satz”, “Sprache”, etc. hat die Verschwommenheit des normalen Gebrauchs aller Begriffswörter unserer Sprache. Zu glauben, sie wären darum unbrauchbar, oder doch ihrem Zweck nicht ganz entsprechend, wäre so, als wollte man sagen: “der Duft dieser Rose ist nichts nutz, weil man nicht weiß, wo er anfängt & wo er aufhört”. Will ich zur Aufklärung & zur Vermeidung von Mißverständnissen im Gebiet eines solchen Sprachgebrauchs scharfe Grenzen ziehen, so werden sich diese zu den verfließenden Grenzen im natürlichen Sprachgebrauch ([unreadable]) verhalten, wie scharfe Konturen in einer Federzeichnung zu den allmählichen Übergängen von Farbflecken in der dargestellten Wirklichkeit.
+Der Gebrauch des Wortes “Satz”, “Sprache”, etc. hat die Verschwommenheit des normalen Gebrauchs aller Begriffswörter unserer Sprache. Zu glauben, sie wären darum unbrauchbar, oder doch ihrem Zweck nicht ganz entsprechend, wäre so, als wollte man sagen: “der Duft dieser Rose ist nichts nutz, weil man nicht weiß, wo er anfängt & wo er aufhört”. Will ich zur Aufklärung & zur Vermeidung von Mißverständnissen im Gebiet eines solchen Sprachgebrauchs scharfe Grenzen ziehen, so werden sich diese zu den verfließenden Grenzen im natürlichen Sprachgebrauch verhalten, wie scharfe Konturen in einer Federzeichnung zu den allmählichen Übergängen von Farbflecken in der dargestellten Wirklichkeit.
 
 ### [Ms-114](/ms-114/#85r.2) <span class="fac">[85r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/85r.webp)</span>
 
@@ -1330,7 +1335,10 @@ Denken wir uns die deutsche Sprache so geändert daß die Reihenfolge der Wörte
 
 ### [Ms-114](/ms-114/#87r.2) <span class="fac">[87r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/87r.webp)</span>
 
-“p” ist wahr = p “p” ist falsch = ~p
+<table class="correspondence-table">
+<tr><td>“p” ist wahr</td> <td>= p</td></tr>
+<tr><td>“p” ist falsch</td> <td>= ~p</td></tr>
+</table>
 
 Man könnte sagen: die Worte “wahr” & “falsch” sind nur Glieder einer bestimmten Notation der Wahrheitsfunktionen.
 
@@ -1392,7 +1400,7 @@ Was machen wir nun, wenn wir der Wortgruppe “ich teile Rot” einen Sinn geben
 
 ### [Ms-114](/ms-114/#90r.3+90v.1) <span class="fac">[90r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/90r.webp),[90v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/90v.webp)</span>
 
-<span class="series-number">82</span> Kann man fragen: “wie müssen die grammatischen Regeln für die Wörter beschaffen sein, damit sie einem Satz Sinn geben”? Ich sage z.B.: “Hier liegt kein Buch, aber es könnte eins da liegen; dagegen ist es unsinnig zu sagen, die Farben grün & rot könnten zu gleicher Zeit an einem Ort sein. Aber, wenn der Satz dadurch sinnvoll wird, daß er mit den grammatischen Regeln in Einklang ist, so machen wir eben die Regel, die den Satz “rot & grün sind zugleich an diesem Fleck” zuläßt. Gut; aber damit ist nun die Grammatik dieses Ausdrucks noch nicht festgelegt. Es müssen erst noch weitere Bestimmungen darüber getroffen werden, wie ein solcher Satz zu gebrauchen ist; wie er z.B. verifiziert wird.
+<span class="series-number">82</span> Kann man fragen: “wie müssen die grammatischen Regeln für die Wörter beschaffen sein, damit sie einem Satz Sinn geben”? Ich sage z.B.: “Hier liegt kein Buch, aber es könnte eins da liegen”; dagegen ist es unsinnig zu sagen, die Farben grün & rot könnten zu gleicher Zeit an einem Ort sein. Aber, wenn der Satz dadurch sinnvoll wird, daß er mit den grammatischen Regeln in Einklang ist, so machen wir eben die Regel, die den Satz “rot & grün sind zugleich an diesem Fleck” zuläßt. Gut; aber damit ist nun die Grammatik dieses Ausdrucks noch nicht festgelegt. Es müssen erst noch weitere Bestimmungen darüber getroffen werden, wie ein solcher Satz zu gebrauchen ist; wie er z.B. verifiziert wird.
 
 ### [Ms-114](/ms-114/#90v.2) <span class="fac">[90v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/90v.webp)</span>
 
@@ -1402,7 +1410,7 @@ Wenn man auch den Satz als Bild des beschriebenen Sachverhalts auffaßt & sagt, 
 
 “Möglich” heißt hier soviel wie “denkbar”; aber “denkbar” kann heißen “malbar”, “modellierbar”, “vorstellbar”, also: darstellbar in einem bestimmten System. Nun, da kommt es auf das System an. – Man fragt z.B.: “ist es denkbar, daß eine Baumreihe in gerader Richtung weiterläuft, ohne je zu einem Ende zu kommen?” – Warum soll das nicht ‘denkbar’ sein, es ist doch jedenfalls in einem grammatischen System aussprechbar. Aber was ist nun die Anwendung des Satzes, wie wird er verifiziert, welche Beziehung hat seine Verifikation zu der eines Satzes wie: “diese Baumreihe endet mit dem 100<sup>sten</sup> Baum”? Das wird uns zeigen wie viel diese Denkbarkeit, sozusagen, wert ist.
 
-chemisch möglich: <img class="math math-block math-display" src="../math/f3def406d26a3723.svg" alt="\begin{array}{ccccc} O &amp; - &amp; O &amp; - &amp; H \\ | &amp;  &amp;  &amp;  &amp;  \\ O &amp; - &amp; H &amp;  &amp;  \end{array}" style="display:block;width:8.898em;height:4.050em">
+chemisch möglich: <img class="math math-block math-display" src="../math/114,91r-1.svg" alt="\begin{array}{ccccc} O &amp; - &amp; O &amp; - &amp; H \\ | &amp;  &amp;  &amp;  &amp;  \\ O &amp; - &amp; H &amp;  &amp;  \end{array}" style="display:block;width:8.898em;height:4.050em">
 
 ### [Ms-114](/ms-114/#91r.2+91v.1) <span class="fac">[91r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/91r.webp),[91v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/91v.webp)</span>
 
@@ -1414,7 +1422,7 @@ chemisch möglich: <img class="math math-block math-display" src="../math/f3def4
 
 ### [Ms-114](/ms-114/#91v.2+92r.1) <span class="fac">[91v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/91v.webp),[92r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/92r.webp)</span>
 
-Wenn man die Sinnlosigkeit metaphysischer Redeweisen dartun will, sagt man oft: “ich könnte mir das Gegenteil davon nicht vorstellen”, oder: “wie wäre es denn, wenn's anders wäre”. (Wenn z.B. jemand gesagt hätte, daß meine Vorstellungen privat seien, daß nur ich allein wissen kann, wenn ich Schmerzen empfinde, etc..) Nun, wenn ich mir nicht vorstellen kann, wie es anders wäre, so kann ich mir auch nicht vorstellen, es wäre _so_. Denn, “ich kann mir nicht vorstellen” deutet hier nicht auf eine mangelnde Vorstellungskraft. Ich kann ja auch nicht _versuchen_, es mir vorzustellen: Es ergibt keinen Sinn, zu sagen, “ich stelle es mir vor”. Und das heißt, eine Verbindung zwischen diesem Satz & der Darstellungsweise der Vorstellung (oder Zeichnung) ist nicht gemacht. Warum sagt man aber gerade: “ich kann mir nicht vorstellen, wie es _anders_ wäre” & nicht “ich kann mir das nicht vorstellen”? Man sieht den unsinnigen Satz (z.B. “dieser Stab hat eine Länge” als eine (Art) Tautologie an, im Gegensatz zu einer Kontradiktion. Man sagt gleichsam: “Ja, er hat eine Länge; aber wie könnte es denn anders sein; also, wozu es sagen!” Wir werden auf den Satz “dieser Stab hat eine Länge” nicht antworten “Unsinn!”, sondern “Freilich!”. Wir könnten es auch so sagen: Wenn wir die beiden Sätze “dieser Stab hat eine Länge” & seine Verneinung “dieser Stab hat keine Länge” hören, so sind wir parteiisch & neigen dem ersten Satze zu; statt beide für Unsinn zu erklären. Der Grund dieser Einseitigkeit aber ist eine Verwechslung: Wir sehen den ersten Satz verifiziert (& den zweiten falsifiziert) dadurch, “daß der Stab 4 m hat”. “Und 4 m ist doch eine Länge”, – aber man vergißt, daß dies ein Satz der Grammatik ist.
+Wenn man die Sinnlosigkeit metaphysischer Redeweisen dartun will, sagt man oft: “ich könnte mir das Gegenteil davon nicht vorstellen”, oder: “wie wäre es denn, wenn's anders wäre”. (Wenn z.B. jemand gesagt hätte, daß meine Vorstellungen privat seien, daß nur ich allein wissen kann, wenn ich Schmerzen empfinde, etc..) Nun, wenn ich mir nicht vorstellen kann, wie es anders wäre, so kann ich mir auch nicht vorstellen, es wäre _so_. Denn, “ich kann mir nicht vorstellen” deutet hier nicht auf eine mangelnde Vorstellungskraft. Ich kann ja auch nicht _versuchen_, es mir vorzustellen: Es ergibt keinen Sinn, zu sagen, “ich stelle es mir vor”. Und das heißt, eine Verbindung zwischen diesem Satz & der Darstellungsweise der Vorstellung (oder Zeichnung) ist nicht gemacht. Warum sagt man aber gerade: “ich kann mir nicht vorstellen, wie es _anders_ wäre” & nicht “ich kann mir das nicht vorstellen”? Man sieht den unsinnigen Satz (z.B. “dieser Stab hat eine Länge”) als eine (Art) Tautologie an, im Gegensatz zu einer Kontradiktion. Man sagt gleichsam: “Ja, er hat eine Länge; aber wie könnte es denn anders sein; also, wozu es sagen!” Wir werden auf den Satz “dieser Stab hat eine Länge” nicht antworten “Unsinn!”, sondern “Freilich!”. Wir könnten es auch so sagen: Wenn wir die beiden Sätze “dieser Stab hat eine Länge” & seine Verneinung “dieser Stab hat keine Länge” hören, so sind wir parteiisch & neigen dem ersten Satze zu; statt beide für Unsinn zu erklären. Der Grund dieser Einseitigkeit aber ist eine Verwechslung: Wir sehen den ersten Satz verifiziert (& den zweiten falsifiziert) dadurch, “daß der Stab 4 m hat”. “Und 4 m ist doch eine Länge”, – aber man vergißt, daß dies ein Satz der Grammatik ist.
 
 ### [Ms-114](/ms-114/#93r.1) <span class="fac">[93r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/93r.webp)</span>
 
@@ -1450,7 +1458,7 @@ Etwas ist ein Satz nur in einer Sprache. Einen Satz verstehen, heißt, eine Spra
 
 ### [Ms-114](/ms-114/#94r.3) <span class="fac">[94r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/94r.webp)</span>
 
-“Geh' in der Richtung, in der der Pfeil zeigt.” “Geh' 100 mal soweit als der Pfeil lang ist.” “Mach soviele Schritte als ich Pfeile zeichne.” “Zeichne diesen Pfeil nach.” “Komm' um die Zeit die dieser Pfeil anzeigt wenn er der Stundenzeiger einer Uhr ist.” Für jeden dieser Befehle kann der gleiche Pfeil stehen. ↑ im Gegensatz zu ↗ ist ein andres Zeichen, als ↑ im Gegensatz zu ↑.
+“Geh' in der Richtung, in der der Pfeil zeigt.” “Geh' 100 mal soweit als der Pfeil lang ist.” “Mach soviele Schritte als ich Pfeile zeichne.” “Zeichne diesen Pfeil nach.” “Komm' um die Zeit die dieser Pfeil anzeigt wenn er der Stundenzeiger einer Uhr ist.” Für jeden dieser Befehle kann der gleiche Pfeil stehen. ↑ im Gegensatz zu ↗ ist ein andres Zeichen, als <img class="math math-inline math-drawing" src="../math/ms-114-94r-up-15.svg" alt="↑" style="width:0.600em;height:0.950em;vertical-align:-0.225em"> im Gegensatz zu <img class="math math-inline math-drawing" src="../math/ms-114-94r-up-30.svg" alt="↑ (2×)" style="width:0.600em;height:1.700em;vertical-align:-0.600em">.
 
 ### [Ms-114](/ms-114/#94v.1) <span class="fac">[94v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/94v.webp)</span>
 
@@ -1458,7 +1466,9 @@ Etwas ist ein Satz nur in einer Sprache. Einen Satz verstehen, heißt, eine Spra
 
 ### [Ms-114](/ms-114/#94v.2) <span class="fac">[94v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/94v.webp)</span>
 
-Ich möchte sagen: “Meine Erwartung ist so gemacht, daß, was immer kommt, mit ihr übereinstimmen muß, oder nicht.” Der Satz scheint uns als Richter hingestellt & wir fühlen uns vor ihm verantwortlich. – Er scheint die Realität zu fordern sich mit ihm zu vergleichen.
+Ich möchte sagen: “Meine Erwartung ist so gemacht, daß, was immer kommt, mit ihr übereinstimmen muß, oder nicht.”
+
+Der Satz scheint uns als Richter hingestellt & wir fühlen uns vor ihm verantwortlich. – Er scheint die Realität zu fordern sich mit ihm zu vergleichen.
 
 ### [Ms-114](/ms-114/#94v.3+95r.1) <span class="fac">[94v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/94v.webp),[95r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/95r.webp)</span>
 
@@ -1468,29 +1478,29 @@ Ich sagte, der Satz wäre wie ein Maßstab an die Wirklichkeit angelegt: das ist
 
 <span class="series-number">86</span> Ich will sagen: “Wenn Einer die Erwartung sehen könnte, müßte er sehen, was erwartet wurde.” – Aber so ist es ja auch: Wer den Ausdruck der Erwartung sieht, sieht was erwartet wird. Und wie könnte man es auf andere Weise, in anderem Sinne, sehen?
 
+### [Ms-114](/ms-114/#129r.2+129v.1) <span class="fac">[129r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/129r.webp),[129v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/129v.webp)</span>
+
+Wenn wir einen Befehl geben, so kann es scheinen, als ob das Letzte was der Befehl wünscht (doch) unausgedrückt bleiben muß, da immer noch eine Kluft zwischen dem Befehl & seiner Befolgung bleibt. Ich wünsche etwa, daß Einer eine bestimmte Bewegung macht, etwa den Arm hebt. Damit es ganz deutlich wird mache ich ihm die Bewegung vor. Dieses Bild scheint unzweideutig bis auf die Frage: wie weiß er daß _er diese Bewegung machen soll_? – Wie weiß er überhaupt, wie er die Zeichen, welche immer ich ihm gebe, gebrauchen soll? Ich werde nun etwa trachten den Befehl durch weitere Zeichen zu ergänzen, indem ich von mir auf den Andern deute, Gebärden der Aufmunterung mache, etc.. Hier scheint es als finge der Befehl zu stammeln an. Denken wir, ich wollte jemandem vorschreiben die Zahl 4 zu quadrieren & täte es mit dem Schema:
+
+<img class="math math-block" src="../math/114,129v-1.svg" alt="\begin{array}{c|c} x &amp; 4 \\ \hline x^{2} &amp; ? \end{array}" style="display:block;width:3.507em;height:2.820em">
+
+Ich bin nun versucht zu sagen, daß mit dem Fragezeichen doch nur etwas angedeutet aber nicht ausgesprochen ist. Als trachte das Zeichen sich uns verständlich zu machen. Aber wenn wir es nun verstehen, in welchen Zeichen tun wir das?
+
 ### [Ms-114](/ms-114/#95r.3+95v.1) <span class="fac">[95r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/95r.webp),[95v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/95v.webp)</span>
 
 Der Befehl die Zahlen 1 bis 4 zu quadrieren, wenn ich ihn etwa durch die Tabelle
 
-→
+<img class="math math-block" src="../math/ms-114-95r-squares.svg" alt="\begin{array}{c|cccc}x&amp;1&amp;2&amp;3&amp;4\\\hline x^2&amp;&amp;&amp;&amp;\end{array}" style="display:block;width:8.007em;height:2.820em">
 
 ausdrücke, kommt uns in gewissem Sinne unvollständig vor; es ist, als wäre etwas nur angedeutet, was nicht ausgesprochen ist. (Nämlich eben die Befolgung.) Es scheint uns, als ob, wenn wir den Befehl verstehen, wir etwas hinzufügen, was die Lücke füllt. So daß wir dem, der sagte “aber Du verstehst ihn ja, also ist er ja vollständig” antworten können: “Ja, aber nur, weil ich noch etwas hinzufüge: die Deutung nämlich.” – Aber was veranlaßt Dich denn zu gerade _dieser_ Deutung? Ist es der Befehl, dann war er ja schon eindeutig, da er diese Deutung befahl. Oder hast Du die Deutung willkürlich hinzugefügt –, dann hast Du auch den Befehl nicht verstanden, sondern erst das, was Du aus ihm, auf eigene Faust, gemacht hast. Wir möchten sagen, es sei nur angedeutet, das Zeichen suggeriere nur undeutlich, was wir zu tun hätten. Es sei etwa in dem Sinn undeutlich, wie der Pfeil
 
-→
+<img class="math math-block math-drawing" src="../math/ms-114-95v-arrow.svg" alt="→" style="display:block;width:3.500em;height:0.900em">
 
 _weniger deutlich ist, als der Pfeil_
 
-<img class="math math-block" src="../math/09d9796a5960a327.svg" alt="↣" style="display:block;width:1.005em;height:0.300em">
+<img class="math math-block math-drawing" src="../math/ms-114-95v-arrow-feather.svg" alt="↣" style="display:block;width:3.500em;height:0.900em">
 
 Der Schein der Unbeholfenheit, mit welcher das Zeichen wie ein Stummer durch allerlei suggestive Gebärden sich verständlich zu machen sucht, – verschwindet, wenn wir bedenken, daß das Zeichen nur in einem grammatischen System seine Funktion erfüllt. Für uns ist der Befehl deutlich, wenn er unzweideutig ist; & einen deutlichern gibt es nicht (Was in der Logik nicht nötig ist, _hilft_ auch nicht.)
-
-### [Ms-114](/ms-114/#129r.2+129v.1) <span class="fac">[129r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/129r.webp),[129v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/129v.webp)</span>
-
-Wenn wir einen Befehl geben, so kann es scheinen, als ob das Letzte was der Befehl wünscht (doch) unausgedrückt bleiben muß, da immer noch eine Kluft zwischen dem Befehl & seiner Befolgung bleibt. Ich wünsche etwa, daß Einer eine bestimmte Bewegung macht, etwa den Arm hebt. Damit es ganz deutlich wird mache ich ihm die Bewegung vor. Dieses Bild scheint unzweideutig bis auf die Frage: wie weiß er daß _er diese Bewegung machen soll_? – Wie weiß er überhaupt, wie er die Zeichen, welche immer ich ihm gebe, gebrauchen soll? Ich werde nun etwa trachten den Befehl durch weitere Zeichen zu ergänzen, indem ich von mir auf den Andern denke, Gebärden der Aufmunterung mache, etc.. Hier scheint es als finge der Befehl zu stammeln an. Denken wir, ich wollte jemandem vorschreiben die Zahl 4 zu quadrieren & täte es mit dem Schema:
-
-<img class="math math-block" src="../math/5e909ffa9b002f4d.svg" alt="\begin{array}{c|c} x &amp; 4 \\ \hline x^{2} &amp; ? \end{array}" style="display:block;width:3.507em;height:2.820em">
-
-Ich bin nun versucht zu sagen, daß mit dem Fragezeichen doch nur etwas angedeutet aber nicht ausgesprochen ist. Als trachte das Zeichen sich uns verständlich zu machen. , in welchen Zeichen tun wir das?
 
 ### [Ms-114](/ms-114/#96r.1) <span class="fac">[96r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/96r.webp)</span>
 
@@ -1512,7 +1522,7 @@ Aber es ist auch nicht so: ich habe Lust auf einen Apfel; was immer also diese L
 
 <span class="series-number">88</span> Das Paradoxe ist darin ausgedrückt, daß, wenn das Ereignis eintritt welches ich erwartet habe, es sich nicht von dem unterscheidet, welches ich erwartet habe. Wenn man also fragt: “Wie unterscheidet sich denn dieser Mensch von dem, den Du erwartet hast; denn in Deiner Erwartung war doch der wirkliche Mensch nicht vorhanden, sonst hättest Du ihn nicht erwarten können”, so ist die Antwort dennoch: dieser Mensch _ist_ der, den ich erwartet habe. Ich sage: “Genau so habe ich mir's vorgestellt”; & jemand antwortet etwa: “Das ist unmöglich, denn das eine war eine Vorstellung & das andere ist keine; & hast Du etwa Deine Vorstellung für Wirklichkeit gehalten?”
 
-Ich sehe wie Einer das Gewehr anlegt & sage: “ich erwarte mir einen Schuß”. Der Schuß fällt. – Wie, das hast Du Dir erwartet; was also dieser Krach irgendwie schon in Deiner Erwartung? Oder stimmt Deine Erwartung nur in anderer Hinsicht mit dem Eingetretenen überein; war dieser Lärm nicht in Deiner Erwartung enthalten & kam nur als ein Akzidens hinzu, als die Erwartung erfüllt wurde? Aber nein, wenn der Lärm nicht eingetreten wäre, so wäre meine Erwartung nicht erfüllt worden; der Lärm hat sie erfüllt; er kam nicht zu der Erfüllung hinzu, wie ein zweiter Gast zu dem einen den ich erwartet hatte. – War das am Ereignis, was nicht auch in der Erwartung war, ein Akzidens, eine Beigabe der Schickung? – Aber was war denn dann _nicht_ Beigabe, – kam denn irgend etwas vor dem Schuß schon in meiner Erwartung vor? – Und was war denn Beigabe, – denn hatte ich mir nicht den ganzen Schuß erwartet?
+Ich sehe wie Einer das Gewehr anlegt & sage: “ich erwarte mir einen Schuß”. Der Schuß fällt. – Wie, das hast Du Dir erwartet; war also dieser Krach irgendwie schon in Deiner Erwartung? Oder stimmt Deine Erwartung nur in anderer Hinsicht mit dem Eingetretenen überein; war dieser Lärm nicht in Deiner Erwartung enthalten & kam nur als ein Akzidens hinzu, als die Erwartung erfüllt wurde? Aber nein, wenn der Lärm nicht eingetreten wäre, so wäre meine Erwartung nicht erfüllt worden; der Lärm hat sie erfüllt; er kam nicht zu der Erfüllung hinzu, wie ein zweiter Gast zu dem einen den ich erwartet hatte. – War das am Ereignis, was nicht auch in der Erwartung war, ein Akzidens, eine Beigabe der Schickung? – Aber was war denn dann _nicht_ Beigabe, – kam denn irgend etwas vor dem Schuß schon in meiner Erwartung vor? – Und was war denn Beigabe, – denn hatte ich mir nicht den ganzen Schuß erwartet?
 
 “Der Knall war leiser als ich mir ihn erwartet hatte.” – “Hat es also in Deiner Erwartung lauter geknallt?”
 
@@ -1524,15 +1534,9 @@ Ich sehe wie Einer das Gewehr anlegt & sage: “ich erwarte mir einen Schuß”.
 
 Die Möglichkeit dieses Mißverständnisses liegt auch in dem Doppelsinn der Ausdrucksweise von “der Farbe Rot als dem gemeinsamen Bestandteil zweier Tatbestände”. In dem einen Fall heißt das, daß sowohl da wie dort etwas rot _ist_, etwas die Farbe Rot hat. Im andern Fall handelt es sich nicht um eine Gemeinsamkeit der Farbe (die ja durch eine Farbangabe ausgedrückt würde). Die Gemeinsamkeit im letzteren Fall ist die Harmonie zwischen Wirklichkeit & Gedanken, der in Wahrheit eine Form unserer Sprache entspricht.
 
-### [Ms-114](/ms-114/#97r.3) <span class="fac">[97r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/97r.webp)</span>
-
-<span class="series-number">89</span> _dann_
-
-Komisch wäre es, zu sagen: “ein Vorgang sieht anders aus, wenn er geschieht, als wenn er nicht geschieht”. Oder: “Ein roter Fleck sieht anders aus, wenn er da ist, als wenn er nicht da ist; aber die Sprache abstrahiert von diesem _Unterschied_, denn sie spricht von einem roten Fleck, ob er da ist, oder nicht.”
-
 ### [Ms-114](/ms-114/#100r.2+100v.1) <span class="fac">[100r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/100r.webp),[100v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/100v.webp)</span>
 
-Wenn wir Einem sagen “stelle Dir die Farbe Rot vor” so soll er sich etwa einen roten Fleck vorstellen, aber nicht einen grünen, weil dieser _nicht rot_ ist.
+<span class="series-number">89</span> Wenn wir Einem sagen “stelle Dir die Farbe Rot vor” so soll er sich etwa einen roten Fleck vorstellen, aber nicht einen grünen, weil dieser _nicht rot_ ist.
 
 (Könnte man zur Erklärung des Wortes “rot” auf etwas weisen, was _nicht rot_ ist? Das wäre ähnlich wie wenn man Einem, der der deutschen Sprache nicht mächtig ist, das Wort “bescheiden” erklären sollte & man zeigte zur Erklärung auf einen arroganten Menschen & sagte: “dieser ist _nicht_ bescheiden”. Es ist kein Argument gegen eine solche Erklärungsweise, daß sie vieldeutig ist. Jede Erklärung kann mißverstanden werden.
 
@@ -1541,6 +1545,10 @@ Man könnte z.B. zur Erklärung eines Farbworts immer auf die komplementäre Far
 ### [Ms-114](/ms-114/#129v.2+130r.1) <span class="fac">[129v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/129v.webp),[130r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/130r.webp)</span>
 
 Wohl aber könnte man fragen: sollen wir das noch eine “Erklärung” nennen? – Denn sie spielt im Kalkül natürlich eine andere Rolle als was wir gewöhnlich hinweisende Erklärung des Wortes “rot” nennen auch wenn sie dieselbe praktische Folge dieselbe _Wirkung_ auf den Lernenden hätte.
+
+### [Ms-114](/ms-114/#97r.3) <span class="fac">[97r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/97r.webp)</span>
+
+Komisch wäre es, zu sagen: “ein Vorgang sieht anders aus, wenn er geschieht, als wenn er nicht geschieht”. Oder: “Ein roter Fleck sieht anders aus, wenn er da ist, als wenn er nicht da ist; aber die Sprache abstrahiert von diesem _Unterschied_, denn sie spricht von einem roten Fleck, ob er da ist, oder nicht.”
 
 ### [Ms-114](/ms-114/#97r.4+97v.1) <span class="fac">[97r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/97r.webp),[97v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/97v.webp)</span>
 
@@ -1576,7 +1584,7 @@ _Ihn_ (etwa meinen Stock) suchen, ist eine Art des Suchens & unterscheidet sich 
 
 ### [Ms-114](/ms-114/#99v.2) <span class="fac">[99v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/99v.webp)</span>
 
-“_Den_ hast Du gesucht? Du konntest ja nicht einmal wissen, ob er da ist!” Vergleiche dagegen das Suchen nach der Dreiteilung des Winkels.)
+“_Den_ hast Du gesucht? Du konntest ja nicht einmal wissen, ob er da ist!” (Vergleiche dagegen das Suchen nach der Dreiteilung des Winkels.)
 
 ### [Ms-114](/ms-114/#99v.3) <span class="fac">[99v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/99v.webp)</span>
 
@@ -1601,6 +1609,10 @@ Ich kann wohl sagen: In meinem Zimmer unruhig auf & ab gehen, zur Tür schauen, 
 ### [Ms-114](/ms-114/#130v.2) <span class="fac">[130v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/130v.webp)</span>
 
 Was alle diese Fälle charakterisiert ist, daß, was erwartet wird aus der erwartenden Handlung mittels der Definition abgelesen werden kann. Nicht eine spätere Erfahrung entscheidet darüber, _was_ wir erwarten. Und ich kann sagen: In der Sprache berühren sich Erwartung & Erfüllung.
+
+### [Ms-114](/ms-114/#100v.3) <span class="fac">[100v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/100v.webp)</span>
+
+In der Sprache berühren sich Erwartung & Erfüllung.
 
 ### [Ms-114](/ms-114/#130v.3) <span class="fac">[130v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/130v.webp)</span>
 
@@ -1648,7 +1660,7 @@ Worin besteht der Vorgang oder Zustand des Wunsches einen Apfel zu essen? Vielle
 
 ### [Ms-114](/ms-114/#102r.2+102v.1) <span class="fac">[102r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/102r.webp),[102v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/102v.webp)</span>
 
-<span class="series-number">95</span> , Das Gleiche ist von der Intention zu sagen. Wenn eine Vorrichtung als Bremse wirken _soll_, tatsächlich aber, aus irgendwelchen Ursachen den Gang der Maschine nicht verzögert, so ist die Absicht, der die Vorrichtung dienen soll aus ihr & ihrer Wirkungsweise nicht unmittelbar zu erkennen. Wenn man sagt “das ist eine Bremse, sie funktioniert aber nicht”, so spricht man von der Absicht. – Wenn es nun aber so wäre, daß immer dann, wenn die Vorrichtung nicht als Bremse funktioniert, eine bestimmte Person ärgerlich würde, wäre nun in dieser Wirkungsweise die Intention der Vorrichtung nicht ausgesprochen? Nein, denn nun könnte man sagen, daß der Hebel einmal die Bremse, einmal den Ärger betätigt? Denn wie drückt es sich aus, daß jener Mensch _darüber_ ärgerlich wird, daß der Hebel die Bremse nicht betätigt. “Sich darüber ärgern, daß die Vorrichtung nicht so funktioniert”, heißt nämlich wieder etwas ähnliches wie, “wünschen, daß sie so funktioniert”. – Und wir haben hier das alte Problem, welches wir so ausdrücken möchten: “daß der Gedanke, daß p der Fall ist, nicht voraussetzt, daß es der Fall ist; daß aber anderseits doch etwas an der Tatsache für den Gedanken selbst Voraussetzung sein muß (ich kann nicht denken, daß etwas rot ist, wenn die Farbe Rot nicht existiert)”. Es ist das Problem der Harmonie zwischen Welt & Gedanken. – Man kann darauf antworten, daß die Gedanken im selben sind wie das Zweifelhafte & an diesem anliegen wie der Maßstab an dem Gemessenen.
+<span class="series-number">95</span> Das Gleiche ist von der Intention zu sagen. Wenn eine Vorrichtung als Bremse wirken _soll_, tatsächlich aber, aus irgendwelchen Ursachen den Gang der Maschine nicht verzögert, so ist die Absicht, der die Vorrichtung dienen soll aus ihr & ihrer Wirkungsweise nicht unmittelbar zu erkennen. Wenn man sagt “das ist eine Bremse, sie funktioniert aber nicht”, so spricht man von der Absicht. – Wenn es nun aber so wäre, daß immer dann, wenn die Vorrichtung nicht als Bremse funktioniert, eine bestimmte Person ärgerlich würde, wäre nun in dieser Wirkungsweise die Intention der Vorrichtung nicht ausgesprochen? Nein, denn nun könnte man sagen, daß der Hebel einmal die Bremse, einmal den Ärger betätigt? Denn wie drückt es sich aus, daß jener Mensch _darüber_ ärgerlich wird, daß der Hebel die Bremse nicht betätigt. “Sich darüber ärgern, daß die Vorrichtung nicht so funktioniert”, heißt nämlich wieder etwas ähnliches wie, “wünschen, daß sie so funktioniert”. – Und wir haben hier das alte Problem, welches wir so ausdrücken möchten: “daß der Gedanke, daß p der Fall ist, nicht voraussetzt, daß es der Fall ist; daß aber anderseits doch etwas an der Tatsache für den Gedanken selbst Voraussetzung sein muß (ich kann nicht denken, daß etwas rot ist, wenn die Farbe Rot nicht existiert)”. Es ist das Problem der Harmonie zwischen Welt & Gedanken. – Man kann darauf antworten, daß die Gedanken im selben Raum sind wie das Zweifelhafte & an diesem anliegen wie der Maßstab an dem Gemessenen.
 
 Denn eigentlich will ich doch sagen: daß der Wunsch, ‘er möchte kommen’ der Wunsch ist, daß wirklich _er_ wirklich _kommen_ möge. Und wollte man eine weitere Erklärung dieser Versicherung haben, so würden wir sagen: “& unter ‘er’ verstehe ich diesen da, & mit ‘kommen’ meine ich diese Handlung …”. Aber das sind eben Erklärungen der Grammatik, Erklärungen, die die Sprache konstituieren.
 
@@ -1660,7 +1672,11 @@ _In der Sprache_ wird alles ausgetragen.
 
 ### [Ms-114](/ms-114/#132r.2+132v.1) <span class="fac">[132r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/132r.webp),[132v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/132v.webp)</span>
 
-<span class="series-number">96</span> Es scheint nun irgendwie, als würde man die Intention von außen betrachtet nie als _Intention_ erkennen; als müßte man sie selbst intendieren um sie als Meinung zu verstehen. Das hieße aber sie nicht als Phänomen, nicht als Tatsache an & für sich, zu betrachten; sondern als etwas Intendiertes, – dem eine Richtung gegeben wurde. Und was diese Richtung ist, das wissen wir nicht. (Es ist etwas, was der Erscheinung als solcher fehlt). – Das ist natürlich wieder das vorige Problem. Denn der Witz ist, daß man es dem Gedanken ansehen muß, daß er der Gedanke ist, daß das & das der Fall ist. Kann man es ihm nicht ansehen (sowenig wie den Magenschmerzen woher sie rühren) so hat er kein logisches Interesse. Meine Auffassung scheint unsinnig, wenn man sie _so_ ausdrückt: Man soll sehen können, worüber Einer denkt, wenn man ihm den Kopf aufmacht; wie ist denn das möglich? die Gegenstände, über die er denkt, sind ja gar nicht in seinem Kopf (ebensowenig wie in seinen Gedanken) (!)
+<span class="series-number">96</span> Es scheint nun irgendwie, als würde man die Intention von außen betrachtet nie als _Intention_ erkennen; als müßte man sie selbst intendieren um sie als Meinung zu verstehen. Das hieße aber sie nicht als Phänomen, nicht als Tatsache an & für sich, zu betrachten; sondern als etwas Intendiertes, – dem eine Richtung gegeben wurde. Und was diese Richtung ist, das wissen wir nicht. (Es ist etwas, was der Erscheinung als solcher fehlt). –
+
+Das ist natürlich wieder das vorige Problem. Denn der Witz ist, daß man es dem Gedanken ansehen muß, daß er der Gedanke ist, daß das & das der Fall ist. Kann man es ihm nicht ansehen (sowenig wie den Magenschmerzen woher sie rühren) so hat er kein logisches Interesse.
+
+Meine Auffassung scheint unsinnig, wenn man sie _so_ ausdrückt: Man soll sehen können, worüber Einer denkt, wenn man ihm den Kopf aufmacht; wie ist denn das möglich? die Gegenstände, über die er denkt, sind ja gar nicht in seinem Kopf (ebensowenig wie in seinen Gedanken) (!)
 
 Man muß die Gedanken, Intentionen, etc. “von außen betrachtet” als solche verstehen, _ohne_ über eine _Bedeutung_ von etwas unterrichtet zu werden. Denn das Bedeuten gehört dann eben mit zum Phänomen des Gedankens.
 
@@ -1712,13 +1728,10 @@ Sehe ich das gedachte Symbol “von außen” an, so kommt es mir zum Bewußtsei
 
 Wenn ich davon redete, daß meine Vorstellung, um ein Portrait zu sein auch den Namen des Dargestellten tragen muß, so meinte ich nicht, daß ich mir ihn mit seinem Namen zugleich vorstellen muß. Denn wenn ich etwa sage: “ich sehe doch nicht bloß ein Bild vor mir, das dem N (aber vielleicht auch andern Leuten) ähnlich sieht, sondern ich weiß doch, daß es er ist, ihn darstellt”, so könnte ich fragen: _wann_ weiß ich das, & was heißt es das zu wissen? Aber es muß auch während des Vorstellens gar nichts statthaben was ich dieses “Wissen” nennen könnte. So etwas kann etwa nach der Vorstellung vor sich gehen, indem ich dann vom Bild zum Namen übergehe, vielleicht sage ich hätte mir den N vorgestellt, während zur Zeit der Vorstellung nichts sie als die Vorstellung des N charakterisierte, als etwa eine Ähnlichkeit. Der Vorstellung konnte etwas vorangehen, welches den Bezug auf N ausmachte. Und so begleitet die Interpretation die Vorstellung nicht, sondern liegt in dem Weg, der über die Vorstellung führt. Alles das erscheint klarer, wenn man statt des Vorstellens das _Zeichnen_ eines Bildes annimmt.
 
-### [Ms-114](/ms-114/#72r.1) <span class="fac">[72r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/72r.webp)</span>
-
-<span class="series-number">100</span> (Der Unterschied zwischen ‘innen’ & ‘außen’ interessiert uns nicht.)
-
 ### [Ms-114](/ms-114/#136v.2+137r.1) <span class="fac">[136v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/136v.webp),[137r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/137r.webp)</span>
 
-Wenn ich den Vorgang der Intention beschreiben will, so fühle ich vor allem, daß sie noch am ehesten leisten kann, was sie soll, wenn sie ein äußerst getreues Bild von dem enthält, was sie intendiert. Aber ferner, daß auch das nicht ausreicht, weil ja das Bild, was immer es ist, sich verschieden deuten läßt; daß also dieses Bild doch wieder isoliert dasteht. Wie man das Bild allein in's Auge faßt, ist es plötzlich tot & es ist, als wäre ihm etwas genommen worden, was es zuvor belebt hatte. Es ist kein Gedanke, keine Intention & wie immer wir es uns begleitet denken, durch artikulierte oder unartikulierte Vorgänge & durch welche Empfindungen immer, es bleibt isoliert, weist nicht aus sich heraus auf eine Realität außer sich. Nun sagt man: “Freilich intendiert das Bild nicht, sondern wir müssen mit ihm (etwas) intendieren”. Aber wenn dieses Intendieren, Meinen (wieder) etwas ist was mit dem Bild geschieht, so sehe ich nicht ein, warum das an einen Menschen gebunden sein soll. Man kann ja auch den Vorgang der Verdauung als chemischen Prozeß studieren unabhängig davon, ob er in einem Lebewesen stattfindet. Wir wollen sagen: “Das Intendieren ist doch wesentlich ein geistiger Vorgang, ein Vorgang des bewußten Lebens, nicht der toten Materie”. Aber was soll einen solchen ausmachen, als die spezifische Art dessen, was vorgeht– solange wir eben von einem Vorgang reden. Und nun kommt es uns so vor, als ob gar kein Vorgang, welcher Art immer, das Intendieren sein kann. – Wir sind eben hier mit der Grammatik des _Vorgangs_ nicht zufrieden, & nicht mit der spezifischen Art _eines_ Vorgangs. – Man könnte sagen: jeden Vorgang würden wir in diesem Sinne ‘tot’ nennen!
+<span class="series-number">100</span> Wenn ich den Vorgang der Intention beschreiben will, so fühle ich vor allem, daß sie noch am ehesten leisten kann, was sie soll, wenn sie ein äußerst getreues Bild von dem enthält, was sie intendiert. Aber ferner, daß auch das nicht ausreicht, weil ja das Bild, was immer es ist, sich verschieden deuten läßt; daß also dieses Bild doch wieder isoliert dasteht. Wie man das Bild allein in's Auge faßt, ist es plötzlich tot & es ist, als wäre ihm etwas genommen worden, was es zuvor belebt hatte. Es ist kein Gedanke, keine Intention & wie immer wir es uns begleitet denken, durch artikulierte oder unartikulierte Vorgänge & durch welche Empfindungen immer, es bleibt isoliert, weist nicht aus sich heraus auf eine Realität außer sich.\
+Nun sagt man: “Freilich intendiert das Bild nicht, sondern wir müssen mit ihm (etwas) intendieren”. Aber wenn dieses Intendieren, Meinen (wieder) etwas ist was mit dem Bild geschieht, so sehe ich nicht ein, warum das an einen Menschen gebunden sein soll. Man kann ja auch den Vorgang der Verdauung als chemischen Prozeß studieren unabhängig davon, ob er in einem Lebewesen stattfindet. Wir wollen sagen: “Das Intendieren ist doch wesentlich ein geistiger Vorgang, ein Vorgang des bewußten Lebens, nicht der toten Materie”. Aber was soll einen solchen ausmachen, als die spezifische Art dessen, was vorgeht– solange wir eben von einem Vorgang reden. Und nun kommt es uns so vor, als ob gar kein Vorgang, welcher Art immer, das Intendieren sein kann. – Wir sind eben hier mit der Grammatik des _Vorgangs_ nicht zufrieden, & nicht mit der spezifischen Art _eines_ Vorgangs. – Man könnte sagen: jeden Vorgang würden wir in diesem Sinne ‘tot’ nennen!
 
 ### [Ms-114](/ms-114/#137r.2) <span class="fac">[137r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/137r.webp)</span>
 
@@ -1756,7 +1769,7 @@ Aber freilich, wenn Du das Bild den Wunsch nennst (z.B. daß der Tisch höher w�
 
 ### [Ms-114](/ms-114/#138r.4+138v.1) <span class="fac">[138r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/138r.webp),[138v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/138v.webp)</span>
 
-Man sagt: wie kann denn diese Haltung der Hand, dieses Bild, der Wunsch sein, daß das & das der Fall wäre; sie ist weiter nichts als eine Hand über einem Tisch & steht allein & ohne _Sinn_ da! Wie eine einzelne Kulisse aus einer Aufführung eines Theaterstücks, die allein stehen geblieben ist. Sie hatte Leben nur im Stück. über einem Tisch ist auch nicht der Wunsch, der Tisch möge höher sein, wenn sie nicht systematisch in diesen Ausdruck übersetzt werden kann.
+Man sagt: wie kann denn diese Haltung der Hand, dieses Bild, der Wunsch sein, daß das & das der Fall wäre; sie ist weiter nichts als eine Hand über einem Tisch & steht allein & ohne _Sinn_ da! Wie eine einzelne Kulisse aus einer Aufführung eines Theaterstücks, die allein stehen geblieben ist. Sie hatte Leben nur im Stück.
 
 ### [Ms-114](/ms-114/#138v.2) <span class="fac">[138v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/138v.webp)</span>
 
@@ -1788,7 +1801,7 @@ Bedenke, daß der Ausdruck des Wunsches der Wunsch sein kann & dieser Ausdruck s
 
 ### [Ms-114](/ms-114/#139v.2) <span class="fac">[139v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/139v.webp)</span>
 
-Denke auch an den dem unsern ganz analogen Fall: “dieser Tisch ist nicht 80 cm hoch”; muß die Tatsache daß er 90 cm, also _nicht_ 80 cm hoch ist, den Schatten der Tatsache enthalten daß er 80 cm hoch ist? Warum macht es diesen Eindruck? Macht etwa der Tisch der 90 cm hoch ist, wenn ich ihn sehe, auch den schattenhaften Eindruck, daß er die Höhe hat, die er nicht hat? Das wäre etwa als mißverstünden wir die Behauptung “⊢~p” dahin, sie enthielte die Behauptung “⊢p”; etwa wie “⊢ p ∙ q” in einem Sinne “⊢p” enthält.
+Denke auch an den dem unsern ganz analogen Fall: “dieser Tisch ist nicht 80 cm hoch”; muß die Tatsache daß er 90 cm, also _nicht_ 80 cm hoch ist, den Schatten der Tatsache enthalten daß er 80 cm hoch ist? Warum macht es diesen Eindruck? Macht etwa der Tisch der 90 cm hoch ist, wenn ich ihn sehe, auch den schattenhaften Eindruck, daß er die Höhe hat, die er nicht hat? Das wäre etwa als mißverstünden wir die Behauptung “⊢~p” dahin, sie enthielte die Behauptung “⊢p”; etwa wie “⊢ p ∙ q” in einem Sinne “⊢p” enthält.
 
 ### [Ms-114](/ms-114/#139v.3+140r.1) <span class="fac">[139v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/139v.webp),[140r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/140r.webp)</span>
 
@@ -1838,9 +1851,7 @@ Der Gedanke kommt uns geheimnisvoll vor. Aber nicht während wir denken. Auch me
 
 ### [Ms-114](/ms-114/#142v.3) <span class="fac">[142v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/142v.webp)</span>
 
-Er scheint uns ein seltsamer Vorgang nicht wenn wir _ihn ansehen_; sondern wenn wir uns von der Sprache führen lassen, wenn wir (das) ansehen, was wir über ihn sagen. Dieses Geheimnis verlegen wir in die Natur des Vorgangs. (Wir deuten das Rätselhafte das durch das Unverständnis unserer Sprachform hervorgebracht wird, als
-
-das Rätselhafte eines uns unverständlichen Vorgangs.)
+Er scheint uns ein seltsamer Vorgang nicht wenn wir _ihn ansehen_; sondern wenn wir uns von der Sprache führen lassen, wenn wir (das) ansehen, was wir über ihn sagen. Dieses Geheimnis verlegen wir in die Natur des Vorgangs. (Wir deuten das Rätselhafte das durch das Unverständnis unserer Sprachform hervorgebracht wird, als das Rätselhafte eines uns unverständlichen Vorgangs.)
 
 ### [Ms-114](/ms-114/#143r.1) <span class="fac">[143r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/143r.webp)</span>
 
@@ -1872,7 +1883,7 @@ Versuche folgendes: Sage einen Satz, etwa: “das Wetter ist heute sehr schön�
 
 ### [Ms-114](/ms-114/#144r.2) <span class="fac">[144r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/144r.webp)</span>
 
-Es ist beinahe als sagte man: wir können uns nicht dorthin gehen sehen, da wir selbst gehen(und also nicht stehen & zuschauen können). Aber hier laborieren wir eben, wie so sehr oft, an einer Ausdrucksweise, die inadäquat ist, die wir abschütteln wollen, aber zugleich gebrauchen, & wir kleiden den Protest gegen unsere eigene Ausdrucksweise in einen Satz, der ihr angehört. Denn, wenn man sagt, “wir sehen uns dorthin gehen”, so meint man eben, daß wir sehen, was man sieht, wenn man selbst geht & nicht was man sieht wenn ein Anderer geht. Und man hat auch eine bestimmte Seherfahrung wenn man selbst geht.
+Es ist beinahe als sagte man: wir können uns nicht dorthin gehen sehen, da wir selbst gehen (und also nicht stehen & zuschauen können). Aber hier laborieren wir eben, wie so sehr oft, an einer Ausdrucksweise, die inadäquat ist, die wir abschütteln wollen, aber zugleich gebrauchen, & wir kleiden den Protest gegen unsere eigene Ausdrucksweise in einen Satz, der ihr angehört. Denn, wenn man sagt, “wir sehen uns dorthin gehen”, so meint man eben, daß wir sehen, was man sieht, wenn man selbst geht & nicht was man sieht wenn ein Anderer geht. Und man hat auch eine bestimmte Seherfahrung wenn man selbst geht.
 
 ### [Ms-114](/ms-114/#144v.1) <span class="fac">[144v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/144v.webp)</span>
 
@@ -1906,7 +1917,7 @@ Ja, meinen ist, wie wenn man auf jemanden zugeht.
 
 ### [Ms-114](/ms-114/#103v.2) <span class="fac">[103v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/103v.webp)</span>
 
-(Ich gehe die gelbe Blume suchen. Auch wenn mir während des Suchens ein Bild vorschwebt, – brauche ich es denn, wenn ich die gelbe Blume – oder eine andere – sehe? – Und wenn ich sage: “sobald ich eine gelbe Blume sehe, schnappt, gleichsam, etwas in dem Gedächtnis ein”, – wie etwa im Schlagwerk einer Uhr ein Hebel in die eines Rades kann ich denn dieses Einschnappen eher voraussehen, erwarten, als die gelbe Blume? – Wenn es auch in einem bestimmten Fall wirklich so ist, daß ich nicht das Gesuchte, sondern ein anderes (indirektes) Kriterium erwarte, so ist dies jedenfalls keine Erklärung des Erwartens.)
+(Ich gehe die gelbe Blume suchen. Auch wenn mir während des Suchens ein Bild vorschwebt, – brauche ich es denn, wenn ich die gelbe Blume – oder eine andere – sehe? – Und wenn ich sage: “sobald ich eine gelbe Blume sehe, schnappt, gleichsam, etwas in dem Gedächtnis ein”, – wie etwa im Schlagwerk einer Uhr ein Hebel in die Nut eines Rades – kann ich denn dieses Einschnappen eher voraussehen, erwarten, als die gelbe Blume? – Wenn es auch in einem bestimmten Fall wirklich so ist, daß ich nicht das Gesuchte, sondern ein anderes (indirektes) Kriterium erwarte, so ist dies jedenfalls keine Erklärung des Erwartens.)
 
 ### [Ms-114](/ms-114/#103v.3+104r.1) <span class="fac">[103v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/103v.webp),[104r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/104r.webp)</span>
 
@@ -1946,7 +1957,7 @@ Der _Kalkül_ des Denkens knüpft mit der Wirklichkeit außerhalb dem Denken an.
 
 Vom Befehl zu seiner Ausführung ist ein Schritt einer Rechnung. Ja, die Rechnung
 
-<img class="math math-block" src="../math/c95ca0419c5e6845.svg" alt="\begin{array}{l} \underline{25×25} \\ 50 \\ \underline{125} \end{array}" style="display:block;width:4.071em;height:4.270em">
+<img class="math math-block" src="../math/114,105v-1.svg" alt="\begin{array}{l} \underline{25×25} \\ 50 \\ \underline{125} \end{array}" style="display:block;width:4.071em;height:4.270em">
 
 steht zu ihrem Resultat 625 genau im Verhältnis des Befehls zur Ausführung. Und soweit – & nur soweit – als diese Rechnung ein Bild des Resultats ist, ist auch der Befehl ein Bild der Ausführung (die Erwartung ein Bild der Erfüllung). Und soweit das Resultat durch die Rechnung bestimmt ist, soweit ist die Befolgung durch den Befehl bestimmt.
 
@@ -1990,7 +2001,7 @@ Man kann aber auch sagen, daß, was wie ein Vergleichsobjekt des Satzes erschein
 
 <span class="series-number">114</span> Sinn des Satzes, Sinn eines Bildes. Wenn wir den Satz mit einem Bild vergleichen, so müssen wir bedenken, ob mit einem Portrait (einer historischen Darstellung), oder mit einem Genrebild. Und beide Vergleiche haben Sinn.
 
-(Sätze in Dichtungen entsprechen Genrebildern.) “Wenn ich ein Genrebild anschaue, so ‘sagt es mir etwas’, auch wenn ich keinen Augenblick glaube (mir einbilde), die Menschen, die ich darin sehe seien wirklich, oder, es habe wirkliche Menschen in dieser Situation gegeben. ‘Es sagt mir etwas’ kann aber hier nur heißen, ich habe eine bestimmte Einstellung dazu, sehe es in bestimmter Weise. Denn wie, wenn ich fragte: “_was_ sagte es mir denn?”
+(Sätze in Dichtungen entsprechen Genrebildern.) “Wenn ich ein Genrebild anschaue, so ‘sagt es mir etwas’, auch wenn ich keinen Augenblick glaube (mir einbilde), die Menschen, die ich darin sehe seien wirklich, oder, es habe wirkliche Menschen in dieser Situation gegeben.” ‘Es sagt mir etwas’ kann aber hier nur heißen, ich habe eine bestimmte Einstellung dazu, sehe es in bestimmter Weise. Denn wie, wenn ich fragte: “_was_ sagte es mir denn?”
 
 Bedenke die gänzlich verschiedene Grammatik der Ausdrücke: “dieses Bild stellt Leute in einer Dorfschenke dar”,
 
@@ -2032,13 +2043,13 @@ Was ist das Wesen des ‘Wohlbekanntseins’? Worin besteht es, daß ein Anblick
 
 <span class="series-number">116</span> “Ich sehe, was ich sehe”, das sage ich darum, weil ich nicht benennen will, was ich sehe. Ich will nicht sagen, “ich sehe eine Blume”, denn das setzt ein Sprachübereinkommen voraus & meine Ausdrucksweise will sich nicht auf die Geschichte des Eindrucks beziehen.
 
-### [Ms-115](/ms-115/#5.2) <span class="fac">[5\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-115/5.webp)</span>
-
-Ich will alles ‘Geschichtliche’ aus meiner Betrachtungsweise des Bekanntseins ausschalten. Es bleiben dann Eindrücke (Erlebnisse, Reaktionen), & auch wo die Sprache in unsere Erfahrungen eintritt betrachten wir sie nicht als bestehende Einrichtung.
-
 ### [Ms-115](/ms-115/#4.2) <span class="fac">[4\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-115/4.webp)</span>
 
 Das Wohlbekanntsein bestehe darin, daß ich erkenne: was ich sehe sei eine Blume. Ich sage nun: Das Aussprechen der Worte “das ist eine Blume” ist die Reaktion des Erkennens; aber das Kriterium des Erkennens ist nicht, daß ich den Gegenstand richtig benenne, sondern daß ich bei seinem Anblick eine Lautverbindung mit bestimmtem Erlebnis ausspreche. Denn daß die Lautverbindung das richtige deutsche Wort ist, oder überhaupt ein Wort einer bestehenden Sprache liegt nicht in dem Erlebnis beim Aussprechen.
+
+### [Ms-115](/ms-115/#5.2) <span class="fac">[5\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-115/5.webp)</span>
+
+Ich will alles ‘Geschichtliche’ aus meiner Betrachtungsweise des Bekanntseins ausschalten. Es bleiben dann Eindrücke (Erlebnisse, Reaktionen), & auch wo die Sprache in unsere Erfahrungen eintritt betrachten wir sie nicht als bestehende Einrichtung.
 
 ### [Ms-115](/ms-115/#5.3) <span class="fac">[5\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-115/5.webp)</span>
 
@@ -2170,11 +2181,7 @@ Denken wir uns eine Bildergeschichte in schematischen Bildern, also ähnlicher d
 
 ### [Ms-115](/ms-115/#14.1) <span class="fac">[14\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-115/14.webp)</span>
 
-Denken wir auch daran, wie wir uns solche Bilder [
-
-![](../graphics/115,14.svg)
-
-] nicht erst in realistische übertragen, um sie zu ‘verstehen’, sowenig wir uns je Photographien oder die Bilder des Films in färbige Bilder übertragen obwohl uns schwarz-weiße Menschen oder Pflanzen etc. in der Wirklichkeit unsagbar fremd & schrecklich vorkämen. Wie, wenn wir nun hier sagten: “ein Bild ist etwas nur in einer Bildersprache”?
+Denken wir auch daran, wie wir uns solche Bilder [<img class="graphic graphic-inline" src="../graphics/115,14.svg" alt="" style="width:6.700em;height:3.324em;vertical-align:-1.382em">] nicht erst in realistische übertragen, um sie zu ‘verstehen’, sowenig wir uns je Photographien oder die Bilder des Films in färbige Bilder übertragen obwohl uns schwarz-weiße Menschen oder Pflanzen etc. in der Wirklichkeit unsagbar fremd & schrecklich vorkämen. Wie, wenn wir nun hier sagten: “ein Bild ist etwas nur in einer Bildersprache”?
 
 ### [Ms-115](/ms-115/#14.2) <span class="fac">[14\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-115/14.webp)</span>
 
@@ -2264,10 +2271,6 @@ Ich sage mir: ich will versuchen ein gedrucktes deutsches Wort anzuschauen und e
 
 Eine zeichnerische Darstellung des Innern eines Radioempfängers wird für den der keine Kunde von solchen Dingen hat, ein Gewirr sinnloser Striche sein. Hat er aber den Apparat & seine Funktion kennengelernt so wird jene Zeichnung für ihn ein sinnvolles Bild sein. Gegeben nun eine bestimmte mir jetzt sinnlose körperliche Gestalt (etwa im Bild), kann ich nach Belieben sie sinnvoll vorstellen? Das wäre, als fragte man: kann ich mir einen beliebig geformten Gegenstand als Gebrauchsgegenstand vorstellen? Aber zu was für einem Gebrauch? Nun man kann ja wenigstens eine Klasse von Körperformen sich methodisch als Wohnungen von Tieren oder Menschen denken. Eine andere Klasse als Waffen. Eine etwa als Modelle von Landschaften etc. etc.. Und hier weiß ich also, wie ich einer sinnlosen Form Sinn geben kann.
 
-### [Ms-115](/ms-115/#27.2) <span class="fac">[27\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-115/27.webp)</span>
-
-Das hängt mit dem Gegensatz von _sagen_ & _meinen_ zusammen. “Jeder Ausdruck kann (doch) lügen”: Aber denke doch nur was Du mit “lügen” meinst. Wie stellst Du Dir die Lüge vor? setzt Du nicht einen Ausdruck einem andern entgegen? Doch gewiß dem Ausdruck einen Vorgang, der auch Ausdruck sein könnte.
-
 ### [Ms-115](/ms-115/#23.1) <span class="fac">[23\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-115/23.webp)</span>
 
 <span class="series-number">128</span> Wenn ich sage, dieses Gesicht hat den Ausdruck der Milde, Güte, Feigheit, so scheine ich nicht nur zu meinen daß wir die & die Gefühle mit dem Anblick des Gesichts assoziieren, sondern ich bin versucht zu sagen, daß das Gesicht ein Aspekt der Feigheit, Güte, etc., selbst ist. (Vergleiche z.B. Weininger.) – Man kann sagen: ich sehe die Feigheit in dieses Gesicht hinein (& könnte sie auch in ein anderes hineinsehen), aber jedenfalls scheint sie mit dem Gesicht nicht bloß assoziiert, äußerlich verbunden, sondern die Furcht hat die Multiplizität der Gesichtszüge. Und wenn sich z.B. die Züge ein wenig ändern, so können wir von einer entsprechenden Änderung der Furcht reden. Würden wir gefragt: “kannst Du Dir dieses Gesicht auch als Ausdruck des Mutes denken”, so wüßten wir, gleichsam, nicht, wie wir den Mut in diesen Zügen unterbringen sollten. Ich sage dann etwa: “Ich weiß nicht was das hieße, wenn dieses Gesicht ein mutiges Gesicht ist”. Aber wie sieht die Lösung so einer Frage aus? Man sagt etwa: “Ja, jetzt versteh' ich es; das Gesicht ist sozusagen gleichgültig gegen die Außenwelt”. Wir haben also Mut hineingedeutet. Der Mut, könnte man sagen, _paßt_ jetzt wieder auf das Gesicht. Aber _was_ paßt hier _worauf_?
@@ -2279,6 +2282,10 @@ Es ist ein verwandter Fall (obwohl es vielleicht nicht so scheinen möchte) wenn
 ### [Ms-115](/ms-115/#24.2+25.1) <span class="fac">[24\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-115/24.webp),[25\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-115/25.webp)</span>
 
 Könnten verschiedene Deutungen eines Gesichtsausdrucks nicht darin bestehen, daß ich mir zu ihm jedesmal eine andere Fortsetzung denke? So ist es gewiß oft. Ich sehe ein Bild das einen lächelnden Kopf darstellt. Was tue ich, wenn ich das Lächeln einmal als freundliches einmal als böses auffasse? Stelle ich es mir dann nicht in einer räumlichen & zeitlichen Umgebung vor die ich freundlich oder boshaft nenne? So könnte ich mir zu dem Bild vorstellen daß der Lächelnde auf ein spielendes Kind herniederlächelt oder aber auf das Leiden eines Feindes. Daran wird nichts geändert dadurch, daß ich mir auch die auf den ersten Blick liebliche Situation durch eine weitere Umgebung wieder anders deuten kann. Ein gewisses Lächeln werde ich, wenn keine besondern Umstände meine Deutung umstellen, als freundliches auffassen, ein freundliches nennen, entsprechend reagieren.
+
+### [Ms-115](/ms-115/#27.2) <span class="fac">[27\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-115/27.webp)</span>
+
+Das hängt mit dem Gegensatz von _sagen_ & _meinen_ zusammen. “Jeder Ausdruck kann (doch) lügen”: Aber denke doch nur was Du mit “lügen” meinst. Wie stellst Du Dir die Lüge vor? setzt Du nicht einen Ausdruck einem andern entgegen? Doch gewiß dem Ausdruck einen Vorgang, der auch Ausdruck sein könnte.
 
 ### [Ms-115](/ms-115/#25.2) <span class="fac">[25\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-115/25.webp)</span>
 
@@ -2356,9 +2363,7 @@ Manche Menschen erinnern sich an ein musikalisches Thema in der Weise, daß das 
 
 ### [Ms-114](/ms-114/#108v.3) <span class="fac">[108v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/108v.webp)</span>
 
-<span class="series-number">132</span> _und_
-
-Wenn man es für selbstverständlich hält, daß sich der Mensch an seiner Phantasie vergnügt, so bedenke man, daß diese Phantasie nicht wie ein gemaltes Bild oder plastisches Modell ist; sondern ein kompliziertes Gebilde aus heterogenen Bestandteilen: Wörtern, Bildern, u.a.. Man wird dann das Operieren mit Schrift – & Lautzeichen nicht mehr in Gegensatz stellen zu dem Operieren mit “Vorstellungsbildern” der Ereignisse.
+<span class="series-number">132</span> Wenn man es für selbstverständlich hält, daß sich der Mensch an seiner Phantasie vergnügt, so bedenke man, daß diese Phantasie nicht wie ein gemaltes Bild oder plastisches Modell ist; sondern ein kompliziertes Gebilde aus heterogenen Bestandteilen: Wörtern, Bildern, u.a.. Man wird dann das Operieren mit Schrift – & Lautzeichen nicht mehr in Gegensatz stellen zu dem Operieren mit “Vorstellungsbildern” der Ereignisse.
 
 ### [Ms-114](/ms-114/#108v.4+109r.1) <span class="fac">[108v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/108v.webp),[109r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/109r.webp)</span>
 
@@ -2442,7 +2447,7 @@ Kann man sagen die Grammatik beschreibe die Sprache; die Sprache, jenen Teil des
 
 ### [Ms-114](/ms-114/#112v.3+113r.1) <span class="fac">[112v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/112v.webp),[113r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/113r.webp)</span>
 
-Es ist klar ich kann durch Erfahrung feststellen, daß ein Mensch (oder Tier) auf ein Zeichen so reagiert wie ich es will, auf ein anderes nicht. Daß z.B. ein Mensch auf das Zeichen „→” hin nach rechts, auf das Zeichen „←” nach links geht; daß er aber auf das Zeichen „<img class="math math-inline" src="../math/16c2e1d14e54081a.svg" alt="\circ\!\!\!\dashv" style="width:1.017em;height:0.650em;vertical-align:-0.000em">” nicht so reagiert wie auf „→” etc.. Ja ich brauche gar keinen Fall zu erdichten & nur den tatsächlichen zu betrachten daß ich einen Menschen der nur Deutsch gelernt hat, nur mit der deutschen Sprache lenken kann. (Denn das Lernen der deutschen Sprache betrachte ich nur als ein Einstellen des Mechanismus auf eine gewisse Art der Beeinflussung & es macht keinen prinzipiellen Unterschied ob der Andere die Sprache gelernt hat oder vielleicht schon von Natur so gebaut ist daß er auf die Sätze der deutschen Sprache so reagiert wie Einer Mensch, wenn er sie gelernt hat.)
+Es ist klar ich kann durch Erfahrung feststellen, daß ein Mensch (oder Tier) auf ein Zeichen so reagiert wie ich es will, auf ein anderes nicht. Daß z.B. ein Mensch auf das Zeichen „→” hin nach rechts, auf das Zeichen „←” nach links geht; daß er aber auf das Zeichen „<img class="math math-inline" src="../math/114,113r-1.svg" alt="\circ\!\!\!\dashv" style="width:1.017em;height:0.650em;vertical-align:-0.000em">” nicht so reagiert wie auf „→” etc.. Ja ich brauche gar keinen Fall zu erdichten & nur den tatsächlichen zu betrachten daß ich einen Menschen der nur Deutsch gelernt hat, nur mit der deutschen Sprache lenken kann. (Denn das Lernen der deutschen Sprache betrachte ich nun als ein Einstellen (conditioning) des Mechanismus auf eine gewisse Art der Beeinflussung & es macht keinen prinzipiellen Unterschied ob der Andere die Sprache gelernt hat oder vielleicht schon von Natur so gebaut ist daß er auf die Sätze der deutschen Sprache so reagiert wie der gewöhnliche Mensch, wenn er sie gelernt hat.)
 
 ### [Ms-114](/ms-114/#113r.2+113v.1) <span class="fac">[113r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/113r.webp),[113v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/113v.webp)</span>
 
@@ -2512,13 +2517,9 @@ Denken wir uns es würde Einer erklären: “Sprache ist alles, womit man sich v
 
 “Ein Zeichen ist doch immer für ein lebendes Wesen da, also muß das etwas dem Zeichen essentielles sein”. Ja, wie ist ein “lebendes” Wesen definiert? Es scheint daß ich hier bereit bin, das Lebewesen durch die Fähigkeit zur Benützung einer Zeichensprache zu definieren. Und der Begriff des Lebewesens hat wirklich eine ganz ähnliche Unbestimmtheit wie der der Sprache.
 
-### [Ms-114](/ms-114/#100v.3) <span class="fac">[100v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/100v.webp)</span>
-
-<span class="series-number">140</span> In der Sprache berühren sich Erwartung & Erfüllung.
-
 ### [Ms-114](/ms-114/#117r.1) <span class="fac">[117r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/117r.webp)</span>
 
-Eine Sprache erfinden könnte heißen, auf Grund von Naturgesetzen (oder in Übereinstimmung mit ihnen) eine Vorrichtung zu bestimmtem Zweck erfinden; es hat aber auch den andern Sinn, dem analog, wenn wir von der Erfindung eines Spiels reden. Ich sage hier etwas über die Grammatik des Worts “Sprache” aus, indem ich sie mit der des Wortes “erfinden” in Verbindung bringe.
+<span class="series-number">140</span> Eine Sprache erfinden könnte heißen, auf Grund von Naturgesetzen (oder in Übereinstimmung mit ihnen) eine Vorrichtung zu bestimmtem Zweck erfinden; es hat aber auch den andern Sinn, dem analog, wenn wir von der Erfindung eines Spiels reden. Ich sage hier etwas über die Grammatik des Worts “Sprache” aus, indem ich sie mit der des Wortes “erfinden” in Verbindung bringe.
 
 ### [Ms-114](/ms-114/#117r.2) <span class="fac">[117r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/117r.webp)</span>
 
@@ -2560,16 +2561,16 @@ Ein dem philosophischen _analoges_ Problem, oder eine Beunruhigung, könnte etwa
 
 Denken wir uns wieder eine Sprache die aus Befehlen besteht. Man soll mit ihr die Bewegungen eines Menschen leiten können; die Befehle bestehen aus einer Längenangabe verbunden mit den Wörtern “vor”, “rückwärts”, “rechts”, “links” & den Wörtern “schnell” & “langsam”. Man könnte nun natürlich alle diejenigen Befehle die man wirklich gebrauchen wird durch von einander unabhängige Zeichen ersetzen. Es könnte Einer diese Signale zuerst als Abkürzungen der Sätze jener ersten Sprache lernen, sie auch in diese zurückübersetzen ehe er sie befolgt, später aber unmittelbar nach den Signalen handeln. – Man könnte dann von zwei Sprachen reden & die erste bildhafter nennen als die zweite. Man würde nämlich nicht sagen, daß ich aus einer Reihe solcher Signale allein ein Bild der Bewegung des Menschen, der ihnen folgte, _ableiten_ kann, wenn nicht zu den Signalen noch das tritt, was man eine allgemeine Regel der Übersetzung in die Zeichnung nennen würde. Wir würden nicht sagen: aus dem Zeichen abbcd läßt sich die Figur
 
-<img class="math math-block" src="../math/b7d1829ca087c7d6.svg" alt="\begin{array}{ccc} &amp; \rightarrow\,\rightarrow &amp; \\ \uparrow &amp; &amp; \downarrow \\ &amp; \leftarrow &amp; \end{array}" style="display:block;width:5.927em;height:4.050em">
+<img class="math math-block math-drawing" src="../math/ms-114-119v-abbcd.svg" alt="↑→→↓←" style="display:block;width:3.900em;height:2.300em">
 
 _ableiten_; wohl aber aus abbcd und der Tabelle
 
-<img class="math math-block" src="../math/3ed829bfb6d9284c.svg" alt="\begin{array}{c|c} a &amp; \uparrow \\ \hline b &amp; \rightarrow \\ \hline c &amp; \downarrow \\ \hline d &amp; \leftarrow \\ \hline \end{array}." style="display:block;width:3.740em;height:5.727em">
-
-### [Ms-114](/ms-114/#120r.2+120v.1) <span class="fac">[120r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/120r.webp),[120v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/120v.webp)</span>
-
-Wir reden vielmehr von der Möglichkeit dieser Rechtfertigung. Und die verhält sich zum wirklich eintretenden Fall ähnlich wie ein Gedankengang, in dem ich die Überlegung 12 × 12 = 144 mache, zu einer Wiedergabe des Gedankengangs, worin diese Multiplikation auf dem Papier wirklich durchgeführt ist. Wir _vergleichen_ den tatsächlichen Vorgang beim Gebrauch des Zeichens mit einem solchen, in welchem eine Rechtfertigung gegeben wird. Wir ergänzen das tatsächlich Ausgeführte zu einem bestimmten Kalkül, um es von diesem bestimmten Gesichtspunkt anzusehen. Damit ist es zu vergleichen wenn die gewöhnliche Grammatik einen elliptischen Satz ergänzt, also dieses Gebilde als einen verkürzten _Satz_ auffaßt.
+<img class="math math-block" src="../math/114,119v-1.svg" alt="\begin{array}{c|c} a &amp; \uparrow \\ \hline b &amp; \rightarrow \\ \hline c &amp; \downarrow \\ \hline d &amp; \leftarrow \\ \hline \end{array}." style="display:block;width:3.740em;height:5.727em">
 
 ### [Ms-114](/ms-114/#119v.2+120r.1) <span class="fac">[119v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/119v.webp),[120r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/120r.webp)</span>
 
 Man kann nun sagen: die Grammatik _erklärt_ die Bedeutung der Zeichen & dadurch macht sie die Sprache bildhaft. Ich kann die Wahl eines Wortes durch die Grammatik rechtfertigen. Das heißt aber nicht, daß ich die Worte, die ich etwa in einer Beschreibung, gebrauche durch Erklärungen rechtfertige, oder rechtfertigen muß.
+
+### [Ms-114](/ms-114/#120r.2+120v.1) <span class="fac">[120r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/120r.webp),[120v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/120v.webp)</span>
+
+Wir reden vielmehr von der Möglichkeit dieser Rechtfertigung. Und die verhält sich zum wirklich eintretenden Fall ähnlich wie ein Gedankengang, in dem ich die Überlegung 12 × 12 = 144 mache, zu einer Wiedergabe des Gedankengangs, worin diese Multiplikation auf dem Papier wirklich durchgeführt ist. Wir _vergleichen_ den tatsächlichen Vorgang beim Gebrauch des Zeichens mit einem solchen, in welchem eine Rechtfertigung gegeben wird. Wir ergänzen das tatsächlich Ausgeführte zu einem bestimmten Kalkül, um es von diesem bestimmten Gesichtspunkt anzusehen. Damit ist es zu vergleichen wenn die gewöhnliche Grammatik einen elliptischen Satz ergänzt, also dieses Gebilde als einen verkürzten _Satz_ auffaßt.

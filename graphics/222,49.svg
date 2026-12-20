@@ -8,9 +8,9 @@
    version="1.1"
    id="svg5"
    inkscape:version="1.2.1 (9c6d41e410, 2022-07-14)"
-   sodipodi:docname="118,70v.svg"
+   sodipodi:docname="222,49.svg"
    xml:space="preserve"
-   inkscape:export-filename="118,70v.png"
+   inkscape:export-filename="222,49.png"
    inkscape:export-xdpi="600"
    inkscape:export-ydpi="600"
    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
@@ -20,7 +20,7 @@
    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
    xmlns:cc="http://creativecommons.org/ns#"
    xmlns:dc="http://purl.org/dc/elements/1.1/"><title
-     id="title11">Ms-118,70v</title><sodipodi:namedview
+     id="title11">Ts-222,49</title><desc>Adapted for Ts-222,49. Redrew the curved seam with the two successive bends on 49. Source drawing: Ms-118,70v. See the original attribution below.</desc><sodipodi:namedview
      id="namedview7"
      pagecolor="#ffffff"
      bordercolor="#111111"
@@ -43,16 +43,12 @@
      id="defs2" /><g
      inkscape:label="Layer 1"
      inkscape:groupmode="layer"
-     id="layer1"><g
-       id="g7568"><path
-         style="fill:none;stroke:#000000;stroke-width:0.529167;stroke-linecap:butt;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1"
-         d="M 91.692508,129.73259 V 167.2674 H 118.30749 V 129.73259 Z"
-         id="path436"
-         sodipodi:nodetypes="ccccc" /><path
-         style="fill:none;stroke:#000000;stroke-width:0.529167;stroke-linecap:butt;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
-         d="m 91.727733,150.05182 c 0.840431,-1.55994 1.709939,-2.948 3.039871,-4.48104 1.302315,-1.5012 3.571598,-3.93722 4.738942,-3.51175 0.774064,0.28213 -0.166571,2.60981 -0.618526,4.65243 -0.466795,2.10968 -0.522119,3.9094 0.727604,3.9026 1.124816,-0.006 2.140126,-0.59786 2.827726,-0.91777 1.31323,-0.61099 2.12724,-0.96831 2.52182,-0.69454 0.61814,0.42888 0.0631,0.96487 -0.5209,1.99265 -0.83753,1.47404 -0.3738,2.00067 0.26475,2.10681 2.58739,0.43006 3.49747,-1.18352 4.08901,-2.6739 0.63685,-1.60452 0.88026,-2.47011 1.18595,-3.69932 -0.28433,1.15761 -0.0948,2.14344 0.82683,2.41433 2.44381,0.71829 1.38241,2.05484 0.82682,3.09231 -0.9898,1.84828 -1.04569,2.24094 -0.76068,2.49701 0.44062,0.39588 2.45791,-0.31402 3.59474,0.0857 0.76108,0.2676 0.70304,1.10035 1.01893,2.01444 0.40368,1.16814 0.91944,1.40077 1.53789,1.60404 0.70319,0.23112 1.00874,0.73373 1.27898,1.38537"
-         id="path6466"
-         sodipodi:nodetypes="cssssssssscssssssc" /></g></g><metadata
+     id="layer1">
+<g stroke="#000000" fill="none" stroke-linecap="round" stroke-linejoin="round" transform="translate(93.03 133.83) scale(0.18)">
+<path d="M1 1h131v161h-131Z" stroke-width="1.97" fill="none" />
+<path d="M1 55 Q21 53 21 62 Q23 95 36 96 C40 96 47 80 43 75 C63 74 66 80 60 95 C64 99 68 102 74 103 Q80 102 83 86 Q110 84 106 94 L102 103 C99 108 122 99 132 112" stroke-width="2.3" fill="none" />
+</g>
+</g><metadata
      id="metadata9"><rdf:RDF><cc:Work
          rdf:about=""><cc:license
            rdf:resource="http://creativecommons.org/licenses/by/4.0/" /><dc:creator><cc:Agent><dc:title>Michele Lavazza</dc:title></cc:Agent></dc:creator><dc:publisher><cc:Agent><dc:title>Wittgenstein Archives at the University of Bergen</dc:title></cc:Agent></dc:publisher><dc:title>Ms-118,70v</dc:title><dc:date>2023</dc:date><dc:subject><rdf:Bag><rdf:li>Wittgenstein</rdf:li></rdf:Bag></dc:subject></cc:Work><cc:License

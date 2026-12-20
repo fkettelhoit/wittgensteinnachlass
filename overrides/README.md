@@ -1,31 +1,31 @@
 # Overrides
 
-Hand-authored, per-remark markdown that replaces generated content so contributor
-edits survive regeneration. Overrides are **source** (committed); the parser and the
-translate tool read them and never clobber them.
+## German corrections
 
-## Layout
+The site and books use the corrected text in [md/](../md/).
+[de/](de/) holds complete replacement remarks without their headings.
+For the filename and source comment, see the [poem in Ms-120](de/Ms-120_144v.3.md).
 
-- `de/` — German overrides, applied by the parser (`wab-parser`) when generating `md/`.
-  Used where the parser can't produce correct output (complex math layouts, etc.). Math may be written as MathML; the parser converts it to LaTeX and renders it to SVG like all other formulas.
-- `en/` — English overrides, applied by the `translate` tool (`tools/translate`) when
-  assembling `md-en/`. The override body is used verbatim and is never auto-fixed or
-  re-translated.
+## English corrections
 
-## Filename convention
+Edit the source document in `md-en/`. To preserve a complete remark across
+retranslations, save its body in `en/` using the same filename convention as `de/`.
 
-`<DocName>_<anchor>.md`, where the remark anchor's segments are joined by `et` (instead
-of `+`) and `[N]` page brackets are written as `.N`:
+## Translated images
 
-- `Ms-122_82r.2.md` → document `Ms-122`, remark anchor `82r.2`
-- `Ms-126_127.2et128.1.md` → document `Ms-126`, remark anchor `127.2+128.1`
+Both languages share an image unless it has an `-en.svg` sibling.
+For example, `graphics/154,25r-en.svg` replaces `graphics/154,25r.svg` in English.
 
-The file's contents are the remark body (markdown), without the `###` heading.
+[images.json](images.json) holds English `alt` text and `style` where needed.
+For each translated formula, record the original SVG’s path as `source` and
+its SHA-256 hash as `source_sha256` to detect renumbering.
 
-## Build gate
+To share an image again, remove its `-en.svg` file and any entry in `images.json`.
 
-Overrides only control *what content is generated* — they are **not** exempt from the
-build-broken gate (`make check`). Because overrides flow into the committed `md/` /
-`md-en/`, a changed German override whose English override was not updated is caught by
-the normal stale check and fails the build, exactly like any other remark. We prefer
-over-failing to letting a broken translation through.
+Run `make fix` to update English images and works, then `make check`.
+
+## Recording a reviewed translation
+
+If the English still matches a revised German document, record the `document`
+filename and both files’ SHA-256 hashes as `german` and `english` in
+[reviewed.json](reviewed.json). Changing either file invalidates that review.

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="15.778em" height="8.933em" viewBox="0 0 355 201" role="img"><title>A pentagon with all five diagonals, a parallelogram with both diagonals, and two lozenges with different lines.</title>
+<g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+<path d="M50 3L89.944 32.021L74.687 78.979L25.313 78.979L10.056 32.021L50 3" stroke-width="1.42" fill="none" />
+<path d="M50 3L74.687 78.979L10.056 32.021L89.944 32.021L25.313 78.979L50 3" stroke-width="1.2638" fill="none" />
+<path d="M3 148L109 148" stroke-width="1.15" fill="none" />
+<path d="M18 148L52 111L106 111L72 148L52 111" stroke-width="1.5" fill="none" />
+<path d="M18 148L106 111" stroke-width="1.11" fill="none" />
+<path d="M155 140L179 91L213 141L185 186L155 140" stroke-width="1.23" fill="none" />
+<path d="M133 108L193 198" stroke-width="1.44" fill="none" />
+<path d="M259 145L286 84L316 145L286 197L259 145" stroke-width="1.15" fill="none" />
+<path d="M286 75L286 199" stroke-width="1.11" fill="none" />
+<path d="M259 145L316 145" stroke-width="1.18" fill="none" />
+</g></svg>

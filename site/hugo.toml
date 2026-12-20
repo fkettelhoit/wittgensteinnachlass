@@ -42,8 +42,7 @@ target = "static/viz"
 source = "../graphics-cropped"
 target = "static/graphics"
 
-# Math formulas, rendered by the parser from LaTeX to SVG (output/math/<hash>.svg) and
-# referenced by the transcriptions as <img class="math" src="../math/<hash>.svg">.
+# Source formulas and any English counterparts, e.g. ../math/115,153-1.svg.
 [[module.mounts]]
 source = "../math"
 target = "static/math"

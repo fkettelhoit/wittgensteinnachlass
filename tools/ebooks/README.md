@@ -2,7 +2,7 @@
 
 Generates EPUB ebooks from Nachlass markdown files using Pandoc. Handles metadata extraction, page-ref stripping, and cover image conversion.
 
-Multi-part works (W-RFM, W-PG, W-GB, W-ROC, W-RPP) are merged into a single EPUB with each part as a chapter. The individual part files are skipped when running `--all`.
+Multi-part works (W-RFM, W-PG, W-GB, W-ROC, W-RPP and W-LW) are merged into a single EPUB with each part as a chapter. Running `--all` also builds each part separately.
 
 ## Usage
 
@@ -10,6 +10,14 @@ Multi-part works (W-RFM, W-PG, W-GB, W-ROC, W-RPP) are merged into a single EPUB
 cargo run -- --all
 cargo run -- --file Ms-116.md
 ```
+
+For a local English copy, use the `md-en` directory and keep the preview outside the site's download directories. Run `make graphics` at the repository root after changing drawings.
+
+```sh
+cargo run -- --input ../../md-en --covers ../../covers/en --output target/epub-en --file W-LW.md
+```
+
+Run `cargo test -- --include-ignored` with Pandoc installed to check that the export preserves notation such as `~~p = p` and `(n) fn`.
 
 ## Options
 

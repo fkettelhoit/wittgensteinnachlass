@@ -1,6 +1,6 @@
 # translate
 
-Translates German Nachlass markdown files to English using a local LLM (Ollama) or the DeepL API. Supports glossary-based translation, automatic verification, and adaptive batching.
+Translates German Nachlass markdown files to English using a local LLM (Ollama). Supports glossary-based translation, automatic verification, and adaptive batching.
 
 ## Subcommands
 
@@ -12,7 +12,7 @@ Translate document files and assemble works using Ollama.
 cargo run --release -- translate
 ```
 
-Translates all untranslated documents listed in `index.md`, verifies each remark inline, and assembles work files from completed translations. Resumes from partial files if interrupted. Automatically detects remarks that changed in the German source since the last translation (using git history) and re-translates only those.
+Reads `all.md` in the input directory for document order, verifies each translated remark and assembles the English works. Resumes from partial files and uses Git history to detect changes to the German source.
 
 Options:
 
@@ -24,8 +24,9 @@ Options:
 - `--no-glossary` -- proceed without a glossary
 - `--num-ctx` -- Ollama context window in tokens (default: `8192`)
 - `--context-ratio` -- fraction of context window for history vs. new remarks (default: `0.5`)
-- `--emphasis-tolerance` -- allowed underscore mismatch before flagging (default: `4`)
+- `--emphasis-tolerance` -- allowed mismatch in emphasis markers before flagging (default: `4`)
 - `--no-verify` -- skip verification and fixing of existing translations (still detects changed remarks)
+- `--auto-fix-only` -- apply mechanical fixes, [English SVGs](../../overrides/README.md#translated-images), English overrides and headings, then rebuild the works without calling Ollama (`make fix` at the repository root)
 - `--verbose` -- log prompts and translations to stderr
 
 ### verify
@@ -36,31 +37,31 @@ Check translation quality by comparing German and English files.
 cargo run --release -- verify
 ```
 
-Reports structural issues (missing math/HTML/images), emphasis mismatches, straight quotes, truncation, and untranslated text.
+Checks translations, including partial files, for structural issues, emphasis mismatches, straight quotes, truncation and untranslated text. Checks image files in both editions.
 
-### fix-deepl
+### check
 
-Fix broken remarks using the DeepL API. Runs independently of the Ollama-based translate command.
-
-```
-cargo run --release -- fix-deepl
+```sh
+cargo run --release -- check
 ```
 
-Verifies all translations, re-translates broken remarks via DeepL, and logs every attempt to `deepl-remarks.md` for review. Requires a DeepL API key via `--deepl-key` or the `DEEPL_API_KEY` environment variable (can be set in a `.env` file).
+Runs the read-only translation checks used by `make check`. It needs full Git history to flag stale translations. A [recorded review](../../overrides/README.md#recording-a-reviewed-translation) satisfies only that check for the exact pair of files reviewed.
+
+The tool checks headings, missing or extra remarks in translated documents, translation quality, images and work assembly. Every work, including each part and overview, must exist in both languages.
 
 ### migrate
 
-Copy updated headings from German originals to English translations without re-translating.
+Copy document preambles and remark headings from German to English without changing the translated prose.
 
 ```
 cargo run --release -- migrate
 ```
 
-Matches remarks by position and anchor ID, replacing only the heading line while preserving the translated body.
+`translate` and `make fix` also perform this step.
 
 ## Glossary
 
-The tool uses a glossary file to ensure consistent translation of philosophical terminology. Unambiguous terms (single translation) are enforced directly; ambiguous terms (multiple options like `Satz = sentence / proposition`) are passed as context hints. The glossary's general translation principles are included in the system prompt.
+The tool uses a glossary file to ensure consistent translation of philosophical terminology. The entries for the terms that occur in a remark (including ambiguous ones with several options, like `Satz = sentence / proposition`) are added to that remark's prompt. The glossary's general translation principles are included in the system prompt.
 
 ## Sibling document reuse
 
@@ -68,5 +69,4 @@ When translating a document variant (e.g., `Ts-227b.md`), the tool checks for an
 
 ## Dependencies
 
-- [Ollama](https://ollama.com/) running locally with a translation model (for `translate`)
-- DeepL API key (for `fix-deepl`, free tier available)
+- [Ollama](https://ollama.com/) with a local translation model for `translate` unless you use `--auto-fix-only`.

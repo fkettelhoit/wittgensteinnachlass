@@ -560,6 +560,8 @@ details.similar details[open] {
   /* A remark opening with a block formula or graphic has no first line to align with. */
   :not(.index, .gallery)
     > section:has(
+      > div > table:first-child,
+      > div > .de > table:first-child,
       > div > img.math-block:first-child,
       > div > .de > img.math-block:first-child,
       > div > p:first-child > img.math-block-part:first-child,
@@ -748,14 +750,13 @@ section > div > .en > p:first-child > .series-number:first-child {
   background-color: var(--color-margin);
 }
 
-/* An inline formula (or piece of a long block formula) wider than the column is cut off at its
-   edge (at full size, so that it keeps its em-based baseline alignment), instead of widening
-   the page; transcription.css leaves it uncapped for the EPUB and PDF. Block formulas shrink to
-   fit instead. */
+/* When a single piece is wider than its column, keep the full expression
+   visible inside its original line box, including its rightmost operator. */
 img.math-inline,
-img.math-block-part {
+img.math-block-part,
+img.graphic-inline {
   max-width: 100%;
-  object-fit: cover;
+  object-fit: contain;
   object-position: left center;
 }
 
@@ -766,37 +767,6 @@ img.math-block {
   &.math-display {
     margin: 0.5rem 0;
   }
-}
-
-/* A typist's gap left for a handwritten addition (🖵), and one filled from the facsimile. */
-span.gap {
-  display: inline-block;
-  width: 1.6em;
-  height: 0.8em;
-  border-bottom: 1px dotted currentColor;
-  vertical-align: baseline;
-}
-
-span.gap-filled {
-  text-decoration: underline dotted;
-  text-decoration-thickness: 1px;
-  text-underline-offset: 0.2em;
-}
-
-/* A dot over a digit (a recurring decimal, 0˙3 with a dot over the 3). Pagella's digits have
-   no anchor for a combining dot, which would land inside the digit, so it is drawn above. */
-span.dot-over {
-  position: relative;
-}
-
-span.dot-over::after {
-  content: "\02D9";
-  position: absolute;
-  left: 0;
-  right: 0;
-  top: -0.34em;
-  text-align: center;
-  line-height: 1;
 }
 
 /* --- Bilingual reading pages (German | English) --- */
@@ -2051,4 +2021,43 @@ main [id] {
 a.tour-bubble,
 a.tour-bubble:hover {
   text-decoration: none;
+}
+
+/* Keep a wide calculation legible within its own column. */
+table.correspondence-table {
+  display: block;
+  overflow-x: auto;
+}
+
+.correspondence-table td {
+  overflow-wrap: normal;
+}
+
+.correspondence-table tr:has(td:nth-child(4)) td:not(:last-child),
+.correspondence-table tr:has(img.math-block) td:last-child:not(:has(p)) {
+  white-space: nowrap;
+}
+
+.correspondence-table td > img.math-block {
+  max-width: none;
+}
+
+/* In a narrow truth table, put each explanation under its values. */
+table.correspondence-table:has(td:nth-child(9)) {
+  width: 100%;
+  container-type: inline-size;
+}
+
+@container (width < 30em) {
+  .correspondence-table tr:has(td:nth-child(9)) {
+    display: grid;
+    grid-template-columns: max-content repeat(4, 1.16em) max-content max-content 1fr;
+    align-items: baseline;
+  }
+
+  .correspondence-table td:nth-child(9) {
+    grid-column: 1 / -1;
+    text-align: left;
+    padding-bottom: 0.6em;
+  }
 }

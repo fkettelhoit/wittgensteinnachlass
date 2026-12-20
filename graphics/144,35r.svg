@@ -8,9 +8,9 @@
    version="1.1"
    id="svg5"
    inkscape:version="1.2.1 (9c6d41e410, 2022-07-14)"
-   sodipodi:docname="135,16v.svg"
+   sodipodi:docname="144,35r.svg"
    xml:space="preserve"
-   inkscape:export-filename="135,16v.png"
+   inkscape:export-filename="144,35r.png"
    inkscape:export-xdpi="600"
    inkscape:export-ydpi="600"
    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
@@ -20,7 +20,7 @@
    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
    xmlns:cc="http://creativecommons.org/ns#"
    xmlns:dc="http://purl.org/dc/elements/1.1/"><title
-     id="title11">Ms-135,16v</title><sodipodi:namedview
+     id="title11">Ms-144,35r</title><desc>Adapted for Ms-144,35r. Turned the cross to put the upper vertex above the centre as on 35r. Source drawing: Ms-135,16v. See the original attribution below.</desc><sodipodi:namedview
      id="namedview7"
      pagecolor="#ffffff"
      bordercolor="#111111"
@@ -44,7 +44,7 @@
      id="defs2" /><g
      inkscape:label="Layer 1"
      inkscape:groupmode="layer"
-     id="layer1"><g
+     id="layer1" transform="rotate(22.5 105 148.5)"><g
        id="g2141"
        transform="translate(-19.796275,27.48543)"><path
          style="fill:none;stroke:#000000;stroke-width:0.396875;stroke-linecap:butt;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1"

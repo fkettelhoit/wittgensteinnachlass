@@ -9,8 +9,8 @@
    id="svg5"
    xml:space="preserve"
    inkscape:version="1.2.1 (9c6d41e410, 2022-07-14)"
-   sodipodi:docname="228,157.svg"
-   inkscape:export-filename="228,157.png"
+   sodipodi:docname="233a,58.svg"
+   inkscape:export-filename="233a,58.png"
    inkscape:export-xdpi="600"
    inkscape:export-ydpi="600"
    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
@@ -20,7 +20,7 @@
    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
    xmlns:cc="http://creativecommons.org/ns#"
    xmlns:dc="http://purl.org/dc/elements/1.1/"><title
-     id="title1025">Ts-228,157</title><sodipodi:namedview
+     id="title1025">Ts-233a,58</title><desc>Adapted for Ts-233a,58. Redrew the four peaks on slip 565. Source drawing: Ts-228,157. See the original attribution below.</desc><sodipodi:namedview
      id="namedview7"
      pagecolor="#ffffff"
      bordercolor="#111111"
@@ -43,11 +43,11 @@
      id="defs2" /><g
      inkscape:label="Layer 1"
      inkscape:groupmode="layer"
-     id="layer1"><path
-       style="fill:none;stroke:#000000;stroke-width:0.396875;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
-       d="m 92.257958,148.92533 c 0,0 0.93545,-0.16016 1.339026,-0.22943 0.425952,-0.0731 0.873002,-0.47908 1.172389,-0.95179 0.299384,-0.47272 0.58031,-0.87126 0.58031,-0.87126 0,0 0.742099,-0.0713 1.025727,-0.0792 0.283628,-0.008 0.583012,-0.0158 0.583012,-0.0158 0,0 0.118179,-0.0236 0.133935,0.14182 0.01577,0.16545 0.149693,0.53574 0.417565,0.67755 0.267869,0.14182 0.37029,0.0315 0.409684,0.51999 0.03939,0.48847 0.09223,0.84706 0.903725,0.84706 0.270497,0 0.542054,0.0239 0.81149,0 0.178052,-0.0158 0.333207,-0.0198 0.522299,-0.0276 0.18908,-0.008 0.68948,-0.0409 0.68948,-0.0409 0.17428,-0.0253 0.71333,-0.37226 0.82725,-0.48847 0.12147,-0.1239 0.32302,-0.31514 0.32302,-0.31514 0,0 0.16545,-0.15757 0.15758,-0.56726 -0.008,-0.40968 -0.0585,-0.38878 0.15351,-0.63665 0.2721,-0.31813 0.41756,-0.26196 0.47271,-0.18317 0.0551,0.0788 0.18908,0.18711 0.37029,0.28165 0.19001,0.0991 0.14969,0.0748 0.22848,0.37424 0.0788,0.29938 0.24423,0.69331 0.87452,0.89815 0.63028,0.20485 1.10823,0.20761 2.07994,0.29151 1.35914,0.11735 2.58605,0.28156 2.97809,0.29938 0.5638,0.0256 0.50485,-0.01 0.67755,0.51211 0.18621,0.56252 0.67861,0.7841 0.85877,0.80361 0.67499,0.0731 1.0349,0.16364 1.41026,0.17338 0.37025,0.01 0.63816,0.0156 0.63816,0.0156 0,0 0.61658,-2.55614 2.77325,-2.37933 0.6961,0.0571 1.19371,0.12834 2.07206,0.14969"
-       id="path6470"
-       sodipodi:nodetypes="csscccsssssccscssssssssssscsc" /></g><metadata
+     id="layer1">
+<g stroke="#000000" fill="none" stroke-linecap="round" stroke-linejoin="round" transform="translate(95.64 146.34) scale(0.18)">
+<path d="M1 15 Q7 16 11 12 L20 5 C24 5 25 23 31 16 L38 3 C42 1 43 23 48 18 L57 9 66 21 76 1 C81 0 79 25 85 22 Q93 17 102 16" stroke-width="2.15" fill="none" />
+</g>
+</g><metadata
      id="metadata1023"><rdf:RDF><cc:Work
          rdf:about=""><dc:title>Ts-228,157</dc:title><dc:date>2023</dc:date><dc:creator><cc:Agent><dc:title>Michele Lavazza</dc:title></cc:Agent></dc:creator><dc:publisher><cc:Agent><dc:title>Wittgenstein Archives at the University of Bergen</dc:title></cc:Agent></dc:publisher><dc:subject><rdf:Bag><rdf:li>Wittgenstein</rdf:li></rdf:Bag></dc:subject><cc:license
            rdf:resource="http://creativecommons.org/licenses/by/4.0/" /></cc:Work><cc:License

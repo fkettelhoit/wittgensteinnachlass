@@ -2,7 +2,7 @@
 
 <details>
 
-<summary>1950, 61 remarks, Ms-174</summary>
+<summary>1950, 60 remarks, Ms-174</summary>
 
 <img class="viz" src="/viz/W-LW-2-MS-174.svg">
 
@@ -15,10 +15,6 @@ Die Schmerzäußerung ist nicht gleichermaßen mit dem Schmerz & mit der Verstel
 ### [Ms-174](/ms-174/#1r.2) <span class="fac">[1r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/1r.webp)</span>
 
 Sich verstellen ist nicht ein so einfacher Begriff wie Schmerzen haben.
-
-### [Ms-174](/ms-174/#1r.3) <span class="fac">[1r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/1r.webp)</span>
-
-<s> Nicht das scheint uns bemerkenswert, daß die Evidenz das Erlebnis des Andern ‘nur wahrscheinlich macht’, sondern, daß dies schwer beschreibbare uns eine wichtige Evidenz ist. </s>
 
 ### [Ms-174](/ms-174/#1r.4) <span class="fac">[1r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/1r.webp)</span>
 
@@ -188,7 +184,7 @@ Wie unterscheidet sich Einer, der ein sicheres Kriterium anerkennt von einem, de
 
 ### [Ms-174](/ms-174/#10v.4+11r.1) <span class="fac">[10v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/10v.webp),[11r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/11r.webp)</span>
 
-Aber heißt denn, kein sicheres Kriterium anerkennen: nie sicher sein, daß der Andre so & fühlt? Kann ich nicht ganz sicher sein, & doch kein sicheres Kriterium anerkennen? Ich bin (benehme mich) sicher & weiß etwa nicht _warum_ ich es bin.
+Aber heißt denn, kein sicheres Kriterium anerkennen: nie sicher sein, daß der Andre so & so fühlt? Kann ich nicht ganz sicher sein, & doch kein sicheres Kriterium anerkennen? Ich bin (benehme mich) sicher & weiß etwa nicht _warum_ ich es bin.
 
 ### [Ms-174](/ms-174/#11r.2) <span class="fac">[11r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/11r.webp)</span>
 
@@ -220,7 +216,7 @@ Man könnte sogar sagen: Die Unsicherheit über das Innere ist eine Unsicherheit
 
 ### [Ms-174](/ms-174/#12v.3) <span class="fac">[12v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/12v.webp)</span>
 
-Wenn “Ich weiß …” heißt: Ich kann den Andern überzeugen, wenn er mir die Evidenz glaubt, dann kann man sagen: Ich mag zwar über seine Stimmung so sicher sein, wie über die Wahrheit eines math. Satzes, aber es ist dennoch falsch zu sagen, ich _wisse_ seine Stimmung. (Es ist aber dennoch falsch zu sagen: Wissen sei ein anderer SeelenZustand als Sicher-Sein. (Ich ist ein andrer Mensch als L.W.))
+Wenn “Ich weiß …” heißt: Ich kann den Andern überzeugen, wenn er mir die Evidenz glaubt, dann kann man sagen: Ich mag zwar über seine Stimmung so sicher sein, wie über die Wahrheit eines math. Satzes, aber es ist dennoch falsch zu sagen, ich _wisse_ seine Stimmung. (Es ist aber dennoch falsch zu sagen: Wissen sei ein anderer Seelen-Zustand als Sicher-Sein. (Ich ist ein andrer Mensch als L.W.))
 
 ### [Ms-174](/ms-174/#12v.4+13r.1) <span class="fac">[12v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/12v.webp),[13r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/13r.webp)</span>
 

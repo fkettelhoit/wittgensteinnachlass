@@ -2,7 +2,7 @@
 
 <details>
 
-<summary>1930–1933, 1161 remarks, Ts-209, Ts-214a1, Ts-215a, Ts-215b, Ms-109</summary>
+<summary>1930–1933, 1159 remarks, Ts-209, Ms-109, Ts-214a1, Ts-215a, Ts-215b</summary>
 
 <img class="viz" src="/viz/W-PR.svg">
 
@@ -15,174 +15,6 @@
 ### [Ts-209](/ts-209/#TP.2) <span class="fac">[TP\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/TP.webp)</span>
 
 Et multi ante nos vitam istam agentes, praestruxerant aerumnosas vias, per quas transire cogebamur multiplicato labore et dolore filiis Adam. (Augustinus)
-
-### [Ts-214a1](/ts-214a1/#1.1) <span class="fac">[1\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-214a1/1.webp)</span>
-
-## Komplex und Tatsache.
-
-### [Ts-214a1](/ts-214a1/#1.2) <span class="fac">[1\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-214a1/1.webp)</span>
-
-Der Gebrauch des Wortes “Tatsache” und “Tat”. – “Das war eine edle Tat”. – “Aber das ist ja nie geschehen.” – Es liegt nahe, das Wort “Tat” so gebrauchen zu wollen, daß es nur dem _wahren_ Satz entspricht. Man redet dann also nicht von einer Tat, die nie getan wurde. Aber der Satz “das war eine edle Tat” muß doch seinen Sinn behalten, auch wenn ich mich darin irre, daß geschehen ist, was ich die Tat nenne. Und darin liegt bereits alles Wichtige und ich kann nur die Bestimmung treffen, daß ich die Wörter “Tat”, “Tatsache”, (etwa auch “Ereignis”) nur in einem Satz verwenden werde, der komplett, das Bestehen dieser behauptet.
-
-### [Ts-214a1](/ts-214a1/#1.3) <span class="fac">[1\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-214a1/1.webp)</span>
-
-Es wäre besser, die Einschränkung in dem Gebrauch dieser Wörter fallen zu lassen, da sie nur irreführend wirkt, und ruhig zu sagen “diese Tat ist nicht begangen worden”, “diese Tatsache besteht nicht”, “dieses Ereignis ist nicht eingetreten”.
-
-### [Ts-214a1](/ts-214a1/#1.4) <span class="fac">[1\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-214a1/1.webp)</span>
-
-Komplex ist nicht gleich Tatsache. Denn von einem Komplex sage ich z.B., er bewege sich von einem Ort zum andern, aber nicht von einer Tatsache. Daß aber dieser Komplex sich jetzt dort befindet, ist eine Tatsache.
-
-### [Ts-214a1](/ts-214a1/#2.1) <span class="fac">[2\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-214a1/2.webp)</span>
-
-“Dieser Gebäudekomplex wird eingerissen” heißt so viel wie “die Gebäude, die so beisammenstehen, werden eingerissen”
-
-### [Ts-214a1](/ts-214a1/#2.2) <span class="fac">[2\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-214a1/2.webp)</span>
-
-Die Blume, das Haus, das Sternbild nenne ich Komplexe, und zwar, von Ziegeln, von Blättern, von Sternen, etc.. Daß dieses Sternbild hier steht, kann allerdings durch einen Satz beschrieben werden, worin nur von seinen Sternen die Rede ist und das Wort ‘Sternbild’, oder sein Name, nicht vorkommen.
-
-### [Ts-214a1](/ts-214a1/#2.3) <span class="fac">[2\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-214a1/2.webp)</span>
-
-Aber das ist auch alles, was man von der Beziehung zwischen Komplex und Tatsache sagen kann. Und Komplex ist ein räumlicher Gegenstand, bestehend aus räumlichen Gegenständen. (Wobei der Begriff ‘räumlich’ einiger Ausdehnung fähig ist.)
-
-### [Ts-214a1](/ts-214a1/#2.4) <span class="fac">[2\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-214a1/2.webp)</span>
-
-Ein Komplex besteht aus seinen Teilen, den gleichartigen Dingen, die ihn bilden. (Dies ist natürlich ein Satz der Grammatik über die Wörter ‘Komplex’, ‘Teil’ und ‘bestehen’.)
-
-### [Ts-214a1](/ts-214a1/#2.5) <span class="fac">[2\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-214a1/2.webp)</span>
-
-Zu sagen, ein roter Kreis _bestehe aus_ Röte und Kreisförmigkeit, oder sei ein Komplex aus diesen Bestandteilen, ist ein Mißbrauch dieser Wörter und irreführend (Frege wüßte dies und sagte es mir). Ebenso irreführend, zu sagen, die Tatsache, daß dieser Kreis rot ist (daß ich müde bin), sei ein Komplex aus den Bestandteilen Kreis und Röte aus mir und der Müdigkeit).
-
-### [Ts-214a1](/ts-214a1/#2.6) <span class="fac">[2\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-214a1/2.webp)</span>
-
-Auch ist das Haus nicht ein Komplex aus den Ziegeln und ihren räumlichen Beziehungen. D.h., auch das ist gegen den richtigen Gebrauch der Worte.
-
-### [Ts-214a1](/ts-214a1/#2.7+3.1) <span class="fac">[2\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-214a1/2.webp),[3\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-214a1/3.webp)</span>
-
-Man kann nun zwar auf eine Konstellation zeigen und sagen: diese Konstellation besteht ganz aus _Gegenständen_, die ich schon kenne; aber man kann nicht ‘auf eine falsche Tatsache zeigen’ und dies sagen.
-
-### [Ts-214a1](/ts-214a1/#3.2) <span class="fac">[3\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-214a1/3.webp)</span>
-
-Der Ausdruck “eine Tatsache beschreiben” oder “die Beschreibung einer Tatsache” für die Aussage, die das Bestehen der Tatsache behauptet, ist auch _irreführend_, weil es so klingt, wie “das Tier beschreiben, das ich gesehen habe”.
-
-### [Ts-214a1](/ts-214a1/#3.3) <span class="fac">[3\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-214a1/3.webp)</span>
-
-Man sagt freilich auch “auf die Tatsache hinweisen”, aber das heißt immer “auf die Tatsache hinweisen, daß …”. Dagegen heißt “auf eine Blume zeigen” (oder “hinweisen”) nicht, darauf hinweisen, daß diese Blüte auf diesem Stengel sitzt; denn von dieser Blüte und diesem Stengel braucht da gar nicht die Rede zu sein.
-
-### [Ts-214a1](/ts-214a1/#3.4) <span class="fac">[3\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-214a1/3.webp)</span>
-
-Ebensowenig kann es heißen, auf die Tatsache hinweisen, daß dort diese Blume steht.
-
-### [Ts-214a1](/ts-214a1/#3.5) <span class="fac">[3\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-214a1/3.webp)</span>
-
-Auf eine Tatsache hinweisen heißt, etwas behaupten, aussagen. ‘Auf eine Blume hinweisen’ heißt das nicht.
-
-### [Ts-214a1](/ts-214a1/#3.6) <span class="fac">[3\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-214a1/3.webp)</span>
-
-Auch die Kette besteht (nur) aus ihren Gliedern, nicht aus ihnen und ihren räumlichen Beziehungen.
-
-### [Ts-214a1](/ts-214a1/#3.7) <span class="fac">[3\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-214a1/3.webp)</span>
-
-Die Tatsache, daß diese Glieder so zusammenhängen, ‘_besteht_’ aus gar nichts.
-
-### [Ts-214a1](/ts-214a1/#3.8) <span class="fac">[3\[8\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-214a1/3.webp)</span>
-
-Die Wurzel dieser Verwechslung ist der verwirrende Gebrauch des Wortes “Gegenstand”.
-
-### [Ts-214a1](/ts-214a1/#4.1) <span class="fac">[4\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-214a1/4.webp)</span>
-
-Der Teil kleiner als der Ganze. Das gäbe auf Tatsache und Konstituent angewandt eine Absurdität.
-
-### [Ts-214a1](/ts-214a1/#4.2) <span class="fac">[4\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-214a1/4.webp)</span>
-
-Das Schema: Ding-Eigenschaft. Man sagt: eine Handlung habe eine Eigenschaft! etwa die der Schnelligkeit; oder die der Güte.
-
-### [Ts-215a](/ts-215a/#1.1) <span class="fac">[1\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-215a/1.webp)</span>
-
-## Unendlich lang.
-
-### [Ts-215a](/ts-215a/#1.2) <span class="fac">[1\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-215a/1.webp)</span>
-
-Wenn man vom Begriff ‘Unendlichkeit’ redet, muß man sich daran erinnern, daß dieses Wort viele verschiedene Bedeutungen hat, und daran, von welcher wir jetzt gerade reden. Ob z.B. von der Unendlichkeit einer Zahlenreihe und der Kardinalzahlen insbesondere. Wenn ich z.B. sage: ‘unendlich’ sei eine Charakteristik einer Regel, so beziehe ich mich auf _eine_ bestimmte Bedeutung des Worts. Wir könnten aber sehr wohl sagen, ein kontinuierlicher Farbenübergang sei ein Übergang “durch unendlich viele Stufen, wenn wir nur nicht vergessen, daß wir hier die Bedeutung des Ausdrucks “unendlich viele Stufen” durch die Erfahrung des Farbenübergangs _neu_ definieren. (Wenn auch nach Analogie mit anderen Gebrauchsweisen des Wortes “unendlich”.)
-
-### [Ts-215a](/ts-215a/#1.4+2.1) <span class="fac">[1\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-215a/1.webp),[2\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-215a/2.webp)</span>
-
-(Wenn man sagt, daß dieses Gebiet unseres Gegenstands außerordentlich schwer ist, so ist das insofern nicht wahr, als nicht etwa von außerordentlich schwer vorstellbaren oder komplizierten Dingen die Rede ist, sondern nur insofern, als es außerordentlich schwer ist, an den unzähligen Fallen, die hier in der Sprache für uns aufgestellt sind, vorbeizukommen.)
-
-### [Ts-215a](/ts-215a/#2.2) <span class="fac">[2\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-215a/2.webp)</span>
-
-““Ich sagte einmal, es gäbe keine extensive Unendlichkeit. Ramsey sagte darauf: “Kann man sich nicht vorstellen, daß ein Mensch ewig lebt, d.h. einfach, nie stirbt, und ist das nicht extensive Unendlichkeit?” – Ich kann mir doch gewiß denken, daß ein Rad sich dreht und _nie_ stehen bleibt.”” Welches seltsame Argument: “ich kann es mir denken”! Überlegen wir (uns), welche Erfahrung wir als Bestätigung oder Beweis dafür betrachten würden, daß das Rad nie aufhören wird sich zu drehen. Vergleichen wir diese Erfahrung mit der, welche uns lehrt, daß das Rad einen Tag, ein Jahr, 10 Jahre lang, sich dreht und wir werden einfach den Unterschied der Grammatik der Aussagen “…bleibt nie stehn” und “…bleibt in 100 Jahren stehn” erkennen. Denken wir an die Art der Evidenz, welche man für die Behauptung anführen könnte, daß zwei Himmelskörper sich ohne aufzuhören um einander drehen. Denken wir an das Gesetz der Trägheit, und daran, wie es bestätigt wird.
-
-### [Ts-215a](/ts-215a/#2.3+3.1) <span class="fac">[2\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-215a/2.webp),[3\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-215a/3.webp)</span>
-
-““Angenommen wir wanderten auf einer Geraden in den euklidischen Raum hinaus und begegneten alle 10 m eine eiserne Kugel ad inf..”” Wieder: Welcherlei Erfahrung würde ich als Bestätigung hiefür ansehen und welche anderseits dafür, daß 10000 Kugeln in einer Reihe vorhanden sind? – Eine Bestätigung der ersten Art wäre etwa folgende: Ich beobachte die schwingende Bewegung eines Körpers. Experimente haben mich gelehrt, daß dieser Körper durch eiserne Kugeln nach einem bestimmten Gesetz angezogen wird; die Annahme von 100 solchen Kugeln in einer Reihe in bestimmter Lage zum Testkörper erklärt, unter der Annahme jenes Anziehungsgesetzes, das beobachtete (oder angenommene) Verhalten annähernd; je mehr Kugeln wir aber in der Reihe annehmen, um so genauer entspricht das errechnete Resultat dem beobachteten. Es hat dann Sinn zu sagen, die Erfahrung bestätige die Annahme einer unendlichen Reihe von Kugeln. Aber so verschieden diese Erfahrung vom Sehen einer Anzahl von Kugeln ist, so verschieden ist der Sinn der Zahlenangabe von der, einer “unendlichen Zahl”.
-
-### [Ts-215a](/ts-215a/#3.2) <span class="fac">[3\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-215a/3.webp)</span>
-
-““Die bloß negative Beschreibung des _nicht-Aufhörens_ kann keine positive Unendlichkeit liefern.”” Bei dem Ausdruck “positive Unendlichkeit” dachte ich natürlich an eine zählbare ( = endliche) Menge von Dingen (Stühle in diesem Zimmer) und wollte sagen, das Vorhandensein der kolossalen Anzahl solcher Dinge könne aus dem, was uns das nichtAufhören anzeigt, nicht geschlossen werden. Ich mache also hier den seltsamen Fehler in der Form meiner Aussage, eine Tatsache zu leugnen, statt zu leugnen, daß ein bestimmter Satz Sinn hat, oder richtiger, zu zeigen, daß zwei ähnlich klingende Angaben verschiedene Grammatik haben.
-
-### [Ts-215a](/ts-215a/#3.3+4.1) <span class="fac">[3\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-215a/3.webp),[4\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-215a/4.webp)</span>
-
-Welche seltsame Frage: “kann man sich eine endlose Baumreihe denken?”! Wenn man von einer ‘endlosen Baumreihe’ spricht, so wird doch, was man meint, mit den Erfahrungen zusammenhängen, die man “das Sehen einer Baumreihe”, “das Zählen einer Baumreihe”, “das Messen einer Baumreihe”, etc. nennt. “Können wir uns eine unendliche Baumreihe denken”! Gewiß, wenn wir festgesetzt haben, was darunter zu verstehen ist; d.h.: wenn wir diesen Begriff mit all dem in Verbindung gebracht haben, mit den Erfahrungen, die für uns den Begriff der Baumreihe bestimmen. Was ist das Kriterium in der Erfahrung, dafür daß eine Baumreihe unendlich ist? denn daraus werde ich sehen, wie diese Aussage zu verstehen ist. Oder gibst Du mir kein solches Kriterium, – was fange ich dann mit dem Begriff “unendliche Baumreihe” an? Was hat dieser Begriff etwa mit dem zu tun, was ich sonst eine Baumreihe nenne? Oder meintest Du am Ende doch nur: eine ungeheuer lange Baumreihe?!
-
-### [Ts-215a](/ts-215a/#4.2+5.1) <span class="fac">[4\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-215a/4.webp),[5\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-215a/5.webp)</span>
-
-“Aber wir kennen doch eine Erfahrung, wenn wir eine Baumreihe entlang gehen, die wir das Aufhören der Reihe nennen können. Nun, eine endlose Baumreihe ist eine solche, an der wir diese Erfahrung nie _machen_”. – Aber was bedeutet hier “nie”? Ich kenne eine Erfahrung, die ich mit den Worten beschreibe: “er hat in dieser Stunde nie gehustet”, oder “er hat in seinem Leben nie gelacht”. Von einer _entsprechenden_ Erfahrung kann nicht gesprochen werden, wenn sich das “nie” nicht auf ein Zeitintervall bezieht. Die Analogie läßt uns also hier wieder im Stich und ich muß von neuem untersuchen, wie das Wort “nie” in diesem Falle sinnvoll verwendet werden kann. – Solche Verwendungen lassen sich nun allerdings finden, aber sie sind eben eigens auf ihre Regeln zu untersuchen. Es kann z.B. der Satz, daß eine Baumreihe unendlich lang ist (oder der, daß wir _nie_ zu einem Ende kommen werden), ein Naturgesetz von der Art des Trägheitsgesetzes sein, das ja sagt, ein Körper bewege sich unter bestimmten Umständen mit konstanter Geschwindigkeit in einer Geraden; und hier könnte ja auch gesagt werden, die Bewegung werde unter diesen Umständen _nie_ enden. Fragt man nach der Verifikation so eines Satzes, so kann man vor allem sagen, daß er falsifiziert wird, wenn die Bewegung (die Baumreihe) zu einem Ende kommt. Von einer Verifikation kann hier keine Rede sein, und das heißt, daß wir es mit einer grundverschiedenen Art von Satz (oder mit einem Satz in einem andern Sinn dieses Wortes) zu tun haben. Ich will natürlich nicht sagen, daß dies die einzige sinnvolle Verwendung des Ausdrucks “unendliche Baumreihe”, oder des Wortes “nie” (in alle Ewigkeit) sei. Aber jede dieser Verwendungen muß eigens beschrieben werden und hat ihre eigenen Gesetze. Es nützt uns nichts, daß wir eine Redeform fertig in unserer gewöhnlichen Sprache vorfinden, weil diese Sprache jedes ihrer Wörter in den verschiedensten Bedeutungen gebraucht, und, daß wir den Gebrauch des Wortes in _einem_ Fall verstehn, erspart uns nicht die Untersuchung seiner Grammatik in einem andern. So meinen wir etwa: “es ist doch gewiß möglich, sich ein unendlich langes Leben vorzustellen, denn unendlich lang lebt der, der einfach nie stirbt”. Aber der Gebrauch des Wortes “nie” ist eben _gar_ nicht so einfach.
-
-### [Ts-215a](/ts-215a/#5.2+6.1) <span class="fac">[5\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-215a/5.webp),[6\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-215a/6.webp)</span>
-
-Reden wir nun von einem endlosen Leben im Sinne einer Hypothese (vergl. Trägheitsgesetz) und, der es lebt, wählt nacheinander aus den Brüchen zwischen 1 und 2, 2 und 3, 3 und 4, etc. ad inf. einen beliebigen Bruch aus und schreibt ihn auf. Erhalten wir so eine “Selektion aus allen jenen Intervallen”? Nein, denn sein Wählen hat kein Ende. Es hat keinen Sinn, jemals von ihm zu sagen, er habe die Selektion beendet. Kann ich aber nicht sagen, daß doch alle Intervalle an die Reihe kommen müssen, da ich keines nennen kann, das nicht an die Reihe käme? Aber daraus, daß er jedes Intervall einmal erreichen wird, folgt doch nicht, daß er alle einmal erreicht haben wird. Denn, wenn wir das Wort “erreichen” so verwenden, daß “er etwas zu einer bestimmten Zeit erreicht” (d.h. in diesem grammatischen Zusammenhang), dann heißt, daß er “jedes Intervall einmal erreicht” etwa: daß er das erste nach der ersten Sekunde, das zweite nach der zweiten, das dritte nach der dritten erreicht, u.s.w. ad inf.. Es wird also hier ein Gesetz mit dem Ausdruck u.s.w. ad inf. gegeben. Dann hieße aber, daß er alle Intervalle erreicht, daß er sie zu einer bestimmten Zeit erreicht, der Prozeß also zu einem Ende kommt, – was der ersten Annahme widerspricht. Folgert man also daraus, daß er jedes Intervall erreicht, daß er sie alle erreicht, so verwendet man das Wort “erreicht” das zweitemal in ganz anderer Weise! “Denken wir uns aber nun einen Mann, der im Auswählen aus den Intervallen eine immer größere Übung bekäme, so daß er zur ersten Wahl eine Stunde, zur zweiten eine halbe, zur dritten ein Viertel brauchte, u.s.w. ad inf.. Dann würde der ja in zwei Stunden mit der ganzen Arbeit fertig!” Stellen wir uns einmal den Vorgang vor. Das Auswählen bestünde etwa im Aufschreiben des Bruches, also in einer Bewegung der Hand. Diese Bewegung würde nun immer schneller; so schnell sie aber auch wird, so gibt es immer ein letztes Intervall, das in einer bestimmten Zeit von ihr erledigt wird. Die Überlegung unseres Einwands beruhte auf der Bildung der Summe 1 + ½ + ¼ + …, aber die ist ja ein _Grenzwert_ von Summen und keine Summe, in dem Sinne dieses Wortes, in welchem z.B. 1 + ½ + ¼ eine Summe ist. Wenn ich sage “er braucht eine Stunde zur ersten Wahl, eine halbe Stunde zur zweiten, ein Viertel zur dritten, u.s.w. ad inf.”, so hat diese Angabe nur so lange Sinn, als ich _nicht_ nach der Geschwindigkeit des Wählens im Zeitpunkte t = 2 frage, denn für diesen ergibt unsere Rechnung _keinen_ Wert (denn den Wert gibt es hier für uns nicht, da wir ihm keine Erfahrung zugeordnet haben). Für jeden Punkt _vor_ t = 2 liefert mir mein Gesetz eine Geschwindigkeit, ist also soweit brauchbar und in Ordnung. Der Fehlschluß liegt also erst im Satz “dann würde er in zwei Stunden mit der Arbeit fertig”. (Soweit man dies einen Fehlschluß nennen darf, da ja der Satz für diesen Fall sinnlos ist.)
-
-### [Ts-215a](/ts-215a/#6.2+7.1) <span class="fac">[6\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-215a/6.webp),[7\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-215a/7.webp)</span>
-
-Denken wir uns nun die Hypothese, jemand werde unter gewissen Umständen die Ziffern der Zahl π (etwa im Sechsersystem) würfeln. Diese Hypothese ist also ein Gesetz, mit dessen Hilfe ich für jeden Wurf die Zahl der geworfenen Augen ausrechnen kann. Wie aber, wenn wir die Hypothese dahin modifizierten, daß jemand unter gewissen Umständen _nicht_ die Ziffern von π werfen werde! Sollte das nicht auch einen Sinn haben? Wie aber kann man je wissen, daß diese Hypothese richtig ist, da er ja zu jeder gegebenen Zeit π gemäß geworfen haben mag und die Hypothese dadurch doch nicht widerlegt ist. Aber das heißt doch eben, daß wir es hier mit einer andern _Art_ von Hypothese zu tun haben; mit einer Satzart, für die in ihrer Grammatik keine Falsifikation _vorgesehen_ ist. Und es steht mir frei, das “Satz”, oder “Hypothese”, oder ganz anders zu nennen, wenn ich will. (π ist kein _Dezimalbruch_, sondern ein _Gesetz_, nach welchem Brüche gebildet werden.)
-
-### [Ts-215a](/ts-215a/#7.2) <span class="fac">[7\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-215a/7.webp)</span>
-
-Die Unendlichkeit der Zeit ist keine Ausdehnung.
-
-### [Ts-215a](/ts-215a/#7.3+8.1) <span class="fac">[7\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-215a/7.webp),[8\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-215a/8.webp)</span>
-
-Wenn wir fragen: “worin besteht die Unendlichkeit der Zeit”, so wird man uns sagen: “darin, daß kein Tag der letzte ist, daß auf jeden Tag wieder ein Tag folgt”. Hier werden wir aber wieder verleitet, die Sache durch eine Analogie falsch zu sehen. Wir vergleichen nämlich etwa die Folge der Tage mit der Folge von Ereignissen (_in der Zeit_) z.B. den Schlägen einer Uhr. Wir machen dann manchmal die Erfahrung, daß 4 Schlägen ein 5ter folgt. Hat es nun auch Sinn, von der Erfahrung zu reden, daß auf vier Tage ein fünfter folgt? Und kann man sagen: “siehst Du, ich habe es Dir vorhergesagt: es wird auf den vierten noch einer folgen”? So gut könnte man sagen, es sei eine Erfahrung, daß auf den vierten gerade der fünfte folgt und kein andrer.) Wir reden hier aber nicht von der Vorhersage, es werde die Sonne nach dem vierten Tag sich so wie bisher bewegen; _das_ ist eine echte Vorhersage. Nein, in unserm Fall handelt es sich nicht um eine Vorhersage, kein Ereignis wird prophezeit, sondern wir sagen etwa: daß es Sinn hat, in Bezug auf jeden Sonnenauf- und Untergang von einem nächsten zu sprechen. Denn die Bedeutung der Bezeichnung eines Zeitmaßes ist ja an ein Geschehnis gebunden: den Umlauf eines Zeigers, die Bewegung der Erde, etc. etc.; sagen wir aber “auf jede Stunde folgt eine nächste”, und haben wir die Stunde etwa durch den Umlauf eines bestimmten Zeigers (als Paradigma) definiert, so wollen wir mit jeder Aussage dennoch (doch) nicht prophezeien, daß sich dieser Zeiger in alle Ewigkeit so weiter drehen wird; – wir wollen aber sagen: daß er sich “immer so weiter drehen _kann_”; und das ist eben eine Aussage über die Grammatik unserer Zeitbestimmungen.
-
-### [Ts-215a](/ts-215a/#9.3+10.1+11.1) <span class="fac">[9\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-215a/9.webp),[10\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-215a/10.webp),[11\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-215a/11.webp)</span>
-
-Vergleichen wir die Sätze: “ich richte meine Handlungsweise darauf ein, daß dieser Zustand noch 2 Jahre dauern wird” und “ich richte meine Handlungsweise darauf ein, daß dieser Zustand ewig dauern wird”. – Hat der Satz Sinn: “ich glaube (oder erwarte, oder hoffe), daß es die unendliche Zeit hindurch so bleiben wird”? – Man kann sagen: “ich mache Vorbereitungen für die nächsten 3 Tage”, oder 10 Jahre, etc., und auch “ich mache Vorbereitungen auf unbestimmte Zeit”; – aber auch: “auf unendliche Zeit”? Wenn ich “Vorbereitungen auf unbestimmte Zeit treffe”, dann läßt sich gewiß ein Zeitraum angeben, für den ich jedenfalls keine Vorbereitungen mehr mache. D.h., aus dem Satz “ich mache Vorbereitungen für unbestimmte Zeit” folgt nicht jeder beliebige Satz von der Form: “ich mache Vorbereitungen für n Jahre”. Denken wir gar an den Satz: “ich _vermute_, daß dieser Zustand ohne Ende _andauern_ wird”! Oder an den komischen Klang der Widerlegung: “Du hast gesagt, dieses Uhrwerk werde immer so weitergehen, – nun, es steht _jetzt_ schon”. Wir fühlen, daß ja doch auch jede endliche Vorhersage einer zu langen _Gangdauer_ durch die Tatsache widerlegt wäre, und die Widerlegung daher in irgend einem Sinn mit der Behauptung inkommensurabel sei. – Es ist nämlich Unsinn, zu sagen: “das Uhrwerk ist nicht unendlich weiter gelaufen, sondern nach 10 Jahren stehen geblieben” (oder, noch komischer: “…, sondern schon nach 10 Jahren stehen geblieben”). Wie seltsam, wenn man sagte: “Es gehört große Kühnheit dazu, etwas auf 100 Jahre vorauszusagen; – aber welche Kühnheit muß dazu gehören, um etwas auf unendliche Zeit vorauszusagen, wie es Newton im Trägheitsgesetz getan hat!” Ich glaube, das wird immer so weiter gehen”. – “Ist es nicht genug (for all practical purposes), wenn Du sagst, Du glaubst, es werde noch 10000 Jahre so weiter gehen?” – Wir müssen nämlich fragen: kann es Gründe zu diesem Glauben geben? Welches sind sie? Welches sind die Gründe zur Annahme, daß die Uhr noch 1000 Jahre lang weiter gehen wird; welches, die Gründe für die Annahme, daß sie noch 10000 Jahre gehen wird; – und welches nun die Gründe zur unendlichen Annahme?! – Das ist es ja, was den Satz “ich vermute, daß es endlos so weitergehen wird” so komisch macht; wir wollen fragen: warum vermutest Du das? Wir wollen nämlich sagen, daß es sinnlos ist zu sagen, man vermute das, – weil es sinnlos ist, von Gründen so einer Vermutung zu reden. Denken wir an den Satz: “dieser Komet wird sich in einer Parabel von der Gleichung … bewegen”. Wie wird dieser Satz gebraucht? Er kann nicht verifiziert werden; d.h.: _wir_ haben keine Verifikation in seiner Grammatik für ihn vorgesehen (das heißt natürlich nicht, daß man nicht sagen kann, es sei wahr; denn “p ist wahr” sagt dasselbe wie “p”). Der Satz kann uns nun dazu bringen, bestimmte Beobachtungen zu machen. Aber für die hätte es immer auch eine endliche Vorhersage getan. Er wird auch gewisse Handlungen bestimmen. Z.B. könnte er uns davon abhalten, den Kometen an dem und dem Ort zu suchen. Aber auch dazu hätte eine endliche Angabe genügt. Die Unendlichkeit der Hypothese besteht nicht in ihrer _Größe_, sondern in ihrer Unabgeschlossenheit.
-
-### [Ts-215a](/ts-215a/#12.1) <span class="fac">[12\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-215a/12.webp)</span>
-
-“Einmal wird die Welt untergehen”: eine unendliche Hypothese.
-
-### [Ts-215a](/ts-215a/#12.2) <span class="fac">[12\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-215a/12.webp)</span>
-
-Der Satz: daß einmal – in der unendlichen Zukunft – ein Ereignis (z.B. der Weltuntergang) eintreten werde, hat eine gewisse formale Ähnlichkeit mit dem, was wir Tautologie nennen.
-
-### [Ts-215b](/ts-215b/#13.1) <span class="fac">[13\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-215b/13.webp)</span>
-
-## Unendliche Möglichkeit.
-
-### [Ts-215b](/ts-215b/#14.1+15.1+16.1) <span class="fac">[14\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-215b/14.webp),[15\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-215b/15.webp),[16\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-215b/16.webp)</span>
-
-Verschiedene Verwendung des Wortes “können” in den Sätzen: “in dieser Richtung können 3 Dinge liegen” und “in dieser Richtung können unendlich viele Dingen liegen”. Welchen Sinn, d.h. welche Grammatik, könnte nun so eine Ausdrucksweise haben? Man könnte z.B. sagen: “in der natürlichen Zahlenreihe 1, 2, 3, 4, … können auf die “1” unendlich viele Ziffern folgen”; das heißt dasselbe wie: “die Operation + 1 darf immer wieder (oder: ohne Ende) gebraucht werden. Wenn also z.B. Einer nach der Ziffer 100 die Ziffer 100 + 1 anschreibt. so hat er nach jener Regel das Recht dazu. Dagegen hat es hier keinen Sinn, zu sagen: “wenn es erlaubt ist unendlich viele Ziffern hinzuschreiben, so schreiben wir unendlich viele Ziffern hin (oder versuchen es)!” – Ich würde den, der das sagt, darauf hinweisen, daß “unendlichviele” nicht als Zahlwort gebraucht ist; daß es nicht in die Form “ich schreibe n Ziffern” statt dem n eingesetzt werden darf. Daß also, was ich erlaube, nicht ist, _eine_ bestimmte Anzahl von Ziffern hinzuschreiben (nämlich eine Anzahl, die etwa “unendlichviele” hieße, denn so habe ich keine der Ziffern genannt), sondern: daß man in dem Anschreiben von Ziffern nach der gegebenen Regel soweit gehen darf, als man will, wie weit das auch sein mag. Ich darf dann natürlich auch nicht sagen: “ich kann in dem Anschreiben der Ziffern soweit gehn, als ich will, aber nicht bis zur Anzahl Unendlich”, weil ja von so einer Ziffer “unendlich” _gar keine Rede ist_ (da ich keine solche eingeführt habe). “Es können … unendlich viele Ziffern folgen” könnte also besser gesagt werden: “Es können … unendlich Ziffern folgen”. “Unendlich” wird hier also adverbial gebraucht. Analog, wenn ich sage, eine Division erzeugt einen unendlichen Dezimalbruch, so gibt es nicht _ein_ Resultat der Division, das “unendlicher Dezimalbruch” heißt, in dem Sinn, in welchem die Zahl 0,142 ein Resultat von 1 : 7 ist. Die Division liefert nicht als Endresultat _eine_ Dezimalzahl, oder eine Anzahl von Dezimalzahlen – vielmehr kann man nicht von “ihrem Endresultat” reden; und sie liefert endlos Dezimalbrüche; nicht “einen endlosen Dezimalbruch”. “Endlos” _wird_ adverbial gebraucht. Denken wir uns nun folgenden Fall: Ich hätte ein besondere Art Würfel konstruiert und würde nun voraussagen: “ich werde mit diesem Würfel die Stellen von π würfeln”. Diese Aussage ist von anderer Form, als die scheinbar analoge: “ich werde mit diesem Würfel die ersten 10 Stellen von π würfeln”. Denn im zweiten Fall gibt es einen Satz “ich werde in einer Stunde die ersten 10 Stellen von π gewürfelt haben”, während dieser Satz unsinnig (nicht falsch) wird, wenn ich in ihm statt “die ersten 10 Stellen” “die Stellen” setze. Würde ich nun sagen: “es ist möglich, mit einem Würfel unendlich oft zu würfeln”, so könnte das heißen “es ist jede beliebige Anzahl von Würfen möglich, denkbar” und nicht, es sei eine bestimmte Anzahl von Würfen denkbar, die “unendlich” hieße. “Unendlich oft” hieße “beliebig oft”, und zu sagen: “wenn Du unendlich oft würfeln kannst, so tue es”, hieße: “wenn Du beliebig oft werfen kannst, so tue es”. (Diener: “Und wann pflegen der Herr Baron zu speisen?” Neuer Reicher: “Ich speise, wann vornehme Herren speisen”. – Diener: “Vornehme Herren speisen zu verschiedenen Zeiten”. – Neuer Reicher: “So werde ich auch zu verschiedenen Zeiten speisen”.) Im Satz “es ist jede beliebige Anzahl von Würfen möglich” kann “möglich” soviel heißen wie “logisch möglich” (“denkbar”) und dann ist der Satz eine Regel, kein Erfahrungssatz, und von analoger Art, wie die Regel: “auf 1 können endlos Ziffern folgen”. Wir könnten ihn aber auch als eine Art Hypothese, für welche keine Verifikation vorgesehen ist, aber eine Falsifikation, und er wäre also ein Satz von andrer Art (‘Satz’ in einem andern Sinne) als der Erfahrungssatz: “es sind mit diesem Würfel 3 Würfe möglich”. Dieser – im Gegensatz zu der _Regel_ “es sind 3 Würfe denkbar” – würde etwa sagen: “der Würfel wird nach 3 Würfen noch brauchbar sein”; die Hypothese “es sind mit diesem Würfel unendlich viele Würfe möglich” würde sagen: “so oft man auch würfelt, dieser Würfel wird nicht abgenützt werden”. Daß diese Sätze von verschiedener Art sind, sieht man sehr klar, wenn man an den unsinnigen Befehl “würfle unendlich oft” oder “würfle ad infinitum” denkt, im Gegensatz zum sinnvollen: “würfle 3mal”. Denn für den Befehl ist die Kontrolle seiner Ausführung wesentlich.
-
-### [Ts-215b](/ts-215b/#16.2+17.1+18.1) <span class="fac">[16\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-215b/16.webp),[17\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-215b/17.webp),[18\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-215b/18.webp)</span>
-
-Wenn wir sagen möchten, die Unendlichkeit ist eine Eigenschaft der Möglichkeit, nicht der Wirklichkeit, oder: das Wort “unendlich” gehöre immer zum Wort “möglich”, und dergleichen, – so kommt das darauf hinaus, zu sagen: das Wort “unendlich” sei immer ein Teil einer _Regel_. Wir wehren uns gegen die Auffassung des Unendlichen, als einer ungeheuern Größe. (Die wir merkwürdigerweise ohne Schwierigkeit erfassen, während eine große endliche Zahl zu groß sein kann, um von uns hingeschrieben zu werden. Gleichsam, als könnten wir uns zwar durch die Reihe der endlichen Zahlen nicht durcharbeiten, aber wohl von außen herum zum Unendlichen gelangen.) Denken wir uns, wir erzählten jemandem: “gestern kaufte ich mir ein Lineal mit unendlichen Krümmungsradius”. Aber hier kommt doch das Wort “unendlich” in einer Beschreibung der Wirklichkeit vor. – Aber ich kann doch nie die Erfahrung haben, die mich berechtigte zu sagen, daß das Lineal wirklich den Radius unendlich hat, da der Radius 100¹⁰⁰km es gewiß auch schon tut. – Wohl, aber dann kann ich eben auch nicht die Erfahrung haben, die mich berechtigt, zu sagen, das Lineal sei _gerade_. Und die Worte “gerade” (oder ein andermal “parallel”) und “unendlich” sind im _gleichen_ Fall. Ich meine: Wenn das Wort “gerade”, oder “parallel”, oder “längengleich”, etc. etc. in einem Erfahrungssatz stehn darf, dann auch das Wort “unendlich”. “Unendlich ist nur die Möglichkeit” heißt “‘unendlich’ ist ein Zusatz zu ‘u.s.w.’”. Und soweit es dies ist, gehört es in eine Regel, ein Gesetz. In die Beschreibung der Erfahrung gehört es nur soweit nicht, als man unter “Erfahrung, die einem Gesetz entspricht” eine endlose Reihe von Erfahrungen meint. – Das Wort “unendlich ist nur die Möglichkeit, nicht die Wirklichkeit” ist irreleitend. Man kann sagen: “unendlich ist _hier_ nur die Möglichkeit”. – Und man fragt mit Recht: Was ist denn an dieser Hypothese (vom Lauf des Kometen z.B.) unendlich? ist an dieser Annahme, an diesem Gedanken, etwas ungeheuer groß?! Denken wir uns, die Fee im Märchen sagte: “Du wirst so viel Goldstücke erhalten, als Du Dir wünscht, aber Du darfst nur einmal wünschen”. – Ist ihr Versprechen nicht erfüllt, wenn ich kriege, was ich mir wünsche? Und war meine Wahl nicht unbeschränkt? Wäre der Fall nicht eine anderer gewesen, wenn sie dem Betrag eine Grenze gesetzt hätte, – wie weit immer sie sie auch gezogen hätte? Kann ich nun nicht sagen: die Freiheit, die mir die Fee gelassen hat, war unendlich? Und ist damit eine Wirklichkeit beschrieben? – Wenn nun Einer sagt: “Nein, die Freiheit der Wahl ist nur eine Möglichkeit”, so vermengt er die Aussage: daß mir die Fee eine unendliche Freiheit gelassen hat, – welche keine Regel der Grammatik ist –, mit der Regel, die mir erlaubt, in Übereinstimmung mit dem Versprechen der Fee eine beliebige Zahl von Goldstücken zu nennen. Man könnte das auch so sagen: Wenn der Begriff der Unendlichkeit in der Beschreibung der Realität angewendet wird, so ist in solchen Beschreibungen nicht von ‘unendlichen Linealen’ die Rede, sondern etwa von Linealen mit unendlichem Krümmungsradius; und nicht von ‘unendlich vielen Goldstücken’, sondern etwa von der unendlichen Freiheit, die mir Einer läßt, mir Goldstücke zu wünschen. Wenn wir sagen: “die Möglichkeit der Bildung von Dezimalstellen in der Division 1 : 3 ist unendlich”, so stellen wir damit keine Naturtatsache fest, sondern geben eine Regel des Kalküls. Sage ich aber: “ich lasse Dir die unendliche Freiheit, so viele Stellen zu bilden, als Du willst, ich werde Dich nicht hindern”, so stelle ich damit nicht die Regel eines Kalküls auf, sondern mache eine Vorhersage. Ja, aber doch nur als Beschreibung einer Möglichkeit”. – Nein, einer Wirklichkeit! aber _natürlich_ nicht der von “unendlich vielen Stellen”; das wäre doch gerade der grammatische Fehler, den wir vermeiden müssen. Und es bleibt natürlich in diesen Erfahrungssätzen “unendlich” die Eigenschaft einer Regel, wenn man es so ausdrücken will, und das heißt nichts anderes, als daß es auch hier durch “u.s.w. ad inf.” wiedergegeben werden kann; und zugleich ist das auch alles, was damit gemeint ist, wenn man sagt: die Unendlichkeit sei ein Prädikat der Möglichkeit.
-
-### [Ts-215b](/ts-215b/#19.6) <span class="fac">[19\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-215b/19.webp)</span>
-
-Die Grammatik ist nicht unendlich kompliziert, weil sie die endlose Bildung von Zahlzeichen zuläßt.
-
-### [Ts-215b](/ts-215b/#20.1) <span class="fac">[20\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-215b/20.webp)</span>
-
-Es muß, um die unendliche Möglichkeit _zu erklären_, genug sein, auf die Züge des Zeichens hinzuweisen, die uns eben zur _Annahme_ dieser unendlichen Möglichkeit führen, besser: aus denen wir diese unendliche Möglichkeit ersehen. Das heißt (_nur_), das Tatsächliche des Zeichens muß genügen, und nicht die Möglichkeiten des Zeichens in Betracht kommen, die sich nur wieder in einer Beschreibung von Zeichen zeigen könnten. Es muß also in dem Zeichen “[1, x, x + 1]” – dem Ausdruck der Bildungsregel – schon alles enthalten sein. Ich darf mit der unendlichen Möglichkeit nicht wieder ein mythisches Element in die _Logik_ einführen. Beschreibt man den Vorgang der Division
-
-<img class="math math-block" src="../math/436f35222aec1f6f.svg" alt="\begin{array}{l} 1{,}0:3=0{,}3 \\ \phantom{1{,}}1 \end{array}" style="display:block;width:6.121em;height:2.650em"><span class="post-block-punct">,</span>
-
-der zu dem Quotienten 0,3 und dem Rest 1 führt, so muß in dieser Beschreibung schon die unendliche Möglichkeit der Fortsetzung mit immer dem gleichen Erfolg liegen, denn etwas Anderes ist uns ja nicht gegeben, wenn wir sehen, “daß es immer so weiter gehen muß”. Und wenn wir die “unendliche Möglichkeit der Fortsetzung sehen”, so können wir doch nichts sehen, was nicht beschrieben ist, wenn wir eben das Zeichen beschreiben, was wir sehen.
-
-### [Ms-109](/ms-109/#211.2) <span class="fac">[211\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-109/211.webp)</span>
-
-Dieses Buch ist für die geschrieben die dem Geist in dem es geschrieben ist freundlich gegenüberstehen. Dieser Geist ist ein anderer als der des großen Stromes der europäischen & amerikanischen Zivilisation. Dieser äußert sich in einem Fortschritt, im Bauen immer größerer & komplizierterer Strukturen jener andere in einem Streben nach Klarheit & Durchsichtigkeit jeder möglichen Struktur. Dieser will die Peripherie jener das Zentrum der Kugel erfassen. Daher reiht dieser einen Stein an den anderen oder steigt von einer Stufe zur anderen während jener bleibt wo er ist & immer wieder dasselbe zu erfassen trachtet.
 
 ### [Ms-109](/ms-109/#211.3) <span class="fac">[211\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-109/211.webp)</span>
 
@@ -262,7 +94,7 @@ Daß es unsinnig ist, von einer Farbe zu sagen, sie sei eine Terz höher als ein
 
 ### [Ts-209](/ts-209/#2.7) <span class="fac">[2\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/2.webp)</span>
 
-<span class="series-number">5</span> Willkürlichkeit des sprachlichen Ausdrucks: Könnte man sagen: Das Kind muß das Sprechen einer bestimmten Sprache zwar lernen, aber nicht das Denken, d.h. es würde von selber denken, auch ohne eine Sprache zu lernen? Ich meine aber, wenn es denkt, so macht es sich eben Bilder und diese sind in einem gewissen Sinne willkürlich, insofern nämlich, als andere Bilder denselben Dienst geleistet hätten. Und andererseits ist ja die Sprache auch natürlich entstanden, d.h., es muß wohl einen ersten Menschen gegeben haben, der einen bestimmten Gedanken zum ersten Mal in gesprochenen Worten ausgedrückt hat. Und übrigens ist das Ganze gleichgültig, weil jedes Kind, das sie Sprache lernt, sie nur in dieser Weise lernt, daß es anfängt in ihr zu denken. Plötzlich anfängt; ich meine: Es gibt kein Vorstadium, in welchem das Kind die Sprache zwar schon gebraucht, sozusagen zur Verständigung gebraucht, aber noch nicht in ihr denkt.
+<span class="series-number">5</span> Willkürlichkeit des sprachlichen Ausdrucks: Könnte man sagen: Das Kind muß das Sprechen einer bestimmten Sprache zwar lernen, aber nicht das Denken, d.h. es würde von selber denken, auch ohne eine Sprache zu lernen? Ich meine aber, wenn es denkt, so macht es sich eben Bilder und diese sind in einem gewissen Sinne willkürlich, insofern nämlich, als andere Bilder denselben Dienst geleistet hätten. Und andererseits ist ja die Sprache auch natürlich entstanden, d.h., es muß wohl einen ersten Menschen gegeben haben, der einen bestimmten Gedanken zum ersten Mal in gesprochenen Worten ausgedrückt hat. Und übrigens ist das Ganze gleichgültig, weil jedes Kind, das die Sprache lernt, sie nur in dieser Weise lernt, daß es anfängt in ihr zu denken. Plötzlich anfängt; ich meine: Es gibt kein Vorstadium, in welchem das Kind die Sprache zwar schon gebraucht, sozusagen zur Verständigung gebraucht, aber noch nicht in ihr denkt.
 
 ### [Ts-209](/ts-209/#2.8) <span class="fac">[2\[8\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/2.webp)</span>
 
@@ -270,7 +102,7 @@ Gewiß geht das Denken der gewöhnlichen Menschen in einer Mischung von Symbolen
 
 ### [Ts-209](/ts-209/#3.1) <span class="fac">[3\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/3.webp)</span>
 
-<span class="series-number">6</span> Wenn ich einem Menschen die Bedeutung eines Wortes “A” erkläre, indem ich sage “dies ist A” und auf etwas hinzeige, so kann dieser Ausdruck in zweierlei Weise gemeint sein. Entweder er ist selber schon ein Satz und kann dann erst verstanden werden, wenn die Bedeutung von A bereits bekannt ist. D.h., ich kann es nur dem Schicksal überlassen, ob der Andere den Satz nun so auffaßt, wie ich ihn meine, oder nicht. Oder, der Satz ist eine Definition. Ich hätte jemanden etwa gesagt “A ist krank”, er wüßte aber nicht, wen ich mit A meine und nun zeigte ich auf einen Menschen und sagte “dies ist A”. Nun ist der Ausdruck eine Definition, aber diese kann nur verstanden werden, wenn die Art des Gegenstandes bereits durch den grammatisch verstandenen Satz “A ist krank” bekannt war. D.h. aber, daß jede Art des Verständlichmachens einer Sprache schon eine Sprache voraussetzt. Und die Benützung der Sprache in einem gewissen Sinne nicht zu lehren ist. D.h. nicht durch die Sprache zu lehren, wie man etwa Klavierspielen durch die Sprache lernen kann. – D.h. ja nichts anderes als: Ich kann mit der Sprache nicht aus der Sprache heraus.
+<span class="series-number">6</span> Wenn ich einem Menschen die Bedeutung eines Wortes “A” erkläre, indem ich sage “dies ist A” und auf etwas hinzeige, so kann dieser Ausdruck in zweierlei Weise gemeint sein. Entweder er ist selber schon ein Satz und kann dann erst verstanden werden, wenn die Bedeutung von A bereits bekannt ist. D.h., ich kann es nur dem Schicksal überlassen, ob der Andere den Satz nun so auffaßt, wie ich ihn meine, oder nicht. Oder, der Satz ist eine Definition. Ich hätte jemandem etwa gesagt “A ist krank”, er wüßte aber nicht, wen ich mit A meine und nun zeigte ich auf einen Menschen und sagte “dies ist A”. Nun ist der Ausdruck eine Definition, aber diese kann nur verstanden werden, wenn die Art des Gegenstandes bereits durch den grammatisch verstandenen Satz “A ist krank” bekannt war. D.h. aber, daß jede Art des Verständlichmachens einer Sprache schon eine Sprache voraussetzt. Und die Benützung der Sprache in einem gewissen Sinne nicht zu lehren ist. D.h. nicht durch die Sprache zu lehren, wie man etwa Klavierspielen durch die Sprache lernen kann. – D.h. ja nichts anderes als: Ich kann mit der Sprache nicht aus der Sprache heraus.
 
 ### [Ts-209](/ts-209/#3.2) <span class="fac">[3\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/3.webp)</span>
 
@@ -378,7 +210,7 @@ Aus derselben Quelle fließt nur _Eines_.
 
 ### [Ts-209](/ts-209/#6.6) <span class="fac">[6\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/6.webp)</span>
 
-<span class="series-number">17</span> Ist es ein Einwand gegen meine Auffassung, daß wir oft halb oder gar ganz automatisch sprechen? Wenn mich jemand fragt “ist der Vorhang in diesem Zimmer grün” und ich schaue hin und sage “nein, rot”, so ist es gewiß nicht nötig, daß ich grün halluziniere und es etwa mit dem Vorhang vergleiche. Ja, das Ansehen des Vorhangs kann jene Antwort sehr wohl automatisch hervorbringen und doch interessiert diese Antwort die Logik, dagegen interessiert sie kein Pfiff, den ich etwa auch beim Sehen von Rot automatisch hervorbringe. Ist es nicht so, daß sich die Logik für diese Antwort nur als einen Teil eines Sprachsystems interessiert? Das System in dem unsere Bücher geschrieben sind. Kann man sagen, daß die Logik die Sprache in extenso betrachtet? Also so, wie die Grammatik. Kann man denn sagen, da die Logik mit jener Äußerung, wenn sie bloß automatisch war, eben nichts zu tun hat? Soll sich denn die Logik darum kümmern, ob der Satz auch wirklich gründlich _gedacht_ war? Und welches Kriterium hätte man dafür? Doch nicht gar das lebhafte Spiel der Vorstellungen, die das Aussprechen des Satzes begleiten! Es ist klar, wir sind hier in einem Gebiet, das uns gar nichts angeht und aus dem wir schleunigst requirieren sollen.
+<span class="series-number">17</span> Ist es ein Einwand gegen meine Auffassung, daß wir oft halb oder gar ganz automatisch sprechen? Wenn mich jemand fragt “ist der Vorhang in diesem Zimmer grün” und ich schaue hin und sage “nein, rot”, so ist es gewiß nicht nötig, daß ich grün halluziniere und es etwa mit dem Vorhang vergleiche. Ja, das Ansehen des Vorhangs kann jene Antwort sehr wohl automatisch hervorbringen und doch interessiert diese Antwort die Logik, dagegen interessiert sie kein Pfiff, den ich etwa auch beim Sehen von Rot automatisch hervorbringe. Ist es nicht so, daß sich die Logik für diese Antwort nur als einen Teil eines Sprachsystems interessiert? Das System in dem unsere Bücher geschrieben sind. Kann man sagen, daß die Logik die Sprache in extenso betrachtet? Also so, wie die Grammatik. Kann man denn sagen, daß die Logik mit jener Äußerung, wenn sie bloß automatisch war, eben nichts zu tun hat? Soll sich denn die Logik darum kümmern, ob der Satz auch wirklich gründlich _gedacht_ war? Und welches Kriterium hätte man dafür? Doch nicht gar das lebhafte Spiel der Vorstellungen, die das Aussprechen des Satzes begleiten! Es ist klar, wir sind hier in einem Gebiet, das uns gar nichts angeht und aus dem wir schleunigst retirieren sollen.
 
 ### [Ts-209](/ts-209/#6.7) <span class="fac">[6\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/6.webp)</span>
 
@@ -398,7 +230,7 @@ Die Frage “was ist ein Wort” ist ganz analog der “was ist eine Schachfigur
 
 ### [Ts-209](/ts-209/#7.4) <span class="fac">[7\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/7.webp)</span>
 
-Die Übereinstimmung von Satz und Wirklichkeit ist der Übereinstimmung zwischen Bild und Abgebildeten nur so weit ähnlich, wie der Übereinstimmung zwischen einem Erinnerungsbild und dem gegenwärtigen Gegenstand.
+Die Übereinstimmung von Satz und Wirklichkeit ist der Übereinstimmung zwischen Bild und Abgebildetem nur so weit ähnlich, wie der Übereinstimmung zwischen einem Erinnerungsbild und dem gegenwärtigen Gegenstand.
 
 ### [Ts-209](/ts-209/#7.5) <span class="fac">[7\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/7.webp)</span>
 
@@ -542,11 +374,11 @@ Wie weiß ich, daß ich _das_ gefunden habe, was ich früher gesucht habe? (Daß
 
 ### [Ts-209](/ts-209/#11.4) <span class="fac">[11\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/11.webp)</span>
 
-Könnten wir uns aber überhaupt eine Sprache denken, in der die Erwartung, daß p eintreffen wird, nicht mit Zuhilfenahme von “p” beschrieben würde? Ist das nicht _ebenso_ unmöglich, wie eine Sprache, die non-p ohne Zuhilfenahme von “p” ausdrückte?
+Könnten wir uns aber überhaupt eine Sprache denken, in der die Erwartung, daß p eintreffen wird, nicht mit Zuhilfenahme von “p” beschrieben würde? Ist das nicht _ebenso_ unmöglich, wie eine Sprache, die non‑p ohne Zuhilfenahme von “p” ausdrückte?
 
 ### [Ts-209](/ts-209/#11.5) <span class="fac">[11\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/11.webp)</span>
 
-Ist es nicht einfach darum, weil sich die _Erwartung_ desselben Symbols bedient, wie der Gedanke an ihre Erfüllung. Denn wenn wir in Zeichen denken, so erwarten und wünschen wir auch in Zeichen. Und beinahe könnte man sagen, daß Einer auf deutsch hoffen und auch englisch fürchten könnte, oder umgekehrt).
+Ist es nicht einfach darum, weil sich die _Erwartung_ desselben Symbols bedient, wie der Gedanke an ihre Erfüllung. Denn wenn wir in Zeichen denken, so erwarten und wünschen wir auch in Zeichen. (Und beinahe könnte man sagen, daß Einer auf deutsch hoffen und auch englisch fürchten könnte, oder umgekehrt).
 
 ### [Ts-209](/ts-209/#11.6) <span class="fac">[11\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/11.webp)</span>
 
@@ -674,7 +506,7 @@ Aber was heißt das? Wie weiß ich, daß es nicht “weich” ist, an dessen Ste
 
 ### [Ts-209](/ts-209/#15.2) <span class="fac">[15\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/15.webp)</span>
 
-<span class="series-number">40</span> Inwiefern kann man die Farben mit den Punkten einer Skala vergleichen? Kann man sagen, daß die Richtung, die von schwarz zu rot führt, eine andere ist, als die, in welcher man von schwarz nach blau gehen muß? Denn wenn mir schwarz gegeben ist und ich rot erwarte, so ist es anders, als wenn mir schwarz gegeben ist und ich blau erwarte. Und wenn der Vergleich mit dem Maßstab stimmt, es muß mir das Wort blau sozusagen die Richtung angeben, in der ich von schwarz zu blau gelange; sozusagen die Methode, wie ich zu blau gelange. Könnte man nicht auch so sagen: “Der Satz muß den Ort von Blau konstruieren, den Punkt, an den die Tatsache gelangen muß, wenn das und das blau ist. Damit hängt es zusammen, daß ich sagen kann, diese Farbe kommt meiner Erwartung näher als die andere.
+<span class="series-number">40</span> Inwiefern kann man die Farben mit den Punkten einer Skala vergleichen? Kann man sagen, daß die Richtung, die von schwarz zu rot führt, eine andere ist, als die, in welcher man von schwarz nach blau gehen muß? Denn wenn mir schwarz gegeben ist und ich rot erwarte, so ist es anders, als wenn mir schwarz gegeben ist und ich blau erwarte. Und wenn der Vergleich mit dem Maßstab stimmt, es muß mir das Wort blau sozusagen die Richtung angeben, in der ich von schwarz zu blau gelange; sozusagen die Methode, wie ich zu blau gelange. Könnte man nicht auch so sagen: “Der Satz muß den Ort von Blau konstruieren, den Punkt, an den die Tatsache gelangen muß, wenn das und das blau ist.” Damit hängt es zusammen, daß ich sagen kann, diese Farbe kommt meiner Erwartung näher als die andere.
 
 ### [Ts-209](/ts-209/#15.3) <span class="fac">[15\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/15.webp)</span>
 
@@ -682,7 +514,7 @@ Wie drücken sich aber diese verschiedenen Richtungen in der Grammatik aus? Ist 
 
 ### [Ts-209](/ts-209/#15.4) <span class="fac">[15\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/15.webp)</span>
 
-<span class="series-number">41</span> Das Gefühl ist, als müßte non-p um p zu verneinen es erst in gewissem Sinne wahr machen. Man fragt “_was_ ist nicht der Fall”. Dieses muß dargestellt werden, kann aber doch nicht so dargestellt werden, daß p wirklich wahrgemacht wird.
+<span class="series-number">41</span> Das Gefühl ist, als müßte non‑p um p zu verneinen es erst in gewissem Sinne wahr machen. Man fragt “_was_ ist nicht der Fall”. Dieses muß dargestellt werden, kann aber doch nicht so dargestellt werden, daß p wirklich wahrgemacht wird.
 
 ### [Ts-209](/ts-209/#15.5) <span class="fac">[15\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/15.webp)</span>
 
@@ -690,7 +522,7 @@ Der rot-grün Blinde hat ein anderes Farbensystem als der Normale. Der rot-grün
 
 ### [Ts-209](/ts-209/#15.6) <span class="fac">[15\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/15.webp)</span>
 
-<span class="series-number">42</span> Das Grau muß bereits im Raum von dunkler und heller vorgestellt sein, wenn ich davon reden will, daß es dunkler oder heller werden kann. Man könnte also vielleicht auch sagen: Der Maßstab muß schon angelegt sein, ich kann ihn nicht – willkürlich – anlegen, ich kann nur einen Teilstrich darauf hervorheben. Das kommt auf Folgendes hinaus: Wenn es um mich her vollkommen still ist, so kann ich an diese Stille den Gehörsraum nicht willkürlich anbringen (aufbauen) oder nicht anbringen. D.h. es ist für mich entweder still im Gegensatz zu einen Laut, oder das Wort still hat keine Bedeutung für mich. D.h. ich kann nicht _wählen_ zwischen _innerem_ Gehör und innerer Taubheit. Und ebenso kann ich, wenn ich grau sehe, nicht zwischen normalem inneren Sehen, partieller oder vollkommener Farbenblindheit _wählen_.
+<span class="series-number">42</span> Das Grau muß bereits im Raum von dunkler und heller vorgestellt sein, wenn ich davon reden will, daß es dunkler oder heller werden kann. Man könnte also vielleicht auch sagen: Der Maßstab muß schon angelegt sein, ich kann ihn nicht – willkürlich – anlegen, ich kann nur einen Teilstrich darauf hervorheben. Das kommt auf Folgendes hinaus: Wenn es um mich her vollkommen still ist, so kann ich an diese Stille den Gehörsraum nicht willkürlich anbringen (aufbauen) oder nicht anbringen. D.h. es ist für mich entweder still im Gegensatz zu einem Laut, oder das Wort still hat keine Bedeutung für mich. D.h. ich kann nicht _wählen_ zwischen _innerem_ Gehör und innerer Taubheit. Und ebenso kann ich, wenn ich grau sehe, nicht zwischen normalem inneren Sehen, partieller oder vollkommener Farbenblindheit _wählen_.
 
 ### [Ts-209](/ts-209/#16.1) <span class="fac">[16\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/16.webp)</span>
 
@@ -738,7 +570,7 @@ Die Methode des Messens, z.B. des räumlichen Messens, verhält sich zu einer be
 
 ### [Ts-209](/ts-209/#16.12) <span class="fac">[16\[12\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/16.webp)</span>
 
-Die Anwendung, Applikation, des Maßstabes setzt keine Länge des zu messenden Objekts voraus. Ich kann daher messen lernen im Allgemeinen, ohne es an _jedem_ meßbaren Objekt auszuführen. (Das ist nicht einfach eine Analogie, sondern tatsächlich ein Beispiel.) Alles was ich brauche ist: Ich muß sicher sein können, daß ich meinen Maßstab anlegen kann. Wenn ich also sage: “Noch 3 Schritte und ich werde rot sehen”, so setzt das voraus, daß ich den Längen- und den Farben-Maßstab jedenfalls anlegen kann.
+Die Anwendung, Applikation, des Maßstabes setzt keine bestimmte Länge des zu messenden Objekts voraus. Ich kann daher messen lernen im Allgemeinen, ohne es an _jedem_ meßbaren Objekt auszuführen. (Das ist nicht einfach eine Analogie, sondern tatsächlich ein Beispiel.) Alles was ich brauche ist: Ich muß sicher sein können, daß ich meinen Maßstab anlegen kann. Wenn ich also sage: “Noch 3 Schritte und ich werde rot sehen”, so setzt das voraus, daß ich den Längen- und den Farben-Maßstab jedenfalls anlegen kann.
 
 ### [Ts-209](/ts-209/#17.1) <span class="fac">[17\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/17.webp)</span>
 
@@ -786,7 +618,7 @@ Der Strom des Lebens, oder der Strom der Welt fließt dahin, und unsere Sätze w
 
 ### [Ts-209](/ts-209/#18.4+19.1) <span class="fac">[18\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/18.webp),[19\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/19.webp)</span>
 
-<span class="series-number">49</span> Vielleicht beruht diese ganze Schwierigkeit auf der Übertragung des Zeitbegriffs der physikalischen Zeit, auf dem Verlauf der unmittelbaren Erlebnisse. Es ist eine Verwechslung der Zeit des Filmstreifens mit der Zeit des projizierten Bildes. Denn “die Zeit” hat eine andere Bedeutung, wenn wir das Gedächtnis als die Quelle der Zeit auffassen und wenn wir es als ein aufbewahrtes Bild des vergangenen Ereignisses auffassen. Wenn wir das Gedächtnis als ein Bild auffassen, dann ist es ein Bild eines physikalischen Ereignisses. Das Bild verblaßt und ich merke sein Verblassen, wenn ich es mit andern Zeugnissen des Vergangenen vergleiche. Hier ist das Gedächtnis nicht die Quelle der Zeit, sondern mehr oder weniger gute Aufbewahrerin dessen, was “wirklich” gewesen ist, und dieses war eben etwas, wovon wir auch andere Kunde haben können, ein physikalisches Ereignis. – Ganz anders ist es, wenn wir nun das Gedächtnis als Quelle der Zeit betrachten. Es ist hier kein Bild und kann auch nicht verblassen – in dem Sinne, wie ein Bild verblaßt, sodaß es seinen Gegenstand immer weniger getreu darstellt. Beide Ausdrucksweisen sind in Ordnung und gleichberechtigt, aber nicht miteinander vermischbar. Es ist ja klar, daß die Ausdrucksweise vom Gedächtnis als einem Bild, nur ein Bild ist; genau so, wie die Ausdrucksweise, die die Vorstellungen “Bilder der Gegenstände in unserem Geiste” (oder dergleichen) nennt. Was ein Bild ist, das wissen wir, aber die Vorstellungen sind doch gar keine Bilder. Denn sonst kann ich das Bild sehen und den Gegenstand, dessen Bild es ist; aber hier ist es offenbar ganz anders. Wir haben eben ein Gleichnis gebraucht und nun tyrannisiert uns das Gleichnis. In der Sprache dieses Gleichnisses kann ich mich nicht außerhalb des Gleichnisses bewegen. Es muß zu Unsinn führen, wenn man mit der Sprache dieses Gleichnis über das Gedächtnis als Quelle unserer Erkenntnis, als Verifikation unserer Sätze, reden will. Man kann von gegenwärtigen, vergangenen und zukünftigen Ereignissen in der physikalischen Welt reden, aber nicht von gegenwärtigen, vergangenen und zukünftigen Vorstellungen, wenn man als Vorstellung nicht doch wieder eine Art physikalischen Gegenstand (etwa jetzt ein physikalisches Bild, statt des Körpers) bezeichnet, sondern gerade eben das Gegenwärtige. Man kann also den Zeitbegriff, d.h. die Regeln der Syntax, wie sie von den physikalischen Substantiven gelten, nicht in der Welt der Vorstellung anwenden, d.h. nicht dort, wo man sich einer radikal anderen Ausdrucksweise bedient.
+<span class="series-number">49</span> Vielleicht beruht diese ganze Schwierigkeit auf der Übertragung des Zeitbegriffs der physikalischen Zeit, auf den Verlauf der unmittelbaren Erlebnisse. Es ist eine Verwechslung der Zeit des Filmstreifens mit der Zeit des projizierten Bildes. Denn “die Zeit” hat eine andere Bedeutung, wenn wir das Gedächtnis als die Quelle der Zeit auffassen und wenn wir es als ein aufbewahrtes Bild des vergangenen Ereignisses auffassen. Wenn wir das Gedächtnis als ein Bild auffassen, dann ist es ein Bild eines physikalischen Ereignisses. Das Bild verblaßt und ich merke sein Verblassen, wenn ich es mit andern Zeugnissen des Vergangenen vergleiche. Hier ist das Gedächtnis nicht die Quelle der Zeit, sondern mehr oder weniger gute Aufbewahrerin dessen, was “wirklich” gewesen ist, und dieses war eben etwas, wovon wir auch andere Kunde haben können, ein physikalisches Ereignis. – Ganz anders ist es, wenn wir nun das Gedächtnis als Quelle der Zeit betrachten. Es ist hier kein Bild und kann auch nicht verblassen – in dem Sinne, wie ein Bild verblaßt, sodaß es seinen Gegenstand immer weniger getreu darstellt. Beide Ausdrucksweisen sind in Ordnung und gleichberechtigt, aber nicht miteinander vermischbar. Es ist ja klar, daß die Ausdrucksweise vom Gedächtnis als einem Bild, nur ein Bild ist; genau so, wie die Ausdrucksweise, die die Vorstellungen “Bilder der Gegenstände in unserem Geiste” (oder dergleichen) nennt. Was ein Bild ist, das wissen wir, aber die Vorstellungen sind doch gar keine Bilder. Denn sonst kann ich das Bild sehen und den Gegenstand, dessen Bild es ist; aber hier ist es offenbar ganz anders. Wir haben eben ein Gleichnis gebraucht und nun tyrannisiert uns das Gleichnis. In der Sprache dieses Gleichnisses kann ich mich nicht außerhalb des Gleichnisses bewegen. Es muß zu Unsinn führen, wenn man mit der Sprache dieses Gleichnis über das Gedächtnis als Quelle unserer Erkenntnis, als Verifikation unserer Sätze, reden will. Man kann von gegenwärtigen, vergangenen und zukünftigen Ereignissen in der physikalischen Welt reden, aber nicht von gegenwärtigen, vergangenen und zukünftigen Vorstellungen, wenn man als Vorstellung nicht doch wieder eine Art physikalischen Gegenstand (etwa jetzt ein physikalisches Bild, statt des Körpers) bezeichnet, sondern gerade eben das Gegenwärtige. Man kann also den Zeitbegriff, d.h. die Regeln der Syntax, wie sie von den physikalischen Substantiven gelten, nicht in der Welt der Vorstellung anwenden, d.h. nicht dort, wo man sich einer radikal anderen Ausdrucksweise bedient.
 
 ### [Ts-209](/ts-209/#19.2) <span class="fac">[19\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/19.webp)</span>
 
@@ -932,7 +764,7 @@ Wie unterscheiden sich _seine_ Zahnschmerzen von den _meinen_? Wenn das Wort “
 
 ### [Ts-209](/ts-209/#25.1) <span class="fac">[25\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/25.webp)</span>
 
-<span class="series-number">63</span> Der Begriff der Zahnschmerzen als eines Gefühlsdatums ist allerdings auf den Zahn des Anderen ebenso anwendbar, wie auf den meinen, aber nur in dem Sinne, in dem es ganz wohl möglich wäre, in dem Zahn in eines andern Menschen Mund Schmerzen zu . Im Einklang mit der gegenwärtigen Ausdrucksweise würde man aber diese Tatsache nicht durch die Worte “ich fühle seinen Zahnschmerz” ausdrücken, sondern durch “ich habe in seinem Zahn Schmerzen”. – Man kann nun sagen: Freilich hast du nicht seinen Zahnschmerz, denn es ist auch dann sehr wohl möglich, daß er sagt “ich fühle in diesem Zahn nichts”. Und sollte ich in diesem Fall sagen “du lügst, ich fühle, wie dein Zahn schmerzt”?
+<span class="series-number">63</span> Der Begriff der Zahnschmerzen als eines Gefühlsdatums ist allerdings auf den Zahn des Anderen ebenso anwendbar, wie auf den meinen, aber nur in dem Sinne, in dem es ganz wohl möglich wäre, in dem Zahn in eines andern Menschen Mund Schmerzen zu empfinden. Im Einklang mit der gegenwärtigen Ausdrucksweise würde man aber diese Tatsache nicht durch die Worte “ich fühle seinen Zahnschmerz” ausdrücken, sondern durch “ich habe in seinem Zahn Schmerzen”. – Man kann nun sagen: Freilich hast du nicht seinen Zahnschmerz, denn es ist auch dann sehr wohl möglich, daß er sagt “ich fühle in diesem Zahn nichts”. Und sollte ich in diesem Fall sagen “du lügst, ich fühle, wie dein Zahn schmerzt”?
 
 ### [Ts-209](/ts-209/#25.2) <span class="fac">[25\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/25.webp)</span>
 
@@ -996,7 +828,7 @@ Zu sagen, daß die Anderen keine Schmerzen haben, setzt aber voraus, daß es Sin
 
 ### [Ts-209](/ts-209/#26.9) <span class="fac">[26\[9\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/26.webp)</span>
 
-<span class="series-number">66</span> Wie wäre es, wenn ich zwei Körper hätte, d.h. wenn mein Körper aus zwei getrennten Leibern bestünde? Hier sieht man – glaube ich – wieder, wie das Ich nicht auf der selber Stufe mit den Andern steht, denn wenn die Andern je zwei Körper hätten, so könnte ich es nicht erkennen. Kann ich mir denn die Erfahrung mit zwei Leibern denken? Die Gesichtserfahrung gewiß nicht.
+<span class="series-number">66</span> Wie wäre es, wenn ich zwei Körper hätte, d.h. wenn mein Körper aus zwei getrennten Leibern bestünde? Hier sieht man – glaube ich – wieder, wie das Ich nicht auf der selben Stufe mit den Andern steht, denn wenn die Andern je zwei Körper hätten, so könnte ich es nicht erkennen. Kann ich mir denn die Erfahrung mit zwei Leibern denken? Die Gesichtserfahrung gewiß nicht.
 
 ### [Ts-209](/ts-209/#26.10) <span class="fac">[26\[10\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/26.webp)</span>
 
@@ -1074,7 +906,9 @@ Ich meine: Was ich Zeichen nenne, muß das sein, was man in der Grammatik Zeiche
 
 ### [Ts-209](/ts-209/#28.8) <span class="fac">[28\[8\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/28.webp)</span>
 
-Andererseits ist es klar, daß wir eine Ausdrucksweise brauchen, in der wir die Phänomene des Gesichtsraums als solche isoliert darstellen können. “Ich sehe eine Lampe auf dem Tische stehen” sagt, wie es in unserer gewöhnlichen Sprache verstanden werden muß, mehr als die Beschreibung des Gesichtsraumes. Eine richtige Beschreibung wäre zwar: “Es scheint mir als sähe ich eine Lampe auf einem Tisch stehen” Aber diese Ausdrucksform ist irreleitend, weil sie es erscheinen läßt, als würde nichts Wirkliches beschrieben, sondern etwas, was seinem Wesen nach nicht klar sei. Während doch das “es scheint” nur besagt, daß etwas als besonderer Fall einer allgemeinen Regel beschrieben wird und das Ungewisse ist nur, ob sich weitere Ereignisse als besondere Fälle derselben Regel beschreiben lassen werden. Auf dem Film scheint eine Sinuslinie zu sein von der wir einzelne Stücke sehen. D.h. was wir sehen, läßt sich durch eine Sinuslinie auf dem Film und bestimmte Unterbrechungen des Lichtstrahls beschreiben. Um den Kreis K scheint ein konzentrischer Kreis gezeichnet und a, b, c, d, e, f als Tangenten an ihm gezogen worden zu sein. <img class="math math-inline" src="../math/7cce3dcab18556a0.svg" alt="🖵" style="width:0.600em;height:0.950em;vertical-align:-0.200em">
+Andererseits ist es klar, daß wir eine Ausdrucksweise brauchen, in der wir die Phänomene des Gesichtsraums als solche isoliert darstellen können. “Ich sehe eine Lampe auf dem Tische stehen” sagt, wie es in unserer gewöhnlichen Sprache verstanden werden muß, mehr als die Beschreibung des Gesichtsraumes. Eine richtige Beschreibung wäre zwar: “Es scheint mir als sähe ich eine Lampe auf einem Tisch stehen” Aber diese Ausdrucksform ist irreleitend, weil sie es erscheinen läßt, als würde nichts Wirkliches beschrieben, sondern etwas, was seinem Wesen nach nicht klar sei. Während doch das “es scheint” nur besagt, daß etwas als besonderer Fall einer allgemeinen Regel beschrieben wird und das Ungewisse ist nur, ob sich weitere Ereignisse als besondere Fälle derselben Regel beschreiben lassen werden. Auf dem Film scheint eine Sinuslinie zu sein von der wir einzelne Stücke sehen. D.h. was wir sehen, läßt sich durch eine Sinuslinie auf dem Film und bestimmte Unterbrechungen des Lichtstrahls beschreiben. Um den Kreis K scheint ein konzentrischer Kreis gezeichnet und a, b, c, d, e, f als Tangenten an ihn gezogen worden zu sein.
+
+![](../graphics/208,63r-2.svg)
 
 ### [Ts-209](/ts-209/#28.9) <span class="fac">[28\[9\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/28.webp)</span>
 
@@ -1176,7 +1010,7 @@ Natürlich ist auch das Wort “Gegenwart” hier nicht am Platz. Denn inwiefern
 
 ### [Ts-209](/ts-209/#31.7+32.1) <span class="fac">[31\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/31.webp),[32\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/32.webp)</span>
 
-<span class="series-number">76</span> Der erste Gedanke ist, daß es unverträglich ist, daß zwei Farben an _einem_ Ort zugleich sein sollten. Der nächste ist, daß zwei Farben an _einem_ Ort sich nur zu einer resultierenden Farbe ergänzen. Der dritte aber ist der Einwand: Wie verhält es sich mit Komplementärfarben? Wie ergänzen sich rot und grün? Etwa zu schwarz? Aber sehe ich denn grün in der schwarzen Farbe? – Aber sogar abgesehen davon: Wie ist es mit den Mischfarben, z.B. von rot und blau. Diese enthalten teils mehr teils weniger rot; was heißt das? Was es bedeutet, daß etwas _rot ist_, ist klar, aber, daß es mehr oder weniger rot _enthält_? – Und verschiedene Grade von rot sind miteinander unverträglich. Das könnte man sich etwa so erklärt denken, daß irgendwie kleine Quantitäten von rot addiert einen gewissen Grad von rot ergeben. Was heißt es aber dann zu sagen, daß etwa 5 solcher Quantitäten von rot vorhanden sind? Es kann natürlich nicht ein logisches Produkt sein, daß die Quantität № 1 vorhanden ist und die Quantität № 2 etc. bis 5; denn wie würde sich diese von einander unterscheiden? Es kann also der Satz, daß der Grad 5 von rot vorhanden ist, nicht so zerlegt werden. Und ich kann also auch keinen abschließenden Satz haben, daß das das ganze Rot ist, welches in dieser Farbe vorhanden ist; denn es hat keinen Sinn, zu sagen, daß kein rot mehr dazu kommt, da ich nicht durch das logische “und” Quantitäten von rot addieren konnte. Es heißt auch nichts, zu sagen, daß ein Stab, der 3 m lang ist, auch 2 m lang ist, weil er 2 + 1 m lang ist, denn man kann nicht sagen, er ist 2 m lang und er ist 1 m lang. Die Länge von 3 m ist etwas Neues. Und doch kann ich, wenn ich zwei verschiedene rote Blau sehe, sagen: Es gibt ein noch röteres Blau als das rötere dieser Beiden. D.h. ich kann aus dem Gegebenen das Nichtgegebene konstruieren.
+<span class="series-number">76</span> Der erste Gedanke ist, daß es unverträglich ist, daß zwei Farben an _einem_ Ort zugleich sein sollten. Der nächste ist, daß zwei Farben an _einem_ Ort sich nur zu einer resultierenden Farbe ergänzen. Der dritte aber ist der Einwand: Wie verhält es sich mit Komplementärfarben? Wie ergänzen sich rot und grün? Etwa zu schwarz? Aber sehe ich denn grün in der schwarzen Farbe? – Aber sogar abgesehen davon: Wie ist es mit den Mischfarben, z.B. von rot und blau. Diese enthalten teils mehr teils weniger rot; was heißt das? Was es bedeutet, daß etwas _rot ist_, ist klar, aber, daß es mehr oder weniger rot _enthält_? – Und verschiedene Grade von rot sind miteinander unverträglich. Das könnte man sich etwa so erklärt denken, daß irgendwie kleine Quantitäten von rot addiert einen gewissen Grad von rot ergeben. Was heißt es aber dann zu sagen, daß etwa 5 solcher Quantitäten von rot vorhanden sind? Es kann natürlich nicht ein logisches Produkt sein, daß die Quantität № 1 vorhanden ist und die Quantität № 2 etc. bis 5; denn wie würde sich diese von einander unterscheiden? Es kann also der Satz, daß der Grad 5 von rot vorhanden ist, nicht so zerlegt werden. Und ich kann also auch keinen abschließenden Satz haben, daß das das ganze Rot ist, welches in dieser Farbe vorhanden ist; denn es hat keinen Sinn, zu sagen, daß kein rot mehr dazu kommt, da ich nicht durch das logische “und” Quantitäten von rot addieren konnte. Es heißt auch nichts, zu sagen, daß ein Stab, der 3 m lang ist, auch 2 m lang ist, weil er 2 + 1 m lang ist, denn man kann nicht sagen, er ist 2 m lang und er ist 1 m lang. Die Länge von 3 m ist etwas Neues. Und doch kann ich, wenn ich zwei verschieden rote Blau sehe, sagen: Es gibt ein noch röteres Blau als das rötere dieser Beiden. D.h. ich kann aus dem Gegebenen das Nichtgegebene konstruieren.
 
 ### [Ts-209](/ts-209/#32.2) <span class="fac">[32\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/32.webp)</span>
 
@@ -1200,7 +1034,7 @@ Wenn ich z.B. sage, ein Fleck ist zugleich hellrot und dunkelrot, so denke ich d
 
 ### [Ts-209](/ts-209/#32.7) <span class="fac">[32\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/32.webp)</span>
 
-<span class="series-number">78</span> Wenn f(r) und f(g) einander widersprechen, so liegt das daran, daß r und g das f vollständig ausfüllen und nicht beide darin sein können. Das aber zeigt sich in unseren Zeichen nicht. Es muß sich aber zeigen, wenn wir nicht das Zeichen sondern das Symbol betrachten. Denn da dieses die Form der Gegenstände einbegreift, so muß sich dort, in dieser Form, die Unmöglichkeit von frfg zeigen.
+<span class="series-number">78</span> Wenn f(r) und f(g) einander widersprechen, so liegt das daran, daß r und g das f vollständig ausfüllen und nicht beide darin sein können. Das aber zeigt sich in unseren Zeichen nicht. Es muß sich aber zeigen, wenn wir nicht das Zeichen sondern das Symbol betrachten. Denn da dieses die Form der Gegenstände einbegreift, so muß sich dort, in dieser Form, die Unmöglichkeit von fr & fg zeigen.
 
 ### [Ts-209](/ts-209/#33.1) <span class="fac">[33\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/33.webp)</span>
 
@@ -1228,7 +1062,7 @@ Die beiden Sätze kollidieren im Gegenstand.
 
 ### [Ts-209](/ts-209/#33.7) <span class="fac">[33\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/33.webp)</span>
 
-Der Satz f(g) & f(r) ist nicht Unsinn, weil ja nicht _alle_ Wahrheitsmöglichkeiten wegfallen, wenn sie auch alle abgewiesen werden. Man kann aber sagen, daß hier das “ & ” eine andere Bedeutung hat, denn im allgemeinen bedeutet “x & y” (WFFF) dagegen hier (FFF). Und analoges gilt für x⌵y, etc.
+Der Satz f(g) & f(r) ist nicht Unsinn, weil ja nicht _alle_ Wahrheitsmöglichkeiten wegfallen, wenn sie auch alle abgewiesen werden. Man kann aber sagen, daß hier das “ & ” eine andere Bedeutung hat, denn im allgemeinen bedeutet “x & y” (WFFF) dagegen hier (FFF). Und analoges gilt für x⌵y, etc.
 
 ### [Ts-209](/ts-209/#33.8) <span class="fac">[33\[8\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/33.webp)</span>
 
@@ -1248,7 +1082,7 @@ Eine Mischfarbe, oder besser, eine Zwischenfarbe von blau und rot ist dies durch
 
 ### [Ts-209](/ts-209/#34.3) <span class="fac">[34\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/34.webp)</span>
 
-<span class="series-number">81</span> Es verhält sich übrigens mit Farben nicht anders als mit Tönen oder elektrischen Ladungen. Es handelt sich immer um die vollständige Beschreibung eines gewissen Zustandes in _einem_ Punkt oder zur selben Zeit. Könnte es nicht folgendes Schema geben: Die Farbe in einem Punkt ist nicht durch die Zuordnung _einer_ Zahl zu einem Punkt beschrieben, sondern durch die Zuordnung _mehrerer_ Zahlen. Eine Mischung dieser Zahlen macht erst die Farbe und um die vollständige Farbe zu beschreiben brauche ich den Satz, daß _diese_ Mischung nun die komplette Mischung ist, also nichts mehr dazukommen kann. Das wäre so, wie wenn ich den Geschmack eines Gerichtes beschriebe, indem ich die Ingredienzien aufzähle; dann muß ich am Schluß den Zusatz machen, daß das nun _alle_ Ingredienzien sind. So könnte man sagen, ist auch die Farbe erst dann fertig beschrieben, wenn alle ihre Ingredienzien angegeben sind, natürlich also mit dem Zusatz, daß es alle sind. Aber wie ist dieser Zusatz zu machen? Wenn in Form eines _Satzes_, dann müßte auch die unvollständige Beschreibung schon ein Satz sein. Und wenn nicht in Form eines eigenen Satzes, sondern nur durch irgend eine Art der Andeutung im ersten Satz, wie kann ich dann bewirken, daß ein zweiter Satz von derselben Form dem ersten Zwei Elementarsätze können einander ja nicht widersprechen.
+<span class="series-number">81</span> Es verhält sich übrigens mit Farben nicht anders als mit Tönen oder elektrischen Ladungen. Es handelt sich immer um die vollständige Beschreibung eines gewissen Zustandes in _einem_ Punkt oder zur selben Zeit. Könnte es nicht folgendes Schema geben: Die Farbe in einem Punkt ist nicht durch die Zuordnung _einer_ Zahl zu einem Punkt beschrieben, sondern durch die Zuordnung _mehrerer_ Zahlen. Eine Mischung dieser Zahlen macht erst die Farbe und um die vollständige Farbe zu beschreiben brauche ich den Satz, daß _diese_ Mischung nun die komplette Mischung ist, also nichts mehr dazukommen kann. Das wäre so, wie wenn ich den Geschmack eines Gerichtes beschriebe, indem ich die Ingredienzien aufzähle; dann muß ich am Schluß den Zusatz machen, daß das nun _alle_ Ingredienzien sind. So könnte man sagen, ist auch die Farbe erst dann fertig beschrieben, wenn alle ihre Ingredienzien angegeben sind, natürlich also mit dem Zusatz, daß es alle sind. Aber wie ist dieser Zusatz zu machen? Wenn in Form eines _Satzes_, dann müßte auch die unvollständige Beschreibung schon ein Satz sein. Und wenn nicht in Form eines eigenen Satzes, sondern nur durch irgend eine Art der Andeutung im ersten Satz, wie kann ich dann bewirken, daß ein zweiter Satz von derselben Form dem ersten widerspricht? Zwei Elementarsätze können einander ja nicht widersprechen.
 
 ### [Ts-209](/ts-209/#34.4) <span class="fac">[34\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/34.webp)</span>
 
@@ -1374,7 +1208,7 @@ Unterscheidet sich der Fall des allgemeinen Satzes “ein roter Kreis befindet s
 
 ### [Ts-209](/ts-209/#38.2) <span class="fac">[38\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/38.webp)</span>
 
-<span class="series-number">90</span> Angenommen, ein unvollständiges Bild ist: Ein roter Kreis steht auf einem andersfärbigen Hintergrund von der Farbe x. Es ist klar, daß dieses Bild im positiven Sinne als Satz verwendet werden kann, aber auch im negativen. Im negativen Sinne sagt es, was Russell durch non (∃x)․Fx ausdrückt. Gibt es nun in meiner Auffassung auch ein Analogen zu Russells (∃x)․nonFx? Das hieße: Es gibt ein x wofür es nicht wahr ist, daß ein roter Kreis auf dem Hintergrund von dieser Farbe steht. Oder mit andern Worten: Es gibt eine Farbe des Hintergrundes, auf der kein roter Kreis steht. Und das ist hier Unsinn!
+<span class="series-number">90</span> Angenommen, ein unvollständiges Bild ist: Ein roter Kreis steht auf einem andersfärbigen Hintergrund von der Farbe x. Es ist klar, daß dieses Bild im positiven Sinne als Satz verwendet werden kann, aber auch im negativen. Im negativen Sinne sagt es, was Russell durch non (∃x)․Fx ausdrückt. Gibt es nun in meiner Auffassung auch ein Analogon zu Russells (∃x)․nonFx? Das hieße: Es gibt ein x wofür es nicht wahr ist, daß ein roter Kreis auf dem Hintergrund von dieser Farbe steht. Oder mit andern Worten: Es gibt eine Farbe des Hintergrundes, auf der kein roter Kreis steht. Und das ist hier Unsinn!
 
 ### [Ts-209](/ts-209/#38.3) <span class="fac">[38\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/38.webp)</span>
 
@@ -1470,7 +1304,7 @@ Angenommen, mein Gesichtsbild besteht aus zwei gleichgroßen roten Kreisen auf b
 
 ### [Ts-209](/ts-209/#42.2) <span class="fac">[42\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/42.webp)</span>
 
-Wie ist es mit dem Satz “(∃x,y,z)․aRx & xRy & yRz & zRb ․⌵․ aRy & yRx & xRz & zRb․⌵․ etc.” (Es folgen alle Kombinationen)? Kann ich ihn nicht verständlich in der Form schreiben: “<img class="math math-inline" src="../math/fbc3bfbaa13961ce.svg" alt="(\exists 3)&#95;{x}\cdot aRxRb" style="width:5.890em;height:0.897em;vertical-align:-0.164em">” etwa “zwischen a und b sind 3 Glieder eingeschaltet”. Hier haben wir den Begriff gebildet “Glied zwischen a und b”. (Dinge zwischen diesen Wänden.)
+Wie ist es mit dem Satz “(∃x,y,z)․aRx & xRy & yRz & zRb ․⌵․ aRy & yRx & xRz & zRb․⌵․ etc.” (Es folgen alle Kombinationen)? Kann ich ihn nicht verständlich in der Form schreiben: “<img class="math math-inline" src="../math/209,42-1.svg" alt="(\exists 3)&#95;{x}\cdot aRxRb" style="width:5.890em;height:0.897em;vertical-align:-0.164em">” etwa “zwischen a und b sind 3 Glieder eingeschaltet”. Hier haben wir den Begriff gebildet “Glied zwischen a und b”. (Dinge zwischen diesen Wänden.)
 
 ### [Ts-209](/ts-209/#42.3) <span class="fac">[42\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/42.webp)</span>
 
@@ -1486,7 +1320,9 @@ Man könnte nun den Begriffsumfang wie einen Gegenstand betrachten, dessen Name 
 
 ### [Ts-209](/ts-209/#42.6) <span class="fac">[42\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/42.webp)</span>
 
-<img class="math math-inline" src="../math/24712470e9460621.svg" alt="(\exists 1)&#95;{x}Fx \;\&amp;\;" style="width:4.815em;height:0.864em;vertical-align:-0.164em"><img class="math math-inline" src="../math/48361485e5dfc666.svg" alt="(\exists 1)&#95;{x}Gx \;\&amp;\;" style="width:4.981em;height:0.870em;vertical-align:-0.164em"><img class="math math-inline" src="../math/c35fdbab0eb72ccd.svg" alt="(x).\text{non}\,(Fx \;\&amp;\;" style="width:6.456em;height:0.856em;vertical-align:-0.164em"><img class="math math-inline" src="../math/cfcf01dabf36054e.svg" alt="Gx) \,.\supset.\," style="width:3.591em;height:0.870em;vertical-align:-0.164em"><img class="math math-inline" src="../math/a26cd40e27bf9a07.svg" alt="(\exists 2)&#95;{x}.Fx\,.\vee.\,Gx" style="width:7.047em;height:0.870em;vertical-align:-0.164em"> Wenn hier F und G die Formen x = a ․⌵․ x = b, etc. sind, dann ist der ganze Satz eine Vorrichtung geworden, die dafür sorgt, daß richtig addiert wird.
+<img class="math math-block-part" src="../math/ts-209-42-0.svg" alt="(\exists 1)&#95;{x}Fx \;\&amp;\;(\exists 1)&#95;{x}Gx \;\&amp;\;" style="width:9.795em;height:0.870em;vertical-align:-0.164em"> <img class="math math-block-part" src="../math/ts-209-42-2.svg" alt="(x).\text{non}\,(Fx \;\&amp;\;Gx) \,.\supset.\," style="width:9.880em;height:0.870em;vertical-align:-0.164em"> <img class="math math-block-part" src="../math/ts-209-42-4.svg" alt="(\exists 2)&#95;{x}.Fx\,.\vee.\,Gx" style="width:7.047em;height:0.870em;vertical-align:-0.164em">
+
+Wenn hier F und G die Formen x = a ․⌵․ x = b, etc. sind, dann ist der ganze Satz eine Vorrichtung geworden, die dafür sorgt, daß richtig addiert wird.
 
 ### [Ts-209](/ts-209/#42.7) <span class="fac">[42\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/42.webp)</span>
 
@@ -1504,7 +1340,7 @@ Das Axiom of infinity ist schon darum ein Unsinn, weil die Möglichkeit, es ausz
 
 <span class="series-number">101</span> (3)xFx & (4)xGx & non (∃x)Fx & Gx ․⊃․ (3 + 4)x․Fx ․⌵․ Gx
 
-Dieser Ausdruck ist nicht dasselbe wie die Ersetzungsregel 3 + 4 = 7.
+Dieser Ausdruck ist nicht dasselbe wie die Ersetzungsregel 3 + 4 = 7.
 
 ### [Ts-209](/ts-209/#42.11) <span class="fac">[42\[11\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/42.webp)</span>
 
@@ -1520,7 +1356,7 @@ Hat es einen Sinn zu sagen, daß eine Relation 2 Gegenstände miteinander verbin
 
 ### [Ts-209](/ts-209/#43.3) <span class="fac">[43\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/43.webp)</span>
 
-Von den Dingen a, b, c, d haben 3 die Eigenschaft F. Das kann durch eine Disjunktion ausgedrückt werden. Offenbar auch ein Fall, wo eine Zahlenangabe sich nicht auf einen Begriff bezieht (obwohl man es mittels des “ = ” auch so erscheinen lassen kann.)
+Von den Dingen a, b, c, d haben nur 3 die Eigenschaft F. Das kann durch eine Disjunktion ausgedrückt werden. Offenbar auch ein Fall, wo eine Zahlangabe sich nicht auf einen Begriff bezieht (obwohl man es mittels des “ = ” auch so erscheinen lassen kann.)
 
 ### [Ts-209](/ts-209/#43.4) <span class="fac">[43\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/43.webp)</span>
 
@@ -1552,7 +1388,7 @@ Das Additionstheorem ist also in ihm (unter anderem) zu erkennen, nicht _durch_ 
 
 ### [Ts-209](/ts-209/#44.2) <span class="fac">[44\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/44.webp)</span>
 
-<span class="series-number">104</span> Darauf könnte man sagen: Was ich am Zeichen A wahrnehme und die Beziehung der Zahlzeichen nenne, ist wieder nur das Zusammenfassen von Begriffsumfängen: Ich vereinige die 5 ersten Striche der rechten Klammer, die in einer 1-1-Beziehung zu den 5 in der einen linken Klammer stehen und die folgenden 7 Striche der rechten Klammer, die in einer 1-1-Beziehung zu den 7 in der anderen linken Klammer stehen, zu 12 Strichen, die das Eine oder das Andere tun. Aber auch, wenn ich diesen Gedankenprozeß durchginge, so bliebe das als fundamentale Einsicht, daß sich die 5 Striche und die 7 _gerade zu_ 12 vereinigen (also etwa zu derselben Struktur, wie auch 4 und 4 und 4). – Was uns das lehrt, ist immer nur die Einsicht in die interne Beziehung der Strukturen und nicht irgend ein Satz oder eine Überlegung der Logik. Und zwar ist für diese Einsicht alles an der Tautologie außer den Zahlstrukturen nur Beiwerk; nur auf diese kommt es für den arithmetischen Satz an. (Alles andere gehört zur _Anwendung_ des arithmetischen Satzes).
+<span class="series-number">104</span> Darauf könnte man sagen: Was ich am Zeichen A wahrnehme und die Beziehung der Zahlzeichen nenne, ist wieder nur das Zusammenfassen von Begriffsumfängen: Ich vereinige die 5 ersten Striche der rechten Klammer, die in einer 1‑1-Beziehung zu den 5 in der einen linken Klammer stehen und die folgenden 7 Striche der rechten Klammer, die in einer 1‑1-Beziehung zu den 7 in der anderen linken Klammer stehen, zu 12 Strichen, die das Eine oder das Andere tun. Aber auch, wenn ich diesen Gedankenprozeß durchginge, so bliebe das als fundamentale Einsicht, daß sich die 5 Striche und die 7 _gerade zu_ 12 vereinigen (also etwa zu derselben Struktur, wie auch 4 und 4 und 4). – Was uns das lehrt, ist immer nur die Einsicht in die interne Beziehung der Strukturen und nicht irgend ein Satz oder eine Überlegung der Logik. Und zwar ist für diese Einsicht alles an der Tautologie außer den Zahlstrukturen nur Beiwerk; nur auf diese kommt es für den arithmetischen Satz an. (Alles andere gehört zur _Anwendung_ des arithmetischen Satzes).
 
 ### [Ts-209](/ts-209/#44.3) <span class="fac">[44\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/44.webp)</span>
 
@@ -1620,7 +1456,7 @@ Ich meine: Die Zahlen sind das, was ich in meiner Sprache durch die Zahlenschema
 
 ### [Ts-209](/ts-209/#45.9) <span class="fac">[45\[9\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/45.webp)</span>
 
-Sind es dieselben Zahlen mit denen ich die Pferde in einem Stall und die verschiedenen Tierarten im Stall zähle? Mit denen ich die Striche auf der Zeile und die Arten von Gruppen (auch den verschiedenen Strichzahlen) zähle? Ob es im gleichen Sinne Kardinalzahlen sind, hängt davon ab, ob die gleichen syntaktischen Regeln für sie gelten. (Daß in einem Zimmer kein Mensch ist, ist denkbar, aber nicht, daß ein Mensch _keiner_ Rasse darin ist.)
+Sind es dieselben Zahlen mit denen ich die Pferde in einem Stall und die verschiedenen Tierarten im Stall zähle? Mit denen ich die Striche auf der Zeile und die Arten von Gruppen (nach den verschiedenen Strichzahlen) zähle? Ob es im gleichen Sinne Kardinalzahlen sind, hängt davon ab, ob die gleichen syntaktischen Regeln für sie gelten. (Daß in einem Zimmer kein Mensch ist, ist denkbar, aber nicht, daß ein Mensch _keiner_ Rasse darin ist.)
 
 ### [Ts-209](/ts-209/#46.1) <span class="fac">[46\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/46.webp)</span>
 
@@ -1648,7 +1484,7 @@ Jede Rechnung der Mathematik ist eine Anwendung ihrer selbst und hat nur als sol
 
 ### [Ts-209](/ts-209/#46.7) <span class="fac">[46\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/46.webp)</span>
 
-Die Kardinalzahl ist auf die Subjekt-Prädikat-Form anzuwenden, aber nicht auf jede Abart dieser Form. Und soweit sie anwendbar ist, charakterisiert sie eben die SubjektPrädikat-Form.
+Die Kardinalzahl ist auf die Subjekt-Prädikat-Form anzuwenden, aber nicht auf jede Abart dieser Form. Und soweit sie anwendbar ist, charakterisiert sie eben die Subjekt-Prädikat-Form.
 
 ### [Ts-209](/ts-209/#46.8) <span class="fac">[46\[8\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/46.webp)</span>
 
@@ -1700,7 +1536,7 @@ Angenommen, mit dieser Rechnung wollte ich folgende Aufgabe lösen: Wenn ich 11 
 
 ### [Ts-209](/ts-209/#48.1) <span class="fac">[48\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/48.webp)</span>
 
-<span class="series-number">112</span> So verschieden Striche und Gerichtsverhandlungen sind, so kann man doch Gerichtsverhandlungen durch Striche in einem Kalender darstellen. Und kann die einen statt der anderen zählen. Es ist nicht so, wenn ich etwa Hutgrößen Zählen will. Drei Hutgrößen durch 3 Striche zu repräsentieren wäre nicht natürlich. Ebenso, wie wenn ich eine Maßzahl, 3 m, durch 3 Striche darstellen wollte. Man kann das ja tun, nur stellt dann “!!!∣∣∣” auf eine andere Weise dar.
+<span class="series-number">112</span> So verschieden Striche und Gerichtsverhandlungen sind, so kann man doch Gerichtsverhandlungen durch Striche in einem Kalender darstellen. Und kann die einen statt der anderen zählen. Es ist nicht so, wenn ich etwa Hutgrößen Zählen will. Drei Hutgrößen durch 3 Striche zu repräsentieren wäre nicht natürlich. Ebenso, wie wenn ich eine Maßzahl, 3 m, durch 3 Striche darstellen wollte. Man kann das ja tun, nur stellt dann “∣∣∣” auf eine andere Weise dar.
 
 ### [Ts-209](/ts-209/#48.2) <span class="fac">[48\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/48.webp)</span>
 
@@ -1764,7 +1600,7 @@ Denken wir an “Gegenstände” wie: Ein Blitzschlag, das gleichzeitige Eintref
 
 ### [Ts-209](/ts-209/#49.8+50.1) <span class="fac">[49\[8\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/49.webp),[50\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/50.webp)</span>
 
-Man kann natürlich die Subjekt-Prädikat- oder was dasselbe ist die ArgumentFunktion-Form als eine Norm der Darstellung auffassen und dann ist es allerdings wichtig und charakteristisch, daß sich in jedem Fall, wenn wir Zahlen anwenden, die Zahl als Eigenschaft eines Prädikates darstellen läßt. Nur müssen wir uns darüber im klaren sein, daß wir es nun nicht mit Gegenständen und Begriffen zu tun haben, als den Ergebnissen einer Zerlegung, sondern mit Normen, in die wir den Satz gepreßt haben. Und es hat freilich eine Bedeutung, daß er sich auf diese Norm hat bringen lassen. Aber das In-eine-Norm-Pressen ist das Gegenteil einer Analyse. Wie man, um den natürlichen Wuchs des Apfelbaums zu studieren, nicht den Spalierbaum anschaut, außer, um zu sehen, wie sich _dieser_ Baum unter _diesem_ Zwang verhält.
+Man kann natürlich die Subjekt-Prädikat- oder was dasselbe ist die Argument-Funktion-Form als eine Norm der Darstellung auffassen und dann ist es allerdings wichtig und charakteristisch, daß sich in jedem Fall, wenn wir Zahlen anwenden, die Zahl als Eigenschaft eines Prädikates darstellen läßt. Nur müssen wir uns darüber im klaren sein, daß wir es nun nicht mit Gegenständen und Begriffen zu tun haben, als den Ergebnissen einer Zerlegung, sondern mit Normen, in die wir den Satz gepreßt haben. Und es hat freilich eine Bedeutung, daß er sich auf diese Norm hat bringen lassen. Aber das In-eine-Norm-Pressen ist das Gegenteil einer Analyse. Wie man, um den natürlichen Wuchs des Apfelbaums zu studieren, nicht den Spalierbaum anschaut, außer, um zu sehen, wie sich _dieser_ Baum unter _diesem_ Zwang verhält.
 
 ### [Ts-209](/ts-209/#50.2) <span class="fac">[50\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/50.webp)</span>
 
@@ -1786,7 +1622,7 @@ Ganz analog muß es sich nun mit den Permutationen verhalten. Die Permutationen 
 
 Wenn man sagt, A B lasse 2 Permutationen zu, so klingt das, als mache man eine _allgemeine_ Aussage, analog der “in dem Zimmer sind 2 Menschen”, wobei über die Menschen noch nichts weiter gesagt ist und bekannt sein braucht. Das ist aber im Falle A B nicht so. Ich kann A B, B A nicht allgemeiner beschreiben und daher kann der Satz, es seien 2 Permutationen möglich, nicht weniger sagen, als, es sind die Permutationen A B und B A möglich. Zu sagen, es sind 6 Permutationen von 3 Elementen möglich kann nicht weniger, d.h. etwas allgemeineres sagen, als das Schema zeigt:
 
-<img class="math math-block" src="../math/2cb62d88591d4caf.svg" alt="\begin{array}{ccc} A &amp; B &amp; C \\ A &amp; C &amp; B \\ B &amp; A &amp; C \\ B &amp; C &amp; A \\ C &amp; A &amp; B \\ C &amp; B &amp; A \end{array}" style="display:block;width:5.166em;height:8.250em">
+<img class="math math-block" src="../math/209,51-1.svg" alt="\begin{array}{ccc} A &amp; B &amp; C \\ A &amp; C &amp; B \\ B &amp; A &amp; C \\ B &amp; C &amp; A \\ C &amp; A &amp; B \\ C &amp; B &amp; A \end{array}" style="display:block;width:5.166em;height:8.250em">
 
 Denn es ist _unmöglich_ die Zahl der möglichen Permutationen zu kennen, ohne diese selbst zu kennen. Und wäre das nicht so, so könnte die Kombinatorik nicht zu ihren allgemeinen Formeln kommen. Das Gesetz, welches wir in der Bildung der Permutationen erkennen, ist durch die Gleichung p = n! dargestellt. Ich glaube, in demselben Sinn, wie der Kreis durch die Kreisgleichung. – Ich kann freilich die Zahl 2 den Permutationen A B, B A zuordnen, sowie die 6 den ausgeführten Permutationen von A, B, C, aber das gibt mir nicht den Satz der Kombinationslehre. – Das was ich in A B, B A sehe, ist eine interne Relation, die sich daher nicht beschreiben läßt. D.h. _das_ läßt sich nicht beschreiben, was diese Klasse von Permutationen komplett macht. – Zählen kann ich nur was tatsächlich da ist, nicht die Möglichkeiten. Ich kann aber z.B. berechnen, wieviele Zeilen ein Mensch schreiben muß, wenn er in jede Zeile eine Permutation von 3 Elementen setzt und solange permutiert, bis er ohne Wiederholung nicht weiter kann. Und das heißt, er braucht 6 Zeilen um auf diese Weise die Permutationen A B C, A C B etc. hinzuschreiben, denn dies sind eben “_die_ Permutationen von A, B, C”. Es hat aber keinen Sinn zu sagen, dies seien alle Permutationen von A B C.
 
@@ -1804,11 +1640,11 @@ Der Satz, es gibt 6 Permutationen von 3 Elementen, ist identisch mit dem Permuta
 
 ### [Ts-209](/ts-209/#51.5) <span class="fac">[51\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/51.webp)</span>
 
-Man kann auch sagen, der Satz “es gibt 6 Permutationen von 3 Elementen” verhält sich genau so zum Satz “es sind 6 Leute im Zimmer”, wie der Satz 3 + 3 = 6, den man auch in der Form “es gibt 6 Einheiten in 3 + 3” aussprechen könnte. Und wie ich in dem einen Fall die Reihen im Permutationsschema zähle, so kann ich im andern die Striche im <img class="math math-inline" src="../math/d25c4af015996719.svg" alt="\begin{array}{ccc}|&amp;|&amp;|\\|&amp;|&amp;|\end{array}" style="width:3.624em;height:2.650em;vertical-align:-0.640em;margin:-0.495em 0 -0.435em"> zählen.
+Man kann auch sagen, der Satz “es gibt 6 Permutationen von 3 Elementen” verhält sich genau so zum Satz “es sind 6 Leute im Zimmer”, wie der Satz 3 + 3 = 6, den man auch in der Form “es gibt 6 Einheiten in 3 + 3” aussprechen könnte. Und wie ich in dem einen Fall die Reihen im Permutationsschema zähle, so kann ich im andern die Striche im <img class="math math-inline" src="../math/209,51-2.svg" alt="\begin{array}{ccc}|&amp;|&amp;|\\|&amp;|&amp;|\end{array}" style="width:3.624em;height:2.650em;vertical-align:-0.640em;margin:-0.495em 0 -0.435em"> zählen.
 
 ### [Ts-209](/ts-209/#51.6) <span class="fac">[51\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/51.webp)</span>
 
-Wie ich 4 × 3 = 12 durch das Schema beweisen kann: <img class="math math-block math-display" src="../math/e513cb45b15381c9.svg" alt="\begin{array}{ccc}\text{o}&amp;\text{o}&amp;\text{o}\\\text{o}&amp;\text{o}&amp;\text{o}\\\text{o}&amp;\text{o}&amp;\text{o}\\\text{o}&amp;\text{o}&amp;\text{o}\end{array}" style="display:block;width:4.638em;height:5.450em">, so kann ich 3! = 6 durch das Permutationsschema beweisen.
+Wie ich 4 × 3 = 12 durch das Schema beweisen kann: <img class="math math-inline" src="../math/209,51-3.svg" alt="\begin{array}{ccc}\text{o}&amp;\text{o}&amp;\text{o}\\\text{o}&amp;\text{o}&amp;\text{o}\\\text{o}&amp;\text{o}&amp;\text{o}\\\text{o}&amp;\text{o}&amp;\text{o}\end{array}" style="width:4.638em;height:5.450em;vertical-align:-4.500em;margin-right:0.09em">, so kann ich 3! = 6 durch das Permutationsschema beweisen.
 
 ### [Ts-209](/ts-209/#51.7) <span class="fac">[51\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/51.webp)</span>
 
@@ -1822,7 +1658,7 @@ Das Symbol für eine Klasse ist eine Liste.
 
 Kann ich wissen, daß auf diesem Tisch gleichviel Äpfel und Birnen liegen und nicht wissen, wieviel? Und was heißt es, nicht zu wissen wieviel? Und wie kann ich es herausfinden? Wohl durch zählen. Es ist offenbar, daß man die Gleichzahligkeit durch Zuordnung erkennen kann, ohne die Klassen zu zählen.
 
-<img class="math math-block" src="../math/3b434c4006b85f1c.svg" alt="\struck{\vert\vert\vert\vert\vert\vert\vert\vert\vert\vert\vert\vert\vert\vert}" style="display:block;width:3.312em;height:0.800em">
+<img class="math math-block" src="../math/209,52-1.svg" alt="\struck{\vert\vert\vert\vert\vert\vert\vert\vert\vert\vert\vert\vert\vert\vert}" style="display:block;width:3.312em;height:0.800em">
 
 ### [Ts-209](/ts-209/#52.2) <span class="fac">[52\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/52.webp)</span>
 
@@ -1838,7 +1674,7 @@ Die Kardinalzahl ist eine interne Eigenschaft einer Liste.
 
 ### [Ts-209](/ts-209/#52.5) <span class="fac">[52\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/52.webp)</span>
 
-<img class="math math-block" src="../math/3b434c4006b85f1c.svg" alt="\struck{\vert\vert\vert\vert\vert\vert\vert\vert\vert\vert\vert\vert\vert\vert}" style="display:block;width:3.312em;height:0.800em">
+<img class="math math-block math-drawing" src="../math/ts-209-52-pairing.svg" alt="○ ○ ○ / × ×" style="display:block;width:5.600em;height:4.550em">
 
 Welcher Art ist die _Unmöglichkeit_ der 1–1 Zuordnung von, z.B., 3 Kreisen und 2 Kreuzen? Man könnte auch fragen – und es wäre offenbar dieselbe Art Frage – welcher Art ist die Unmöglichkeit der zeichnerischen Zuordnung durch parallele Geraden, wenn die Anordnung die gegebene ist?
 
@@ -1872,9 +1708,12 @@ Welche Beziehung besteht denn zwischen dem Zeichen “≝” und jenem Gleichhei
 
 ### [Ts-209](/ts-209/#53.4) <span class="fac">[53\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/53.webp)</span>
 
-Man dürfte also die Erklärung des Gleichheitszeichens nicht so schreiben: x = x ist Taut.
+Man dürfte also die Erklärung des Gleichheitszeichens nicht so schreiben:
 
-x = y Kont. sondern man müßte sagen: Wenn, und _nur_ wenn, “x” und “y” den Zeichenregeln zufolge die gleiche Bedeutung haben, dann ist „x = y” Taut.; wenn „x” und “y” den Zeichenregeln zufolge nicht dieselbe Bedeutung haben, dann ist „x = y” Kont.. Es wäre dann zweckmäßig, das so erklärte Gleichheitszeichen anders zu schreiben zum Unterschied von “x = y” welches eine Zeichenregel darstellt und besagt, daß wir x durch y ersetzen dürfen. Das nämlich kann ich aus dem oben erklärten Zeichen nicht ersehen, sondern nur daraus daß es eine Tautologie ist, aber auch das weiß ich ja erst, wenn ich schon die Ersetzungsregeln kenne.
+x = x ist Taut.\
+x = y ist Kont.
+
+sondern man müßte sagen: Wenn, und _nur_ wenn, “x” und “y” den Zeichenregeln zufolge die gleiche Bedeutung haben, dann ist „x = y” Taut.; wenn „x” und “y” den Zeichenregeln zufolge nicht dieselbe Bedeutung haben, dann ist „x = y” Kont.. Es wäre dann zweckmäßig, das so erklärte Gleichheitszeichen anders zu schreiben zum Unterschied von “x = y” welches eine Zeichenregel darstellt und besagt, daß wir x durch y ersetzen dürfen. Das nämlich kann ich aus dem oben erklärten Zeichen nicht ersehen, sondern nur daraus daß es eine Tautologie ist, aber auch das weiß ich ja erst, wenn ich schon die Ersetzungsregeln kenne.
 
 ### [Ts-209](/ts-209/#53.5) <span class="fac">[53\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/53.webp)</span>
 
@@ -1898,7 +1737,11 @@ Die Theorie der Identität bei Ramsey macht den Fehler, den man machen würde, w
 
 ### [Ts-209](/ts-209/#54.2) <span class="fac">[54\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/54.webp)</span>
 
-Weyls Widerspruch “Heterologisch”: nonf(“f”) [unreadable] “f” ist heterologisch = F(“f”) ≝. F(“F”) = nonF(“F”) = non[non (nonf̂(“f̂”)) (“nonf̂ (“f̂”)”)]
+Weyls Widerspruch “Heterologisch”:
+
+nonf(“f”) ≝ “f” ist heterologisch = F(“f”) ≝.
+
+F(“F”) = nonF(“F”) = non[non (nonf̂(“f̂”)) (“nonf̂ (“f̂”)”)]
 
 ### [Ts-209](/ts-209/#54.3) <span class="fac">[54\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/54.webp)</span>
 
@@ -1906,7 +1749,7 @@ Weyls Widerspruch “Heterologisch”: nonf(“f”) [unreadable] “f” ist he
 
 ### [Ts-209](/ts-209/#54.4) <span class="fac">[54\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/54.webp)</span>
 
-Es ist, als wäre die Allgemeinheit eines Satzes wie “(n)non chromatisch n” nur eine Anweisung auf die eigentliche, wirkliche, mathematische Allgemeinheit eines Satzes. Gleichsam nur eine Beschreibung der Allgemeinheit, nicht diese selbst. Als bilde der Satz nur auf rein äußerliche Weise ein Zeichen, dem man erst von innen Sinn geben muß.
+Es ist, als wäre die Allgemeinheit eines Satzes wie “(n)non chr n” nur eine Anweisung auf die eigentliche, wirkliche, mathematische Allgemeinheit eines Satzes. Gleichsam nur eine Beschreibung der Allgemeinheit, nicht diese selbst. Als bilde der Satz nur auf rein äußerliche Weise ein Zeichen, dem man erst von innen Sinn geben muß.
 
 ### [Ts-209](/ts-209/#54.5) <span class="fac">[54\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/54.webp)</span>
 
@@ -1930,7 +1773,7 @@ Wenn ein Satz einen bestimmten Sinn haben soll (und sonst ist er unsinnig) so mu
 
 ### [Ts-209](/ts-209/#54.10) <span class="fac">[54\[10\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/54.webp)</span>
 
-<span class="series-number">123</span> [unreadable] Wenn ich auf einer endlosen Strecke nur durch Probieren weiterkomme, warum soll es bei einer unendlichen anders sein? Und dann kann ich natürlich nie ans Ziel kommen. Aber wenn ich auf der unendlichen Strecke nur schrittweise weitergehe, so kann ich die unendliche Strecke ja überhaupt nicht erfassen. Ich erfasse sie also auf andere Weise; und wenn ich sie erfaßt habe, so kann der Satz über sie nur so verifiziert werden, wie er sie aufgefaßt hat.
+<span class="series-number">123</span> [siehe 208 S. 21] Wenn ich auf einer endlosen Strecke nur durch Probieren weiterkomme, warum soll es bei einer unendlichen anders sein? Und dann kann ich natürlich nie ans Ziel kommen. Aber wenn ich auf der unendlichen Strecke nur schrittweise weitergehe, so kann ich die unendliche Strecke ja überhaupt nicht erfassen. Ich erfasse sie also auf andere Weise; und wenn ich sie erfaßt habe, so kann der Satz über sie nur so verifiziert werden, wie er sie aufgefaßt hat.
 
 ### [Ts-209](/ts-209/#54.11+55.1) <span class="fac">[54\[11\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/54.webp),[55\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/55.webp)</span>
 
@@ -2026,7 +1869,7 @@ Es wäre eine gute Frage für die Scholastiker gewesen: “Kann Gott alle Stelle
 
 ### [Ts-209](/ts-209/#57.5) <span class="fac">[57\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/57.webp)</span>
 
-<span class="series-number">129</span> Ein Satz, der von allen Sätzen, oder allen Funktionen handelt, ist von vorn herein eine Unmöglichkeit: Was durch einen solchen ausgedrückt werden sollte, müßte durch eine Induktion gezeigt werden. (Z.B. daß _alle_ Sätze <img class="math math-inline" src="../math/15196b389da571a8.svg" alt="\text{non}^{2n}p" style="width:3.040em;height:1.126em;vertical-align:-0.276em"> dasselbe sagen.) Diese Induktion ist selbst kein Satz und deshalb ist ein circulus vitiosus ausgeschlossen.
+<span class="series-number">129</span> Ein Satz, der von allen Sätzen, oder allen Funktionen handelt, ist von vorn herein eine Unmöglichkeit: Was durch einen solchen ausgedrückt werden sollte, müßte durch eine Induktion gezeigt werden. (Z.B. daß _alle_ Sätze <img class="math math-inline" src="../math/209,57-1.svg" alt="\text{non}^{2n}p" style="width:3.040em;height:1.126em;vertical-align:-0.276em"> dasselbe sagen.) Diese Induktion ist selbst kein Satz und deshalb ist ein circulus vitiosus ausgeschlossen.
 
 ### [Ts-209](/ts-209/#57.6) <span class="fac">[57\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/57.webp)</span>
 
@@ -2046,7 +1889,7 @@ Ich habe immer gesagt: Von _allen_ Zahlen könne man nicht reden, weil es _alle_
 
 ### [Ts-209](/ts-209/#57.10) <span class="fac">[57\[10\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/57.webp)</span>
 
-<span class="series-number">130</span> Es ist schwer sich von der extensiven Auffassung ganz frei zu machen: So denkt man immer: “Ja, aber es muß doch eine interne Beziehung zwischen x³ + y³ und z³ bestehen, da doch die Extension, wenn ich sie nur kennte, das Resultat einer solchen Beziehung darstellen müßte”. Etwa: “Es müssen doch entweder _wesentlich alle_ n die Eigenschaft haben oder nicht, da doch _alle_ n die Eigenschaft haben oder nicht, wenn ich das auch nicht wissen kann.”
+<span class="series-number">130</span> Es ist schwer sich von der extensiven Auffassung ganz frei zu machen: So denkt man immer: “Ja, aber es muß doch eine interne Beziehung zwischen x³ + y³ und z³ bestehen, da doch die Extension, wenn ich sie nur kennte, das Resultat einer solchen Beziehung darstellen müßte”. Etwa: “Es müssen doch entweder _wesentlich alle_ <img class="math math-inline" src="../math/under-n.svg" alt="\underline{n}" style="width:0.556em;height:0.831em;vertical-align:-0.349em"> die Eigenschaft haben oder nicht, da doch _alle_ <img class="math math-inline" src="../math/under-n.svg" alt="\underline{n}" style="width:0.556em;height:0.831em;vertical-align:-0.349em"> die Eigenschaft haben oder nicht, wenn ich das auch nicht wissen kann.”
 
 ### [Ts-209](/ts-209/#58.1) <span class="fac">[58\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/58.webp)</span>
 
@@ -2082,7 +1925,7 @@ Um den Sinn einer Frage zu verstehen, bedenken wir: Wie sieht denn die Antwort a
 
 ### [Ts-209](/ts-209/#59.3) <span class="fac">[59\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/59.webp)</span>
 
-Frage ich, wieviele 9 folgen unmittelbar nacheinander auf 3,1415 in der Entwicklung von π, und soll sich die Frage auf die Extension beziehen, so lautet die Antwort entweder, daß man bei der Entwicklung der Extension bis zur letztentwickelten (N-ten) Stelle über die 9-Reihe hinausgekommen ist, oder, daß bis zur N-ten Stelle 9 aufeinander folgen. Dann aber konnte auch die Frage keinen andern Sinn haben, als den “sind die ersten N-5 Stellen von π lauter 9 oder nicht?” – Das ist aber freilich nicht die Frage, die uns interessiert.
+Frage ich, wieviele 9 folgen unmittelbar nacheinander auf 3,1415 in der Entwicklung von π, und soll sich die Frage auf die Extension beziehen, so lautet die Antwort entweder, daß man bei der Entwicklung der Extension bis zur letztentwickelten (N-ten) Stelle über die 9-Reihe hinausgekommen ist, oder, daß bis zur N-ten Stelle 9 aufeinander folgen. Dann aber konnte auch die Frage keinen andern Sinn haben, als den “sind die ersten N‑5 Stellen von π lauter 9 oder nicht?” – Das ist aber freilich nicht die Frage, die uns interessiert.
 
 ### [Ts-209](/ts-209/#59.4) <span class="fac">[59\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/59.webp)</span>
 
@@ -2104,11 +1947,11 @@ Man kann ein bestimmtes Grau ebensowenig als eines der unendlich vielen Grau zwi
 
 <span class="series-number">135</span> Ramsey schlug vor, den Satz, daß unendlich viele Gegenstände eine Funktion befriedigen dadurch auszudrücken, daß er alle Sätze verneint von der Form:
 
-non (∃x)fx
+non (∃x)fx
 
-(∃x)fx & non(∃x,y)fx & fy etc.
+(∃x)fx & non(∃x,y)fx & fy etc.
 
-Aber nehmen wir nun an, daß es nur drei Gegenstände gibt, d.h. daß nur drei Namen Bedeutung haben. Dann können wir den vierten Satz der Reihe gar nicht mehr hinschreiben, denn es hat dann keinen Sinn zu schreiben: non (∃x,y,z,u) fx & fy&fz&fu. Durch die Verneinung aller Sätze jener Reihe komme ich also nicht zum Unendlichen.
+Aber nehmen wir nun an, daß es nur drei Gegenstände gibt, d.h. daß nur drei Namen Bedeutung haben. Dann können wir den vierten Satz der Reihe gar nicht mehr hinschreiben, denn es hat dann keinen Sinn zu schreiben: non (∃x,y,z,u) fx & fy & fz & fu. Durch die Verneinung aller Sätze jener Reihe komme ich also nicht zum Unendlichen.
 
 ### [Ts-209](/ts-209/#60.3) <span class="fac">[60\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/60.webp)</span>
 
@@ -2136,7 +1979,7 @@ so werde ich bei weiterer Unterteilung bald zu einer Grenze kommen, wo ich die s
 
 ### [Ts-209](/ts-209/#61.1) <span class="fac">[61\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/61.webp)</span>
 
-Aber wie ist es denn mit der Stätigkeit zwischen den einzelnen Reihen? Wir haben offenbar eine vorletzte Reihe von unterscheidbaren Flecken und dann die letzte einfärbig graue Reihe; ist es denn dieser letzten Reihe anzusehen, daß sie wirklich durch Unterteilung der vorletzten entstanden ist? Offenbar nicht. Andererseits: Ist es aber der sogenannten vorletzten Reihe anzusehen, daß sie nicht mehr sichtbar unterteilt werden kann? Es scheint mir, ebensowenig. Dann gäbe es also doch keine letzte sichtbar unterteilte Reihe! Wenn ich die Strecke nicht mehr sichtbar unterteilen kann, so kann ich aber auch nicht den _Versuch_ dieser Unterteilung machen, kann also auch nicht das Mißlingen eines solchen Versuches sehen. (Es ist hier wie mit der Grenzenlosigkeit des Gesichtsraums.) Dasselbe würde natürlich auch von den Farbenunterschieden gelten.
+Aber wie ist es denn mit der Stätigkeit zwischen den einzelnen Reihen? Wir haben offenbar eine vorletzte Reihe von unterscheidbaren Flecken und dann die letzte einfärbig graue Reihe; ist es denn dieser letzten Reihe anzusehen, daß sie wirklich durch Unterteilung der vorletzten entstanden ist? Offenbar nicht. Andererseits: Ist es aber der sogenannten vorletzten Reihe anzusehen, daß sie nicht mehr sichtbar unterteilt werden kann? Es scheint mir, ebensowenig. Dann gäbe es also keine letzte sichtbar unterteilte Reihe! Wenn ich die Strecke nicht mehr sichtbar unterteilen kann, so kann ich aber auch nicht den _Versuch_ dieser Unterteilung machen, kann also auch nicht das Mißlingen eines solchen Versuches sehen. (Es ist hier wie mit der Grenzenlosigkeit des Gesichtsraums.) Dasselbe würde natürlich auch von den Farbenunterschieden gelten.
 
 ### [Ts-209](/ts-209/#61.2) <span class="fac">[61\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/61.webp)</span>
 
@@ -2372,7 +2215,7 @@ Wie ist aber die Analyse eines Satzes von der Form: “Der rote Fleck a liegt ir
 
 ### [Ts-209](/ts-209/#68.6) <span class="fac">[68\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/68.webp)</span>
 
-“Jedes Ding hat einen und nur einen Vorgänger; a hat keinen Nachkommer; alle Dinge außer a haben einen und nur einen Nachkommer.” Diese Sätze scheinen eine unendliche Reihe zu beschreiben (und daher auch zu sagen, daß es unendlich viele Dinge gibt. Aber dies Letztere wäre Voraussetzung dafür, daß die Sätze Sinn hätten). Sie scheinen eine Struktur _amorph_ zu beschreiben. Wir können nach diesen Sätzen eine Struktur aufzeichnen, die sie eindeutig beschreiben. Aber wo ist diese Struktur in ihnen zu finden? – (Der Satz muß, wenn es nur endlich viele Dinge gibt, zu einem Widerspruch führen. Wie kommt der zustande? Jedenfalls, wenn wir von dem allgemeinen Satz auf seine Spezialfälle schließen.)
+“Jedes Ding hat einen und nur einen Vorgänger; a hat keinen Nachkommen; alle Dinge außer a haben einen und nur einen Nachkommen.” Diese Sätze scheinen eine unendliche Reihe zu beschreiben (und daher auch zu sagen, daß es unendlich viele Dinge gibt. Aber dies Letztere wäre Voraussetzung dafür, daß die Sätze Sinn hätten). Sie scheinen eine Struktur _amorph_ zu beschreiben. Wir können nach diesen Sätzen eine Struktur aufzeichnen, die sie eindeutig beschreiben. Aber wo ist diese Struktur in ihnen zu finden? – (Der Satz muß, wenn es nur endlich viele Dinge gibt, zu einem Widerspruch führen. Wie kommt der zustande? Jedenfalls, wenn wir von dem allgemeinen Satz auf seine Spezialfälle schließen.)
 
 ### [Ts-209](/ts-209/#68.7) <span class="fac">[68\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/68.webp)</span>
 
@@ -2398,10 +2241,6 @@ Wie ist es also etwa mit einer Reihe von Fixsternen, in der _jeder_ einen Vorgä
 
 Das kommt darauf hinaus zu fragen: Ist durch den allgemeinen mathematischen Satz etwas bis auf Ja und Nein festgelegt? (Nämlich eben ein Sinn).
 
-### [Ts-209](/ts-209/#69.5) <span class="fac">[69\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/69.webp)</span>
-
-Wo man fragen kann, kann man auch suchen und wo man nicht suchen kann, kann man auch nicht fragen. Und natürlich auch nicht antworten.
-
 ### [Ts-209](/ts-209/#69.6) <span class="fac">[69\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/69.webp)</span>
 
 Meine Erklärung darf nicht das mathematische Problem aus der Welt schaffen. D.h. es ist nicht so, daß ein mathematischer Satz erst dann gewiß einen Sinn hat, wenn er (oder sein Gegenteil) bewiesen worden ist. (In diesem Falle hätte nämlich sein Gegenteil nie Sinn (Weyl)) andererseits könnte es sein, daß gewisse scheinbare Probleme den Charakter des Problems – der Frage nach Ja und Nein – verlieren.
@@ -2424,7 +2263,7 @@ Hat die Frage nach der Relevanz einen Sinn? Wenn ja, so muß man immer sagen kö
 
 ### [Ts-209](/ts-209/#70.4) <span class="fac">[70\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/70.webp)</span>
 
-Was uns, abgesehen vom angeblichen Beweis Fermat's, dazu treibt, uns mit der Formel <img class="math math-inline math-stacked" src="../math/29bdc609a41e0609.svg" alt="{x}^{n}+{y}^{n}=" style="width:4.472em;height:0.980em;vertical-align:-0.276em"><img class="math math-inline math-stacked" src="../math/cca91af456350c0a.svg" alt="{z}^{n}\;…(F)" style="width:3.796em;height:0.868em;vertical-align:-0.164em"> zu beschäftigen, ist die Tatsache, daß man nie auf Kardinalzahlen gestoßen ist, die der Gleichung genügen; aber das gibt dem allgemeinen Satz _keinerlei_ Stütze (Wahrscheinlichkeit) und ist also kein guter Grund zur Beschäftigung mit dieser Formel. Wohl aber kann man sie einfach als Schreibweise einer bestimmten allgemeinen Form ansehen und sich fragen, ob sich die Syntax in _irgend_ einer Weise mit dieser Form beschäftigt.
+Was uns, abgesehen vom angeblichen Beweis Fermat's, dazu treibt, uns mit der Formel <img class="math math-inline math-stacked" src="../math/209,70-1.svg" alt="{x}^{n}+{y}^{n}=" style="width:4.472em;height:0.980em;vertical-align:-0.276em"><img class="math math-inline math-stacked" src="../math/209,70-2.svg" alt="{z}^{n}\;…(F)" style="width:3.796em;height:0.868em;vertical-align:-0.164em"> zu beschäftigen, ist die Tatsache, daß man nie auf Kardinalzahlen gestoßen ist, die der Gleichung genügen; aber das gibt dem allgemeinen Satz _keinerlei_ Stütze (Wahrscheinlichkeit) und ist also kein guter Grund zur Beschäftigung mit dieser Formel. Wohl aber kann man sie einfach als Schreibweise einer bestimmten allgemeinen Form ansehen und sich fragen, ob sich die Syntax in _irgend_ einer Weise mit dieser Form beschäftigt.
 
 ### [Ts-209](/ts-209/#70.5) <span class="fac">[70\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/70.webp)</span>
 
@@ -2460,7 +2299,7 @@ Was das Verständnis erschwert, ist die falsche Auffassung, als wäre die _allge
 
 ### [Ts-209](/ts-209/#71.3) <span class="fac">[71\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/71.webp)</span>
 
-Welche Fragen kann man bezüglich einer Form z.B. Fx = G stellen? – Ist Fx = G (x als allgemeine Konstante) oder nicht? Führen die Regeln zu einer Lösung der Gleichung (x als Unbekannte) oder nicht? Verbieten die Regeln die Form Fx = G (x als leere Stelle aufgefaßt) oder nicht? _Keiner_ dieser Fälle darf sich empirisch, also extensiv, prüfen lassen.
+Welche Fragen kann man bezüglich einer Form z.B. Fx = Gx stellen? – Ist Fx = Gx (x als allgemeine Konstante) oder nicht? Führen die Regeln zu einer Lösung der Gleichung (x als Unbekannte) oder nicht? Verbieten die Regeln die Form Fx = Gx (x als leere Stelle aufgefaßt) oder nicht? _Keiner_ dieser Fälle darf sich empirisch, also extensiv, prüfen lassen.
 
 ### [Ts-209](/ts-209/#71.4) <span class="fac">[71\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/71.webp)</span>
 
@@ -2472,13 +2311,13 @@ Die Frage: “Wird die Gleichung von irgendwelchen Zahlen befriedigt?” hat kei
 
 ### [Ts-209](/ts-209/#71.6) <span class="fac">[71\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/71.webp)</span>
 
-Das Wichtige ist, daß ich auch dann, wenn mir 3² + 4² = 5² gegeben ist, _nicht_ sagen darf “<img class="math math-inline math-stacked" src="../math/5a21272ef470557d.svg" alt="(∃x,y,z,\;" style="width:4.036em;height:0.976em;vertical-align:-0.276em"><img class="math math-inline math-stacked" src="../math/6619846e551b0c58.svg" alt="n).{x}^{n}+{y}^{n}=" style="width:5.869em;height:0.980em;vertical-align:-0.276em"><img class="math math-inline math-stacked" src="../math/ef6e10eaf21d479e.svg" alt="{z}^{n}" style="width:0.920em;height:0.715em;vertical-align:-0.011em">”, denn extensiv heißt es nichts und intensional ist es dadurch nicht bewiesen. Sondern ich darf dann eben nur die erste Gleichung aussprechen.
+Das Wichtige ist, daß ich auch dann, wenn mir 3² + 4² = 5² gegeben ist, _nicht_ sagen darf “<img class="math math-inline" src="../math/ts-209-71-powers.svg" alt="(∃x,y,z,\;n).{x}^{n}+{y}^{n}={z}^{n}" style="width:10.825em;height:0.980em;vertical-align:-0.276em">”, denn extensiv heißt es nichts und intensional ist es dadurch nicht bewiesen. Sondern ich darf dann eben nur die erste Gleichung aussprechen.
 
 ### [Ts-209](/ts-209/#71.7) <span class="fac">[71\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/71.webp)</span>
 
 Es ist klar, ich kann nur dort den allgemeinen Satz (mit der allgemeinen Konstante) hinschreiben, wo er dem Satz 25 × 25 = 625 analog ist und das ist, wo ich die Rechnungsregeln für a und b ebenso kenne, wie die Rechnungsregeln für 6, 2, und 5. Das illustriert ganz was es heißt, daß a und b hier Konstante sind. Konstante Formen nämlich.
 
-### [Ts-209](/ts-209/#71.8) <span class="fac">[71\[8\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/71.webp)</span>
+### [Ts-209](/ts-209/#71.8) <span class="fac">[71\[8\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/71.webp)</span> [72](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/72.webp)
 
 Ist es so: Ich kann das Wort “ergibt” nicht anwenden, so lange ich keine Methode der Lösung kenne, weil _ergibt_ eine Struktur bedeutet die ich nicht, ohne sie zu kennen, bezeichnen kann. Weil die Struktur _dargestellt_ werden muß.
 
@@ -2508,7 +2347,7 @@ Suchen kann man nur in einem System: Also gibt es unbedingt etwas, was man _nich
 
 ### [Ts-209](/ts-209/#72.5) <span class="fac">[72\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/72.webp)</span>
 
-<span class="series-number">151</span> Nur dort kann man in der Mathematik fragen (oder vermuten) wo die Antwort lautet “Ich muß es ausrechnen”. Kann ich das denn aber nicht auch im Fall <img class="math math-inline math-stacked" src="../math/5ec33aaee1979a57.svg" alt="1:3=0{,}\dot{3}" style="width:4.371em;height:1.149em;vertical-align:-0.155em"> sagen, wenn auch das Resultat keine Extension sondern die Entstehung jener Induktionsbeziehung ist? Wohl aber müssen wir dazu von dieser Induktionsbeziehung eine klare Vorstellung haben, wenn wir sie erwarten wollen. D.h., wir können doch auch hier nicht ins Blaue vermuten oder erwarten.
+<span class="series-number">151</span> Nur dort kann man in der Mathematik fragen (oder vermuten) wo die Antwort lautet “Ich muß es ausrechnen”. Kann ich das denn aber nicht auch im Fall <img class="math math-inline math-stacked" src="../math/209,72-1.svg" alt="1:3=0{,}\dot{3}" style="width:4.371em;height:1.149em;vertical-align:-0.155em"> sagen, wenn auch das Resultat keine Extension sondern die Entstehung jener Induktionsbeziehung ist? Wohl aber müssen wir dazu von dieser Induktionsbeziehung eine klare Vorstellung haben, wenn wir sie erwarten wollen. D.h., wir können doch auch hier nicht ins Blaue vermuten oder erwarten.
 
 ### [Ts-209](/ts-209/#72.6) <span class="fac">[72\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/72.webp)</span>
 
@@ -2516,7 +2355,7 @@ Das, was die “mathematische Frage” mit der eigentlichen Frage gemein hat, is
 
 ### [Ts-209](/ts-209/#72.7) <span class="fac">[72\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/72.webp)</span>
 
-Wenn das <img class="math math-inline math-stacked" src="../math/7bac758f57469ad8.svg" alt="\dot{3}" style="width:0.500em;height:1.014em;vertical-align:-0.020em"> in <img class="math math-inline math-stacked" src="../math/5ec33aaee1979a57.svg" alt="1:3=0{,}\dot{3}" style="width:4.371em;height:1.149em;vertical-align:-0.155em"> auf eine bestimmte Methode hindeutet, so bedeutet <img class="math math-inline math-stacked" src="../math/5e8def20bdd29f67.svg" alt="0{,}11\dot{0}" style="width:2.250em;height:1.149em;vertical-align:-0.155em"> in Verbindung mit F nichts, da hier eine Methode nicht vorliegt.
+Wenn das <img class="math math-inline math-stacked" src="../math/209,72-2.svg" alt="\dot{3}" style="width:0.500em;height:1.014em;vertical-align:-0.020em"> in <img class="math math-inline math-stacked" src="../math/209,72-1.svg" alt="1:3=0{,}\dot{3}" style="width:4.371em;height:1.149em;vertical-align:-0.155em"> auf eine bestimmte Methode hindeutet, so bedeutet <img class="math math-inline math-stacked" src="../math/209,72-3.svg" alt="0{,}11\dot{0}" style="width:2.250em;height:1.149em;vertical-align:-0.155em"> in Verbindung mit F nichts, da hier eine Methode nicht vorliegt.
 
 ### [Ts-209](/ts-209/#72.8) <span class="fac">[72\[8\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/72.webp)</span>
 
@@ -2548,7 +2387,7 @@ Nur wo ein Problem sein kann, kann etwas behauptet werden!
 
 ### [Ts-209](/ts-209/#73.3) <span class="fac">[73\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/73.webp)</span>
 
-Kenne ich die Regeln der elementaren Trigonometrie, so kann ich den Satz sin 2x = 2sinx․cos x kontrollieren aber nicht den Satz <img class="math math-inline" src="../math/3debd067ce6a4ffa.svg" alt="\text{sin}\,x=" style="width:3.280em;height:0.662em;vertical-align:-0.020em"><img class="math math-inline" src="../math/fe921242a752c5f2.svg" alt="1-\frac{x^{3}}{3!}+\ldots" style="width:4.871em;height:1.354em;vertical-align:-0.359em"> D.h. aber, daß der Sinus der elementaren Trigonometrie und der der höheren _verschiedene_ Begriffe sind. Wenn wir sie gleich benennen so hat das allerdings den guten Grund, daß der zweite Begriff die Mannigfaltigkeit des ersten in sich schließt; aber für das System der elementaren Trigonometrie hat der zweite Satz _keinen_ Sinn, und die Frage ob sin x = 1 ‒ etc. ist, ist hier natürlich auch sinnlos.
+Kenne ich die Regeln der elementaren Trigonometrie, so kann ich den Satz sin 2x = 2 sin x․cos x kontrollieren aber nicht den Satz <img class="math math-inline" src="../math/ts-209-73-sine.svg" alt="\text{sin}\,x=1-\frac{x^{3}}{3!}+\ldots" style="width:8.151em;height:1.354em;vertical-align:-0.359em"> D.h. aber, daß der Sinus der elementaren Trigonometrie und der höheren _verschiedene_ Begriffe sind. Wenn wir sie gleich benennen so hat das allerdings den guten Grund, daß der zweite Begriff die Mannigfaltigkeit des ersten in sich schließt; aber für das System der elementaren Trigonometrie hat der zweite Satz _keinen_ Sinn, und die Frage ob sin x = 1 ‒ etc. ist, ist hier natürlich auch sinnlos.
 
 ### [Ts-209](/ts-209/#73.5) <span class="fac">[73\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/73.webp)</span>
 
@@ -2660,7 +2499,7 @@ Hätte ich eine Methode, Gleichungen die eine Lösung haben von solchen zu schei
 
 ### [Ts-209](/ts-209/#76.1) <span class="fac">[76\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/76.webp)</span>
 
-Ich kann fragen “welche Lösung hat die Gleichung x² = 2x”, aber ich kann nicht fragen “hat sie eine Lösung”. Denn wie würde das aussehen, wenn sie keine hätte? Erst wenn ich weiß, was der Fall ist, wenn ein Satz falsch ist, hat er einen Sinn. – Wenn nun aber jener andere Fall, etwa der der Gleichung “(∃x)․ x² ‒ 2x ‒ x(x ‒ 2) = 0” wäre? Dann hätte der Satz (∃x)․x² = 2x allerdings Sinn und sein Beweis wäre, daß die Regeln es nicht gestatten, die Seiten gegeneinander zu kürzen. Auf die Frage “gibt es eine Lösung der Gleichung <img class="math math-inline math-stacked" src="../math/3f826c7e2b1ffcc9.svg" alt="{x}^{n}+" style="width:2.181em;height:0.754em;vertical-align:-0.050em"><img class="math math-inline math-stacked" src="../math/a299f43f932daf4f.svg" alt="ax^{n-1}+…+" style="width:5.580em;height:0.904em;vertical-align:-0.050em"><img class="math math-inline math-stacked" src="../math/1c0fb76ee73b937d.svg" alt="z=" style="width:1.760em;height:0.493em;vertical-align:-0.011em"><img class="math math-inline math-stacked" src="../math/b0a57811ee859764.svg" alt="0" style="width:0.500em;height:0.709em;vertical-align:-0.020em">?” kann man immer fragen “im Gegensatz wozu?”.
+Ich kann fragen “welche Lösung hat die Gleichung x² = 2x”, aber ich kann nicht fragen “hat sie eine Lösung”. Denn wie würde das aussehen, wenn sie keine hätte? Erst wenn ich weiß, was der Fall ist, wenn ein Satz falsch ist, hat er einen Sinn. – Wenn nun aber jener andere Fall, etwa der der Gleichung “(∃x)․ x² ‒ 2x ‒ x(x ‒ 2) = 0” wäre? Dann hätte der Satz (∃x)․x² = 2x allerdings Sinn und sein Beweis wäre, daß die Regeln es nicht gestatten, die Seiten gegeneinander zu kürzen. Auf die Frage “gibt es eine Lösung der Gleichung <img class="math math-inline" src="../math/ts-209-76-polynomial.svg" alt="{x}^{n}+ax^{n-1}+…+z=0" style="width:10.020em;height:0.904em;vertical-align:-0.050em">?” kann man immer fragen “im Gegensatz wozu?”.
 
 ### [Ts-209](/ts-209/#76.2) <span class="fac">[76\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/76.webp)</span>
 
@@ -2840,7 +2679,7 @@ Der Begriff “Primzahl” ist die allgemeine Form der Untersuchung einer Zahl a
 
 ### [Ts-209](/ts-209/#81.5) <span class="fac">[81\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/81.webp)</span>
 
-<span class="series-number">162</span> Welcher Art war Scheffers Entdeckung, daß p․ ⌵ ․q und non-p sich durch p ❘ q ausdrücken lassen? – Man hatte keine Methode nach p ❘ q zu suchen und wenn man heute eine fände, so könnte das keinen Unterschied machen. Was war es, was wir vor der Entdeckung nicht wußten? Es war nichts, was wir nicht wußten, sondern etwas, was wir nicht kannten. Das sieht man sehr deutlich, wenn man sich den Einspruch erhoben denkt, p ❘ p sei gar nicht das, was non-p sagt. Die Antwort ist natürlich, daß es sich nur darum handelt, daß das System p ❘ q etc. die nötige Multiplizität hat. Scheffer hat also ein symbolisches System gefunden, das die nötige Multiplizität hat. Ist es ein Suchen, wenn ich das System Scheffers nicht kenne und sage, ich möchte ein System mit nur _einer_ logischen Konstante konstruieren. Nein! Die Systeme sind ja gar nicht in _einem_ Raum, so daß ich sagen könnte: Es gibt Systeme mit 3 und 2 logischen Konstanten und nun suche ich die Zahl der Konstanten _in der selben Weise_ zu vermindern. Es gibt hier keine _selbe Weise_.
+<span class="series-number">162</span> Welcher Art war Scheffers Entdeckung, daß p․ ⌵ ․q und non‑p sich durch p ❘ q ausdrücken lassen? – Man hatte keine Methode nach p ❘ q zu suchen und wenn man heute eine fände, so könnte das keinen Unterschied machen. Was war es, was wir vor der Entdeckung nicht wußten? Es war nichts, was wir nicht wußten, sondern etwas, was wir nicht kannten. Das sieht man sehr deutlich, wenn man sich den Einspruch erhoben denkt, p ❘ p sei gar nicht das, was non‑p sagt. Die Antwort ist natürlich, daß es sich nur darum handelt, daß das System p ❘ q etc. die nötige Multiplizität hat. Scheffer hat also ein symbolisches System gefunden, das die nötige Multiplizität hat. Ist es ein Suchen, wenn ich das System Scheffers nicht kenne und sage, ich möchte ein System mit nur _einer_ logischen Konstante konstruieren. Nein! Die Systeme sind ja gar nicht in _einem_ Raum, so daß ich sagen könnte: Es gibt Systeme mit 3 und 2 logischen Konstanten und nun suche ich die Zahl der Konstanten _in der selben Weise_ zu vermindern. Es gibt hier keine _selbe Weise_.
 
 ### [Ts-209](/ts-209/#81.6) <span class="fac">[81\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/81.webp)</span>
 
@@ -2884,7 +2723,7 @@ Das was am Beweis durch Rekursion auffällt, ist vor allem, daß das nicht herau
 
 ### [Ts-209](/ts-209/#82.8) <span class="fac">[82\[8\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/82.webp)</span>
 
-Der Beweis zeigt, daß aus der Form 1) “A(c)” mittels der Regel 2) “A(1)” die Form “A(c + 1)” folgt. Oder, was dasselbe heißt, die Form läßt sich mit Hilfe der Regeln 1) und 2) in “(a + b) + (c + 1)” überführen. “a + (b) + (c + 1))”
+Der Beweis zeigt, daß aus der Form 1) “A(c)” mittels der Regel 2) “A(1)” die Form “A(c + 1)” folgt. Oder, was dasselbe heißt, die Form “a + (b + (c + 1))” läßt sich mit Hilfe der Regeln 1) und 2) in “(a + b) + (c + 1)” überführen.
 
 Das ist die ganze Wirklichkeit des Beweises. Alles andere und die ganze gewöhnliche Interpretation liegt in der Möglichkeit seiner Anwendung. Und der gewöhnliche Fehler, liegt darin, die Extension seiner Anwendung mit dem zu verwechseln, was er eigentlich enthält.
 
@@ -2914,7 +2753,7 @@ Kann es keinen Beweis geben, der bloß zeigt, daß jede Multiplikation im Dezima
 
 ### [Ts-209](/ts-209/#83.4) <span class="fac">[83\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/83.webp)</span>
 
-Er müßte analog sein einem Beweis dafür, daß durch Addition von Formen (1 + 1) + 1) etc. immer wieder Ziffern dieser Form entstehen. Kann man das nun beweisen? Der Beweis liegt offenbar in der Regel der Addition solcher Ausdrücke, d.h. in der Definition und in nichts anderem. Man könnte ja auf die Frage, auf welche dieser Beweis die Antwort geben soll auch sagen: Ja was soll die Addition _denn_ ergeben?
+Er müßte analog sein einem Beweis dafür, daß durch Addition von Formen ((1 + 1) + 1) etc. immer wieder Ziffern dieser Form entstehen. Kann man das nun beweisen? Der Beweis liegt offenbar in der Regel der Addition solcher Ausdrücke, d.h. in der Definition und in nichts anderem. Man könnte ja auf die Frage, auf welche dieser Beweis die Antwort geben soll auch sagen: Ja was soll die Addition _denn_ ergeben?
 
 ### [Ts-209](/ts-209/#83.5) <span class="fac">[83\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/83.webp)</span>
 
@@ -2928,7 +2767,7 @@ Inwiefern kann man nun so eine Anweisung auf Beweise, den Beweis eines allgemein
 
 Ich kenne einen Beweis mit endloser Möglichkeit, der z.B. mit “A(1)” anfängt und weiterläuft über “A(2)” etc. etc. Der “rekurrierende Beweis” ist die allgemeine Form des Fortschreitens in dieser Reihe. Aber er muß doch selbst etwas beweisen, denn er erspart mir tatsächlich den Beweis eines jeden Satzes von der Form “A(7)”. Aber wie konnte er diesen Satz beweisen? Er weist offenbar jener Reihe von Beweisen entlang.
 
-<img class="math math-block math-drawing" src="../math/863a2a663ae92481.svg" alt="a+(b+(x+d)) = (a+(b+x))+d = ((a+b)+x)+d = (a+b)+(x+d); below it a+(b+((x+d)+d)) = (a+(b+(x+d)))+d = ((a+b)+(x+d))+d = (a+b)+((x+d)+d); one arrow runs from x+d in the first term of the upper row to x+d in the second term of the lower row, another from the last term of the upper row to x+d in the third term of the lower row" style="display:block;width:44.022em;height:4.150em">
+<img class="math math-block math-drawing" src="../math/209,83-1.svg" alt="a+(b+(x+d)) = (a+(b+x))+d = ((a+b)+x)+d = (a+b)+(x+d); below it a+(b+((x+d)+d)) = (a+(b+(x+d)))+d = ((a+b)+(x+d))+d = (a+b)+((x+d)+d); one arrow runs from x+d in the first term of the upper row to x+d in the second term of the lower row, another from the last term of the upper row to x+d in the third term of the lower row" style="display:block;width:44.022em;height:4.150em">
 
 Das ist ein Stück der Spirale aus der Mitte heraus. x hält den Platz offen für das, was erst bei der Entwicklung entsteht.
 
@@ -3078,7 +2917,7 @@ Der algebraische Satz gewinnt immer nur arithmetische Bedeutung, wenn wir statt 
 
 ### [Ts-209](/ts-209/#87.6) <span class="fac">[87\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/87.webp)</span>
 
-(Е 24x)․Fx & (Е 18x)․Gx & Ind:⊃: (Е 24 + 18x)․Fx․ ⌵ ․Gx Wie weiß ich, daß das so ist, wenn ich nicht den Begriff der Addition in Verbindung mit dieser Anwendung eingeführt habe? Ich kann zu diesem Satz nur durch Induktion kommen. D.h. dem allgemeinen Satz – vielmehr, der Tautologie – (Еnx)․Fx & (Еmx)․Gx & Ind :⊃: (Е n + m x)․Fx․ ⌵ ․Gx entspricht eine Induktion und diese Induktion ist der Beweis des oberen Satzes “(Е 24x)․ etc.” noch ehe wir 24 + 18 wirklich ausgerechnet, und versucht haben, ob das eine Tautologie ist.
+(Е 24x)․Fx & (Е 18x)․Gx & Ind:⊃: (Е 24 + 18x)․Fx․ ⌵ ․Gx Wie weiß ich, daß das so ist, wenn ich nicht den Begriff der Addition in Verbindung mit dieser Anwendung eingeführt habe? Ich kann zu diesem Satz nur durch Induktion kommen. D.h. dem allgemeinen Satz – vielmehr, der Tautologie – (Еnx)․Fx & (Еmx)․Gx & Ind :⊃: (Е n + m x)․Fx․ ⌵ ․Gx entspricht eine Induktion und diese Induktion ist der Beweis des oberen Satzes “(Е 24x)․ etc.” noch ehe wir 24 + 18 wirklich ausgerechnet, und versucht haben, ob das eine Tautologie ist.
 
 ### [Ts-209](/ts-209/#87.7) <span class="fac">[87\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/87.webp)</span>
 
@@ -3090,7 +2929,7 @@ Wenn der Beweis, daß jede Gleichung eine Wurzel hat ein rekursiver Beweis ist, 
 
 ### [Ts-209](/ts-209/#87.9) <span class="fac">[87\[9\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/87.webp)</span>
 
-<span class="series-number">169</span> Wenn ich wissen will, was “<img class="math math-inline math-stacked" src="../math/5ec33aaee1979a57.svg" alt="1:3=0{,}\dot{3}" style="width:4.371em;height:1.149em;vertical-align:-0.155em">” heißt, so ist es eine relevante Frage: “Wie kann ich das wissen?” Denn auf dieses “wie” kommt der Beweis zur Antwort, und mehr als dieser zeigt, weiß ich ja nicht.
+<span class="series-number">169</span> Wenn ich wissen will, was “<img class="math math-inline math-stacked" src="../math/209,87-1.svg" alt="1:3=0{,}\dot{3}" style="width:4.371em;height:1.149em;vertical-align:-0.155em">” heißt, so ist es eine relevante Frage: “Wie kann ich das wissen?” Denn auf dieses “wie” kommt der Beweis zur Antwort, und mehr als dieser zeigt, weiß ich ja nicht.
 
 ### [Ts-209](/ts-209/#88.1) <span class="fac">[88\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/88.webp)</span>
 
@@ -3106,7 +2945,7 @@ Ist es nicht sie allein, die ich im algebraischen Satz nicht wiederspiegeln kann
 
 ### [Ts-209](/ts-209/#88.4) <span class="fac">[88\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/88.webp)</span>
 
-Eine Gleichung läßt sich nur beweisen, indem man sie auf Gleichungen zurückführt. Die letzten Gleichungen in diesem Prozeß sind Definitionen. Ist eine Gleichung nicht auf andere Gleichungen zurückführbar, so ist sie eine Definition. Eine Induktion kann eine Gleichung nicht rechtfertigen. Daher kann sich z.B. die Einführung der Notation <img class="math math-inline math-stacked" src="../math/7bac758f57469ad8.svg" alt="\dot{3}" style="width:0.500em;height:1.014em;vertical-align:-0.020em"> nicht auf die Induktion beziehen, deren Zeichen sie zu sein scheint. Es muß ähnlich sein, wie das Verhältnis von “A(c)” zu seinem Induktionsbeweis. Oder vielmehr, er bezieht sich wohl auf die bloßen Tatsachen der Induktion aber nicht auf die Allgemeinheit, die ihr eigentlicher Sinn ist.
+Eine Gleichung läßt sich nur beweisen, indem man sie auf Gleichungen zurückführt. Die letzten Gleichungen in diesem Prozeß sind Definitionen. Ist eine Gleichung nicht auf andere Gleichungen zurückführbar, so ist sie eine Definition. Eine Induktion kann eine Gleichung nicht rechtfertigen. Daher kann sich z.B. die Einführung der Notation <img class="math math-inline math-stacked" src="../math/209,88-1.svg" alt="\dot{3}" style="width:0.500em;height:1.014em;vertical-align:-0.020em"> nicht auf die Induktion beziehen, deren Zeichen sie zu sein scheint. Es muß ähnlich sein, wie das Verhältnis von “A(c)” zu seinem Induktionsbeweis. Oder vielmehr, er bezieht sich wohl auf die bloßen Tatsachen der Induktion aber nicht auf die Allgemeinheit, die ihr eigentlicher Sinn ist.
 
 ### [Ts-209](/ts-209/#88.5) <span class="fac">[88\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/88.webp)</span>
 
@@ -3178,7 +3017,7 @@ Es ist auch die Dedekind'sche Definition einer unendlichen Menge eine solche, di
 
 ### [Ts-209](/ts-209/#90.1) <span class="fac">[90\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/90.webp)</span>
 
-Das Maximum einer Funktion ist einer intentionalen Erklärung fähig. Der höchste Punkt einer Kurve ist zwar höher als ein beliebig herausgegriffener anderer Punkt, aber ich finde ihn nicht dadurch, daß ich die Punkt der Kurve einzeln durchgehe und sehe, ob einer noch höher ist.
+Das Maximum einer Funktion ist einer intentionalen Erklärung fähig. Der höchste Punkt einer Kurve ist zwar höher als ein beliebig herausgegriffener anderer Punkt, aber ich finde ihn nicht dadurch, daß ich die Punkte der Kurve einzeln durchgehe und sehe, ob einer noch höher ist.
 
 ### [Ts-209](/ts-209/#90.2) <span class="fac">[90\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/90.webp)</span>
 
@@ -3194,7 +3033,7 @@ Es heißt nicht “unter _allen_ Punkten gibt es nur einen worin sie die Gerade 
 
 ### [Ts-209](/ts-209/#90.5) <span class="fac">[90\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/90.webp)</span>
 
-<span class="series-number">173</span> Wie ist es dann aber mit einer richtigen – nicht amorphen – Erklärung des <img class="math math-inline math-stacked" src="../math/698437a0444fd117.svg" alt="{R}&#95;{&#42;}" style="width:1.133em;height:0.807em;vertical-align:-0.115em">? Hier brauche ich doch “(n) …”. In diesem Falle scheint dieser Ausdruck erlaubt zu sein. Es sagt ja aber “(∃x)․Fx” auch “es gibt eine Anzahl von x die Fx genügen” und doch darf der Ausdruck “(∃x)․Fx” nicht die Gesamtheit der Zahlen voraussetzen.
+<span class="series-number">173</span> Wie ist es dann aber mit einer richtigen – nicht amorphen – Erklärung des <img class="math math-inline math-stacked" src="../math/209,90-1.svg" alt="{R}&#95;{&#42;}" style="width:1.133em;height:0.807em;vertical-align:-0.115em">? Hier brauche ich doch “(n) …”. In diesem Falle scheint dieser Ausdruck erlaubt zu sein. Es sagt ja aber “(∃x)․Fx” auch “es gibt eine Anzahl von x die Fx genügen” und doch darf der Ausdruck “(∃x)․Fx” nicht die Gesamtheit der Zahlen voraussetzen.
 
 ### [Ts-209](/ts-209/#90.6) <span class="fac">[90\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/90.webp)</span>
 
@@ -3206,7 +3045,7 @@ Aber ist es undenkbar, daß ich weiß, daß jemand mein Ahne ist, aber _gar kein
 
 ### [Ts-209](/ts-209/#90.8) <span class="fac">[90\[8\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/90.webp)</span>
 
-Wie lautet aber der Satz “F wird von ebensovielen Gegenständen befriedigt wie ψ”? Man würde meinen: “(∃n):(Е nx)․Fx․(Е nx) ψx”.
+Wie lautet aber der Satz “F wird von ebensovielen Gegenständen befriedigt wie ψ”? Man würde meinen: “(∃n):(Е nx)․Fx․(Е nx) ψx”.
 
 ### [Ts-209](/ts-209/#91.1) <span class="fac">[91\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/91.webp)</span>
 
@@ -3278,7 +3117,7 @@ Wäre freilich die Mathematik die Erfahrungswissenschaft von den unendlichen Ext
 
 ### [Ts-209](/ts-209/#92.8) <span class="fac">[92\[8\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/92.webp)</span>
 
-Wenn man den Ausdruck “die Wurzel der Gleichung Fx = 0” im Russell'schen Sinne als eine Beschreibung ansieht, dann müßte ein Satz, der von der von der Wurzel der Gleichung x + 2 = 6 handelt, einen andern Sinn haben, als einer, der das Gleiche von 4 aussagt.
+Wenn man den Ausdruck “die Wurzel der Gleichung Fx = 0” im Russell'schen Sinne als eine Beschreibung ansieht, dann müßte ein Satz, der von der Wurzel der Gleichung x + 2 = 6 handelt, einen andern Sinn haben, als einer, der das Gleiche von 4 aussagt.
 
 ### [Ts-209](/ts-209/#92.9) <span class="fac">[92\[9\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/92.webp)</span>
 
@@ -3298,15 +3137,15 @@ Aber das kann ich doch – oder es läßt sich doch – feststellen, wenn man nu
 
 ### [Ts-209](/ts-209/#93.4) <span class="fac">[93\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/93.webp)</span>
 
-“(x)․x² = x + x” scheint falsch zu sein, weil die Untersuchung der Gleichung ergibt, daß <img class="math math-inline" src="../math/bb4e9d8588d7a3d7.svg" alt="x=\left(\stack{0}{2}\right)" style="width:3.471em;height:1.410em;vertical-align:-0.455em"> und nicht, daß sich beide Seiten wegheben. Der Versuch z.B. 3 einzusetzen ergibt auch das allgemeine Resultat – (∃x)․x² ≠ 2x – und muß darum, soweit sein Resultat sich mit dem der allgemeinen Auflösung deckt, sich selbst mit der allgemeinen Methode decken.
+“(x)․x² = x + x” scheint falsch zu sein, weil die Untersuchung der Gleichung ergibt, daß <img class="math math-inline" src="../math/209,93-1.svg" alt="x=\left(\stack{0}{2}\right)" style="width:3.471em;height:1.410em;vertical-align:-0.455em"> und nicht, daß sich beide Seiten wegheben. Der Versuch z.B. 3 einzusetzen ergibt auch das allgemeine Resultat – (∃x)․x² ≠ 2x – und muß darum, soweit sein Resultat sich mit dem der allgemeinen Auflösung deckt, sich selbst mit der allgemeinen Methode decken.
 
 ### [Ts-209](/ts-209/#93.5) <span class="fac">[93\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/93.webp)</span>
 
-Wenn die Gleichung x² + 2x + 2 = 0 nach den algebraischen Regeln x = ‒ 1 ± <img class="math math-inline" src="../math/1ed7c7c63b0e50f8.svg" alt="\sqrt{-1}" style="width:1.993em;height:1.210em;vertical-align:-0.185em"> ergibt, so ist das ganz in Ordnung, solange wir nicht wollen, daß die Regeln für x im Einklang sind, mit den Regeln für die reellen Zahlen. In diesem Falle bedeutet das Ergebnis der algebraischen Ausrechnung, daß die Gleichung keine Lösung hat.
+Wenn die Gleichung x² + 2x + 2 = 0 nach den algebraischen Regeln x = ‒ 1 ± <img class="math math-inline" src="../math/209,93-2.svg" alt="\sqrt{-1}" style="width:1.993em;height:1.210em;vertical-align:-0.185em"> ergibt, so ist das ganz in Ordnung, solange wir nicht wollen, daß die Regeln für x im Einklang sind, mit den Regeln für die reellen Zahlen. In diesem Falle bedeutet das Ergebnis der algebraischen Ausrechnung, daß die Gleichung keine Lösung hat.
 
 ### [Ts-209](/ts-209/#93.6) <span class="fac">[93\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/93.webp)</span>
 
-Meine Schwierigkeit ist die: Wenn ich im Gebiet der reellen, rationalen, oder ganzen Zahlen Gleichungen nach den Regeln löse, so komme ich in gewissen Fällen auf scheinbaren Unsinn. Wenn das nun eintritt: Soll ich sagen, es ist damit bewiesen, daß die ursprüngliche Gleichung unsinnig war? So daß ich also erst nach beendeter Anwendung der Regeln sehen könnte, ob sie unsinnig war oder Sinn hatte?! Muß es nicht vielmehr so heißen: Das Resultat der scheinbar unsinnigen Gleichung zeigt doch etwas über die allgemeine Form und bringt die verbotene Gleichung mit solchen die eine normale Lösung haben sehr wohl in Verbindung. Die Lösung zeigt doch immer die Distanz der abnormalen zur normalen Lösung. Wenn z.B. <img class="math math-inline" src="../math/1ed7c7c63b0e50f8.svg" alt="\sqrt{-1}" style="width:1.993em;height:1.210em;vertical-align:-0.185em"> herauskommt, so weiß ich, daß <img class="math math-inline" src="../math/1ed7c7c63b0e50f8.svg" alt="\sqrt{-1}" style="width:1.993em;height:1.210em;vertical-align:-0.185em"> ÷ 1 schon eine normale Wurzel wäre. Die Kontinuität, die Verbindung mit der normalen Lösung, ist nicht abgebrochen. Würde das bedeuten, daß im Begriff der reellen Zahlen, wie wir ihn durch unseren Symbolismus und seine Regeln darstellen, der Begriff der imaginären bereits präsupponiert ist? Das käme etwa darauf hinaus von der Geraden g zu sagen, sie ist vom Schnitt mit dem Kreis um a entfernt, statt einfach zu sagen, sie schneidet ihn nicht. Man könnte sagen “sie schneidet ihn um einen gewissen Betrag nicht” und würde dadurch die Kontinuität mit dem normalen Schnitt darstellen. “Sie verfehlt ihn um einen bestimmten Betrag”.
+Meine Schwierigkeit ist die: Wenn ich im Gebiet der reellen, rationalen, oder ganzen Zahlen Gleichungen nach den Regeln löse, so komme ich in gewissen Fällen auf scheinbaren Unsinn. Wenn das nun eintritt: Soll ich sagen, es ist damit bewiesen, daß die ursprüngliche Gleichung unsinnig war? So daß ich also erst nach beendeter Anwendung der Regeln sehen könnte, ob sie unsinnig war oder Sinn hatte?! Muß es nicht vielmehr so heißen: Das Resultat der scheinbar unsinnigen Gleichung zeigt doch etwas über die allgemeine Form und bringt die verbotene Gleichung mit solchen die eine normale Lösung haben sehr wohl in Verbindung. Die Lösung zeigt doch immer die Distanz der abnormalen zur normalen Lösung. Wenn z.B. <img class="math math-inline" src="../math/209,93-2.svg" alt="\sqrt{-1}" style="width:1.993em;height:1.210em;vertical-align:-0.185em"> herauskommt, so weiß ich, daß <img class="math math-inline" src="../math/ts-209-93-radical.svg" alt="\sqrt{-1}\div 1" style="width:3.697em;height:1.210em;vertical-align:-0.185em"> schon eine normale Wurzel wäre. Die Kontinuität, die Verbindung mit der normalen Lösung, ist nicht abgebrochen. Würde das bedeuten, daß im Begriff der reellen Zahlen, wie wir ihn durch unseren Symbolismus und seine Regeln darstellen, der Begriff der imaginären bereits präsupponiert ist? Das käme etwa darauf hinaus von der Geraden g zu sagen, sie ist vom Schnitt mit dem Kreis um a entfernt, statt einfach zu sagen, sie schneidet ihn nicht. Man könnte sagen “sie schneidet ihn um einen gewissen Betrag nicht” und würde dadurch die Kontinuität mit dem normalen Schnitt darstellen. “Sie verfehlt ihn um einen bestimmten Betrag”.
 
 ### [Ts-209](/ts-209/#94.1) <span class="fac">[94\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/94.webp)</span>
 
@@ -3424,7 +3263,7 @@ Was ist das Analoge zu dem geometrischen Prozeß der Bisektion in der Arithmetik
 
 ### [Ts-209](/ts-209/#96.9) <span class="fac">[96\[9\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/96.webp)</span>
 
-Und zwar entspräche es dem endlosen Vorgang des Wählens zwischen 0 und 1 in einem unendlichen Dualbruch <img class="math math-inline" src="../math/91d49bb8e3d67ac9.svg" alt="0{\cdot}\stack{000}{111}…\;\text{ad}\;\text{inf}." style="width:6.397em;height:1.278em;vertical-align:-0.347em">. Das Gesetz hieße hier, “du mußt einmal nach dem andern ad infinitum 0 oder 1 setzen, jedes gibt ein Gesetz, jedes ein anderes”.
+Und zwar entspräche es dem endlosen Vorgang des Wählens zwischen 0 und 1 in einem unendlichen Dualbruch <img class="math math-inline" src="../math/209,96-1.svg" alt="0{\cdot}\stack{000}{111}…\;\text{ad}\;\text{inf}." style="width:6.397em;height:1.278em;vertical-align:-0.347em">. Das Gesetz hieße hier, “du mußt einmal nach dem andern ad infinitum 0 oder 1 setzen, jedes gibt ein Gesetz, jedes ein anderes”.
 
 ### [Ts-209](/ts-209/#96.10) <span class="fac">[96\[10\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/96.webp)</span>
 
@@ -3436,7 +3275,7 @@ Das, was am Vorgang des Würfelns arithmetisch ist, ist nicht das tatsächliche 
 
 ### [Ts-209](/ts-209/#97.2) <span class="fac">[97\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/97.webp)</span>
 
-Wenn ich ein Gesetz so andeute “0˙001001001… ad inf.”, so ist nicht die endliche Reihe als Spezimen des Stücks einer unendlichen, was ich zeigen will, sondern die aus ihm entnehmbare Art der Gesetzmäßigkeit. Aus <img class="math math-inline math-stacked" src="../math/5e3ab2487848b048.svg" alt="0{\cdot}\stack{00}{11}…" style="width:2.754em;height:1.278em;vertical-align:-0.347em"> entnehme ich aber eben _kein_ Gesetz, sondern gerade den Mangel eines Gesetzes. Es sei denn etwa, das Gesetz, daß nur “0” und “1” und keine anderen Zeichen die Resultate der speziellen Gesetze darstellen.
+Wenn ich ein Gesetz so andeute “0˙001001001… ad inf.”, so ist nicht die endliche Reihe als Spezimen des Stücks einer unendlichen, was ich zeigen will, sondern die aus ihm entnehmbare Art der Gesetzmäßigkeit. Aus <img class="math math-inline math-stacked" src="../math/209,97-1.svg" alt="0{\cdot}\stack{00}{11}…" style="width:2.754em;height:1.278em;vertical-align:-0.347em"> entnehme ich aber eben _kein_ Gesetz, sondern gerade den Mangel eines Gesetzes. Es sei denn etwa, das Gesetz, daß nur “0” und “1” und keine anderen Zeichen die Resultate der speziellen Gesetze darstellen.
 
 ### [Ts-209](/ts-209/#97.3) <span class="fac">[97\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/97.webp)</span>
 
@@ -3520,7 +3359,7 @@ Meine Auffassung aber ist: Man kann überhaupt nur endliche Reihen nebeneinander
 
 ### [Ts-209](/ts-209/#99.6) <span class="fac">[99\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/99.webp)</span>
 
-<span class="series-number">182</span> <img class="math math-block math-display" src="../math/3c8c61a4173b9e0d.svg" alt="\overset{\scriptstyle 5\to 3}{\sqrt{2}}" style="display:block;width:1.358em;height:1.997em"> Man möchte sagen, die einzelnen Ziffern sind immer nur die Resultate, die Rinde des fertigen Baumes. Das worauf es ankommt, oder woraus noch etwas Neues wachsen kann, ist im Innern des Stammes, wo die Triebkräfte sind. Eine Änderung des Äußern ändert den Baum überhaupt nicht. Um ihn zu ändern muß man in den noch lebenden Stamm gehen.
+<span class="series-number">182</span> <img class="math math-block math-display" src="../math/209,99-1.svg" alt="\overset{\scriptstyle 5\to 3}{\sqrt{2}}" style="display:block;width:1.358em;height:1.997em"> Man möchte sagen, die einzelnen Ziffern sind immer nur die Resultate, die Rinde des fertigen Baumes. Das worauf es ankommt, oder woraus noch etwas Neues wachsen kann, ist im Innern des Stammes, wo die Triebkräfte sind. Eine Änderung des Äußern ändert den Baum überhaupt nicht. Um ihn zu ändern muß man in den noch lebenden Stamm gehen.
 
 ### [Ts-209](/ts-209/#99.7) <span class="fac">[99\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/99.webp)</span>
 
@@ -3540,11 +3379,11 @@ Die Ziffernregeln gehören an den Anfang, als Vorbereitung zum Ausdruck. Zum Bau
 
 ### [Ts-209](/ts-209/#100.2) <span class="fac">[100\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/100.webp)</span>
 
-Man könnte es dann auch ganz naiv so sagen: Was √2' heißt, verstehe ich, nicht aber √2', weil ja die √2 gar keine Stellen hat, ich also auch keine durch andere ersetzen kann.
+Man könnte es dann auch ganz naiv so sagen: Was <img class="math math-inline math-drawing" src="../math/root-stage-prime-four.svg" alt="{}&#95;{4}\sqrt{2\text{'}}" style="width:1.700em;height:2.100em;vertical-align:-0.995em"> heißt, verstehe ich, nicht aber <img class="math math-inline" src="../math/root-prime-two.svg" alt="\sqrt{2\text{'}}" style="width:1.511em;height:1.210em;vertical-align:-0.154em">, weil ja die √2 gar keine Stellen hat, ich also auch keine durch andere ersetzen kann.
 
 ### [Ts-209](/ts-209/#100.3) <span class="fac">[100\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/100.webp)</span>
 
-Wie ist es mit ⅐ (5→3)? Freilich <img class="math math-inline math-stacked" src="../math/6629053a26a90bda.svg" alt="0{,}14283\dot{7}" style="width:3.750em;height:1.149em;vertical-align:-0.155em"> ist keine unendliche Extension sondern wieder eine unendliche Regel mit der eine Extension gebildet werden kann. Aber es ist eine solche Regel, die das “(5→3)”, sozusagen, verdauen kann.
+Wie ist es mit ⅐ (5→3)? Freilich <img class="math math-inline math-stacked" src="../math/209,100-1.svg" alt="0{,}14283\dot{7}" style="width:3.750em;height:1.149em;vertical-align:-0.155em"> ist keine unendliche Extension sondern wieder eine unendliche Regel mit der eine Extension gebildet werden kann. Aber es ist eine solche Regel, die das “(5→3)”, sozusagen, verdauen kann.
 
 ### [Ts-209](/ts-209/#100.4) <span class="fac">[100\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/100.webp)</span>
 
@@ -3620,7 +3459,7 @@ Die Annäherung von x² an 2 nennen wir die Annäherung von x an √2.
 
 ### [Ts-209](/ts-209/#101.10) <span class="fac">[101\[10\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/101.webp)</span>
 
-<span class="series-number">186</span> Der Buchstabe π steht für ein Gesetz. Das Zeichen π' heißt nichts, wenn in dem Gesetz des π von keiner 7 die Rede ist, die man durch eine 3 ersetzen kann. Analoges gilt für <img class="math math-inline" src="../math/eb3720d1fe462a7f.svg" alt="\stack{\sqrt{2}}{\scriptstyle 3\to 5}" style="width:1.598em;height:1.542em;vertical-align:-0.359em;margin:-0.103em 0 -0.000em">. (Dagegen könnte <img class="math math-inline" src="../math/3f18560b534eafd8.svg" alt="\stack{\sqrt{2}}{\scriptstyle 2\to 5}" style="width:1.598em;height:1.542em;vertical-align:-0.359em;margin:-0.103em 0 -0.000em"> bedeuten √5.)
+<span class="series-number">186</span> Der Buchstabe π steht für ein Gesetz. Das Zeichen π' heißt nichts, wenn in dem Gesetz des π von keiner 7 die Rede ist, die man durch eine 3 ersetzen kann. Analoges gilt für <img class="math math-inline" src="../math/209,101-1.svg" alt="\stack{\sqrt{2}}{\scriptstyle 3\to 5}" style="width:1.598em;height:1.542em;vertical-align:-0.359em;margin:-0.103em 0 -0.000em">. (Dagegen könnte <img class="math math-inline" src="../math/209,101-2.svg" alt="\stack{\sqrt{2}}{\scriptstyle 2\to 5}" style="width:1.598em;height:1.542em;vertical-align:-0.359em;margin:-0.103em 0 -0.000em"> bedeuten √5.)
 
 ### [Ts-209](/ts-209/#101.11) <span class="fac">[101\[11\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/101.webp)</span>
 
@@ -3644,7 +3483,7 @@ Es ist klar, daß, wenn ich x' anwenden könnte, alle Zweifel über die Berechti
 
 ### [Ts-209](/ts-209/#102.6) <span class="fac">[102\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/102.webp)</span>
 
-Auch wenn mir die Bildungsvorschrift der √2 nicht bereits bekannt wäre und ich mir <img class="math math-block math-display" src="../math/d60bf41518ce09ce.svg" alt="\overset{{\scriptstyle 7→3}}{\sqrt{2}}" style="display:block;width:1.358em;height:1.997em"> als die primäre Vorschrift denke, würde ich doch fragen: Was hat diese merkwürdige Zeremonie der Ersetzung der 7 durch 3 für einen Witz? Ist am Ende die 7 Tabu, daß man sie nicht hinschreiben darf? Denn das Ersetzen der 7 durch 3 fügt ja dem Gesetz gar nichts hinzu und ist in diesem System gar keine arithmetische Operation.
+Auch wenn mir die Bildungsvorschrift der √2 nicht bereits bekannt wäre und ich mir <img class="math math-inline" src="../math/209,102-1.svg" alt="\overset{{\scriptstyle 7→3}}{\sqrt{2}}" style="width:1.358em;height:1.997em;vertical-align:-0.164em"> als die primäre Vorschrift denke, würde ich doch fragen: Was hat diese merkwürdige Zeremonie der Ersetzung der 7 durch 3 für einen Witz? Ist am Ende die 7 Tabu, daß man sie nicht hinschreiben darf? Denn das Ersetzen der 7 durch 3 fügt ja dem Gesetz gar nichts hinzu und ist in diesem System gar keine arithmetische Operation.
 
 ### [Ts-209](/ts-209/#102.7) <span class="fac">[102\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/102.webp)</span>
 
@@ -3664,9 +3503,9 @@ Was ich meine, könnte man so ausdrücken, daß zu einer reellen Zahl eine Konst
 
 ### [Ts-209](/ts-209/#103.1) <span class="fac">[103\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/103.webp)</span>
 
-<span class="series-number">187</span> <img class="math math-block" src="../math/44e0bc1b19e2ae3d.svg" alt="\begin{array}{l} {\cdot}10:3=0{,}3 \\ \phantom{{\cdot}1}10 \end{array}" style="display:block;width:6.151em;height:2.650em">
+<span class="series-number">187</span> <img class="math math-block" src="../math/209,103-1.svg" alt="\begin{array}{l} {\cdot}10:3=0{,}3 \\ \phantom{{\cdot}1}10 \end{array}" style="display:block;width:6.151em;height:2.650em">
 
-Daß sich der Kreis schließt, ist, was ich eigentlich sehe und durch <img class="math math-inline math-stacked" src="../math/7bac758f57469ad8.svg" alt="\dot{3}" style="width:0.500em;height:1.014em;vertical-align:-0.020em"> ausdrücke. <img class="math math-inline math-stacked" src="../math/7bac758f57469ad8.svg" alt="\dot{3}" style="width:0.500em;height:1.014em;vertical-align:-0.020em"> heißt nicht “es kommen lauter 3”, sondern “es muß immer wieder eine 3 kommen”.
+Daß sich der Kreis schließt, ist, was ich eigentlich sehe und durch <img class="math math-inline math-stacked" src="../math/209,103-2.svg" alt="\dot{3}" style="width:0.500em;height:1.014em;vertical-align:-0.020em"> ausdrücke. <img class="math math-inline math-stacked" src="../math/209,103-2.svg" alt="\dot{3}" style="width:0.500em;height:1.014em;vertical-align:-0.020em"> heißt nicht “es kommen lauter 3”, sondern “es muß immer wieder eine 3 kommen”.
 
 ### [Ts-209](/ts-209/#103.2) <span class="fac">[103\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/103.webp)</span>
 
@@ -3706,7 +3545,7 @@ Die arithmetischen Operationen gebrauchen das Dezimalsystem nur als Mittel zum Z
 
 ### [Ts-209](/ts-209/#104.1) <span class="fac">[104\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/104.webp)</span>
 
-Eine allgemeine Operationsregel hat ihre Allgemeinheit durch die Allgemeinheit der Veränderung, die sie an den Zahlen hervorbringt. Darum taugt x' nicht als allgemeine Operationsregel, weil das Resultat von a x'b nicht bloß vom Wesen der Zahlen a und b abhängt sondern außerdem das Dezimalsystem hineinspielt. Nun würde es freilich nichts machen, wenn dieses System als eine weitere Konstante der Operation zu Grunde läge <img class="math math-inline" src="../math/8a854810f340f667.svg" alt="\left(\Sigma\,\frac{1}{10^{n}}\right)" style="width:3.343em;height:1.278em;vertical-align:-0.393em"> und es läßt sich wohl eine Operation finden, die dem x' entspricht und die dann nicht nur a und b, sondern auch das Dezimalsystem zu ihrem _Gegenstand_ hat. Diese Operation wird in einem Zahlensystem geschrieben sein, welches sich als Diener zurückzieht und _von dem_ in der Operation nicht die Rede ist.
+Eine allgemeine Operationsregel hat ihre Allgemeinheit durch die Allgemeinheit der Veränderung, die sie an den Zahlen hervorbringt. Darum taugt x' nicht als allgemeine Operationsregel, weil das Resultat von a x'b nicht bloß vom Wesen der Zahlen a und b abhängt sondern außerdem das Dezimalsystem hineinspielt. Nun würde es freilich nichts machen, wenn dieses System als eine weitere Konstante der Operation zu Grunde läge <img class="math math-inline" src="../math/209,104-1.svg" alt="\left(\Sigma\,\frac{1}{10^{n}}\right)" style="width:3.343em;height:1.278em;vertical-align:-0.393em"> und es läßt sich wohl eine Operation finden, die dem x' entspricht und die dann nicht nur a und b, sondern auch das Dezimalsystem zu ihrem _Gegenstand_ hat. Diese Operation wird in einem Zahlensystem geschrieben sein, welches sich als Diener zurückzieht und _von dem_ in der Operation nicht die Rede ist.
 
 ### [Ts-209](/ts-209/#104.2) <span class="fac">[104\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/104.webp)</span>
 
@@ -3722,7 +3561,7 @@ Es ist so: Die Zahl π ist im Dezimalsystem dargestellt. Eine Modifikation diese
 
 ### [Ts-209](/ts-209/#104.5) <span class="fac">[104\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/104.webp)</span>
 
-<span class="series-number">189</span> Wie ist es aber mit einem Gesetz <img class="math math-inline math-stacked" src="../math/0736b9852fe374ed.svg" alt="\Sigma\frac{1}{{10}^{p}}" style="width:2.166em;height:1.278em;vertical-align:-0.393em"> (wo p die Reihe der Primzahlen durchläuft) oder wenn p die Reihe der ganzen Zahlen durchläuft, mit Ausnahme deren für die der Fermat'sche Satz nicht gilt. – Bestimmen diese Vorschriften reelle Zahlen?
+<span class="series-number">189</span> Wie ist es aber mit einem Gesetz <img class="math math-inline math-stacked" src="../math/209,104-2.svg" alt="\Sigma\frac{1}{{10}^{p}}" style="width:2.166em;height:1.278em;vertical-align:-0.393em"> (wo p die Reihe der Primzahlen durchläuft) oder wenn p die Reihe der ganzen Zahlen durchläuft, mit Ausnahme deren für die der Fermat'sche Satz nicht gilt. – Bestimmen diese Vorschriften reelle Zahlen?
 
 ### [Ts-209](/ts-209/#104.6) <span class="fac">[104\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/104.webp)</span>
 
@@ -3734,19 +3573,19 @@ Ein Beweis beweist, was er beweist, und nicht mehr.
 
 ### [Ts-209](/ts-209/#104.8) <span class="fac">[104\[8\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/104.webp)</span>
 
-Die Zahl F will die Spirale <img class="math math-inline" src="../math/87037e7d4414fb0e.svg" alt="\mathrm{S}\,\frac{1}{10^{n}}" style="width:2.176em;height:1.278em;vertical-align:-0.393em"> benutzen und nun nach einem Prinzip Gänge dieser Spirale auswählen. Aber dieses Prinzip gehört nicht zur Spirale. Wenn ich mir Windungen der Spirale <img class="math math-inline" src="../math/c39d8db9a30639f0.svg" alt="\frac{1}{10^{0}}" style="width:1.456em;height:1.381em;vertical-align:-0.496em">, <img class="math math-inline" src="../math/5624fcf1801a306e.svg" alt="\frac{1}{10^{0}}+\frac{1}{10^{1}}" style="width:4.116em;height:1.384em;vertical-align:-0.499em">, etc. aufgeschrieben denke, so macht F zu jeder Windung eine Bemerkung, es bestätigt sie oder streicht sie aus; und zwar in einer Auswahl, _deren Gesetz wir nicht kennen_.
+Die Zahl F will die Spirale <img class="math math-inline" src="../math/ts-209-104-spiral.svg" alt="\Sigma\,\frac{1}{10^{n}}" style="width:2.361em;height:1.278em;vertical-align:-0.393em"> benützen und nun nach einem Prinzip Gänge dieser Spirale auswählen. Aber dieses Prinzip gehört nicht zur Spirale. Wenn ich mir Windungen der Spirale <img class="math math-inline" src="../math/209,104-3.svg" alt="\frac{1}{10^{0}}" style="width:1.456em;height:1.381em;vertical-align:-0.496em">, <img class="math math-inline" src="../math/209,104-4.svg" alt="\frac{1}{10^{0}}+\frac{1}{10^{1}}" style="width:4.116em;height:1.384em;vertical-align:-0.499em">, etc. aufgeschrieben denke, so macht F zu jeder Windung eine Bemerkung, es bestätigt sie oder streicht sie aus; und zwar in einer Auswahl, _deren Gesetz wir nicht kennen_.
 
 ### [Ts-209](/ts-209/#105.1) <span class="fac">[105\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/105.webp)</span>
 
-So entsteht auch das Paradox, daß es unsinnig wird zu fragen, ob F = 0,11 ist. Denn die Annahme von F beruht ja doch auf der Annahme eines Gesetzes, eines unendlichen Gesetzes, wonach sich die Zahlen in der Fermat'schen Formel verhalten. – Was bedeutet uns aber die Unendlichkeit des Gesetzes? Nur die Induktion. Und wo liegt die hier? In der unendlichen Möglichkeit des Exponenten n in <img class="math math-inline math-stacked" src="../math/5a51e41ce7b43b19.svg" alt="{x}^{n}+{y}^{n}={z}^{n}" style="width:5.393em;height:0.980em;vertical-align:-0.276em">, also, in der unendlichen Möglichkeit der Versuche. Die hat aber für uns keinen anderen Wert, als die unendliche Möglichkeit des Würfelns, da wir kein Gesetz kennen, dem die _Resultate_ dieser Versuche entsprechen.
+So entsteht auch das Paradox, daß es unsinnig wird zu fragen, ob F = 0,11 ist. Denn die Annahme von F beruht ja doch auf der Annahme eines Gesetzes, eines unendlichen Gesetzes, wonach sich die Zahlen in der Fermat'schen Formel verhalten. – Was bedeutet uns aber die Unendlichkeit des Gesetzes? Nur die Induktion. Und wo liegt die hier? In der unendlichen Möglichkeit des Exponenten n in <img class="math math-inline math-stacked" src="../math/209,105-1.svg" alt="{x}^{n}+{y}^{n}={z}^{n}" style="width:5.393em;height:0.980em;vertical-align:-0.276em">, also, in der unendlichen Möglichkeit der Versuche. Die hat aber für uns keinen anderen Wert, als die unendliche Möglichkeit des Würfelns, da wir kein Gesetz kennen, dem die _Resultate_ dieser Versuche entsprechen.
 
 ### [Ts-209](/ts-209/#105.2) <span class="fac">[105\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/105.webp)</span>
 
-Es ist schon ein Gesetz da (und dabei auch ein arithmetisches Interesse) aber das bezieht sich nicht unmittelbar auf die Zahl. Die Zahl ist gleichsam ein ungesetzmäßiges Nebenprodukt des Gesetzes. Wie wenn einer eine Straße entlang geht, in gesetzmäßigem Schritt und nun bei jedem Schritt würfelt und je nach dem Ausfall des Würfelns einen Pflock in die Erde steckte oder nicht; dann würden diese Pflöcke nicht gesetzmäßig stehen. Oder vielmehr, das Gesetz, worin sie stehen würden, wäre nur das des Schreitens und kein anderes.
+Es ist schon ein Gesetz da (und daher auch ein arithmetisches Interesse) aber das bezieht sich nicht unmittelbar auf die Zahl. Die Zahl ist gleichsam ein ungesetzmäßiges Nebenprodukt des Gesetzes. Wie wenn einer eine Straße entlang geht, in gesetzmäßigem Schritt und nun bei jedem Schritt würfelt und je nach dem Ausfall des Würfelns einen Pflock in die Erde steckte oder nicht; dann würden diese Pflöcke nicht gesetzmäßig stehen. Oder vielmehr, das Gesetz, worin sie stehen würden, wäre nur das des Schreitens und kein anderes.
 
 ### [Ts-209](/ts-209/#105.3) <span class="fac">[105\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/105.webp)</span>
 
-Hat es also keinen Sinn auch dann, wenn der Fermat'sche Satz bewiesen ist, zu sagen, daß <img class="math math-inline math-stacked" src="../math/ec4035b37d458010.svg" alt="F=0{,}11\dot{0}" style="width:4.122em;height:1.149em;vertical-align:-0.155em">? (Wenn ich etwa in der Zeitung davon läse)
+Hat es also keinen Sinn auch dann, wenn der Fermat'sche Satz bewiesen ist, zu sagen, daß <img class="math math-inline math-stacked" src="../math/209,105-2.svg" alt="F=0{,}11\dot{0}" style="width:4.122em;height:1.149em;vertical-align:-0.155em">? (Wenn ich etwa in der Zeitung davon läse)
 
 ### [Ts-209](/ts-209/#105.4) <span class="fac">[105\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/105.webp)</span>
 
@@ -3758,7 +3597,7 @@ Nur was ich sehe, ist ein Gesetz; nicht was ich _beschreibe_. Ich glaube, nur da
 
 ### [Ts-209](/ts-209/#105.6) <span class="fac">[105\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/105.webp)</span>
 
-<span class="series-number">190</span> Es tritt uns hier immer wieder etwas entgegen, was man “arithmetisches Experiment” nennen könnte. Was herauskommt, ist zwar durch das Gegebene bestimmt, aber ich kann nicht erkennen, _wie_ es dadurch bestimmt ist. (Ähnlich, wie es z.B. mit dem Auftreten der 7 in π geht). So kommen auch die Primzahlen bei der Methode sie zu suchen heraus, als Resultate eines Experiments. Ich kann mich zwar davon überzeugen, daß 7 eine Primzahl ist, aber ich sehe den Zusammenhang nicht zwischen ihr und der Bedingung der sie entspricht. – Ich habe sie nur gefunden und nicht erzeugt. Ich suche sie, aber ich erzeuge sie nicht. Ich sehe wohl ein Gesetz in der Vorschrift, die mich lehrt die Primzahlen zu finden, aber nicht in den Zahlen, die dabei herauskommen. Es ist also nicht wie in, <img class="math math-inline math-stacked" src="../math/49e3b8ba6e53fecc.svg" alt="+\frac{1}{1!},-\frac{1}{3!},+\frac{1}{5!}" style="width:6.084em;height:1.244em;vertical-align:-0.359em">, etc. wo ich ein Gesetz _in den Zahlen_ sehe.
+<span class="series-number">190</span> Es tritt uns hier immer wieder etwas entgegen, was man “arithmetisches Experiment” nennen könnte. Was herauskommt, ist zwar durch das Gegebene bestimmt, aber ich kann nicht erkennen, _wie_ es dadurch bestimmt ist. (Ähnlich, wie es z.B. mit dem Auftreten der 7 in π geht). So kommen auch die Primzahlen bei der Methode sie zu suchen heraus, als Resultate eines Experiments. Ich kann mich zwar davon überzeugen, daß 7 eine Primzahl ist, aber ich sehe den Zusammenhang nicht zwischen ihr und der Bedingung der sie entspricht. – Ich habe sie nur gefunden und nicht erzeugt. Ich suche sie, aber ich erzeuge sie nicht. Ich sehe wohl ein Gesetz in der Vorschrift, die mich lehrt die Primzahlen zu finden, aber nicht in den Zahlen, die dabei herauskommen. Es ist also nicht wie in, <img class="math math-inline math-stacked" src="../math/209,105-3.svg" alt="+\frac{1}{1!},-\frac{1}{3!},+\frac{1}{5!}" style="width:6.084em;height:1.244em;vertical-align:-0.359em">, etc. wo ich ein Gesetz _in den Zahlen_ sehe.
 
 ### [Ts-209](/ts-209/#105.7) <span class="fac">[105\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/105.webp)</span>
 
@@ -3814,7 +3653,7 @@ Die eigentliche Entwicklung ist eben die Methode des Vergleichs mit den Rational
 
 ### [Ts-209](/ts-209/#107.2) <span class="fac">[107\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/107.webp)</span>
 
-<span class="series-number">193</span> Wenn ich sage <img class="math math-inline math-stacked" src="../math/00a7fb98119a1860.svg" alt="{(}&#95;{n}\sqrt{2})^{2}" style="width:2.994em;height:1.210em;vertical-align:-0.165em"> nähert sich der 2 und erreicht also _einmal_ die Zahlen 1,9, 1,99, 1,999 so ist das unsinnig, wenn ich nicht angeben kann, binnen wieviel Schritten diese Werte erreicht werden, denn “_einmal_” heißt nichts.
+<span class="series-number">193</span> Wenn ich sage <img class="math math-inline math-drawing" src="../math/root-stage-square-n.svg" alt="\left({}&#95;{n}\sqrt{2}\right)^2" style="width:3.100em;height:2.500em;vertical-align:-0.977em"> nähert sich der 2 und erreicht also _einmal_ die Zahlen 1,9, 1,99, 1,999 so ist das unsinnig, wenn ich nicht angeben kann, binnen wieviel Schritten diese Werte erreicht werden, denn “_einmal_” heißt nichts.
 
 ### [Ts-209](/ts-209/#107.3) <span class="fac">[107\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/107.webp)</span>
 
@@ -3882,7 +3721,7 @@ Die Dezimalentwicklung ist dann eine Methode des Vergleichs mit Rationalzahlen, 
 
 ### [Ts-209](/ts-209/#108.7) <span class="fac">[108\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/108.webp)</span>
 
-Ich _kann_ F mit <img class="math math-inline" src="../math/a90d7d9b02fa51d1.svg" alt="\frac{11}{100}" style="width:1.501em;height:1.244em;vertical-align:-0.359em"> nicht vergleichen, also ist es keine Zahl.
+Ich _kann_ F mit <img class="math math-inline" src="../math/209,108-1.svg" alt="\frac{11}{100}" style="width:1.501em;height:1.244em;vertical-align:-0.359em"> nicht vergleichen, also ist es keine Zahl.
 
 ### [Ts-209](/ts-209/#108.9) <span class="fac">[108\[9\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/108.webp)</span>
 
@@ -3890,7 +3729,7 @@ Wenn die reelle Zahl eine rationale Zahl a ist, so muß der Vergleich ihres Gese
 
 ### [Ts-209](/ts-209/#108.10) <span class="fac">[108\[10\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/108.webp)</span>
 
-Es ginge z.B. nicht an, daß man nicht sicher sein könnte, ob <img class="math math-inline" src="../math/097d1ec6c02e1471.svg" alt="\sqrt{25}" style="width:1.733em;height:1.210em;vertical-align:-0.173em"> wirklich bei 5 abbricht (oder ob vielleicht noch etwas nachkommt).
+Es ginge z.B. nicht an, daß man nicht sicher sein könnte, ob <img class="math math-inline" src="../math/209,108-2.svg" alt="\sqrt{25}" style="width:1.733em;height:1.210em;vertical-align:-0.173em"> wirklich bei 5 abbricht (oder ob vielleicht noch etwas nachkommt).
 
 ### [Ts-209](/ts-209/#108.11) <span class="fac">[108\[11\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/108.webp)</span>
 
@@ -3898,7 +3737,7 @@ Man könnte das auch so sagen: Das Gesetz müsse so sein, daß sich jede rationa
 
 ### [Ts-209](/ts-209/#108.12) <span class="fac">[108\[12\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/108.webp)</span>
 
-Wie ist es aber dann mit der Zahl P = 0,1110101 etc. Angenommen einer behauptete, sie würde periodisch und es hätte auch an irgend einer Stelle den Anschein, dann müßte ich die angenommene Zahl unmittelbar im Gesetz probieren können, wie ich unmittelbar durch Multiplikation sehen kann, ob <img class="math math-inline" src="../math/87669199c06f149c.svg" alt="1{,}414" style="width:2.250em;height:0.849em;vertical-align:-0.155em"> die √2 ist. Das ist aber nicht möglich.
+Wie ist es aber dann mit der Zahl P = 0,1110101 etc. Angenommen einer behauptete, sie würde periodisch und es hätte auch an irgend einer Stelle den Anschein, dann müßte ich die angenommene Zahl unmittelbar im Gesetz probieren können, wie ich unmittelbar durch Multiplikation sehen kann, ob <img class="math math-inline" src="../math/209,108-3.svg" alt="1{,}414" style="width:2.250em;height:0.849em;vertical-align:-0.155em"> die √2 ist. Das ist aber nicht möglich.
 
 ### [Ts-209](/ts-209/#108.13) <span class="fac">[108\[13\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/108.webp)</span>
 
@@ -3924,23 +3763,21 @@ Könnte man sagen: die _allgemeine Methode_ des Vergleichs mit den Rationalzahle
 
 Die Frage muß Sinn haben: “Kann diese Zahl π sein?”
 
-### [Ts-209](/ts-209/#109.6) <span class="fac">[109\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/109.webp)</span>
+### [Ts-209](/ts-209/#109.6+110) <span class="fac">[109\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/109.webp),[110](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/110.webp)</span>
 
-<span class="series-number">198</span> F ist nicht das Intervall <img class="math math-inline math-stacked" src="../math/27f85eb5e2995659.svg" alt="0-0{,}\dot{1}" style="width:2.954em;height:1.154em;vertical-align:-0.155em">, denn eine gewisse Entscheidung kann ich auch innerhalb dieses Intervalls treffen, aber eine Zahl in diesem Intervall ist es nicht, denn die Entscheidungen, die dazu nötig wären, können wir nicht fällen. Könnte man also sagen: F ist wohl ein arithmetisches Gebilde, nur keine Zahl (auch kein Intervall). D.h. ich kann F nicht einem Punkt vergleichen und auch keiner Strecke. Gibt es ein geometrisches Gebilde, dem es entspricht? Das Gesetz d.i. die Vergleichsmethode sagt nur, daß sie entweder die Antworten “kleiner, größer oder gleich” oder “größer” (aber nicht gleich) liefern wird. Ähnlich, wenn ich in einem finstern Raum gehe und sage: Ich kann nur konstatieren ob er niedriger als ich oder gleich – oder – höher ist. Und hier könnte man sagen: Eine Höhe kannst du also nicht konstatieren; was ist es also, was du konstatieren kannst. Der Vergleich hinkt nur darum, weil ich ja im Falle des Anstoßens doch die Höhe bestimmen kann, während ich im Falle des F prinzipiell nicht fragen kann “ist es dieser Punkt”. Ich kenne keine Methode um zu bestimmen, ob es dieser Punkt ist, also ist es kein Punkt. Wenn die Frage nach dem Vergleich von F mit einer Rationalzahl keinen Sinn hat, weil alle Entwicklung uns die Antwort noch nicht gegeben hat, dann hat diese Frage auch keinen Sinn, ehe man aufs Geratewohl die Sache durch die Extension zu entscheiden versucht hat. Wenn es jetzt keinen Sinn hat zu fragen “ist F = 0,11”, dann hatte es auch keinen Sinn, ehe man 100 Stellen der Extension untersucht hatte, also auch, ehe man nur _eine_ untersucht hatte. Dann hätte es aber überhaupt keinen Sinn in diesem Fall zu fragen, ob die Zahl irgend _einer_ Rationalzahl gleich ist. Solange man nämlich keine Methode besitzt, die es unbedingt entscheidet.
+<span class="series-number">198</span> F ist nicht das Intervall <img class="math math-inline math-stacked" src="../math/209,109-1.svg" alt="0-0{,}\dot{1}" style="width:2.954em;height:1.154em;vertical-align:-0.155em">, denn eine gewisse Entscheidung kann ich auch innerhalb dieses Intervalls treffen, aber eine Zahl in diesem Intervall ist es nicht, denn die Entscheidungen, die dazu nötig wären, können wir nicht fällen. Könnte man also sagen: F ist wohl ein arithmetisches Gebilde, nur keine Zahl (auch kein Intervall). D.h. ich kann F nicht einem Punkt vergleichen und auch keiner Strecke. Gibt es ein geometrisches Gebilde, dem es entspricht? Das Gesetz d.i. die Vergleichsmethode sagt nur, daß sie entweder die Antworten “kleiner, größer oder gleich” oder “größer” (aber nicht gleich) liefern wird. Ähnlich, wenn ich in einem finstern Raum gehe und sage: Ich kann nur konstatieren ob er niedriger als ich oder gleich – oder – höher ist. Und hier könnte man sagen: Eine Höhe kannst du also nicht konstatieren; was ist es also, was du konstatieren kannst. Der Vergleich hinkt nur darum, weil ich ja im Falle des Anstoßens doch die Höhe bestimmen kann, während ich im Falle des F prinzipiell nicht fragen kann “ist es dieser Punkt”. Ich kenne keine Methode um zu bestimmen, ob es dieser Punkt ist, also ist es kein Punkt. Wenn die Frage nach dem Vergleich von F mit einer Rationalzahl keinen Sinn hat, weil alle Entwicklung uns die Antwort noch nicht gegeben hat, dann hat diese Frage auch keinen Sinn, ehe man aufs Geratewohl die Sache durch die Extension zu entscheiden versucht hat. Wenn es jetzt keinen Sinn hat zu fragen “ist F = 0,11”, dann hatte es auch keinen Sinn, ehe man 100 Stellen der Extension untersucht hatte, also auch, ehe man nur _eine_ untersucht hatte. Dann hätte es aber überhaupt keinen Sinn in diesem Fall zu fragen, ob die Zahl irgend _einer_ Rationalzahl gleich ist. Solange man nämlich keine Methode besitzt, die es unbedingt entscheidet.
 
-![](../graphics/209,110.svg)
+![](../graphics/209,110-interval.svg)
 
-→ Soviel weiß ich bis jetzt von der „Zahl”
-
-Die gegebene Rationalzahl ist entweder gleich, kleiner, oder größer als das bisher errechnete Intervall. Im ersten Fall bildet der Punkt die untere Grenze des Intervalls, in zweiten liegt er unter, im dritten oberhalb des Intervalls. In keinem ist vom Vergleich der Lage zweier Punkte die Rede.
+Die gegebene Rationalzahl ist entweder gleich, kleiner, oder größer als das bisher errechnete Intervall. Im ersten Fall bildet der Punkt die untere Grenze des Intervalls, im zweiten liegt er unter, im dritten oberhalb des Intervalls. In keinem ist vom Vergleich der Lage zweier Punkte die Rede.
 
 ### [Ts-209](/ts-209/#110.1) <span class="fac">[110\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/110.webp)</span>
 
-<span class="series-number">199</span> <img class="math math-inline math-stacked" src="../math/94517192a819b186.svg" alt="0{,}\dot{3}" style="width:1.250em;height:1.149em;vertical-align:-0.155em"> ist nicht im selben Sinne ein Resultat von 1 : 3 wie etwa 0,25 von 1 : 4; es deutet auf eine andere arithmetische Tatsache hin.
+<span class="series-number">199</span> <img class="math math-inline math-stacked" src="../math/209,110-1.svg" alt="0{,}\dot{3}" style="width:1.250em;height:1.149em;vertical-align:-0.155em"> ist nicht im selben Sinne ein Resultat von 1 : 3 wie etwa 0,25 von 1 : 4; es deutet auf eine andere arithmetische Tatsache hin.
 
 ### [Ts-209](/ts-209/#110.2) <span class="fac">[110\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/110.webp)</span>
 
-Angenommen, die Division lieferte fortdauernd die gleiche Ziffer 3, ohne daß man aber in ihr die Notwendigkeit dazu sehen würde, hätte es dann einen Sinn, die Vermutung auszusprechen, daß das Resultat <img class="math math-inline math-stacked" src="../math/94517192a819b186.svg" alt="0{,}\dot{3}" style="width:1.250em;height:1.149em;vertical-align:-0.155em"> sein werde? D.h. bezeichnet <img class="math math-inline math-stacked" src="../math/94517192a819b186.svg" alt="0{,}\dot{3}" style="width:1.250em;height:1.149em;vertical-align:-0.155em"> nicht eben nur eine gesehene Induktion und nicht – eine Extension.
+Angenommen, die Division lieferte fortdauernd die gleiche Ziffer 3, ohne daß man aber in ihr die Notwendigkeit dazu sehen würde, hätte es dann einen Sinn, die Vermutung auszusprechen, daß das Resultat <img class="math math-inline math-stacked" src="../math/209,110-1.svg" alt="0{,}\dot{3}" style="width:1.250em;height:1.149em;vertical-align:-0.155em"> sein werde? D.h. bezeichnet <img class="math math-inline math-stacked" src="../math/209,110-1.svg" alt="0{,}\dot{3}" style="width:1.250em;height:1.149em;vertical-align:-0.155em"> nicht eben nur eine gesehene Induktion und nicht – eine Extension.
 
 ### [Ts-209](/ts-209/#110.3) <span class="fac">[110\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/110.webp)</span>
 
@@ -3956,7 +3793,7 @@ Die Entwicklung im Dezimalsystem gibt mir diese nicht, da ich nicht wissen kann,
 
 ### [Ts-209](/ts-209/#110.6) <span class="fac">[110\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/110.webp)</span>
 
-Die Frage “ist <img class="math math-inline math-stacked" src="../math/513447f612ac3df9.svg" alt="e\;2{,}7\dot{3}" style="width:2.417em;height:1.149em;vertical-align:-0.155em">” ist unsinnig, denn sie fragt nicht nach einer Extension sondern nach einem Gesetz, nämlich nach einer Induktion, von der wir aber hier keine Vorstellung haben. Für die Division kann man diese Frage stellen; nur darum, weil wir die Induktionsform kennen, die wir <img class="math math-inline math-stacked" src="../math/7bac758f57469ad8.svg" alt="\dot{3}" style="width:0.500em;height:1.014em;vertical-align:-0.020em"> nennen.
+Die Frage “ist <img class="math math-inline math-stacked" src="../math/209,110-2.svg" alt="e\;2{,}7\dot{3}" style="width:2.417em;height:1.149em;vertical-align:-0.155em">” ist unsinnig, denn sie fragt nicht nach einer Extension sondern nach einem Gesetz, nämlich nach einer Induktion, von der wir aber hier keine Vorstellung haben. Für die Division kann man diese Frage stellen; nur darum, weil wir die Induktionsform kennen, die wir <img class="math math-inline math-stacked" src="../math/209,110-3.svg" alt="\dot{3}" style="width:0.500em;height:1.014em;vertical-align:-0.020em"> nennen.
 
 ### [Ts-209](/ts-209/#110.7) <span class="fac">[110\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/110.webp)</span>
 
@@ -4052,7 +3889,7 @@ Es ist mir klar, daß die Arithmetik nicht falsche Gleichungen zu ihrem Aufbau b
 
 ### [Ts-209](/ts-209/#113.1) <span class="fac">[113\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/113.webp)</span>
 
-Ist nicht eine Ungleichung eine völlig verständliche Zeichenregel, wie eine Gleichung? Die eine erlaubt eine Ersetzung, die andere verbietet eine Ersetzung. √( ) = √² ( ), √( ) ≠ √² ( )
+Ist nicht eine Ungleichung eine völlig verständliche Zeichenregel, wie eine Gleichung? Die eine erlaubt eine Ersetzung, die andere verbietet eine Ersetzung. √( ) = ²√( ), √( ) ≠ ∛( )
 
 ### [Ts-209](/ts-209/#113.2) <span class="fac">[113\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/113.webp)</span>
 
@@ -4068,7 +3905,7 @@ Die Negation in der Arithmetik kann nicht das Gleiche sein, wie die Negation von
 
 ### [Ts-209](/ts-209/#113.5) <span class="fac">[113\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/113.webp)</span>
 
-<span class="series-number">204</span> “ = 5”, “durch 5 teilbar”, “nicht durch 5 teilbar”, “prim” könnte man arithmetische Prädikate nennen und sagen: Die arithmetischen Prädikate entsprechen immer der Anwendung einer bestimmten allgemein definierten Methode. Man kann ein Prädikat auch so definieren (n × 3 = 25) = F(n) Def.
+<span class="series-number">204</span> “ = 5”, “durch 5 teilbar”, “nicht durch 5 teilbar”, “prim” könnte man arithmetische Prädikate nennen und sagen: Die arithmetischen Prädikate entsprechen immer der Anwendung einer bestimmten allgemein definierten Methode. Man kann ein Prädikat auch so definieren (n × 3 = 25) = F⁠(n) Def.
 
 ### [Ts-209](/ts-209/#113.6) <span class="fac">[113\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/113.webp)</span>
 
@@ -4094,6 +3931,10 @@ Es scheint als könne man einen einfärbigen Fleck nicht zusammengesetzt sehen, 
 
 Kann man sagen: Wenn man im Gesichtsfeld eine Figur, etwa ein rotes Dreieck sieht, so kann man sie nicht dadurch beschreiben, daß man etwa eine Hälfte des Dreiecks in einem Satz, die andere Hälfte in einem anderen Satz beschreibt. D.h. man kann sagen, daß es in gewissem Sinne eine Hälfte _dieses_ Dreiecks gar nicht gibt. Man kann von dem Dreieck überhaupt nur reden, wenn seine Grenzlinien die Grenzen zweier Farben sind.
 
+### [Ts-209](/ts-209/#116.2) <span class="fac">[116\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/116.webp)</span>
+
+Mit der Zusammengesetztheit der räumlichen Gebilde aus ihren kleineren räumlichen Bestandteilen verhält es sich so: Das größere geometrische Gebilde ist nicht aus kleineren _geometrischen_ Gebilden zusammengesetzt, ganz ebensowenig wie man sagen kann, daß 5 aus 3 und 2 zusammengesetzt ist, oder etwa gar 2 aus 5 und ‒ 3. Denn hier bedingt das Größere das Kleinere ganz ebenso, wie das Kleinere das Größere. Das Viereck <img class="graphic graphic-inline" src="../graphics/209,116-1.svg" alt="" style="width:2.200em;height:1.325em;vertical-align:-0.412em"> ist nicht aus den Vierecken <img class="math math-inline math-drawing" src="../math/two-square-outlines.svg" alt="□  □" style="width:2.993em;height:1.325em;vertical-align:-0.420em"> zusammengesetzt, vielmehr bedingt die erste geometrische Figur die beiden andern und umgekehrt. Hier hätte also Nicod recht wenn er sagt, daß die größere Figur nicht die kleineren als Bestandteile enthält. Anders aber ist es im erfüllten Raum: Die Figur <img class="graphic graphic-inline" src="../graphics/209,116-4.svg" alt="" style="width:2.200em;height:1.325em;vertical-align:-0.412em"> besteht tatsächlich aus den Bestandteilen <img class="graphic graphic-inline" src="../graphics/209,116-5.svg" alt="" style="width:1.325em;height:1.325em;vertical-align:-0.412em"> und <img class="graphic graphic-inline" src="../graphics/209,116-6.svg" alt="" style="width:1.325em;height:1.325em;vertical-align:-0.412em;margin-right:0.14em">, obwohl die rein geometrische Figur des großen Quadrats _nicht_ aus den Figuren der beiden Rechtecke besteht. Diese “rein geometrischen Figuren” sind ja nur logische Möglichkeiten. – Man kann nun tatsächlich ein materielles Schachbrett als Einheit – nicht aus seinen Feldern zusammengesetzt – sehen, indem man es als ein großes Viereck sieht und von seinen Feldern absieht. – Sieht man aber von seinen Feldern nicht ab, dann ist es ein Komplex und die Felder sind seine Bestandteile, die es konstituieren, um die Ausdrucksweise Nicod's anzuwenden. (Was es übrigens heißen soll, daß etwas von irgendwelchen Gegenständen “determiniert” aber nicht “konstituiert” wird, kann ich nicht verstehen. Diese beiden Ausdrücke, wenn sie überhaupt einen Sinn haben, haben denselben.) Ein Intellekt der die Bestandteile und ihre Relationen übersieht, das Ganze aber nicht, ist ein Unding. Wenn jeder Punkt im Gesichtsraum ein ausgezeichneter Punkt ist, so hat es allerdings einen Sinn von Hier und Dort im Gesichtsraum zu sprechen und das scheint mir jetzt die Darstellung der visuellen Sachverhalte einfacher zu gestalten. Aber ist diese Eigenschaft der ausgezeichneten Punkte für den Gesichtsraum wirklich wesentlich; ich meine, könnten wir uns nicht einen Gesichtsraum denken, in dem man nur gewisse Lagenverhältnisse, aber keine absolute Lage wahrnähme, d.h., könnten wir uns so eine Erfahrung ausmalen? Etwa in dem Sinn, wie wir uns die Erfahrungen eines Einäugigen vorstellen können –? Ich glaube nicht. Man könnte z.B. eine Drehung des ganzen Gesichtsbildes nicht wahrnehmen, oder vielmehr, sie wäre nicht denkbar. Wie würde etwa der Zeiger einer Uhr aussehen, der sich dem Zifferblatt entlang bewegt? (Ich nehme an, daß das Zifferblatt, wie bei manchen großen Uhren nur Punkte aber keine Ziffern hat.) Wir würden dann zwar die Bewegung von einem Punkt zum andern wahrnehmen – wenn sie nicht in _einem_ Ruck geschieht – aber wenn der Zeiger in einem Punkt angelangt wäre, so könnten wir seine Lage von der im vorigen Punkt nicht unterscheiden. Ich glaube es zeigt sich, daß das mit unserem Gesichtssinn nicht vorstellbar ist.
+
 ### [Ts-209](/ts-209/#114.3) <span class="fac">[114\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/114.webp)</span>
 
 <span class="series-number">206</span> Ob es einen Sinn hat zu sagen “dieser Teil einer roten Fläche (der durch keine sichtbare Grenze abgegrenzt ist) ist rot” hängt davon ab, ob es einen absoluten Ort gibt. Denn wenn im Gesichtsraum von einem absoluten Ort die Rede sein kann, dann kann ich auch diesem absoluten Ort eine Farbe zuschreiben, wenn seine Umgebung gleichfärbig ist.
@@ -4109,6 +3950,10 @@ Ein scheinbarer Ausweg wäre (natürlich) der, zu sagen, rot, und kreisförmig, 
 ### [Ts-209](/ts-209/#114.6) <span class="fac">[114\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/114.webp)</span>
 
 Es ist offenbar möglich, die Identität eines Ortes im Gesichtsfeld festzustellen, denn sonst könnte man nicht unterscheiden, ob ein Fleck immer im gleichen Ort bleibt oder ob er seinen Ort ändert. Denken wir uns einen Fleck, der verschwindet, und wieder auftaucht, so können wir doch sagen, ob er am gleichen Ort wieder erscheint, oder an einem anderen. Man kann also wirklich von gewissen Orten im Gesichtsfelde sprechen und zwar mit demselben Recht, wie man von verschiedenen Orten auf der Netzhaut spricht. Wäre ein solcher Raum mit einer Fläche zu vergleichen, die in jedem ihrer Punkte eine andere Krümmung hätte, so daß jeder Punkt ein ausgezeichneter Punkt ist?
+
+### [Ts-209](/ts-209/#116.3) <span class="fac">[116\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/116.webp)</span>
+
+Im Gesichtsraum gibt es absolute Lage und daher auch absolute Bewegung. Man denke sich das Bild zweier Sterne in stockfinsterer Nacht, in der ich nichts sehen kann als diese und diese bewegen sich im Kreise umeinander.
 
 ### [Ts-209](/ts-209/#114.7) <span class="fac">[114\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/114.webp)</span>
 
@@ -4142,23 +3987,9 @@ D.h. aber, wir haben die Möglichkeit, eine mögliche Lage – d.h. also eine St
 
 Ich kann offenbar das Zeichen V einmal als ein v, einmal als ein A, als das Zeichen für größer oder für kleiner sehen auch wenn ich es durch ein Fernrohr sähe und seine Lage nicht mit der Lage meines Körpers vergleichen kann. Vielleicht wird man sagen, daß ich die Lage meines Körpers fühle ohne ihn zu sehen. Aber die Lage im Gefühlsraum (wie ich ihn einmal nennen will) hat mit der Lage im Gesichtsraum nichts zu tun, die beiden sind von einander unabhängig und gäbe es im Gesichtsraum keine absolute Richtung, so könnte man die Richtung im Gefühlsraum ihr gar nicht zuordnen.
 
-### [Ts-209](/ts-209/#116.2) <span class="fac">[116\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/116.webp)</span>
-
-<span class="series-number">207</span> Mit der Zusammengesetztheit der räumlichen Gebilde aus ihren kleineren räumlichen Bestandteilen verhält es sich so: Das größere geometrische Gebilde ist nicht aus kleineren _geometrischen_ Gebilden zusammengesetzt, ganz ebensowenig wie man sagen kann, daß 5 aus 3 und 2 zusammengesetzt ist, oder etwa gar 2 aus 5 und ‒ 3. Denn hier bedingt das Größere das Kleinere ganz ebenso, wie das Kleinere das Größere. Das Viereck <img class="graphic graphic-inline" src="../graphics/209,116-1.svg" alt="" style="width:2.200em;height:1.325em;vertical-align:-0.412em"> ist nicht aus den Vierecken
-
-![](../graphics/209,116-2.svg)
-
-![](../graphics/209,116-3.svg)
-
-zusammengesetzt, vielmehr bedingt die erste geometrische Figur die beiden andern und umgekehrt. Hier hätte also Nicod recht wenn er sagt, daß die größere Figur nicht die kleineren als Bestandteile enthält. Anders aber ist es im erfüllten Raum: Die Figur <img class="graphic graphic-inline" src="../graphics/209,116-4.svg" alt="" style="width:2.200em;height:1.325em;vertical-align:-0.412em"> besteht tatsächlich aus den Bestandteilen <img class="graphic graphic-inline" src="../graphics/209,116-5.svg" alt="" style="width:1.325em;height:1.325em;vertical-align:-0.412em"> und <img class="graphic graphic-inline" src="../graphics/209,116-6.svg" alt="" style="width:1.325em;height:1.325em;vertical-align:-0.412em">, obwohl die rein geometrische Figur des großen Quadrats _nicht_ aus den Figuren der beiden Rechtecke besteht. Diese “rein geometrischen Figuren” sind ja nur logische Möglichkeiten. – Man kann nun tatsächlich ein materielles Schachbrett als Einheit – nicht aus seinen Feldern zusammengesetzt – sehen, indem man es als ein großes Viereck sieht und von seinen Feldern absieht. – Sieht man aber von seinen Feldern nicht ab, dann ist es ein Komplex und die Felder sind seine Bestandteile, die es konstituieren, um die Ausdrucksweise Nicod's anzuwenden. (Was es übrigens heißen soll, daß etwas von irgendwelchen Gegenständen “determiniert” aber nicht “konstituiert” wird, kann ich nicht verstehen. Diese beiden Ausdrücke, wenn sie überhaupt einen Sinn haben, haben denselben.) Ein Intellekt der die Bestandteile und ihre Relationen übersieht, das Ganze aber nicht, ist ein Unding. Wenn jeder Punkt im Gesichtsraum ein ausgezeichneter Punkt ist, so hat es allerdings einen Sinn von Hier und Dort im Gesichtsraum zu sprechen und das scheint mir jetzt die Darstellung der visuellen Sachverhalte einfacher zu gestalten. Aber ist diese Eigenschaft der ausgezeichneten Punkte für den Gesichtsraum wirklich wesentlich; ich meine, könnten wir uns nicht einen Gesichtsraum denken, in dem man nur gewisse Lagenverhältnisse, aber keine absolute Lage wahrnähme, d.h., könnten wir uns so eine Erfahrung ausmalen? Etwa in dem Sinn, wie wir uns die Erfahrungen eines Einäugigen vorstellen können –? Ich glaube nicht. Man könnte z.B. eine Drehung des ganzen Gesichtsbildes nicht wahrnehmen, oder vielmehr, sie wäre nicht denkbar. Wie würde etwa der Zeiger einer Uhr aussehen, der sich dem Zifferblatt entlang bewegt? (Ich nehme an, daß das Zifferblatt, wie bei manchen großen Uhren nur Punkte aber keine Ziffern hat.) Wir würden dann zwar die Bewegung von einem Punkt zum andern wahrnehmen – wenn sie nicht in _einem_ Ruck geschieht – aber wenn der Zeiger in einem Punkt angelangt wäre, so könnten wir seine Lage von der im vorigen Punkt nicht unterscheiden. Ich glaube es zeigt sich, daß das mit unserem Gesichtssinn nicht vorstellbar ist.
-
-### [Ts-209](/ts-209/#116.3) <span class="fac">[116\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/116.webp)</span>
-
-Im Gesichtsraum gibt es absolute Lage und daher auch absolute Bewegung. Man denke sich das Bild zweier Sterne in stockfinsterer Nacht, in der ich nichts sehen kann als diese und diese bewegen sich im Kreise umeinander.
-
 ### [Ts-209](/ts-209/#115.7) <span class="fac">[115\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/115.webp)</span>
 
-Kann ich nun etwa sagen: Die obere Hälfte meines Gesichtsfeldes ist rot? Und was bedeutet das? Kann es sagen, daß ein Gegenstand (die obere Hälfte) die Eigenschaft rot hat? Man muß sich daran erinnern, daß jeder Teil des Gesichtsraumes eine Farbe haben _muß_ und daß jede Farbe einen Teil des Gesichtsraumes einnehmen _muß_. Die Formen _Farbe_ und _Gesichtsraum_ durchdringen einander.
+<span class="series-number">207</span> Kann ich nun etwa sagen: Die obere Hälfte meines Gesichtsfeldes ist rot? Und was bedeutet das? Kann es sagen, daß ein Gegenstand (die obere Hälfte) die Eigenschaft rot hat? Man muß sich daran erinnern, daß jeder Teil des Gesichtsraumes eine Farbe haben _muß_ und daß jede Farbe einen Teil des Gesichtsraumes einnehmen _muß_. Die Formen _Farbe_ und _Gesichtsraum_ durchdringen einander.
 
 ### [Ts-209](/ts-209/#116.1) <span class="fac">[116\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/116.webp)</span>
 
@@ -4180,7 +4011,7 @@ _Wenn_ ich sagen kann: “_Diese_ Strecke _habe_ ich gemessen und sie war dreima
 
 ### [Ts-209](/ts-209/#117.3) <span class="fac">[117\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/117.webp)</span>
 
-<img class="math math-block" src="../math/e1097c1f8b929a70.svg" alt="\begin{array}{cccccc} A &amp; B &amp; C &amp; C &amp; B &amp; A \\ \vert &amp; \vert &amp; \vert &amp; \vert &amp; \vert &amp; \vert \end{array}" style="display:block;width:10.000em;height:2.650em">
+<img class="math math-block" src="../math/209,117-1.svg" alt="\begin{array}{cccccc} A &amp; B &amp; C &amp; C &amp; B &amp; A \\ \vert &amp; \vert &amp; \vert &amp; \vert &amp; \vert &amp; \vert \end{array}" style="display:block;width:10.000em;height:2.650em">
 
 Aus “CC zwischen BB” folgt “CC zwischen AA”, aber nur, wenn die Teilung wirklich durch Farbgrenzen gegeben ist.
 
@@ -4188,7 +4019,7 @@ Aus “CC zwischen BB” folgt “CC zwischen AA”, aber nur, wenn die Teilung 
 
 ![](../graphics/209,117.svg)
 
-Es ist offenbar möglich, daß mir die Strecken a und b gleichlang erscheinen, daß mir auch die Stücke c und d gleichlang erscheinen, daß aber ihre Zählung ergibt, daß ich 25 c und 24 d habe. Hier haben wir die Frage: Wie kann das möglich sein? Ist es hier richtig zu sagen: Es ist eben so, und wir sehen nur, daß der Gesichtsraum nicht den Regeln – etwa – des euklidischen Raumes folgt. Das würde heißen, daß die Frage “wie kann das möglich sein” unsinnig und also unberechtigt wäre. Hier läge also gar nichts Paradoxes, sondern wir hätten das nur einfach hinzunehmen. – Ist es aber _denkbar_, daß a gleich b und die c gleich den d erscheinen und von den c und d _übersehbare_ ungleiche Zahlen vorhanden sind? Oder soll ich nun sagen, daß eben doch auch im Gesichtsraum etwas anders _scheinen_ kann, als es _ist_? Gewiß nicht! Oder, daß n-mal eine Strecke und n + 1 mal dieselbe Strecke im Gesichtsraum eben das Gleiche ergeben können? Ebensowenig! Es sei denn, daß es überhaupt keinen Sinn hat, von Strecken im _Gesichtsraum_ auszusagen, daß sie gleich _sind_. Daß es also auch für den Gesichtsraum allein einen Sinn hätte von einem “Scheinen” zu reden und dieser Ausdruck nicht nur das Verhältnis zweier unabhängiger Erfahrungen beträfe. Daß es also ein _absolutes_ Scheinen gäbe. Also vielleicht auch eine _absolute_ Verschwommenheit, oder eine _absolute_ Unklarheit. (Während meine Auffassung ist, daß etwas nur gegen etwas von uns als Ziel der Klarheit Gesetztes verschwommen oder unklar sein kann; also relativ.)
+Es ist offenbar möglich, daß mir die Strecken a und b gleichlang erscheinen, daß mir auch die Stücke c und d gleichlang erscheinen, daß aber ihre Zählung ergibt, daß ich 25 c und 24 d habe. Hier haben wir die Frage: Wie kann das möglich sein? Ist es hier richtig zu sagen: Es ist eben so, und wir sehen nur, daß der Gesichtsraum nicht den Regeln – etwa – des euklidischen Raumes folgt. Das würde heißen, daß die Frage “wie kann das möglich sein” unsinnig und also unberechtigt wäre. Hier läge also gar nichts Paradoxes, sondern wir hätten das nur einfach hinzunehmen. – Ist es aber _denkbar_, daß a gleich b und die c gleich den d erscheinen und von den c und d _übersehbare_ ungleiche Anzahlen vorhanden sind? Oder soll ich nun sagen, daß eben doch auch im Gesichtsraum etwas anders _scheinen_ kann, als es _ist_? Gewiß nicht! Oder, daß n-mal eine Strecke und n + 1 mal dieselbe Strecke im Gesichtsraum eben das Gleiche ergeben können? Ebensowenig! Es sei denn, daß es überhaupt keinen Sinn hat, von Strecken im _Gesichtsraum_ auszusagen, daß sie gleich _sind_. Daß es also auch für den Gesichtsraum allein einen Sinn hätte von einem “Scheinen” zu reden und dieser Ausdruck nicht nur das Verhältnis zweier unabhängiger Erfahrungen beträfe. Daß es also ein _absolutes_ Scheinen gäbe. Also vielleicht auch eine _absolute_ Verschwommenheit, oder eine _absolute_ Unklarheit. (Während meine Auffassung ist, daß etwas nur gegen etwas von uns als Ziel der Klarheit Gesetztes verschwommen oder unklar sein kann; also relativ.)
 
 ### [Ts-209](/ts-209/#117.5+118.1) <span class="fac">[117\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/117.webp),[118\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/118.webp)</span>
 
@@ -4196,7 +4027,7 @@ Kann ich mich denn – im ersten Fall – wenn ich die Zahl nicht “mit einem B
 
 ### [Ts-209](/ts-209/#118.2) <span class="fac">[118\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/118.webp)</span>
 
-Wenn ich a = b und c = d sehe und ein anderer zählt die Teile und findet gleichviel, so werde ich das jedenfalls nicht als meinem Gesehenen widersprechend empfinden. Es ist mir aber auch bekannt, daß ich das Gleiche sehen kann, wenn in a 25c und in b 24d sind. Daraus kann ich schließen, daß ich das Mehr oder Weniger eines Teils nicht bemerke und also auch nicht bemerken kann, wenn die Anzahl der Teile in b zwischen 24 und 25 wechselt.
+Wenn ich a = b und c = d sehe und ein anderer zählt die Teile und findet gleichviel, so werde ich das jedenfalls nicht als meinem Gesehenen widersprechend empfinden. Es ist mir aber auch bekannt, daß ich das Gleiche sehen kann, wenn in a 25 c und b 24d sind. Daraus kann ich schließen, daß ich das Mehr oder Weniger eines Teils nicht bemerke und also auch nicht bemerken kann, wenn die Anzahl der Teile in b zwischen 24 und 25 wechselt.
 
 ### [Ts-209](/ts-209/#118.3) <span class="fac">[118\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/118.webp)</span>
 
@@ -4204,7 +4035,7 @@ Wenn ich a = b und c = d sehe und ein anderer zählt die Teile und findet gleich
 
 ### [Ts-209](/ts-209/#118.4) <span class="fac">[118\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/118.webp)</span>
 
-“Verschwommen” und “unklar” sind relative Ausdrücke. Wenn es oft nicht so scheint so kommt es daher, daß wir die gegebenen Phänomene noch zu wenig in ihrer wirklichen Beschaffenheit erkennen, daß wir sie uns primitiver denken, als sie sind. So ist es z.B. möglich, daß kein wie immer geartetes färbiges Bild im Stande ist, den Eindruck der “Verschwommenheit” richtig darzustellen. Daraus folgt aber nicht, daß eben das Gesichtsbild an und für sich verschwommen ist und darum nicht durch ein wie immer geartetes bestimmtes Bild dargestellt werden kann. Sondern es würde das nur darauf hindeuten, daß – etwa durch die Bewegung der Augen – ein Faktor in das Gesichtsfeld eintritt, den das gemalte Bild allerdings nicht wiedergeben kann, der aber an sich so “bestimmt” ist, wie jeder andere. Man könnte dann sagen, das wirklich Gegebene sei relativ zu dem gemalten Bild noch immer unbestimmt oder verschwommen, aber eben nur, weil wir das gemalte Bild dann willkürlich zum Standard für das Gegebene setzen, das eine größere Mannigfaltigkeit hat, als die malerische Darstellung.
+“Verschwommen” und “unklar” sind relative Ausdrücke. Wenn es oft nicht so scheint so kommt es daher, daß wir die gegebenen Phänomene noch zu wenig in ihrer wirklichen Beschaffenheit erkennen, daß wir sie uns primitiver denken, als sie sind. So ist es z.B. möglich, daß kein wie immer geartetes färbiges Bild im Stande ist, den Eindruck der “Verschwommenheit” richtig darzustellen. Daraus folgt aber nicht, daß eben das Gesichtsbild an und für sich verschwommen ist und darum nicht durch wie immer geartetes bestimmtes Bild dargestellt werden kann. Sondern es würde das nur darauf hindeuten, daß – etwa durch die Bewegung der Augen – ein Faktor in das Gesichtsfeld eintritt, den das gemalte Bild allerdings nicht wiedergeben kann, der aber an sich so “bestimmt” ist, wie jeder andere. Man könnte dann sagen, das wirklich Gegebene sei relativ zu dem gemalten Bild noch immer unbestimmt oder verschwommen, aber eben nur, weil wir das gemalte Bild dann willkürlich zum Standard für das Gegebene setzen, das eine größere Mannigfaltigkeit hat, als die malerische Darstellung.
 
 ### [Ts-209](/ts-209/#118.5) <span class="fac">[118\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/118.webp)</span>
 
@@ -4216,7 +4047,7 @@ Man könnte das einfacher auch so sagen: Es müßte dann möglich sein unmittelb
 
 ### [Ts-209](/ts-209/#118.7+119.1) <span class="fac">[118\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/118.webp),[119\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/119.webp)</span>
 
-Erkenne ich 2 Strecken des Gesichtsraums dadurch als gleich, daß ich sie nicht als ungleich erkenne? Das ist eine sehr weittragende Frage. Könnte ich nicht nach einander zwei Eindrücke haben: In einem eine Strecke, die sichtbar in 5 Teile, das andere Mal eine Strecke, die ebenso in 6 Teile geteilt wäre und ich könnte doch nicht sagen, daß ich die Teile oder die ganzen Strecken als verschieden lang gesehen habe. Würde ich gefragt: “Waren die Strecken verschieden lang oder gleich lang”, so könnte ich nicht antworten “ich habe sie verschieden lang gesehen”, denn es ist mir, sozusagen, kein Längenunterschied “aufgefallen”. Und doch könnte ich – glaube ich – nicht sagen ich habe sie als gleichlang gesehen. Andererseits könnte ich aber doch nicht sagen: “Ich weiß nicht, ob sie gleich oder verschieden waren” (außer das Gedächtnis hätte mich verlassen), denn das heißt nichts, solange ich nur vom unmittelbar Gegebenen rede.
+Erkenne ich 2 Strecken des Gesichtsraums dadurch als gleich, daß ich sie nicht als ungleich erkenne? Das ist eine sehr weittragende Frage. Könnte ich nicht nach einander zwei Eindrücke haben: In einem eine Strecke, die sichtbar in 5 Teile, das andere Mal eine Strecke, die ebenso in 6 Teile geteilt wäre und ich könnte doch nicht sagen, daß ich die Teile oder die ganzen Strecken als verschieden lang gesehen habe. Würde ich gefragt: “Waren die Strecken verschieden lang oder gleich lang”, so könnte ich nicht antworten “ich habe sie verschieden lang gesehen”, denn es ist mir, sozusagen, kein Längenunterschied “aufgefallen”. Und doch könnte ich – glaube ich – nicht sagen ich habe sie als gleichlang gesehen. Andererseits könnte ich aber doch nicht sagen: “Ich weiß nicht, ob sie gleich lang oder verschieden waren” (außer das Gedächtnis hätte mich verlassen), denn das heißt nichts, solange ich nur vom unmittelbar Gegebenen rede.
 
 ### [Ts-209](/ts-209/#119.2) <span class="fac">[119\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/119.webp)</span>
 
@@ -4264,7 +4095,7 @@ Das was dem Gesichtskreis in der euklidischen Geometrie entspricht, ist nicht ei
 
 Etwas zieht zu folgender Erklärung hin: Alles was innerhalb a a ist, erscheint als der Gesichtskreis K, alles was außerhalb bb ist, erscheint nicht als K. Das wäre dann der Fall des Wortes “Haufen”. Es wäre eine unbestimmte Zone offengelassen und die Grenzen a und b sind für den definierten Begriff nicht wesentlich. – Die Grenzen a und b sind sozusagen doch nur die Mauern der _Vorhöfe_. Sie sind willkürlich dort gezogen, wo man noch etwas Festes ziehen kann. – Wie man einen Sumpf durch eine Mauer abgrenzt, die Mauer ist aber nicht _die_ Grenze des Sumpfes, sondern sie steht nur um ihn auf festem Erdreich. Sie ist ein Zeichen dafür, daß innerhalb ihrer ein Sumpf ist, aber nicht, daß der Sumpf genau so groß ist, wie die von ihr begrenzte Fläche.
 
-### [Ts-209](/ts-209/#120.5) <span class="fac">[120\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/120.webp)</span>
+### [Ts-209](/ts-209/#120.5+121) <span class="fac">[120\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/120.webp),[121](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/121.webp)</span>
 
 <span class="series-number">212</span> Ist nun nicht die Korrelation zwischen Gesichtsraum und euklidischem Raum die: Welche euklidische Figur immer ich dem Betrachter zeige, so muß er unterscheiden können, ob sie der Gesichtskreis K ist oder nicht. D.h. ich werde durch ständiges Verkleinern des Intervalls zwischen den vorgewiesenen Figuren das unbestimmte Intervall beliebig verkleinern können, mich “einer Grenze zwischen dem was ich als K, und dem was ich nicht als K sehe, beliebig nähern” können. Andererseits aber werde ich eine solche Grenze als Linie im euklidischen Raum nie ziehen können, denn könnte ich sie ziehen, so müßte sie selbst zu einer der beiden Klassen gehören und die letzte dieser Klasse sein, dann müßte ich also doch eine euklidische Linie sehen können.
 
@@ -4334,9 +4165,9 @@ Ist nun die Ungenauigkeit der Messung der gleiche Begriff, wie die Ungenauigkeit
 
 ### [Ts-209](/ts-209/#123.4) <span class="fac">[123\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/123.webp)</span>
 
-Wenn die Aussage, daß wir nie einen genauen Kreis _sehen_, bedeuten soll, daß wir z.B. keine Gerade sehen, die den Kreis in einem Punkt berührt (d.h., daß nichts in unserm Sehraum die Multiplizität der einen Kreis berührenden Geraden hat) dann ist zu _dieser_ Ungenauigkeit nicht ein beliebig hoher Grad der Genauigkeit denkbar. Das Wort “Gleichheit” hat eine andere Bedeutung, wenn wir es auf Strecken im Sehraum anwenden, als, die es auf den physikalischen Raum angewendet hat. Die Gleichheit im Sehraum hat eine andere Multiplizität als die Gleichheit im physikalischen Raum, _darum_ können im Sehraum g' und g' Gerade (Sehgerade)
+Wenn die Aussage, daß wir nie einen genauen Kreis _sehen_, bedeuten soll, daß wir z.B. keine Gerade sehen, die den Kreis in einem Punkt berührt (d.h., daß nichts in unserm Sehraum die Multiplizität der einen Kreis berührenden Geraden hat) dann ist zu _dieser_ Ungenauigkeit nicht ein beliebig hoher Grad der Genauigkeit denkbar. Das Wort “Gleichheit” hat eine andere Bedeutung, wenn wir es auf Strecken im Sehraum anwenden, als, die es auf den physikalischen Raum angewendet hat. Die Gleichheit im Sehraum hat eine andere Multiplizität als die Gleichheit im physikalischen Raum, _darum_ können im Sehraum g' und g'' Gerade (Sehgerade)
 
-<img class="math math-block" src="../math/57b8934c7d0877e2.svg" alt="🖵" style="display:block;width:0.600em;height:0.950em">
+![](../graphics/212,XIII-96-1r-primes.svg)
 
 sein und die Strecken a' = a'', a'' = a''' etc. aber _nicht_ a' = a''''' sein. Ebenso hat der Kreis und die Gerade im Gesichtsraum eine andere Multiplizität als Kreis und Gerade im physikalischen Raum, denn ein kurzes Stück eines gesehenen Kreises kann gerade sein; “Kreis” und “Gerade” eben im Sinne der Gesichtsgeometrie angewandt. Die gewöhnliche Sprache hilft sich hier mit dem Worte “scheint” oder “erscheint”. Sie sagt a' und a'' scheinen gleich zu sein, während zwischen a' und a''''' dieser Schein schon nicht mehr besteht. Aber sie benutzt das Wort “scheint” zweideutig. Denn seine Bedeutung hängt davon ab, was diesem Schein nun als das Sein entgegengestellt wird. In einem Fall, ist es das Resultat einer Messung, im anderen eine weitere Erscheinung. In diesen Fällen ist also die Bedeutung des Wortes “scheinen” eine verschiedene.
 
@@ -4460,9 +4291,7 @@ Wenn mir 2 nahe aneinander liegende – etwa – rötliche Farbtöne gegeben sin
 
 Wenn man frägt, ob die Tonleiter eine unendliche Möglichkeit der Fortsetzung in sich trägt, so ist die Antwort nicht dadurch gegeben, daß man Luftschwingungen, die eine gewisse Schwingungszahl überschreiten nicht mehr als Töne wahrnimmt, denn es könnte ja die Möglichkeit bestehen, höhere Tonempfindungen auf andere Art und Weise hervorzurufen. Die Endlichkeit der Tonleiter kann vielmehr nur aus ihren internen Eigenschaften hervorgehen. Etwa so, indem man es einem Ton _selber_ anerkennt, daß er der Abschluß ist, daß also dieser letzte Ton, oder die letzten Töne, innere Eigenschaften zeigen, die die mittleren nicht haben. So wie dünne Linien in unserem Gesichtsfeld interne Eigenschaften zeigen, die die dickeren nicht haben, so daß es eine Linie in unserem Gesichtsfeld gibt, die keine Farbgrenze ist, sondern selbst Farbe hat und doch in einem bestimmten Sinne keine Breite hat, sodaß bei ihrem Schnitt mit einer anderen ebensolchen nicht 4 Punkte A, B, C, D gesehen werden.
 
-![](../graphics/209,129-1.svg)
-
-![](../graphics/209,129-2.svg)
+<img class="graphic graphic-inline" src="../graphics/209,129-1.svg" alt="" style="width:4.513em;height:5.294em;vertical-align:-2.367em">  <img class="graphic graphic-inline" src="../graphics/209,129-2.svg" alt="" style="width:4.841em;height:4.841em;vertical-align:-2.140em">
 
 ### [Ts-209](/ts-209/#129.3) <span class="fac">[129\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/129.webp)</span>
 
@@ -4470,11 +4299,11 @@ Wenn man frägt, ob die Tonleiter eine unendliche Möglichkeit der Fortsetzung i
 
 ### [Ts-209](/ts-209/#129.4) <span class="fac">[129\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/129.webp)</span>
 
-Wenn ich die Regelmäßigkeit einer Figur sehe, die ich früher nicht bemerkt habe, so sehe ich jetzt eine andere Figur. So kann ich !!!!!!∣∣∣∣∣∣ ∣∣∣∣∣∣ als Spezialfall von !!∣∣ !!∣∣ !!∣∣ ∣∣ ∣∣ ∣∣ oder von !!!∣∣∣ !!!∣∣∣ ∣∣∣ ∣∣∣ oder von !∣ !!!!∣∣∣∣ !∣ ∣ ∣∣∣∣ ∣ sehen etc. Das zeigt bloß, daß was wir sehen nicht so einfach ist, als es scheint.
+Wenn ich die Regelmäßigkeit einer Figur sehe, die ich früher nicht bemerkt habe, so sehe ich jetzt eine andere Figur. So kann ich ∣∣∣∣∣∣ als Spezialfall von ∣∣ ∣∣ ∣∣ oder von ∣∣∣ ∣∣∣ oder von ∣ ∣∣∣∣ ∣ sehen etc. Das zeigt bloß, daß was wir sehen nicht so einfach ist, als es scheint.
 
 ### [Ts-209](/ts-209/#129.5) <span class="fac">[129\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/129.webp)</span>
 
-Eine Kirchentonart verstehen, heißt nicht, sich an die Tonfolge gewöhnen, in dem Sinne, in dem ich mich an einen Geruch gewöhnen kann und ihn nach einiger Zeit nicht mehr unangenehm empfinde. Sondern es heißt, etwas Neues hören, was ich früher noch nicht gehört habe, etwa in der Art – ja ganz analog – wie es wäre 10 Striche !!!!!!!!!!∣∣∣∣∣∣∣∣∣∣ ∣∣∣∣∣∣∣∣∣∣, die ich früher nur als 2 mal 5 Striche habe sehen können, plötzlich als ein charakteristisches Ganzes sehen zu können. Oder die Zeichnung eines Würfels, die ich nur als flaches Ornament habe sehen können, auf einmal räumlich zu sehen.
+Eine Kirchentonart verstehen, heißt nicht, sich an die Tonfolge gewöhnen, in dem Sinne, in dem ich mich an einen Geruch gewöhnen kann und ihn nach einiger Zeit nicht mehr unangenehm empfinde. Sondern es heißt, etwas Neues hören, was ich früher noch nicht gehört habe, etwa in der Art – ja ganz analog – wie es wäre 10 Striche ∣∣∣∣∣∣∣∣∣∣, die ich früher nur als 2 mal 5 Striche habe sehen können, plötzlich als ein charakteristisches Ganzes sehen zu können. Oder die Zeichnung eines Würfels, die ich nur als flaches Ornament habe sehen können, auf einmal räumlich zu sehen.
 
 ### [Ts-209](/ts-209/#129.6) <span class="fac">[129\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/129.webp)</span>
 
@@ -4528,7 +4357,7 @@ So könnte man den Verlauf einer Erfahrung, der sich in dem Verlauf einer Kurve 
 
 ![](../graphics/209,130.svg)
 
-Die Linie ist der tatsächliche Verlauf, soweit er überhaupt beobachtet wurde. Die Linien a, b, c stellen Darstellungsversuche dar, denen ein mehr oder weniger großes Stück des ganzen Beobachtungsmaterials zu Grunde liegt.
+Die Linie ␣ ist der tatsächliche Verlauf, soweit er überhaupt beobachtet wurde. Die Linien a, b, c<sup>[vgl. [Ms-107, 251](/ms-107/#251.5)]</sup> stellen Darstellungsversuche dar, denen ein mehr oder weniger großes Stück des ganzen Beobachtungsmaterials zu Grunde liegt.
 
 ### [Ts-209](/ts-209/#131.1) <span class="fac">[131\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/131.webp)</span>
 
@@ -4598,7 +4427,7 @@ Was ist der Unterschied, zwischen der logischen Multiplizität einer Erklärung 
 
 Wäre z.B. ein gleichmäßig tickendes Geräusch in der Physik darzustellen, so würde dazu die Multiplizität des Bildes
 
-<img class="math math-block" src="../math/dd9647b8a0f46ea7.svg" alt="├───┼───┼───┼───┼-→" style="display:block;width:12.158em;height:0.800em">
+<img class="math math-block" src="../math/209,132-1.svg" alt="├───┼───┼───┼───┼-→" style="display:block;width:12.158em;height:0.800em">
 
 genügen, aber hier handelt es sich nicht um die logische Multiplizität des Tones, sondern um die der Regelmäßigkeit der beobachteten Erscheinung. Und so stellt die Relativitäts-Theorie nicht etwa die logische Mannigfaltigkeit der Phänomene selbst dar, sondern die Mannigfaltigkeit der beobachteten Regelmäßigkeiten.
 
@@ -4678,7 +4507,7 @@ Wenn wir aus der relativen Häufigkeit eines Ereignisses auf seine relative Häu
 
 Wenn sich der Spieler, oder die Versicherungsgesellschaft, nach der Wahrscheinlichkeit richten, so richten sie sich nicht nach der Wahrscheinlichkeitsrechnung, denn nach dieser allein kann man sich nicht richten, da, _was immer_ geschieht, mit ihr in Übereinstimmung zu bringen ist; sondern die Versicherungsgesellschaft richtet sich nach einer tatsächlich beobachteten Häufigkeit. Und zwar ist das natürlich eine absolute Häufigkeit.
 
-### [Ts-209](/ts-209/#136.2) <span class="fac">[136\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/136.webp)</span>
+### [Ts-209](/ts-209/#136.2) <span class="fac">[136\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/136.webp)</span> [137](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/137.webp)
 
 <span class="series-number">235</span> ![](../graphics/209,136-1.svg)
 
@@ -4698,7 +4527,7 @@ Wenn ich behaupte “das ist die Regel”, so hat das nur so lange Sinn, als ich
 
 ### [Ts-209](/ts-209/#136.6) <span class="fac">[136\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/136.webp)</span>
 
-<span class="series-number">236</span> Ich kann von einer Linie sagen, der allgemeine Eindruck ist der einer Geraden, aber nicht von der Linie <img class="graphic graphic-inline" src="../graphics/209,136-2.svg" alt="" style="width:11.749em;height:2.221em;vertical-align:-0.640em;margin:-0.281em 0 -0.221em">, obwohl es möglich wäre, dieses Stück im Laufe eines langen Linienstückes zu sehen, in dem sich seine Abweichung von der Geraden verlieren würde. Ich meine: Nur von dem wirklich gesehenen Stück hat es Sinn zu sagen, es mache den allgemeinen Eindruck einer Geraden, und nicht von einem hypothetisch angenommenen.
+<span class="series-number">236</span> Ich kann von einer Linie sagen, der allgemeine Eindruck ist der einer Geraden, aber nicht von der Linie <img class="graphic graphic-inline" src="../graphics/209,136-2.svg" alt="" style="width:3.550em;height:1.118em;vertical-align:-0.220em;margin-right:0.14em">, obwohl es möglich wäre, dieses Stück im Laufe eines langen Linienstückes zu sehen, in dem sich seine Abweichung von der Geraden verlieren würde. Ich meine: Nur von dem wirklich gesehenen Stück hat es Sinn zu sagen, es mache den allgemeinen Eindruck einer Geraden, und nicht von einem hypothetisch angenommenen.
 
 ### [Ts-209](/ts-209/#136.7) <span class="fac">[136\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/136.webp)</span>
 
@@ -4714,7 +4543,7 @@ Wenn ich also z.B. Kopf und Adler werfe und in den Ergebnissen des Experiments s
 
 ### [Ts-209](/ts-209/#136.10) <span class="fac">[136\[10\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/136.webp)</span>
 
-Ich kann nicht sagen, “Die Linie <img class="math math-inline" src="../math/7cce3dcab18556a0.svg" alt="🖵" style="width:0.600em;height:0.950em;vertical-align:-0.200em"> schaut gerade aus”, denn es kann das Stück einer Linie sein, die mir als ganze den Eindruck der Geraden macht.
+Ich kann nicht sagen, “Die Linie <img class="math math-inline math-drawing" src="../math/209,136-1.svg" alt="wavy line" style="width:4.600em;height:0.850em;vertical-align:-0.000em"> schaut gerade aus”, denn es kann das Stück einer Linie sein, die mir als ganze den Eindruck der Geraden macht.
 
 ### [Ts-209](/ts-209/#137.2) <span class="fac">[137\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/137.webp)</span>
 
@@ -4742,7 +4571,7 @@ Es ist wahrscheinlich, daß ein Ereignis eintrifft, heißt: _Es spricht etwas da
 
 ### [Ts-209](/ts-209/#137.8) <span class="fac">[137\[8\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/137.webp)</span>
 
-<span class="series-number">238</span> ![](../graphics/209,137-1.svg)
+<span class="series-number">238</span> <img class="math math-block math-drawing" src="../math/ts-209-137-ray.svg" alt="Q, AB, AB′, M, M′, m, m′" style="display:block;width:12.800em;height:9.550em">
 
 Von der Lichtquelle Q wird ein Lichtstrahl ausgesendet der die Scheibe AB trifft und dort einen Lichtpunkt erzeugt und dann die Scheibe AB' trifft und auf ihr einen Lichtpunkt erzeugt. Wir haben keinen Grund anzunehmen, daß der Punkt auf AB rechts oder links von M, aber auch keinen Grund, anzunehmen, daß der Punkt auf AB' rechts oder links von m ist; das gibt scheinbar widersprechende Wahrscheinlichkeiten. Aber, angenommen, ich habe eine Annahme über die Wahrscheinlichkeit gemacht, daß der Punkt auf AB in AM liegt, wie wird diese Annahme verifiziert? Doch durch einen Häufigkeitsversuch. Angenommen, dieser bestätigt die eine Auffassung, so ist sie damit als die richtige erkannt und erweist sich so als eine _physikalische_ Hypothese. Die geometrische Konstruktion zeigt nur, daß die Gleichheit der Strecken AM und BM _kein_ Grund zur Annahme gleicher Wahrscheinlichkeit war.
 
@@ -4752,8 +4581,168 @@ Ich gebe jemandem die Information und nur diese: Du wirst um die und die Zeit au
 
 ![](../graphics/209,137-2.svg)
 
-“ist es wahrscheinlicher, daß dieses Punkt im Intervall A C erscheint, als in C B”? Ich glaube, offenbar nein. – Ich kann freilich bestimmen, daß die Wahrscheinlichkeit, daß das Ereignis in C B eintritt, sich zu der, daß es in AC eintritt verhalten soll, wie <img class="math math-inline" src="../math/e15464fd0b1cd1b5.svg" alt="\frac{\text{CB}}{\text{AC}}" style="width:1.492em;height:1.254em;vertical-align:-0.359em">, aber das ist eine Bestimmung, zu der ich empirische Gründe haben kann, aber a priori ist darüber nichts zu sagen. Die beobachtete Verteilung von Ereignissen kann mich zu dieser Annahme führen. Die Wahrscheinlichkeit, wo unendlich viele Möglichkeiten in Betracht kommen, muß natürlich als Limes betrachtet werden. Teile ich nämlich die Strecke AB in beliebig viele, beliebig ungleiche Teile und betrachte die Wahrscheinlichkeiten, daß das Ereignis in irgend einem dieser Teile stattfindet als untereinander gleich, so haben wir sofort den einfachen Fall des Würfels vor uns. Und nun kann ich ein Gesetz – willkürlich – aufstellen, wonach Teile gleicher Wahrscheinlichkeit gebildet werden sollen. Z.B., das Gesetz, daß gleiche Länge der Teile gleiche Wahrscheinlichkeit bedingt. Aber auch jedes andere Gesetz ist gleichermaßen erlaubt. Könnte ich nicht auch im Fall des Würfels etwa 5 Flächen zusammennehmen als eine Möglichkeit und sie der sechsten als der zweiten Möglichkeit gegenüberstellen? Und was, außer der Erfahrung, kann mich hindern, diese beiden Möglichkeiten als gleich wahrscheinlich zu betrachten? Denken wir uns etwa einen roten Ball geworfen, der nur eine ganz kleine grüne Kalotte hat. Ist es in diesem Fall nicht viel wahrscheinlicher, daß er auf dem roten Teil auffällt, als auf den grünen? – Wie würde man aber diesen Satz begründen? Wohl dadurch, daß der Ball, wenn man ihn wirft, viel öfter auf die rote, als auf die grüne Fläche auffällt. Aber das hat nichts mit der Logik zu tun. – Man könnte die rote und grüne Fläche und die Ereignisse, die auf ihnen stattfinden immer auf solche Art auf eine Fläche projizieren, daß die Projektion der grünen Fläche gleich oder größer wäre, als die der roten; so, daß die Ereignisse, in dieser Projektion betrachtet, ein ganz anderes Wahrscheinlichkeitsverhältnis zu haben scheinen, als auf der ursprünglichen Fläche. Wenn ich z.B. die Ereignisse in einem geeigneten gekrümmten Spiegel sich abbilden lasse und mir nun denke, was ich für das wahrscheinlichere Ereignis gehalten hätte, wenn ich nur das Bild im Spiegel sehe. Dasjenige, was der Spiegel nicht verändern kann, ist die Anzahl bestimmt umrissener Möglichkeiten. Wenn ich also auf meinem Ball n Farbflecke habe, so zeigt der Spiegel auch n, und habe ich _bestimmt_, daß diese als gleichwahrscheinlich gelten sollen, so kann ich diese Bestimmung auch für das Spiegelbild aufrecht erhalten. Um mich noch deutlicher zu machen: Wenn ich das Experiment im Hohlspiegel ausführe, d.h. die _Beobachtungen_ im Hohlspiegel mache, so wird es vielleicht scheinen, als fiele der Ball öfter auf die kleine Fläche, als auf die viel größere und es ist klar, daß keinem der Experimente – im Hohlspiegel und außerhalb – ein Vorzug gebührt.
+“ist es wahrscheinlicher, daß dieser Punkt im Intervall A C erscheint, als in C B”? Ich glaube, offenbar nein. – Ich kann freilich bestimmen, daß die Wahrscheinlichkeit, daß das Ereignis in C B eintritt, sich zu der, daß es in AC eintritt verhalten soll, wie <img class="math math-inline" src="../math/209,137-1.svg" alt="\frac{\text{CB}}{\text{AC}}" style="width:1.492em;height:1.254em;vertical-align:-0.359em">, aber das ist eine Bestimmung, zu der ich empirische Gründe haben kann, aber a priori ist darüber nichts zu sagen. Die beobachtete Verteilung von Ereignissen kann nicht zu dieser Annahme führen. Die Wahrscheinlichkeit, wo unendlich viele Möglichkeiten in Betracht kommen, muß natürlich als Limes betrachtet werden. Teile ich nämlich die Strecke AB in beliebig viele, beliebig ungleiche Teile und betrachte die Wahrscheinlichkeiten, daß das Ereignis in irgend einem dieser Teile stattfindet als untereinander gleich, so haben wir sofort den einfachen Fall des Würfels vor uns. Und nun kann ich ein Gesetz – willkürlich – aufstellen, wonach Teile gleicher Wahrscheinlichkeit gebildet werden sollen. Z.B., das Gesetz, daß gleiche Länge der Teile gleiche Wahrscheinlichkeit bedingt. Aber auch jedes andere Gesetz ist gleichermaßen erlaubt. Könnte ich nicht auch im Fall des Würfels etwa 5 Flächen zusammennehmen als eine Möglichkeit und sie der sechsten als der zweiten Möglichkeit gegenüberstellen? Und was, außer der Erfahrung, kann mich hindern, diese beiden Möglichkeiten als gleich wahrscheinlich zu betrachten? Denken wir uns etwa einen roten Ball geworfen, der nur eine ganz kleine grüne Kalotte hat. Ist es in diesem Fall nicht viel wahrscheinlicher, daß er auf dem roten Teil auffällt, als auf den grünen? – Wie würde man aber diesen Satz begründen? Wohl dadurch, daß der Ball, wenn man ihn wirft, viel öfter auf die rote, als auf die grüne Fläche auffällt. Aber das hat nichts mit der Logik zu tun. – Man könnte die rote und grüne Fläche und die Ereignisse, die auf ihnen stattfinden immer auf solche Art auf eine Fläche projizieren, daß die Projektion der grünen Fläche gleich oder größer wäre, als die der roten; so, daß die Ereignisse, in dieser Projektion betrachtet, ein ganz anderes Wahrscheinlichkeitsverhältnis zu haben scheinen, als auf der ursprünglichen Fläche. Wenn ich z.B. die Ereignisse in einem geeigneten gekrümmten Spiegel sich abbilden lasse und mir nun denke, was ich für das wahrscheinlichere Ereignis gehalten hätte, wenn ich nur das Bild im Spiegel sehe. Dasjenige, was der Spiegel nicht verändern kann, ist die Anzahl bestimmt umrissener Möglichkeiten. Wenn ich also auf meinem Ball n Farbflecke habe, so zeigt der Spiegel auch n, und habe ich _bestimmt_, daß diese als gleichwahrscheinlich gelten sollen, so kann ich diese Bestimmung auch für das Spiegelbild aufrecht erhalten. Um mich noch deutlicher zu machen: Wenn ich das Experiment im Hohlspiegel ausführe, d.h. die _Beobachtungen_ im Hohlspiegel mache, so wird es vielleicht scheinen, als fiele der Ball öfter auf die kleine Fläche, als auf die viel größere und es ist klar, daß keinem der Experimente – im Hohlspiegel und außerhalb – ein Vorzug gebührt.
 
 ### [Ts-209](/ts-209/#138.2) <span class="fac">[138\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/138.webp)</span>
 
 Was heißt es nun aber eigentlich, zu bestimmen, zwei Möglichkeiten hätten die gleiche Wahrscheinlichkeit? Heißt es nicht, daß, erstens die uns bekannten Naturgesetze keine der beiden Möglichkeiten bevorzugen und zweitens die relativen Häufigkeiten der Ereignisse in beiden Fällen sich unter gewissen Umständen einander nähern.
+
+### [Ts-214a1](/ts-214a1/#1.1) <span class="fac">[1\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-214a1/1.webp)</span>
+
+## Komplex und Tatsache.
+
+### [Ts-214a1](/ts-214a1/#1.2) <span class="fac">[1\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-214a1/1.webp)</span>
+
+Der Gebrauch des Wortes “Tatsache” und “Tat”. – “Das war eine edle Tat”. – “Aber das ist ja nie geschehen.” – Es liegt nahe, das Wort “Tat” so gebrauchen zu wollen, daß es nur dem _wahren_ Satz entspricht. Man redet dann also nicht von einer Tat, die nie getan wurde. Aber der Satz “das war eine edle Tat” muß doch seinen Sinn behalten, auch wenn ich mich darin irre, daß geschehen ist, was ich die Tat nenne. Und darin liegt bereits alles Wichtige und ich kann nur die Bestimmung treffen, daß ich die Wörter “Tat”, “Tatsache”, (etwa auch “Ereignis”) nur in einem Satz verwenden werde, der komplett, das Bestehen dieser Tatsache behauptet.
+
+### [Ts-214a1](/ts-214a1/#1.3) <span class="fac">[1\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-214a1/1.webp)</span>
+
+Es wäre besser, die Einschränkung in dem Gebrauch dieser Wörter fallen zu lassen, da sie nur irreführend wirkt, und ruhig zu sagen “diese Tat ist nicht begangen worden”, “diese Tatsache besteht nicht”, “dieses Ereignis ist nicht eingetreten”.
+
+### [Ts-214a1](/ts-214a1/#1.4) <span class="fac">[1\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-214a1/1.webp)</span>
+
+Komplex ist nicht gleich Tatsache. Denn von einem Komplex sage ich z.B., er bewege sich von einem Ort zum andern, aber nicht von einer Tatsache. Daß aber dieser Komplex sich jetzt dort befindet, ist eine Tatsache.
+
+### [Ts-214a1](/ts-214a1/#2.1) <span class="fac">[2\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-214a1/2.webp)</span>
+
+“Dieser Gebäudekomplex wird eingerissen” heißt so viel wie “die Gebäude, die so beisammenstehen, werden eingerissen”
+
+### [Ts-214a1](/ts-214a1/#2.2) <span class="fac">[2\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-214a1/2.webp)</span>
+
+Die Blume, das Haus, das Sternbild nenne ich Komplexe, und zwar, von Ziegeln, von Blättern, von Sternen, etc.. Daß dieses Sternbild hier steht, kann allerdings durch einen Satz beschrieben werden, worin nur von seinen Sternen die Rede ist und das Wort ‘Sternbild’, oder sein Name, nicht vorkommen.
+
+### [Ts-214a1](/ts-214a1/#2.3) <span class="fac">[2\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-214a1/2.webp)</span>
+
+Aber das ist auch alles, was man von der Beziehung zwischen Komplex und Tatsache sagen kann. Und Komplex ist ein räumlicher Gegenstand, bestehend aus räumlichen Gegenständen. (Wobei der Begriff ‘räumlich’ einiger Ausdehnung fähig ist.)
+
+### [Ts-214a1](/ts-214a1/#2.4) <span class="fac">[2\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-214a1/2.webp)</span>
+
+Ein Komplex besteht aus seinen Teilen, den gleichartigen Dingen, die ihn bilden. (Dies ist natürlich ein Satz der Grammatik über die Wörter ‘Komplex’, ‘Teil’ und ‘bestehen’.)
+
+### [Ts-214a1](/ts-214a1/#2.5) <span class="fac">[2\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-214a1/2.webp)</span>
+
+Zu sagen, ein roter Kreis _bestehe aus_ Röte und Kreisförmigkeit, oder sei ein Komplex aus diesen Bestandteilen, ist ein Mißbrauch dieser Wörter und irreführend (Frege wußte dies und sagte es mir). Ebenso irreführend, zu sagen, die Tatsache, daß dieser Kreis rot ist (daß ich müde bin), sei ein Komplex aus den Bestandteilen Kreis und Röte (aus mir und der Müdigkeit).
+
+### [Ts-214a1](/ts-214a1/#2.6) <span class="fac">[2\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-214a1/2.webp)</span>
+
+Auch ist das Haus nicht ein Komplex aus den Ziegeln und ihren räumlichen Beziehungen. D.h., auch das ist gegen den richtigen Gebrauch der Worte.
+
+### [Ts-214a1](/ts-214a1/#2.7+3.1) <span class="fac">[2\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-214a1/2.webp),[3\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-214a1/3.webp)</span>
+
+Man kann nun zwar auf eine Konstellation zeigen und sagen: diese Konstellation besteht ganz aus _Gegenständen_, die ich schon kenne; aber man kann nicht ‘auf eine falsche Tatsache zeigen’ und dies sagen.
+
+### [Ts-214a1](/ts-214a1/#3.2) <span class="fac">[3\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-214a1/3.webp)</span>
+
+Der Ausdruck “eine Tatsache beschreiben” oder “die Beschreibung einer Tatsache” für die Aussage, die das Bestehen der Tatsache behauptet, ist auch _irreführend_, weil es so klingt, wie “das Tier beschreiben, das ich gesehen habe”.
+
+### [Ts-214a1](/ts-214a1/#3.3) <span class="fac">[3\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-214a1/3.webp)</span>
+
+Man sagt freilich auch “auf eine Tatsache hinweisen”, aber das heißt immer “auf die Tatsache hinweisen, daß …”. Dagegen heißt “auf eine Blume zeigen” (oder “hinweisen”) nicht, darauf hinweisen, daß diese Blüte auf diesem Stengel sitzt; denn von dieser Blüte und diesem Stengel braucht da gar nicht die Rede zu sein.
+
+### [Ts-214a1](/ts-214a1/#3.4) <span class="fac">[3\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-214a1/3.webp)</span>
+
+Ebensowenig kann es heißen, auf die Tatsache hinweisen, daß dort diese Blume steht.
+
+### [Ts-214a1](/ts-214a1/#3.5) <span class="fac">[3\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-214a1/3.webp)</span>
+
+Auf eine Tatsache hinweisen heißt, etwas behaupten, aussagen. ‘Auf eine Blume hinweisen’ heißt das nicht.
+
+### [Ts-214a1](/ts-214a1/#3.6) <span class="fac">[3\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-214a1/3.webp)</span>
+
+Auch die Kette besteht (nur) aus ihren Gliedern, nicht aus ihnen und ihren räumlichen Beziehungen.
+
+### [Ts-214a1](/ts-214a1/#3.7) <span class="fac">[3\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-214a1/3.webp)</span>
+
+Die Tatsache, daß diese Glieder so zusammenhängen, ‘_besteht_’ aus gar nichts.
+
+### [Ts-214a1](/ts-214a1/#3.8) <span class="fac">[3\[8\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-214a1/3.webp)</span>
+
+Die Wurzel dieser Verwechslung ist der verwirrende Gebrauch des Wortes “Gegenstand”.
+
+### [Ts-214a1](/ts-214a1/#4.1) <span class="fac">[4\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-214a1/4.webp)</span>
+
+Der Teil kleiner als das Ganze. Das gäbe auf Tatsache und Konstituent angewandt eine Absurdität.
+
+### [Ts-214a1](/ts-214a1/#4.2) <span class="fac">[4\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-214a1/4.webp)</span>
+
+Das Schema: Ding-Eigenschaft. Man sagt: eine Handlung habe eine Eigenschaft! etwa die der Schnelligkeit; oder die der Güte.
+
+### [Ts-215a](/ts-215a/#1.1) <span class="fac">[1\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-215a/1.webp)</span>
+
+## Unendlich lang.
+
+### [Ts-215a](/ts-215a/#1.2) <span class="fac">[1\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-215a/1.webp)</span>
+
+Wenn man vom Begriff ‘Unendlichkeit’ redet, muß man sich daran erinnern, daß dieses Wort viele verschiedene Bedeutungen hat, und daran, von welcher wir jetzt gerade reden. Ob z.B. von der Unendlichkeit einer Zahlenreihe und der Kardinalzahlen insbesondere. Wenn ich z.B. sage: ‘unendlich’ sei eine Charakteristik einer Regel, so beziehe ich mich auf _eine_ bestimmte Bedeutung des Worts. Wir könnten aber sehr wohl sagen, ein kontinuierlicher Farbenübergang sei ein Übergang “durch unendlich viele Stufen, wenn wir nur nicht vergessen, daß wir hier die Bedeutung des Ausdrucks “unendlich viele Stufen” durch die Erfahrung des Farbenübergangs _neu_ definieren. (Wenn auch nach Analogie mit anderen Gebrauchsweisen des Wortes “unendlich”.)
+
+### [Ts-215a](/ts-215a/#1.4+2.1) <span class="fac">[1\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-215a/1.webp),[2\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-215a/2.webp)</span>
+
+(Wenn man sagt, daß dieses Gebiet unseres Gegenstands außerordentlich schwer ist, so ist das insofern nicht wahr, als nicht etwa von außerordentlich schwer vorstellbaren oder komplizierten Dingen die Rede ist, sondern nur insofern, als es außerordentlich schwer ist, an den unzähligen Fallen, die hier in der Sprache für uns aufgestellt sind, vorbeizukommen.)
+
+### [Ts-215a](/ts-215a/#2.2) <span class="fac">[2\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-215a/2.webp)</span>
+
+““Ich sagte einmal, es gäbe keine extensive Unendlichkeit. Ramsey sagte darauf: “Kann man sich nicht vorstellen, daß ein Mensch ewig lebt, d.h. einfach, nie stirbt, und ist das nicht extensive Unendlichkeit?” – Ich kann mir doch gewiß denken, daß ein Rad sich dreht und _nie_ stehen bleibt.”” Welches seltsame Argument: “ich kann es mir denken”! Überlegen wir (uns), welche Erfahrung wir als Bestätigung oder Beweis dafür betrachten würden, daß das Rad nie aufhören wird sich zu drehen. Vergleichen wir diese Erfahrung mit der, welche uns lehrt, daß das Rad einen Tag, ein Jahr, 10 Jahre lang, sich dreht und wir werden einfach den Unterschied der Grammatik der Aussagen “…bleibt nie stehn” und “…bleibt in 100 Jahren stehn” erkennen. Denken wir an die Art der Evidenz, welche man für die Behauptung anführen könnte, daß zwei Himmelskörper sich ohne aufzuhören um einander drehen. Denken wir an das Gesetz der Trägheit, und daran, wie es bestätigt wird.
+
+### [Ts-215a](/ts-215a/#2.3+3.1) <span class="fac">[2\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-215a/2.webp),[3\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-215a/3.webp)</span>
+
+““Angenommen wir wanderten auf einer Geraden in den euklidischen Raum hinaus und begegneten alle 10 m eine eiserne Kugel ad inf..”” Wieder: Welcherlei Erfahrung würde ich als Bestätigung hiefür ansehen und welche anderseits dafür, daß 10000 Kugeln in einer Reihe vorhanden sind? – Eine Bestätigung der ersten Art wäre etwa folgende: Ich beobachte die schwingende Bewegung eines Körpers. Experimente haben mich gelehrt, daß dieser Körper durch eiserne Kugeln nach einem bestimmten Gesetz angezogen wird; die Annahme von 100 solchen Kugeln in einer Reihe in bestimmter Lage zum Testkörper erklärt, unter der Annahme jenes Anziehungsgesetzes, das beobachtete (oder angenommene) Verhalten annähernd; je mehr Kugeln wir aber in der Reihe annehmen, um so genauer entspricht das errechnete Resultat dem beobachteten. Es hat dann Sinn zu sagen, die Erfahrung bestätige die Annahme einer unendlichen Reihe von Kugeln. Aber so verschieden diese Erfahrung vom Sehen einer Anzahl von Kugeln ist, so verschieden ist der Sinn der Zahlenangabe von der, einer “unendlichen Zahl”.
+
+### [Ts-215a](/ts-215a/#3.2) <span class="fac">[3\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-215a/3.webp)</span>
+
+““Die bloß negative Beschreibung des _nicht-Aufhörens_ kann keine positive Unendlichkeit liefern.”” Bei dem Ausdruck “positive Unendlichkeit” dachte ich natürlich an eine zählbare ( = endliche) Menge von Dingen (Stühle in diesem Zimmer) und wollte sagen, das Vorhandensein der kolossalen Anzahl solcher Dinge könne aus dem, was uns das nicht-Aufhören anzeigt, nicht geschlossen werden. Ich mache also hier den seltsamen Fehler in der Form meiner Aussage, eine Tatsache zu leugnen, statt zu leugnen, daß ein bestimmter Satz Sinn hat, oder richtiger, zu zeigen, daß zwei ähnlich klingende Angaben verschiedene Grammatik haben.
+
+### [Ts-215a](/ts-215a/#3.3+4.1) <span class="fac">[3\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-215a/3.webp),[4\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-215a/4.webp)</span>
+
+Welche seltsame Frage: “kann man sich eine endlose Baumreihe denken?”! Wenn man von einer ‘endlosen Baumreihe’ spricht, so wird doch, was man meint, mit den Erfahrungen zusammenhängen, die man “das Sehen einer Baumreihe”, “das Zählen einer Baumreihe”, “das Messen einer Baumreihe”, etc. nennt. “Können wir uns eine unendliche Baumreihe denken”! Gewiß, wenn wir festgesetzt haben, was darunter zu verstehen ist; d.h.: wenn wir diesen Begriff mit all dem in Verbindung gebracht haben, mit den Erfahrungen, die für uns den Begriff der Baumreihe bestimmen. Was ist das Kriterium in der Erfahrung, dafür daß eine Baumreihe unendlich ist? denn daraus werde ich sehen, wie diese Aussage zu verstehen ist. Oder gibst Du mir kein solches Kriterium, – was fange ich dann mit dem Begriff “unendliche Baumreihe” an? Was hat dieser Begriff etwa mit dem zu tun, was ich sonst eine Baumreihe nenne? Oder meintest Du am Ende doch nur: eine ungeheuer lange Baumreihe?!
+
+### [Ts-215a](/ts-215a/#4.2+5.1) <span class="fac">[4\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-215a/4.webp),[5\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-215a/5.webp)</span>
+
+“Aber wir kennen doch eine Erfahrung, wenn wir eine Baumreihe entlang gehen, die wir das Aufhören der Reihe nennen können. Nun, eine endlose Baumreihe ist eine solche, an der wir diese Erfahrung nie _machen_”. – Aber was bedeutet hier “nie”? Ich kenne eine Erfahrung, die ich mit den Worten beschreibe: “er hat in dieser Stunde nie gehustet”, oder “er hat in seinem Leben nie gelacht”. Von einer _entsprechenden_ Erfahrung kann nicht gesprochen werden, wenn sich das “nie” nicht auf ein Zeitintervall bezieht. Die Analogie läßt uns also hier wieder im Stich und ich muß von neuem untersuchen, wie das Wort “nie” in diesem Falle sinnvoll verwendet werden kann. – Solche Verwendungen lassen sich nun allerdings finden, aber sie sind eben eigens auf ihre Regeln zu untersuchen. Es kann z.B. der Satz, daß eine Baumreihe unendlich lang ist (oder der, daß wir _nie_ zu einem Ende kommen werden), ein Naturgesetz von der Art des Trägheitsgesetzes sein, das ja sagt, ein Körper bewege sich unter bestimmten Umständen mit konstanter Geschwindigkeit in einer Geraden; und hier könnte ja auch gesagt werden, die Bewegung werde unter diesen Umständen _nie_ enden. Fragt man nach der Verifikation so eines Satzes, so kann man vor allem sagen, daß er falsifiziert wird, wenn die Bewegung (die Baumreihe) zu einem Ende kommt. Von einer Verifikation kann hier keine Rede sein, und das heißt, daß wir es mit einer grundverschiedenen Art von Satz (oder mit einem Satz in einem andern Sinn dieses Wortes) zu tun haben. Ich will natürlich nicht sagen, daß dies die einzige sinnvolle Verwendung des Ausdrucks “unendliche Baumreihe”, oder des Wortes “nie” (in alle Ewigkeit) sei. Aber jede dieser Verwendungen muß eigens beschrieben werden und hat ihre eigenen Gesetze. Es nützt uns nichts, daß wir eine Redeform fertig in unserer gewöhnlichen Sprache vorfinden, weil diese Sprache jedes ihrer Wörter in den verschiedensten Bedeutungen gebraucht, und, daß wir den Gebrauch des Wortes in _einem_ Fall verstehn, erspart uns nicht die Untersuchung seiner Grammatik in einem andern. So meinen wir etwa: “es ist doch gewiß möglich, sich ein unendlich langes Leben vorzustellen, denn unendlich lang lebt der, der einfach nie stirbt”. Aber der Gebrauch des Wortes “nie” ist eben _gar_ nicht so einfach.
+
+### [Ts-215a](/ts-215a/#5.2+6.1) <span class="fac">[5\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-215a/5.webp),[6\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-215a/6.webp)</span>
+
+Reden wir nun von einem endlosen Leben im Sinne einer Hypothese (vergl. Trägheitsgesetz) und, der es lebt, wählt nacheinander aus den Brüchen zwischen 1 und 2, 2 und 3, 3 und 4, etc. ad inf. einen beliebigen Bruch aus und schreibt ihn auf. Erhalten wir so eine “Selektion aus allen jenen Intervallen”? Nein, denn sein Wählen hat kein Ende. Es hat keinen Sinn, jemals von ihm zu sagen, er habe die Selektion beendet. Kann ich aber nicht sagen, daß doch alle Intervalle an die Reihe kommen müssen, da ich keines nennen kann, das nicht an die Reihe käme? Aber daraus, daß er jedes Intervall einmal erreichen wird, folgt doch nicht, daß er alle einmal erreicht haben wird. Denn, wenn wir das Wort “erreichen” so verwenden, daß “er etwas zu einer bestimmten Zeit erreicht” (d.h. in diesem grammatischen Zusammenhang), dann heißt, daß er “jedes Intervall einmal erreicht” etwa: daß er das erste nach der ersten Sekunde, das zweite nach der zweiten, das dritte nach der dritten erreicht, u.s.w. ad inf.. Es wird also hier ein Gesetz mit dem Ausdruck u.s.w. ad inf. gegeben. Dann hieße aber, daß er alle Intervalle erreicht, daß er sie zu einer bestimmten Zeit erreicht, der Prozeß also zu einem Ende kommt, – was der ersten Annahme widerspricht. Folgert man also daraus, daß er jedes Intervall erreicht, daß er sie alle erreicht, so verwendet man das Wort “erreicht” das zweitemal in ganz anderer Weise! “Denken wir uns aber nun einen Mann, der im Auswählen aus den Intervallen eine immer größere Übung bekäme, so daß er zur ersten Wahl eine Stunde, zur zweiten eine halbe, zur dritten ein Viertel brauchte, u.s.w. ad inf.. Dann würde der ja in zwei Stunden mit der ganzen Arbeit fertig!” Stellen wir uns einmal den Vorgang vor. Das Auswählen bestünde etwa im Aufschreiben des Bruches, also in einer Bewegung der Hand. Diese Bewegung würde nun immer schneller; so schnell sie aber auch wird, so gibt es immer ein letztes Intervall, das in einer bestimmten Zeit von ihr erledigt wird. Die Überlegung unseres Einwands beruhte auf der Bildung der Summe 1 + ½ + ¼ + …, aber die ist ja ein _Grenzwert_ von Summen und keine Summe, in dem Sinne dieses Wortes, in welchem z.B. 1 + ½ + ¼ eine Summe ist. Wenn ich sagte “er braucht eine Stunde zur ersten Wahl, eine halbe Stunde zur zweiten, ein Viertel zur dritten, u.s.w. ad inf.”, so hat diese Angabe nur so lange Sinn, als ich _nicht_ nach der Geschwindigkeit des Wählens im Zeitpunkte t = 2 frage, denn für diesen ergibt unsere Rechnung _keinen_ Wert (denn den Wert c = unendlich gibt es hier für uns nicht, da wir ihm keine Erfahrung zugeordnet haben). Für jeden Punkt _vor_ t = 2 liefert mir mein Gesetz eine Geschwindigkeit, ist also soweit brauchbar und in Ordnung. Der Fehlschluß liegt also erst im Satz “dann würde er in zwei Stunden mit der Arbeit fertig”. (Soweit man dies einen Fehlschluß nennen darf, da ja der Satz für diesen Fall sinnlos ist.)
+
+### [Ts-215a](/ts-215a/#6.2+7.1) <span class="fac">[6\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-215a/6.webp),[7\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-215a/7.webp)</span>
+
+Denken wir uns nun die Hypothese, jemand werde unter gewissen Umständen die Ziffern der Zahl π (etwa im Sechsersystem) würfeln. Diese Hypothese ist also ein Gesetz, mit dessen Hilfe ich für jeden Wurf die Zahl der geworfenen Augen ausrechnen kann. Wie aber, wenn wir die Hypothese dahin modifizierten, daß jemand unter gewissen Umständen _nicht_ die Ziffern von π werfen werde! Sollte das nicht auch einen Sinn haben? Wie aber kann man je wissen, daß diese Hypothese richtig ist, da er ja zu jeder gegebenen Zeit π gemäß geworfen haben mag und die Hypothese dadurch doch nicht widerlegt ist. Aber das heißt doch eben, daß wir es hier mit einer andern _Art_ von Hypothese zu tun haben; mit einer Satzart, für die in ihrer Grammatik keine Falsifikation _vorgesehen_ ist. Und es steht mir frei, das “Satz”, oder “Hypothese”, oder ganz anders zu nennen, wenn ich will. (π ist kein _Dezimalbruch_, sondern ein _Gesetz_, nach welchem Brüche gebildet werden.)
+
+### [Ts-215a](/ts-215a/#7.2) <span class="fac">[7\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-215a/7.webp)</span>
+
+Die Unendlichkeit der Zeit ist keine Ausdehnung.
+
+### [Ts-215a](/ts-215a/#7.3+8.1) <span class="fac">[7\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-215a/7.webp),[8\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-215a/8.webp)</span>
+
+Wenn wir fragen: “worin besteht die Unendlichkeit der Zeit”, so wird man uns sagen: “darin, daß kein Tag der letzte ist, daß auf jeden Tag wieder ein Tag folgt”. Hier werden wir aber wieder verleitet, die Sache durch eine Analogie falsch zu sehen. Wir vergleichen nämlich etwa die Folge der Tage mit der Folge von Ereignissen (_in der Zeit_) z.B. den Schlägen einer Uhr. Wir machen dann manchmal die Erfahrung, daß 4 Schlägen ein 5ter folgt. Hat es nun auch Sinn, von der Erfahrung zu reden, daß auf vier Tage ein fünfter folgt? Und kann man sagen: “siehst Du, ich habe es Dir vorhergesagt: es wird auf den vierten noch einer folgen”? (So gut könnte man sagen, es sei eine Erfahrung, daß auf den vierten gerade der fünfte folgt und kein andrer.) Wir reden hier aber nicht von der Vorhersage, es werde die Sonne nach dem vierten Tag sich so wie bisher bewegen; _das_ ist eine echte Vorhersage. Nein, in unserm Fall handelt es sich nicht um eine Vorhersage, kein Ereignis wird prophezeit, sondern wir sagen etwa: daß es Sinn hat, in Bezug auf jeden Sonnenauf- und Untergang von einem nächsten zu sprechen. Denn die Bedeutung der Bezeichnung eines Zeitmaßes ist ja an ein Geschehnis gebunden: den Umlauf eines Zeigers, die Bewegung der Erde, etc. etc.; sagen wir aber “auf jede Stunde folgt eine nächste”, und haben wir die Stunde etwa durch den Umlauf eines bestimmten Zeigers (als Paradigma) definiert, so wollen wir mit jeder Aussage dennoch (doch) nicht prophezeien, daß sich dieser Zeiger in alle Ewigkeit so weiter drehen wird; – wir wollen aber sagen: daß er sich “immer so weiter drehen _kann_”; und das ist eben eine Aussage über die Grammatik unserer Zeitbestimmungen.
+
+### [Ts-215a](/ts-215a/#9.3+10.1+11.1) <span class="fac">[9\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-215a/9.webp),[10\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-215a/10.webp),[11\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-215a/11.webp)</span>
+
+Vergleichen wir die Sätze: “ich richte meine Handlungsweise darauf ein, daß dieser Zustand noch 2 Jahre dauern wird” und “ich richte meine Handlungsweise darauf ein, daß dieser Zustand ewig dauern wird”. – Hat der Satz Sinn: “ich glaube (oder erwarte, oder hoffe), daß es die unendliche Zeit hindurch so bleiben wird”? – Man kann sagen: “ich mache Vorbereitungen für die nächsten 3 Tage”, oder 10 Jahre, etc., und auch “ich mache Vorbereitungen auf unbestimmte Zeit”; – aber auch: “auf unendliche Zeit”? Wenn ich “Vorbereitungen auf unbestimmte Zeit treffe”, dann läßt sich gewiß ein Zeitraum angeben, für den ich jedenfalls keine Vorbereitungen mehr mache. D.h., aus dem Satz “ich mache Vorbereitungen für unbestimmte Zeit” folgt nicht jeder beliebige Satz von der Form: “ich mache Vorbereitungen für n Jahre”. Denken wir gar an den Satz: “ich _vermute_, daß dieser Zustand ohne Ende _andauern_ wird”! Oder an den komischen Klang der Widerlegung: “Du hast gesagt, dieses Uhrwerk werde immer so weitergehen, – nun, es steht _jetzt_ schon”. Wir fühlen, daß ja doch auch jede endliche Vorhersage einer zu langen _Gangdauer_ durch die Tatsache widerlegt wäre, und die Widerlegung daher in irgend einem Sinn mit der Behauptung inkommensurabel sei. – Es ist nämlich Unsinn, zu sagen: “das Uhrwerk ist nicht unendlich weiter gelaufen, sondern nach 10 Jahren stehen geblieben” (oder, noch komischer: “…, sondern schon nach 10 Jahren stehen geblieben”). Wie seltsam, wenn man sagte: “Es gehört große Kühnheit dazu, etwas auf 100 Jahre vorauszusagen; – aber welche Kühnheit muß dazu gehören, um etwas auf unendliche Zeit vorauszusagen, wie es Newton im Trägheitsgesetz getan hat!” Ich glaube, das wird immer so weiter gehen”. – “Ist es nicht genug (for all practical purposes), wenn Du sagst, Du glaubst, es werde noch 10000 Jahre so weiter gehen?” – Wir müssen nämlich fragen: kann es Gründe zu diesem Glauben geben? Welches sind sie? Welches sind die Gründe zur Annahme, daß die Uhr noch 1000 Jahre lang weiter gehen wird; welches, die Gründe für die Annahme, daß sie noch 10000 Jahre gehen wird; – und welches nun die Gründe zur unendlichen Annahme?! – Das ist es ja, was den Satz “ich vermute, daß es endlos so weitergehen wird” so komisch macht; wir wollen fragen: warum vermutest Du das? Wir wollen nämlich sagen, daß es sinnlos ist zu sagen, man vermute das, – weil es sinnlos ist, von Gründen so einer Vermutung zu reden. Denken wir an den Satz: “dieser Komet wird sich in einer Parabel von der Gleichung … bewegen”. Wie wird dieser Satz gebraucht? Er kann nicht verifiziert werden; d.h.: _wir_ haben keine Verifikation in seiner Grammatik für ihn vorgesehen (das heißt natürlich nicht, daß man nicht sagen kann, es sei wahr; denn “p ist wahr” sagt dasselbe wie “p”). Der Satz kann uns nun dazu bringen, bestimmte Beobachtungen zu machen. Aber für die hätte es immer auch eine endliche Vorhersage getan. Er wird auch gewisse Handlungen bestimmen. Z.B. könnte er uns davon abhalten, den Kometen an dem und dem Ort zu suchen. Aber auch dazu hätte eine endliche Angabe genügt. Die Unendlichkeit der Hypothese besteht nicht in ihrer _Größe_, sondern in ihrer Unabgeschlossenheit.
+
+### [Ts-215a](/ts-215a/#12.1) <span class="fac">[12\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-215a/12.webp)</span>
+
+“Einmal wird die Welt untergehen”: eine unendliche Hypothese.
+
+### [Ts-215a](/ts-215a/#12.2) <span class="fac">[12\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-215a/12.webp)</span>
+
+Der Satz: daß einmal – in der unendlichen Zukunft – ein Ereignis (z.B. der Weltuntergang) eintreten werde, hat eine gewisse formale Ähnlichkeit mit dem, was wir Tautologie nennen.
+
+### [Ts-215b](/ts-215b/#13.1) <span class="fac">[13\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-215b/13.webp)</span>
+
+## Unendliche Möglichkeit.
+
+### [Ts-215b](/ts-215b/#14.1+15.1+16.1) <span class="fac">[14\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-215b/14.webp),[15\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-215b/15.webp),[16\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-215b/16.webp)</span>
+
+Verschiedene Verwendung des Wortes “können” in den Sätzen: “in dieser Richtung können 3 Dinge liegen” und “in dieser Richtung können unendlich viele Dinge liegen”. Welchen Sinn, d.h. welche Grammatik, könnte nun so eine Ausdrucksweise haben? Man könnte z.B. sagen: “in der natürlichen Zahlenreihe 1, 2, 3, 4, … können auf die “1” unendlich viele Ziffern folgen”; das heißt dasselbe wie: “die Operation + 1 darf immer wieder (oder: ohne Ende) gebraucht werden. Wenn also z.B. Einer nach der Ziffer 100 die Ziffer 100 + 1 anschreibt. so hat er nach jener Regel das Recht dazu. Dagegen hat es hier keinen Sinn, zu sagen: “wenn es erlaubt ist unendlich viele Ziffern hinzuschreiben, so schreiben wir unendlich viele Ziffern hin (oder versuchen es)!” – Ich würde den, der das sagt, darauf hinweisen, daß “unendlichviele” nicht als Zahlwort gebraucht ist; daß es nicht in die Form “ich schreibe n Ziffern” statt dem n eingesetzt werden darf. Daß also, was ich erlaube, nicht ist, _eine_ bestimmte Anzahl von Ziffern hinzuschreiben (nämlich eine Anzahl, die etwa “unendlichviele” hieße, denn so habe ich keine der Ziffern genannt), sondern: daß man in dem Anschreiben von Ziffern nach der gegebenen Regel soweit gehen darf, als man will, wie weit das auch sein mag. Ich darf dann natürlich auch nicht sagen: “ich kann in dem Anschreiben der Ziffern soweit gehn, als ich will, aber nicht bis zur Anzahl Unendlich”, weil ja von so einer Ziffer “unendlich” _gar keine Rede ist_ (da ich keine solche eingeführt habe). “Es können … unendlich viele Ziffern folgen” könnte also besser gesagt werden: “Es können … unendlich Ziffern folgen”. “Unendlich” wird hier also adverbial gebraucht. Analog, wenn ich sage, eine Division erzeugt einen unendlichen Dezimalbruch, so gibt es nicht _ein_ Resultat der Division, das “unendlicher Dezimalbruch” heißt, in dem Sinn, in welchem die Zahl 0,142 ein Resultat von 1 : 7 ist. Die Division liefert nicht als Endresultat _eine_ Dezimalzahl, oder eine Anzahl von Dezimalzahlen – vielmehr kann man nicht von “ihrem Endresultat” reden; und sie liefert endlos Dezimalbrüche; nicht “einen endlosen Dezimalbruch”. “Endlos” _wird_ adverbial gebraucht. Denken wir uns nun folgenden Fall: Ich hätte eine besondere Art Würfel konstruiert und würde nun voraussagen: “ich werde mit diesem Würfel die Stellen von π würfeln”. Diese Aussage ist von anderer Form, als die scheinbar analoge: “ich werde mit diesem Würfel die ersten 10 Stellen von π würfeln”. Denn im zweiten Fall gibt es einen Satz “ich werde in einer Stunde die ersten 10 Stellen von π gewürfelt haben”, während dieser Satz unsinnig (nicht falsch) wird, wenn ich in ihm statt “die ersten 10 Stellen” “die Stellen” setze. Würde ich nun sagen: “es ist möglich, mit einem Würfel unendlich oft zu würfeln”, so könnte das heißen “es ist jede beliebige Anzahl von Würfen möglich, denkbar” und nicht, es sei eine bestimmte Anzahl von Würfen denkbar, die “unendlich” hieße. “Unendlich oft” hieße “beliebig oft”, und zu sagen: “wenn Du unendlich oft würfeln kannst, so tue es”, hieße: “wenn Du beliebig oft werfen kannst, so tue es”. (Diener: “Und wann pflegen der Herr Baron zu speisen?” Neuer Reicher: “Ich speise, wann vornehme Herren speisen”. – Diener: “Vornehme Herren speisen zu verschiedenen Zeiten”. – Neuer Reicher: “So werde ich auch zu verschiedenen Zeiten speisen”.) Im Satz “es ist jede beliebige Anzahl von Würfen möglich” kann “möglich” soviel heißen wie “logisch möglich” (“denkbar”) und dann ist der Satz eine Regel, kein Erfahrungssatz, und von analoger Art, wie die Regel: “auf 1 können endlos Ziffern folgen”. Wir könnten ihn aber auch als eine Art Erfahrungssatz auffassen, eine Art Hypothese: dann aber wäre er die Art Hypothese, für welche keine Verifikation vorgesehen ist, aber eine Falsifikation, und er wäre also ein Satz von andrer Art (‘Satz’ in einem andern Sinne) als der Erfahrungssatz: “es sind mit diesem Würfel 3 Würfe möglich”. Dieser – im Gegensatz zu der _Regel_ “es sind 3 Würfe denkbar” – würde etwa sagen: “der Würfel wird nach 3 Würfen noch brauchbar sein”; die Hypothese “es sind mit diesem Würfel unendlich viele Würfe möglich” würde sagen: “so oft man auch würfelt, dieser Würfel wird nicht abgenützt werden”. Daß dies Sätze von verschiedener Art sind, sieht man sehr klar, wenn man an den unsinnigen Befehl “würfle unendlich oft” oder “würfle ad infinitum” denkt, im Gegensatz zum sinnvollen: “würfle 3mal”. Denn für den Befehl ist die Kontrolle seiner Ausführung wesentlich.
+
+### [Ts-215b](/ts-215b/#16.2+17.1+18.1) <span class="fac">[16\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-215b/16.webp),[17\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-215b/17.webp),[18\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-215b/18.webp)</span>
+
+Wenn wir sagen möchten, die Unendlichkeit ist eine Eigenschaft der Möglichkeit, nicht der Wirklichkeit, oder: das Wort “unendlich” gehöre immer zum Wort “möglich”, und dergleichen, – so kommt das darauf hinaus, zu sagen: das Wort “unendlich” sei immer ein Teil einer _Regel_. Wir wehren uns gegen die Auffassung des Unendlichen, als einer ungeheuern Größe. (Die wir merkwürdigerweise ohne Schwierigkeit erfassen, während eine große endliche Zahl zu groß sein kann, um von uns hingeschrieben zu werden. Gleichsam, als könnten wir uns zwar durch die Reihe der endlichen Zahlen nicht durcharbeiten, aber wohl von außen herum zum Unendlichen gelangen.) Denken wir uns, wir erzählten jemandem: “gestern kaufte ich mir ein Lineal mit unendlichem Krümmungsradius”. Aber hier kommt doch das Wort “unendlich” in einer Beschreibung der Wirklichkeit vor. – Aber ich kann doch nie die Erfahrung haben, die mich berechtigte zu sagen, daß das Lineal wirklich den Radius unendlich hat, da der Radius 100¹⁰⁰km es gewiß auch schon tut. – Wohl, aber dann kann ich eben auch nicht die Erfahrung haben, die mich berechtigt, zu sagen, das Lineal sei _gerade_. Und die Worte “gerade” (oder ein andermal “parallel”) und “unendlich” sind im _gleichen_ Fall. Ich meine: Wenn das Wort “gerade”, oder “parallel”, oder “längengleich”, etc. etc. in einem Erfahrungssatz stehn darf, dann auch das Wort “unendlich”. “Unendlich ist nur die Möglichkeit” heißt “‘unendlich’ ist ein Zusatz zu ‘u.s.w.’”. Und soweit es dies ist, gehört es in eine Regel, ein Gesetz. In die Beschreibung der Erfahrung gehört es nur soweit nicht, als man unter “Erfahrung, die einem Gesetz entspricht” eine endlose Reihe von Erfahrungen meint. – Das Wort “unendlich ist nur die Möglichkeit, nicht die Wirklichkeit” ist irreleitend. Man kann sagen: “unendlich ist _hier_ nur die Möglichkeit”. – Und man fragt mit Recht: Was ist denn an dieser Hypothese (vom Lauf des Kometen z.B.) unendlich? ist an dieser Annahme, an diesem Gedanken, etwas ungeheuer groß?! Denken wir uns, die Fee im Märchen sagte: “Du wirst so viel Goldstücke erhalten, als Du Dir wünscht, aber Du darfst nur einmal wünschen”. – Ist ihr Versprechen nicht erfüllt, wenn ich kriege, was ich mir wünsche? Und war meine Wahl nicht unbeschränkt? Wäre der Fall nicht ein anderer gewesen, wenn sie dem Betrag eine Grenze gesetzt hätte, – wie weit immer sie sie auch gezogen hätte? Kann ich nun nicht sagen: die Freiheit, die mir die Fee gelassen hat, war unendlich? Und ist damit nicht eine Wirklichkeit beschrieben? – Wenn nun Einer sagt: “Nein, die Freiheit der Wahl ist nur eine Möglichkeit”, so vermengt er die Aussage: daß mir die Fee eine unendliche Freiheit gelassen hat, – welche keine Regel der Grammatik ist –, mit der Regel, die mir erlaubt, in Übereinstimmung mit dem Versprechen der Fee eine beliebige Zahl von Goldstücken zu nennen. Man könnte das auch so sagen: Wenn der Begriff der Unendlichkeit in der Beschreibung der Realität angewendet wird, so ist in solchen Beschreibungen nicht von ‘unendlichen Linealen’ die Rede, sondern etwa von Linealen mit unendlichem Krümmungsradius; und nicht von ‘unendlich vielen Goldstücken’, sondern etwa von der unendlichen Freiheit, die mir Einer läßt, mir Goldstücke zu wünschen. Wenn wir sagen: “die Möglichkeit der Bildung von Dezimalstellen in der Division 1 : 3 ist unendlich”, so stellen wir damit keine Naturtatsache fest, sondern geben eine Regel des Kalküls. Sage ich aber: “ich lasse Dir die unendliche Freiheit, so viele Stellen zu bilden, als Du willst, ich werde Dich nicht hindern”, so stelle ich damit nicht die Regel eines Kalküls auf, sondern mache eine Vorhersage. Ja, aber doch nur als Beschreibung einer Möglichkeit”. – Nein, einer Wirklichkeit! aber _natürlich_ nicht der von “unendlich vielen Stellen”; das wäre doch gerade der grammatische Fehler, den wir vermeiden müssen. Und es bleibt natürlich in diesen Erfahrungssätzen “unendlich” die Eigenschaft einer Regel, wenn man es so ausdrücken will, und das heißt nichts anderes, als daß es auch hier durch “u.s.w. ad inf.” wiedergegeben werden kann; und zugleich ist das auch alles, was damit gemeint ist, wenn man sagt: die Unendlichkeit sei ein Prädikat der Möglichkeit.
+
+### [Ts-215b](/ts-215b/#19.6) <span class="fac">[19\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-215b/19.webp)</span>
+
+Die Grammatik ist nicht unendlich kompliziert, weil sie die endlose Bildung von Zahlzeichen zuläßt.
+
+### [Ts-215b](/ts-215b/#20.1) <span class="fac">[20\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-215b/20.webp)</span>
+
+Es muß, um die unendliche Möglichkeit _zu erklären_, genug sein, auf die Züge des Zeichens hinzuweisen, die uns eben zur _Annahme_ dieser unendlichen Möglichkeit führen, besser: aus denen wir diese unendliche Möglichkeit ersehen. Das heißt (_nur_), das Tatsächliche des Zeichens muß genügen, und nicht die Möglichkeiten des Zeichens in Betracht kommen, die sich nur wieder in einer Beschreibung von Zeichen zeigen könnten. Es muß also in dem Zeichen “[1, x, x + 1]” – dem Ausdruck der Bildungsregel – schon alles enthalten sein. Ich darf mit der unendlichen Möglichkeit nicht wieder ein mythisches Element in die _Logik_ einführen. Beschreibt man den Vorgang der Division <img class="math math-inline" src="../math/215b,20-1.svg" alt="\begin{array}{l} 1{,}0:3=0{,}3 \\ \phantom{1{,}}1 \end{array}" style="width:6.121em;height:2.650em;vertical-align:-0.320em;margin-right:0.22em">, der zu dem Quotienten 0,3 und dem Rest 1 führt, so muß in dieser Beschreibung schon die unendliche Möglichkeit der Fortsetzung mit immer dem gleichen Erfolg liegen, denn etwas Anderes ist uns ja nicht gegeben, wenn wir sehen, “daß es immer so weiter gehen muß”. Und wenn wir die “unendliche Möglichkeit der Fortsetzung sehen”, so können wir doch nichts sehen, was nicht beschrieben ist, wenn wir eben das Zeichen beschreiben, was wir sehen.

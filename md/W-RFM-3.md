@@ -18,15 +18,15 @@
 
 Es muß leicht sein _genau_ diesen Beweis wieder anzuschreiben. Hierin liegt der Vorteil des Geschriebenen im Vergleich zum gezeichneten Beweis. Dieser ist oft seinem Wesen nach mißverstanden worden. Die Zeichnung eines Euklidischen Beweises kann ungenau sein, in dem Sinne, daß die Geraden nicht gerade sind die Kreisbögen nicht genau kreisförmig etc. etc. & dabei ist die Zeichnung doch ein exakter Beweis & dies zeigt daß diese Zeichnung nicht – z.B. – demonstriert daß eine solche Konstruktion ein Vieleck mit 5 gleichlangen Seiten ergibt, daß sie einen Satz der Geometrie, nicht einen über die Eigenschaften von Papier, Zirkel, Lineal & Bleistift beweist.
 
-### [Ms-122](/ms-122/#7r.2) <span class="fac">[7r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/7r.webp)</span>
-
-Denken wir uns nun einen Russellschen Beweis für einen Additionssatz der Art a + b = c der aus ein paar tausend Zeichen bestünde. Du wirst sagen: Zu sehen, ob dieser Beweis stimmt, oder nicht, ist eine rein äußerliche Schwierigkeit, die von keinem mathematischen Interesse ist. (“Ein Mensch übersieht leicht, was ein anderer schwer oder garnicht übersieht”– etc. etc.)
-
 ### [Ms-122](/ms-122/#6v.3+7r.1) <span class="fac">[6v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/6v.webp),[7r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/7r.webp)</span>
 
 <span class="series-number">2</span> 27.10.1939
 
 Ich will sagen: Wenn man eine nicht übersichtliche Beweisfigur durch Veränderung der Notation übersehbar macht, dann schafft man erst einen Beweis, wo früher keiner war.
+
+### [Ms-122](/ms-122/#7r.2) <span class="fac">[7r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/7r.webp)</span>
+
+Denken wir uns nun einen Russellschen Beweis für einen Additionssatz der Art a + b = c der aus ein paar tausend Zeichen bestünde. Du wirst sagen: Zu sehen, ob dieser Beweis stimmt, oder nicht, ist eine rein äußerliche Schwierigkeit, die von keinem mathematischen Interesse ist. (“Ein Mensch übersieht leicht, was ein anderer schwer oder garnicht übersieht”– etc. etc.)
 
 ### [Ms-122](/ms-122/#7v.2) <span class="fac">[7v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/7v.webp)</span>
 
@@ -60,7 +60,7 @@ Angenommen wir bewiesen auf R's Methode daß (∃a‥‥․g) ‥‥ (∃a‥‥
 
 ### [Ms-122](/ms-122/#11v.2+12r.1) <span class="fac">[11v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/11v.webp),[12r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/12r.webp)</span>
 
-Angenommen sogar, der R'sche Beweis werde mit einer Notation der Art <img class="math math-inline math-stacked" src="../math/88fa8b015f7e5d7f.svg" alt="{x}&#95;{1}{x}&#95;{2}\;…{x}&#95;{10}{x}&#95;{11}\;…{x}&#95;{100}\;…" style="width:10.344em;height:0.646em;vertical-align:-0.164em"> als in der Dezimalnotation geführt, & es seien 100 Glieder in der ersten 300 Glieder in der zweiten & 400 Glieder in der dritten Klammer, zeigt der Beweis selbst dann, daß 100 + 300 = 400 ist? – Wie wenn dieser Beweis einmal zu diesem einmal zu einem andern Resultat führte z.B. 100 + 300 = 420? Was bedarf es, um zu sehen daß das Resultat des Beweises, wenn er richtig geführt ist, immer nur von den letzten Ziffern der ersten zwei Klammern abhängt?
+Angenommen sogar, der R'sche Beweis werde mit einer Notation der Art <img class="math math-inline math-stacked" src="../math/122,11v-1.svg" alt="{x}&#95;{1}{x}&#95;{2}\;…{x}&#95;{10}{x}&#95;{11}\;…{x}&#95;{100}\;…" style="width:10.344em;height:0.646em;vertical-align:-0.164em"> als in der Dezimalnotation geführt, & es seien 100 Glieder in der ersten 300 Glieder in der zweiten & 400 Glieder in der dritten Klammer, zeigt der Beweis selbst dann, daß 100 + 300 = 400 ist? – Wie wenn dieser Beweis einmal zu diesem einmal zu einem andern Resultat führte z.B. 100 + 300 = 420? Was bedarf es, um zu sehen daß das Resultat des Beweises, wenn er richtig geführt ist, immer nur von den letzten Ziffern der ersten zwei Klammern abhängt?
 
 ### [Ms-122](/ms-122/#12r.2+12v.1) <span class="fac">[12r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/12r.webp),[12v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/12v.webp)</span>
 
@@ -94,7 +94,7 @@ Soll ich also z.B. hier eine _Frage_ setzen statt der Antwort, man könne jenen 
 
 <span class="series-number">6</span> 01.11.1939
 
-Der Beweis, daß <img class="math math-inline math-stacked" src="../math/c07be90287048f46.svg" alt="{(}^{1}){(}^{2})⊃{(}^{3})" style="width:5.187em;height:1.018em;vertical-align:-0.164em">
+Der Beweis, daß <img class="math math-inline math-stacked" src="../math/122,14v-1.svg" alt="{(}^{1}){(}^{2})⊃{(}^{3})" style="width:5.187em;height:1.018em;vertical-align:-0.164em">
 
 eine Tautologie ist, besteht darin, daß man immer ein Glied der 3<sup>ten</sup> Klammer für ein Glied von 1 oder 2 abstreicht. Und es gibt ja viele Methoden dieses Kollationierens. Oder man könnte auch sagen: es gibt viele Arten & Weisen, das Gelingen der 1 → 1 Zuordnung festzustellen. Eine Art wäre z.B. sternförmige Muster eins für die linke eins für die rechte Seite der Implikation zu konstruieren & diese wieder dadurch zu vergleichen daß man ein Ornament aus beiden bildet. Man könnte also die Regel geben: “Wenn Du wissen willst, ob die Zahlen A & B zusammen wirklich C ergeben, schreib einen Ausdruck der Form … an & ordne die Variablen in den Klammern einander zu indem Du den Beweis dafür anschreibst (oder anzuschreiben trachtest) daß der Ausdruck eine Tautologie ist.” Mein Einwand dagegen ist nun _nicht_, daß es willkürlich ist, gerade diese Art des Kollationierens vorzuschreiben, sondern, daß man auf diese Weise nicht feststellen kann, daß 1000 + 1000 = 2000 ist.
 
@@ -126,7 +126,7 @@ Unter welchen Umständen zeigt dies das Zählen?
 
 17.11.1939
 
-{ Man möchte sagen: wenn die Ziffern & das Gezählte ein einprägsames Bild ergeben. Wenn dieses Bild nun statt jedes neuen Zählens dieser Menge gebraucht wird. – Aber hier scheinen wir nur von _räumlichen_ Bilden zu reden: wenn wir aber eine Reihe von Wörtern auswendig wissen & nun zwei solche Reihen einander eins zu eins zuordnen indem wir z.B. sagen
+Man möchte sagen: wenn die Ziffern & das Gezählte ein einprägsames Bild ergeben. Wenn dieses Bild nun statt jedes neuen Zählens dieser Menge gebraucht wird. – Aber hier scheinen wir nur von _räumlichen_ Bilden zu reden: wenn wir aber eine Reihe von Wörtern auswendig wissen & nun zwei solche Reihen einander eins zu eins zuordnen indem wir z.B. sagen
 
 “der erste – Montag; der zweite – Dienstag; der dritte – Mittwoch; etc.” – können wir so nicht _beweisen_ daß vom Montag zum Donnerstag vier Tage sind? Es fragt sich eben: Was nennen wir ein “einprägsames Bild”. Was ist das Kriterium davon, daß wir es uns eingeprägt haben? Oder ist die Antwort hierauf: “Daß wir es als Paradigma der Identität benützen!”?
 
@@ -148,9 +148,9 @@ Die Ziffer für 1000 im 1 + 1 + 1 + 1… System kann nicht durch ihre _Gestalt_ 
 
 ### [Ms-122](/ms-122/#28r.4+28v.1) <span class="fac">[28r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/28r.webp),[28v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/28v.webp)</span>
 
-<span class="series-number">11</span> <img class="math math-block" src="../math/5f7f7b7d4c641909.svg" alt="∣∣∣∣∣∣∣∣∣∣∣∣∣∣∣∣∣∣∣∣∣∣∣∣∣∣∣|∣∣∣∣∣∣∣∣∣∣∣∣∣∣∣∣" style="display:block;width:9.708em;height:0.800em">
+<span class="series-number">11</span> <img class="math math-block math-drawing" src="../math/ms-122-28r-count.svg" alt="27 Striche, ein hoher Trennstrich und 16 Striche" style="display:block;margin-left:auto;margin-right:auto;width:15.100em;height:3.050em">
 
-Ist diese Figur ein Beweis für 27 + 16 = 43: weil man zu “27” kommt, wenn man die Striche der linken Seite zählt, zu “16” auf der rechten Seite, & zu “43” wenn man die ganze Reihe zählt?
+Ist diese Figur ein Beweis für 27 + 16 = 43: weil man zu “27” kommt, wenn man die Striche der linken Seite zählt, zu “16” auf der rechten Seite, & zu “43” wenn man die ganze Reihe zählt?
 
 Worin liegt hier das Seltsame – wenn man die Figur den Beweis dieses Satzes nennt? Doch darin, wie dieser Beweis zu reproduzieren ist, oder wiederzuerkennen ist, darin, daß er keine charakteristische visuelle Gestalt hat. –
 
@@ -160,7 +160,11 @@ Wenn nun jener Beweis auch keine visuelle Gestalt hat, so kann ich ihn dennoch g
 
 ### [Ms-122](/ms-122/#29r.2+29v.1) <span class="fac">[29r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/29r.webp),[29v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/29v.webp)</span>
 
-Das aber würde man doch einen Beweis von 250 + 3220 = 3470 nennen: man zählt über 250 hinaus & fängt zugleich auch bei 1 zu zählen an & ordnet die beiden Zählungen einander zu: 251 … 1 252 … 2 253 … 3 etc. 3470 …3220 Man könnte das einen Beweis nennen, der durch 3220 Stufen fortschreitet. Das ist doch ein Beweis – & kann man ihn übersichtlich nennen??
+Das aber würde man doch einen Beweis von 250 + 3220 = 3470 nennen: man zählt über 250 hinaus & fängt zugleich auch bei 1 zu zählen an & ordnet die beiden Zählungen einander zu:
+
+<img class="math math-block" src="../math/ms-122-29r-counts.svg" alt="\begin{array}{rcr}251&amp;\ldots&amp;1\\252&amp;\ldots&amp;2\\253&amp;\ldots&amp;3\\&amp;\text{etc.}&amp;\\3470&amp;\ldots&amp;3220\end{array}" style="display:block;width:8.499em;height:6.850em">
+
+Man könnte das einen Beweis nennen, der durch 3220 Stufen fortschreitet. Das ist doch ein Beweis – & kann man ihn übersichtlich nennen??
 
 ### [Ms-122](/ms-122/#30r.2+30v.1) <span class="fac">[30r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/30r.webp),[30v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/30v.webp)</span>
 
@@ -172,7 +176,7 @@ Können wir vom 1 + 1 + 1… System kommend, durch bloße Abkürzungen der Schre
 
 ### [Ms-122](/ms-122/#31v.2+32r.1) <span class="fac">[31v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/31v.webp),[32r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/32r.webp)</span>
 
-<span class="series-number">13</span> Angenommen ich habe nach Russell einen Satz der Form (∃xyz…) (∃uvw…) ⊃ (∃abc…) bewiesen – & nun ‘mache ich ihn übersichtlich’, indem ich über die Variablen Zeichen <img class="math math-inline math-stacked" src="../math/0c2914ed6b7f2171.svg" alt="{x}&#95;{1},{x}&#95;{2},{x}&#95;{3}…" style="width:4.670em;height:0.646em;vertical-align:-0.164em"> schreibe – soll ich nun sagen, ich habe nach Russell einen arithmetischen Satz im Dezimalsystem bewiesen?
+<span class="series-number">13</span> Angenommen ich habe nach Russell einen Satz der Form (∃xyz…) (∃uvw…) ⊃ (∃abc…) bewiesen – & nun ‘mache ich ihn übersichtlich’, indem ich über die Variablen Zeichen <img class="math math-inline math-stacked" src="../math/122,32r-1.svg" alt="{x}&#95;{1},{x}&#95;{2},{x}&#95;{3}…" style="width:4.670em;height:0.646em;vertical-align:-0.164em"> schreibe – soll ich nun sagen, ich habe nach Russell einen arithmetischen Satz im Dezimalsystem bewiesen?
 
 ### [Ms-122](/ms-122/#32r.2) <span class="fac">[32r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/32r.webp)</span>
 
@@ -192,9 +196,9 @@ Wie, wenn Einer sagte: Die R.sche Arithmetik stimmt mit der gewöhnlichen bis zu
 
 <span class="series-number">14</span> 23.11.1939
 
-Liegt denn nicht meine ganze Schwierigkeit darin, einzusehen, wie man, ohne aus R's logischem Kalkül herauszutreten zum Begriff der _Menge von Variablen_ im Ausdruck “(∃ x,y,z etc.)” kommen kann, dort wo dieses Zeichen nicht übersehbar ist? – Nun kann man ihn aber doch übersehbar machen indem man schreibt:
+Liegt denn nicht meine ganze Schwierigkeit darin, einzusehen, wie man, ohne aus R's logischem Kalkül herauszutreten zum Begriff der _Menge von Variablen_ im Ausdruck “(∃ x,y,z etc.)” kommen kann, dort wo dieses Zeichen nicht übersehbar ist? – Nun kann man ihn aber doch übersehbar machen indem man schreibt:
 
-(<img class="math math-inline math-stacked" src="../math/43facf59da7ae7c3.svg" alt="∃{x}&#95;{1},{x}&#95;{2},{x}&#95;{3},\text{etc}." style="width:6.199em;height:0.864em;vertical-align:-0.164em">). Und dennoch verstehe ich etwas nicht: man hat doch nun das Kriterium für die Identität so eines Ausdrucks geändert! Ich sehe jetzt auf andere Weise, daß die Menge der Zeichen in zwei solchen Ausdrücken die selbe ist.
+(<img class="math math-inline math-stacked" src="../math/122,33r-1.svg" alt="∃{x}&#95;{1},{x}&#95;{2},{x}&#95;{3},\text{etc}." style="width:6.199em;height:0.864em;vertical-align:-0.164em">). Und dennoch verstehe ich etwas nicht: man hat doch nun das Kriterium für die Identität so eines Ausdrucks geändert! Ich sehe jetzt auf andere Weise, daß die Menge der Zeichen in zwei solchen Ausdrücken die selbe ist.
 
 ### [Ms-122](/ms-122/#33v.2) <span class="fac">[33v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/33v.webp)</span>
 
@@ -220,13 +224,19 @@ Wenn ich die Felder eines Schachbretts zähle, komme ich so gut wie immer zu ‘
 
 ### [Ms-122](/ms-122/#37r.2) <span class="fac">[37r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/37r.webp)</span>
 
-Wenn ich zwei Reihen von Wörtern auswendig weiß, z.B., Zahlwörter & das Alphabet & ich ordne sie nun einander 1 → 1 zu a 1 b 2 c 3 etc.
+Wenn ich zwei Reihen von Wörtern auswendig weiß, z.B., Zahlwörter & das Alphabet & ich ordne sie nun einander 1 → 1 zu
+
+<img class="math math-block math-drawing" src="../math/ms-122-37r-pairs.svg" alt="a  1   /   b  2   /   c  3   /   etc." style="display:block;width:2.800em;height:4.700em">
 
 so komme ich bei ‘z’ so gut wie immer zu ‘26’.
 
 ### [Ms-122](/ms-122/#37r.3+37v.1+38r.1) <span class="fac">[37r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/37r.webp),[37v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/37v.webp),[38r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/38r.webp)</span>
 
-Es gibt (so) etwas wie: eine Reihe von Wörtern auswendig können. Wann sagt man ich wisse das Gedicht … auswendig? Die Kriterien sind ziemlich kompliziert. Übereinstimmung mit dem gedruckten Texte ist eines. Was müßte geschehen, das mich zweifeln machte, daß ich wirklich das ABC auswendig weiß? Es ist schwer vorzustellen. Aber ich verwende nun das Aufsagen, oder Anschreiben aus dem Gedächtnis, einer Wortfolge als Kriterium der Zahlengleichheit, Mengengleichheit. [I'm much too slick & all I produce is pretty slick. Es hat nicht genug Falten im Gesicht sondern ist oberflächlich & von glatter Stirn. Zugleich macht es fälschlich den Eindruck der Tiefe, denn es ist von Einem geschrieben der sich so gern tief wüßte. Das Gesicht ist zu faltenlos; aber Falten kommen vom _Kummer_, nicht von der Bequemlichkeit. Wer auf dem Kummer schwimmen will, um ja nie unterzutauchen, wie sollte der Tiefe kennen. Mein ganzes Leben (inneres & äußeres) ist darauf angelegt, auf sicherem Boot _auf_ dem Meere, auf der Oberfläche, zu schwimmen. Ich will doch gar nicht zahlen; wie sollte ich erhalten?]
+Es gibt (so) etwas wie: eine Reihe von Wörtern auswendig können. Wann sagt man ich wisse das Gedicht … auswendig? Die Kriterien sind ziemlich kompliziert. Übereinstimmung mit dem gedruckten Texte ist eines. Was müßte geschehen, das mich zweifeln machte, daß ich wirklich das ABC auswendig weiß? Es ist schwer vorzustellen.
+
+Aber ich verwende nun das Aufsagen, oder Anschreiben aus dem Gedächtnis, einer Wortfolge als Kriterium der Zahlengleichheit, Mengengleichheit.
+
+[I'm much too slick & all I produce is pretty slick. Es hat nicht genug Falten im Gesicht sondern ist oberflächlich & von glatter Stirn. Zugleich macht es fälschlich den Eindruck der Tiefe, denn es ist von Einem geschrieben der sich so gern tief wüßte. Das Gesicht ist zu faltenlos; aber Falten kommen vom _Kummer_, nicht von der Bequemlichkeit. Wer auf dem Kummer schwimmen will, um ja nie unterzutauchen, wie sollte der Tiefe kennen. Mein ganzes Leben (inneres & äußeres) ist darauf angelegt, auf sicherem Boot _auf_ dem Meere, auf der Oberfläche, zu schwimmen. Ich will doch gar nicht zahlen; wie sollte ich erhalten?]
 
 ### [Ms-122](/ms-122/#38r.2) <span class="fac">[38r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/38r.webp)</span>
 
@@ -234,7 +244,7 @@ Soll ich nun sagen: Das macht ja alles nichts – die Logik bleibt doch der Grun
 
 ### [Ms-122](/ms-122/#38v.3) <span class="fac">[38v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/38v.webp)</span>
 
-<span class="series-number">16</span> Es ist nicht die Logik, die mich zwingt – möchte ich sagen – einen Satz von der Form (∃) (∃) ⊃ (∃) anzuerkennen, wenn in den ersten beiden Klammern je eine Million Variable ist & in der dritten zwei Millionen. Ich will sagen: die Logik zwänge mich in diesem Falle gar nicht irgend einen Satz anzuerkennen. Etwas _anderes_ zwingt mich so einen Satz als der Logik gemäß anzuerkennen.
+<span class="series-number">16</span> Es ist nicht die Logik, die mich zwingt – möchte ich sagen – einen Satz von der Form (∃   ) (∃   ) ⊃ (∃   ) anzuerkennen, wenn in den ersten beiden Klammern je eine Million Variable ist & in der dritten zwei Millionen. Ich will sagen: die Logik zwänge mich in diesem Falle gar nicht irgend einen Satz anzuerkennen. Etwas _anderes_ zwingt mich so einen Satz als der Logik gemäß anzuerkennen.
 
 ### [Ms-122](/ms-122/#38v.4+39r.1) <span class="fac">[38v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/38v.webp),[39r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/39r.webp)</span>
 
@@ -244,13 +254,17 @@ Die Logik zwingt mich nur, sofern mich der logische Kalkül zwingt.
 
 ### [Ms-122](/ms-122/#39r.2+39v.1) <span class="fac">[39r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/39r.webp),[39v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/39v.webp)</span>
 
-Aber es ist doch dem Kalkül mit 1000000 wesentlich, daß sich diese Zahl muß in eine Summe 1 + 1 + 1… auflösen lassen! Und um sicher zu sein, daß wir die richtige Anzahl von Einsern vor uns haben, können wir ja die Einser numerieren. <img class="math math-inline math-stacked" src="../math/076429499ad59ca3.svg" alt="\stack{1}{1}+" style="width:1.798em;height:1.282em;vertical-align:-0.347em"><img class="math math-inline math-stacked" src="../math/c9e54920dee0749a.svg" alt="\stack{1}{2}+" style="width:1.798em;height:1.282em;vertical-align:-0.347em"><img class="math math-inline math-stacked" src="../math/a42ac52de8f61c49.svg" alt="\stack{1}{3}+" style="width:1.798em;height:1.294em;vertical-align:-0.359em"><img class="math math-inline math-stacked" src="../math/d383c306eae89023.svg" alt="\stack{1}{4}+…\stack{+1}{1000000}" style="width:5.540em;height:1.294em;vertical-align:-0.359em"> Diese Notation wäre ähnlich der: ‘100,000.000,000’, die ja auch das Zahlzeichen übersehbar macht. Und ich kann mir doch denken, jemand hätte große Summen Geldes in Pfennigen in ein Buch eingetragen wo sie etwa als 100-stellige Zahlen erschienen, mit denen ich nun zu rechnen hätte. Ich finge nun damit an, sie mir in eine übersehbare Notation zu übersetzen, würde sie aber doch ‘Zahlzeichen’ nennen, sie als Dokumente von Zahlen behandeln. Ja ich würde es sogar als Dokument einer Zahl ansehen, wenn mir einer sagte N hat soviele Schillinge, als Erbsen in dieses Faß gehen. Anders wieder: “Er hat soviele Schillinge als das Hohelied Buchstaben hat”.
+Aber es ist doch dem Kalkül mit 1000000 wesentlich, daß sich diese Zahl muß in eine Summe 1 + 1 + 1… auflösen lassen! Und um sicher zu sein, daß wir die richtige Anzahl von Einsern vor uns haben, können wir ja die Einser numerieren.
+
+<img class="math math-block math-drawing" src="../math/ms-122-39r-indices.svg" alt="\underset{1}{1}+\underset{2}{1}+\underset{3}{1}+\underset{\underline{4}}{1}+\ldots+\underset{1000000}{1}" style="display:block;width:12.700em;height:2.150em">
+
+Diese Notation wäre ähnlich der: ‘100,000.000,000’, die ja auch das Zahlzeichen übersehbar macht. Und ich kann mir doch denken, jemand hätte große Summen Geldes in Pfennigen in ein Buch eingetragen wo sie etwa als 100-stellige Zahlen erschienen, mit denen ich nun zu rechnen hätte. Ich finge nun damit an, sie mir in eine übersehbare Notation zu übersetzen, würde sie aber doch ‘Zahlzeichen’ nennen, sie als Dokumente von Zahlen behandeln. Ja ich würde es sogar als Dokument einer Zahl ansehen, wenn mir einer sagte N hat soviele Schillinge, als Erbsen in dieses Faß gehen. Anders wieder: “Er hat soviele Schillinge als das Hohelied Buchstaben hat”.
 
 ### [Ms-122](/ms-122/#39v.3) <span class="fac">[39v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/39v.webp)</span>
 
 <span class="series-number">17</span> 29.11.1939
 
-Die Notation ‘<img class="math math-inline math-stacked" src="../math/0c2914ed6b7f2171.svg" alt="{x}&#95;{1},{x}&#95;{2},{x}&#95;{3}…" style="width:4.670em;height:0.646em;vertical-align:-0.164em">’ macht den Ausdruck ‘(∃…)’ zur Gestalt & damit die R-bewiesene Tautologie.
+Die Notation ‘<img class="math math-inline math-stacked" src="../math/122,39v-1.svg" alt="{x}&#95;{1},{x}&#95;{2},{x}&#95;{3}…" style="width:4.670em;height:0.646em;vertical-align:-0.164em">’ macht den Ausdruck ‘(∃…)’ zur Gestalt & damit die R-bewiesene Tautologie.
 
 ### [Ms-122](/ms-122/#39v.4+40r.1) <span class="fac">[39v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/39v.webp),[40r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/40r.webp)</span>
 
@@ -326,7 +340,7 @@ Man könnte sagen: Wenn man sagen kann: “auch wenn uns ein Dämon betrogen hä
 
 <span class="series-number">22</span> 05.12.1939
 
-Der Beweis, könnte man sagen, zeigt nicht bloß, _daß_ es so ist, sondern: _wie_ es so ist. Er zeigt, _wie_ 13 + 14 27 ergeben.
+Der Beweis, könnte man sagen, zeigt nicht bloß, _daß_ es so ist, sondern: _wie_ es so ist. Er zeigt, _wie_ 13 + 14   27 ergeben.
 
 ### [Ms-122](/ms-122/#45r.3) <span class="fac">[45r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/45r.webp)</span>
 
@@ -370,7 +384,7 @@ Der Beweis, könnte man sagen, muß ursprünglich eine Art Experiment sein – w
 
 ### [Ms-122](/ms-122/#47v.2) <span class="fac">[47v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/47v.webp)</span>
 
-Wenn ich 200 Äpfel & 200 Äpfel zusammenschütte & zähle, & es es kommt 400 heraus, so ist das kein Beweis für 200 + 200 = 400. D.h., wir würden dieses Faktum nicht als Paradigma zur Beurteilung aller ähnlichen Situationen verwenden wollen.
+Wenn ich 200 Äpfel & 200 Äpfel zusammenschütte & zähle, & es kommt 400 heraus, so ist das kein Beweis für 200 + 200 = 400. D.h., wir würden dieses Faktum nicht als Paradigma zur Beurteilung aller ähnlichen Situationen verwenden wollen.
 
 ### [Ms-122](/ms-122/#47v.3) <span class="fac">[47v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/47v.webp)</span>
 
@@ -504,7 +518,7 @@ Wenn ich auch den Beweis in einem Archiv der Sprache niedergelegt denke, wer sag
 
 <span class="series-number">30</span> 22.12.1939
 
-Der Beweis bringt mich dazu zu sagen, das _müsse_ sich so verhalten. ‒ ‒ Nun, das versteh ich im Fall eines Euklidischen Beweises oder eines Beweises von “25 × 25 = 625”, aber ist es auch so im Fall eines R.schen Beweises etwa von “⊢ p⊃q ∙ p․⊃․q”? Was heißt hier ‘es _müsse_ sich so verhalten’, im Gegensatz zu ‘es verhält sich so’? Soll ich sagen: “nun ich nehme diesen Ausdruck als Paradigma für alle nichtssagenden Sätze dieser Form an”?
+Der Beweis bringt mich dazu zu sagen, das _müsse_ sich so verhalten. ‒ ‒ Nun, das versteh ich im Fall eines Euklidischen Beweises oder eines Beweises von “25 × 25 = 625”, aber ist es auch so im Fall eines R.schen Beweises etwa von “⊢ p⊃q ∙ p․⊃․⁠q”? Was heißt hier ‘es _müsse_ sich so verhalten’, im Gegensatz zu ‘es verhält sich so’? Soll ich sagen: “nun ich nehme diesen Ausdruck als Paradigma für alle nichtssagenden Sätze dieser Form an”?
 
 ### [Ms-122](/ms-122/#56r.2) <span class="fac">[56r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/56r.webp)</span>
 
@@ -766,7 +780,7 @@ Nun, man könnte doch einfach sagen: Wenn ein Mensch das Rechnen im Dezimalsyste
 
 ### [Ms-122](/ms-122/#86v.2+87r.1) <span class="fac">[86v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/86v.webp),[87r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/87r.webp)</span>
 
-Wie ist es, wenn man ein Beweissystem einem anderen koordiniert? Es gibt dann eine Übersetzungsregel mittels derer man die in <img class="math math-inline math-stacked" src="../math/e5654bbfa8fa1d3d.svg" alt="{S}&#95;{1}" style="width:0.993em;height:0.858em;vertical-align:-0.152em"> bewiesenen Sätze in die in <img class="math math-inline math-stacked" src="../math/e5614bbfa8f63466.svg" alt="{S}&#95;{2}" style="width:0.993em;height:0.858em;vertical-align:-0.152em"> bewiesenen übersetzen kann. Man kann sich doch aber denken, daß einige – oder alle – Beweissysteme der heutigen Mathematik auf solche Weise einem System, etwa dem R.schen zugeordnet wären. So daß alle Beweise, wenn auch umständlich, in diesem System ausgeführt werden könnten. So gäbe es dann nur das eine System – & nicht mehr die vielen Systeme? – Aber es muß sich doch also von dem _einen_ zeigen lassen, daß es sich in den vielen darstellen läßt. – _Ein_ Teil des Systems wird die Eigentümlichkeiten der Trigonometrie besitzen, ein anderer die der Algebra, u.s.w.. Man _kann_ also sagen, daß in diesen Teilen verschiedene Techniken verwendet werden.
+Wie ist es, wenn man ein Beweissystem einem anderen koordiniert? Es gibt dann eine Übersetzungsregel mittels derer man die in <img class="math math-inline math-stacked" src="../math/122,86v-1.svg" alt="{S}&#95;{1}" style="width:0.993em;height:0.858em;vertical-align:-0.152em"> bewiesenen Sätze in die in <img class="math math-inline math-stacked" src="../math/122,86v-2.svg" alt="{S}&#95;{2}" style="width:0.993em;height:0.858em;vertical-align:-0.152em"> bewiesenen übersetzen kann. Man kann sich doch aber denken, daß einige – oder alle – Beweissysteme der heutigen Mathematik auf solche Weise einem System, etwa dem R.schen zugeordnet wären. So daß alle Beweise, wenn auch umständlich, in diesem System ausgeführt werden könnten. So gäbe es dann nur das eine System – & nicht mehr die vielen Systeme? – Aber es muß sich doch also von dem _einen_ zeigen lassen, daß es sich in den vielen darstellen läßt. – _Ein_ Teil des Systems wird die Eigentümlichkeiten der Trigonometrie besitzen, ein anderer die der Algebra, u.s.w.. Man _kann_ also sagen, daß in diesen Teilen verschiedene Techniken verwendet werden.
 
 ### [Ms-122](/ms-122/#87r.2) <span class="fac">[87r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/87r.webp)</span>
 
@@ -782,7 +796,7 @@ Mir scheint, als führten wir, ohne es zu wissen, neue Begriffe in die R.sche Lo
 
 ### [Ms-122](/ms-122/#87v.3+88r.1) <span class="fac">[87v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/87v.webp),[88r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/88r.webp)</span>
 
-Aber wie ist es – : Wenn ich zuerst ‘p⌵q’ & ‘~p’ einführe & einige Tautologien mit ihnen konstruiere – & dann zeige ich (etwa) die Reihe ~p, ~ ~p, ~ ~ ~p, etc. vor & führe eine Notation ein wie <img class="math math-inline math-stacked" src="../math/c54ce289c47d1b22.svg" alt="{{\sim}}^{1}p" style="width:1.695em;height:1.130em;vertical-align:-0.276em">, <img class="math math-inline math-stacked" src="../math/80614e1f6cc36ae1.svg" alt="{{\sim}}^{2}p\;.....{{\sim}}^{10}p\;...." style="width:7.882em;height:1.130em;vertical-align:-0.276em"> . Ich möchte sagen: wir hatten vielleicht an die _Möglichkeit_ so einer Reihenordnung ursprünglich gar nicht gedacht & wir haben nun einen neuen Begriff in unsre Rechnung eingeführt. Hier ist ein ‘neuer Aspekt’.
+Aber wie ist es – : Wenn ich zuerst ‘p⌵q’ & ‘~p’ einführe & einige Tautologien mit ihnen konstruiere – & dann zeige ich (etwa) die Reihe ~p, ~ ~p, ~ ~ ~p, etc. vor & führe eine Notation ein wie <img class="math math-inline math-stacked" src="../math/122,88r-1.svg" alt="{{\sim}}^{1}p" style="width:1.695em;height:1.130em;vertical-align:-0.276em">, <img class="math math-inline math-stacked" src="../math/122,88r-2.svg" alt="{{\sim}}^{2}p\;.....{{\sim}}^{10}p\;...." style="width:7.882em;height:1.130em;vertical-align:-0.276em"> . Ich möchte sagen: wir hatten vielleicht an die _Möglichkeit_ so einer Reihenordnung ursprünglich gar nicht gedacht & wir haben nun einen neuen Begriff in unsre Rechnung eingeführt. Hier ist ein ‘neuer Aspekt’.
 
 ### [Ms-122](/ms-122/#88v.2) <span class="fac">[88v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/88v.webp)</span>
 
@@ -798,7 +812,7 @@ Eine neue _Technik_ wird eingeführt.
 
 ### [Ms-122](/ms-122/#89r.3+89v.1) <span class="fac">[89r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/89r.webp),[89v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/89v.webp)</span>
 
-Man kann es auch so sagen: Wer den Begriff der R.'schen Beweis- & Satzbildung hat, hat damit _nicht_ den Begriff jeder _Reihe_
+Man kann es auch so sagen: Wer den Begriff der R.'schen Beweis- & Satzbildung hat, hat damit _nicht_ den Begriff jeder _Reihe_ R-scher Zeichen.
 
 ### [Ms-122](/ms-122/#89v.2) <span class="fac">[89v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/89v.webp)</span>
 
@@ -818,9 +832,9 @@ Kann man nun, was ich sagen will _so_ ausdrücken: “Wenn wir von Anfang an gel
 
 Angenommen, ich hätte R'sche Beweise der Sätze
 
-<img class="math math-block" src="../math/a9f6a620bf921958.svg" alt="\begin{array}{rcl} {\text{‘}p} &amp; ≡ &amp; {∼∼p\text{’}} \\ {\text{‘}∼p} &amp; ≡ &amp; {∼∼∼p\text{’}} \\ {\text{‘}p} &amp; ≡ &amp; {∼∼∼∼p\text{’}} \end{array}" style="display:block;width:9.939em;height:4.128em">
+<img class="math math-block" src="../math/122,91r-1.svg" alt="\begin{array}{rcl} {\text{‘}p} &amp; ≡ &amp; {∼∼p\text{’}} \\ {\text{‘}∼p} &amp; ≡ &amp; {∼∼∼p\text{’}} \\ {\text{‘}p} &amp; ≡ &amp; {∼∼∼∼p\text{’}} \end{array}" style="display:block;width:9.939em;height:4.128em">
 
-vor mir & fände nun einen abgekürzten Weg, den Satz ‘<img class="math math-inline math-stacked" src="../math/21bb91f14e71ab84.svg" alt="p≡{{\sim}}^{10}p" style="width:3.864em;height:1.130em;vertical-align:-0.276em">’
+vor mir & fände nun einen abgekürzten Weg, den Satz ‘<img class="math math-inline math-stacked" src="../math/122,91r-2.svg" alt="p≡{{\sim}}^{10}p" style="width:3.864em;height:1.130em;vertical-align:-0.276em">’
 
 zu beweisen. Es ist als habe ich eine neue Rechnungsart innerhalb des alten Kalküls gefunden. Worin besteht es, daß sie gefunden wurde?
 
@@ -838,7 +852,7 @@ Offenbar die bloße ‘abgekürzte’, oder _andere_, Schreibweise – ‘16<sup
 
 ### [Ms-122](/ms-122/#92r.2+92v.1+93r.1) <span class="fac">[92r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/92r.webp),[92v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/92v.webp),[93r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/93r.webp)</span>
 
-Wenn ich frage: “Was ist das neue an der ‘neuen Rechnungsart’ des Potenzierens” – so ist das schwer zu sagen. Das Wort ‘neuer Aspekt’ ist vag. Es heißt, wir sehen die Sache jetzt anders an – aber die Frage ist: was ist die wesentliche, die _wichtige_, Äußerung dieses ‘andersAnsehens’? Zuerst will ich sagen: “Es hätte einem nie _auffallen_ brauchen, daß in gewissen Produkten alle Faktoren gleich sind” – oder: “‘Produkt lauter gleicher Faktoren’ ist ein neuer Begriff” – oder: “Das Neue besteht darin, daß wir die Rechnungen anders zusammenfassen”. Beim Potenzieren ist es offenbar das Wesentliche, daß wir auf die _Zahl_ der Faktoren sehen. Es ist doch nicht gesagt, daß wir auf die Zahl der Faktoren je geachtet haben. Es mag uns zum ersten mal auffallen daß es Produkte mit 2, 3, 4 etc. Faktoren gibt, obwohl wir schon lange solche Produkte ausgerechnet haben. Ein neuer Aspekt – aber wieder: Was ist seine _wichtige_ Seite? Wozu benütze ich diesen neuen Aspekt? – Nun vor allem lege ich ihn vielleicht in einer Notation nieder. Ich schreibe also, z.B. statt ‘a × a’ ‘<img class="math math-inline math-stacked" src="../math/c06d2aac30ceaebd.svg" alt="{a}^{2}" style="width:0.881em;height:0.861em;vertical-align:-0.011em">’. Dadurch beziehe ich mich auf die Zahlenreihe (spiele auf sie an), was früher nicht geschehen war. Ich stelle also doch eine neue Verbindung her! – Eine Verbindung – zwischen welchen Dingen? Zwischen der Technik des Zählens von Faktoren & der Technik des Multiplizierens.
+Wenn ich frage: “Was ist das neue an der ‘neuen Rechnungsart’ des Potenzierens” – so ist das schwer zu sagen. Das Wort ‘neuer Aspekt’ ist vag. Es heißt, wir sehen die Sache jetzt anders an – aber die Frage ist: was ist die wesentliche, die _wichtige_, Äußerung dieses ‘anders-Ansehens’? Zuerst will ich sagen: “Es hätte einem nie _auffallen_ brauchen, daß in gewissen Produkten alle Faktoren gleich sind” – oder: “‘Produkt lauter gleicher Faktoren’ ist ein neuer Begriff” – oder: “Das Neue besteht darin, daß wir die Rechnungen anders zusammenfassen”. Beim Potenzieren ist es offenbar das Wesentliche, daß wir auf die _Zahl_ der Faktoren sehen. Es ist doch nicht gesagt, daß wir auf die Zahl der Faktoren je geachtet haben. Es mag uns zum ersten mal auffallen daß es Produkte mit 2, 3, 4 etc. Faktoren gibt, obwohl wir schon lange solche Produkte ausgerechnet haben. Ein neuer Aspekt – aber wieder: Was ist seine _wichtige_ Seite? Wozu benütze ich diesen neuen Aspekt? – Nun vor allem lege ich ihn vielleicht in einer Notation nieder. Ich schreibe also, z.B. statt ‘a × a’ ‘<img class="math math-inline math-stacked" src="../math/122,93r-1.svg" alt="{a}^{2}" style="width:0.881em;height:0.861em;vertical-align:-0.011em">’. Dadurch beziehe ich mich auf die Zahlenreihe (spiele auf sie an), was früher nicht geschehen war. Ich stelle also doch eine neue Verbindung her! – Eine Verbindung – zwischen welchen Dingen? Zwischen der Technik des Zählens von Faktoren & der Technik des Multiplizierens.
 
 ### [Ms-122](/ms-122/#93v.2) <span class="fac">[93v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/93v.webp)</span>
 
@@ -846,7 +860,7 @@ Aber so macht ja jeder Beweis, jede einzelne Rechnung neue Verbindungen!
 
 ### [Ms-122](/ms-122/#93v.3+94r.1) <span class="fac">[93v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/93v.webp),[94r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/94r.webp)</span>
 
-Aber der _gleiche_ Beweis, der zeigt, daß a × a × a × a… = b ist beweist doch auch, daß <img class="math math-inline math-stacked" src="../math/c8e2833270e4e11a.svg" alt="{a}^{n}=b" style="width:2.699em;height:0.744em;vertical-align:-0.011em"> ist; nur, daß wir den Übergang nach der Definition von ‘a<sup>n</sup>’ machen müssen. Aber dieser Übergang ist gerade das Neue. Aber wenn er nur ein Übergang zu dem alten Beweis ist, wie kann er dann wichtig sein?
+Aber der _gleiche_ Beweis, der zeigt, daß a × a × a × a… = b ist beweist doch auch, daß <img class="math math-inline math-stacked" src="../math/122,93v-1.svg" alt="{a}^{n}=b" style="width:2.699em;height:0.744em;vertical-align:-0.011em"> ist; nur, daß wir den Übergang nach der Definition von ‘a<sup>n</sup>’ machen müssen. Aber dieser Übergang ist gerade das Neue. Aber wenn er nur ein Übergang zu dem alten Beweis ist, wie kann er dann wichtig sein?
 
 ### [Ms-122](/ms-122/#94r.2) <span class="fac">[94r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/94r.webp)</span>
 
@@ -1006,7 +1020,7 @@ Warum nennen wir einen Teil des R'schen Kalküls den der Differentialrechnung en
 
 <span class="series-number">57</span> 26.01.1940
 
-Nun muß klar gesagt werden, daß die Rechnungen in der Strichnotation <img class="math math-inline math-stacked" src="../math/862d6552381d3cc1.svg" alt="({S}&#95;{N})" style="width:2.055em;height:0.870em;vertical-align:-0.164em"> normalerweise immer mit denen in der Dezimalnotation übereinstimmen werden. Vielleicht werden wir, um sichere Übereinstimmung zu erzielen, an einem Punkt dazu greifen müssen, die Rechnung mit Strichen von _mehreren_ Leuten nachrechnen zu lassen. Und das Gleiche werden wir bei Rechnungen mit noch höheren Zahlen im Dezimalsystem vornehmen. Aber das zeigt freilich schon: daß nicht die Beweise im Strichsystem die Beweise im Dezimalsystem zwingend machen.
+Nun muß klar gesagt werden, daß die Rechnungen in der Strichnotation <img class="math math-inline math-stacked" src="../math/122,110v-1.svg" alt="({S}&#95;{N})" style="width:2.055em;height:0.870em;vertical-align:-0.164em"> normalerweise immer mit denen in der Dezimalnotation übereinstimmen werden. Vielleicht werden wir, um sichere Übereinstimmung zu erzielen, an einem Punkt dazu greifen müssen, die Rechnung mit Strichen von _mehreren_ Leuten nachrechnen zu lassen. Und das Gleiche werden wir bei Rechnungen mit noch höheren Zahlen im Dezimalsystem vornehmen. Aber das zeigt freilich schon: daß nicht die Beweise im Strichsystem die Beweise im Dezimalsystem zwingend machen.
 
 ### [Ms-122](/ms-122/#111r.2+111v.1) <span class="fac">[111r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/111r.webp),[111v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/111v.webp)</span>
 
@@ -1336,19 +1350,19 @@ manchmal so: <img class="graphic graphic-inline" src="../graphics/117,209-2.svg"
 
 ### [Ms-117](/ms-117/#222.2) <span class="fac">[222\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-117/222.webp)</span>
 
-<span class="series-number">79</span> <img class="math math-block" src="../math/e73ac7f81ea78385.svg" alt="\begin{array}{rcl} {{\sim}f(f)} &amp; = &amp; {\mathrm{\Phi}(f)\hspace{1em}\text{Def}.} \\ {\mathrm{\Phi}(\mathrm{\Phi})} &amp; \overset{∴}{=} &amp; {{\sim}\mathrm{\Phi}(\mathrm{\Phi})} \end{array}\}" style="display:block;width:11.670em;height:2.895em">
+<span class="series-number">79</span> <img class="math math-block" src="../math/ms-117-222-pair.svg" alt="\left.\begin{array}{rcl} {{\sim}f(f)} &amp; = &amp; {\mathrm{\Phi}(f)\hspace{1em}\text{Def}.} \\ {\mathrm{\Phi}(\mathrm{\Phi})} &amp; \overset{∴}{=} &amp; {{\sim}\mathrm{\Phi}(\mathrm{\Phi})} \end{array}\right\}" style="display:block;width:11.964em;height:2.895em">
 
-Die Sätze “Φ(Φ)” & “~Φ(Φ)” scheinen uns einmal das Gleiche & einmal Entgegengesetztes zu sagen. _(Jenachdem wir ihn ansehen_ scheint der Satz “Φ(Φ)” einmal zu sagen, ~ Φ(Φ), einmal das Gegenteil davon. Und zwar sehen wir ihn einmal an als das Substitutionsprodukt
+Die Sätze “Φ(Φ)” & “~Φ(Φ)” scheinen uns einmal das Gleiche & einmal Entgegengesetztes zu sagen. _Jenachdem wir ihn ansehen_ scheint der Satz “Φ(Φ)” einmal zu sagen, ~ Φ(Φ), einmal das Gegenteil davon. Und zwar sehen wir ihn einmal an als das Substitutionsprodukt
 
-<img class="math math-block" src="../math/77cebf229737ac93.svg" alt="\Phi(f)\;\vert\stack{f}{\Phi}" style="display:block;width:3.687em;height:2.124em">
+<img class="math math-block" src="../math/ms-117-222-phi.svg" alt="\Phi(f)\;\left|\begin{smallmatrix} f \\ \Phi \end{smallmatrix}\right." style="display:block;width:3.493em;height:1.437em">
 
 ein andermal als:
 
-<img class="math math-block" src="../math/959e1f40bc29ed88.svg" alt="f(f)\;\vert\stack{f}{\Phi}" style="display:block;width:3.250em;height:2.124em">
+<img class="math math-block" src="../math/ms-117-222-f.svg" alt="f(f)\;\left|\begin{smallmatrix} f \\ \Phi \end{smallmatrix}\right." style="display:block;width:3.238em;height:1.437em">
 
 ### [Ms-117](/ms-117/#222.3+223.1) <span class="fac">[222\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-117/222.webp),[223\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-117/223.webp)</span>
 
-Wir möchten sagen: ‘heteronom ist nicht heteronom; also kann man es, nach der Definition, “heteronom” nennen.’ Und klingt ganz richtig, geht [English?] ganz glatt, & es braucht uns der Widerspruch gar nicht auffallen. Werden wir auf den Widerspruch aufmerksam, so möchten wir zuerst sagen, daß wir mit der Aussage, ξ ist heteronom, in den beiden Fällen nicht dasselbe meinen. Einmal sei es die unabgekürzte Aussage das andremal die nach der Definition abgekürzte. Wir möchten uns dann aus der Sache ziehen, indem wir sagen: <img class="math math-inline math-stacked" src="../math/f9b6af20d8049e5b.svg" alt="\text{“}{\sim}\;\Phi(\Phi)=" style="width:5.400em;height:0.873em;vertical-align:-0.164em"><img class="math math-inline math-stacked" src="../math/8350a0ba9e88040e.svg" alt="{\Phi}&#95;{1}\;(\Phi)\text{”}" style="width:3.763em;height:0.873em;vertical-align:-0.164em">. ← Aber warum sollen wir uns so belügen? Es führen hier wirklich zwei _entgegengesetzte_ Wege – zu dem _Gleichen_. Oder auch: – _es ist ebenso natürlich_, in diesem Falle ‘~Φ(Φ)’ zu sagen, wie ‘Φ(Φ)’. Es ist, der Regel gemäß, ein ebenso natürlicher Ausdruck, zu sagen C liege vom Punkte A rechts, wie, es liege links.
+Wir möchten sagen: ‘heteronom ist nicht heteronom; also kann man es, nach der Definition, “heteronom” nennen.’ Und klingt ganz richtig, geht [English?] ganz glatt, & es braucht uns der Widerspruch gar nicht auffallen. Werden wir auf den Widerspruch aufmerksam, so möchten wir zuerst sagen, daß wir mit der Aussage, ξ ist heteronom, in den beiden Fällen nicht dasselbe meinen. Einmal sei es die unabgekürzte Aussage das andremal die nach der Definition abgekürzte. Wir möchten uns dann aus der Sache ziehen, indem wir sagen: <img class="math math-inline" src="../math/ms-117-222-phi.svg" alt="\text{“}{\sim}\;\Phi(\Phi)={\Phi}&#95;{1}\;(\Phi)\text{”}" style="width:9.162em;height:0.873em;vertical-align:-0.164em">. ← Aber warum sollen wir uns so belügen? Es führen hier wirklich zwei _entgegengesetzte_ Wege – zu dem _Gleichen_. Oder auch: – _es ist ebenso natürlich_, in diesem Falle ‘~Φ(Φ)’ zu sagen, wie ‘Φ(Φ)’. Es ist, der Regel gemäß, ein ebenso natürlicher Ausdruck, zu sagen C liege vom Punkte A rechts, wie, es liege links.
 
 ![](../graphics/117,223.svg)
 

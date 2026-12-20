@@ -204,7 +204,7 @@ Daß der Schauspieler den Kummer darstellen kann, zeigt die Unsicherheit der Evi
 
 Nicht das Verhältnis von Innerem zu Äußerem erklärt die Unsicherheit der Evidenz, sondern umgekehrt wird dies Verhältnis nur als Bild für jene Unsicherheit gebraucht.
 
-### [Ms-173](/ms-173/#43r.3) <span class="fac">[43r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/43r.webp)</span>
+### [Ms-173](/ms-173/#43r.3+43v.1) <span class="fac">[43r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/43r.webp),[43v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/43v.webp)</span>
 
 Man kann ja nicht nur Seelisches auf der Bühne darstellen, es wird uns auch eine Wunde vorgetäuscht, oder ein Berg. Es ist also nicht das alleinige Charakteristikum des Seelischen, daß es sich schauspielern läßt.
 

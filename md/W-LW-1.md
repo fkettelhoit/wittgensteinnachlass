@@ -68,7 +68,7 @@ Erinnre Dich, daß der Konjunktiv keinen Sinn hat, außer im Konditionalsatz. We
 
 ### [Ms-137](/ms-137/#77b.6+78a.1) <span class="fac">[77b\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/77b.webp),[78a\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/78a.webp)</span>
 
-<span class="series-number">14</span> Man fragt sich “Was bedeutet ‘ich fürchte mich’ eigentlich? Was denke ich dabei ?”. Und es kommt natürlich keine Antwort, oder eine die offenbar nicht genügt Die Frage ist: “In welcher Art Zusammenhang steht es?”
+<span class="series-number">14</span> Man fragt sich “Was bedeutet ‘ich fürchte mich’ eigentlich? Was denke ich dabei ?”. Und es kommt natürlich keine Antwort, oder eine die offenbar nicht genügt. Die Frage ist: “In welcher Art Zusammenhang steht es?”
 
 ### [Ms-137](/ms-137/#78a.2) <span class="fac">[78a\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/78a.webp)</span>
 
@@ -76,7 +76,7 @@ Erinnre Dich, daß der Konjunktiv keinen Sinn hat, außer im Konditionalsatz. We
 
 ### [Ms-137](/ms-137/#78a.3) <span class="fac">[78a\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/78a.webp)</span>
 
-<span class="series-number">16</span> Kann nun die Äußerung nicht in verschiedenen Zusammenhängen stehen? die ihr einmal das eine, einmal das anderes Gesicht geben?
+<span class="series-number">16</span> Kann nun die Äußerung nicht in verschiedenen Zusammenhängen stehen? die ihr einmal das eine, einmal das andere Gesicht geben?
 
 ### [Ms-137](/ms-137/#78a.4) <span class="fac">[78a\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/78a.webp)</span>
 
@@ -102,7 +102,7 @@ Erinnre Dich, daß der Konjunktiv keinen Sinn hat, außer im Konditionalsatz. We
 
 ### [Ms-137](/ms-137/#78b.5) <span class="fac">[78b\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/78b.webp)</span>
 
-<span class="series-number">22</span> [→ ] Man fragt sich “Was bedeutet ‘ich fürchte mich’ eigentlich, worauf ziele ich (damit)?” Und es kommt natürlich keine Antwort, oder eine, die nicht genügt. Die Frage ist: “In welcher Art Zusammenhang steht es?”
+<span class="series-number">22</span> [→ Von S. 77<sub>R</sub>] Man fragt sich “Was bedeutet ‘ich fürchte mich’ eigentlich, worauf ziele ich (damit)?” Und es kommt natürlich keine Antwort, oder eine, die nicht genügt. Die Frage ist: “In welcher Art Zusammenhang steht es?”
 
 ### [Ms-137](/ms-137/#78b.6+79a.1) <span class="fac">[78b\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/78b.webp),[79a\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/79a.webp)</span>
 
@@ -122,7 +122,7 @@ Erinnre Dich, daß der Konjunktiv keinen Sinn hat, außer im Konditionalsatz. We
 
 ### [Ms-137](/ms-137/#79a.5) <span class="fac">[79a\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/79a.webp)</span>
 
-<span class="series-number">27</span> Meinen Seelenzustand (der Furcht etwa) beschreiben, das tue ich in einem ganz bestimmten Zusammenhang. (Wie eine bestimmte Handlung nur in einem bestimmten Zusammenhang ein Experiment ist. Ist es denn so erstaunlich, daß ich den gleichen Ausdruck in verschiedenen Spielen verwende? Und manchmal auch gleichsam zwischen den Spielen? “Ich dachte an ihn” & “Ich dachte über ihn nach” bedeutet doch sehr Verschiedenes.
+<span class="series-number">27</span> Meinen Seelenzustand (der Furcht etwa) beschreiben, das tue ich in einem ganz bestimmten Zusammenhang. (Wie eine bestimmte Handlung nur in einem bestimmten Zusammenhang ein Experiment ist.) Ist es denn so erstaunlich, daß ich den gleichen Ausdruck in verschiedenen Spielen verwende? Und manchmal auch gleichsam zwischen den Spielen? “Ich dachte an ihn” & “Ich dachte über ihn nach” bedeutet doch sehr Verschiedenes.
 
 ### [Ms-137](/ms-137/#79a.6) <span class="fac">[79a\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/79a.webp)</span>
 
@@ -184,7 +184,7 @@ Und willst Du mir sagen, er spürt das nicht? Wie _weiß_ er's denn sonst? – A
 
 ### [Ms-137](/ms-137/#80b.3) <span class="fac">[80b\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/80b.webp)</span>
 
-<span class="series-number">41</span> [→ ] Wir lernen das Wort “denken” gebrauchen _unter bestimmten Umständen_. Sind die Umstände andere, so wissen wir's nicht zu gebrauchen. – Darum müssen wir aber jene Umstände nicht beschreiben können.
+<span class="series-number">41</span> [→ Zu Ts. S. 652] Wir lernen das Wort “denken” gebrauchen _unter bestimmten Umständen_. Sind die Umstände andere, so wissen wir's nicht zu gebrauchen. – Darum müssen wir aber jene Umstände nicht beschreiben können.
 
 ### [Ms-137](/ms-137/#80b.4) <span class="fac">[80b\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/80b.webp)</span>
 
@@ -202,7 +202,7 @@ Und willst Du mir sagen, er spürt das nicht? Wie _weiß_ er's denn sonst? – A
 
 ### [Ms-137](/ms-137/#81a.3) <span class="fac">[81a\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/81a.webp)</span>
 
-<span class="series-number">45</span> Das Problem ist doch dies: Der Schrei, den man keine Beschreibung nennen kann, der primitiver ist als jede Beschreibung, tut gleichwohl den Dienst einer Beschreibung des Seelenzustands
+<span class="series-number">45</span> Das Problem ist doch dies: Der Schrei, den man keine Beschreibung nennen kann, der primitiver ist als jede Beschreibung, tut gleichwohl den Dienst einer Beschreibung des Seelenzustands.
 
 ### [Ms-137](/ms-137/#81a.4) <span class="fac">[81a\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/81a.webp)</span>
 
@@ -232,7 +232,7 @@ Wer schreien kann, der kann damit noch nicht einem etwas im Gespräch mitteilen.
 
 ### [Ms-137](/ms-137/#82a.2) <span class="fac">[82a\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/82a.webp)</span>
 
-<span class="series-number">52</span> [→ ] Wenn ein feines Aufhorchen mir zeigt, daß ich in jenem Spiel das Wort “weiche” bald _so_, bald _so_ erlebe, – zeigt es mir nicht auch, daß ich, im Zusammenhang eines ganzen Satzes, den ich verstehe & in irgend einem Sinne erlebe, jenes Wort selbst oft gar nicht erlebe
+<span class="series-number">52</span> Wenn ein feines Aufhorchen mir zeigt, daß ich in jenem Spiel das Wort “weiche” bald _so_, bald _so_ erlebe, – zeigt es mir nicht auch, daß ich, im Zusammenhang eines ganzen Satzes, den ich verstehe & in irgend einem Sinne erlebe, jenes Wort selbst oft gar nicht erlebe?
 
 ### [Ms-137](/ms-137/#82a.3) <span class="fac">[82a\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/82a.webp)</span>
 
@@ -274,7 +274,7 @@ Es ist als stellte man in einem Buch über reine Mathematik eine Frage der Physi
 
 ### [Ms-137](/ms-137/#83a.1) <span class="fac">[83a\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/83a.webp)</span>
 
-<span class="series-number">61</span> [→ ] Es ist ja nicht, als würden da zwei Dinge hartnäckig mit demselben Wort bezeichnet, & man fragte: Warum tut man das, wenn sie _wirklich_ verschieden sind? – Der neue Gebrauch besteht ja gerade darin, daß der alte Ausdruck in einer neuen Situation verwendet wird; nicht zur Bezeichnung für etwas neues.
+<span class="series-number">61</span> [→ Zum letzten Satz auf S. 82 v.] Es ist ja nicht, als würden da zwei Dinge hartnäckig mit demselben Wort bezeichnet, & man fragte: Warum tut man das, wenn sie _wirklich_ verschieden sind? – Der neue Gebrauch besteht ja gerade darin, daß der alte Ausdruck in einer neuen Situation verwendet wird; nicht zur Bezeichnung für etwas neues.
 
 ### [Ms-137](/ms-137/#83a.2) <span class="fac">[83a\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/83a.webp)</span>
 
@@ -300,7 +300,7 @@ Aber was nenne ich denn so? – Ein Erlebnis? Und welches Erlebnis? Kann ich's d
 
 <span class="series-number">66</span> 29.10.1948
 
-[→ ] Nenn es einen Traum!
+[→ Zum obersten Satz S. 82 r.] Nenn es einen Traum!
 
 ### [Ms-137](/ms-137/#83b.3) <span class="fac">[83b\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/83b.webp)</span>
 
@@ -316,11 +316,11 @@ Aber was nenne ich denn so? – Ein Erlebnis? Und welches Erlebnis? Kann ich's d
 
 “Schubert” – Es ist, als ob der Name ein Eigenschaftswort wäre.
 
-[→ ] Man kann ja auch nicht sagen: “Sieh, was alles ‘_paßt_’. Es paßt auch z.B. der Name zum Träger.” [→ ] Ein Anbau wäre doch eine Erweiterung; & eine Erweiterung ist ja hier gerade _nicht_. Denn man nennt ja nicht ein ‘Zusammenpassen’, was _eigentlich_ kein Zusammenpassen ist. Als dehnte man nur diesen Begriff aus. Sondern es liegt hier gleichsam eine _Täuschung_ vor, eine Spiegelung. Wir glauben zu sehen, was nicht da ist. Aber es ist nur _gleichsam_ so. – Wir wissen sehr wohl, daß der Name “Schubert” zu seinem Träger & zu Schuberts Werken in keiner Beziehung des Passens steht; & doch sind wir unter einem Zwang, uns so auszudrücken.
+[→ Zu Ts. S. 667 unten] Man kann ja auch nicht sagen: “Sieh, was alles ‘_paßt_’. Es paßt auch z.B. der Name zum Träger.” [→ Von Ts. S. 667 v.] Ein Anbau wäre doch eine Erweiterung; & eine Erweiterung ist ja hier gerade _nicht_. Denn man nennt ja nicht ein ‘Zusammenpassen’, was _eigentlich_ kein Zusammenpassen ist. Als dehnte man nur diesen Begriff aus. Sondern es liegt hier gleichsam eine _Täuschung_ vor, eine Spiegelung. Wir glauben zu sehen, was nicht da ist. Aber es ist nur _gleichsam_ so. – Wir wissen sehr wohl, daß der Name “Schubert” zu seinem Träger & zu Schuberts Werken in keiner Beziehung des Passens steht; & doch sind wir unter einem Zwang, uns so auszudrücken.
 
 ### [Ms-137](/ms-137/#83b.6+84a.1) <span class="fac">[83b\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/83b.webp),[84a\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/84a.webp)</span>
 
-<span class="series-number">70</span> Man sieht etwas unter dem Bild, unter dem Begriff, des Passens. Ich kann doch Eins als Variation eines Andern sehen. Und nun könnte im äußersten Fall doch das was ich _als_ Variation sehe mit dem, als dessen Variation ich's sehe, gar keine Ähnlichkeit mehr haben. – Sagen wir's so: Erst ist _diese_ Figur eine einfache Projektion _jener_. Dann krümmen sich die Projektionsstrahlen etwas; aber es ist für mich doch noch eine Projektion. Endlich verbiegen sie sich bis zur Unkenntlichkeit, aber für mich ist das noch immer die Projektion (Wie Manche im Alten immer noch den Jungen sehen, im völlig veränderten Menschen immer noch den frühern.) Es ist vielleicht seltsam den Fall des Personennamens damit in Zusammenhang zu bringen. Aber man kann einen Zusammenhang machen. Nämlich den: Man _sehe_ eben den Personennamen als Bildnis.
+<span class="series-number">70</span> Man sieht etwas unter dem Bild, unter dem Begriff, des Passens. Ich kann doch Eins als Variation eines Andern sehen. Und nun könnte im äußersten Fall doch das was ich _als_ Variation sehe mit dem, als dessen Variation ich's sehe, gar keine Ähnlichkeit mehr haben. – Sagen wir's so: Erst ist _diese_ Figur eine einfache Projektion _jener_. Dann krümmen sich die Projektionsstrahlen etwas; aber es ist für mich doch noch eine Projektion. Endlich verbiegen sie sich bis zur Unkenntlichkeit, aber für mich ist das noch immer die Projektion. (Wie Manche im Alten immer noch den Jungen sehen, im völlig veränderten Menschen immer noch den frühern.) Es ist vielleicht seltsam den Fall des Personennamens damit in Zusammenhang zu bringen. Aber man kann einen Zusammenhang machen. Nämlich den: Man _sehe_ eben den Personennamen als Bildnis.
 
 ### [Ms-137](/ms-137/#84a.2) <span class="fac">[84a\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/84a.webp)</span>
 
@@ -366,7 +366,7 @@ Man kann freilich erklären: Zusammenpassen & Assoziation im Gebrauch gehen oft 
 
 ### [Ms-137](/ms-137/#85a.3) <span class="fac">[85a\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/85a.webp)</span>
 
-<span class="series-number">78</span> [→ ] Aber es bleibt dann die Frage, warum wir bei jenem _Spiel_ des Meinens auch von einem ‘_Meinen_’ reden. Die Frage gehört (gar) nicht her. Wir gebrauchen (hier) das Wort: weil es _diese_ Bedeutung hat. Kein anderes, keine andere Bedeutung täte es für uns. Es ist die Tatsache hinzunehmen.
+<span class="series-number">78</span> [→ Von S. 82 v. unten] Aber es bleibt dann die Frage, warum wir bei jenem _Spiel_ des Meinens auch von einem ‘_Meinen_’ reden. Die Frage gehört (gar) nicht her. Wir gebrauchen (hier) das Wort: weil es _diese_ Bedeutung hat. Kein anderes, keine andere Bedeutung täte es für uns. Es ist die Tatsache hinzunehmen.
 
 ### [Ms-137](/ms-137/#85a.4) <span class="fac">[85a\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/85a.webp)</span>
 
@@ -422,7 +422,7 @@ Aber wird nun das Wort in zwei Bedeutungen gebraucht? Nein. (Sonst wären wir ja
 
 ### [Ms-137](/ms-137/#86b.5) <span class="fac">[86b\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/86b.webp)</span>
 
-<span class="series-number">91</span> “Hast Du, wie Du das Wort sagtest, _das_ gemeint?” – Nein, ich hatte eigentlich an … gedacht.” – Ist das ein Erlebnis? Nein. Ein Erlebnis hätte nicht das gleiche Interesse. Es könnte dem Psychologen zum Erforschen der _unbewußten_ Absicht dienen.
+<span class="series-number">91</span> “Hast Du, wie Du das Wort sagtest, _das_ gemeint?” – “Nein, ich hatte eigentlich an … gedacht.” – Ist das ein Erlebnis? Nein. Ein Erlebnis hätte nicht das gleiche Interesse. Es könnte dem Psychologen zum Erforschen der _unbewußten_ Absicht dienen.
 
 ### [Ms-137](/ms-137/#86b.4) <span class="fac">[86b\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/86b.webp)</span>
 
@@ -434,7 +434,7 @@ Aber wird nun das Wort in zwei Bedeutungen gebraucht? Nein. (Sonst wären wir ja
 
 ### [Ms-137](/ms-137/#87a.2) <span class="fac">[87a\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/87a.webp)</span>
 
-<span class="series-number">94</span> Aber was ist der Keim? – Das Erlebnis zur Zeit des Sprechens. (Also z.B. eine Vorstellung – wie sie ja freilich oft vorhanden ist.) Aber es ist doch nicht, seiner Natur nach, der Keim. Noch wird etwas durch die spätere Entwicklung zum Keim. So bleibt also nur, daß sich das Bild vom Keim uns aufdrängt. (Ganz natürlich; denn wir wollen im Erlebnis
+<span class="series-number">94</span> Aber was ist der Keim? – Das Erlebnis zur Zeit des Sprechens. (Also z.B. eine Vorstellung – wie sie ja freilich oft vorhanden ist.) Aber es ist doch nicht, seiner Natur nach, der Keim. Noch wird etwas durch die spätere Entwicklung zum Keim. So bleibt also nur, daß sich das Bild vom Keim uns aufdrängt. (Ganz natürlich; denn wir wollen im Erlebnis den Kern der Sache sehen.)
 
 ### [Ms-137](/ms-137/#87a.3) <span class="fac">[87a\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/87a.webp)</span>
 
@@ -576,7 +576,7 @@ Philosophie ist nicht Beschreibung des Sprachgebrauchs, & doch kann man sie durc
 
 ### [Ms-137](/ms-137/#90a.4) <span class="fac">[90a\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/90a.webp)</span>
 
-<span class="series-number">127</span> “Ich meine, als ich ‘Bank’ sagte, natürlich die Bank, auf die Du gehen sollst.” Mußte ein Bedeutungserlebnis das Wort begleiten? (Unsinn!) – Warum aber dann, wenn ich – gegen den Zusammenhang – an unsre Gartenbank dabei dachte?
+<span class="series-number">127</span> “Ich meinte, als ich ‘Bank’ sagte, natürlich die Bank, auf die Du gehen sollst.” Mußte ein Bedeutungserlebnis das Wort begleiten? (Unsinn!) – Warum aber dann, wenn ich – gegen den Zusammenhang – an unsre Gartenbank dabei dachte?
 
 ### [Ms-137](/ms-137/#90a.5) <span class="fac">[90a\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/90a.webp)</span>
 
@@ -594,7 +594,7 @@ Ich bin bei dem Wort in _dieser_ Richtung gegangen. (Es ist also, als ob man die
 
 ### [Ms-137](/ms-137/#90b.3) <span class="fac">[90b\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/90b.webp)</span>
 
-<span class="series-number">131</span> Das Sprachspiel “Ich meine (oder meinte) _das_” (nachträgliche Worterklärung) ist ein ganz anderes als das Sprachspiel ich dachte dabei an ‥‥” Dies ist verwandt mit: “Es erinnerte mich an ‥‥”.
+<span class="series-number">131</span> Das Sprachspiel “Ich meine (oder meinte) _das_” (nachträgliche Worterklärung) ist ein ganz anderes als das Sprachspiel “Ich dachte dabei an ‥‥”. Dies ist verwandt mit: “Es erinnerte mich an ‥‥”.
 
 ### [Ms-137](/ms-137/#90b.4) <span class="fac">[90b\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/90b.webp)</span>
 
@@ -632,7 +632,7 @@ Ich konnte freilich ein für diesen Zweck festgesetztes Zeichen verwenden.
 
 ### [Ms-137](/ms-137/#91a.6) <span class="fac">[91a\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/91a.webp)</span>
 
-<span class="series-number">139</span> [→ ] “_Diese_ Zahl ist die folgerechte Fortsetzung dieser Reihe” Mittels dieses Ausdrucks kann ich einen dazu bringen, daß er in Zukunft das & das die “folgerechte Fortsetzung” nennt. Was ‘das & das’ ist, kann ich nur an Beispielen zeigen. – D.h., ich kann ihn eine Reihe (Grundreihe) fortsetzen lehren, einen Ausdruck für das Gesetz der Reihe zu verwenden, vielmehr als ein Substrat für die Verwendung algebraischer Regeln, oder was ihnen ähnlich ist.
+<span class="series-number">139</span> [→ Zu Ts. S. 708/4] “_Diese_ Zahl ist die folgerechte Fortsetzung dieser Reihe” Mittels dieses Ausdrucks kann ich einen dazu bringen, daß er in Zukunft das & das die “folgerechte Fortsetzung” nennt. Was ‘das & das’ ist, kann ich nur an Beispielen zeigen. – D.h., ich kann ihn eine Reihe (Grundreihe) fortsetzen lehren, einen Ausdruck für das Gesetz der Reihe zu verwenden, vielmehr als ein Substrat für die Verwendung algebraischer Regeln, oder was ihnen ähnlich ist.
 
 ### [Ms-137](/ms-137/#91b.1) <span class="fac">[91b\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/91b.webp)</span>
 
@@ -664,9 +664,11 @@ Man könnte das so ausdrücken: Es ist nicht so, aber ich _muß_ es glauben.
 
 ### [Ms-137](/ms-137/#92a.3) <span class="fac">[92a\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/92a.webp)</span>
 
-<span class="series-number">146</span> ---
+---
 
-09.11.1948 Wenn ich sage: “Schau! in diesem Bild ist _diese_ Figur enthalten.” – mache ich eine geometrische Bemerkung? – Ist ‘dieses Bild’ nicht das, wovon _dies_ die genaue Kopie ist? was mit den Worten ‥‥ zu beschreiben wäre? Hätte es also Sinn, zu sagen, es enthalte jene Figur _jetzt_? oder _habe_ sie enthalten? – Meine Bemerkung ist also zeitlos, & man kann sie “geometrisch” nennen.
+09.11.1948
+
+<span class="series-number">146</span> Wenn ich sage: “Schau! in diesem Bild ist _diese_ Figur enthalten.” – mache ich eine geometrische Bemerkung? – Ist ‘dieses Bild’ nicht das, wovon _dies_ die genaue Kopie ist? was mit den Worten ‥‥ zu beschreiben wäre? Hätte es also Sinn, zu sagen, es enthalte jene Figur _jetzt_? oder _habe_ sie enthalten? – Meine Bemerkung ist also zeitlos, & man kann sie “geometrisch” nennen.
 
 ### [Ms-137](/ms-137/#92a.4) <span class="fac">[92a\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/92a.webp)</span>
 
@@ -732,11 +734,11 @@ Man könnte das so ausdrücken: Es ist nicht so, aber ich _muß_ es glauben.
 
 ### [Ms-137](/ms-137/#94a.4) <span class="fac">[94a\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/94a.webp)</span>
 
-Der Satz ist unzeitlich, wenn ich für “Sie sahen ein Ähnlichkeit” nicht setzen darf “Sie haben jetzt eine Ähnlichkeit”.
+<span class="series-number">162</span> Der Satz ist unzeitlich, wenn ich für “Sie sahen ein Ähnlichkeit” nicht setzen darf “Sie haben jetzt eine Ähnlichkeit”.
 
 ### [Ms-137](/ms-137/#94a.6) <span class="fac">[94a\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/94a.webp)</span>
 
-<span class="series-number">162</span> Aber wenn ich ihn bei einer bestimmten Gelegenheit ausspreche, ist da immer klar, ob ich die Ersetzung zulassen wollte, oder nicht? Muß ich mir's überlegt haben?
+Aber wenn ich ihn bei einer bestimmten Gelegenheit ausspreche, ist da immer klar, ob ich die Ersetzung zulassen wollte, oder nicht? Muß ich mir's überlegt haben?
 
 ### [Ms-137](/ms-137/#94a.5) <span class="fac">[94a\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/94a.webp)</span>
 
@@ -782,7 +784,7 @@ Der Satz ist unzeitlich, wenn ich für “Sie sahen ein Ähnlichkeit” nicht se
 
 ### [Ms-137](/ms-137/#95a.4) <span class="fac">[95a\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/95a.webp)</span>
 
-<span class="series-number">173</span> Und man kann da die Frage stellen: Wenn Einer sagt “Jetzt ist es _eine_ Ente – – – jetzt ist es ein Hase!” – was geschah denn da zuerst? Er hatte ja den Wechsel da noch nicht erlebt, & doch sagt er schon “_Jetzt_ ist es …”. Es _‘geschah’_ eben nichts; aber er spielte schon jenes Spiel. Du müßtest nach etwas suchen, was das Seherlebnis bei den Worten “Jetzt ist es eine Ente” von dem Seherlebnis bei den Worten “Das ist eine Ente” (wenn Einer gar nichts von Aspekten weiß) unterscheidet. Und natürlich ist nichts zu finden. Denn was soll ich sagen? – _wann_ geht das Erlebnis, das mich interessiert, bei den Worten “Jetzt ‥‥‥ jetzt ‥‥‥” vor sich? (Haben wir hier _zwei_ außerordentliche Erlebnisse? oder _drei_?
+<span class="series-number">173</span> Und man kann da die Frage stellen: Wenn Einer sagt “Jetzt ist es _eine_ Ente – – – jetzt ist es ein Hase!” – was geschah denn da zuerst? Er hatte ja den Wechsel da noch nicht erlebt, & doch sagt er schon “_Jetzt_ ist es …”. Es _‘geschah’_ eben nichts; aber er spielte schon jenes Spiel. Du müßtest nach etwas suchen, was das Seherlebnis bei den Worten “Jetzt ist es eine Ente” von dem Seherlebnis bei den Worten “Das ist eine Ente” (wenn Einer gar nichts von Aspekten weiß) unterscheidet. Und natürlich ist nichts zu finden. Denn was soll ich sagen? – _wann_ geht das Erlebnis, das mich interessiert, bei den Worten “Jetzt ‥‥‥ jetzt ‥‥‥” vor sich? (Haben wir hier _zwei_ außerordentliche Erlebnisse? oder _drei_?)
 
 ### [Ms-137](/ms-137/#95a.5) <span class="fac">[95a\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/95a.webp)</span>
 
@@ -812,7 +814,7 @@ Der Satz ist unzeitlich, wenn ich für “Sie sahen ein Ähnlichkeit” nicht se
 
 <span class="series-number">180</span> 13.11.1948
 
-[→ ] Zwei Verwendungen des Berichts “Ich sehe ‥‥” – Das eine Sprachspiel: Der Beobachter meldet, was er von seinem Posten sieht. – Das andere: Die gleichen Gegenstände werden von Mehreren betrachtet; Einer sagt: “Ich sehe eine Ähnlichkeit zwischen ihnen”. Im ersten Sprachspiel hätte die Meldung z.B. sein können “Ich sehe zwei Leute, die einander ähnlich sind, wie Vater & Sohn.” Das ist eine weit unvollständigere Beschreibung, als z.B. die durch eine genaue Zeichnung es wäre. Aber jemand könnte diese vollständigere Beschreibung geben & doch die Ähnlichkeit nicht bemerken. Und ein Anderer könnte die Zeichnung dieses sehen & die Ähnlichkeit in ihr entdecken.
+[→ Zu Ts. S. 740] Zwei Verwendungen des Berichts “Ich sehe ‥‥” – Das eine Sprachspiel: Der Beobachter meldet, was er von seinem Posten sieht. – Das andere: Die gleichen Gegenstände werden von Mehreren betrachtet; Einer sagt: “Ich sehe eine Ähnlichkeit zwischen ihnen”. Im ersten Sprachspiel hätte die Meldung z.B. sein können “Ich sehe zwei Leute, die einander ähnlich sind, wie Vater & Sohn.” Das ist eine weit unvollständigere Beschreibung, als z.B. die durch eine genaue Zeichnung es wäre. Aber jemand könnte diese vollständigere Beschreibung geben & doch die Ähnlichkeit nicht bemerken. Und ein Anderer könnte die Zeichnung dieses sehen & die Ähnlichkeit in ihr entdecken.
 
 ### [Ms-137](/ms-137/#96a.2) <span class="fac">[96a\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/96a.webp)</span>
 
@@ -854,7 +856,7 @@ Der Satz ist unzeitlich, wenn ich für “Sie sahen ein Ähnlichkeit” nicht se
 
 <span class="series-number">190</span> 14.11.1948
 
-[→ ] Wenn ein Löwe sprechen könnte, wir könnten ihn nicht verstehen.
+[→ Zu S. 742 Ts.] Wenn ein Löwe sprechen könnte, wir könnten ihn nicht verstehen.
 
 ### [Ms-137](/ms-137/#97a.1) <span class="fac">[97a\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/97a.webp)</span>
 
@@ -898,7 +900,7 @@ Wer gegen ein mathematisches Resultat mißtrauisch ist, der wird die _Rechnung_ 
 
 <span class="series-number">200</span> 16.11.1948
 
-[→ ] Aber wie weiß ich, was ich täte, _wenn_ …? Vielleicht, wenn ich auf die Straße hinaus träte & fände Alles anders, als ich es _je_ gesehen habe, täte ich ganz lustig mit. Benähme mich also auch ganz anders, als ich mich je benommen habe. Und doch ist etwas Wichtiges an meiner Bemerkung.
+[→ Zu Ts. S. 750] Aber wie weiß ich, was ich täte, _wenn_ …? Vielleicht, wenn ich auf die Straße hinaus träte & fände Alles anders, als ich es _je_ gesehen habe, täte ich ganz lustig mit. Benähme mich also auch ganz anders, als ich mich je benommen habe. Und doch ist etwas Wichtiges an meiner Bemerkung.
 
 ### [Ms-137](/ms-137/#97b.6) <span class="fac">[97b\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/97b.webp)</span>
 
@@ -932,11 +934,15 @@ Und wie konnte ihnen denn der Unterschied nicht zum Bewußtsein kommen, wenn sie
 
 ### [Ms-137](/ms-137/#99a.3) <span class="fac">[99a\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/99a.webp)</span>
 
-<span class="series-number">206</span> [→ ] 18.11.1948 “Bezieht sich ein Begriff auf eine bestimmte Lebensschablone, so muß in ihm eine Unbestimmtheit liegen.” Dabei denke ich so: wir hätten auf einem Streifen ein regelmäßig fortlaufendes Bandmuster & _auf_ diesem Muster als einem Grund eine unregelmäßige Zeichnung oder Malerei die wir mit Beziehung auf das Muster beschreiben da uns diese Beziehung das Wichtige ist. Wenn das Muster liefe: a b c a b c a b c etc., so hätte ich z.B. einen besonderen Begriff dafür, daß etwas Rotes auf ein _c_ fällt & etwas Grünes auf das nächste _b_. Wenn nun einmal Anomalien in dem Muster auftreten, so werde ich im Zweifel darüber sein, welches Urteil zu fällen ist. Aber könnte dafür in meiner Instruktion nichts vorgesehen sein? Oder _nehme ich eben an_, daß bei der Abrichtung, die uns den Begriff beibringt, das besondere Muster Voraussetzung war & selbst nie beschrieben wurde?
+[→ Zu Ts. S. 759]
+
+18.11.1948
+
+<span class="series-number">206</span> “Bezieht sich ein Begriff auf eine bestimmte Lebensschablone, so muß in ihm eine Unbestimmtheit liegen.” Dabei denke ich so: wir hätten auf einem Streifen ein regelmäßig fortlaufendes Bandmuster & _auf_ diesem Muster als einem Grund eine unregelmäßige Zeichnung oder Malerei die wir mit Beziehung auf das Muster beschreiben da uns diese Beziehung das Wichtige ist. Wenn das Muster liefe: a b c a b c a b c etc., so hätte ich z.B. einen besonderen Begriff dafür, daß etwas Rotes auf ein _c_ fällt & etwas Grünes auf das nächste _b_. Wenn nun einmal Anomalien in dem Muster auftreten, so werde ich im Zweifel darüber sein, welches Urteil zu fällen ist. Aber könnte dafür in meiner Instruktion nichts vorgesehen sein? Oder _nehme ich eben an_, daß bei der Abrichtung, die uns den Begriff beibringt, das besondere Muster Voraussetzung war & selbst nie beschrieben wurde?
 
 ### [Ms-137](/ms-137/#99a.4) <span class="fac">[99a\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/99a.webp)</span>
 
-<span class="series-number">207</span> [→ ] Wenn die Farben in der Welt des Menschen eine andere Rolle spielten, als in der unsern, welche Folgen hätte das für die Farbbegriffe? Das ist eigentlich eine naturwissenschaftliche Frage, & eine solche will ich nicht stellen. Eher die: Welche Folgen kämen uns plausibel vor? Welche Folgen würden uns nicht überraschen?
+<span class="series-number">207</span> [→ Zu Ts. S. 760] Wenn die Farben in der Welt des Menschen eine andere Rolle spielten, als in der unsern, welche Folgen hätte das für die Farbbegriffe? Das ist eigentlich eine naturwissenschaftliche Frage, & eine solche will ich nicht stellen. Eher die: Welche Folgen kämen uns plausibel vor? Welche Folgen würden uns nicht überraschen?
 
 ### [Ms-137](/ms-137/#99b.1) <span class="fac">[99b\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/99b.webp)</span>
 
@@ -964,7 +970,7 @@ Und wie konnte ihnen denn der Unterschied nicht zum Bewußtsein kommen, wenn sie
 
 ### [Ms-137](/ms-137/#100a.6+100b.1) <span class="fac">[100a\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/100a.webp),[100b\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/100b.webp)</span>
 
-<span class="series-number">214</span> “Das _Licht_ ist weiß. Farben sind schon ein Schatten.” – Aber ist denn wirklich alles ‘Licht’ weiß? Gibt die Lampe nicht Licht? – Woher dann dieser erste Satz, der doch so einleuchtend klingt? Und warum klingt er einleuchtend?) – Das Hellste nennen wir immer das Weiße. Ist von zwei Farben eine die hellere, so kann nur sie die weiße sein. Und Helligkeit & Licht sind hier gleichgesetzt.
+<span class="series-number">214</span> “Das _Licht_ ist weiß. Farben sind schon ein Schatten.” – Aber ist denn wirklich alles ‘Licht’ weiß? Gibt die Lampe nicht Licht? – Woher dann dieser erste Satz, der doch so einleuchtend klingt? (Und warum klingt er einleuchtend?) – Das Hellste nennen wir immer das Weiße. Ist von zwei Farben eine die hellere, so kann nur sie die weiße sein. Und Helligkeit & Licht sind hier gleichgesetzt.
 
 ### [Ms-137](/ms-137/#100b.2) <span class="fac">[100b\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/100b.webp)</span>
 
@@ -1066,7 +1072,7 @@ Und wie konnte ihnen denn der Unterschied nicht zum Bewußtsein kommen, wenn sie
 
 ### [Ms-137](/ms-137/#102b.3) <span class="fac">[102b\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/102b.webp)</span>
 
-<span class="series-number">239</span> Wir alle kennen die Frage des Doktors “Hat er Schmerzen”; auch die Unsicherheit ob der Narkotisierte, welcher stöhnt, Schmerz empfindet; aber die philosophische Frage, ob der Andre (etwas) empfindet, ist von ganz anderer Art; : es ist nicht der Zweifel im bestimmten Fall auf jeden Einzelnen angewandt. [Die Pointe dieses Satzes ist nicht herausgekommen.]
+<span class="series-number">239</span> Wir alle kennen die Frage des Doktors “Hat er Schmerzen”; auch die Unsicherheit ob der Narkotisierte, welcher stöhnt, Schmerz empfindet; aber die philosophische Frage, ob der Andre (etwas) empfindet, ist von ganz anderer Art: es ist nicht der Zweifel im bestimmten Fall auf jeden Einzelnen angewandt. [Die Pointe dieses Satzes ist nicht herausgekommen.]
 
 ### [Ms-137](/ms-137/#102b.4) <span class="fac">[102b\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/102b.webp)</span>
 
@@ -1122,7 +1128,7 @@ Glauben, der & der habe keine Schmerzen, weil er keine äußert, – oder weil e
 
 <span class="series-number">252</span> 22.11.1948
 
-[→ ] “Konnte er sich nicht verstellen?” – Aber könnte er sich nicht nur _einbilden_, er verstellte sich? (Wäre dies nicht denkbar? & auf die Denkbarkeit kommt es uns hier an, nicht auf die Wahrscheinlichkeit.) Verstellung ist ja eben nur ein besonderer Fall; nur unter besondern Umständen können wir ein Benehmen als Verstellung deuten.
+[→ Ts. S. 751] “Konnte er sich nicht verstellen?” – Aber könnte er sich nicht nur _einbilden_, er verstellte sich? (Wäre dies nicht denkbar? & auf die Denkbarkeit kommt es uns hier an, nicht auf die Wahrscheinlichkeit.) Verstellung ist ja eben nur ein besonderer Fall; nur unter besondern Umständen können wir ein Benehmen als Verstellung deuten.
 
 ### [Ms-137](/ms-137/#104a.7+104b.1) <span class="fac">[104a\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/104a.webp),[104b\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/104b.webp)</span>
 
@@ -1246,7 +1252,7 @@ Was willst Du mit der Entscheidung, das Wort habe nur eine, oder nicht nur eine,
 
 ### [Ms-137](/ms-137/#107a.2) <span class="fac">[107a\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/107a.webp)</span>
 
-<span class="series-number">280</span> Sagst Du, es hat zwei Bedeutungen, so mußt Du sie nun durch eine Erklärung trennen. (Das kann verschiedenen Zweck haben.
+<span class="series-number">280</span> Sagst Du, es hat zwei Bedeutungen, so mußt Du sie nun durch eine Erklärung trennen. (Das kann verschiedenen Zweck haben.)
 
 ### [Ms-137](/ms-137/#107a.3) <span class="fac">[107a\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/107a.webp)</span>
 
@@ -1334,7 +1340,7 @@ Aber nun vergleicht er auch seine Sprache mit der primitiven, die Einer lernt, d
 
 <span class="series-number">301</span> Und wir könnten nun in unsre Sprachbeschreibung einen Begriff ‘Bedeutung’ einführen solcher Art, daß zwei Worte die gleiche Bedeutung haben, wenn in jener primitiven Sprache die gleiche Demonstration sie erklären würde.
 
-### [Ms-137](/ms-137/#108b.4) <span class="fac">[108b\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/108b.webp)</span>
+### [Ms-137](/ms-137/#108b.4+109a) <span class="fac">[108b\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/108b.webp),[109a](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/109a.webp)</span>
 
 <span class="series-number">302</span> Man kann also fragen: Wenn ein Fremder zu den Leuten kommt, die “non” & “ne” sagen, auf welcher Stufe wird ihm der Unterschied beigebracht werden? Anfänglich gewiß nicht; er wird eine Verneinung lernen die den Unterschied nicht kennt.
 
@@ -1344,15 +1350,15 @@ Aber nun vergleicht er auch seine Sprache mit der primitiven, die Einer lernt, d
 
 ### [Ms-137](/ms-137/#109a.2) <span class="fac">[109a\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/109a.webp)</span>
 
-<span class="series-number">304</span> Und natürlich ist dieser Begriff äußert vag.
+<span class="series-number">304</span> Und natürlich ist dieser Begriff äußerst vag.
 
-[→ ]
+[→ _Fortsetzung auf_ S. 111 v.]
 
 ### [Ms-137](/ms-137/#111a.2) <span class="fac">[111a\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/111a.webp)</span>
 
 28.11.1948
 
-[→ ] Ist aber z.B. die primitive Funktion der Verneinung im Bericht & der Abwehr im Befehl (“Tu das nicht!”) die gleiche? – Was man die gleiche Funktion, & was nicht, nennen wird, wird von der menschlichen Natur abhängen. Sowie natürlich auch: was Notwendigkeit ist, & was nicht.
+[→ Fortsetzung von S. 109 v.] Ist aber z.B. die primitive Funktion der Verneinung im Bericht & der Abwehr im Befehl (“Tu das nicht!”) die gleiche? – Was man die gleiche Funktion, & was nicht, nennen wird, wird von der menschlichen Natur abhängen. Sowie natürlich auch: was Notwendigkeit ist, & was nicht.
 
 ### [Ms-137](/ms-137/#109a.3) <span class="fac">[109a\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/109a.webp)</span>
 
@@ -1370,9 +1376,9 @@ Die Worte “die Rose ist rot” sind sinnlos, wenn das Wort “ist” die Bedeu
 
 ### [Ms-137](/ms-137/#109b.1) <span class="fac">[109b\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/109b.webp)</span>
 
-<span class="series-number">308</span> ---
+---
 
-Was macht meine Vorstellung von ihm zu einer Vorstellung von _ihm_? Wenn ich sage “Ich stelle ihn mir jetzt vor, wie er ‥‥” so wird hier nichts als sein Portrait bezeichnet. Aber kann ich nicht daraufkommen, daß ich ihn mir ganz falsch vorstellte? Ist meine Frage nicht wie _die_: “Was macht diesen Satz zu einem, der von _ihm_ handelt”? “Daß wir von ihm sprachen.” – Und was macht unser Gespräch zu einem über _ihn_?” – Gewisse Übergänge die wir gemacht haben, oder machen würden.
+<span class="series-number">308</span> Was macht meine Vorstellung von ihm zu einer Vorstellung von _ihm_? Wenn ich sage “Ich stelle ihn mir jetzt vor, wie er ‥‥” so wird hier nichts als sein Portrait bezeichnet. Aber kann ich nicht daraufkommen, daß ich ihn mir ganz falsch vorstellte? Ist meine Frage nicht wie _die_: “Was macht diesen Satz zu einem, der von _ihm_ handelt”? “Daß wir von ihm sprachen.” – Und was macht unser Gespräch zu einem über _ihn_?” – Gewisse Übergänge die wir gemacht haben, oder machen würden.
 
 ### [Ms-137](/ms-137/#109b.2) <span class="fac">[109b\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/109b.webp)</span>
 
@@ -1386,7 +1392,7 @@ Was macht dies Bild zu _seinem_ Portrait? – Es ist im Katalog als das bezeichn
 
 ### [Ms-137](/ms-137/#109b.4) <span class="fac">[109b\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/109b.webp)</span>
 
-<span class="series-number">311</span> Die Frage “Was macht _dies_ zu einer Vorstellung von ihm?” tritt normalerweise nicht auf, wenn ich mir etwas vorstelle. Und zeichne ich was ich mir etwas vorstelle. Und zeichne ich was ich mir vorgestellt habe & man fragt “Was macht dieses Bild zu _seinem_ Bild?”, so könnte ich antworten: “Meine Vorstellung”.
+<span class="series-number">311</span> Die Frage “Was macht _dies_ zu einer Vorstellung von ihm?” tritt normalerweise nicht auf, wenn ich mir etwas vorstelle. Und zeichne ich was ich mir vorgestellt habe & man fragt “Was macht dieses Bild zu _seinem_ Bild?”, so könnte ich antworten: “Meine Vorstellung”.
 
 ### [Ms-137](/ms-137/#109b.5+110a.1) <span class="fac">[109b\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/109b.webp),[110a\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/110a.webp)</span>
 
@@ -1422,9 +1428,9 @@ Was macht dies Bild zu _seinem_ Portrait? – Es ist im Katalog als das bezeichn
 
 ### [Ms-137](/ms-137/#110b.2) <span class="fac">[110b\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/110b.webp)</span>
 
-<span class="series-number">320</span> ---
+---
 
-Man muß sich eigens daran erinnern, daß ein Gesicht mit seelenvollem Ausdruck _gemalt_ werden kann, um zu glauben, daß bloße Farben & Formen so auf uns einwirken.
+<span class="series-number">320</span> Man muß sich eigens daran erinnern, daß ein Gesicht mit seelenvollem Ausdruck _gemalt_ werden kann, um zu glauben, daß bloße Farben & Formen so auf uns einwirken.
 
 ### [Ms-137](/ms-137/#110b.3) <span class="fac">[110b\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/110b.webp)</span>
 
@@ -1534,9 +1540,9 @@ Man muß sich eigens daran erinnern, daß ein Gesicht mit seelenvollem Ausdruck 
 
 ### [Ms-137](/ms-137/#113a.4) <span class="fac">[113a\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/113a.webp)</span>
 
-<span class="series-number">347</span> ---
+---
 
-Die größte Schwierigkeit in diesen Untersuchungen ist, eine Darstellungsweise für die Vagheit finden.
+<span class="series-number">347</span> Die größte Schwierigkeit in diesen Untersuchungen ist, eine Darstellungsweise für die Vagheit finden.
 
 ### [Ms-137](/ms-137/#113a.5) <span class="fac">[113a\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/113a.webp)</span>
 
@@ -1552,9 +1558,11 @@ Die größte Schwierigkeit in diesen Untersuchungen ist, eine Darstellungsweise 
 
 ### [Ms-137](/ms-137/#113b.3) <span class="fac">[113b\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/113b.webp)</span>
 
-<span class="series-number">351</span> ---
+---
 
-30.11.1948 So handelt die Psychologie vom Benehmen; nicht vom Seelischen? Was berichtet der Psychologe? – Was beobachtet er? Nicht das Benehmen der Menschen & insbesondre ihre Äußerungen? Aber diese handeln nicht von ihrem Benehmen.
+30.11.1948
+
+<span class="series-number">351</span> So handelt die Psychologie vom Benehmen; nicht vom Seelischen? Was berichtet der Psychologe? – Was beobachtet er? Nicht das Benehmen der Menschen & insbesondre ihre Äußerungen? Aber diese handeln nicht von ihrem Benehmen.
 
 ### [Ms-137](/ms-137/#113b.4+114a.1) <span class="fac">[113b\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/113b.webp),[114a\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/114a.webp)</span>
 
@@ -1602,9 +1610,9 @@ Wie vergleicht sich das Benehmen des Zornes, der Freude, der Hoffnung, des Erwar
 
 ### [Ms-137](/ms-137/#114b.5) <span class="fac">[114b\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/114b.webp)</span>
 
-<span class="series-number">361</span> ---
+---
 
-Die ‘Bedeutung’ ist ist nicht das Erlebnis beim Aussprechen oder Hören des Worts; & der ‘Sinn’ des Satzes nicht der Komplex von Erlebnissen, die zu den Worten gehören Wie ist der Sinn von “Ich habe ihn noch immer nicht gesehen” aus den Bedeutungen der, Wörter zusammengesetzt? Der Satz ist aus den Wörtern zusammengesetzt, & das ist genug.
+<span class="series-number">361</span> Die ‘Bedeutung’ ist nicht das Erlebnis beim Aussprechen oder Hören des Worts; & der ‘Sinn’ des Satzes nicht der Komplex von Erlebnissen, die zu den Worten gehören. Wie ist der Sinn von “Ich habe ihn noch immer nicht gesehen” aus den Bedeutungen der Wörter zusammengesetzt? Der Satz ist aus den Wörtern zusammengesetzt, & das ist genug.
 
 ### [Ms-137](/ms-137/#114b.6+115a.1) <span class="fac">[114b\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/114b.webp),[115a\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/115a.webp)</span>
 
@@ -1698,15 +1706,19 @@ Das Wenn-Gefühl ist nicht ein Gefühl, das das Aussprechen des Wortes “Wenn�
 
 ### [Ms-137](/ms-137/#116a.5) <span class="fac">[116a\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/116a.webp)</span>
 
-<span class="series-number">383</span> ---
+---
 
-03.12.1948 Daß wir einen Satz verstehen, zeigt uns daß wir ihn unter Umständen verwenden könnten (wenn auch nur in einem Märchen), aber es zeigt uns nicht _was_, & _wieviel_ wir mit ihm anfangen _können_.
+03.12.1948
+
+<span class="series-number">383</span> Daß wir einen Satz verstehen, zeigt uns daß wir ihn unter Umständen verwenden könnten (wenn auch nur in einem Märchen), aber es zeigt uns nicht _was_, & _wieviel_ wir mit ihm anfangen _können_.
 
 ### [Ms-137](/ms-137/#116a.6) <span class="fac">[116a\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/116a.webp)</span>
 
-<span class="series-number">384</span> ---
+---
 
-04.12.1948 [non & ne] Es hat denselben Zweck, dieselbe Verwendung – bis auf _eine_ Bestimmung.
+04.12.1948
+
+<span class="series-number">384</span> [non & ne] Es hat denselben Zweck, dieselbe Verwendung – bis auf _eine_ Bestimmung.
 
 ### [Ms-137](/ms-137/#116a.7+116b.1) <span class="fac">[116a\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/116a.webp),[116b\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/116b.webp)</span>
 
@@ -1746,13 +1758,15 @@ Ich lasse jetzt meinen Zeigefinger eine leichte Pendelbewegung vor- & rückwärt
 
 ### [Ms-137](/ms-137/#117a.4) <span class="fac">[117a\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/117a.webp)</span>
 
-<span class="series-number">392</span> Die Evolution der höheren Tiere & des Menschen & das Erwachen des Geistes, (des) Bewußtseins auf einer bestimmten Stufe Unsere Sprache beschreibt zuerst einmal ein Bild. Was mit dem Bild zu geschehen hat, wie es zu verwenden ist, bleibt im Dunkeln. Aber es ist ja klar, daß dies erforscht werden muß, wenn man den Sinn unsrer Aussage(n) verstehen will. Das Bild aber scheint uns dieser Arbeit zu überheben; es deutet ja schon auf eine (ganz) bestimmte Verwendung. Dadurch hat es uns zum besten.
+<span class="series-number">392</span> Die Evolution der höheren Tiere & des Menschen & das Erwachen des Geistes, (des) Bewußtseins auf einer bestimmten Stufe. Unsere Sprache beschreibt zuerst einmal ein Bild. Was mit dem Bild zu geschehen hat, wie es zu verwenden ist, bleibt im Dunkeln. Aber es ist ja klar, daß dies erforscht werden muß, wenn man den Sinn unsrer Aussage(n) verstehen will. Das Bild aber scheint uns dieser Arbeit zu überheben; es deutet ja schon auf eine (ganz) bestimmte Verwendung. Dadurch hat es uns zum besten.
 
 ### [Ms-137](/ms-137/#117a.6) <span class="fac">[117a\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/117a.webp)</span>
 
-<span class="series-number">393</span> ---
+---
 
-06.12.1948 Was ist das Kriterium dafür, daß mich ein Sinneseindruck über die Form & Farbe belehrt?
+06.12.1948
+
+<span class="series-number">393</span> Was ist das Kriterium dafür, daß mich ein Sinneseindruck über die Form & Farbe belehrt?
 
 ### [Ms-137](/ms-137/#117a.7+117b.1) <span class="fac">[117a\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/117a.webp),[117b\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/117b.webp)</span>
 
@@ -1840,7 +1854,7 @@ Sind die Worte “Ich fürchte mich” eine Beschreibung eines Seelenzustandes? 
 
 ### [Ms-137](/ms-137/#119a.5+119b.1) <span class="fac">[119a\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/119a.webp),[119b\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/119b.webp)</span>
 
-<span class="series-number">413</span> Wir setzen bei dem, der der Furcht ausdrückt, natürlich gewisse physiologische Begleiterscheinungen voraus Den schnellen Puls, den keuchenden Atem, vielleicht erhöhten Blutdruck & eine Reihe, schwerer beobachtbare Erscheinungen des Nervensystems, alles das wieder begleitet von manchen charakteristischen Gefühlen. Wenn Einem der Angstschweiß ausbricht, dann hat er die charakteristischen Empfindungen des Schwitzens.
+<span class="series-number">413</span> Wir setzen bei dem, der Furcht ausdrückt, natürlich gewisse physiologische Begleiterscheinungen voraus. Den schnellen Puls, den keuchenden Atem, vielleicht erhöhten Blutdruck & eine Reihe, schwerer beobachtbare Erscheinungen des Nervensystems, alles das wieder begleitet von manchen charakteristischen Gefühlen. Wenn Einem der Angstschweiß ausbricht, dann hat er die charakteristischen Empfindungen des Schwitzens.
 
 ### [Ms-137](/ms-137/#119b.2) <span class="fac">[119b\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/119b.webp)</span>
 
@@ -1852,9 +1866,11 @@ Sind die Worte “Ich fürchte mich” eine Beschreibung eines Seelenzustandes? 
 
 ### [Ms-137](/ms-137/#119b.4) <span class="fac">[119b\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/119b.webp)</span>
 
-<span class="series-number">416</span> ---
+---
 
-09.12.1948 Das Sprachspiel der Meldung kann so gewendet werden, daß die Meldung uns nicht über den Gegenstand der Meldung unterrichten soll, sondern über den Meldenden. So ist es z.B. wenn der Lehrer den Schüler prüft. (Man kann messen um den Maßstab zu prüfen.)
+09.12.1948
+
+<span class="series-number">416</span> Das Sprachspiel der Meldung kann so gewendet werden, daß die Meldung uns nicht über den Gegenstand der Meldung unterrichten soll, sondern über den Meldenden. So ist es z.B. wenn der Lehrer den Schüler prüft. (Man kann messen um den Maßstab zu prüfen.)
 
 ### [Ms-137](/ms-137/#119b.5) <span class="fac">[119b\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/119b.webp)</span>
 
@@ -2004,7 +2020,7 @@ Zwei Verwendungen von “_sehen_”. Die eine: “Ich sehe _dies_” – wobei i
 
 ### [Ms-137](/ms-137/#122b.4+123a.1) <span class="fac">[122b\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/122b.webp),[123a\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/123a.webp)</span>
 
-<span class="series-number">451</span> Das _Sehen_ des Aspekts eine Willenshandlung. Man kann Einen auffordern: Schau es jetzt _so_ an. Trachte die Ähnlichkeit 12.12.1948 wieder zu sehen. Hör das Thema _so_ etc. Aber ist damit das Sehen eine Willenshandlung? nicht vielmehr die Art des Anschauens die dies Sehen hervorruft? Ich kann z.B. das Würfelschema _so_ sehen, indem ich den Blick auf _diese_ Kanten besonders richte. Wenn ich es tue, dann folgt das Umschlagen des Aspekts. Hier _weiß_ ich wie ich es _herbeiführe_. Anderseits, wenn ich <img class="math math-inline math-drawing" src="../math/886e6be3af062816.svg" alt="Ŧ (F with its mirror image)" style="width:0.777em;height:0.720em;vertical-align:-0.020em"> so & so betrachte so bin ich mir dessen nicht bewußt.
+<span class="series-number">451</span> Das _Sehen_ des Aspekts eine Willenshandlung. Man kann Einen auffordern: Schau es jetzt _so_ an. Trachte die Ähnlichkeit _[12.12.1948]_ wieder zu sehen. Hör das Thema _so_ etc. Aber ist damit das Sehen eine Willenshandlung? nicht vielmehr die Art des Anschauens die dies Sehen hervorruft? Ich kann z.B. das Würfelschema _so_ sehen, indem ich den Blick auf _diese_ Kanten besonders richte. Wenn ich es tue, dann folgt das Umschlagen des Aspekts. Hier _weiß_ ich wie ich es _herbeiführe_. Anderseits, wenn ich <img class="math math-inline math-drawing" src="../math/137,123a-1.svg" alt="Ŧ (F with its mirror image)" style="width:0.777em;height:0.720em;vertical-align:-0.020em"> so & so betrachte so bin ich mir dessen nicht bewußt.
 
 ### [Ms-137](/ms-137/#123a.2) <span class="fac">[123a\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/123a.webp)</span>
 
@@ -2044,7 +2060,7 @@ Zwei Verwendungen von “_sehen_”. Die eine: “Ich sehe _dies_” – wobei i
 
 ### [Ms-137](/ms-137/#123b.7) <span class="fac">[123b\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/123b.webp)</span>
 
-<span class="series-number">461</span> Er sieht z.B. zwei Bilder; in dem einen den H.-E.-Kopf umgeben von Hasen, im andern von Enten. Er bemerkt die Gleichheit nicht. _Folgt_ daraus daß er beidemale etwas andres _sieht_? – Dies gibt uns einen Grund, es zu sagen
+<span class="series-number">461</span> Er sieht z.B. zwei Bilder; in dem einen den H.-E.-Kopf umgeben von Hasen, im andern von Enten. Er bemerkt die Gleichheit nicht. _Folgt_ daraus daß er beidemale etwas andres _sieht_? – Dies gibt uns einen Grund, es zu sagen.
 
 ### [Ms-137](/ms-137/#123b.8) <span class="fac">[123b\[8\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/123b.webp)</span>
 
@@ -2076,7 +2092,7 @@ Man kann natürlich sagen “Es gibt gewisse Dinge, die sowohl unter den Begriff
 
 ### [Ms-137](/ms-137/#124a.7) <span class="fac">[124a\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/124a.webp)</span>
 
-<span class="series-number">467</span> Wenn ich also den H-E.-Kopf als H. sah so sah ich: Diese Form & Farbe (ich zeichne sie genau – & außerdem noch so etwas: dabei nun zeige ich eine Menge verschiedener H.-Bilder. Das zeigt die Verschiedenheit der Begriffe.
+<span class="series-number">467</span> Wenn ich also den H-E.-Kopf als H. sah so sah ich: Diese Form & Farbe (ich zeichne sie genau) – & außerdem noch so etwas: dabei nun zeige ich eine Menge verschiedener H.-Bilder. Das zeigt die Verschiedenheit der Begriffe.
 
 ### [Ms-137](/ms-137/#124a.8) <span class="fac">[124a\[8\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/124a.webp)</span>
 
@@ -2142,7 +2158,7 @@ Eine fleckige Wand; & ich beschäftige mich damit, Gesichter in ihr zu sehen; ab
 
 ### [Ms-137](/ms-137/#125b.1) <span class="fac">[125b\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/125b.webp)</span>
 
-<span class="series-number">483</span> Wir lernen Sprachspiele. Wir lernen Gegenstände nach ihren Farben ordnen, die Farben von Dingen melden, Farben erzeugen, Formen vergleichen, messen, etc. etc. – Lernen wir aus sie uns vorstellen?
+<span class="series-number">483</span> Wir lernen Sprachspiele. Wir lernen Gegenstände nach ihren Farben ordnen, die Farben von Dingen melden, Farben erzeugen, Formen vergleichen, messen, etc. etc. – Lernen wir auch sie uns vorstellen?
 
 ### [Ms-137](/ms-137/#125b.2) <span class="fac">[125b\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/125b.webp)</span>
 
@@ -2308,9 +2324,11 @@ Der Aspekt leuchtet nur auf, bleibt nicht stehen. Aber das muß eine begrifflich
 
 ### [Ms-137](/ms-137/#128b.6) <span class="fac">[128b\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/128b.webp)</span>
 
-<span class="series-number">522</span> ---
+---
 
-18.12.1948 Die zaghafte Behauptung ist nicht eine Behauptung der Zaghaftigkeit.
+18.12.1948
+
+<span class="series-number">522</span> Die zaghafte Behauptung ist nicht eine Behauptung der Zaghaftigkeit.
 
 ### [Ms-137](/ms-137/#128b.7) <span class="fac">[128b\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/128b.webp)</span>
 
@@ -2352,9 +2370,11 @@ Der Aspekt leuchtet nur auf, bleibt nicht stehen. Aber das muß eine begrifflich
 
 ### [Ms-137](/ms-137/#129b.4) <span class="fac">[129b\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/129b.webp)</span>
 
-<span class="series-number">532</span> ---
+---
 
-20.12.1948 Ich konnte also den H.E.-K. von vornherein als Bild-H. sehen. D.h. gefragt: “Was ist das?” oder “Was siehst Du da?” hätte ich geantwortet “Einen Bild-H.”. Hätte man mich weiter gefragt, was ein Bild-H. sei, so hätte ich zur Erklärung auf verschiedene Hasenbilder, auch auf wirkliche Hasen zeigen müssen, hätte von dem Leben dieser Tiere reden & sie nachmachen können.
+20.12.1948
+
+<span class="series-number">532</span> Ich konnte also den H.E.-K. von vornherein als Bild-H. sehen. D.h. gefragt: “Was ist das?” oder “Was siehst Du da?” hätte ich geantwortet “Einen Bild-H.”. Hätte man mich weiter gefragt, was ein Bild-H. sei, so hätte ich zur Erklärung auf verschiedene Hasenbilder, auch auf wirkliche Hasen zeigen müssen, hätte von dem Leben dieser Tiere reden & sie nachmachen können.
 
 ### [Ms-137](/ms-137/#129b.5) <span class="fac">[129b\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/129b.webp)</span>
 
@@ -2394,7 +2414,7 @@ _Denkt_ der Hund an den Hasen, den er plötzlich gewahr wird?
 
 ### [Ms-137](/ms-137/#131a.2) <span class="fac">[131a\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/131a.webp)</span>
 
-<span class="series-number">541</span> Können wir uns denn nicht vorstellen, daß Einer die vor ihm auftauchende, gänzlich unbekannte Form ebenso _genau_ beschreiben kann, wie ich, dem sie vertraut ist? Und ist das nicht die Antwort? Freilich, im allgemeinen wird es so nicht sein. Auch wird seine Beschreibung ganz anders ausschauen. Ich werde z.B. sagen “Das Tier hatte lange Ohren” – er: “Es waren da zwei lange blattförmige Fortsätze.)
+<span class="series-number">541</span> Können wir uns denn nicht vorstellen, daß Einer die vor ihm auftauchende, gänzlich unbekannte Form ebenso _genau_ beschreiben kann, wie ich, dem sie vertraut ist? Und ist das nicht die Antwort? Freilich, im allgemeinen wird es so nicht sein. Auch wird seine Beschreibung ganz anders ausschauen. (Ich werde z.B. sagen “Das Tier hatte lange Ohren” – er: “Es waren da zwei lange blattförmige Fortsätze”.)
 
 ### [Ms-137](/ms-137/#131a.3) <span class="fac">[131a\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/131a.webp)</span>
 
@@ -2452,7 +2472,7 @@ Ich schaue auf ein Tier im Käfig. Man fragt mich: “Was siehst Du?” Ich antw
 
 ### [Ms-137](/ms-137/#132a.4) <span class="fac">[132a\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/132a.webp)</span>
 
-<span class="series-number">555</span> Beim Sehen des Aspektwechsels muß ich mich mit dem Objekt beschäftigen
+<span class="series-number">555</span> Beim Sehen des Aspektwechsels muß ich mich mit dem Objekt beschäftigen.
 
 ### [Ms-137](/ms-137/#132a.5) <span class="fac">[132a\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/132a.webp)</span>
 
@@ -2526,7 +2546,7 @@ Derselbe Ausdruck, der früher Meldung des Geschehenen war, ist jetzt Ausruf des
 
 ### [Ms-137](/ms-137/#133a.4+133b.1) <span class="fac">[133a\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/133a.webp),[133b\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/133b.webp)</span>
 
-<span class="series-number">572</span> Nimm an, das Kind erkennt plötzlich einen Menschen. Es sei das erste Mal, daß es jemand plötzlich erkennt. – Es ist als wären ihm plötzlich die Augen aufgegangen. [] Man kann z.B. fragen: Wenn es den N.N. plötzlich erkennt, – könnte es dasselbe Seherlebnis haben, aber ohne ihn zu erkennen? Es könnte ihn doch z.B. _falsch_ wiedererkennen.
+<span class="series-number">572</span> Nimm an, das Kind erkennt plötzlich einen Menschen. Es sei das erste Mal, daß es jemand plötzlich erkennt. – Es ist als wären ihm plötzlich die Augen aufgegangen. Man kann z.B. fragen: Wenn es den N.N. plötzlich erkennt, – könnte es dasselbe Seherlebnis haben, aber ohne ihn zu erkennen? Es könnte ihn doch z.B. _falsch_ wiedererkennen.
 
 ### [Ms-137](/ms-137/#133b.2) <span class="fac">[133b\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/133b.webp)</span>
 
@@ -2568,7 +2588,7 @@ _(Verstehen der Kirchentonarten.)_
 
 ### [Ms-137](/ms-137/#134a.2) <span class="fac">[134a\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/134a.webp)</span>
 
-<span class="series-number">582</span> Manchmal ist im Aspekt das Begriffliche vorherrschend. D.h.: Manchmal ist der Ausdruck des Aspekterlebnisses nur durch eine begriffliche Erklärung möglich. Und diese | kann wieder sehr verschiedener Art sein.
+<span class="series-number">582</span> Manchmal ist im Aspekt das Begriffliche vorherrschend. D.h.: Manchmal ist der Ausdruck des Aspekterlebnisses nur durch eine begriffliche Erklärung möglich. Und diese kann wieder sehr verschiedener Art sein.
 
 ### [Ms-137](/ms-137/#134a.3) <span class="fac">[134a\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/134a.webp)</span>
 
@@ -2636,13 +2656,11 @@ Der Gesichtseindruck scheint sich zu dieser Form zu organisieren.
 
 ### [Ms-137](/ms-137/#135a.2) <span class="fac">[135a\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/135a.webp)</span>
 
-<span class="series-number">598</span> Diese Figur <img class="graphic graphic-inline" src="../graphics/137,135a-1.svg" alt="" style="width:1.431em;height:2.279em;vertical-align:-0.640em;margin:-0.309em 0 -0.249em"> ist die Umkehrung von <img class="graphic graphic-inline" src="../graphics/137,135a-2.svg" alt="" style="width:1.431em;height:2.279em;vertical-align:-0.640em;margin:-0.309em 0 -0.249em"> & diese: <img class="math math-inline math-drawing" src="../math/0624af356de0bbcc.svg" alt="“Freude” in mirror writing" style="width:3.123em;height:0.746em;vertical-align:-0.020em"> [muß in Spiegelschrift geschrieben werden] die Umkehrung von
-
-dieser: <img class="math math-inline math-drawing" src="../math/9c1a4e6379858db4.svg" alt="Freude" style="width:3.123em;height:0.746em;vertical-align:-0.020em">. Man ist geneigt zu sagen daß man das verkehrte Wort anders _sieht_ als das aufrechte. Dieses ist leicht zu kopieren, jenes schwer.
+<span class="series-number">598</span> Diese Figur <img class="graphic graphic-inline" src="../graphics/137,135a-1.svg" alt="" style="width:1.431em;height:2.279em;vertical-align:-0.640em;margin:-0.309em 0 -0.249em"> ist die Umkehrung von <img class="graphic graphic-inline" src="../graphics/137,135a-2.svg" alt="" style="width:1.431em;height:2.279em;vertical-align:-0.640em;margin:-0.309em 0 -0.249em"> & diese: <img class="math math-inline math-drawing" src="../math/137,135a-1.svg" alt="“Freude” in mirror writing" style="width:3.123em;height:0.746em;vertical-align:-0.020em"> [muß in Spiegelschrift geschrieben werden] die Umkehrung von dieser: <img class="math math-inline math-drawing" src="../math/137,135a-2.svg" alt="Freude" style="width:3.123em;height:0.746em;vertical-align:-0.020em">. Man ist geneigt zu sagen daß man das verkehrte Wort anders _sieht_ als das aufrechte. Dieses ist leicht zu kopieren, jenes schwer.
 
 ### [Ms-137](/ms-137/#135a.3) <span class="fac">[135a\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/135a.webp)</span>
 
-<span class="series-number">599</span> Die Figur a) <span class="gap"></span> ist die Umkehrung der Figur b) <span class="gap"></span>, wie die Figur c <span class="gap"></span> von d)<span class="gap"></span>. Aber zwischen meinem Eindruck von c & d besteht noch ein anderer Unterschied– möchte ich sagen – als zwischen a & b, (d sieht z.B. ordentlich aus, c unordentlich. Vergl. Lewis Carroll ‘Looking glass’) d ist leicht zu kopieren, c schwer.
+<span class="series-number">599</span> Die Figur a) <img class="graphic graphic-inline" src="../graphics/137,135a-1.svg" alt="" style="width:1.431em;height:2.279em;vertical-align:-0.640em;margin:-0.309em 0 -0.249em"> ist die Umkehrung der Figur b) <img class="graphic graphic-inline" src="../graphics/137,135a-2.svg" alt="" style="width:1.431em;height:2.279em;vertical-align:-0.640em;margin:-0.309em 0 -0.249em">, wie die Figur c) <img class="math math-inline math-drawing" src="../math/137,135a-1.svg" alt="“Freude” in mirror writing" style="width:3.123em;height:0.746em;vertical-align:-0.020em"> von d) <img class="math math-inline math-drawing" src="../math/137,135a-2.svg" alt="Freude" style="width:3.123em;height:0.746em;vertical-align:-0.020em">. Aber zwischen meinem Eindruck von c & d besteht noch ein anderer Unterschied – möchte ich sagen – als zwischen a & b, (d sieht z.B. ordentlich aus, c unordentlich. Vergl. Lewis Carroll ‘Looking glass’) d ist leicht zu kopieren, c schwer.
 
 ### [Ms-137](/ms-137/#135a.5) <span class="fac">[135a\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/135a.webp)</span>
 
@@ -2656,7 +2674,7 @@ Wie wäre diese Erklärung: “Ich kann etwas als _das_ sehen, wovon es ein _Bil
 
 ### [Ms-137](/ms-137/#135b.3) <span class="fac">[135b\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/135b.webp)</span>
 
-<span class="series-number">602</span> Es heißt doch: Die Aspekte im Aspektwechsel sind die, die die Figur unter Umständen _statisch_ in einem Bild haben könnte.
+<span class="series-number">602</span> Es heißt doch: Die Aspekte im Aspektwechsel sind _die_, die die Figur unter Umständen _statisch_ in einem Bild haben könnte.
 
 ### [Ms-137](/ms-137/#135b.4) <span class="fac">[135b\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/135b.webp)</span>
 
@@ -2776,7 +2794,7 @@ Was teilt uns der mit, der sagt “Jetzt seh ich es als …? Das heißt: Welche 
 
 <span class="series-number">629</span> 03.01.1949
 
-“An was erinnert mich diese Farbe?” – Wer einen Gegenstand anschaut & sich das fragt, – beobachtet der den Gesichts*eindruck*? []
+“An was erinnert mich diese Farbe?” – Wer einen Gegenstand anschaut & sich das fragt, – beobachtet der den Gesichts*eindruck*?
 
 ---
 
@@ -2798,7 +2816,7 @@ Was teilt uns der mit, der sagt “Jetzt seh ich es als …? Das heißt: Welche 
 
 ![](../graphics/137,138b-2.svg)
 
-der beiden Flächen. – Wenn nun Einer die Figur nur auf Augenblicke räumlich sähe, & auch dann vielleicht manchmal als eine konkave Stufe, so könnte es ihm schwer werden, der Demonstration zu folgen. (Wie dem die Darstellende Geometrie schwer wird, der die Projektionen nicht räumlich zu sehen im Stande ist.) (Rolle der Anschauung in der Mathematik.) Und wenn für ihn der flache Aspekt mit einem räumlichen wechselt, so ist es nicht anders, als zeigte ich ihm während der Demonstration abwechselnd etwas Flaches & eines von zwei Modellen
+der beiden Flächen. – Wenn nun Einer die Figur nur auf Augenblicke räumlich sähe, & auch dann vielleicht manchmal als eine konkave Stufe, so könnte es ihm schwer werden, der Demonstration zu folgen. (Wie dem die Darstellende Geometrie schwer wird, der die Projektionen nicht räumlich zu sehen im Stande ist.) (Rolle der Anschauung in der Mathematik.) Und wenn für ihn der flache Aspekt mit einem räumlichen wechselt, so ist es nicht anders, als zeigte ich ihm während der Demonstration abwechselnd etwas Flaches & eines von zwei Modellen.
 
 ### [Ms-137](/ms-137/#139a.1) <span class="fac">[139a\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/139a.webp)</span>
 
@@ -2972,7 +2990,7 @@ Ich erkenne die 6-Ecke gleich als solche. Nun schau ich sie an & frage mich: “
 
 ### [Ms-137](/ms-137/#141b.8+142a.1) <span class="fac">[141b\[8\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/141b.webp),[142a\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/142a.webp)</span>
 
-<span class="series-number">672</span> [] “Er sieht es räumlich & kennt sich daher so gut in der Zeichnung aus, als operierte er in dem räumlichen Modell.” Aber ist nicht eben sein besonderes Manipulieren in der Zeichnung das Kriterium dafür, daß er's räumlich sieht? (Denn was weiß ich sonst von seinem Eindruck?)
+<span class="series-number">672</span> “Er sieht es räumlich & kennt sich daher so gut in der Zeichnung aus, als operierte er in dem räumlichen Modell.” Aber ist nicht eben sein besonderes Manipulieren in der Zeichnung das Kriterium dafür, daß er's räumlich sieht? (Denn was weiß ich sonst von seinem Eindruck?)
 
 ---
 
@@ -2986,7 +3004,7 @@ Ich erkenne die 6-Ecke gleich als solche. Nun schau ich sie an & frage mich: “
 
 ### [Ms-137](/ms-137/#142a.4) <span class="fac">[142a\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/142a.webp)</span>
 
-<span class="series-number">675</span> Aber halt! Sage ich denn wirklich je von dem gewöhnlichen Bild (eines Löwen), ich sehe es als Löwen? Ich habe das doch noch nie gehört. [→ ]
+<span class="series-number">675</span> Aber halt! Sage ich denn wirklich je von dem gewöhnlichen Bild (eines Löwen), ich sehe es als Löwen? Ich habe das doch noch nie gehört. [→ Dazu gehört die Bemerkung auf S. 733 Ts.]
 
 ### [Ms-137](/ms-137/#142a.5) <span class="fac">[142a\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/142a.webp)</span>
 
@@ -3008,7 +3026,7 @@ Ich könnte von einem Bild von Picasso sagen, ich _sehe_ es nicht als Menschen. 
 
 ### [Ms-137](/ms-137/#142b.2) <span class="fac">[142b\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/142b.webp)</span>
 
-<span class="series-number">680</span> Von dem konventionellen Bild eines Menschen sagen wir nicht “Ich sehe das als einen Menschen” “Ich sehe es als ein ‥‥” geht zusammen mit ‥‥‥ [→ ] (“Geht zusammen” im Sprachspiel.)
+<span class="series-number">680</span> Von dem konventionellen Bild eines Menschen sagen wir nicht “Ich sehe das als einen Menschen” “Ich sehe es als ein ‥‥” geht zusammen mit ‥‥‥ [→ S. 733 Ts.] (“Geht zusammen” im Sprachspiel.)
 
 ### [Ms-137](/ms-137/#142b.3) <span class="fac">[142b\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/142b.webp)</span>
 
@@ -3118,7 +3136,7 @@ Wenn aber “Jetzt ist es ein Haus” auch nicht das _Aufleuchten_ des Aspekts a
 
 <span class="series-number">706</span> 16.01.1949
 
-Von einem beliebigen Schriftzeichen – diesem etwa <img class="math math-inline math-drawing" src="../math/9bb7d28cfec99529.svg" alt="𝖄" style="width:0.957em;height:0.753em;vertical-align:-0.063em"> – kann ich mir vorstellen, es sei ein streng korrekt geschriebener Buchstabe irgend eines fremden Alphabets. – Oder aber, es sei ein fehlerhaft geschriebener Buchstabe; & zwar fehlerhaft in einer von mehreren verschiedenen Weisen: z.B. schleuderhaft, oder typisch kindisch – ungeschickt, oder bürokratisch verschnörkelt. Es könnte in verschiedener Weise vom korrekt Geschriebenen abweichen. – Und je nach der Erdichtung, mit der ich es umgebe, kann ich es in verschiedenen Aspekten sehen. – Hier besteht enge Verwandtschaft mit dem Erleben der Bedeutung eines isolierten Wortes.
+Von einem beliebigen Schriftzeichen – diesem etwa <img class="math math-inline math-drawing" src="../math/138,2a-1.svg" alt="𝖄" style="width:0.957em;height:0.753em;vertical-align:-0.063em"> – kann ich mir vorstellen, es sei ein streng korrekt geschriebener Buchstabe irgend eines fremden Alphabets. – Oder aber, es sei ein fehlerhaft geschriebener Buchstabe; & zwar fehlerhaft in einer von mehreren verschiedenen Weisen: z.B. schleuderhaft, oder typisch kindisch – ungeschickt, oder bürokratisch verschnörkelt. Es könnte in verschiedener Weise vom korrekt Geschriebenen abweichen. – Und je nach der Erdichtung, mit der ich es umgebe, kann ich es in verschiedenen Aspekten sehen. – Hier besteht enge Verwandtschaft mit dem Erleben der Bedeutung eines isolierten Wortes.
 
 ### [Ms-138](/ms-138/#2b.2) <span class="fac">[2b\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-138/2b.webp)</span>
 
@@ -3344,7 +3362,7 @@ Man kann doch die Frage beantworten “Wie sieht ein Sessel im Stil Ludwig XIV a
 
 ### [Ms-138](/ms-138/#7b.3) <span class="fac">[7b\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-138/7b.webp)</span>
 
-<span class="series-number">757</span> Dieses Gesicht ist unverschämt, dieses Gesicht widert mich an, dieser Geruch ist abscheulich. Gehört die Abscheulichkeit zur Geruchsempfindung? Wie entscheidet man's? Man könnte z.B. so fragen: “Können zwei Menschen die _gleiche_ Geruchsempfindung haben, aber einer sie abscheulich finden, der andre nicht? – Und was wäre des Kriterium der Gleichheit? – Sie könnten ihn z.B. mit den gleichen Gerüchen vergleichen. – Aber es _gibt_ hier kein anerkanntes Kriterium. _Sehe_ ich also die Unverschämtheit? Ja & Nein. Beides läßt sich rechtfertigen.
+<span class="series-number">757</span> Dieses Gesicht ist unverschämt, dieses Gesicht widert mich an, dieser Geruch ist abscheulich. Gehört die Abscheulichkeit zur Geruchsempfindung? Wie entscheidet man's? Man könnte z.B. so fragen: “Können zwei Menschen die _gleiche_ Geruchsempfindung haben, aber einer sie abscheulich finden, der andre nicht?” – Und was wäre das Kriterium der Gleichheit? – Sie könnten ihn z.B. mit den gleichen Gerüchen vergleichen. – Aber es _gibt_ hier kein anerkanntes Kriterium. _Sehe_ ich also die Unverschämtheit? Ja & Nein. Beides läßt sich rechtfertigen.
 
 ### [Ms-138](/ms-138/#7b.4) <span class="fac">[7b\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-138/7b.webp)</span>
 
@@ -3732,7 +3750,7 @@ Wie wäre z.B. der Gesichtseindruck dessen, der eine Druckseite liest, zu beschr
 
 <span class="series-number">841</span> 09.02.1949
 
-James will eigentlich sagen: “Was für ein merkwürdiges Erlebnis! Das Wort ist noch nicht da & ist doch, in einem Sinne, schon da, oder etwas ist da, was nur zu diesem Wort heranwachsen _kann_.” – Aber das ist gar kein Erlebnis, die Worte “Es liegt mir auf der Zunge drücken kein Erlebnis aus gibt ihnen nur die seltsame Deutung.
+James will eigentlich sagen: “Was für ein merkwürdiges Erlebnis! Das Wort ist noch nicht da & ist doch, in einem Sinne, schon da, oder etwas ist da, was nur zu diesem Wort heranwachsen _kann_.” – Aber das ist gar kein Erlebnis, die Worte “Es liegt mir auf der Zunge” drücken kein Erlebnis aus & James gibt ihnen nur die seltsame Deutung.
 
 ### [Ms-138](/ms-138/#17a.2) <span class="fac">[17a\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-138/17a.webp)</span>
 
@@ -3752,7 +3770,7 @@ James will eigentlich sagen: “Was für ein merkwürdiges Erlebnis! Das Wort is
 
 ### [Ms-138](/ms-138/#17b.4) <span class="fac">[17b\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-138/17b.webp)</span>
 
-<span class="series-number">846</span> Könnte ich nicht auch so sagen: Daß mir zuerst die grauen Haare vorschwebten, denn der Name ist ganz unwesentlich. Es hätte mir ebensogut der Name zu Anfang einfallen können.
+<span class="series-number">846</span> Könnte ich nicht auch so sagen: Daß mir zuerst die grauen Haare vorschwebten, dann der Name, ist ganz unwesentlich. Es hätte mir ebensogut der Name zu Anfang einfallen können.
 
 ### [Ms-138](/ms-138/#17b.5) <span class="fac">[17b\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-138/17b.webp)</span>
 
@@ -3780,7 +3798,7 @@ Wenn ich (normalerweise) schreite, gehe, esse, rede, dahin & dorthin schaue _tra
 
 <span class="series-number">851</span> 12.02.1949
 
-– – – Als Erlebnis _gedeutet_ sieht es freilich seltsam aus. (Nicht anders, als das ‘Meinen’, gedeutet als Vorgang beim Sprechen, oder – als Kardinalzahl.)
+– – – Als Erlebnis _gedeutet_ sieht es freilich seltsam aus. (Nicht anders, als das ‘Meinen’, gedeutet als Vorgang beim Sprechen, oder −1 als Kardinalzahl.)
 
 ### [Ms-138](/ms-138/#18b.2) <span class="fac">[18b\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-138/18b.webp)</span>
 
@@ -3796,7 +3814,7 @@ Wir können es einen artikulierten Vorgang nennen: denn es geht in einer _Zeitsp
 
 ### [Ms-138](/ms-138/#18b.4) <span class="fac">[18b\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-138/18b.webp)</span>
 
-<span class="series-number">854</span> Denk Dir _dieses_ Spiel – ich nenne es “Tennis ohne Ball”: Die Spieler bewegen sich auf einem Tennisplatz ganz wie im Tennis, sie haben auch Schläger aber keinen Ball. Jeder reagiert auf des Andern stroke so, oder ungefähr so, als hätte ein Ball ihre Reaktion bestimmt. (Manöver) Der der einen ‘Blick’ für das Spiel haben muß beurteilt strittigenfalls, ob ein Ball in's Netz gegangen ist, etc. etc.. Das Spiel hat offenbar große Ähnlichkeit mit dem Tennis & ist doch anderseits *grund*verschieden.
+<span class="series-number">854</span> Denk Dir _dieses_ Spiel – ich nenne es “Tennis ohne Ball”: Die Spieler bewegen sich auf einem Tennisplatz ganz wie im Tennis, sie haben auch Schläger aber keinen Ball. Jeder reagiert auf des Andern stroke so, oder ungefähr so, als hätte ein Ball ihre Reaktion bestimmt. (Manöver) Der Schiedsrichter der einen ‘Blick’ für das Spiel haben muß beurteilt strittigenfalls, ob ein Ball in's Netz gegangen ist, etc. etc.. Das Spiel hat offenbar große Ähnlichkeit mit dem Tennis & ist doch anderseits *grund*verschieden.
 
 ### [Ms-138](/ms-138/#19a.1) <span class="fac">[19a\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-138/19a.webp)</span>
 
@@ -3826,7 +3844,7 @@ Wir können es einen artikulierten Vorgang nennen: denn es geht in einer _Zeitsp
 
 ### [Ms-138](/ms-138/#19a.7) <span class="fac">[19a\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-138/19a.webp)</span>
 
-<span class="series-number">861</span> Nur in einer ganz gewissen Umgebung kann etwas Schmerzäußerung sein; aber nur in einer noch viel [unreadable] bestimmten kann es ein Schmerzheucheln geben.
+<span class="series-number">861</span> Nur in einer ganz gewissen Umgebung kann etwas Schmerzäußerung sein; aber nur in einer noch viel weitgehender bestimmten kann es ein Schmerzheucheln geben.
 
 ### [Ms-138](/ms-138/#19a.8+19b.1) <span class="fac">[19a\[8\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-138/19a.webp),[19b\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-138/19b.webp)</span>
 
@@ -4316,7 +4334,7 @@ Die Beschreibung des Wortgebrauchs. Das Wort wird ausgesprochen – in welcher U
 
 ### [Ms-138](/ms-138/#31b.4) <span class="fac">[31b\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-138/31b.webp)</span>
 
-<span class="series-number">970</span> Unter welchen Umständen (_äußeren_ Umständen) nennt man etwas eine Schmerzäußerung? (Denn das ist doch eine wichtige Frage,, wenn man sagt daß der wahren Schmerzäußerung etwas _Inneres_ entspricht.)
+<span class="series-number">970</span> Unter welchen Umständen (_äußeren_ Umständen) nennt man etwas eine Schmerzäußerung? (Denn das ist doch eine wichtige Frage, wenn man sagt daß der wahren Schmerzäußerung etwas _Inneres_ entspricht.)
 
 ### [Ms-138](/ms-138/#31b.5) <span class="fac">[31b\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-138/31b.webp)</span>
 

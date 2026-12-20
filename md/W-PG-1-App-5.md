@@ -8,6 +8,10 @@
 
 </details>
 
+### [Ts-213](/ts-213/#113r.1) <span class="fac">[113r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/113r.webp)</span>
+
+_Ist die Zeit den Sätzen wesentlich? Vergleich von: Zeit und Wahrheitsfunktionen._
+
 ### [Ts-213](/ts-213/#113r.3) <span class="fac">[113r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/113r.webp)</span>
 
 Die Grammatik, wenn sie in der Form eines Buches uns vorläge, bestünde nicht aus einer Reihe bloß nebengeordneter Artikel, sondern würde eine andere Struktur zeigen. Und in dieser müßte man – wenn ich Recht habe – auch den Unterschied zwischen Phänomenologischem und Nicht-Phänomenologischem sehen. Es wäre da etwa ein Kapitel von den Farben, worin der Gebrauch der Farbwörter geregelt wäre; aber dem vergleichbar wäre nicht, was über die Wörter “nicht”, “oder”, etc. (die “logischen Konstanten”) in der Grammatik gesagt würde. Es würde z.B. aus den Regeln hervorgehen, daß diese letzteren Wörter in jedem Satz anzuwenden seien (nicht aber die Farbwörter). Und dieses “jedem” hätte nicht den Charakter einer erfahrungsmäßigen Allgemeinheit; sondern der _inappellablen_ Allgemeinheit einer obersten Spielregel. Es scheint mir ähnlich, wie das Schachspiel wohl ohne gewisse Figuren zu spielen (oder doch fortzusetzen) ist, aber nie ohne das Schachbrett. [Das ist nicht wahr, man könnte ganz gut mit einem Teil des Brettes auskommen.]
@@ -42,10 +46,6 @@ Zum mindesten scheint eine Frage berechtigt: Wenn ich die Grammatik aufgeschrieb
 
 Da Zeit und Wahrheitsfunktionen so verschieden schmecken und da sie ihr Wesen allein und ganz in der Grammatik offenbaren, so muß die Grammatik den verschiedenen Geschmack erklären. Das eine schmeckt nach Inhalt, das andere nach Darstellungsform. Sie schmecken so verschieden, wie der Plan und der Strich durch den Plan.
 
-### [Ts-213](/ts-213/#113r.1) <span class="fac">[113r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/113r.webp)</span>
-
-_Ist die Zeit den Sätzen wesentlich? Vergleich von: Zeit und Wahrheitsfunktionen._
-
 ### [Ts-213](/ts-213/#115r.3) <span class="fac">[115r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/115r.webp)</span>
 
 Es kommt mir so vor, als wäre die Gegenwart, wie sie in dem Satz “der Himmel ist blau” steht (wenn dieser Satz nicht-hypothetisch gemeint ist), keine Form der Zeit. Als ob also die Gegenwart in _diesem_ Sinne unzeitlich wäre.
@@ -68,4 +68,14 @@ Daß alle Sätze die Zeit in irgend einer Weise enthalten, scheint uns zufällig
 
 ### [Ts-213](/ts-213/#116r.3) <span class="fac">[116r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/116r.webp)</span>
 
-Ein Satz kann in sehr verschiedenem Sinne die Zeit enthalten. Du tust mir weh! Es ist herrliches Wetter draußen. Der Inn fließt in die Donau. Wasser gefriert bei 0˚. Ich verschreibe mich oft. Vor einiger Zeit … Ich hoffe er wird kommen. Um 5 Uhr … Diese Stahlsorte ist sehr gut. Unsere Erde war einmal ein Gasball.
+Ein Satz kann in sehr verschiedenem Sinne die Zeit enthalten.\
+ Du tust mir weh!\
+ Es ist herrliches Wetter draußen.\
+ Der Inn fließt in die Donau.\
+ Wasser gefriert bei 0˚.\
+ Ich verschreibe mich oft.\
+ Vor einiger Zeit …\
+ Ich hoffe er wird kommen.\
+ Um 5 Uhr …\
+ Diese Stahlsorte ist sehr gut.\
+ Unsere Erde war einmal ein Gasball.

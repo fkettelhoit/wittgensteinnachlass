@@ -1,0 +1,1334 @@
+[
+  {
+    "source": "math/104,7-1.svg",
+    "alt": "\\begin{array}{c}›\\end{array}\\begin{array}{cc|c} p & q & \\\\ F & F & T \\\\ T & F & T \\\\ F & T & F \\\\ T & T & T \\end{array}\\begin{array}{c}‹\\end{array}",
+    "style": "display:block;width:7.637em;height:6.876em",
+    "source_sha256": "8ea0db40d252d38990cf1e5e978045a9fb3f20eaa62807db39c97a4f37f00efb"
+  },
+  {
+    "source": "math/104,10-1.svg",
+    "alt": "\\begin{array}[t]{c|c|c} p & q & r \\\\ \\hline T & T & T \\\\ F & T & T \\\\ T & F & T \\\\ T & T & F \\\\ F & F & T \\\\ F & T & F \\\\ T & F & F \\\\ F & F & F \\end{array}\\qquad\\qquad\\begin{array}[t]{c|c} p & q \\\\ \\hline T & T \\\\ F & T \\\\ T & F \\\\ F & F \\end{array}\\qquad\\qquad\\begin{array}[t]{c} p \\\\ \\hline T \\\\ F \\end{array}",
+    "style": "display:block;width:18.020em;height:12.546em",
+    "source_sha256": "427d5e98a80b4a5859909f8ae7d92c7f10571a7cdfa2c731c6a78b2b26e6a0b2"
+  },
+  {
+    "source": "math/104,77-2.svg",
+    "alt": "{T}_{r}",
+    "style": "width:0.969em;height:0.848em;vertical-align:-0.156em",
+    "source_sha256": "a59acd722339aec16e128b32d117738800fa3b11144e0bef27a0a75dddffa433"
+  },
+  {
+    "source": "math/104,77-3.svg",
+    "alt": "\\frac{T_{rs}}{T_{r}}",
+    "style": "width:1.320em;height:1.396em;vertical-align:-0.456em",
+    "source_sha256": "0bf5beb161e34f4abd6f4b56b62a4aa2b4945b0989cd38ebd3f9cc8aeb335618"
+  },
+  {
+    "source": "math/104,106-1.svg",
+    "alt": "\\frac{\\text{Trs}}{\\text{Tr}}",
+    "style": "width:1.453em;height:1.230em;vertical-align:-0.347em",
+    "source_sha256": "c374d56d711cde40e98007ae60e62979da0522c2dda035c3eddb2a96759f515c"
+  },
+  {
+    "source": "math/105,12-1.svg",
+    "alt": "\\left.\\begin{array}{l}(a+b)^{2}=a^{2}+xab+b^{2}\\;\\underline{\\text{yields}}\\;x=2\\\\ (x+b)^{2}=x^{2}+2xb+b^{2}\\;\\underline{\\text{yields}}\\;x=x\\end{array}\\right\\}",
+    "style": "display:block;width:17.708em;height:3.596em",
+    "source_sha256": "25be04ae852b7a840bfb810c3559adcc54157f34b42f469e5f898c8c002ac221"
+  },
+  {
+    "source": "math/105,21-4.svg",
+    "alt": "\\Phi\\Big[\\underbrace{\\psi(a,b)}_{\\text{complex}}\\Big]=",
+    "style": "width:6.162em;height:2.675em;vertical-align:-1.576em",
+    "source_sha256": "39dd6b57351e91be798f676565a9f050f14ab565c8731f8d7b2f7bd8f95a67e6"
+  },
+  {
+    "source": "math/105,63-1.svg",
+    "alt": "\\begin{array}{ll} x^2-3x-x(x-3)=0 \\quad & \\text{The left-hand side really is} = 0 \\\\ x^2-3x-2=0 & \\text{Here it isn’t.}\\end{array}",
+    "style": "display:block;width:26.272em;height:2.883em",
+    "source_sha256": "11b1b421f36a320bffe6ed11ecb92f508cb65615e76f300b4d9b6d4dd450ad98"
+  },
+  {
+    "source": "math/105,99-2.svg",
+    "alt": "(\\exists\\, \\overset{\\scriptstyle\\text{real}}{x})\\; x^{2}-",
+    "style": "width:5.251em;height:1.459em;vertical-align:-0.164em;margin:-0.215em 0 -0.000em",
+    "source_sha256": "d4c380d2eea5f78b29a9a8430ca857fe98fb8521c1c84ee8bab9ef3293927060"
+  },
+  {
+    "source": "math/106,39-1.svg",
+    "alt": "\\sim(\\underbrace{1\\neq\\text{No.}'\\,\\varphi}_{p_1}\\cdot",
+    "style": "width:6.760em;height:2.233em;vertical-align:-1.448em",
+    "source_sha256": "6b975804a08fce7fc3e0025d333367857c69a89f496deebd6e1afb90f87a9a43"
+  },
+  {
+    "source": "math/106,39-2.svg",
+    "alt": "\\underbrace{2\\neq\\text{No.}'\\,\\varphi}_{p_2}\\cdot",
+    "style": "width:5.300em;height:2.233em;vertical-align:-1.448em",
+    "source_sha256": "8d79933ef8467d1b78c41ec6e584917616c9654152bbc69369b7b986f60f1587"
+  },
+  {
+    "source": "math/106,39-3.svg",
+    "alt": "\\underbrace{3\\neq\\text{No.}'\\,\\varphi}_{p_3}\\cdot",
+    "style": "width:5.300em;height:2.233em;vertical-align:-1.448em",
+    "source_sha256": "8c9d5b306d16d68079fdd9bc4c1aae4f3cd7762faa62a3329c3818ca7d3bf71c"
+  },
+  {
+    "source": "math/106,39-4.svg",
+    "alt": "\\text{to infinity})",
+    "style": "width:4.798em;height:1.011em;vertical-align:-0.283em",
+    "source_sha256": "970637f16f085b0d6b852d7c3613b78ea2dba01941ccb6270be417aa819145f8"
+  },
+  {
+    "source": "math/106,39-8.svg",
+    "alt": "{p}_{4}…\\text{to infinity}",
+    "style": "width:6.504em;height:1.011em;vertical-align:-0.283em",
+    "source_sha256": "06b7728a1f63f5a3558af5b4a447eb14d31a53c8ccbd28c09b441d2c388ea987"
+  },
+  {
+    "source": "math/106,51-1.svg",
+    "alt": "drawing: “The stretchable relation” over two parallel rules with a row of twelve small circles between them, “to infinity” at each end with a faint arrow pointing outwards; shaded weights a and b hang from the third and ninth circles",
+    "style": "display:block;width:24.700em;height:4.900em",
+    "source_sha256": "f6d00756ebe6fe44555dbec4617b054bb7a6af8f79541e90727d863073964a3d"
+  },
+  {
+    "source": "math/106,76-1.svg",
+    "alt": "\\text{and so on to infinity}",
+    "style": "width:8.915em;height:1.011em;vertical-align:-0.283em",
+    "source_sha256": "6208657b5adb957f273c9de7b3c68933d1c259b994f69000a2aa6cfdd85fd4c6"
+  },
+  {
+    "source": "math/106,83-1.svg",
+    "alt": "\\begin{array}{c|c|c}\\text{ag}&\\text{ar}&\\\\\\hline \\struck{T}&\\struck{T}&\\struck{T}\\\\ T&F&F\\\\ F&T&F\\\\ F&F&F\\end{array}",
+    "style": "display:block;width:6.266em;height:6.953em",
+    "source_sha256": "f90d089081b75b2aa2e99d4590dc10445f5e5f1ba684493ddd3bd010ef92ddec"
+  },
+  {
+    "source": "math/106,85-1.svg",
+    "alt": "\\begin{array}{c|c|c}\\text{ag}&\\text{ar}&\\\\\\hline \\struck{T}&\\struck{T}&\\struck{F}\\\\ T&F&T\\\\ F&T&F\\\\ F&F&F\\end{array}",
+    "style": "display:block;width:6.187em;height:6.953em",
+    "source_sha256": "eab83902cba88f2d798a197415929999df6063aa6ced89947102482565f94f5d"
+  },
+  {
+    "source": "math/106,85-2.svg",
+    "alt": "\\begin{array}{c|c|c}\\text{ag}&\\text{ar}&\\\\\\hline \\struck{T}&\\struck{T}&\\struck{F}\\\\ T&F&T\\\\ F&T&T\\\\ F&F&T\\end{array}",
+    "style": "display:block;width:6.187em;height:6.953em",
+    "source_sha256": "19b02e9b886e64cd4547a334de82a280e457d66f31dafb11af45a92b3f4bf31b"
+  },
+  {
+    "source": "math/106,91-1.svg",
+    "alt": "\\begin{array}{c|c|c} p & q & \\\\ \\hline \\struck{T} & \\struck{T} & \\struck{T} \\\\ T & F & T \\\\ F & T & T \\\\ F & F & F \\end{array}",
+    "style": "display:block;width:6.245em;height:6.946em",
+    "source_sha256": "0b884654088e12901d3ade0bce7a702d709b27abfb6f6a40296a4cd19277f16e"
+  },
+  {
+    "source": "math/106,298-4.svg",
+    "alt": "\\begin{array}{ll} \\text{$x$ as a general constant}\\;fa=\\varphi a & {\\sim}(fa=\\varphi a) \\\\ (x)\\cdot fx=\\varphi x:\\; {\\sim}(\\exists x)\\,fx\\neq\\varphi x \\quad & {\\sim}(x)\\,fx=\\varphi x\\;\\;(\\exists x)\\,fx\\neq\\varphi x\\end{array}",
+    "style": "display:block;width:27.519em;height:2.709em",
+    "source_sha256": "5710b0870eb1b5826ec75851609bc138edb530b33e888ab215e8c508ad2be3ae"
+  },
+  {
+    "source": "math/106,298-5.svg",
+    "alt": "\\begin{array}{ll} \\text{The rules do not lead to a solution} & \\text{The rules lead to a solution}\\\\ (x)\\,fx\\neq\\varphi x\\quad {\\sim}(\\exists x)\\,fx=\\varphi x & {\\sim}(x)\\,fx\\neq\\varphi x\\quad(\\exists x)\\,fx=\\varphi x \\\\ \\text{The rules lead to a forbidden equation.} & \\text{The rules do not forbid the equation.}\\end{array}",
+    "style": "display:block;width:35.387em;height:4.107em",
+    "source_sha256": "4df0246fe40a1132e815209370ffe609815609d927d59bb121ee7cdd0cb71030"
+  },
+  {
+    "source": "math/107,86-2.svg",
+    "alt": "\\dot{0}-\\text{spiral}",
+    "style": "width:4.206em;height:1.275em;vertical-align:-0.281em",
+    "source_sha256": "f571efe418cf655d1be4c813a977d7ccbfa1f44e5a896ff1c249e75921dfd330"
+  },
+  {
+    "source": "math/108,286-1.svg",
+    "alt": "\\begin{array}{cccc}  & 1 & \\text{to} & 3{,} \\\\ \\text{the}\\;\\text{second}\\;\\text{from} & 4 & \\text{to} & 15{,} \\\\ \\text{the}\\;\\text{third}\\;\\text{from} & 16 & \\text{to} & 63, \\\\ \\text{the}\\;m\\text{-th} &  & \\text{to} & {{4}^{m}}-1 \\end{array}",
+    "style": "display:block;width:15.896em;height:5.450em",
+    "source_sha256": "e03dfd135321ec4a233e4368dc405b7ff97900c1b68c6eba0a6fb3c9e78e0034"
+  },
+  {
+    "source": "math/108,286-2.svg",
+    "alt": "(4^{m})\\text{th}",
+    "style": "width:2.889em;height:0.890em;vertical-align:-0.164em",
+    "source_sha256": "52182d85cb535da1bf8fcf9963e14c0355de16cebc7fb97fe4e11b1d8162ff9b"
+  },
+  {
+    "source": "math/110,101-1.svg",
+    "alt": "\\begin{array}{c|c} p &  \\\\ \\hline T & F \\\\ F & T \\end{array}",
+    "style": "display:block;width:3.340em;height:4.146em",
+    "source_sha256": "d5de3076282929b5e7f9306eea797ecfb1930d2776eecb6366822abf82d02ba6"
+  },
+  {
+    "source": "math/110,104-1.svg",
+    "alt": "\\begin{array}{c|c|c} p &  &  \\\\ \\hline \\text{T} & \\text{F} & \\text{T} \\\\ \\text{F} & \\text{T} & \\text{F} \\end{array}",
+    "style": "width:4.979em;height:4.146em;vertical-align:-1.660em;margin-right:0.08em",
+    "source_sha256": "2bc275ed395b1c1197a6e4e5de56a0d64379fb87a5c220213b1d4d929b74181c"
+  },
+  {
+    "source": "math/110,116-1.svg",
+    "alt": "\\begin{array}{c|c} p &  \\\\ \\hline T & F \\\\ F & T \\end{array}",
+    "style": "width:3.340em;height:4.146em;vertical-align:-1.823em",
+    "source_sha256": "d5de3076282929b5e7f9306eea797ecfb1930d2776eecb6366822abf82d02ba6"
+  },
+  {
+    "source": "math/110,176-1.svg",
+    "alt": "\\begin{array}{r|l} \\text{capital } a & A \\\\ \\text{capital } b & B \\\\ \\text{capital } c & C \\end{array}",
+    "style": "width:6.458em;height:4.143em;vertical-align:-1.821em",
+    "source_sha256": "5810eec482071412f0b1e84bd4253300e2583a852bf32805f2b3210dad9b5447"
+  },
+  {
+    "source": "math/110,278-3.svg",
+    "alt": "♁ | church, □ | house, ⊙ | town",
+    "style": "width:4.357em;height:3.780em;vertical-align:-1.580em;margin-right:0.11em",
+    "source_sha256": "7980ff9dd919593c73f54deb09ad346298b009e8bbf98be1b9ac5939e62cf8e1"
+  },
+  {
+    "source": "math/110,278-4.svg",
+    "alt": "♁ – church, □ – house, ⊙ – town, joined by a vertical line",
+    "style": "display:block;width:4.450em;height:4.080em",
+    "source_sha256": "1fe0abc157408458b6ecc9038171e8c5a4a8293bf4bb8071474053cfb9231c8a"
+  },
+  {
+    "source": "math/110,279-1.svg",
+    "alt": "oval with three signs, vertical line and slanted lines to church, house, town",
+    "style": "display:block;width:5.703em;height:5.300em",
+    "source_sha256": "6c2295497c858cb65de6d51417b96c8b473dba645b3ac3e5b2ff21919aa46359"
+  },
+  {
+    "source": "math/111,198-1.svg",
+    "alt": "\\begin{array}{lll} & & \\bullet\\,{}^{\\text{Horae}} \\\\ \\overline{\\underline{\\text{passage}}} & \\bullet & \\\\ & & \\bullet \\end{array}",
+    "style": "display:block;width:9.800em;height:4.597em",
+    "source_sha256": "f6052d3310720b1a73c825b49b586c55f2c8e69be425e665026413a6d6750eee"
+  },
+  {
+    "source": "math/113,20r-1.svg",
+    "alt": "\\left.\\begin{array}{l} \\varphi0\\cdot S=\\varphi0\\cdot\\psi0=\\psi0\\cdot S \\\\ \\varphi1\\cdot S=\\varphi1\\cdot\\psi1=\\psi1\\cdot S \\\\ \\qquad\\text{and so on to infinity} \\end{array}\\right\\}\\quad\\alpha",
+    "style": "display:block;width:14.328em;height:4.135em",
+    "source_sha256": "171148c96828a8d679c08ec3ad1fd3cb1f9189b23f44896bc5895be9c25b1a14"
+  },
+  {
+    "source": "math/114,47v-1.svg",
+    "alt": "\\begin{array}{c|c} p & \\\\ \\hline T & F \\\\ F & T \\end{array}",
+    "style": "width:3.340em;height:4.146em;vertical-align:-1.823em",
+    "source_sha256": "d5de3076282929b5e7f9306eea797ecfb1930d2776eecb6366822abf82d02ba6"
+  },
+  {
+    "source": "math/116,341-1.svg",
+    "alt": "\\boxed{\\text{Red}}",
+    "style": "width:2.292em;height:1.280em;vertical-align:-0.287em",
+    "source_sha256": "383f283e6c3877c71593f1fd90052753ebe934f728c9488ca83dda8176543fa3"
+  },
+  {
+    "source": "math/118,68r-1.svg",
+    "alt": "(n+1)^{\\text{th}}",
+    "style": "width:3.833em;height:1.040em;vertical-align:-0.164em",
+    "source_sha256": "ab146246b031c56ec6bb9edad9a1a890f7aaa1598d7798c7ba39aa73f73adc32"
+  },
+  {
+    "source": "math/121,82r-1.svg",
+    "alt": "\\overset{⟳}{\\text{This}}",
+    "style": "width:1.910em;height:1.629em;vertical-align:-0.020em;margin:-0.529em 0 -0.000em",
+    "source_sha256": "69e33ceff6374493e171e02cde26435b28666c0a2fa22b42352df4ac9e0739c3"
+  },
+  {
+    "source": "math/122,98r-1.svg",
+    "alt": "(n+1)^{\\text{th}}",
+    "style": "width:3.833em;height:1.040em;vertical-align:-0.164em",
+    "source_sha256": "6fa3230ffaadcdc5775bdadaad258e47d2ba9a1ebe30e2d9b3961a39f51c6328"
+  },
+  {
+    "source": "math/122,98r-2.svg",
+    "alt": "n\\text{-}{}^{\\text{th}}",
+    "style": "width:1.614em;height:0.885em;vertical-align:-0.009em",
+    "source_sha256": "6bcbe45dbec1801a09995629db5946e9ee61b66fe46d07b8fa2f22682a27c9d7"
+  },
+  {
+    "source": "math/122,BCr-2.svg",
+    "alt": "{n}^{\\text{th}}",
+    "style": "width:1.281em;height:0.885em;vertical-align:-0.009em",
+    "source_sha256": "d451f62cb48055786d184eec7d8963eab4c97a834db783fc173dd293fc14208b"
+  },
+  {
+    "source": "math/126,68-1.svg",
+    "alt": "{1}^{\\text{st}}",
+    "style": "width:1.113em;height:0.805em;vertical-align:-0.003em",
+    "source_sha256": "b04278ea7b8b8dff9125df052db62e131b044da8e27d342e37eed092398e57f3"
+  },
+  {
+    "source": "math/126,68-2.svg",
+    "alt": "{1000}^{\\text{th}}",
+    "style": "width:2.725em;height:0.954em;vertical-align:-0.020em",
+    "source_sha256": "d146ad31bf2c1f0709e25927a12580315ad61390e78b2e2ea8976b82f52af00c"
+  },
+  {
+    "source": "math/137,135a-1.svg",
+    "alt": "“Joy” in mirror writing",
+    "style": "width:1.511em;height:1.051em;vertical-align:-0.321em",
+    "source_sha256": "774263d4b9d3b6b86dc666d08ce8180957efe759d305d7e53d676f4ed03de478"
+  },
+  {
+    "source": "math/137,135a-2.svg",
+    "alt": "Joy",
+    "style": "width:1.511em;height:1.051em;vertical-align:-0.321em",
+    "source_sha256": "b6ddde3023c1b99101d557bf90a27ad70e0dc78484c7c47cb9ad6e041de79dde"
+  },
+  {
+    "source": "math/142,137-2.svg",
+    "alt": "\\text{E sharp}",
+    "style": "width:3.363em;height:1.007em;vertical-align:-0.281em",
+    "source_sha256": "fdc39c29e836df7330f3893eba4704084f2e6d8a1877f96d3408576259e919cc"
+  },
+  {
+    "source": "math/144,28v-1.svg",
+    "alt": "“Joy” in mirror writing, boxed",
+    "style": "width:1.635em;height:1.175em;vertical-align:-0.383em",
+    "source_sha256": "94644b6c379337583371bfd666ed85f3b7bdf994f0e9fef3272486d0f0f2de9a"
+  },
+  {
+    "source": "math/144,28v-2.svg",
+    "alt": "Joy, boxed",
+    "style": "width:1.635em;height:1.175em;vertical-align:-0.383em",
+    "source_sha256": "7e092a5415524e4172311cd008c53b3ebb6407399800a3b5541087613b545b5d"
+  },
+  {
+    "source": "math/148,2r-1.svg",
+    "alt": "\\begin{array}{ll} & {\\scriptstyle\\text{the eye \\& the wood}}\\\\ \\mathbf{A} & \\\\ {\\;\\;\\scriptstyle\\mathbf{A}} & \\end{array}",
+    "style": "display:block;width:9.189em;height:4.050em",
+    "source_sha256": "8bd8e0c14f15e3068a3903419224a4b020402e46060e2476ac9a995a748cc488"
+  },
+  {
+    "source": "math/152,68-1.svg",
+    "alt": "\\begin{array}{ll}\\text{Black \\& White} & \\text{White Black}\\\\ \\text{White \\& Yellow} & \\text{Red Black}\\\\ \\text{White \\& Blue} & \\text{White Blue}\\end{array}",
+    "style": "display:block;width:14.394em;height:4.050em",
+    "source_sha256": "2cc22b9539328e210159f555f0273c8e107b733f01c5c3502d4ba47024fb5d98"
+  },
+  {
+    "source": "math/153a,125r-1.svg",
+    "alt": "\\begin{array}{lll} & & \\bullet\\,{}^{\\text{Horae}} \\\\ \\overline{\\underline{\\text{passage}}} & \\bullet & \\\\ & & \\bullet \\end{array}",
+    "style": "display:block;width:9.800em;height:4.597em",
+    "source_sha256": "f6052d3310720b1a73c825b49b586c55f2c8e69be425e665026413a6d6750eee"
+  },
+  {
+    "source": "math/202,27r-1.svg",
+    "alt": "{T}_{r}",
+    "style": "width:0.969em;height:0.848em;vertical-align:-0.156em",
+    "source_sha256": "a59acd722339aec16e128b32d117738800fa3b11144e0bef27a0a75dddffa433"
+  },
+  {
+    "source": "math/202,27r-2.svg",
+    "alt": "T_{rs}",
+    "style": "width:1.244em;height:0.850em;vertical-align:-0.158em",
+    "source_sha256": "bfa81079d3b7a4256092bc0e377de14dac6d7e8a3242896eb750569650b70edc"
+  },
+  {
+    "source": "math/202,27r-3.svg",
+    "alt": "T_{rs}:T_{r}",
+    "style": "width:3.019em;height:0.850em;vertical-align:-0.158em",
+    "source_sha256": "6ee3b6700dcde6245d1ce80530e882ff54cb456d815beabdf69acc7ac85f0861"
+  },
+  {
+    "source": "math/204,27r-1.svg",
+    "alt": "{T}_{r}",
+    "style": "width:0.969em;height:0.848em;vertical-align:-0.156em",
+    "source_sha256": "a59acd722339aec16e128b32d117738800fa3b11144e0bef27a0a75dddffa433"
+  },
+  {
+    "source": "math/204,27r-2.svg",
+    "alt": "T_{rs}",
+    "style": "width:1.244em;height:0.850em;vertical-align:-0.158em",
+    "source_sha256": "bfa81079d3b7a4256092bc0e377de14dac6d7e8a3242896eb750569650b70edc"
+  },
+  {
+    "source": "math/204,27r-3.svg",
+    "alt": "T_{rs}:T_{r}",
+    "style": "width:3.019em;height:0.850em;vertical-align:-0.158em",
+    "source_sha256": "6ee3b6700dcde6245d1ce80530e882ff54cb456d815beabdf69acc7ac85f0861"
+  },
+  {
+    "source": "math/209,96-1.svg",
+    "alt": "0{\\cdot}\\stack{000}{111}…\\;\\text{to infinity}",
+    "style": "width:7.926em;height:1.278em;vertical-align:-0.347em",
+    "source_sha256": "edc744e15cc9f2b1755462218ff1ac6b0c5db458a09ef1aa402f93b4121c7d7c"
+  },
+  {
+    "source": "math/211,38-1.svg",
+    "alt": "\\begin{array}{c|c} (\\exists x)\\cdot fx & fa \\\\ \\hline \\text{T} & \\text{T} \\\\ \\hline \\text{T} & \\text{F} \\\\ \\hline \\text{F} & \\text{T} \\\\ \\hline \\text{F} & \\text{F} \\end{array}",
+    "style": "display:block;width:6.552em;height:7.156em",
+    "source_sha256": "c09f59833c2f4af81f9ad76dfad102110a6bdef59e4996df5454dc6414fe7890"
+  },
+  {
+    "source": "math/211,90-1.svg",
+    "alt": "\\overline{\\underline{|\\enclose{updiagonalstrike}{M}|\\enclose{updiagonalstrike}{T}|\\enclose{updiagonalstrike}{W}|\\enclose{updiagonalstrike}{T}|F|\\enclose{updiagonalstrike}{S}|\\enclose{updiagonalstrike}{S}|}}",
+    "style": "width:9.730em;height:1.938em;vertical-align:-0.625em;margin:-0.233em 0 -0.000em",
+    "source_sha256": "aec00c18fcc117189d69dbf71c69a6f854a3382fc5214bf8a1d68158f9c395bc"
+  },
+  {
+    "source": "math/211,196-1.svg",
+    "alt": "\\begin{array}{ccc} p & \\mid & \\\\ \\hline T & \\mid & F \\\\ \\hline F & \\mid & T \\end{array}",
+    "style": "display:block;width:4.478em;height:4.216em",
+    "source_sha256": "8b11943f967bea383d8f240947c357f87ba6b324ceb0416f3c9005cb38185ebd"
+  },
+  {
+    "source": "math/211,198-1.svg",
+    "alt": "\\begin{array}{ccccc}p&\\mid&&&\\\\\\hline \\text{T}&\\mid&\\text{F}&\\mid&\\text{T}\\\\\\hline \\text{F}&\\mid&\\text{T}&\\mid&\\text{F}\\end{array}",
+    "style": "width:7.255em;height:4.216em;vertical-align:-1.858em",
+    "source_sha256": "03f7b01246b584c58f29cd039fd50b768d13c6dc27c6f126dced1882fb0c5aee"
+  },
+  {
+    "source": "math/211,297-4.svg",
+    "alt": "♁ | church, □ | house, ⊙ | town",
+    "style": "width:4.357em;height:3.780em;vertical-align:-1.580em;margin-right:0.11em",
+    "source_sha256": "7980ff9dd919593c73f54deb09ad346298b009e8bbf98be1b9ac5939e62cf8e1"
+  },
+  {
+    "source": "math/211,297-5.svg",
+    "alt": "♁ – church, □ – house, ⊙ – town, joined by a vertical line",
+    "style": "display:block;width:4.450em;height:4.080em",
+    "source_sha256": "1fe0abc157408458b6ecc9038171e8c5a4a8293bf4bb8071474053cfb9231c8a"
+  },
+  {
+    "source": "math/211,297-6.svg",
+    "alt": "oval with three signs, vertical line and slanted lines to church, house, town",
+    "style": "display:block;width:5.703em;height:5.300em",
+    "source_sha256": "6c2295497c858cb65de6d51417b96c8b473dba645b3ac3e5b2ff21919aa46359"
+  },
+  {
+    "source": "math/211,566-1.svg",
+    "alt": "\\begin{array}{ll} f0\\;\\&\\;S=f0\\;\\&\\;F0=F0\\;\\&\\;S & \\\\ f1\\;\\&\\;S=f1\\;\\&\\;F1=F1\\;\\&\\;S & \\ldots A \\\\ \\text{and so on to infinity} & \\end{array}",
+    "style": "display:block;width:15.432em;height:4.135em",
+    "source_sha256": "058b683285d182e3475deae6abed54b3c40f87c6c23326202996db476013c458"
+  },
+  {
+    "source": "math/211,567-1.svg",
+    "alt": "\\begin{array}{ll} P\\;\\&\\;f0=P\\;\\&\\;f0\\;\\&\\;F0=P\\;\\&\\;f0\\;\\&\\;S & \\\\ P\\;\\&\\;f1=P\\;\\&\\;f1\\;\\&\\;F1=P\\;\\&\\;f1\\;\\&\\;S & \\ldots B \\\\ P\\;\\&\\;f2=P\\;\\&\\;f2\\;\\&\\;F2=P\\;\\&\\;f2\\;\\&\\;S & \\\\ \\qquad\\qquad\\text{and so on to infinity} & \\end{array}",
+    "style": "display:block;width:19.123em;height:5.561em",
+    "source_sha256": "004ab93ccdaa3d6a7231508f8d9f074a4a6087014cae7e6730bb712d6f32f4b1"
+  },
+  {
+    "source": "math/212,IV-39-3-1.svg",
+    "alt": "\\begin{array}{ccc} p & \\mid & \\\\ \\hline \\text{T} & \\mid & \\text{F} \\\\ \\hline \\text{F} & \\mid & \\text{T} \\end{array}",
+    "style": "display:block;width:4.434em;height:4.216em",
+    "source_sha256": "78922173e44515b483181e77daf929b4be32600aece4ed4fbcf68ecc6947d2e5"
+  },
+  {
+    "source": "math/212,IV-39-8-1.svg",
+    "alt": "\\begin{array}{ccccc} p & \\mid & & & \\\\ \\hline \\text{T} & \\mid & \\text{F} & \\mid & \\text{T} \\\\ \\hline \\text{F} & \\mid & \\text{T} & \\mid & \\text{F} \\end{array}",
+    "style": "width:7.255em;height:4.216em;vertical-align:-1.858em",
+    "source_sha256": "03f7b01246b584c58f29cd039fd50b768d13c6dc27c6f126dced1882fb0c5aee"
+  },
+  {
+    "source": "math/212,IX-66-5-1.svg",
+    "alt": "\\begin{array}{r@{\\;}c@{\\;}l} (\\exists x)\\cdot fx & ! & fa \\\\ \\hline T & ! & T \\\\ \\hline T & ! & F \\\\ \\hline \\struck{F} & ! & \\struck{T} \\\\ \\hline F & ! & F \\end{array}",
+    "style": "display:block;width:6.494em;height:7.156em",
+    "source_sha256": "09d6529e4e086cc11e5c4dc3492af353c78f166d7172ad687d4fd44ad3d307d7"
+  },
+  {
+    "source": "math/212,V-42-21-4.svg",
+    "alt": "♁ | church, □ | house, ⊙ | town",
+    "style": "width:4.357em;height:3.780em;vertical-align:-1.580em;margin-right:0.11em",
+    "source_sha256": "7980ff9dd919593c73f54deb09ad346298b009e8bbf98be1b9ac5939e62cf8e1"
+  },
+  {
+    "source": "math/212,V-42-21-5.svg",
+    "alt": "♁ – church, □ – house, ⊙ – town, joined by a vertical line",
+    "style": "display:block;width:4.450em;height:4.080em",
+    "source_sha256": "1fe0abc157408458b6ecc9038171e8c5a4a8293bf4bb8071474053cfb9231c8a"
+  },
+  {
+    "source": "math/212,V-42-21-6.svg",
+    "alt": "oval with three signs, vertical line and slanted lines to church, house, town",
+    "style": "display:block;width:5.703em;height:5.300em",
+    "source_sha256": "6c2295497c858cb65de6d51417b96c8b473dba645b3ac3e5b2ff21919aa46359"
+  },
+  {
+    "source": "math/212,VI-55-3-1.svg",
+    "alt": "\\overline{\\underline{|\\enclose{updiagonalstrike}{M}|\\enclose{updiagonalstrike}{T}|\\enclose{updiagonalstrike}{W}|\\enclose{updiagonalstrike}{T}|F|\\enclose{updiagonalstrike}{S}|\\enclose{updiagonalstrike}{S}|}}",
+    "style": "width:9.730em;height:1.938em;vertical-align:-0.625em;margin:-0.233em 0 -0.000em",
+    "source_sha256": "aec00c18fcc117189d69dbf71c69a6f854a3382fc5214bf8a1d68158f9c395bc"
+  },
+  {
+    "source": "math/212,XVI-118-6-1.svg",
+    "alt": "\\begin{array}{ll} P\\;\\&\\;f0=P\\;\\&\\;f0\\;\\&\\;F0=P\\;\\&\\;f0\\;\\&\\;S & \\\\ P\\;\\&\\;f1=P\\;\\&\\;f1\\;\\&\\;F1=P\\;\\&\\;f1\\;\\&\\;S & \\ldots B \\\\ P\\;\\&\\;f2=P\\;\\&\\;f2\\;\\&\\;F2=P\\;\\&\\;f2\\;\\&\\;S & \\\\ \\qquad\\qquad\\text{and so on to infinity} & \\end{array}",
+    "style": "display:block;width:19.123em;height:5.561em",
+    "source_sha256": "004ab93ccdaa3d6a7231508f8d9f074a4a6087014cae7e6730bb712d6f32f4b1"
+  },
+  {
+    "source": "math/213,160r-1.svg",
+    "alt": "\\begin{array}{ccc} p & \\mid & \\\\ \\hline T & \\mid & F \\\\ \\hline F & \\mid & T \\end{array}",
+    "style": "display:block;width:4.478em;height:4.216em",
+    "source_sha256": "8b11943f967bea383d8f240947c357f87ba6b324ceb0416f3c9005cb38185ebd"
+  },
+  {
+    "source": "math/213,163r-1.svg",
+    "alt": "\\begin{array}{c|c|c} p & & \\\\ \\hline \\text{T} & \\text{F} & \\text{T} \\\\ \\hline \\text{F} & \\text{T} & \\text{F} \\end{array}",
+    "style": "width:4.979em;height:4.216em;vertical-align:-0.430em",
+    "source_sha256": "4b8b336d27aecc3ebd34983b3931cb61c11fe071383f86962d1db8082d1efbd8"
+  },
+  {
+    "source": "math/213,167r-1.svg",
+    "alt": "\\begin{array}{c|c} p & \\\\ \\hline T & F \\\\ \\hline F & T \\end{array}",
+    "style": "width:3.340em;height:4.216em;vertical-align:-1.858em",
+    "source_sha256": "19f7527107e415c68ca2fcfbcd1c6d9325696189b3cfc4935501da1f3639567b"
+  },
+  {
+    "source": "math/213,185r-4.svg",
+    "alt": "♁ | church, □ | house, ⊙ | town",
+    "style": "width:4.357em;height:3.780em;vertical-align:-1.580em;margin-right:0.11em",
+    "source_sha256": "7980ff9dd919593c73f54deb09ad346298b009e8bbf98be1b9ac5939e62cf8e1"
+  },
+  {
+    "source": "math/213,185r-5.svg",
+    "alt": "♁ – church, □ – house, ⊙ – town, joined by a vertical line",
+    "style": "display:block;width:4.450em;height:4.080em",
+    "source_sha256": "1fe0abc157408458b6ecc9038171e8c5a4a8293bf4bb8071474053cfb9231c8a"
+  },
+  {
+    "source": "math/213,185r-6.svg",
+    "alt": "oval with three signs, vertical line and slanted lines to church, house, town",
+    "style": "display:block;width:5.703em;height:5.300em",
+    "source_sha256": "6c2295497c858cb65de6d51417b96c8b473dba645b3ac3e5b2ff21919aa46359"
+  },
+  {
+    "source": "math/213,228r-1.svg",
+    "alt": "\\overline{\\underline{|\\enclose{updiagonalstrike}{M}|\\enclose{updiagonalstrike}{T}|\\enclose{updiagonalstrike}{W}|\\enclose{updiagonalstrike}{T}|\\enclose{updiagonalstrike}{F}|\\enclose{updiagonalstrike}{S}|\\enclose{updiagonalstrike}{S}|}}",
+    "style": "width:10.264em;height:1.938em;vertical-align:-0.625em;margin:-0.233em 0 -0.000em",
+    "source_sha256": "ab1fa4bb410137305f184a8bad2da45cd8c60c0981a67ad500c0276fa4c1679d"
+  },
+  {
+    "source": "math/213,295r-1.svg",
+    "alt": "\\begin{array}{ccc} (\\exists x)\\cdot fx & ! & fa \\\\ \\hline T & ! & T \\\\ \\hline T & ! & F \\\\ \\hline F & ! & T \\\\ \\hline F & ! & F \\end{array}",
+    "style": "display:block;width:7.760em;height:7.156em",
+    "source_sha256": "1a477e26ac49e830b1265792cf73277e00a8a1144b889a21a203ad50ab021e9f"
+  },
+  {
+    "source": "math/213,611r-1.svg",
+    "alt": "\\begin{array}{ll} f0\\;\\&\\;S=f0\\;\\&\\;F0=F0\\;\\&\\;S & \\\\ f1\\;\\&\\;S=f1\\;\\&\\;F1=F1\\;\\&\\;S & \\ldots A \\\\ \\text{and so on to infinity} & \\end{array}",
+    "style": "display:block;width:15.432em;height:4.135em",
+    "source_sha256": "058b683285d182e3475deae6abed54b3c40f87c6c23326202996db476013c458"
+  },
+  {
+    "source": "math/213,649r-4.svg",
+    "alt": "\\frac{1}{(n+2)}+…\\frac{1}{(n+r)}\\;\\text{equal to or greater than}\\;1",
+    "style": "width:18.222em;height:1.346em;vertical-align:-0.461em",
+    "source_sha256": "a43dcf0e5ea6fa840698b79499e68da0bcfa98ee920d26f6b5e201198bec13ae"
+  },
+  {
+    "source": "math/213,753r-1.svg",
+    "alt": "0,\\stack{000}{111}\\ldots\\text{to infinity}",
+    "style": "width:7.785em;height:1.278em;vertical-align:-0.347em",
+    "source_sha256": "0315d05ab66710cd4ec042c001e91eeb3a8bb24dd9d593c8c3b9e57d188fd59c"
+  },
+  {
+    "source": "math/213,753r-2.svg",
+    "alt": "0,\\stack{000\\ldots}{111\\ldots}\\ \\text{to infinity}",
+    "style": "width:7.449em;height:1.278em;vertical-align:-0.347em",
+    "source_sha256": "fc723bebbebaf7d07887b6d8f7a255abafa467f4fa85fefd67e28b2aaa49aad4"
+  },
+  {
+    "source": "math/229,448-1.svg",
+    "alt": "\\begin{array}{l@{\\quad}l@{\\qquad\\quad}l@{\\quad}l} \\text{for} & F'(1) & F(1,1) & \\\\ \\text{for} & F'(2) & F(2,2) & \\text{etc.} \\end{array}",
+    "style": "display:block;width:13.826em;height:2.650em",
+    "source_sha256": "163435f670312ad90c9faaa4539f76b50499abad75cff9abcd17e68323de7c2d"
+  },
+  {
+    "source": "math/233b,61-1.svg",
+    "alt": "\\begin{array}{l@{\\quad}l@{\\qquad\\quad}l@{\\quad}l} \\text{for} & F'(1) & F(1,1) & \\\\ \\text{for} & F'(2) & F(2,2) & \\text{etc.} \\end{array}",
+    "style": "display:block;width:13.826em;height:2.650em",
+    "source_sha256": "163435f670312ad90c9faaa4539f76b50499abad75cff9abcd17e68323de7c2d"
+  },
+  {
+    "source": "math/ms-102-32r-projection.svg",
+    "alt": "a — Reality, “a” — Model (picture)",
+    "style": "display:block;width:15.250em;height:4.750em",
+    "source_sha256": "7daeffcea3a6825754095facf13bf5c9b720f435ed680bd8dbd9459cf88cb2ae"
+  },
+  {
+    "source": "math/ms-104-7-truth.svg",
+    "alt": "› p q | FF T, TF T, FT ␣, TT T ‹",
+    "source_sha256": "210b2d5b34dba80542a5fa2d6aeb88adc5d269e4591e70763cee444561826788"
+  },
+  {
+    "source": "math/ms-105-10-unknown.svg",
+    "alt": "\\overset{\\text{unknown}}{x^{2}}\\kern-1.25em{}=4",
+    "style": "width:3.595em;height:1.601em;vertical-align:-0.011em",
+    "source_sha256": "a0dc92e890c137bc00093df3e3c624aa97b0a1054d10080c0e796600ec277f8e"
+  },
+  {
+    "source": "math/ms-107-155-letters.svg",
+    "alt": "(ab cd ef df) “af” / af",
+    "source_sha256": "dc49f23cf4c97b0d5271b566475ae6a6e8c4994f28bb3bc2849912b9f49a1969"
+  },
+  {
+    "source": "math/ms-108-192-motion.svg",
+    "alt": "this point moving here?",
+    "source_sha256": "441251834199d607d67480dcdd6acb0e31e376e17d673b8501e4b6612a73a6e2"
+  },
+  {
+    "source": "math/ms-108-220-meaning.svg",
+    "alt": "can I not trace this out in advance and mean that.",
+    "source_sha256": "787f4b0bfecd21b89d847de2d92b0a7b634c81464eaee57cc39e0a5e785eaee8"
+  },
+  {
+    "source": "math/ms-113-24v-example.svg",
+    "alt": "“a ↗, b ↘, c →, d ←   a a c b d d”",
+    "source_sha256": "fe8ca33d1b4e5e7d17f5d49bdd8a6471437ff702f4c5750d191da373686b4109"
+  },
+  {
+    "source": "math/ms-113-39v-series.svg",
+    "alt": "A, AB, ABC, ABCD, etc. and □, [·], [··], [···], etc.",
+    "source_sha256": "ee6efc6ace04bdbfb498931401e2c4e0857ac2f1dc053e227b42debb0c6951b2"
+  },
+  {
+    "source": "math/ms-131-40-correspondence.svg",
+    "alt": "In … z … z … z … is = … = … = …",
+    "source_sha256": "08dd51f6cd0f39ec2f1131657c38fe4b5c66c3af48d13873492f0b5184f32be6"
+  },
+  {
+    "source": "math/ms-132-156-pointer.svg",
+    "alt": "Ŧ → upper right, is located here.",
+    "source_sha256": "fe59f046d0eedc36b55ac3c9a78964ade61df2f655238a9f23aafb1e55bb8dc4"
+  },
+  {
+    "source": "math/ms-159-14r-loop.svg",
+    "alt": "It is not true that ξ is the case, but ξ is the following sentence:↰",
+    "style": "display:block;width:14.900em;height:5.400em",
+    "source_sha256": "62a77582f01f259359ca3ec92c1015d616f578e0459e2052abed196a4d34a45c"
+  },
+  {
+    "source": "math/ts-212-133-9-r.svg",
+    "alt": "Crossed out. R. a + (1 + 1) = (a + 1) + 1  /  ↓    ↓  /  a + (x + 1)    (a + x) + 1  /  a + ((x + 1) + 1)    ((a + x) + 1) + 1",
+    "source_sha256": "d594aee0c0fc2007fb9f1f26bac2e09a097d44fce05ce77ceac3509379711813"
+  },
+  {
+    "source": "math/ts-212-133-9-comparison.svg",
+    "alt": "Crossed out. a + (1 + 1) = (a + 1) + 1  /  a + (x + 1)    (a + x) + 1  /  a + ((x + 1) + 1)    ((a + x) + 1) + 1",
+    "source_sha256": "e3a7d38b2c893097e283ef15fab1cead8ffc56b90830416ecaee7f853f1ca464"
+  },
+  {
+    "source": "math/ts-212-134-29-proof.svg",
+    "alt": "Crossed out. \\begin{array}{l}a\\cdot1=a\\quad(D)\\\\ a\\cdot(b+1)=a\\cdot b+a\\quad(M)\\\\[.6em]\\left.\\begin{aligned}a\\cdot(b+(c+1))&\\overset{R}{=}a\\cdot((b+c)+1)\\overset{M}{=}a\\cdot(b+c)+a\\\\a\\cdot b+(a\\cdot(c+1))&\\overset{M}{=}a\\cdot b+(a\\cdot c+a)\\overset{I}{=}(a\\cdot b+a\\cdot c)+a\\end{aligned}\\right\\}\\; a\\cdot(b+c)=a\\cdot b+a\\cdot c\\quad(\\mathrm{IV})\\end{array}",
+    "source_sha256": "22cded9bf052f843900dfbcd910bd5b311738837c1003cefa10e460927b4eccf"
+  },
+  {
+    "source": "math/ts-212-134-29-rule.svg",
+    "alt": "Crossed out. \\left.\\begin{array}{l} F_1(1)=F_2(1),\\\\ F_1(x+1)=f(F_1(x))\\\\ F_2(x+1)=f(F_2(x))\\end{array}\\right\\}\\quad F_1(x)=F_2(x)\\;....\\;(r)",
+    "source_sha256": "76b6604f2f0532e9090593ae762638b279304d505918ddf8e73efca2deb1d1e4"
+  },
+  {
+    "source": "math/ts-212-147-7-defs.svg",
+    "alt": "Crossed out. \\begin{array}{l} ((1)+1) \\overset{\\text{I}}{=} 2 \\ldots \\text{Def.} \\qquad ((((1)+1)+1)+1) \\overset{\\text{II}}{=} 4 \\ldots \\text{Def.} \\\\ a+(b+1) \\overset{\\text{III}}{=} (a+b)+1 \\ldots \\text{Def.} \\\\ 2+2 \\overset{\\text{I}}{=} ((1)+1)+((1)+1) \\overset{\\text{III}}{=} (((1)+1)+1)+1 \\overset{\\text{II}}{=} 4, \\qquad {:}. \\; 2+2=4 \\end{array}",
+    "source_sha256": "ce835f744f6e0ad89a25f0cdf1e459cbae1eaf6deff6c3ddfa2f66a1e72ea1b5"
+  },
+  {
+    "source": "math/ts-213-79v-projections.svg",
+    "alt": "A journey across the two hemispheres. A dashed line continues outside the right circle.",
+    "source_sha256": "07e8d5214a09de5d3163d4a2a29048521d6005dfbb24662b5826bd3c4b65eb7d"
+  },
+  {
+    "source": "math/ts-221a-164-polygon.svg",
+    "alt": "Irregular polygon with a short rectangular foot.",
+    "source_sha256": "3354181f2be092d9b441611bf0df451538d6557cc9edba645fe18658d905a2d5"
+  },
+  {
+    "source": "math/ts-221a-197-tangent.svg",
+    "alt": "One solid black segment on the tangent above the alternating black and white segments of the arc.",
+    "source_sha256": "4febb026d735ae13b172e3d70f556af9b102bb51a3f7b74cc4f9d32439a6bc8e"
+  },
+  {
+    "source": "math/ts-208-63r-wave.svg",
+    "alt": "A sine wave with faint stretches. Beside it are a circle and six unlabelled lines.",
+    "source_sha256": "88ee20f921c509870957b45301daa42a3da9b25a35b077e5afc2bad771716366"
+  },
+  {
+    "source": "math/ts-210-77-value.svg",
+    "alt": "\\begin{aligned}(a_1+1)\\cdot n &=(a_1+1)a_0m+(a_1+1)\\cdot a_2=\\ldots+a_1a_2+a_2\\\\ &=\\ldots+\\underbrace{a_1a_2+1}_{m}+a_2-1.\\end{aligned}",
+    "source_sha256": "05302f220432a1b1da0291e02e953aca59e68ee4d9f2ac4f828708b6f3bcf80e"
+  },
+  {
+    "source": "math/ts-304-2-table.svg",
+    "alt": "\\begin{array}{l@{\\qquad\\qquad}l} \\text{Old way of speaking} & \\text{New way of speaking} \\\\[0.6em] \\text{L.W. has pains} & \\text{There is pain} \\\\[0.6em] \\text{L.W. has pain in his} & \\text{There is pain in L.W.’s left hand} \\\\ \\text{left hand} &  \\\\[0.6em] \\text{N. has pains} & \\text{N. behaves as L.W. does when} \\\\  & \\text{there is pain.} \\\\[0.6em] \\text{N. feigns pain in his hand} & \\text{N. feigns L.W.’s behaviour} \\\\  & \\text{when there is pain in his hand} \\\\[0.6em] \\text{I feel sorry for N. because} & \\text{I feel sorry for N. because he} \\\\ \\text{he has pains} & \\text{behaves as L.W. does when …} \\end{array}",
+    "style": "display:block;width:30.542em;height:17.135em",
+    "source_sha256": "880a3044592b8e4c9c338f2e7fc571ea718da8024537b4d16c5c834447801665"
+  },
+  {
+    "source": "math/ms-112-18r-steps.svg",
+    "alt": "\\begin{array}{l}(b+1)+a\\;\\stack{\\text{I}}{=}\\;b+(1+a)\\;\\stack{\\text{II}}{=}\\;b+(a+1)\\;\\stack{\\text{D}}{=}\\;(b+a)+1\\\\[1ex]\\left.\\begin{array}{l}(b+1)+1\\;\\stack{\\text{D}}{=}\\;b+(1+1)\\\\(b+1)+(a+1)\\;\\stack{\\text{D}}{=}\\;((b+1)+a)+1\\\\b+(1+(a+1))\\;\\stack{\\text{D}}{=}\\;b+((1+a)+1)\\;\\stack{\\text{D}}{=}\\;(b+(1+a))+1\\end{array}\\right\\}\\end{array}  i.e. there is an arithmetical periodic proof here.  \\left.\\begin{array}{l}b+(1+1)=b+(1+1)\\\\b+(1+(a+1))\\;\\stack{\\text{D}}{=}\\;b+((1+a)+1)\\;\\stack{\\text{D}}{=}\\;(b+(1+a))+1\\\\b+((a+1)+1)\\;\\stack{\\text{D}}{=}\\;(b+(a+1))+1\\end{array}\\right\\}",
+    "source_sha256": "974e66c3b7c68f6babbc8e0c8f0f89747b60d324be07e4ed47287648a7b6ba1a"
+  },
+  {
+    "source": "math/ms-112-45r-u.svg",
+    "alt": "\\begin{aligned}&[a+(b+1)\\overset{\\alpha}{=}(a+b)+1]\\ \\&\\ [a+(b+(c+1))\\overset{\\beta}{=}(a+(b+c))+1]\\ \\&\\\\ &[((a+b)+(c+1))\\overset{\\gamma}{=}((a+b)+c)+1]\\ {\\cdot}\\overset{\\text{Def}}{=}{\\cdot}\\ a+(b+c)\\cdot\\mathcal{J}\\cdot(a+b)+c\\ \\ldots\\ U)\\ \\ \\text{and}\\end{aligned}",
+    "style": "display:block;width:36.506em;height:3.304em",
+    "source_sha256": "ee3ae6b1f3c8f9aa0cb1a982907e78f86ef78aef28e744d7f56205c85214632b"
+  },
+  {
+    "source": "math/ms-113-27r-table.svg",
+    "alt": "\\begin{array}{lcl} \\text{old} & & \\text{new} \\\\ (\\exists x,y)\\,\\varphi(x,y) & \\text{- - - -} & (\\exists x,y)\\,\\varphi(x,y)\\,.\\vee.\\,(\\exists x)\\,\\varphi(x,x) \\\\ (\\exists x,y)\\cdot\\varphi(x,y)\\cdot x\\neq y & \\text{- - -} & (\\exists x,y)\\,\\varphi(x,y) \\end{array}",
+    "source_sha256": "13efc9639bea8b2b117870c0dc44886fbab69436bdca7f887f6a4920054033ab"
+  },
+  {
+    "source": "math/ms-153b-7r-cancelled.svg",
+    "alt": "Crossed out. a ↘ A, b ↗ B",
+    "source_sha256": "a0052551dc9cb87109a5d7dcb0905aed262de532ef0e9ed80e3164bced5a6932"
+  },
+  {
+    "source": "math/ts-203-38r-not.svg",
+    "alt": "N(\\overline{\\xi})={\\sim}\\xi\\;(\\text{not}\\;\\xi)",
+    "style": "width:8.204em;height:1.277em;vertical-align:-0.226em",
+    "source_sha256": "90b87f5ab002e6351478fc81c6bb39274ba735993ca001276c10232d9164c5a0"
+  },
+  {
+    "source": "math/ts-245-319-examples.svg",
+    "alt": "\\begin{array}{l@{\\quad}l@{\\qquad\\quad}l@{\\quad}l} & F'(1) & F\\,(1,1) & \\\\ \\text{for} & F'(2) & F\\,(2,2) & \\text{etc.} \\end{array}",
+    "style": "display:block;margin-left:auto;margin-right:auto;width:13.993em;height:2.650em",
+    "source_sha256": "664d9f7ec1f288339370be893177069a97d9e4563687cfd4ee5360a877f5035b"
+  },
+  {
+    "source": "math/ms-112-45v-power.svg",
+    "alt": "x\\cdot x\\cdot x\\cdot\\ldots n\\text{ times}=x^{n}\\,",
+    "style": "width:10.368em;height:0.724em;vertical-align:-0.020em",
+    "source_sha256": "829310975c1b0fe2084cdd8cdad773bb39f3e16a4c9e19ead6032bf1799dc56d"
+  },
+  {
+    "source": "math/ms-116-60-polynomial.svg",
+    "alt": "n\\ \\text{and}\\ n^{2}+2n+2=0",
+    "style": "width:9.522em;height:0.900em;vertical-align:-0.050em",
+    "source_sha256": "6aaf5ce813684e72f7d73cb6cbe39dd7d793dc7293d19bc55af676af899fd711"
+  },
+  {
+    "source": "math/ms-154-65r-powers.svg",
+    "alt": "\\text{uf}{2}^{n}\\;\\&\\;\\text{uf}{3}^{n}\\;\\&\\;\\text{uf}{4}^{n}\\;\\text{etc.}",
+    "style": "width:10.181em;height:0.748em;vertical-align:-0.020em",
+    "source_sha256": "fdd87e2aed8f95d3e9b5594a1c7558f6e6a43eff21b43e2849415f4fb88067b0"
+  },
+  {
+    "source": "math/ms-135-60r-examples.svg",
+    "alt": "\\begin{array}{c@{\\quad}l@{\\;}c@{\\;}l} \\text{for} & \\phi'(1) & : & \\phi(1,1) \\\\ \\text{\"} & \\phi'(2) & : & \\phi(2,2) \\\\ \\text{etc.} \\end{array}",
+    "style": "display:block;margin-left:auto;margin-right:auto;width:9.520em;height:4.098em",
+    "source_sha256": "5b5eb8024f97d51a812eaa4130bd07e5cde52d78a1381541807ecdc68367a65e"
+  },
+  {
+    "source": "math/ts-210-46-condition.svg",
+    "alt": "\\text{equal to or greater than}\\;1",
+    "style": "width:11.144em;height:1.009em;vertical-align:-0.283em",
+    "source_sha256": "ac162041d88afedeae9f198759d085dd0da85a2660df2b85a34171cf6e6cd6a4"
+  },
+  {
+    "source": "math/ts-210-47-ranges.svg",
+    "alt": "\\begin{array}{r@{\\;}c@{\\;}l}1 & \\text{to} &3,\\;\\text{the second from}\\\\4 & \\text{to} &15,\\;\\text{the third from}\\\\16&\\text{to}&63,\\;\\text{the }m\\text{th up to }4^m-1.\\end{array}",
+    "style": "display:block;margin-left:auto;margin-right:auto;width:14.359em;height:4.081em",
+    "source_sha256": "323a73d803891cac9bdf3a65ad5c54018c5cd97cba5f0d305fb1a15e64a20308"
+  },
+  {
+    "source": "math/ts-213-rule-p.svg",
+    "alt": "\\text{and so on”?}\\;\\ldots\\ldots\\text{P)}",
+    "style": "width:8.761em;height:0.890em;vertical-align:-0.164em",
+    "source_sha256": "cb328960e989dc6b131858a2e83c9cc5a814ebae0ff0bea49233d69037facb9a"
+  },
+  {
+    "source": "math/ms-113-rule-p.svg",
+    "alt": "\\text{and so on”}\\,?\\quad\\text{-\\,-\\,-\\,-}\\quad P",
+    "style": "width:9.846em;height:0.746em;vertical-align:-0.020em",
+    "source_sha256": "46e98733e32314561cf90d46120fe6fce55fc30c19b589caadfa10117791c7e5"
+  },
+  {
+    "source": "math/ts-211-rule-p.svg",
+    "alt": "\\text{and so on”}?\\;\\ldots\\ldots\\;P)",
+    "style": "width:9.046em;height:0.890em;vertical-align:-0.164em",
+    "source_sha256": "6cd3ca7c14ba42b0c5196a60892cc7ca24f9cc394bea3d244f3431e156611cc3"
+  },
+  {
+    "source": "math/ms-111-141-recurrences.svg",
+    "alt": "\\begin{array}{r@{\\quad}r@{\\;}c@{\\;}l}\\text{on the one hand}&{F}_{1}(c+1)&=&f({F}_{1}(c))\\\\ \\text{and on the other}&{F}_{2}(c+1)&=&f({F}_{2}(c)),\\end{array}",
+    "style": "display:block;width:18.313em;height:2.702em",
+    "source_sha256": "aaeb521db671816593e03518036a6e8e9491cc6a7de2f14ace88d060ce0e1ec6"
+  },
+  {
+    "source": "math/ts-211-85-recurrences.svg",
+    "alt": "\\begin{array}{r@{\\quad}r@{\\;}c@{\\;}l}\\text{on the one hand}&{F}_{1}(c+1)&=&f({F}_{1}(c)),\\\\ \\text{and on the other}&{F}_{2}(c+1)&=&f({F}_{2}(c)),\\end{array}",
+    "style": "display:block;width:18.313em;height:2.702em",
+    "source_sha256": "cf31fed93cd28c7ae79b6bf1f596ed90885d1baab8684475ea4ab57f57156bd6"
+  },
+  {
+    "source": "math/ts-210-77-greater.svg",
+    "alt": "a_2\\;\\text{greater than}\\;1",
+    "style": "width:7.307em;height:1.009em;vertical-align:-0.283em",
+    "source_sha256": "62b61aa2c8b8c92b33276bacce9f3c681e125fa2ff31f58b852c11c8cabf34fc"
+  },
+  {
+    "source": "math/ms-147-7v-cancel-1.svg",
+    "alt": "Crossed out. f({5}_{1})=f({5}_{2})",
+    "source_sha256": "1780449fa8d0a392b60a7c05019303743d3970f8f2fd84a3a09ff11c8f05236f"
+  },
+  {
+    "source": "math/ms-147-7v-cancel-2.svg",
+    "alt": "Crossed out. {5}_{1}+2=\\text{many}",
+    "style": "width:6.478em;height:0.972em;vertical-align:-0.283em",
+    "source_sha256": "8993f361ecc85ea7c4a64de6b9676a5d23e410bc0d399cc76e08f70272ab149e"
+  },
+  {
+    "source": "math/ms-147-7v-cancel-3.svg",
+    "alt": "Crossed out. {5}_{2}+2=7",
+    "source_sha256": "cc65e895910a700500128c908492f10e94fb13752da0bb475c5cc72e8b82f1c8"
+  },
+  {
+    "source": "math/ms-147-7v-cancel-4.svg",
+    "alt": "Crossed out. f({5}_{1})",
+    "source_sha256": "8010164b460fd6cbd4fca2c7bd16347deb8c9293c5db3b74c9abf3c829ad2a72"
+  },
+  {
+    "source": "math/ms-147-7v-cancel-5.svg",
+    "alt": "Crossed out. f({5}_{2})",
+    "source_sha256": "14f3b4b3ceb98bca6b9644e30275056caf56c1cce4a81877970808ff17c9ddc1"
+  },
+  {
+    "source": "math/ms-147-8r-cancel-1.svg",
+    "alt": "Crossed out. {5}_{1}+2=7",
+    "source_sha256": "198fa7b17cf72adda7edd858854365a6a2d410048ab339fe2002a91c9c9f3f78"
+  },
+  {
+    "source": "math/ts-212-xviii-134-29-cancel-1.svg",
+    "alt": "Crossed out. {F}_{1}((1)+1)={F}_{2}((1)+1)",
+    "source_sha256": "a53918cd8e800f62f223074fff805dcbcb736c9a71b2d050361f35e8ea20f617"
+  },
+  {
+    "source": "math/ts-212-xviii-134-29-cancel-2.svg",
+    "alt": "Crossed out. {F}_{1}(((1)+1)+1)={F}_{2}(((1)+1)+1)",
+    "source_sha256": "961d0ccc4566651e909c68910dc454ebd5c1f3ab30f0b35d12c02f4b27c8463c"
+  },
+  {
+    "source": "math/ms-153b-29v-cancel-1.svg",
+    "alt": "Crossed out. ◊",
+    "source_sha256": "b349e725337555d821c8fad5a0f90e7cddf0c0a8821714544666b93f18ee0d50"
+  },
+  {
+    "source": "math/ms-153b-29v-cancel-2.svg",
+    "alt": "Crossed out. □",
+    "source_sha256": "8db38a58d90ed9ed2117be37d49a37d7528768d4ec46b4a56bab5adc7eb43c24"
+  },
+  {
+    "source": "math/ms-155-43r-cancel-1.svg",
+    "alt": "Crossed out. B_{\\mathrm{I}}\\,B_{\\mathrm{II}}\\,B_{\\mathrm{III}}",
+    "source_sha256": "15e2e90137ec3bb955d3edafecc0dee37cf893af33d5d17c8ebcdd3d7c49fb19"
+  },
+  {
+    "source": "math/ms-155-43r-cancel-2.svg",
+    "alt": "Crossed out. A_{\\mathrm{I}}\\,A_{\\mathrm{II}}\\,A_{\\mathrm{III}}",
+    "source_sha256": "d41c02b1a2fc31f1885db249339398ae62d74ba8575fcf5c0f31a313eaa69e2a"
+  },
+  {
+    "source": "math/ts-212-xv-112-6r-cancel-1.svg",
+    "alt": "Crossed out. \\underset{3\\to 5}{\\sqrt{2}}",
+    "source_sha256": "7149ad291528d62ed48d87911b5fbc97f7cf27015fb339ad450a34882749b317"
+  },
+  {
+    "source": "math/ts-212-xv-112-6r-cancel-2.svg",
+    "alt": "Crossed out. \\underset{2\\to 5}{\\sqrt{2}}",
+    "source_sha256": "cef36de46eb759f961b6fce523d5840f1d83cdc00fe88b21c2e1f2b0b410da69"
+  },
+  {
+    "source": "math/ms-153b-three-arrows.svg",
+    "alt": "Crossed out. → / → / →",
+    "source_sha256": "15a80fc714578118886e41a454107d7e2ce454d25d2aa68051ed3366f6cc24da"
+  },
+  {
+    "source": "math/ms-153b-18r-directions.svg",
+    "alt": "Crossed out. \\begin{array}{c|c} a & \\uparrow \\\\ b & \\downarrow \\\\ c & \\rightarrow \\\\ d & \\leftarrow \\end{array}",
+    "source_sha256": "a0cdef165ad4b6170f01074d502041bc96691c8fb097692fad308d1f917999d2"
+  },
+  {
+    "source": "math/ms-154-38v-division.svg",
+    "alt": "Crossed out. \\begin{array}{l} 1:3=0{\\cdot}3 \\\\ \\phantom{1:}1 \\end{array}",
+    "source_sha256": "b0fcc147392cea2a8274d55c510739623be8ab9e42f23015bd47a118cf2c719b"
+  },
+  {
+    "source": "math/ms-155-94r-letters.svg",
+    "alt": "Crossed out. \\begin{array}{lll} a & \\quad & A \\\\ b & & B \\\\ c & & C \\end{array}",
+    "source_sha256": "0e5aebe57293dca08a66ab00ec3b0730c0c7c6c368b79420e0c3e0488557055a"
+  },
+  {
+    "source": "math/ts-212-39-16-key.svg",
+    "alt": "Crossed out. \\begin{array}{c|c}p & \\\\ \\hline T & F \\\\ \\hline F & T\\end{array}",
+    "style": "display:block;width:3.340em;height:4.216em",
+    "source_sha256": "23f0fceee5f57b3466b3a3102fe17b2b945fa7493e947597a2799dfeafaee17b"
+  },
+  {
+    "source": "math/ms-153b-20r-arrow.svg",
+    "alt": "Crossed out. o   x   ↗",
+    "source_sha256": "9b2f791b85a50288eec9db0537e7ec46c9c21c949c290863e516f1d58921430a"
+  },
+  {
+    "source": "math/ms-155-78v-colours.svg",
+    "alt": "Crossed out. ▭ red / ▭ blue / ▭ yellow / ▭ green",
+    "source_sha256": "99de9b5ec61f483a9a5d31e9e414cac300e983c9247c20b9e8ddde25cf940671"
+  },
+  {
+    "source": "math/ms-155-79r-pointer.svg",
+    "alt": "Crossed out. P ↙ • • / A B",
+    "source_sha256": "c56602eb50e826c58b0bda64dcc3765217f013d90cf6d0fd9697fdda69ee7ef7"
+  },
+  {
+    "source": "math/ts-213-612r-rules.svg",
+    "alt": "\\begin{array}{ll} P\\;\\&\\;f0=P\\;\\&\\;f0\\;\\&\\;F0=P\\;\\&\\;f0\\;\\&\\;S & \\\\ P\\;\\&\\;f1=P\\;\\&\\;f1\\;\\&\\;F1=P\\;\\&\\;f1\\;\\&\\;S & \\ldots B \\\\ P\\;\\&\\;f2=P\\;\\&\\;f2\\;\\&\\;F2=P\\;\\&\\;f2\\;\\&\\;S & \\\\ \\qquad\\qquad\\text{and so on to infinity} & \\end{array}",
+    "style": "display:block;width:19.123em;height:5.561em",
+    "source_sha256": "7617de6de729db4a431f8d194692204e2b82a5e0d9969ef8d1dc99680736a59c"
+  },
+  {
+    "source": "graphics/155,1r.svg",
+    "alt": "Square with a small black spot to the right and below the centre"
+  },
+  {
+    "source": "graphics/150,7-2.svg",
+    "alt": "A looped sign in single quotation marks inside a rounded frame"
+  },
+  {
+    "source": "math/tractatus-4.442.svg",
+    "alt": "“\\begin{array}{c|c||c} p & q & \\\\ \\hline\\hline T & T & T \\\\ \\hline F & T & T \\\\ \\hline T & F &  \\\\ \\hline F & F & T \\\\ \\hline \\end{array}”",
+    "style": "display:block;width:6.750em;height:7.650em",
+    "source_sha256": "baa820d7b8f26135934e263d412ae7e60d0eb8f12eaabe5b58a10bf3387b4355"
+  },
+  {
+    "source": "math/ts-203-4.442.svg",
+    "alt": "“\\begin{array}{c|c|c} p & q & \\\\ \\hline\\hline T & T & T \\\\ \\hline F & T & T \\\\ \\hline T & F &  \\\\ \\hline F & F & T \\\\ \\hline \\end{array}”",
+    "style": "display:block;width:6.500em;height:7.650em",
+    "source_sha256": "8a90e0449069516c8b8916d46f68cf233f59ae3d19c13adec942041fe851428b"
+  },
+  {
+    "source": "math/ms-106-87-quoted.svg",
+    "alt": "“\\begin{array}{c|c|c} p & q &  \\\\ \\hline \\struck{T} & \\struck{T} & \\struck{T} \\\\ T & F & F \\\\ F & T & F \\\\ F & F & F \\end{array}”",
+    "style": "display:block;width:7.700em;height:7.350em",
+    "source_sha256": "8e14d6ba499cd29ed52828d03bc33a339c480339963d79dfe609d2ad5c87eba3"
+  },
+  {
+    "source": "math/ms-106-89-quoted.svg",
+    "alt": "“\\begin{array}{c|c|c} p & q & \\\\ \\hline \\struck{T} & \\struck{T} & \\struck{F} \\\\ T & F & T \\\\ F & T & T \\\\ F & F & T \\end{array}”",
+    "style": "display:block;width:7.650em;height:7.350em",
+    "source_sha256": "6669ae3daa8e0b92dc635cb5db811144ccde987f5e8b5a8dfa520a2b4dae19dc"
+  },
+  {
+    "source": "math/ts-211-206-negation.svg",
+    "alt": "\\begin{array}{c@{\\;}c@{\\;}c} p & {\\mid} & \\\\ \\hline T & {\\mid} & F \\\\ \\hline F & {\\mid} & T \\end{array}",
+    "style": "width:3.034em;height:4.216em;vertical-align:-1.858em",
+    "source_sha256": "e46a8b4ce758675175e70353549a90715a6c3a85fced30d4df6e08a089be7b5b"
+  },
+  {
+    "source": "math/ms-113-24r-key.svg",
+    "alt": "“a ↗, b ↘, c →, d ←”.",
+    "source_sha256": "98efedbcfbf61d61470fad11f60580ece01d1435ba619ecaa66f6cedf42f6f88"
+  },
+  {
+    "source": "math/ms-113-24v-key.svg",
+    "alt": "“a ↗, b ↘, c →, d ←”?",
+    "source_sha256": "49df43ac658c8535d14c824bc6e1893bae248f3a369cf789bc16fd6378281553"
+  },
+  {
+    "source": "math/ts-213-244r-formulas.svg",
+    "alt": "\\begin{array}{ll} \\text{old}: & \\text{new}: \\\\ (∃x,y).\\;f(x,y)\\;.......... & (∃x,y).\\;f(x,y):\\vee:(∃x).\\;f(x,x) \\\\ (∃x,y).\\;f(x,y).\\;\\&\\;.x≠y\\;...... & (∃x,y).\\;f(x,y) \\end{array}\\\\\\text{etc..}",
+    "source_sha256": "f70b00294856ae36e2570a1984c682577cab311571fba1f29547a6de9a216612"
+  },
+  {
+    "source": "math/ts-304-3-bodies.svg",
+    "alt": "Five bodies. B is above E, A to the left, C to the right between B and E, D at the lower right.",
+    "source_sha256": "b24e1690a41038b2212ae3d3a0ee15b49285fe09ac952d074f6890823b7603f2"
+  },
+  {
+    "source": "math/ms-154-85r-pair.svg",
+    "alt": "\\underline{1}:3=0{\\cdot}3 \\;(\\underline{1})\\quad\\text{to}\\quad 1:3=\\dot{3}",
+    "source_sha256": "8f856b39b38e24d8adcf50eda7ba1d9a32dbf98b5e42a2e82762b9bb9622ac94"
+  },
+  {
+    "source": "math/ms-152-42-circles.svg",
+    "alt": "Two offset rows of four circles each. Groups of five and six dots on the right.",
+    "source_sha256": "9078977ef0517cdf537008484a1c0213b66002e81ba2290322436f98287cb7dc"
+  },
+  {
+    "source": "math/ms-106-240-sector1.svg",
+    "alt": "Hatched triangle pointing down",
+    "source_sha256": "3a726f3ade9d65040b535d095ab4ef6c971705c0c14a2c895758260adc3aa362"
+  },
+  {
+    "source": "math/ms-106-240-sector2.svg",
+    "alt": "Two triangles sharing a side",
+    "source_sha256": "38ced3600359a41ae7b67e4604d307a95f41ff3c620dc27cb240f6472fbdb65e"
+  },
+  {
+    "source": "math/ms-106-240-oblong.svg",
+    "alt": "Hatched rectangle",
+    "source_sha256": "a861740f0ac3859bb1511a1216520266134a462913375ed35217617056e2b106"
+  },
+  {
+    "source": "math/ms-107-102-pointer.svg",
+    "alt": "\\begin{array}{l}{\\sim}\\left(\\frac{1}{2^{4\\nu}}<\\frac{1}{10^{\\nu}}\\right)\\\\[1em] {\\sim}\\left(16^{\\nu}>10^{\\nu}\\right)\\end{array}\\qquad\\qquad\\left.\\begin{array}{l}\\hspace{1.05em}16^{1}>10^{1}\\\\ \\left\\{\\begin{array}{l}16^{n}>10^{n}\\\\16^{n}\\times 16>10^{n}\\times 10\\end{array}\\right.\\end{array}\\right\\}\\text{proof}   [a] ↖ second inequality on the left",
+    "style": "display:block;width:25.850em;height:6.150em",
+    "source_sha256": "f635e2173961ca259674623f4c0f9c116a08e4441aa6b35406731bcef7c16650"
+  },
+  {
+    "source": "math/ms-111-63-truth.svg",
+    "alt": "(∃x)fx | fa   /   T T   /   T F   /   \\struck{F T}   /   F F    ← [a]",
+    "source_sha256": "4ab5d97b18c774b026029a89327ec83a8e399188ebb53f49c6e6b53168637479"
+  },
+  {
+    "source": "math/ts-222-136-turns.svg",
+    "alt": "I. Two half-turns in a circle. II. Two parallel semicircles.",
+    "source_sha256": "3b42abbdacfffa547326f6755fa9ef99816859255391f7de699abea0e94293a7"
+  },
+  {
+    "source": "math/ms-115-60-turns-1.svg",
+    "alt": "I. Two half-turns back to the starting position.",
+    "source_sha256": "04acc86fddb841719fceee28ba444be785244ed49f4a55c0ce975c0d2c769289"
+  },
+  {
+    "source": "math/ms-115-60-turns-2.svg",
+    "alt": "II. Two parallel half-turns to the opposite position.",
+    "source_sha256": "c29a9f975429862b88956df205c7dc1f1f9682f53217614d5a813ccb729b24ae"
+  },
+  {
+    "source": "math/ms-134-174-pair.svg",
+    "alt": "1. Square grid. 2. Octagon divided into eight sectors.",
+    "source_sha256": "fa54c29a279334bfc7572b560d78afa0d29779a9238a44600bde34283e1427b3"
+  },
+  {
+    "source": "math/ms-112-115r-pairs.svg",
+    "alt": "Table   Application   /   | = ○     | | – – | – | | |   /   – = x     ○ ○ x x ○ x ○ ○ ○",
+    "source_sha256": "348fb3fc273be196d44ec145a520860917ecd02351a41fd84f2d144a145fc8b0"
+  },
+  {
+    "source": "math/ms-112-115r-links.svg",
+    "alt": "Table   Application   /   | = ○, – = x   →   | – | | | – –   /   ○ x ○ ○ ○ x x",
+    "source_sha256": "79e2f94ed09173d5e8968aadb08bf66b8275573ed3177fa05d0c66d05160d32b"
+  },
+  {
+    "source": "math/ms-102-137r-positions.svg",
+    "alt": "Contradiction  ├────○────┤  Tautology  /  ○ Proposition",
+    "source_sha256": "a43869572d6ba204741e6e3697c08c417a778ffb07972290a60861fbfd766b3a"
+  },
+  {
+    "source": "math/ms-124-177-stars.svg",
+    "alt": "Two stars at different angles, each with five red points (r) and a yellow centre (y), a red pentagon (r) and a blue triangle (b).",
+    "source_sha256": "73248fabf7a590e0a175ee8e8860d70e67442971292a898a7b851927e0853241"
+  },
+  {
+    "source": "math/ms-127-131-stars.svg",
+    "alt": "Two stars at different angles, each with five red points (r) and a yellow centre (y), a red pentagon (r) and a blue triangle (b).",
+    "source_sha256": "fb0bc143d8526c78b4c8dcc5e79c1495fa27335dc4651432d623d1a17f1359d0"
+  },
+  {
+    "source": "math/ms-153a-85r-days.svg",
+    "alt": "Seven equal cells with a diagonal in each except the fifth",
+    "source_sha256": "968260c869ee201022ee8dcf3f562ef4173cae20d3ad6cc842594e2dc44e9b2c"
+  },
+  {
+    "source": "math/ms-111-140-days.svg",
+    "alt": "Seven equal cells with a diagonal in each except the fifth",
+    "source_sha256": "ae86d2b32579c6550f5225ba96ecd1b27716937f9f357d72d48b0fc2702c18cc"
+  },
+  {
+    "source": "math/ms-153b-59v-strokes.svg",
+    "alt": "Two, three and four strokes from a common point, opening to the right",
+    "source_sha256": "e0a8580257039652663acab6bb382feca2729c569c8bf08205d2cb111dfd3e36"
+  },
+  {
+    "source": "math/ms-154-bcr-bars.svg",
+    "alt": "Seven strokes along one line, three close together, with a long extension on the right",
+    "source_sha256": "709a5a28184364abae0c2cb4f3d0ce335de095f6ae5571664cbe15cdc92d245d"
+  },
+  {
+    "source": "math/ts-212-viii-63-4-motion.svg",
+    "alt": "Rising arrow with a point to the right of each end",
+    "source_sha256": "dc87425ecd77ec5bf134a6451eaf6efa86e94d8868eb51a8f51bc26b284eb3d9"
+  },
+  {
+    "source": "math/ms-108-291-m1.svg",
+    "alt": "\\text{therefore}\\;m_{(1)}=a_1a_2+1",
+    "style": "display:block;width:10.887em;height:0.994em",
+    "source_sha256": "56a489b1cd325eb660446e1d956c10f72a8a752971e92198a935e5f7b6f27ce4"
+  },
+  {
+    "source": "math/ms-108-291-case0.svg",
+    "alt": "\\begin{array}{rl}&m=a_1r_0\\quad\\text{and}\\;r_0=1\\end{array}",
+    "style": "display:block;width:11.412em;height:1.250em",
+    "source_sha256": "a824537b8e36e5ac59af2a633666aa9c6feefe1af6acd65c960d45883479b153"
+  },
+  {
+    "source": "math/ms-108-291-case1.svg",
+    "alt": "\\begin{array}{rl}\\text{or that}&m=a_1r_0+r_1\\\\\\text{and}&r_0=a_2r_1,\\;\\&\\;r_1=1\\end{array}",
+    "style": "display:block;width:13.164em;height:2.650em",
+    "source_sha256": "3bfa3b79f64f729fb7d6c0c621560297351784932ecf687f7e84d93f46b8d0ec"
+  },
+  {
+    "source": "math/ms-108-291-case2.svg",
+    "alt": "\\begin{array}{rl}\\text{or}&m=a_1r_0+r_1\\\\&r_0=a_2r_1+r_2\\\\&r_1=a_3r_2\\quad\\&\\;r_2=1\\end{array}",
+    "style": "display:block;width:11.485em;height:4.050em",
+    "source_sha256": "e599b71f1cadd80be5a1e883f240d69033df0abd113f7c777f451a80a95cd53e"
+  },
+  {
+    "source": "math/ms-108-291-case3.svg",
+    "alt": "\\begin{array}{rl}\\text{or}&m=a_1r_0+r_1\\\\&r_0=a_2r_1+r_2\\\\&r_1=a_3r_2+r_3\\\\&r_2=a_4r_3\\quad r_3=1\\end{array}",
+    "style": "display:block;width:10.429em;height:5.450em",
+    "source_sha256": "610c4015c9938cab59fd6d167d45b1fa86388aa6f7782fd6fb4ae477474c184a"
+  },
+  {
+    "source": "math/ms-108-291-case4.svg",
+    "alt": "\\begin{array}{rl}\\text{or}&m=a_1r_0+r_1\\\\&r_0=a_2r_1+r_2\\\\&r_1=a_3r_2+r_3\\\\&r_2=a_4r_3+r_4\\\\&r_3=a_5r_4\\\\&\\qquad\\qquad\\text{etc.}\\end{array}",
+    "style": "display:block;width:8.818em;height:8.250em",
+    "source_sha256": "590ecbb2d4a2c0efbe5038540e5b3286adefb143f97c254333694544eb2a4944"
+  },
+  {
+    "source": "math/ms-109-153-truth.svg",
+    "alt": "Only the second valuation crossed out. \\begin{array}{c|c} fa & f\\xi \\\\ \\hline \\text{T} & \\text{T} \\\\ \\struck{\\text{T}} & \\struck{\\text{F}} \\\\ \\text{F} & \\text{T} \\\\ \\text{F} & \\text{F} \\end{array}",
+    "style": "display:block;width:3.880em;height:6.946em",
+    "source_sha256": "baff26a017a69ef98a85985c8f4d1040e48eff602e3dabe9147b40196f61ecfd"
+  },
+  {
+    "source": "math/ms-112-88r-point.svg",
+    "alt": "P points to the left dot A, with B to its right",
+    "source_sha256": "857499d4ef0e24eafbf3ba826ef034bf2003a11c1f4a2d1ba6727273866b9a9c"
+  },
+  {
+    "source": "math/ms-117-35-tallies.svg",
+    "alt": "Five strokes aligned at the bottom, the middle one taller",
+    "source_sha256": "662a8f8caf7b259857085c17cf09990c12f9c248c366ab39f0fedb5e404d7d21"
+  },
+  {
+    "source": "math/ms-118-26v-groups.svg",
+    "alt": "One, two, three, four strokes. The middle stroke of three is longer and the four are paired",
+    "source_sha256": "4bc33285227d002914e0e5313de0fcc97d8f2b2449824dbd9b821d261dc2909e"
+  },
+  {
+    "source": "math/ms-137-35a-frame.svg",
+    "alt": "Framed F joined to its mirror image",
+    "source_sha256": "7cf697a6938f692178bf994b88ef36fe33fa84f46c3a433c77f1a967af9b5b9f"
+  },
+  {
+    "source": "math/ts-208-71v-ticks.svg",
+    "alt": "Scale with three tall dividers, about 34 short ticks on the left and 26 on the right. The line extends past the last divider",
+    "source_sha256": "7f409955fb9c98b2dd33fc07f506f97eb244d31066adaa1f0e901d3e032665c2"
+  },
+  {
+    "source": "math/ms-152-8-cipher-4.svg",
+    "alt": "Angular opening followed by a looped stroke",
+    "source_sha256": "89800ce56ecfb9ab859c7f3feec7421b18cf688a3a85d99aff4a3a3534e8599d"
+  },
+  {
+    "source": "math/ms-152-8-cipher-3.svg",
+    "alt": "Two overlapping loops and a horizontal curve",
+    "source_sha256": "6c39c83d73e28922978be436fa2733fa2cef7b2f29730ca7fae12ea0e422e3ce"
+  },
+  {
+    "source": "math/ms-152-8-cipher-2.svg",
+    "alt": "Large left loop with a cross stroke and long downstroke",
+    "source_sha256": "2d71f1c345f381e219bd13e01c23ed50f05e276b3b9a9bda0ede60c1428bf9ca"
+  },
+  {
+    "source": "math/ms-152-8-cipher-1.svg",
+    "alt": "Small horizontal loop with a high arch",
+    "source_sha256": "a8f76c5970ffbe7e069ebccabc78c5d1f1f6fbac809ab4752cb5b92773fa6cc1"
+  },
+  {
+    "source": "math/ms-158-fcv-division.svg",
+    "alt": "Four 1s on a downward diagonal, : 3 = 0·333. Below, two underlined 1s on a downward diagonal, : 3 = 0·333",
+    "source_sha256": "50ff190041e698a30b20f65dc555c5640168febcf981467800e20c021dfd9d60"
+  },
+  {
+    "source": "math/ts-208-5v-lines.svg",
+    "alt": "The upper line with the small hook extends to the left through the X. The lower line starts at the X and ends at the curve",
+    "source_sha256": "050e34e157e4ea62e886176502a873708b690eced08f9dc42e47df234a776211"
+  },
+  {
+    "source": "math/ms-141-6-directions.svg",
+    "alt": "\\begin{array}{c}\\longrightarrow\\\\\\longrightarrow\\\\\\longrightarrow\\\\\\longrightarrow\\end{array}\\quad\\text{or}\\quad\\Big\\downarrow\\,\\Big\\downarrow\\,\\Big\\downarrow\\,\\Big\\downarrow\\quad\\text{or}\\quad\\begin{array}{c}\\searrow\\\\\\searrow\\\\\\searrow\\\\\\searrow\\end{array}\\quad\\text{etc.}",
+    "style": "display:block;width:13.550em;height:3.100em",
+    "source_sha256": "f0c8786c2b5ec39e2c55b503f7a1e4691c315c79ca279bbe950d4ef13c95d5b9"
+  },
+  {
+    "source": "math/ms-161-44r-signs.svg",
+    "alt": "T with middle stroke to the right, T with middle stroke to the left, reversed F",
+    "source_sha256": "e272e2b81ea51bb53fe3a954196c7971cb268737d5b5012fb8881f33dd29d44d"
+  },
+  {
+    "source": "math/tlp-4-31.svg",
+    "alt": "\\begin{array}{c|c|c} p & q & r \\\\ \\hline T & T & T \\\\ F & T & T \\\\ T & F & T \\\\ T & T & F \\\\ F & F & T \\\\ F & T & F \\\\ T & F & F \\\\ F & F & F \\end{array}\\qquad\\qquad\\begin{array}{c|c} p & q \\\\ \\hline T & T \\\\ F & T \\\\ T & F \\\\ F & F \\end{array}\\qquad\\qquad\\begin{array}{c} p \\\\ \\hline T \\\\ F \\end{array}",
+    "source_sha256": "f7b4cdc003bf4651a2ce81163678de31d3c398b9dc0789eae0cbcb5d47b206b3"
+  },
+  {
+    "source": "math/ts-211-36-truth.svg",
+    "alt": "\\begin{array}{c|c||c|c|c|c|} & & & & q & (p\\vee q) \\\\ p & q & p\\vee q & q & (p\\vee q)\\,\\&\\,q & (p\\vee q)\\vee q \\\\ \\hline \\text{T} & \\text{T} & \\text{T} & \\text{T} & \\text{T} & \\text{T} \\\\ \\hline \\text{T} & \\text{F} & \\text{T} & \\text{F} & \\text{F} & \\text{T} \\\\ \\hline \\text{F} & \\text{T} & \\text{T} & \\text{T} & \\text{T} & \\text{T} \\\\ \\hline \\text{F} & \\text{F} & \\text{F} & \\text{F} & \\text{F} & \\text{F} \\end{array}",
+    "source_sha256": "b631ee557c389389ab67556354693fb4a7b37496fcc8b77935d37ff798ae8841"
+  },
+  {
+    "source": "math/ms-111-61-truth.svg",
+    "alt": "\\begin{array}{c|c||c|c|c|c|} & & & & q & (p\\vee q) \\\\ & & & & \\| & \\| \\\\ p & q & p\\vee q & q & (p\\vee q)\\cdot q & (p\\vee q)\\vee q \\\\ \\hline T & T & T & T & T & T \\\\ T & F & T & F & F & T \\\\ F & T & T & T & T & T \\\\ F & F & F & F & F & F \\end{array}",
+    "source_sha256": "d16edc876c6aa6f545f878a4f61cf67091dbec408a22fc3e9e9da1c100d2d892"
+  },
+  {
+    "source": "math/ms-106-39-infinity.svg",
+    "alt": "\\begin{array}{c|c|c|c|c|c} p_{1} & p_{2} & p_{3} & p_{4} & \\text{to infinity} & \\\\ \\hline T & T & T & T & --- & F \\\\ F & T & T & T & --- & T \\\\ T & F & T & T & --- & T \\\\ --- & --- & --- & --- & --- & \\text{\"} \\\\ F & F & T & T & --- & \\text{\"} \\\\ F & T & F & T & --- & \\text{\"} \\\\ --- & --- & --- & --- & --- & \\text{\"} \\\\ T & F & F & T & --- & \\text{\"} \\\\ T & F & T & F & --- & \\text{\"} \\\\ --- & --- & --- & --- & --- & \\text{\"} \\\\ --- & --- & --- & --- & --- & \\text{\"} \\\\ F & F & F & F & --- & \\text{[\"]} \\end{array}",
+    "source_sha256": "21a328dfc1e476311217e8018d7c2d17ed125406853bbd5e947e77cbea13e4bb"
+  },
+  {
+    "source": "math/ms-106-91-values-1.svg",
+    "alt": "\\begin{array}{c|c|c} \\xi & \\eta &  \\\\ \\hline T & T & T \\\\ T & F & F \\\\ F & T & F \\\\ F & F & F \\end{array}",
+    "source_sha256": "1196348d049c7d400fdb77865e1f25ce0e63a03c589da9281c5f0d7afb3e0a09"
+  },
+  {
+    "source": "math/ms-106-91-values-2.svg",
+    "alt": "whereas here: \\begin{array}{c|c|c} \\xi & \\eta &  \\\\ \\hline T & F & F \\\\ F & T & F \\\\ F & F & F \\end{array}",
+    "style": "width:11.200em;height:5.150em;vertical-align:top",
+    "source_sha256": "d8e4260e36eaf145255151ea59d6d40f59d54e4d62be5de9a1487eff80201e32"
+  },
+  {
+    "source": "math/ms-161-18r-sign.svg",
+    "alt": "T with middle stroke on the left,",
+    "style": "display:block;margin-left:auto;margin-right:auto;width:2.100em;height:1.750em",
+    "source_sha256": "e11c99d4c596620e710df3167453c376a13995118446055ade31c3299a788cde"
+  },
+  {
+    "source": "math/ms-161-37v-signs.svg",
+    "alt": "Three signs with middle strokes to the right, both ways and to the left",
+    "source_sha256": "e15680cfe3e576102eb08ffc0528bcb569ff6b9b44018dd6e0f7a4e6267626f1"
+  },
+  {
+    "source": "math/ts-211-648-both.svg",
+    "alt": "0{,}\\begin{array}{l}000...\\\\111...\\end{array}\\,\\text{to infinity}",
+    "style": "width:8.300em;height:2.000em;vertical-align:-0.700em",
+    "source_sha256": "3ae4fa2831661b393ed058497bc5d542d1ac84dbf71a48ff4a00206ff216061b"
+  },
+  {
+    "source": "math/ts-211-648-below.svg",
+    "alt": "0{,}\\begin{array}{l}000\\\\111...\\end{array}\\,\\text{to infinity}",
+    "style": "width:8.300em;height:2.000em;vertical-align:-0.700em",
+    "source_sha256": "74d436bfebc2bcec0745357ecf80ff2f4f5c9db0c10e98e2edb5a78a5ee1dbf5"
+  },
+  {
+    "source": "math/ms-113-85v-both.svg",
+    "alt": "0{·}\\begin{array}{l}000...\\\\111...\\end{array}\\,\\text{to infinity}",
+    "style": "width:8.300em;height:2.000em;vertical-align:-0.700em",
+    "source_sha256": "ba666b7bd87460b56ffc662147bcabe474ed2c560629c851ba0391b78542a4ef"
+  },
+  {
+    "source": "math/ms-113-85v-above.svg",
+    "alt": "0{·}\\begin{array}{l}000...\\\\111\\end{array}\\,\\text{to infinity}",
+    "style": "width:8.300em;height:2.000em;vertical-align:-0.700em",
+    "source_sha256": "2950477a76eee348be63b9a641dd690f14245841e03981a679c46f9088c5f8a0"
+  },
+  {
+    "source": "math/ts-212-vii-57-9-comparison.svg",
+    "alt": "\\begin{array}{ll}\\text{old:} & \\text{new:}\\\\ (\\exists x,y).\\,f(x,y) ........ & (\\exists x,y).f(x,y)\\ {:}{\\lor}{:}\\ (\\exists x).f(x,x) \\\\ (\\exists x,y){:}\\ f(x,y).\\&.x\\neq y ... & (\\exists x,y).f(x,y)\\end{array}\\\\\\text{etc..}",
+    "source_sha256": "83b0bba45a886401bb98049df71c5b714467424c5ed400918478c333e4183372"
+  },
+  {
+    "source": "math/ts-211-574-comparison.svg",
+    "alt": "\\begin{array}{ll}\\quad \\text{old:} & \\qquad\\text{new:}\\\\ (\\exists x,y).\\,f(x,y) ........ & (\\exists x,y).f(x,y)\\ {:}{\\lor}{:}\\ (\\exists x).f(x,x) \\\\ (\\exists x,y){:}\\ f(x,y)\\ \\&\\ x\\neq y ... & (\\exists x,y).f(x,y)\\end{array}\\\\\\text{etc..}",
+    "source_sha256": "32c2194c4c1b74c9a2693da44ba5328a4ea2da67f8af981c8b6061ac29bf56c6"
+  },
+  {
+    "source": "math/ms-111-50-division.svg",
+    "alt": "“\\begin{array}{l} 1{\\cdot}0 : 3 = 0{\\cdot}3 \\\\ \\phantom{1{\\cdot}}1 \\end{array}”",
+    "source_sha256": "29a2652a61f2b630c05ad7bfae88dc2420c90d2d24605ef35c595e3d2b6f3e3c"
+  },
+  {
+    "source": "math/ms-111-130-arcs.svg",
+    "alt": "“\\underbrace{(((1)+1)+1)}_a+(\\underbrace{((((1)+1)+1)+1)}_b+\\underbrace{((1)+1)}_c)=(a+b)+c”",
+    "source_sha256": "5991071d67c1dc6be2236104299ec6c34ea840b4c6575958fb601d1d064dee1e"
+  },
+  {
+    "source": "math/ms-104-77-count.svg",
+    "alt": "T_{rs}",
+    "style": "width:1.244em;height:0.850em;vertical-align:-0.158em",
+    "source_sha256": "bfa81079d3b7a4256092bc0e377de14dac6d7e8a3242896eb750569650b70edc"
+  },
+  {
+    "source": "math/ms-122-28r-count.svg",
+    "alt": "27 tally marks, a tall divider and 16 tally marks",
+    "source_sha256": "9bb6bb71af08bc72ae988cb4a1d9575df19b82e3bbff8b0177e18088c397fd9c"
+  },
+  {
+    "source": "math/ts-208-1v-interval.svg",
+    "alt": "Two equal intervals, the upper one containing a black bar, the lower one empty",
+    "source_sha256": "acf3c176ef3970c9483aec62ce8c53e554b6399bac94d6183e8bc7190dfe927b"
+  },
+  {
+    "source": "math/ms-154-92r-fractions.svg",
+    "alt": "\\begin{aligned}&\\frac{o}{o}\\quad\\frac{o}{2o}\\quad\\frac{o}{2^{2}o}\\\\[.4em]&\\frac{o}{o}\\quad[\\text{unreadable}]\\end{aligned}",
+    "style": "display:block;width:7.697em;height:4.460em",
+    "source_sha256": "1a7b1bb3490436032b145929d2eec3e1a85c034b6b5aef9e9b61cc1f22d7b514"
+  },
+  {
+    "source": "math/ms-113-41v-comparison.svg",
+    "alt": "A, AB, ABC, etc. and boxes with zero, one and two dots, etc.",
+    "source_sha256": "c6b021d463bb62933cea12e19ecfbf6fdf6ebc792956b5a631290ee0dcdc5b76"
+  },
+  {
+    "source": "math/letter-stroke-series.svg",
+    "alt": "\\begin{array}{ccc}\\mathrm{A}&\\text{and}&\\vert\\;\\vert\\\\\\mathrm{A}\\;\\mathrm{B}&&\\vert\\;{\\cdot}\\;\\vert\\\\\\mathrm{A}\\;\\mathrm{B}\\;\\mathrm{C}&&\\vert\\,{\\cdot}\\,{\\cdot}\\,\\vert\\\\\\text{and so on}&&\\text{and so on}\\end{array}",
+    "style": "display:block;width:13.275em;height:5.450em",
+    "source_sha256": "a7f8777092b3f42542585d9afb69e729567d54200beb7980540e58c4d24ed3f3"
+  },
+  {
+    "source": "math/ms-115-254-pairs.svg",
+    "alt": "\\begin{array}{cc}  & →← \\\\ \\text{and} & →→ \\end{array}",
+    "source_sha256": "0a2c7d635b9cea28007d19edb6a9894e7bd5588f2733504b1dad9f633a5b0ea3"
+  },
+  {
+    "source": "math/ms-118-38r-comparison.svg",
+    "alt": "\\begin{array}{r||l}274&\\text{Perhaps better still:}\\\\181&10^6\\times10^7=10^{13}\\\\\\underline{693}&\\\\1148&\\end{array}",
+    "source_sha256": "521a1cd3a114dd5d248a8c6b4fb6791e3cd06fd8613a4769072ec287fc0f700b"
+  },
+  {
+    "source": "math/ms-178a-1-pairs.svg",
+    "alt": "Three pairs of crosses joined horizontally, a blank line and three unconnected pairs",
+    "source_sha256": "3db3ba5b1c97ad791289b8b433362ecf517b6eb20e2a8295988524cbe947fd02"
+  },
+  {
+    "source": "math/ms-147-7v-premises.svg",
+    "alt": "Crossed out. \\begin{array}{lll}\\vert\\vert\\vert\\vert\\vert&p\\cdot q=p&\\\\&p\\cdot q=q&\\therefore\\,p=q\\end{array}",
+    "source_sha256": "091614a254ae662850e5e7c547134195a6629706626a4081028c51e54e58004e"
+  },
+  {
+    "source": "math/ms-112-4v-complex.svg",
+    "alt": "B above three dashed lines α, β, γ. A right brace pairs them with a line under A at the level of the second row.",
+    "source_sha256": "40cb98e104175084b5cdf17b036b6496dc6b75aed70cfde8c0a8a8a2f7c79f48"
+  },
+  {
+    "source": "math/ms-155-31r-complex.svg",
+    "alt": "B above three dashed lines. A right brace pairs them with a line under A at the level of the second row.",
+    "source_sha256": "262fc47f30ec377a73b5757843e9c36e8ce155050691f5ef7791cd79502ed5cd"
+  },
+  {
+    "source": "math/ts-236-76-case0.svg",
+    "alt": "\\begin{array}{lll}&m=a_1r_0&\\text{and } r_0=1\\end{array}",
+    "source_sha256": "fbe0f8358008dc169929229e34fead19fdf5c40a055e776ef182701090680d3f"
+  },
+  {
+    "source": "math/ts-236-76-result0.svg",
+    "alt": "\\begin{array}{l}m_{(0)}=a_1\\ \\text{therefore}\\end{array}",
+    "source_sha256": "f90a6fc5c6e643d5f3698d63a5742707c464558222dbf23209b5cc8bd2e5f693"
+  },
+  {
+    "source": "math/ts-236-76-case1.svg",
+    "alt": "\\begin{array}{lll}\\text{or that}&m=a_1r_0+r_1&\\\\\\text{and}&r_0=a_2r_1&\\text{and } r_1=1\\end{array}",
+    "source_sha256": "f5b3f138b3b15029e5f31234f19fe48ec1e5abef25fdd2fb13ba265f08f381fa"
+  },
+  {
+    "source": "math/ts-236-76-case2.svg",
+    "alt": "\\begin{array}{lll}\\text{or}&m=a_1r_0+r_1&\\\\&r_0=a_2r_1+r_2&\\\\&r_1=a_3r_2&\\text{and } r_2=1\\end{array}",
+    "source_sha256": "ccf23c81df4e01dbf10e96c7a9c7c87e8bcb262a33873ef985b7e26d3bad1397"
+  },
+  {
+    "source": "math/ts-236-76-case3.svg",
+    "alt": "\\begin{array}{lll}\\text{or}&m=a_1r_0+r_1&\\\\&r_0=a_2r_1+r_2&\\\\&r_1=a_3r_2+r_3&\\\\&r_2=a_4r_3&\\text{and } r_3=1\\end{array}",
+    "source_sha256": "8c56123ba9e2e68a90ece03a7fc711e01ce0106e03d3bed7a7f2df2b74d88ae7"
+  },
+  {
+    "source": "math/ts-236-76-case4.svg",
+    "alt": "\\begin{array}{lll}\\text{or}&m=a_1r_0+r_1&\\\\&r_0=a_2r_1+r_2&\\\\&r_1=a_3r_2+r_3&\\\\&r_2=a_4r_3+r_4&\\\\&r_3=a_5r_4&\\end{array}",
+    "source_sha256": "1323593453a3d2b202af307216698c87f2a80166abe5089a6985d14415adfac1"
+  },
+  {
+    "source": "math/ms-153a-168r-key.svg",
+    "alt": "Table   | = ○, – = x.   Application   ||  ––  |  –  |||   /   ○○  xx  ○  x  ○○○",
+    "source_sha256": "f38ac542d3299c681b3376074832bd83067e374874424a9af715716d94906a6b"
+  },
+  {
+    "source": "math/ms-159-30r-terms.svg",
+    "alt": "Eight rows of zeros and ones with a changed diagonal. At bottom right, 1 and n above the second factor, then n ∙ n ‒ 1 and n ∙ (n ‒ 1) ∙ (n ‒ 2).",
+    "source_sha256": "a3fa203f059183a477acba73d15dc4d4c9fa390099962db7b787d92c58cb40ce"
+  }
+]

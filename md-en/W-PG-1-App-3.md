@@ -42,7 +42,7 @@ So what I am saying amounts to this: one cannot describe red. But can one not re
 
 ### [Ts-214c1](/ts-214c1/#14.5) <span class="fac">[14\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-214c1/14.webp)</span>
 
-No, that is not a painterly representation of the meaning of the word ‘red’ (there is no _such thing_). The portrait of red.
+No, that is not a representation in a painting of the meaning of the word ‘red’ (there is no _such thing_). The portrait of red.
 
 ### [Ts-214c1](/ts-214c1/#14.6) <span class="fac">[14\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-214c1/14.webp)</span>
 

@@ -1,7 +1,8 @@
 use regex::Regex;
 use serde_json::json;
 use std::collections::HashMap;
-use std::path::Path;
+use std::path::{Path, PathBuf};
+use std::sync::LazyLock;
 use std::{fs, io::Write};
 
 /// Parsed glossary split into term entries and general sections.
@@ -48,11 +49,6 @@ impl Glossary {
             terms: Vec::new(),
             general: String::new(),
         }
-    }
-
-    /// Whether the glossary has any term entries.
-    pub fn has_terms(&self) -> bool {
-        !self.terms.is_empty()
     }
 
     /// Normalize text for fuzzy matching: lowercase, strip periods and extra whitespace.
@@ -131,12 +127,127 @@ pub fn parse_document(content: &str) -> (String, Vec<Remark>) {
     (preamble, remarks)
 }
 
-/// A math block: legacy inline MathML (`<math>…</math>`), a rendered LaTeX formula
-/// (`<img class="math …">` pointing at an SVG in `math/`), or a graphic set inline in
+/// The English document `en` with its preamble (title and published-remarks summary)
+/// and remark headings (remark id, facsimile links, links to the works) taken from its
+/// German original `de`, which the parser regenerates; neither is translated. Also
+/// returns what differed: "preamble" and/or the anchors of the remarks whose heading
+/// differed. Only those lines are replaced, so the remark texts stay byte-identical.
+/// Remarks are matched by position when both documents list the same remarks, else by
+/// anchor (anchors that occur more than once are then left alone).
+pub fn sync_doc_headings(de: &str, en: &str) -> (String, Vec<String>) {
+    let (de_preamble, de_remarks) = parse_document(de);
+    let (en_preamble, en_remarks) = parse_document(en);
+    let anchor = |r: &Remark| dedup_anchor(&anchor_from_doc_heading(&r.heading));
+
+    let aligned = de_remarks.len() == en_remarks.len()
+        && de_remarks.iter().zip(&en_remarks).all(|(d, e)| anchor(d) == anchor(e));
+    let mut de_by_anchor: HashMap<String, Option<&str>> = HashMap::new();
+    if !aligned {
+        for d in &de_remarks {
+            de_by_anchor
+                .entry(anchor(d))
+                .and_modify(|h| *h = None)
+                .or_insert(Some(d.heading.as_str()));
+        }
+    }
+    let mut drift = Vec::new();
+    let preamble_differs = de_preamble != en_preamble;
+    if preamble_differs {
+        drift.push("preamble".to_string());
+    }
+    let new_headings: Vec<Option<&str>> = en_remarks
+        .iter()
+        .enumerate()
+        .map(|(i, e)| {
+            let de_heading = if aligned {
+                Some(de_remarks[i].heading.as_str())
+            } else {
+                de_by_anchor.get(&anchor(e)).copied().flatten()
+            };
+            de_heading.filter(|h| *h != e.heading)
+        })
+        .collect();
+    for (e, h) in en_remarks.iter().zip(&new_headings) {
+        if h.is_some() {
+            drift.push(anchor_from_doc_heading(&e.heading));
+        }
+    }
+    if drift.is_empty() {
+        return (en.to_string(), drift);
+    }
+
+    // Rewrite line by line: the preamble is everything before the first heading.
+    let mut out: Vec<&str> = Vec::new();
+    let mut in_preamble = true;
+    let mut remark_idx = 0;
+    for line in en.lines() {
+        if line.starts_with("### ") {
+            if in_preamble {
+                in_preamble = false;
+                if preamble_differs {
+                    out.push(&de_preamble);
+                }
+            }
+            out.push(new_headings[remark_idx].unwrap_or(line));
+            remark_idx += 1;
+        } else if !in_preamble || !preamble_differs {
+            out.push(line);
+        }
+    }
+    if in_preamble && preamble_differs {
+        out.push(&de_preamble);
+    }
+    let mut synced = out.join("\n");
+    if en.ends_with('\n') {
+        synced.push('\n');
+    }
+    (synced, drift)
+}
+
+/// The English documents (not the works) in `translated` that have a German original in
+/// `input`, as (file name, German path, English path).
+pub fn translated_docs(input: &Path, translated: &Path) -> Vec<(String, PathBuf, PathBuf)> {
+    let mut docs: Vec<(String, PathBuf, PathBuf)> = fs::read_dir(translated)
+        .map(|entries| entries.filter_map(|e| e.ok()).collect::<Vec<_>>())
+        .unwrap_or_default()
+        .into_iter()
+        .map(|e| e.file_name().to_string_lossy().to_string())
+        .filter(|name| {
+            name.ends_with(".md") && !name.starts_with("W-") && name != "index.md" && name != "all.md"
+        })
+        .filter_map(|name| {
+            let de_path = input.join(&name);
+            let en_path = translated.join(&name);
+            de_path.exists().then(|| (name, de_path, en_path))
+        })
+        .collect();
+    docs.sort();
+    docs
+}
+
+/// Sync the preamble and remark headings of every English document with its German
+/// original (see `sync_doc_headings`). Returns the number of documents changed.
+pub fn sync_all_doc_headings(input: &Path, translated: &Path) -> usize {
+    let mut changed = 0;
+    for (name, de_path, en_path) in translated_docs(input, translated) {
+        let de = fs::read_to_string(&de_path).expect("Failed to read German file");
+        let en = fs::read_to_string(&en_path).expect("Failed to read English file");
+        let (synced, drift) = sync_doc_headings(&de, &en);
+        if !drift.is_empty() {
+            fs::write(&en_path, synced).expect("Failed to write English file");
+            eprintln!("  {}: synced {} heading(s)/preamble from the German", name, drift.len());
+            changed += 1;
+        }
+    }
+    changed
+}
+
+/// A math block: a rendered LaTeX formula (`<img class="math …">` pointing at an SVG in
+/// `math/`), or a graphic set inline in
 /// the text (`<img class="graphic graphic-inline" …>`). All are opaque to translation
 /// and must be copied verbatim.
 pub const MATH_PATTERN: &str =
-    r#"(?s)<math[\s>].*?</math>|<img class="(?:math|graphic)[^"]*"[^>]*>"#;
+    r#"<img class="(?:math|graphic)[^"]*"[^>]*>"#;
 
 /// Extract math blocks and replace with placeholders.
 pub fn extract_math(text: &str) -> (String, Vec<String>) {
@@ -381,219 +492,6 @@ pub fn emphasis_checklist(text: &str) -> String {
     )
 }
 
-/// Return the correct DeepL API base URL based on the API key.
-/// Free keys end with ":fx" and use api-free.deepl.com.
-pub fn deepl_api_base(api_key: &str) -> &'static str {
-    if api_key.ends_with(":fx") {
-        "https://api-free.deepl.com"
-    } else {
-        "https://api.deepl.com"
-    }
-}
-
-/// Create a DeepL glossary from the term entries. Returns the glossary ID.
-/// Check if a glossary entry has multiple translation options.
-fn is_ambiguous(en_side: &str) -> bool {
-    en_side.contains(" / ") || en_side.contains('/') || {
-        // Check for multiple comma-separated translations (but not commas inside parentheticals)
-        let no_parens = Regex::new(r"\([^)]*\)")
-            .unwrap()
-            .replace_all(en_side, "");
-        no_parens.matches(", ").count() > 0
-    }
-}
-
-/// Build context text from ambiguous glossary entries for use with DeepL's context parameter.
-pub fn deepl_ambiguous_context(glossary: &Glossary) -> String {
-    let mut lines = Vec::new();
-    for (_german, line) in &glossary.terms {
-        if let Some(pos) = line.find(" = ") {
-            let en_side = &line[pos + 3..];
-            if is_ambiguous(en_side) {
-                lines.push(line.clone());
-            }
-        }
-    }
-    if lines.is_empty() {
-        return String::new();
-    }
-    let mut ctx = String::from(
-        "Translation glossary for context-dependent terms (choose the appropriate translation):\n",
-    );
-    for line in &lines {
-        ctx.push_str(line);
-        ctx.push('\n');
-    }
-    if !glossary.general_section().is_empty() {
-        ctx.push('\n');
-        ctx.push_str(glossary.general_section());
-    }
-    ctx
-}
-
-pub fn setup_deepl_glossary(
-    client: &reqwest::blocking::Client,
-    api_key: &str,
-    glossary: &Glossary,
-) -> Result<String, Box<dyn std::error::Error>> {
-    // Build TSV entries only for unambiguous terms (single translation)
-    let mut tsv = String::new();
-    let mut seen_keys = std::collections::HashSet::new();
-    let mut ambiguous_count = 0;
-    for (_german, line) in &glossary.terms {
-        if let Some(pos) = line.find(" = ") {
-            let en_side = &line[pos + 3..];
-            if is_ambiguous(en_side) {
-                ambiguous_count += 1;
-                continue; // Skip — will be passed as context instead
-            }
-            // Strip parenthetical annotations
-            let clean = Regex::new(r"\s*\([^)]*\)\s*")
-                .unwrap()
-                .replace_all(en_side, " ")
-                .trim()
-                .to_string();
-            if !clean.is_empty() {
-                let de_original = line.split(" = ").next().unwrap().trim();
-                let de_clean = if let Some(p) = de_original.find(" (") {
-                    &de_original[..p]
-                } else {
-                    de_original
-                };
-                if seen_keys.insert(de_clean.to_string()) {
-                    tsv.push_str(de_clean);
-                    tsv.push('\t');
-                    tsv.push_str(&clean);
-                    tsv.push('\n');
-                }
-            }
-        }
-    }
-
-    let entry_count = tsv.lines().count();
-    eprintln!(
-        "Creating DeepL glossary ({} unambiguous entries, {} ambiguous passed as context)...",
-        entry_count, ambiguous_count
-    );
-
-    // Delete any existing glossaries first to avoid the limit
-    if let Ok(resp) = client
-        .get(format!("{}/v2/glossaries", deepl_api_base(api_key)))
-        .header("Authorization", format!("DeepL-Auth-Key {}", api_key))
-        .timeout(std::time::Duration::from_secs(10))
-        .send()
-    {
-        if let Ok(json) = resp.json::<serde_json::Value>() {
-            if let Some(glossaries) = json["glossaries"].as_array() {
-                for g in glossaries {
-                    if let Some(id) = g["glossary_id"].as_str() {
-                        eprintln!("  Deleting old glossary {}...", id);
-                        delete_deepl_glossary(client, api_key, id);
-                    }
-                }
-            }
-        }
-    }
-
-    let body = serde_json::json!({
-        "name": "wittgenstein-nachlass",
-        "source_lang": "de",
-        "target_lang": "en",
-        "entries": tsv,
-        "entries_format": "tsv"
-    });
-
-    let resp = client
-        .post(format!("{}/v2/glossaries", deepl_api_base(api_key)))
-        .header("Authorization", format!("DeepL-Auth-Key {}", api_key))
-        .json(&body)
-        .timeout(std::time::Duration::from_secs(30))
-        .send()?;
-
-    if !resp.status().is_success() {
-        let status = resp.status();
-        let text = resp.text().unwrap_or_default();
-        return Err(format!("DeepL glossary creation failed ({}): {}", status, text).into());
-    }
-
-    let json: serde_json::Value = resp.json()?;
-    let id = json["glossary_id"]
-        .as_str()
-        .ok_or("Missing glossary_id in response")?
-        .to_string();
-    eprintln!("DeepL glossary created: {}", id);
-    Ok(id)
-}
-
-/// Delete a DeepL glossary.
-pub fn delete_deepl_glossary(
-    client: &reqwest::blocking::Client,
-    api_key: &str,
-    glossary_id: &str,
-) {
-    let _ = client
-        .delete(format!("{}/v2/glossaries/{}", deepl_api_base(api_key), glossary_id))
-        .header("Authorization", format!("DeepL-Auth-Key {}", api_key))
-        .timeout(std::time::Duration::from_secs(10))
-        .send();
-}
-
-/// Call the DeepL API to translate text. Retries on 429 with exponential backoff.
-pub fn call_deepl(
-    client: &reqwest::blocking::Client,
-    api_key: &str,
-    text: &str,
-    glossary_id: Option<&str>,
-    context: Option<&str>,
-) -> Result<String, Box<dyn std::error::Error>> {
-    let mut body = serde_json::json!({
-        "text": [text],
-        "source_lang": "DE",
-        "target_lang": "EN-GB",
-        "tag_handling": "html",
-    });
-
-    if let Some(gid) = glossary_id {
-        body["glossary_id"] = serde_json::Value::String(gid.to_string());
-    }
-    if let Some(ctx) = context {
-        body["context"] = serde_json::Value::String(ctx.to_string());
-    }
-
-    for retry in 0..5 {
-        if retry > 0 {
-            let delay = std::time::Duration::from_secs(2u64.pow(retry as u32));
-            eprint!(" (rate limited, waiting {}s)", delay.as_secs());
-            std::thread::sleep(delay);
-        }
-
-        let resp = client
-            .post(format!("{}/v2/translate", deepl_api_base(api_key)))
-            .header("Authorization", format!("DeepL-Auth-Key {}", api_key))
-            .json(&body)
-            .timeout(std::time::Duration::from_secs(120))
-            .send()?;
-
-        if resp.status() == 429 {
-            continue;
-        }
-
-        if !resp.status().is_success() {
-            let status = resp.status();
-            let text = resp.text().unwrap_or_default();
-            return Err(format!("DeepL returned {}: {}", status, text).into());
-        }
-
-        let json: serde_json::Value = resp.json()?;
-        let translated = json["translations"][0]["text"]
-            .as_str()
-            .ok_or("Missing translation in DeepL response")?
-            .to_string();
-        return Ok(translated);
-    }
-    Err("DeepL: rate limit exceeded after 5 retries".into())
-}
-
 /// Restart ollama by stopping and starting the service.
 fn restart_ollama() {
     eprintln!("  Restarting ollama...");
@@ -813,12 +711,16 @@ pub fn work_source_docs(work_path: &Path) -> Vec<String> {
 /// Compute the anchor ID from a source doc remark heading's page refs.
 /// E.g., heading `### [1\[1\]](url)` → `1.1`
 pub fn anchor_from_doc_heading(heading: &str) -> String {
-    let link_re = Regex::new(r"\[([^\]]*(?:\\.[^\]]*)*)\]\(([^)]+)\)").unwrap();
+    static LINK: LazyLock<Regex> = LazyLock::new(|| {
+        Regex::new(r"\[([^\]]*(?:\\.[^\]]*)*)\]\(([^)]+)\)").unwrap()
+    });
     // Inside <span class="fac">…</span> the labels are comma-separated, and a label
     // whose facsimile is missing is plain text rather than a link (e.g.
     // `74av\[4\],[75r\[1\]](url)`), so read every label, linked or not.
-    let fac_re = Regex::new(r#"<span class="fac">(.*?)</span>"#).unwrap();
-    if let Some(fac) = fac_re.captures(heading) {
+    static FAC: LazyLock<Regex> = LazyLock::new(|| {
+        Regex::new(r#"<span class="fac">(.*?)</span>"#).unwrap()
+    });
+    if let Some(fac) = FAC.captures(heading) {
         return fac[1]
             .split(',')
             .map(|seg| {
@@ -833,9 +735,10 @@ pub fn anchor_from_doc_heading(heading: &str) -> String {
             .join("+");
     }
     // Strip HTML tags so any remaining links are visible
-    let no_html = Regex::new(r"<[^>]+>").unwrap().replace_all(heading, "");
+    static TAG: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"<[^>]+>").unwrap());
+    let no_html = TAG.replace_all(heading, "");
     let mut parts = Vec::new();
-    for cap in link_re.captures_iter(&no_html) {
+    for cap in LINK.captures_iter(&no_html) {
         let url = &cap[2];
         // Skip work back-references (URLs like /w-pi/...)
         if url.starts_with("/w-") || url.contains("/w-") {
@@ -856,8 +759,10 @@ pub fn anchor_from_doc_heading(heading: &str) -> String {
 /// E.g., `### [Ms-172](/ms-172/#1.1): ...` → `("Ms-172", "1.1")`
 pub fn parse_work_heading(heading: &str) -> Option<(String, String)> {
     // Document names like Ms-139a, Ts-214a1 (letters and digits after the number).
-    let re = Regex::new(r"^### \[([A-Za-z]+-\d+[a-z0-9]*)\]\(/[^)]+/#([^)]+)\)").unwrap();
-    re.captures(heading)
+    static SOURCE: LazyLock<Regex> = LazyLock::new(|| {
+        Regex::new(r"^### \[([A-Za-z]+-\d+[a-z0-9]*)\]\(/[^)]+/#([^)]+)\)").unwrap()
+    });
+    SOURCE.captures(heading)
         .map(|cap| (cap[1].to_string(), cap[2].to_string()))
 }
 
@@ -1082,10 +987,14 @@ pub fn assemble_work_text(
 /// Returns false if that was impossible because the paragraphs don't correspond (the
 /// numbers are then left out).
 pub fn work_series_numbers(work_body: &str, doc_body: &str) -> (String, bool) {
-    let lead_re = Regex::new(r#"^(<span class="series-number">[^<]+</span>\s*)+"#).unwrap();
-    let any_re = Regex::new(r#"<span class="series-number">[^<]+</span>\s*"#).unwrap();
-    let work_prefix = lead_re.find(work_body).map(|m| m.as_str()).unwrap_or("");
-    let doc_content = any_re.replace_all(doc_body, "").into_owned();
+    static LEADING: LazyLock<Regex> = LazyLock::new(|| {
+        Regex::new(r#"^(<span class="series-number">[^<]+</span>\s*)+"#).unwrap()
+    });
+    static NUMBER: LazyLock<Regex> = LazyLock::new(|| {
+        Regex::new(r#"<span class="series-number">[^<]+</span>\s*"#).unwrap()
+    });
+    let work_prefix = LEADING.find(work_body).map(|m| m.as_str()).unwrap_or("");
+    let doc_content = NUMBER.replace_all(doc_body, "").into_owned();
 
     // Numbers at the start of later paragraphs of the German work
     let paragraph = |s: &str| -> Vec<String> { s.trim().split("\n\n").map(str::to_string).collect() };
@@ -1094,7 +1003,7 @@ pub fn work_series_numbers(work_body: &str, doc_body: &str) -> (String, bool) {
         .iter()
         .enumerate()
         .skip(1)
-        .filter_map(|(i, p)| lead_re.find(p).map(|m| (i, m.as_str())))
+        .filter_map(|(i, p)| LEADING.find(p).map(|m| (i, m.as_str())))
         .collect();
     if mid.is_empty() {
         return (format!("{}{}", work_prefix, doc_content), true);
@@ -1243,9 +1152,11 @@ pub fn try_auto_fix_remark(old_de: &str, new_de: &str, old_en: &str) -> Option<S
 }
 
 /// Split a body into its text and its runs of adjacent math blocks: `texts` has one more
-/// element than `runs`, and they interleave (text, run, text, …, text).
+/// element than `runs`, and they interleave (text, run, text, …, text). Gaps (␣, or the
+/// transcription's raw 🖵) count as math here: the English copies them verbatim too, and a
+/// gap can be filled with a formula or drawing.
 fn math_runs(body: &str) -> (Vec<&str>, Vec<&str>) {
-    let re = Regex::new(&format!("(?:{MATH_PATTERN})+")).unwrap();
+    let re = Regex::new(&format!(r#"(?:{MATH_PATTERN}|␣|🖵)+"#)).unwrap();
     let mut texts = Vec::new();
     let mut runs = Vec::new();
     let mut last = 0;
@@ -1519,8 +1430,8 @@ impl ReuseMap {
 }
 
 /// Build a reuse map from a translated sibling.
-pub fn build_reuse_map(german_path: &Path, english_path: &Path) -> ReuseMap {
-    let de_content = fs::read_to_string(german_path).expect("Failed to read German sibling");
+pub fn build_reuse_map(german_path: &Path, english_path: &Path, images: &crate::images::Images) -> ReuseMap {
+    let de_content = images.read(german_path);
     let en_content = fs::read_to_string(english_path).expect("Failed to read English sibling");
     let (_, de_remarks) = parse_document(&de_content);
     let (_, en_remarks) = parse_document(&en_content);
@@ -1632,6 +1543,21 @@ mod tests {
         // The English lost a formula: retranslate.
         let old_en_short = format!("So {a} and {c}.");
         assert_eq!(try_auto_fix_remark(&old_de, &new_de, &old_en_short), None);
+    }
+
+    // A gap the parser set as a formula (or left as the raw 🖵) is now ␣.
+    #[test]
+    fn auto_fix_replaces_gap_formula() {
+        let g = r#"<img class="math math-inline" src="../math/g.svg" alt="🖵">"#;
+        let gap = "␣";
+        assert_eq!(
+            try_auto_fix_remark(&format!("Die Zeichnung {g} als"), &format!("Die Zeichnung {gap} als"), &format!("The drawing {g} as")),
+            Some(format!("The drawing {gap} as"))
+        );
+        assert_eq!(
+            try_auto_fix_remark("F'(1)🖵 F(1,1)", &format!("F'(1){gap} F(1,1)"), "F'(1)🖵 F(1,1)"),
+            Some(format!("F'(1){gap} F(1,1)"))
+        );
     }
 
     // A change that is not purely leading-`>` escaping is not treated as one.

@@ -1,3 +1,4 @@
+use crate::editions;
 use regex::Regex;
 use std::path::Path;
 
@@ -14,8 +15,6 @@ pub struct Part {
 /// Check if a markdown file is a parent work (just links to parts).
 /// Returns the title and list of parts if so.
 pub fn detect_parent(raw: &str) -> Option<(String, Vec<Part>)> {
-    let link_re = Regex::new(r"^- \[([^\]]+)\]\(/([^/]+)/\)$").unwrap();
-
     let mut title = String::new();
     let mut parts = Vec::new();
     let mut in_details = false;
@@ -36,17 +35,16 @@ pub fn detect_parent(raw: &str) -> Option<(String, Vec<Part>)> {
         if in_details || line.trim().is_empty() {
             continue;
         }
-        if let Some(caps) = link_re.captures(line) {
-            let link_text = caps[1].to_string();
-            let slug = caps[2].to_string();
+        if let Some((link_text, slug)) = editions::part_link(line) {
             // Extract chapter name: everything after " – " in the link text,
             // or the full text if there's no separator
             let chapter_name = link_text
-                .split(" – ")
-                .nth(1)
-                .unwrap_or(&link_text)
-                .to_string();
-            parts.push(Part { chapter_name, slug });
+                .split_once(" – ")
+                .map_or(link_text, |(_, name)| name);
+            parts.push(Part {
+                chapter_name: chapter_name.to_string(),
+                slug: slug.to_string(),
+            });
         } else {
             // Non-empty, non-link, non-details line — not a parent file
             return None;
@@ -85,8 +83,6 @@ pub fn prepare_body(raw: &str) -> String {
     let mut found_title = false;
     let mut in_details = false;
 
-    let h3_re = Regex::new(r"^### \[").unwrap();
-
     for line in raw.lines() {
         if !found_title && line.starts_with("# ") {
             found_title = true;
@@ -105,7 +101,9 @@ pub fn prepare_body(raw: &str) -> String {
             continue;
         }
 
-        if h3_re.is_match(line) {
+        // A page reference can start with a work link or with the facsimile
+        // span itself. Treat both alike, including pages without a scan.
+        if line.starts_with("### [") || line.starts_with("### <span class=\"fac\">") {
             continue;
         }
 
@@ -122,17 +120,51 @@ pub fn prepare_body(raw: &str) -> String {
         content.push_str(&line.replace("../graphics/", "../graphics-cropped/"));
         content.push('\n');
     }
-    content
+    close_void_tags(&content)
+}
+
+/// EPUB content documents are XHTML, but pandoc copies the raw HTML of the sources into them
+/// as-is, so an HTML-style void tag makes a chapter malformed XML, which strict readers (e.g.
+/// Apple Books) refuse to open.
+///
+/// Void tags: `<img …>` / `<br>` must be written `<… />`. An `<img>` with an empty `alt`
+/// becomes a pandoc image instead, because pandoc re-serializes raw `<img>` tags (to
+/// rewrite their `src` into the EPUB) and minimizes `alt=""` to a bare `alt`, which is
+/// not XML either. Pandoc writes its own images with a proper `alt=""`.
+fn close_void_tags(content: &str) -> String {
+    let void_re = Regex::new(r"<(img|br|hr|wbr)\b([^>]*?)\s*/?>").unwrap();
+    let attr_re = Regex::new(r#"([\w-]+)="([^"]*)""#).unwrap();
+    void_re
+        .replace_all(content, |caps: &regex::Captures| {
+            let (tag, attrs) = (&caps[1], &caps[2]);
+            if tag == "img" && attrs.contains(r#"alt="""#) {
+                let mut src = "";
+                let mut pandoc_attrs: Vec<String> = Vec::new();
+                for a in attr_re.captures_iter(attrs) {
+                    let (key, value) = (a.get(1).unwrap().as_str(), a.get(2).unwrap().as_str());
+                    match key {
+                        "src" => src = value,
+                        "alt" => {}
+                        "class" => pandoc_attrs.extend(value.split_whitespace().map(|c| format!(".{c}"))),
+                        _ => pandoc_attrs.push(format!(r#"{key}="{value}""#)),
+                    }
+                }
+                format!("![](<{}>){{{}}}", src, pandoc_attrs.join(" "))
+            } else {
+                format!("<{tag}{attrs} />")
+            }
+        })
+        .into_owned()
 }
 
 /// Prepare a merged multi-part work for pandoc EPUB conversion.
-pub fn prepare_merged(title: &str, parts: &[(String, String)], author: &str) -> PreparedMarkdown {
-    let mut content = String::new();
-    content.push_str("---\n");
-    content.push_str(&format!("title: \"{}\"\n", yaml_escape(title)));
-    content.push_str(&format!("author: \"{}\"\n", yaml_escape(author)));
-    content.push_str("lang: de\n");
-    content.push_str("---\n\n");
+pub fn prepare_merged(
+    title: &str,
+    parts: &[(String, String)],
+    author: &str,
+    input: &Path,
+) -> PreparedMarkdown {
+    let mut content = editions::front_matter(title, author, input);
 
     for (chapter_name, body) in parts {
         content.push_str(&format!("# {}\n\n", chapter_name));
@@ -148,7 +180,7 @@ pub fn prepare_merged(title: &str, parts: &[(String, String)], author: &str) -> 
 
 /// Prepare a markdown file for pandoc EPUB conversion.
 /// Adds YAML frontmatter, strips details blocks and page-ref headings.
-pub fn prepare(raw: &str, author: &str) -> PreparedMarkdown {
+pub fn prepare(raw: &str, author: &str, input: &Path) -> PreparedMarkdown {
     // Extract title from first "# " line
     let mut title = String::new();
     for line in raw.lines() {
@@ -160,17 +192,64 @@ pub fn prepare(raw: &str, author: &str) -> PreparedMarkdown {
 
     let body = prepare_body(raw);
 
-    let mut content = String::new();
-    content.push_str("---\n");
-    content.push_str(&format!("title: \"{}\"\n", yaml_escape(&title)));
-    content.push_str(&format!("author: \"{}\"\n", yaml_escape(author)));
-    content.push_str("lang: de\n");
-    content.push_str("---\n\n");
+    let mut content = editions::front_matter(&title, author, input);
     content.push_str(&body);
 
     PreparedMarkdown { title, content }
 }
 
-fn yaml_escape(s: &str) -> String {
-    s.replace('\\', "\\\\").replace('"', "\\\"")
+/// Make the title heading that pandoc's EPUB writer would insert explicit. When the body
+/// (after the YAML front matter) doesn't start with a heading, as when an edition note comes
+/// first, pandoc inserts an h1 with the title, but gives it the title's identifier without
+/// deduplicating it against the document's own: in W-PR, whose first section is also called
+/// "Philosophische Bemerkungen", both get id="philosophische-bemerkungen" (invalid EPUB).
+/// Written out, it's an ordinary heading whose identifier the markdown reader deduplicates.
+pub fn with_title_heading(content: &str, title: &str) -> String {
+    let split = content
+        .strip_prefix("---\n")
+        .and_then(|rest| rest.find("\n---\n"))
+        .map_or(0, |end| 4 + end + "\n---\n".len());
+    let (front, body) = content.split_at(split);
+    let body = body.trim_start_matches('\n');
+    if body.starts_with('#') {
+        return content.to_string();
+    }
+    format!("{front}\n# {title} {{.unnumbered}}\n\n{body}")
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn page_headings_are_omitted_with_or_without_a_work_link() {
+        let raw = r#"# Notebook
+
+### [PT](/w-pt/) <span class="fac">[1\[1\]](1.webp)</span>
+
+First.
+
+### <span class="fac">2\[1\],[3\[1\]](3.webp)</span>
+
+Second."#;
+        let body = prepare_body(raw);
+        assert_eq!(
+            body.split_whitespace().collect::<Vec<_>>(),
+            ["First.", "Second."]
+        );
+    }
+
+    #[test]
+    fn both_editions_recognise_the_same_chapters() {
+        for prefix in ["", "en/"] {
+            let index = format!(
+                "# Work\n\n- [Work – I](/{prefix}w-lw-1/)\n- [Work – II MS 169](/{prefix}w-lw-2-ms-169/)"
+            );
+            let (_, parts) = detect_parent(&index).unwrap();
+            assert_eq!(parts.len(), 2);
+            assert_eq!(parts[0].slug, "w-lw-1");
+            assert_eq!(parts[1].slug, "w-lw-2-ms-169");
+            assert_eq!(parts[1].chapter_name, "II MS 169");
+        }
+    }
 }
