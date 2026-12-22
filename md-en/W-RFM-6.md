@@ -346,8 +346,6 @@ I do not know what the path, or the resultant, will look like. I do not know the
 
 ### [Ms-164](/ms-164/#40.2+41.1) <span class="fac">[40\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/40.webp),[41\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/41.webp)</span>
 
-<s> And if I assume that A did not construct the result beforehand, is his prediction not (evidently) a genuine prediction? </s>
-
 But why then was it not a genuine prediction: “if you follow the rule, you will produce this”? Whereas this certainly is a genuine prediction: “if you follow the rule as best you know how & in good conscience, then you will …”. The answer is: the first is not a prediction because I could also have said: “if you follow the rule, then you _must_ produce this.” It is then not a prediction if the concept of _following_ the rule is defined in such a way that the result is the criterion for whether the rule has been followed.
 
 ### [Ms-164](/ms-164/#42.1) <span class="fac">[42\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/42.webp)</span>

@@ -150,7 +150,7 @@
 
 ### [Ms-172](/ms-172/#11.3+12.1) <span class="fac">[11\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-172/11.webp),[12\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-172/12.webp)</span>
 
-<span class="series-number">36</span> <s> We make the communication “A is a physical object” only if he does not yet know the meaning of the word “A”, or the meaning of the expression “physical object”. </s> We only give the instruction “A is a physical object” to someone who either does not yet understand what “A” means, or what “physical object” means. Thus, it is an instruction about the use of words, & “physical object” is a logical concept. (Like colour, measure…) And that is why a sentence “There are physical objects” cannot be formed.
+<span class="series-number">36</span> We only give the instruction “A is a physical object” to someone who either does not yet understand what “A” means, or what “physical object” means. Thus, it is an instruction about the use of words, & “physical object” is a logical concept. (Like colour, measure…) And that is why a sentence “There are physical objects” cannot be formed.
 
 ### [Ms-172](/ms-172/#12.3+13.1) <span class="fac">[12\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-172/12.webp),[13\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-172/13.webp)</span>
 
@@ -170,7 +170,7 @@
 
 ### [Ms-172](/ms-172/#14.2) <span class="fac">[14\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-172/14.webp)</span>
 
-<span class="series-number">41</span> <s>It is (therefore) wrong to say</s> “I know where I feel the pain,” “I know that I feel it _there_” is as wrong as: “I know that I am in pain.” Correct, however: “I know where you touched my arm.”
+<span class="series-number">41</span> “I know where I feel the pain,” “I know that I feel it _there_” is as wrong as: “I know that I am in pain.” Correct, however: “I know where you touched my arm.”
 
 ---
 

@@ -40,9 +40,9 @@ Bedenke, daß Du das Kind den _Begriff lehren_ mußt. Also mußt Du es die Evide
 
 Bemerkenswert ist der Begriff, zu dem dies Spiel der Evidenz gehört.
 
-### [Ms-171](/ms-171/#4.2) <span class="fac">[4\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-171/4.webp)</span>
+### [Ms-171](/ms-171/#4.2) <span class="fac">[4\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-171/4.webp)</span> {.crossed}
 
-<s>Unsere Begriffe, Urteile, Reaktionen erscheinen nie bloß in Verbindung mit einer einzelnen Handlung, sondern mit dem ganzen Gewimmel der menschlichen Handlungen. </s>
+Unsere Begriffe, Urteile, Reaktionen erscheinen nie bloß in Verbindung mit einer einzelnen Handlung, sondern mit dem ganzen Gewimmel der menschlichen Handlungen.
 
 ### [Ms-171](/ms-171/#4.3) <span class="fac">[4\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-171/4.webp)</span>
 

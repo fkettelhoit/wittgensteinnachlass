@@ -448,9 +448,9 @@ The levelling power of language, which shows itself most starkly in the _diction
 
 [A beautiful garment which turns into worms & snakes (as it were, coagulates) when its wearer preens himself complacently in the mirror.]
 
-### [Ms-155](/ms-155/#46r.2) <span class="fac">[46r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-155/46r.webp)</span>
+### [Ms-155](/ms-155/#46r.2) <span class="fac">[46r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-155/46r.webp)</span> {.crossed}
 
-<s>[The joy in my thoughts is the joy in my own strange life. Is that joy in life?]</s>
+[The joy in my thoughts is the joy in my own strange life. Is that joy in life?]
 
 ### [Ms-110](/ms-110/#200.3) <span class="fac">[200\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-110/200.webp)</span>
 
@@ -672,9 +672,9 @@ If I say that A. has beautiful eyes, one can ask me: what do you find beautiful 
 
 One will often be able to say: ask for the reasons why you call something good or beautiful & the particular grammar of the word ‘good’ in this case will become apparent.
 
-### [Ms-146](/ms-146/#25v.1) <span class="fac">[25v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-146/25v.webp)</span>
+### [Ms-146](/ms-146/#25v.1) <span class="fac">[25v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-146/25v.webp)</span> {.crossed}
 
-<s> I believe I summed up my attitude to philosophy when I said: philosophy ought really only to be **composed as poetry**. From this, it seems to me, it must follow how far my thinking belongs to the present, the future or the past. For in saying this I also acknowledged myself to be someone who cannot quite do what he wishes he could do.</s>
+I believe I summed up my attitude to philosophy when I said: philosophy ought really only to be _composed as poetry_. From this, it seems to me, it must follow how far my thinking belongs to the present, the future or the past. For in saying this I also acknowledged myself to be someone who cannot quite do what he wishes he could do.
 
 ---
 

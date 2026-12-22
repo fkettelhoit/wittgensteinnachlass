@@ -432,9 +432,9 @@ Suppose, we play the game 2) & B calls out the word “red”. Suppose A now ask
 
 But couldn't we imagine some kind of perversity in a child which made it say red when it saw green & vice versa & at the same time this not being discovered because it happened to see red in those cases when we say green? But if here we talk of perversity we could also assume that we all were perverse. For how are we or B ever to find out that he is perverse? The idea is, that he finds out (& we do) when later on he learns how the word ‘perverse’ is used & then he remembers that he was that way all along. Imagine this case: The child looks at the lights: says the name of the right colour to himself in an aside & then loud the wrong word. It chuckles while doing so. This is, one may say, a rudimentary form of cheating. One might even say: “This child is going to be a liar”. But if it had not said the aside but only imagined itself pointing to one colour on the chart & then said the wrong word, – was this cheating too? Can a child cheat like a banker without the knowledge of the banker?
 
-### [Ms-148](/ms-148/#40r.2) <span class="fac">[40r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/40r.webp)</span>
+### [Ms-148](/ms-148/#40r.2) <span class="fac">[40r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/40r.webp)</span> {.crossed}
 
-<s> “I can assure you that before when I said ‘I see red’ I saw black.”</s>
+“I can assure you that before when I said ‘I see red’ I saw black.”
 
 ### [Ms-148](/ms-148/#40v.1) <span class="fac">[40v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/40v.webp)</span>
 
@@ -1053,9 +1053,9 @@ The interesting thing is not that I do not have to attend to my behaviour in ord
 
 “Christen toothache.”
 
-### [Ms-149](/ms-149/#12r.6) <span class="fac">[12r\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/12r.webp)</span>
+### [Ms-149](/ms-149/#12r.6) <span class="fac">[12r\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/12r.webp)</span> {.crossed}
 
-<s> Changing the meaning of a word. Meaning connected with the use of the ostensive definition.</s>
+Changing the meaning of a word. Meaning connected with the use of the ostensive definition.
 
 ### [Ms-149](/ms-149/#12r.7+12v.1) <span class="fac">[12r\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/12r.webp),[12v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/12v.webp)</span>
 
@@ -1177,13 +1177,13 @@ But can't I just assume with some degree of certainty that he has pain although 
 
 I can say “I assume …”, but if I sent them all to the doctor although they showed no sign of illness, I should just be called mad.
 
-### [Ms-149](/ms-149/#16r.2) <span class="fac">[16r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/16r.webp)</span>
+### [Ms-149](/ms-149/#16r.2) <span class="fac">[16r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/16r.webp)</span> {.crossed}
 
-<s> That we try to account for something is due to the fact that we often can account for it. If I saw no regularity whatever I should not be inclined to say that there is one which I haven't as yet discovered. What usually happens makes me take this point of view.</s>
+That we try to account for something is due to the fact that we often can account for it. If I saw no regularity whatever I should not be inclined to say that there is one which I haven't as yet discovered. What usually happens makes me take this point of view.
 
-### [Ms-149](/ms-149/#16r.3) <span class="fac">[16r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/16r.webp)</span>
+### [Ms-149](/ms-149/#16r.3) <span class="fac">[16r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/16r.webp)</span> {.crossed}
 
-<s> The ‘private definition’ is not **binding**.</s>
+The ‘private definition’ is not _binding_.
 
 ---
 
@@ -1197,7 +1197,7 @@ In our private language game we had, it seemed, given a name to an impression, �
 
 ### [Ms-149](/ms-149/#17r.2+17v.1+18r.1) <span class="fac">[17r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/17r.webp),[17v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/17v.webp),[18r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/18r.webp)</span>
 
-“But do you mean that one man couldn't play a game of chess with himself & without anyone else knowing that he did?”– <s> What, would you say, he should do in order that we may say he is playing with himself a private game of chess? Just anything? – Would you say he must go through certain private experiences which I can indirectly describe by saying that they are the experiences which he has when playing a certain game chess (in the ordinary sense of the word)? </s> I suppose you would say e.g. that he imagines a chessboard with the chessmen on it, that he imagines certain moves etc.. And if you were asked what it means to imagine a _chessboard_, you would explain it by pointing to a real chessboard or, say to a picture of one and analogously if you were asked what does it mean to imagine the king of chess, a pawn, a knight's move etc. Or should you have said: He must go through certain …. But what private experiences are there & will any of them do in this case? For instance feeling hot? “No!” The private experience I am talking of must have the multiplicity of the game of chess: But again does he recognize two private experiences to be different by a further private experience & this to be the
+“But do you mean that one man couldn't play a game of chess with himself & without anyone else knowing that he did?”– I suppose you would say e.g. that he imagines a chessboard with the chessmen on it, that he imagines certain moves etc.. And if you were asked what it means to imagine a _chessboard_, you would explain it by pointing to a real chessboard or, say to a picture of one and analogously if you were asked what does it mean to imagine the king of chess, a pawn, a knight's move etc. Or should you have said: He must go through certain …. But what private experiences are there & will any of them do in this case? For instance feeling hot? “No!” The private experience I am talking of must have the multiplicity of the game of chess: But again does he recognize two private experiences to be different by a further private experience & this to be the
 
 _[Private experiences in fiction.]_
 
@@ -1287,7 +1287,7 @@ You ought I suppose to say that you pity it because you believe that it has pain
 
 ### [Ms-149](/ms-149/#20v.5+21r.1) <span class="fac">[20v\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/20v.webp),[21r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/21r.webp)</span>
 
-“Something clicked in my brain when I came to this colour”. (This is a gesture.) But did you know from the clicking that it was red. Supposing looking at this colour your eyes opened wider & you gave a jerk, – was it _by_ its producing this reaction that you recognized <s>the colour as being red?</s> <s> I saw a particular colour concentrated on it & the word red came without tension. Indeed this is the phenomenon we call recognition but we call it that because it happens under circumstances where we have other criteria for saying that we've recognized the object.</s>
+“Something clicked in my brain when I came to this colour”. (This is a gesture.) But did you know from the clicking that it was red. Supposing looking at this colour your eyes opened wider & you gave a jerk, – was it _by_ its producing this reaction that you recognized the colour as being red?
 
 ### [Ms-149](/ms-149/#21r.2) <span class="fac">[21r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/21r.webp)</span>
 
@@ -1843,7 +1843,7 @@ But how does it do that? The answer to this would be an explanation of the use o
 
 Now in order that with its normal meaning we should teach a child the expression “I have lied” the child must behave in the normal way. E.g. it must under certain circumstances ‘admit’ that it lied, it must do so with a certain facial expression etc. etc. etc.. We may not always find out whether he lied or not but if we never found out the word would have a different meaning. “But once he has learnt the word he can't be in doubt whether he is lying or not!” – Consider the case of the person who finds that his subjective lies are judged by the ordinary criteria, truths. He says that he has been to school feeling that it's a lie but the teacher & the boys confirm that he has been etc. etc.. You might say: “But surely he can't doubt that he said a _subjective_ lie”.
 
-This of course is like saying that he can't be in doubt about whether he has toothache or whether he sees red etc. On the one hand: doubting whether I have the experience E is not like doubting whether someone else has it. Remember what we said about the asymmetry of the game № 1. On the other hand one can't say “surely I must know what it is I see” unless to know what I see is to mean to see whatever I see. The question is what are we to call “knowing what it is I see”, “not being in doubt about what it is I see”. Under what circumstances are we to say that a person is in no doubt or in doubt about this? (Such cases as being in no doubt about whether this looks red to the normal eye & analogous ones of course don't interest us here.) I suppose that the knowledge of what it is I see must be the knowledge that it is so & so I see. ‘So & so’ standing for some expression verbal or otherwise. (But remember that I don't give myself an information by pointing to something I see with my finger & saying to myself I see this.) ‘So & so’ in fact stands for an expression of a language game. And doubting what it is I see is doubting e.g. what to call what I see. <s> But there may be very different cases of this. I may just ‘have forgotten the name of the colour’. This means that I can find it out by asking someone what is this colour (pointing) called. this isn't an interesting case. </s> Doubting e.g. whether to say “I see red” or “I see green”. “But this is a simple doubt about the appellation of a colour & it can be settled by asking someone what this colour (pointing) is called”. But are all such doubts removable by this question (or which comes to the same by giving a definition “I shall call this colour so & so”)?
+This of course is like saying that he can't be in doubt about whether he has toothache or whether he sees red etc. On the one hand: doubting whether I have the experience E is not like doubting whether someone else has it. Remember what we said about the asymmetry of the game № 1. On the other hand one can't say “surely I must know what it is I see” unless to know what I see is to mean to see whatever I see. The question is what are we to call “knowing what it is I see”, “not being in doubt about what it is I see”. Under what circumstances are we to say that a person is in no doubt or in doubt about this? (Such cases as being in no doubt about whether this looks red to the normal eye & analogous ones of course don't interest us here.) I suppose that the knowledge of what it is I see must be the knowledge that it is so & so I see. ‘So & so’ standing for some expression verbal or otherwise. (But remember that I don't give myself an information by pointing to something I see with my finger & saying to myself I see this.) ‘So & so’ in fact stands for an expression of a language game. And doubting what it is I see is doubting e.g. what to call what I see. Doubting e.g. whether to say “I see red” or “I see green”. “But this is a simple doubt about the appellation of a colour & it can be settled by asking someone what this colour (pointing) is called”. But are all such doubts removable by this question (or which comes to the same by giving a definition “I shall call this colour so & so”)?
 
 ### [Ms-149](/ms-149/#42r.2) <span class="fac">[42r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/42r.webp)</span>
 

@@ -40,9 +40,9 @@ Consider that you must _teach_ the child the _concept_. Therefore, you must teac
 
 What is remarkable is the concept to which this game of evidence belongs.
 
-### [Ms-171](/ms-171/#4.2) <span class="fac">[4\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-171/4.webp)</span>
+### [Ms-171](/ms-171/#4.2) <span class="fac">[4\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-171/4.webp)</span> {.crossed}
 
-<s>Our concepts, judgements, reactions never appear merely in connection with a single action, but rather with the whole swarm of human actions.</s>
+Our concepts, judgements, reactions never appear merely in connection with a single action, but rather with the whole swarm of human actions.
 
 ### [Ms-171](/ms-171/#4.3) <span class="fac">[4\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-171/4.webp)</span>
 

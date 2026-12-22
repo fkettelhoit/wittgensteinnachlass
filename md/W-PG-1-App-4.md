@@ -42,7 +42,7 @@ Es kann unter Umständen einen Kalkül geben der Sätze zerlegt & es ist nicht s
 
 ### [Ms-116](/ms-116/#122.3+123.1) <span class="fac">[122\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-116/122.webp),[123\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-116/123.webp)</span>
 
-Was kann uns glauben machen, es bestehe eine Art Übereinstimmung zwischen Gedanken & Wirklichkeit? – Statt “Übereinstimmung” könnte man (hier) ruhig setzen: “Bildhaftigkeit”. Ist aber die Bildhaftigkeit eine Übereinstimmung? in der Log. Phil. Abh. habe ich so etwas gesagt, wie: sie sei eine Übereinstimmung der Form. <s> Das aber ist ein Irrtum. Alles kann ein Bild von allem sein – wenn wir den Begriff des Bilds entsprechend ausdehnen. Was ich sagte, kommt nun darauf hinaus: jede Projektion, nach welcher Methode immer, müsse etwas mit dem Projizierten gemein haben. Das heißt, ich dehne den Begriff des ‘gemeinsam habens’ aus & mache ihn dem allgemeinen Begriff des Projizierens äquivalent. Es drängt sich mir also eine bestimmte Art der Verallgemeinerung auf, eine Form der Darstellung, ein bestimmter Aspekt. </s>
+Was kann uns glauben machen, es bestehe eine Art Übereinstimmung zwischen Gedanken & Wirklichkeit? – Statt “Übereinstimmung” könnte man (hier) ruhig setzen: “Bildhaftigkeit”. Ist aber die Bildhaftigkeit eine Übereinstimmung? in der Log. Phil. Abh. habe ich so etwas gesagt, wie: sie sei eine Übereinstimmung der Form.
 
 ### [Ms-116](/ms-116/#123.2) <span class="fac">[123\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-116/123.webp)</span>
 

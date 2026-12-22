@@ -1336,7 +1336,7 @@ I often say to myself, in doubtful times: “There is no one here.” and look a
 
 I think I should say to myself: “Do not be slavish in your religion!” Or, try not to be! For that way lies superstition.
 
-Man lives his ordinary life by the glow of a light of which he is unaware until it goes out. If it goes out, then life is suddenly deprived of all value, sense, or whatever one wants to call it. One suddenly realizes that mere existence – as one might say – is in itself still quite empty, _desolate_. It is as if the glow has been wiped from all things, <s>everything is dead.</s> <s>This happens, for example, sometimes after an illness – but of course that makes it no less real or important, i.e. it is not to be dismissed with a shrug. One has then died while still alive. Or rather: this is the **real death** that one can fear, because one does not actually experience the mere ‘end of life’ (as I quite rightly wrote). But what I have written here is also not the **full** truth.</s>
+Man lives his ordinary life by the glow of a light of which he is unaware until it goes out. If it goes out, then life is suddenly deprived of all value, sense, or whatever one wants to call it. One suddenly realizes that mere existence – as one might say – is in itself still quite empty, _desolate_. It is as if the glow has been wiped from all things, everything is dead.
 
 In my foolish thoughts, I compare myself to the greatest people!
 

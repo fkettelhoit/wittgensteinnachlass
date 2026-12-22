@@ -140,7 +140,7 @@ Die Antwort auf die Frage “wie ist das gemeint” stellt die Verbindung zwisch
 
 ### [Ms-140](/ms-140/#7r.5+8r.1) <span class="fac">[7r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-140/7r.webp),[8r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-140/8r.webp)</span>
 
-<s> Die Art & Weise des Gebrauchs der Wörter “Sinn”, “Bedeutung”, “meinen”, u.a. verleitet uns dazu, zu denken, daß dieser Sinn, etc., dem Zeichen so gegenübersteht, wie der Name seinem Träger. </s> Der Vorgang, den wir das Verstehen eines Satzes, einer Beschreibung, nennen ist manchmal ein Übertragen aus einem Symbolismus in einen andern; ein Nachziehen des Bildes, ein Kopieren, ein Übertragen in eine andere Darstellungsart. Die Beschreibung verstehen heißt dann, sich ein Bild des Beschriebenen machen. Und der Vorgang ist mehr oder weniger ähnlich dem: nach einer Beschreibung eine Zeichnung anfertigen.
+Der Vorgang, den wir das Verstehen eines Satzes, einer Beschreibung, nennen ist manchmal ein Übertragen aus einem Symbolismus in einen andern; ein Nachziehen des Bildes, ein Kopieren, ein Übertragen in eine andere Darstellungsart. Die Beschreibung verstehen heißt dann, sich ein Bild des Beschriebenen machen. Und der Vorgang ist mehr oder weniger ähnlich dem: nach einer Beschreibung eine Zeichnung anfertigen.
 
 ### [Ms-140](/ms-140/#8r.2) <span class="fac">[8r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-140/8r.webp)</span>
 
@@ -2025,7 +2025,7 @@ Das Bild sagt mir also sich selbst. Und daß es mir etwas sagt wird etwa darin b
 
 ### [Ms-115](/ms-115/#2.2) <span class="fac">[2\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-115/2.webp)</span>
 
-<s> Ich leugne natürlich nicht, daß es Phänomene des Wiedererkennens gibt (wenn wir, z.B., sagen: “das ist dasselbe Kästchen, das ich vor Jahren dort gesehen habe”) auch nicht, daß unter den Phänomenen, die wir “Wiedererkennen” nennen, das ist, ein Vorstellungsbild mit der Wirklichkeit zu vergleichen. </s> Wenn man mich fragt: “hast Du Deinen Schreibtisch wiedererkannt, wie Du heute morgen in Dein Zimmer getreten bist?” so würde ich wohl sagen “gewiß!” und doch ist es irreführend, das was sich da abgespielt hat ein “Wiedererkennen” zu nennen. Gewiß, der Schreibtisch war mir nicht fremd, ich war nicht überrascht ihn zu sehn, wie ich es gewesen wäre wenn ein andrer dagestanden hätte oder ein fremdartiger Gegenstand.
+Wenn man mich fragt: “hast Du Deinen Schreibtisch wiedererkannt, wie Du heute morgen in Dein Zimmer getreten bist?” so würde ich wohl sagen “gewiß!” und doch ist es irreführend, das was sich da abgespielt hat ein “Wiedererkennen” zu nennen. Gewiß, der Schreibtisch war mir nicht fremd, ich war nicht überrascht ihn zu sehn, wie ich es gewesen wäre wenn ein andrer dagestanden hätte oder ein fremdartiger Gegenstand.
 
 ### [Ms-115](/ms-115/#5.1) <span class="fac">[5\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-115/5.webp)</span>
 

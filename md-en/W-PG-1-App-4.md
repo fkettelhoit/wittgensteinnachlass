@@ -42,7 +42,7 @@ There may, under certain circumstances, be a calculus that decomposes sentences,
 
 ### [Ms-116](/ms-116/#122.3+123.1) <span class="fac">[122\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-116/122.webp),[123\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-116/123.webp)</span>
 
-What can lead us to believe that there is a kind of agreement between thought & reality? – Instead of “agreement” one could quite well put “pictoriality” (here). But is pictoriality an agreement? In the Tractatus I said something like: it is an agreement of form. <s> But that is a mistake. Anything can be a picture of anything – if we extend the concept of a picture accordingly. What I said now amounts to this: every projection, by whatever method, must have something in common with what is projected. That is, I extend the concept of ‘having in common’ & make it equivalent to the general concept of projecting. A certain kind of generalization thus imposes itself on me, a form of representation, a particular aspect. </s>
+What can lead us to believe that there is a kind of agreement between thought & reality? – Instead of “agreement” one could quite well put “pictoriality” (here). But is pictoriality an agreement? In the Tractatus I said something like: it is an agreement of form.
 
 ### [Ms-116](/ms-116/#123.2) <span class="fac">[123\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-116/123.webp)</span>
 

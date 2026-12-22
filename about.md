@@ -60,22 +60,22 @@ The remarks can be browsed in two complementary ways:
 - Firstly, in their original arrangement as parts of manuscripts or typescripts. Manuscripts and typescripts, numbered according to von Wright’s catalogue, can in turn be browsed [by name](/#by-name) (i.e., by number), [by date](/#by-date), or [by format](/#by-format);
 - Secondly, in the arrangement they were given by the editors when they were published [as books](/#edited-writings). Please be aware that the remarks thus arranged do not produce a running text that is _identical_ to that of the published editions, because, on the one hand, the editors may have processed variants differently than they were processed on this website and, secondly, they almost always made changes in terms of orthography, punctuation, etc., while this website always displays the original text from the _Nachlass_.
 
-The transcription is a linear, not a diplomatic one. The textual phenomena that have been retained are the following:
+The transcription is a normalized reading text, not a diplomatic transcription. The textual phenomena that have been retained are the following:
 - Paragraph breaks;
 - Section breaks (marks added by Wittgenstein to signal a change in the topic being addressed);
 - Emphasis (although the difference between “regular” and “strong” emphasis, which often corresponds in Wittgenstein’s manuscripts to the difference between a single and double straight underline, has not been retained).
 
-All other textual phenomena have not been encoded in the source files and are therefore not reproduced in the HTML pages. In particular:
+The transcription simplifies other features of the originals.
 - Variants have not been retained: where a choice of words is accompanied by one or more alternatives, usually marked through double slashes, only the first has been retained;
 - Deletions have not been retained: struck-out text is omitted entirely;
 - Insertions marked as such have been retained, but they have not been marked in any way and are simply part of the flow of the text;
 - Underlines whose semantic value is other than that of an emphasis have not been retained (for example, Wittgenstein often used wavy underlines to mark his uncertainty about or dissatisfaction with a word or sentence);
 - Marginal signs (_Randzeichen_), which Wittgenstein used to highlight certain passages, to express his doubts about others, etc., have not been retained;
-- Line breaks that are not paragraph break have not been retained.
+- The original line breaks within paragraphs have been omitted.
 
 Mathematical formulae have been encoded in LaTeX and are shown as images rendered with [MathJax](https://www.mathjax.org/); the LaTeX source of each formula is available as its alternative text.
 
-The images have been sourced from the [Wittgenstein Nachlass Graphics](https://nachlass-graphics.wittgensteinproject.org/) website and are the result of a project, carried out by the WAB between 2022 and 2024, to improve its rendering of Wittgenstein’s drawings.
+The images of Wittgenstein’s drawings have been sourced from the [Wittgenstein Nachlass Graphics](https://nachlass-graphics.wittgensteinproject.org/) website and are the result of a project, carried out by the WAB between 2022 and 2024, to improve its rendering of Wittgenstein’s drawings.
 
 ## Copyright
 

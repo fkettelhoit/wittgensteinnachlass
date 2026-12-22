@@ -140,7 +140,7 @@ The answer to the question “how is that meant” establishes the connection be
 
 ### [Ms-140](/ms-140/#7r.5+8r.1) <span class="fac">[7r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-140/7r.webp),[8r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-140/8r.webp)</span>
 
-<s>The way in which the words “sense”, “meaning”, “mean”, etc. are used leads us to think that this sense, etc., stands in the same relation to the sign as the name does to its bearer.</s> The process that we call understanding a sentence, a description, sometimes consists in translating from one symbolism into another; in tracing the picture, copying it, translating it into another form of representation. Understanding the description then means making oneself a picture of what is described. And the process is more or less similar to making a drawing from a description.
+The process that we call understanding a sentence, a description, sometimes consists in translating from one symbolism into another; in tracing the picture, copying it, translating it into another form of representation. Understanding the description then means making oneself a picture of what is described. And the process is more or less similar to making a drawing from a description.
 
 ### [Ms-140](/ms-140/#8r.2) <span class="fac">[8r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-140/8r.webp)</span>
 
@@ -2023,7 +2023,7 @@ So the picture tells me itself. And that it tells me something will consist, for
 
 ### [Ms-115](/ms-115/#2.2) <span class="fac">[2\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-115/2.webp)</span>
 
-<s> I do not of course deny that there are phenomena of recognition (when, for example, we say: “that is the same little box that I saw there years ago”), nor that among the phenomena we call “recognition” there is one consisting in comparing a mental image with reality. </s> If one asks me: “Did you recognize your desk when you walked into your room this morning?” I would probably say “Certainly!” and yet it is misleading to call what happened there “recognition”. Certainly, the desk was not unfamiliar to me; I was not surprised to see it, as I would have been if a different desk had been standing there, or if there had been a strange object.
+If one asks me: “Did you recognize your desk when you walked into your room this morning?” I would probably say “Certainly!” and yet it is misleading to call what happened there “recognition”. Certainly, the desk was not unfamiliar to me; I was not surprised to see it, as I would have been if a different desk had been standing there, or if there had been a strange object.
 
 ### [Ms-115](/ms-115/#5.1) <span class="fac">[5\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-115/5.webp)</span>
 

@@ -14,6 +14,18 @@ s {
   text-decoration: line-through;
 }
 
+/* A remark Wittgenstein crossed out as a whole: he may have rejected it or transferred
+   it, so it is shown muted, never struck through. Its page reference says so, or in the
+   ebooks, which have none, a label. */
+div.crossed > :not(.remark, .crossed-label),
+div.crossed > .remark > :not(h3) {
+  opacity: 0.55;
+}
+
+.crossed-label {
+  font-style: italic;
+}
+
 /* Inline formulas use the dimensions and baseline set by the renderer. Long
    formulas can wrap between adjacent pieces. Block formulas shrink to fit. */
 img.math {

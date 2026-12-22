@@ -150,7 +150,7 @@
 
 ### [Ms-172](/ms-172/#11.3+12.1) <span class="fac">[11\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-172/11.webp),[12\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-172/12.webp)</span>
 
-<span class="series-number">36</span> <s> Wir machen die Mitteilung “A ist ein physikalischer Gegenstand” nur, wenn Er die Bedeutung des Wortes “A”, oder des Ausdrucks “physikalischer Gegenstand” noch nicht kennt. </s> Die Belehrung “A ist ein physikalischer Gegenstand” geben wir nur dem, der entweder noch nicht versteht was “A” bedeutet, oder was “physikalischer Gegenstand” bedeutet. Es ist also eine Belehrung über den Gebrauch von Worten & “physikalischer Gegenstand” ein logischer Begriff. (Wie Farbe, Maß …) Und darum läßt sich ein Satz “Es gibt physikalische Gegenstände” nicht bilden.
+<span class="series-number">36</span> Die Belehrung “A ist ein physikalischer Gegenstand” geben wir nur dem, der entweder noch nicht versteht was “A” bedeutet, oder was “physikalischer Gegenstand” bedeutet. Es ist also eine Belehrung über den Gebrauch von Worten & “physikalischer Gegenstand” ein logischer Begriff. (Wie Farbe, Maß …) Und darum läßt sich ein Satz “Es gibt physikalische Gegenstände” nicht bilden.
 
 ### [Ms-172](/ms-172/#12.3+13.1) <span class="fac">[12\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-172/12.webp),[13\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-172/13.webp)</span>
 
@@ -170,7 +170,7 @@
 
 ### [Ms-172](/ms-172/#14.2) <span class="fac">[14\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-172/14.webp)</span>
 
-<span class="series-number">41</span> <s>Es ist (daher) falsch zu sagen</s> “Ich weiß, wo ich den Schmerz empfinde”, “Ich weiß, daß ich ihn _da_ empfinde” ist so falsch wie: “Ich weiß, daß ich Schmerzen habe”. Richtig aber: “Ich weiß, wo Du meinen Arm berührt hast”.
+<span class="series-number">41</span> “Ich weiß, wo ich den Schmerz empfinde”, “Ich weiß, daß ich ihn _da_ empfinde” ist so falsch wie: “Ich weiß, daß ich Schmerzen habe”. Richtig aber: “Ich weiß, wo Du meinen Arm berührt hast”.
 
 ---
 

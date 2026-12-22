@@ -346,8 +346,6 @@ weiß ich nicht, wie der Weg, oder die Resultante, ausschauen wird. Ich kenne da
 
 ### [Ms-164](/ms-164/#40.2+41.1) <span class="fac">[40\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/40.webp),[41\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/41.webp)</span>
 
-<s> Und wenn ich annehme, daß A das Resultat zuvor nicht konstruiert hat, ist seine Voraussage dann nicht (offenbar) eine echte Voraussage? </s>
-
 Warum war es aber dann keine echte Voraussage “wenn Du der Regel folgen wirst, wirst Du dies erzeugen”? Während das gewiß eine echte Vorhersage ist: “wenn Du nach bestem Wissen & Gewissen der Regel folgen wirst, so wirst Du …”. Die Antwort ist: das erste ist keine Voraussage weil ich auch sagen konnte: “wenn Du der Regel folgen wirst, so _mußt_ Du dies erzeugen.” Es ist dann keine Voraussage, wenn der Begriff des _Folgens_ nach der Regel so bestimmt ist, daß das Resultat das Kriterium dafür ist, ob der Regel gefolgt wurde.
 
 ### [Ms-164](/ms-164/#42.1) <span class="fac">[42\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/42.webp)</span>

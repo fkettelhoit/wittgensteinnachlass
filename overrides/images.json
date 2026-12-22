@@ -592,29 +592,14 @@
     "source_sha256": "62a77582f01f259359ca3ec92c1015d616f578e0459e2052abed196a4d34a45c"
   },
   {
-    "source": "math/ts-212-133-9-r.svg",
-    "alt": "Crossed out. R. a + (1 + 1) = (a + 1) + 1  /  ↓    ↓  /  a + (x + 1)    (a + x) + 1  /  a + ((x + 1) + 1)    ((a + x) + 1) + 1",
-    "source_sha256": "d594aee0c0fc2007fb9f1f26bac2e09a097d44fce05ce77ceac3509379711813"
-  },
-  {
-    "source": "math/ts-212-133-9-comparison.svg",
-    "alt": "Crossed out. a + (1 + 1) = (a + 1) + 1  /  a + (x + 1)    (a + x) + 1  /  a + ((x + 1) + 1)    ((a + x) + 1) + 1",
-    "source_sha256": "e3a7d38b2c893097e283ef15fab1cead8ffc56b90830416ecaee7f853f1ca464"
-  },
-  {
     "source": "math/ts-212-134-29-proof.svg",
-    "alt": "Crossed out. \\begin{array}{l}a\\cdot1=a\\quad(D)\\\\ a\\cdot(b+1)=a\\cdot b+a\\quad(M)\\\\[.6em]\\left.\\begin{aligned}a\\cdot(b+(c+1))&\\overset{R}{=}a\\cdot((b+c)+1)\\overset{M}{=}a\\cdot(b+c)+a\\\\a\\cdot b+(a\\cdot(c+1))&\\overset{M}{=}a\\cdot b+(a\\cdot c+a)\\overset{I}{=}(a\\cdot b+a\\cdot c)+a\\end{aligned}\\right\\}\\; a\\cdot(b+c)=a\\cdot b+a\\cdot c\\quad(\\mathrm{IV})\\end{array}",
-    "source_sha256": "22cded9bf052f843900dfbcd910bd5b311738837c1003cefa10e460927b4eccf"
+    "alt": "\\begin{array}{l}a\\cdot1=a\\quad(D)\\\\ a\\cdot(b+1)=a\\cdot b+a\\quad(M)\\\\[.6em]\\left.\\begin{aligned}a\\cdot(b+(c+1))&\\overset{R}{=}a\\cdot((b+c)+1)\\overset{M}{=}a\\cdot(b+c)+a\\\\a\\cdot b+(a\\cdot(c+1))&\\overset{M}{=}a\\cdot b+(a\\cdot c+a)\\overset{I}{=}(a\\cdot b+a\\cdot c)+a\\end{aligned}\\right\\}\\; a\\cdot(b+c)=a\\cdot b+a\\cdot c\\quad(\\mathrm{IV})\\end{array}",
+    "source_sha256": "ee69ea294277945fd85f111ba726e270fc01befb5da6bec8f2972c327665c33d"
   },
   {
     "source": "math/ts-212-134-29-rule.svg",
-    "alt": "Crossed out. \\left.\\begin{array}{l} F_1(1)=F_2(1),\\\\ F_1(x+1)=f(F_1(x))\\\\ F_2(x+1)=f(F_2(x))\\end{array}\\right\\}\\quad F_1(x)=F_2(x)\\;....\\;(r)",
-    "source_sha256": "76b6604f2f0532e9090593ae762638b279304d505918ddf8e73efca2deb1d1e4"
-  },
-  {
-    "source": "math/ts-212-147-7-defs.svg",
-    "alt": "Crossed out. \\begin{array}{l} ((1)+1) \\overset{\\text{I}}{=} 2 \\ldots \\text{Def.} \\qquad ((((1)+1)+1)+1) \\overset{\\text{II}}{=} 4 \\ldots \\text{Def.} \\\\ a+(b+1) \\overset{\\text{III}}{=} (a+b)+1 \\ldots \\text{Def.} \\\\ 2+2 \\overset{\\text{I}}{=} ((1)+1)+((1)+1) \\overset{\\text{III}}{=} (((1)+1)+1)+1 \\overset{\\text{II}}{=} 4, \\qquad {:}. \\; 2+2=4 \\end{array}",
-    "source_sha256": "ce835f744f6e0ad89a25f0cdf1e459cbae1eaf6deff6c3ddfa2f66a1e72ea1b5"
+    "alt": "\\left.\\begin{array}{l} F_1(1)=F_2(1),\\\\ F_1(x+1)=f(F_1(x))\\\\ F_2(x+1)=f(F_2(x))\\end{array}\\right\\}\\quad F_1(x)=F_2(x)\\;....\\;(r)",
+    "source_sha256": "52e65eaea0396148daf1c8d74d9ec2cadc2a5470b4f7f19d3874b0576a49cc27"
   },
   {
     "source": "math/ts-213-79v-projections.svg",
@@ -662,11 +647,6 @@
     "source": "math/ms-113-27r-table.svg",
     "alt": "\\begin{array}{lcl} \\text{old} & & \\text{new} \\\\ (\\exists x,y)\\,\\varphi(x,y) & \\text{- - - -} & (\\exists x,y)\\,\\varphi(x,y)\\,.\\vee.\\,(\\exists x)\\,\\varphi(x,x) \\\\ (\\exists x,y)\\cdot\\varphi(x,y)\\cdot x\\neq y & \\text{- - -} & (\\exists x,y)\\,\\varphi(x,y) \\end{array}",
     "source_sha256": "13efc9639bea8b2b117870c0dc44886fbab69436bdca7f887f6a4920054033ab"
-  },
-  {
-    "source": "math/ms-153b-7r-cancelled.svg",
-    "alt": "Crossed out. a ↘ A, b ↗ B",
-    "source_sha256": "a0052551dc9cb87109a5d7dcb0905aed262de532ef0e9ed80e3164bced5a6932"
   },
   {
     "source": "math/ts-203-38r-not.svg",
@@ -754,115 +734,110 @@
   },
   {
     "source": "math/ms-147-7v-cancel-1.svg",
-    "alt": "Crossed out. f({5}_{1})=f({5}_{2})",
-    "source_sha256": "1780449fa8d0a392b60a7c05019303743d3970f8f2fd84a3a09ff11c8f05236f"
+    "alt": "f({5}_{1})=f({5}_{2})",
+    "source_sha256": "53bb7fc149b1f4a8b5e30228b1167d1c4f931bffdcd04d8b474602e97b8f5fba"
   },
   {
     "source": "math/ms-147-7v-cancel-2.svg",
-    "alt": "Crossed out. {5}_{1}+2=\\text{many}",
+    "alt": "{5}_{1}+2=\\text{many}",
     "style": "width:6.478em;height:0.972em;vertical-align:-0.283em",
-    "source_sha256": "8993f361ecc85ea7c4a64de6b9676a5d23e410bc0d399cc76e08f70272ab149e"
+    "source_sha256": "da2b04aeec8a66dc7ed862882022e06b54da6c706c6cef74b535007b5be846b6"
   },
   {
     "source": "math/ms-147-7v-cancel-3.svg",
-    "alt": "Crossed out. {5}_{2}+2=7",
-    "source_sha256": "cc65e895910a700500128c908492f10e94fb13752da0bb475c5cc72e8b82f1c8"
+    "alt": "{5}_{2}+2=7",
+    "source_sha256": "677a6809db4f8470672ebf6674673f5ed2409866eb2f43e8ed8ac20e9dc44fe4"
   },
   {
     "source": "math/ms-147-7v-cancel-4.svg",
-    "alt": "Crossed out. f({5}_{1})",
-    "source_sha256": "8010164b460fd6cbd4fca2c7bd16347deb8c9293c5db3b74c9abf3c829ad2a72"
+    "alt": "f({5}_{1})",
+    "source_sha256": "c20881cd27729331b96e32bc39b3244cf6b0017f4ceb50ef3aad0d471c522eb7"
   },
   {
     "source": "math/ms-147-7v-cancel-5.svg",
-    "alt": "Crossed out. f({5}_{2})",
-    "source_sha256": "14f3b4b3ceb98bca6b9644e30275056caf56c1cce4a81877970808ff17c9ddc1"
+    "alt": "f({5}_{2})",
+    "source_sha256": "1acc74c5e8c3157a11c64e68cfb056f9a58affdfc3a5cffd9d11835e7e7cc944"
   },
   {
     "source": "math/ms-147-8r-cancel-1.svg",
-    "alt": "Crossed out. {5}_{1}+2=7",
-    "source_sha256": "198fa7b17cf72adda7edd858854365a6a2d410048ab339fe2002a91c9c9f3f78"
+    "alt": "{5}_{1}+2=7",
+    "source_sha256": "bfc1b6b8c2120de8b0628a3870cb10374239c1dc9cd622c64fa0a716a2c20494"
   },
   {
     "source": "math/ts-212-xviii-134-29-cancel-1.svg",
-    "alt": "Crossed out. {F}_{1}((1)+1)={F}_{2}((1)+1)",
-    "source_sha256": "a53918cd8e800f62f223074fff805dcbcb736c9a71b2d050361f35e8ea20f617"
+    "alt": "{F}_{1}((1)+1)={F}_{2}((1)+1)",
+    "source_sha256": "6cdf3e7646b2bfdffa2b971db304add550f3f5fa6ed85f8726a5921817e999dd"
   },
   {
     "source": "math/ts-212-xviii-134-29-cancel-2.svg",
-    "alt": "Crossed out. {F}_{1}(((1)+1)+1)={F}_{2}(((1)+1)+1)",
-    "source_sha256": "961d0ccc4566651e909c68910dc454ebd5c1f3ab30f0b35d12c02f4b27c8463c"
+    "alt": "{F}_{1}(((1)+1)+1)={F}_{2}(((1)+1)+1)",
+    "source_sha256": "e016541b0fb17ad65af00a954ac1b56d04145b43ba9ce7313e678625da6a3f43"
   },
   {
     "source": "math/ms-153b-29v-cancel-1.svg",
-    "alt": "Crossed out. ◊",
-    "source_sha256": "b349e725337555d821c8fad5a0f90e7cddf0c0a8821714544666b93f18ee0d50"
+    "alt": "◊",
+    "source_sha256": "6754ccfd514737f4304ef0bc22c514a8129e52222551fca622234ab0b99233da"
   },
   {
     "source": "math/ms-153b-29v-cancel-2.svg",
-    "alt": "Crossed out. □",
-    "source_sha256": "8db38a58d90ed9ed2117be37d49a37d7528768d4ec46b4a56bab5adc7eb43c24"
+    "alt": "□",
+    "source_sha256": "679e28accbee787e81f7079c167ec98b72b1d3cc71c7deb1a86657a5c0e033c3"
   },
   {
     "source": "math/ms-155-43r-cancel-1.svg",
-    "alt": "Crossed out. B_{\\mathrm{I}}\\,B_{\\mathrm{II}}\\,B_{\\mathrm{III}}",
-    "source_sha256": "15e2e90137ec3bb955d3edafecc0dee37cf893af33d5d17c8ebcdd3d7c49fb19"
+    "alt": "B_{\\mathrm{I}}\\,B_{\\mathrm{II}}\\,B_{\\mathrm{III}}",
+    "source_sha256": "e9528f95f00872659da46cc4d89b5759f83275a582c6100c36f92f36b4d2cadf"
   },
   {
     "source": "math/ms-155-43r-cancel-2.svg",
-    "alt": "Crossed out. A_{\\mathrm{I}}\\,A_{\\mathrm{II}}\\,A_{\\mathrm{III}}",
-    "source_sha256": "d41c02b1a2fc31f1885db249339398ae62d74ba8575fcf5c0f31a313eaa69e2a"
+    "alt": "A_{\\mathrm{I}}\\,A_{\\mathrm{II}}\\,A_{\\mathrm{III}}",
+    "source_sha256": "c22905eb296808ec28c569cc8ffa067ec192bf54ccd4befd74261f8a256c4aeb"
   },
   {
     "source": "math/ts-212-xv-112-6r-cancel-1.svg",
-    "alt": "Crossed out. \\underset{3\\to 5}{\\sqrt{2}}",
-    "source_sha256": "7149ad291528d62ed48d87911b5fbc97f7cf27015fb339ad450a34882749b317"
+    "alt": "\\underset{3\\to 5}{\\sqrt{2}}",
+    "source_sha256": "82a4cf6dc8fffe9313a73bcde0f792ecde1e63632c7ea276319c6477478b428e"
   },
   {
     "source": "math/ts-212-xv-112-6r-cancel-2.svg",
-    "alt": "Crossed out. \\underset{2\\to 5}{\\sqrt{2}}",
-    "source_sha256": "cef36de46eb759f961b6fce523d5840f1d83cdc00fe88b21c2e1f2b0b410da69"
-  },
-  {
-    "source": "math/ms-153b-three-arrows.svg",
-    "alt": "Crossed out. → / → / →",
-    "source_sha256": "15a80fc714578118886e41a454107d7e2ce454d25d2aa68051ed3366f6cc24da"
+    "alt": "\\underset{2\\to 5}{\\sqrt{2}}",
+    "source_sha256": "dff292e768c1c9214f1fd6cf104d2353b22d9c71bf8f0dfaaa92ebaf5bc133a6"
   },
   {
     "source": "math/ms-153b-18r-directions.svg",
-    "alt": "Crossed out. \\begin{array}{c|c} a & \\uparrow \\\\ b & \\downarrow \\\\ c & \\rightarrow \\\\ d & \\leftarrow \\end{array}",
-    "source_sha256": "a0cdef165ad4b6170f01074d502041bc96691c8fb097692fad308d1f917999d2"
+    "alt": "\\begin{array}{c|c} a & \\uparrow \\\\ b & \\downarrow \\\\ c & \\rightarrow \\\\ d & \\leftarrow \\end{array}",
+    "source_sha256": "1e41565cedb0bdba1b0bb5d554b613ccce2b17815cf2499131fd862bf612f4b0"
   },
   {
     "source": "math/ms-154-38v-division.svg",
-    "alt": "Crossed out. \\begin{array}{l} 1:3=0{\\cdot}3 \\\\ \\phantom{1:}1 \\end{array}",
-    "source_sha256": "b0fcc147392cea2a8274d55c510739623be8ab9e42f23015bd47a118cf2c719b"
+    "alt": "\\begin{array}{l} 1:3=0{\\cdot}3 \\\\ \\phantom{1:}1 \\end{array}",
+    "source_sha256": "f22f6453901b51e31df0352f117eac681496baff8a293ae95cdecba0a8bb7eb2"
   },
   {
     "source": "math/ms-155-94r-letters.svg",
-    "alt": "Crossed out. \\begin{array}{lll} a & \\quad & A \\\\ b & & B \\\\ c & & C \\end{array}",
-    "source_sha256": "0e5aebe57293dca08a66ab00ec3b0730c0c7c6c368b79420e0c3e0488557055a"
+    "alt": "\\begin{array}{lll} a & \\quad & A \\\\ b & & B \\\\ c & & C \\end{array}",
+    "source_sha256": "1e2bdd284ee3573eb539e9b6eaf18a76621b67a7cba95fd3b2c4d79ce3cca38d"
   },
   {
     "source": "math/ts-212-39-16-key.svg",
-    "alt": "Crossed out. \\begin{array}{c|c}p & \\\\ \\hline T & F \\\\ \\hline F & T\\end{array}",
+    "alt": "\\begin{array}{c|c}p & \\\\ \\hline T & F \\\\ \\hline F & T\\end{array}",
     "style": "display:block;width:3.340em;height:4.216em",
-    "source_sha256": "23f0fceee5f57b3466b3a3102fe17b2b945fa7493e947597a2799dfeafaee17b"
+    "source_sha256": "ff7fb7ea38f46a8765c65fc07d71901cdbf15e8333938d1b60f39018237a3f71"
   },
   {
     "source": "math/ms-153b-20r-arrow.svg",
-    "alt": "Crossed out. o   x   ↗",
-    "source_sha256": "9b2f791b85a50288eec9db0537e7ec46c9c21c949c290863e516f1d58921430a"
+    "alt": "o   x   ↗",
+    "source_sha256": "075c739857802ea4da330caeb32517fe00d5053e03bb49c4fa650f955bc446da"
   },
   {
     "source": "math/ms-155-78v-colours.svg",
-    "alt": "Crossed out. ▭ red / ▭ blue / ▭ yellow / ▭ green",
-    "source_sha256": "99de9b5ec61f483a9a5d31e9e414cac300e983c9247c20b9e8ddde25cf940671"
+    "alt": "▭ red / ▭ blue / ▭ yellow / ▭ green",
+    "source_sha256": "c4bc01a526b745f873ed4e6ecf019d384e7afe8df34dd5404e808e043d3112f2"
   },
   {
     "source": "math/ms-155-79r-pointer.svg",
-    "alt": "Crossed out. P ↙ • • / A B",
-    "source_sha256": "c56602eb50e826c58b0bda64dcc3765217f013d90cf6d0fd9697fdda69ee7ef7"
+    "alt": "P ↙ • • / A B",
+    "source_sha256": "1556198ae7f23da4529d7652cdbf1ea0412cb88fd9c8f45c4a6985e0931e06ec"
   },
   {
     "source": "math/ts-213-612r-rules.svg",
@@ -1278,8 +1253,8 @@
   },
   {
     "source": "math/ms-147-7v-premises.svg",
-    "alt": "Crossed out. \\begin{array}{lll}\\vert\\vert\\vert\\vert\\vert&p\\cdot q=p&\\\\&p\\cdot q=q&\\therefore\\,p=q\\end{array}",
-    "source_sha256": "091614a254ae662850e5e7c547134195a6629706626a4081028c51e54e58004e"
+    "alt": "\\begin{array}{lll}\\vert\\vert\\vert\\vert\\vert&p\\cdot q=p&\\\\&p\\cdot q=q&\\therefore\\,p=q\\end{array}",
+    "source_sha256": "caf7ec198c3ccbf88ab0d03c1baf449221b67c0bb791db2858ea92ecedb992ac"
   },
   {
     "source": "math/ms-112-4v-complex.svg",

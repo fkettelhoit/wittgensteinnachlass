@@ -78,10 +78,13 @@ pub fn slug_to_filename(slug: &str, input_dir: &Path) -> Option<String> {
 
 /// Prepare a single part's body (no frontmatter, no title heading).
 /// Returns the body lines as a string.
+/// A remark Wittgenstein crossed out as a whole (`### … {.crossed}`) is wrapped in a
+/// `crossed` div, shown muted, and labelled, as the ebook has no page references.
 pub fn prepare_body(raw: &str) -> String {
     let mut body_lines: Vec<&str> = Vec::new();
     let mut found_title = false;
     let mut in_details = false;
+    let mut in_crossed = false;
 
     for line in raw.lines() {
         if !found_title && line.starts_with("# ") {
@@ -104,10 +107,26 @@ pub fn prepare_body(raw: &str) -> String {
         // A page reference can start with a work link or with the facsimile
         // span itself. Treat both alike, including pages without a scan.
         if line.starts_with("### [") || line.starts_with("### <span class=\"fac\">") {
+            if in_crossed {
+                body_lines.extend(["", "</div>", ""]);
+            }
+            in_crossed = line.ends_with(" {.crossed}");
+            if in_crossed {
+                body_lines.extend([
+                    "",
+                    "<div class=\"crossed\">",
+                    "",
+                    "<p class=\"crossed-label\">crossed out</p>",
+                    "",
+                ]);
+            }
             continue;
         }
 
         body_lines.push(line);
+    }
+    if in_crossed {
+        body_lines.extend(["", "</div>"]);
     }
 
     // Remove leading empty lines
@@ -237,6 +256,17 @@ Second."#;
             body.split_whitespace().collect::<Vec<_>>(),
             ["First.", "Second."]
         );
+    }
+
+    #[test]
+    fn a_crossed_out_remark_is_wrapped_and_labelled() {
+        let raw = "# Notebook\n\n### <span class=\"fac\">[1\\[1\\]](1.webp)</span> {.crossed}\n\nFirst.\n\n### <span class=\"fac\">[2\\[1\\]](2.webp)</span>\n\nSecond.";
+        let body = prepare_body(raw);
+        let (crossed, rest) = body.split_once("</div>").unwrap();
+        assert!(crossed.contains("<div class=\"crossed\">"));
+        assert!(crossed.contains("crossed out"));
+        assert!(crossed.contains("First."));
+        assert!(rest.contains("Second.") && !rest.contains("crossed"));
     }
 
     #[test]

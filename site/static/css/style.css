@@ -574,6 +574,23 @@ details.similar details[open] {
   }
 }
 
+/* A remark Wittgenstein crossed out as a whole (see css/transcription.css): its text muted,
+   its heading labelled. */
+section:has(> h3.crossed) > div {
+  opacity: 0.55;
+}
+
+section > h3 > .crossed-label {
+  color: var(--color-margin-link);
+
+  /* Below the work references, if there are any. */
+  @media (width >= 68rem) {
+    :not(.fragment-link) + & {
+      display: block;
+    }
+  }
+}
+
 /* The margin columns: grey italic references, underlined on hover. */
 section > h3,
 section > h3 a,

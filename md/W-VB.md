@@ -448,9 +448,9 @@ Die alles gleich machende Gewalt der Sprache die sich am krassesten im _Wörterb
 
 [Ein schönes Kleid das sich in Würmer & Schlangen verwandelt (gleichsam koaguliert) wenn der welcher es trägt sich darin selbstgefällig in dem Spiegel schönt].
 
-### [Ms-155](/ms-155/#46r.2) <span class="fac">[46r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-155/46r.webp)</span>
+### [Ms-155](/ms-155/#46r.2) <span class="fac">[46r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-155/46r.webp)</span> {.crossed}
 
-<s>[Die Freude an meinen Gedanken ist die Freude an meinem eigenen seltsamen Leben. Ist das Lebensfreude?]</s>
+[Die Freude an meinen Gedanken ist die Freude an meinem eigenen seltsamen Leben. Ist das Lebensfreude?]
 
 ### [Ms-110](/ms-110/#200.3) <span class="fac">[200\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-110/200.webp)</span>
 
@@ -672,9 +672,9 @@ Wenn ich sage A. habe schöne Augen, so kann man mich fragen: was findest Du an 
 
 Man wird oft sagen können: frage nach den Gründen warum Du etwas gut oder schön nennst & die besondere Grammatik des Wortes ‘gut’ in diesem Fall wird sich zeigen.
 
-### [Ms-146](/ms-146/#25v.1) <span class="fac">[25v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-146/25v.webp)</span>
+### [Ms-146](/ms-146/#25v.1) <span class="fac">[25v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-146/25v.webp)</span> {.crossed}
 
-<s> Ich glaube meine Stellung zur Philosophie dadurch zusammengefaßt zu haben indem ich sagte: Philosophie dürfte man eigentlich nur **dichten**. Daraus muß sich, scheint mir, ergeben, wie weit mein Denken der Gegenwart Zukunft oder der Vergangenheit angehört. Denn ich habe mich damit auch als einen bekannt, der nicht ganz kann was er zu können wünscht.</s>
+Ich glaube meine Stellung zur Philosophie dadurch zusammengefaßt zu haben indem ich sagte: Philosophie dürfte man eigentlich nur _dichten_. Daraus muß sich, scheint mir, ergeben, wie weit mein Denken der Gegenwart Zukunft oder der Vergangenheit angehört. Denn ich habe mich damit auch als einen bekannt, der nicht ganz kann was er zu können wünscht.
 
 ---
 

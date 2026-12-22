@@ -21,5 +21,10 @@
   {{- $text = replaceRE (printf `%s <span class="fac">` $extra) `<span class="fac">$1,` $text -}}
   {{- $text = replaceRE (printf `</span> %s$` $extra) `,$1</span>` $text -}}
 {{- end -}}
+{{- /* A remark Wittgenstein crossed out as a whole (`{.crossed}`) is labelled in the margin,
+  before the facsimile labels, which remarks.html moves out of the heading. */ -}}
+{{- if in (split (.Attributes.class | default "") " ") "crossed" -}}
+  {{- $text = replace $text `<span class="fac">` `<span class="crossed-label">crossed out</span> <span class="fac">` 1 -}}
+{{- end -}}
 <h{{ .Level }} id="{{ $id }}"{{ with .Attributes.class }} class="{{ . }}"{{ end }}>{{ $text | safeHTML }}</h{{ .Level }}>
 {{- /* trailing newline matches Goldmark's default heading output */}}
