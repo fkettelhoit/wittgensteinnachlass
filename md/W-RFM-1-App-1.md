@@ -17,7 +17,7 @@
 <tr><td>und</td> <td>ne ne p</td> <td>=</td> <td>ne p?</td></tr>
 </table>
 
-(In den Wortsprachen bedeutet eine doppelte Verneinung sehr oft eine Verneinung.) Warum nenne ich dann aber beide “Verneinungen”? Was haben sie miteinander gemein? Nun, es ist klar, ein großer Teil ihrer Verwendung ist ihnen gemeinsam. Das löst aber unser Problem noch nicht. Denn wir möchten doch sagen: Auch, daß die doppelte Verneinung eine Bejahung ist, muß für beide stimmen, wenn wir nur die Verdoppelung entsprechend auffassen. Aber _wie_? – Nun so, wie es z.B. durch Klammern ausgedrückt werden kann.
+(In den Wortsprachen bedeutet eine doppelte Verneinung sehr oft eine Verneinung.) Warum nenne ich dann aber beide “Verneinungen”? Was haben sie miteinander gemein? Nun, es ist klar, <span class="doubt">ein großer Teil</span> ihrer Verwendung ist ihnen gemeinsam. Das löst aber unser Problem noch nicht. Denn wir möchten doch sagen: Auch, daß die doppelte Verneinung eine Bejahung ist, muß für beide stimmen, wenn wir nur die Verdoppelung entsprechend auffassen. Aber _wie_? – Nun so, wie es z.B. durch Klammern ausgedrückt werden kann.
 
 (ne ne) p = ne p,  ne (ne p) = p
 
@@ -31,7 +31,7 @@ Es kommt eben darauf an, wie wir sie addieren (hintereinander geschaltet, oder n
 
 ### [Ts-222](/ts-222/#137.1) <span class="fac">[137\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/137.webp)</span>
 
-<span class="series-number">2</span> (Wir stoßen hier auf eine merkwürdige (und charakteristische) Erscheinung in philosophischen Untersuchungen: Die Schwierigkeit – könnte ich sagen – ist nicht, die Lösung zu finden, sondern, etwas als die Lösung anzuerkennen, was aussieht, als wäre es erst eine Vorstufe zu ihr. Wir haben schon alles gesagt. – Nicht etwas, was daraus folgt, sondern eben _das_ ist die Lösung! Das hängt, glaube ich, damit zusammen, daß wir fälschlich eine Erklärung erwarten; während eine Beschreibung die Lösung der Schwierigkeit ist, wenn wir sie richtig in unsere Betrachtung einordnen. Wenn wir bei ihr verweilen und nicht versuchen, über sie hinauszukommen.)
+<span class="series-number">2</span> (Wir stoßen hier auf eine merkwürdige (<span class="doubt">und charakteristische</span>) Erscheinung in philosophischen Untersuchungen: Die Schwierigkeit – könnte ich sagen – ist nicht, die Lösung zu finden, sondern, etwas als die Lösung anzuerkennen, was aussieht, als wäre es erst eine Vorstufe zu ihr. Wir haben schon alles gesagt. – Nicht etwas, was daraus folgt, sondern eben _das_ ist die Lösung! Das hängt, glaube ich, damit zusammen, daß wir fälschlich eine Erklärung erwarten; während eine Beschreibung die Lösung der Schwierigkeit ist, wenn wir sie richtig in unsere Betrachtung einordnen. Wenn wir bei ihr verweilen und nicht versuchen, über sie hinauszukommen.)
 
 ### [Ts-222](/ts-222/#137.2+138.1) <span class="fac">[137\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/137.webp),[138\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/138.webp)</span>
 
@@ -41,17 +41,17 @@ Es kommt eben darauf an, wie wir sie addieren (hintereinander geschaltet, oder n
 
 ### [Ts-222](/ts-222/#137.2+138.1.2) <span class="fac">[137\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/137.webp),[138\[1\].2](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/138.webp)</span>
 
-<span class="series-number">4</span> “Wenn ‘ne’ eine Verneinung ist, so muß ‘ne ne p’, wenn es nur entsprechend aufgefaßt wird, gleich p sein.” “Wenn man ‘ne ne p’ als Negation von p nimmt, muß man die Verdoppelung anders auffassen.” Man möchte sagen: “‘Verdoppelung’ _heißt_ dann etwas anderes, _darum_ ergibt sie jetzt eine Verneinung”, also: daß sie jetzt eine Verneinung ergibt ist die Folge ihres anderen Wesens. “Ich meine sie jetzt als Verstärkung”, würde man sagen. Wir setzen statt der Meinung den Ausdruck der Meinung. Richte Deinen Blick auf den Ausdruck der Meinung
+<span class="series-number">4</span> “Wenn ‘ne’ eine Verneinung ist, so muß ‘ne ne p’, wenn es nur entsprechend aufgefaßt wird, gleich p sein.” “Wenn man ‘ne ne p’ als Negation von p nimmt, muß man die Verdoppelung anders auffassen.” Man möchte sagen: “‘Verdoppelung’ _heißt_ dann etwas anderes, _darum_ ergibt sie jetzt eine Verneinung”, also: daß sie jetzt eine Verneinung ergibt ist die Folge ihres anderen Wesens. “Ich meine sie jetzt als Verstärkung”, würde man sagen. Wir setzen statt der Meinung den Ausdruck der Meinung. Richte Deinen <span class="doubt">Blick auf den Ausdruck der Meinung</span>
 
 [→ Siehe № 60 ]
 
 ### [Ts-222](/ts-222/#138.2) <span class="fac">[138\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/138.webp)</span>
 
-<span class="series-number">5</span> Worin mag das gelegen haben, als ich die doppelte Verneinung sagte, daß ich sie als Verstärkung meinte? Die Verdoppelung als Aufhebung meinen, war z.B. die Klammern zu setzen. – “Ja, aber diese Klammern selbst können doch verschiedene Rollen spielen; denn wer sagt, daß sie in ‘non (non p)’ im gewöhnlichen Sinn als Klammern aufzufassen seien und nicht z.B. die erste als Trennungsstrich zwischen den beiden ‘non’, die zweite als Schlußpunkt des Satzes?” – Niemand sagt es. Und Du hast ja Deine Auffassung jetzt wieder durch Worte ersetzt. Was die Klammern bedeuten, wird sich in ihrem Gebrauch zeigen und, in anderm Sinn, liegt es etwa im Rhythmus des Gesichtseindrucks von ‘non (non‑p)’.
+<span class="series-number">5</span> Worin mag das gelegen haben, als ich die doppelte Verneinung sagte, daß ich sie als Verstärkung meinte? Die Verdoppelung als Aufhebung meinen, war z.B. die Klammern zu setzen. – “Ja, aber diese Klammern selbst können doch verschiedene Rollen spielen; denn wer sagt, daß sie in ‘non (non p)’ im gewöhnlichen Sinn als Klammern aufzufassen seien und nicht z.B. die erste als Trennungsstrich zwischen den beiden ‘non’, die zweite als Schlußpunkt des Satzes?” – Niemand sagt es. Und Du hast ja Deine Auffassung jetzt wieder durch Worte ersetzt. Was die Klammern bedeuten, wird sich in ihrem Gebrauch zeigen und, in anderm Sinn, liegt es etwa im <span class="doubt">Rhythmus</span> des Gesichtseindrucks von ‘non (non‑p)’.
 
 ### [Ts-222](/ts-222/#138.3+139.1) <span class="fac">[138\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/138.webp),[139\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/139.webp)</span>
 
-<span class="series-number">6</span> Soll ich nun sagen: die Bedeutungen von “non” und “ne” seien _etwas_ verschieden? Sie seien verschiedene Abarten der Verneinung? – Das würde niemand sagen. Denn, würde man einwenden, heißt dann “geh nicht in dieses Zimmer!” vielleicht nicht genau dasselbe wie gewöhnlich, wenn wir die Regel aufstellen “nicht nicht” solle als Verneinung gebraucht werden? – Dagegen aber möchte man einwenden: “Wenn die beiden Sätze ‘ne P’ und ‘non P’ ganz dasselbe sagen, wie kann dann ‘ne ne’ nicht dasselbe bedeuten wie ‘non non’?” Aber hier setzen wir eben einen Symbolismus voraus – d.h., nehmen ihn zum Vorbild – in welchem aus ‘ne p = non p’ folgt, daß die beiden Wörter in allen Fällen gleich verwendet werden. Die Drehung um 180˚ und die Verneinung sind im besonderen Fall tatsächlich dasselbe, und die Anwendung des Satzes ‘non non p = p’ von der Art der Anwendung einer bestimmten Geometrie.
+<span class="series-number">6</span> Soll ich nun sagen: die Bedeutungen von “non” und “ne” seien _etwas_ verschieden? Sie seien verschiedene Abarten der Verneinung? – Das würde niemand sagen. Denn, würde man einwenden, heißt dann “geh nicht in dieses Zimmer!” vielleicht nicht genau dasselbe wie gewöhnlich, wenn wir die Regel aufstellen “nicht nicht” solle als Verneinung gebraucht werden? – Dagegen aber möchte man einwenden: “Wenn die beiden Sätze ‘ne P’ und ‘non P’ ganz dasselbe sagen, wie kann dann ‘ne ne’ nicht dasselbe bedeuten wie ‘non non’?” Aber hier setzen wir eben einen Symbolismus voraus – d.h., nehmen ihn zum Vorbild – in welchem aus ‘ne p = non p’ folgt, daß <span class="doubt">die beiden Wörter</span> in allen Fällen gleich verwendet werden. Die Drehung um 180˚ und die Verneinung sind im besonderen Fall tatsächlich dasselbe, und die Anwendung des Satzes ‘non non p = p’ von der Art der Anwendung einer bestimmten Geometrie.
 
 ### [Ts-222](/ts-222/#139.3+140.1) <span class="fac">[139\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/139.webp),[140\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/140.webp)</span>
 
@@ -59,7 +59,7 @@ Es kommt eben darauf an, wie wir sie addieren (hintereinander geschaltet, oder n
 
 ### [Ts-222](/ts-222/#140.2) <span class="fac">[140\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/140.webp)</span>
 
-<span class="series-number">8</span> Wir können uns (leicht) Menschen mit einer ‘primitiveren’ Logik denken, in der es etwas unserer Verneinung Entsprechendes nur für gewisse Sätze gibt; für solche etwa, die keine Verneinung enthalten. In der Sprache dieser Menschen könnte man dann einen Satz wie “Er geht in dieses Haus” verneinen; sie würden aber eine Verdoppelung der Verneinung als bloße Wiederholung, nie als Aufhebung der Verneinung verstehen.
+<span class="series-number">8</span> Wir können uns (<span class="doubt">leicht</span>) Menschen mit einer ‘primitiveren’ Logik denken, in der es etwas unserer Verneinung Entsprechendes nur für gewisse Sätze gibt; für solche etwa, die keine Verneinung enthalten. In der Sprache dieser Menschen könnte man dann einen Satz wie “Er geht in dieses Haus” verneinen; sie würden aber eine Verdoppelung der Verneinung als bloße Wiederholung, nie als Aufhebung der Verneinung verstehen.
 
 ### [Ts-222](/ts-222/#140.3) <span class="fac">[140\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/140.webp)</span>
 
@@ -93,7 +93,7 @@ Aber: 2 W = 4 Fuß, 3 W = 9 Fuß, usw. – Also heißt der Satz “dieser Stock 
 
 ### [Ts-222](/ts-222/#142.3) <span class="fac">[142\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/142.webp)</span>
 
-<span class="series-number">15</span> “‘ne’ und ‘non’ heißen in _diesem_ Fall genau dasselbe.” – Und zwar _was_? – “Nun, man solle das und das _nicht_ tun.” – Aber damit hast Du nur gesagt, daß in diesem Fall ne p = non p ist und das leugnen wir nicht. Wenn Du erklärst ne ne p = ne p, non non p = p, so gebrauchst Du die beiden Wörter eben in verschiedener Weise; und hält man dann an der Auffassung fest, daß, was sie in gewissen Kombinationen ergeben, von ihrer Bedeutung ‘abhängt’, der Bedeutung, die sie mit sich herumtragen, dann muß man also sagen, sie müssen verschiedene Bedeutungen haben, wenn sie, auf gleiche Weise zusammengesetzt, verschiedene Resultate ergeben können.
+<span class="series-number">15</span> “‘ne’ und ‘non’ heißen in _diesem_ Fall genau dasselbe.” – Und zwar _was_? – “Nun, man solle das und das _nicht_ tun.” – Aber damit hast Du nur gesagt, daß in diesem Fall ne p = non p ist <span class="doubt">und das leugnen wir nicht.</span> Wenn Du erklärst ne ne p = ne p, non non p = p, so gebrauchst Du die beiden Wörter eben in verschiedener Weise; und hält man dann an der Auffassung fest, daß, was sie in gewissen Kombinationen ergeben, von ihrer Bedeutung ‘abhängt’, der Bedeutung, die sie mit sich herumtragen, dann muß man also sagen, sie müssen verschiedene Bedeutungen haben, wenn sie, auf gleiche Weise zusammengesetzt, verschiedene Resultate ergeben können.
 
 ### [Ts-222](/ts-222/#142.4+143.1) <span class="fac">[142\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/142.webp),[143\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/143.webp)</span>
 
@@ -103,7 +103,7 @@ Aber: 2 W = 4 Fuß, 3 W = 9 Fuß, usw. – Also heißt der Satz “dieser Stock 
 
 <span class="series-number">17</span> Wenn aber der Gebrauch der Zeichen seine Bedeutung ist … Ist es nun nicht merkwürdig, daß ich sage, das Wort “ist” werde in zwei verschiedenen Bedeutungen (als ‘ε’ und ‘ = ’) gebraucht, und nicht sagen möchte, seine Bedeutung sei sein Gebrauch als Kopula und Gleichheitszeichen?
 
-Man möchte sagen, diese beiden Arten des Gebrauchs geben nicht _eine_ Bedeutung; die Personalunion durch das gleiche Wort sei ein unwesentlicher Zufall.
+Man möchte sagen, diese beiden Arten des Gebrauchs geben nicht _eine_ Bedeutung; die Personalunion durch das gleiche Wort sei ein <span class="doubt">unwesentlicher</span> Zufall.
 
 ### [Ts-222](/ts-222/#143.3+144.1) <span class="fac">[143\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/143.webp),[144\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/144.webp)</span>
 
@@ -139,7 +139,7 @@ Man möchte sagen, diese beiden Arten des Gebrauchs geben nicht _eine_ Bedeutung
 
 ### [Ts-222](/ts-222/#145.5+146.1) <span class="fac">[145\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/145.webp),[146\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/146.webp)</span>
 
-<span class="series-number">26</span> Man sagt: der Gebrauch des gleichen Wortes ist _hier_ unwesentlich, weil die Gleichheit keine Übergänge überbrückt. Aber damit beschreibt man nur den Charakter des Spiels, welches man spielen will.
+<span class="series-number">26</span> Man sagt: der Gebrauch des gleichen Wortes ist <span class="doubt">hier</span> unwesentlich, weil die Gleichheit keine Übergänge überbrückt. Aber damit beschreibt man nur den Charakter des Spiels, welches man spielen will.
 
 ### [Ts-222](/ts-222/#147.1) <span class="fac">[147\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/147.webp)</span>
 

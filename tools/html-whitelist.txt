@@ -16,12 +16,14 @@
 span.fac
 span.series-number
 
-# Text-critical markup: deletions, sub- and superscripts, overlines and dots over letters.
-s
+# Text-critical markup: sub- and superscripts, overlines, dots over letters and doubt marks.
 sub
 sup
 span.barover
 span.dot-over
+# A doubt mark (wavy underline). Agreed with the maintainer as a stopgap: it goes again once
+# doubt marks have their own Markdown notation.
+span.doubt
 
 # Formulas, rendered from LaTeX to SVG by the parser.
 img.math.math-inline                 src alt style

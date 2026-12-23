@@ -46,7 +46,7 @@
 
 ### [Ts-221a](/ts-221a/#250.3+251.1) <span class="fac">[250\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-221a/250.webp),[251\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-221a/251.webp)</span>
 
-<span class="series-number">10</span> “Aber P kann doch nicht beweisbar sein, denn, angenommen es wäre bewiesen, so wäre der Satz bewiesen, er sei nicht beweisbar.” Aber wenn dies nun bewiesen wäre, oder wenn ich glaubte – vielleicht durch Irrtum – ich hätte es bewiesen, warum sollte ich den Beweis nicht gelten lassen und sagen, ich müsse meine Deutung “_unbeweisbar_” zurückziehen?
+<span class="series-number">10</span> “Aber P kann doch nicht beweisbar sein, denn, angenommen es wäre bewiesen, so wäre der Satz bewiesen, er sei nicht beweisbar.” Aber wenn dies nun bewiesen wäre, oder wenn ich glaubte – vielleicht durch Irrtum – ich hätte es bewiesen, warum sollte ich den Beweis nicht gelten lassen und sagen, ich müsse meine Deutung “<span class="doubt">unbeweisbar</span>” zurückziehen?
 
 ### [Ts-221a](/ts-221a/#251.2) <span class="fac">[251\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-221a/251.webp)</span>
 
@@ -54,7 +54,7 @@
 
 ### [Ts-221a](/ts-221a/#251.3) <span class="fac">[251\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-221a/251.webp)</span>
 
-<span class="series-number">12</span> Schadet der Widerspruch, der entsteht wenn Einer sagt: “Ich lüge. – Also lüge ich nicht. – Also lüge ich. Etc.” Ich meine: ist unsere Sprache dadurch weniger brauchbar, daß man in diesem Fall aus einem Satz nach den gewöhnlichen Regeln sein Gegenteil und daraus wieder ihn folgern kann? – der Satz _selbst_ ist unbrauchbar, und ebenso dieses Schlüsseziehen; aber warum soll man es nicht tun? – Es ist eine brotlose Kunst! – Es ist ein Sprachspiel, das Ähnlichkeit mit dem Spiel des Daumenfangens hat.
+<span class="series-number">12</span> Schadet der Widerspruch, der entsteht wenn Einer sagt: “Ich lüge. – Also lüge ich nicht. – Also lüge ich. Etc.” Ich meine: ist unsere Sprache dadurch weniger brauchbar, daß man in diesem Fall aus einem Satz nach den gewöhnlichen Regeln sein Gegenteil und daraus wieder ihn folgern kann? – der Satz <span class="doubt">selbst</span> ist unbrauchbar, und ebenso dieses Schlüsseziehen; aber warum soll man es nicht tun? – Es ist eine brotlose Kunst! – Es ist ein Sprachspiel, das Ähnlichkeit mit dem Spiel des Daumenfangens hat.
 
 ### [Ts-221a](/ts-221a/#252.1) <span class="fac">[252\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-221a/252.webp)</span>
 
@@ -86,4 +86,4 @@
 
 ### [Ts-221a](/ts-221a/#255.2) <span class="fac">[255\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-221a/255.webp)</span>
 
-<span class="series-number">20</span> Man muß sich hier daran erinnern, daß die Sätze der Logik so konstruiert sind, daß sie als _Information_ _keine_ Anwendung in der Praxis haben. Man könnte also sehr wohl sagen, sie seien garnicht _Sätze_; und daß man sie überhaupt hinschreibt, bedarf einer Rechtfertigung. Fügt man diesen ‘Sätzen’ nun ein weiteres satzartiges Gebilde andrer Art hinzu, so sind wir hier schon erst recht im Dunkeln darüber, was dieses System von Zeichenkombinationen nun für eine Anwendung, für einen Sinn haben soll, denn der bloße _Satzklang_ dieser Zeichenverbindungen gibt ihnen ja eine Bedeutung noch nicht.
+<span class="series-number">20</span> Man muß sich hier daran erinnern, daß die Sätze der Logik so konstruiert sind, daß sie als <span class="doubt">Information</span> _keine_ Anwendung in der Praxis haben. Man könnte also sehr wohl sagen, sie seien garnicht _Sätze_; und daß man sie überhaupt hinschreibt, bedarf einer Rechtfertigung. Fügt man diesen ‘Sätzen’ nun ein weiteres satzartiges Gebilde andrer Art hinzu, so sind wir hier schon erst recht im Dunkeln darüber, was dieses System von Zeichenkombinationen nun für eine Anwendung, für einen Sinn haben soll, denn der bloße _Satzklang_ dieser Zeichenverbindungen gibt ihnen ja eine Bedeutung noch nicht.

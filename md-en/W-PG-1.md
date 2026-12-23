@@ -102,7 +102,7 @@ Think of the difference in understanding when, in a sentence, a word is felt on 
 
 ### [Ms-140](/ms-140/#5r.4) <span class="fac">[5r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-140/5r.webp)</span>
 
-We can then call ‘sentence’ what is construed once one way, once another; but also this or that construal (itself). Here is a source of confusions.
+We can then call ‘sentence’ what is construed once one way, once another; but also this or that construal (<span class="doubt">itself</span>). Here is a source of confusions.
 
 ### [Ms-140](/ms-140/#5r.5+6r.1) <span class="fac">[5r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-140/5r.webp),[6r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-140/6r.webp)</span>
 
@@ -124,7 +124,7 @@ I say a sentence: “I see there a black patch”; but the words are arbitrary, 
 
 ### [Ms-140](/ms-140/#6r.5+7r.1) <span class="fac">[6r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-140/6r.webp),[7r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-140/7r.webp)</span>
 
-It is a common view that a person can _show_ their understanding only imperfectly. That, as it were, they can only ever point to it from a distance, even approach it, but can never touch it with their hand. And that the final thing must always remain unsaid. – One says: “Understanding is indeed something _different_ from the expression of understanding. _Understanding_ cannot be shown; it is something inner, mental. –” Or also: “Whatever I do as a sign of understanding, whether I repeat the explanation of a word, or carry out a command as a sign that I have understood it, these actions still _need_ not be interpreted as proofs of understanding.” This is similar to what one also says: “I cannot show another person my toothache; & I cannot _prove_ to them that I have toothache.” But the impossibility spoken of (here) is supposed to be a logical one. “Is it not the case that the expression of understanding is precisely an imperfect expression?” That presumably means an expression lacking something – but something essentially _inexpressible_; for otherwise I could simply find a better one. And “essentially inexpressible” means that it makes no sense to speak of a more perfect expression.
+It is a <span class="doubt">common</span> view that a person can _show_ their understanding only imperfectly. That, as it were, they can only ever point to it from a distance, even approach it, but can never touch it with their hand. And that the final thing must always remain unsaid. – One says: “Understanding is indeed something _different_ from the expression of understanding. _Understanding_ cannot be shown; it is something inner, mental. –” Or also: “Whatever I do as a sign of understanding, whether I repeat the explanation of a word, or carry out a command as a sign that I have understood it, these actions still _need_ not be interpreted as proofs of understanding.” This is similar to what one also says: “I cannot show another person my toothache; & I cannot _prove_ to them that I have toothache.” But the impossibility spoken of (here) is supposed to be a logical one. “Is it not the case that the expression of understanding is precisely an imperfect expression?” That presumably means an expression lacking something – but something essentially _inexpressible_; for otherwise I could simply find a better one. And “essentially inexpressible” means that it makes no sense to speak of a more perfect expression.
 
 ### [Ms-140](/ms-140/#7r.2) <span class="fac">[7r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-140/7r.webp)</span>
 
@@ -267,7 +267,7 @@ What someone does when he interprets, understands a sign in such & such a sense 
 
 ### [Ms-140](/ms-140/#14r.3) <span class="fac">[14r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-140/14r.webp)</span>
 
-By “thought” one can understand a particular mental process that, say, accompanies the uttering of the sentence; but also: the sentence itself in the system of language.
+By “thought” one <span class="doubt">can</span> understand a particular mental process that, say, accompanies the uttering of the sentence; but also: the sentence itself in the system of language.
 
 ### [Ms-140](/ms-140/#14r.4) <span class="fac">[14r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-140/14r.webp)</span>
 
@@ -291,7 +291,7 @@ One wants to say: “negation has the property of yielding an affirmation when d
 
 ### [Ms-114](/ms-114/#45v.3+46r.1) <span class="fac">[45v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/45v.webp),[46r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/46r.webp)</span>
 
-<span class="series-number">15</span> Geometry speaks no more of cubes than logic speaks of negation. It defines the cubical form but does not describe it. If a description of a cube says that it is red & hard, then ‘description of the cubical form’ is a sentence like: “this box is cubical”. But if I describe how to make a cubical box, does this not also contain a description of the cubical form? A description only insofar as this thing is said to be cubical, & otherwise an analysis of the concept of a cube. It is not the cubical form that has the property of having all its faces equal; but a wooden block has this property. Nor is it the case that “the number one has the property of yielding two when added to itself”.
+<span class="series-number">15</span> Geometry speaks no more of cubes than logic speaks of negation. It defines the cubical form but does not describe it. If a description of a cube says that it is red & hard, then ‘description of the cubical form’ is a sentence like: “this box is cubical”. But if I describe how to make a cubical box, does this not also contain a description of the cubical form? A description only insofar as this thing is said to be cubical, & otherwise an analysis of the concept of a cube.
 
 ### [Ms-114](/ms-114/#46r.2) <span class="fac">[46r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/46r.webp)</span>
 
@@ -311,7 +311,7 @@ One wants to say: “negation has the property of yielding an affirmation when d
 
 ### [Ms-114](/ms-114/#46v.3) <span class="fac">[46v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/46v.webp)</span>
 
-B It seems as if a sentence that, for example, contains the word “sphere”, already contains the shadow of other uses of this word. Namely, precisely the _possibility_ of forming those other sentences. To whom does it seem so? and under what circumstances?
+B It seems as if a sentence that, for example, contains the word “sphere”, already contains the shadow of other uses of this word. Namely, precisely the _possibility_ of forming those other sentences. To whom does it seem so? and under what <span class="doubt">circumstances</span>?
 
 ### [Ms-114](/ms-114/#47r.4+47v.1) <span class="fac">[47r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/47r.webp),[47v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/47v.webp)</span>
 
@@ -379,7 +379,7 @@ So one could say that Augustine represents the learning of language too simply; 
 
 ### [Ms-114](/ms-114/#49v.3) <span class="fac">[49v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/49v.webp)</span>
 
-I wanted to say: The way Augustine describes the learning of language can show us where this conception actually comes from. One could compare the case of our language with that of a script in which letters were used to designate sounds, but also to indicate stress & perhaps as punctuation marks. If one then regards this script as a language for describing the sound-image, one can imagine someone misunderstanding it as if each letter simply corresponded to a sound, & as if the letters did not also have quite different functions.
+One could compare the case of our language with that of a script in which letters were used to designate sounds, but also to indicate stress & perhaps as punctuation marks. If one then regards this script as a language for describing the sound-image, one can imagine someone misunderstanding it as if each letter simply corresponded to a sound, & as if the letters did not also have quite different functions.
 
 ### [Ms-114](/ms-114/#50r.2) <span class="fac">[50r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/50r.webp)</span>
 
@@ -409,7 +409,7 @@ The difference between parts of speech is to be compared with the difference bet
 
 ### [Ms-114](/ms-114/#50v.4+51r.1) <span class="fac">[50v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/50v.webp),[51r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/51r.webp)</span>
 
-<span class="series-number">22</span> One says: The essential thing about a word is its _meaning_. One can replace the word with another that has the same meaning. In this way a place for the word is fixed, & one can put one word in place of another if one puts it in the same place.
+<span class="series-number">22</span> In this way a place for the word is fixed, & one can put one word in place of another if one puts it in the same place.
 
 ### [Ms-114](/ms-114/#51r.2) <span class="fac">[51r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/51r.webp)</span>
 
@@ -543,7 +543,7 @@ What does the _meaning_ of a word like “perhaps” consist in? – How does a 
 
 ### [Ms-140](/ms-140/#21r.3) <span class="fac">[21r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-140/21r.webp)</span>
 
-Now I know only approximately how people use this word. But that could also be a game, or forms of politeness. I do not know why they act as they do, how (the) _language_ enters into their lives. Is the meaning really only the use of the word? Is it not the way in which this use enters into life? But is its use not part of our life?!
+Now I know only approximately how people use this word. But that could also be a game, or forms of politeness. I do not know why they act as they do, how (<span class="doubt">the</span>) _language_ enters into their lives. Is the meaning really only the use of the word? Is it not the way in which this use enters into life? But is its use not part of our life?!
 
 ### [Ms-140](/ms-140/#22r.1) <span class="fac">[22r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-140/22r.webp)</span>
 
@@ -583,7 +583,7 @@ But for my purposes I could also regard the word itself as a gesture instead of 
 
 ### [Ms-140](/ms-140/#23r.3) <span class="fac">[23r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-140/23r.webp)</span>
 
-Language is a collection of very different tools. In this toolbox there is a hammer, a saw, a ruler, a set square, a plumb line, a glue-pot & glue. Many of the tools are related to one another through form & use; one can also roughly divide the tools into groups according to their relatedness, but the boundaries of these groups will often be more or less arbitrary; & there are various kinds of relatedness which intersect.
+Language is a collection of very different tools. In this toolbox there is a hammer, a saw, a ruler, a set square, a plumb line, a glue-pot & glue. Many of the tools are related to one another through <span class="doubt">form</span> & use; one can also roughly divide the tools into groups according to their relatedness, but the boundaries of these groups will often be more or less arbitrary; & there are various kinds of relatedness which intersect.
 
 ### [Ms-140](/ms-140/#23r.4) <span class="fac">[23r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-140/23r.webp)</span>
 
@@ -675,7 +675,7 @@ And instead of “and similar ones”, I could have said: “& related to them i
 
 ### [Ms-140](/ms-140/#33r.2) <span class="fac">[33r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-140/33r.webp)</span>
 
-<span class="series-number">36</span> When we consider the actual use of a word, we see something fluctuating. In our considerations we set something more fixed against this fluctuating thing. Much as when one paints a stationary copy of the constantly changing image of a landscape.
+<span class="series-number">36</span> When we consider the actual use of a word, we see something fluctuating. In our <span class="doubt">considerations</span> we set something more fixed against this fluctuating thing. Much as when one paints a stationary copy of the constantly changing image of a landscape.
 
 ### [Ms-140](/ms-140/#33r.3) <span class="fac">[33r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-140/33r.webp)</span>
 
@@ -705,19 +705,19 @@ But what happens here is not what happens in physics when one gives a simplified
 
 <span class="series-number">38</span> It is possible that someone forgets the meaning of a word (e.g. the word “blau” [blue]). What has he forgotten? – How does this manifest itself? For example, he points to tiles of different colours & says: “I no longer know which of these one calls ‘blau’”. Or else he no longer knows at all what the word means (what the word is used for), & only that it is a German word. One might now say: Someone who has forgotten the meaning of the word “blau” & has been asked to pick out a blue object from among others feels, when looking at these objects, that the connection between the word “blau” & those colours no longer exists (that it is interrupted). And the connection is restored when we repeat the explanation of the word to him. But we could restore the connection in a variety of ways: We could point to a blue object & say “that is blau”, or say “remember that blue mark of yours”, or perhaps we could pronounce the English “blue”, etc. etc. And when I now said that we could establish the connection in these different ways, it is natural to think that I had brought about, in all these different ways, _one_ particular phenomenon which I call the connection between word & colour, or the understanding of the word, just as I can make an electrical connection between the ends of two wires by means of objects of different shapes & made of different materials. But there need be no question of a phenomenon of such a connection, of, for example, an image of the colour appearing before my mind’s eye when I hear the word. For if what has been restored is his understanding of the word, this can manifest itself in very different processes, & behind these manifestations there is not yet another process, the actual understanding, which accompanies & causes these manifestations, as toothache causes groaning, holding one’s cheek, contorting one’s face, etc. If I were asked on this account whether I meant that there was no understanding at all, but only manifestations of understanding, I would have to answer that this question is as senseless as the question whether there is a three. I can only describe the grammar of the word “understand” (in fragments) & point out that it is not the grammar one would suppose without looking closely. We are in the same position here as the little painter Klecksel, who draws the human profile with two eyes because he knows that human beings have two eyes.
 
-### [Ms-140](/ms-140/#39r.3) <span class="fac">[39r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-140/39r.webp)</span>
+### [Ms-140](/ms-140/#39r.3) <span class="fac">[39r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-140/39r.webp)</span> {.crossed}
 
 <span class="series-number">39</span> The explanation of the meaning of a word has an effect similar to ‘knowing how to go on’, when one recites the beginning of a poem to someone until he says: now I know how to go on. (Go over in your mind the various psychological possibilities of this knowing how to go on.)
 
-### [Ms-140](/ms-140/#39r.4) <span class="fac">[39r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-140/39r.webp)</span>
+### [Ms-140](/ms-140/#39r.4) <span class="fac">[39r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-140/39r.webp)</span> {.crossed}
 
 The way in which we learnt the language is not _contained_ in its use. (Just as the cause is not contained in its effect.)
 
-### [Ms-140](/ms-140/#39r.5) <span class="fac">[39r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-140/39r.webp)</span>
+### [Ms-140](/ms-140/#39r.5) <span class="fac">[39r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-140/39r.webp)</span> {.crossed}
 
 What effect does the ostensive explanation have? Is it repeatedly brought in when the word is used, or does it work like an inoculation which has changed us for the time being?
 
-### [Ms-140](/ms-140/#39r.6) <span class="fac">[39r\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-140/39r.webp)</span>
+### [Ms-140](/ms-140/#39r.6) <span class="fac">[39r\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-140/39r.webp)</span> {.crossed}
 
 The explanation as part of the calculus cannot act at a distance. It works only insofar as it is applied.
 
@@ -763,7 +763,7 @@ We call “understanding” not the action – whatever it may be – that shows
 
 ### [Ms-114](/ms-114/#122v.3) <span class="fac">[122v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/122v.webp)</span>
 
-<span class="series-number">42</span> We can call reciting the rule alone the ‘criterion of understanding’, or also tests of use alone. In the one case “he understands” will then mean: “if you ask him for the rule he will state it”; in the other case: “if you ask him for an application of the rule he will carry out your command.” Or else we regard stating the rule as a symptom that he can do something other than state the rule. Thus, as when we hold the watch to our ear, hear it ticking & say: it is going. We then expect not merely that it will continue ticking, but also that it will show the time.
+<span class="series-number">42</span> We can call reciting the rule alone the ‘criterion of understanding’, or also tests of use alone. In the one case “he understands” will then mean: “if you ask him for the rule he will state it”; in the other case: “if you ask him for an application of the rule he will carry out your <span class="doubt">command</span>.” Or else we regard stating the rule as a symptom that he can do something other than state the rule. Thus, as when we hold the watch to our ear, hear it ticking & say: it is going. We then expect not merely that it will continue ticking, but also that it will show the time.
 
 ### [Ms-114](/ms-114/#123r.1) <span class="fac">[123r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/123r.webp)</span>
 
@@ -823,9 +823,9 @@ One might say, in a certain sense, that nuances do not matter to us.
 
 One can conceive of the ostensive explanation as a rule for translating from a sign language into word-language.
 
-### [Ms-114](/ms-114/#52r.2+52v.1) <span class="fac">[52r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/52r.webp),[52v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/52v.webp)</span>
+### [Ms-114](/ms-114/#52r.2+52v.1) <span class="fac">[52r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/52r.webp),[52v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/52v.webp)</span> {.crossed}
 
-When I say “the colour of this object is called ‘violet’”, I must already have designated the colour with the words “the colour of this object”, I must already have held it up for christening, in order for a naming to take place. For I could also say: “the name of this colour is to be determined by you”; & the one who gives the name would then already have to know to whom he is to give it (in what place in the language he is putting it). I could explain it like this: the colour of this patch is called “red”, the shape “ellipse”. And the words “colour” & “shape” stand for the kinds of application of names & in reality designate parts of speech such as “noun” & “adjective”. One could quite well introduce the designations “colour-word”, “shape-word”, “substance-word” into ordinary grammar. (But with the same justification also “tree-word”, “book-word”?)
+When I say “the colour of this object is called ‘violet’”, I must already have designated the colour with the words “the colour of this object”, I must already have held it up for christening, in order for a naming to take place. For I could also say: “the name of this colour is to be determined by you”; & the one who gives the name would then already have to know to whom he is to give it (in what place in the language he is putting it). I could explain it like this: the colour of this patch is called “red”, the shape “ellipse”. And the words “colour” & “shape” stand for the kinds of application of names & in reality designate parts of speech such as “noun” & “adjective”. One could quite well introduce the <span class="doubt">designations</span> “colour-word”, “shape-word”, “substance-word” into ordinary grammar. (But with the same justification also “tree-word”, “book-word”?)
 
 ### [Ms-114](/ms-114/#60v.3) <span class="fac">[60v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/60v.webp)</span>
 
@@ -850,8 +850,6 @@ One would like to distinguish between rules of grammar which establish “a conn
 ### [Ms-114](/ms-114/#61r.3+61v.1) <span class="fac">[61r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/61r.webp),[61v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/61v.webp)</span>
 
 One might want to ask: But is it an accident that in order to explain signs, and thus to complete the system of signs, I have to step outside the written & spoken signs? In doing so, do I not enter precisely the domain in which what is to be described then takes place? – But is it not strange that I can then do anything at all with the written signs? – One might say that the written signs are merely the representatives of those things to which the ostensive explanation points. –
-
-(It of course makes good sense to say that the defined sign stands for the defining one; & also that the ostensive explanation makes a word stand for the pointing to an object. But, incidentally, it is not the colour red that is represented by the word “red”, but, say, a red tile.)
 
 ### [Ms-114](/ms-114/#121r.1) <span class="fac">[121r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/121r.webp)</span>
 
@@ -887,7 +885,7 @@ It is clear: the sample is not used like the word (the name). And the ostensive 
 
 ### [Ms-114](/ms-114/#64r.3+64v.1) <span class="fac">[64r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/64r.webp),[64v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/64v.webp)</span>
 
-Let us imagine someone who claimed that he could copy shades of red in green, & who, looking at the red sample, mixed a shade of green with all the outward signs of exact copying. For us he would be on a par with someone who mixed colours according to violin notes (listening very closely). In that case we would say: “I don’t know _how_ he does it”; but not in the sense that we did not understand the hidden processes in his brain or muscles, but rather that we did not understand what it means to say “this shade is the copy of this violin note”. Unless what is meant is that a person is known from experience to associate a particular shade with a particular sound (sees it before him, paints it, etc.). The difference between the meanings of “associating” & “copying” shows itself in the fact that it makes no sense to speak, for the associated shape (or colour), of a method of projection (a rule for transferring) of the association. We say: “You have not copied correctly”, – but not “You have not associated correctly”.
+Let us imagine someone who claimed that he could copy shades of red in green, & who, <span class="doubt">looking at</span> the red sample, mixed a shade of green with all the outward signs of exact copying. For us he would be on a par with someone who mixed colours according to violin notes (listening very closely). In that case we would say: “I don’t know _how_ he does it”; but not in the sense that we did not understand the hidden processes in his brain or muscles, but rather that we did not understand what it means to say “this shade is the copy of this violin note”. Unless what is meant is that a person is known from experience to associate a particular shade with a particular sound (sees it before him, paints it, etc.). The difference between the meanings of “associating” & “copying” shows itself in the fact that it makes no sense to speak, for the associated shape (or colour), of a method of projection (a rule for transferring) of the association. We say: “You have not copied correctly”, – but not “You have not associated correctly”.
 
 ### [Ms-114](/ms-114/#123v.3) <span class="fac">[123v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/123v.webp)</span>
 
@@ -899,7 +897,7 @@ On the other hand, it is quite conceivable that people should agree so precisely
 
 ### [Ms-114](/ms-114/#65r.2) <span class="fac">[65r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/65r.webp)</span>
 
-I can indeed compare the fixing of word-meanings with the fixing of a method of projection, such as the one for depicting spatial formations (“the proposition is a picture”); this is a good comparison, but it does not relieve us of investigating the functioning of words, which has its own rules. We can of course say – i.e. it corresponds to linguistic usage – that we communicate by means of signs, whether we use words or samples; but the game of going by words is different from that of going by samples. (Words are not essential to what we call “language”, & neither are samples.) Word-language is only one among many possible kinds of language, & there are transitions from one to another. (Think of two ways of writing the sentence “I see a red circle”: this could be done by writing a circle & giving it the corresponding colour (red); but also by writing a circle & next to it a red patch. Consider the map with regard to what in it corresponds to the form of expression of word-language.)
+I can indeed compare the fixing of word-meanings with the fixing of a method of projection, such as the one for depicting spatial formations (“the proposition is a picture”); this is a good comparison<span class="doubt">,</span> but it does not relieve us of investigating the functioning of words, which has its own rules. We can of course say – i.e. it corresponds to linguistic usage – that we communicate by means of signs, whether we use words or samples; but the game of going by words is different from that of going by samples. (Words are not essential to what we call “language”, & neither are samples.) Word-language is only one among many possible kinds of language, & there are transitions from one to another. (Think of two ways of writing the sentence “I see a red circle”: this could be done by writing a circle & giving it the corresponding colour (red); but also by writing a circle & next to it a red patch. Consider the map with regard to what in it corresponds to the form of expression of word-language.)
 
 ### [Ms-114](/ms-114/#65r.3+65v.1+66r.1) <span class="fac">[65r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/65r.webp),[65v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/65v.webp),[66r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/66r.webp)</span>
 
@@ -911,7 +909,7 @@ indicate? – “But _must_ not the very schema of the arrows then be given befo
 
 ![](../graphics/114,65v-2.svg)
 
-be given before the ordinary way of using it? “But isn’t at least a temporal regularity in the use of the table then required? Would it be acceptable for us to use a table once according to this schema and once according to that one? _How is one to know_ how the table is to be used?” – But do we know it _today_? Explanations of signs do come to an end somewhere. I would of course cause a misunderstanding if, without a special agreement, I showed someone the way by pointing my finger not in the direction in which he is to go, but in the opposite direction. It is in human nature to understand pointing with the finger _in this way_. (Just as it is in human nature to play board games & invent languages of signs consisting of written signs on a surface.)
+be given before the ordinary way of using it? “But isn’t at least a temporal regularity in the use of the table then required? Would it be acceptable for us to use a table once according to this schema and once according to that one? _How is one to know_ how the table is to be used?” – But do we know it _today_? Explanations of signs do come to an end somewhere. I would of course cause a misunderstanding if, without a special agreement, I showed someone the way by pointing my finger not in the direction in which he is to go, but in the opposite direction. It is in human nature to understand pointing with the finger _in this way_. (Just as it is in human nature to play board games & <span class="doubt">invent</span> languages of signs consisting of written signs on a surface.)
 
 ### [Ms-114](/ms-114/#66r.2) <span class="fac">[66r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/66r.webp)</span>
 
@@ -923,7 +921,7 @@ The table does not guarantee the sameness of the transitions made in it. It does
 
 ### [Ms-114](/ms-114/#66v.2) <span class="fac">[66v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/66v.webp)</span>
 
-Can one say that the word “red”, in order to be a usable sign, needs a supplement in memory? If I describe an experience with the words “there is a red book in front of me”, is the justification (of the use) of these words, besides the experience described, that I remember having always used the word “red” for this colour? _Must_ that be the justification?
+Can one say that the word “red”, in order to be a usable sign, needs a supplement in memory? If I describe an experience with the words “there is a red book in front of me”, is the justification (<span class="doubt">of the use</span>) of these words, besides the experience described, that I remember having always used the word “red” for this colour? _Must_ that be the justification?
 
 ### [Ms-114](/ms-114/#124r.2+124v.1) <span class="fac">[124r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/124r.webp),[124v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/124v.webp)</span>
 
@@ -959,7 +957,7 @@ To go in search of something with a sample, hold it against the objects & so che
 
 ### [Ms-114](/ms-114/#68r.3) <span class="fac">[68r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/68r.webp)</span>
 
-And if one recalls “that the table does not compel us” to use it in a particular way – nor to use it always in the same way – it becomes (quite) clear that our use of the word “rule” & “game” is wavering (blurring towards the edges).
+And if one recalls “that the table does not compel us” to use it in a particular way – nor to use it always in the same way – it becomes (<span class="doubt">quite</span>) clear that our use of the word “rule” & “game” is wavering (blurring towards the edges).
 
 ### [Ms-114](/ms-114/#68v.2) <span class="fac">[68v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/68v.webp)</span>
 
@@ -981,7 +979,7 @@ It is an expression of an incorrect conception to say that the connection betwee
 
 ### [Ms-114](/ms-114/#70v.2) <span class="fac">[70v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/70v.webp)</span>
 
-And if I have _succeeded_ in copying an original according to the prescribed rule, is it then possible to describe the process of copying as it took place also by another general rule? Or can I reject this description with the words: “no, I let myself be guided by _this_ rule – & not by the other one, which in this case would indeed have produced the same result”?
+And if I have _succeeded_ in <span class="doubt">copying</span> an original according to the prescribed rule, is it then possible to describe the process of copying as it took place also by another general rule? Or can I reject this description with the words: “no, I let myself be guided by _this_ rule – & not by the other one, which in this case would indeed have produced the same result”?
 
 ### [Ms-114](/ms-114/#70v.3) <span class="fac">[70v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/70v.webp)</span>
 
@@ -1031,17 +1029,13 @@ When one says that thought is a mental activity, or an activity of the mind, one
 
 ### [Ms-114](/ms-114/#72v.1) <span class="fac">[72v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/72v.webp)</span>
 
-<span class="series-number">61</span> Every mapping (acting _on_ – not merely in accordance with – certain rules), _deriving_ an action from a command, justifying an action by a command, is of the same kind as deriving a result in writing from the data, or pointing to a table.
+<span class="series-number">61</span> Every mapping (acting _on_ – not <span class="doubt">merely</span> in accordance with – certain rules), _deriving_ an action from a command, justifying an action by a command, is of the same kind as deriving a result in writing from the data, or pointing to a table.
 
 ### [Ms-114](/ms-114/#73r.2) <span class="fac">[73r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/73r.webp)</span>
 
 “I write the number ‘16’ here, <img class="math math-block math-display" src="../math/114,73r-1.svg" alt="\begin{array}{c|cccc} x &amp; 1 &amp; 2 &amp; 3 &amp; 4 \\ \hline x^{2} &amp; &amp; &amp; &amp; 16 \\ \hline x^{3} &amp; &amp; &amp; &amp; 64 \end{array}" style="display:block;width:8.507em;height:4.390em"> _because_ ‘x²’ stands there & ‘64’ here because ‘x³’ stands there.” This is what every justification looks like. In a certain sense that takes us no further. But it cannot, after all, take us _further_, that is, to the metalogical. (The difficulty here is not to try to justify what has no justification.)
 
 ### [Ms-114](/ms-114/#72v.2+73r.1) <span class="fac">[72v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/72v.webp),[73r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/73r.webp)</span>
-
-If the task is to form the squares, cubes, etc., of the natural numbers, one can say: “I write the number 16 here, …”
-
-<img class="math math-block" src="../math/114,72v-1.svg" alt="\begin{array}{c|cccc} x &amp; 1{,} &amp; 2{,} &amp; 3{,} &amp; 4 \\ \hline x^{2} &amp; &amp; &amp; &amp; 16 \\ \hline x^{3} &amp; &amp; &amp; &amp; \\ \hline \end{array}" style="display:block;width:9.257em;height:4.457em">
 
 But what if I said: “I write a ‘ + ’ here because x² stands there”? One would ask: “Do you write a ‘ + ’ everywhere x² stands?” – – i.e., one would ask for a general rule; otherwise the “because” in my sentence would have no sense. Or one might ask: “How do you know that you wrote it _because of that_?” Here the “because” has been understood as introducing a statement of the cause, rather than of the reason.
 
@@ -1069,7 +1063,7 @@ In imagination too I had to write his name beneath the picture for it to become 
 
 ### [Ms-114](/ms-114/#74r.2) <span class="fac">[74r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/74r.webp)</span>
 
-I have resolved to carry out a particular action; I am working out a plan. The plan in my mind is supposed to consist in my seeing myself do such-and-such. But how do I know that _I_ am the one I see? Well, it is not me, but a picture, say. But why do I call it _my_ picture? “How do I know that _I_ am the one?”: the question makes sense when, for example, it is put this way: “How do I know that it is me I see there in the mirror?” And then the answer gives features by which I can be recognized. But it is I who stipulate that my mental image stands for me. And I could just as well ask: “How do I know that the word ‘I’ stands for me?”, for my figure in the picture was merely another word “I”.
+I have resolved to carry out a particular action; I am working out a plan. The plan in my mind is supposed to consist in my seeing myself do such-and-such. But how do I know that _I_ am the one I see? Well, it is not me, but a picture, say. But why do I call it _my_ picture? “How do I know that _I_ am the one?”: the question makes sense when, for example, it is put this way: “How do I know that it is me I see there in the mirror?” And then the answer gives features by which I can be recognized. But <span class="doubt">it is I who</span> stipulate that my mental image stands for me. And I could just as well ask: “How do I know that the word ‘I’ stands for me?”, for my figure in the picture was merely another word “I”.
 
 ### [Ms-114](/ms-114/#74r.3+74v.1) <span class="fac">[74r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/74r.webp),[74v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/74v.webp)</span>
 
@@ -1083,11 +1077,9 @@ I have resolved to carry out a particular action; I am working out a plan. The p
 
 <span class="series-number">63</span> One is tempted (misled by our grammar) to ask: “_how does one think_ a sentence, _how_ does one expect that such-and-such will happen? (how does one do that?)” “How does thought work, how does it employ its expression?” – This question seems analogous to: “how does the Jacquard loom work, how does it employ the cards”.
 
-But one could answer: “Do you really not know? You can see it, after all, when you think.” Nothing is hidden, after all.
-
 ### [Ms-114](/ms-114/#75r.4+75v.1) <span class="fac">[75r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/75r.webp),[75v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/75v.webp)</span>
 
-Our feeling then is that in the sentence “I believe that p is the case” something essential, the actual process of believing, is not represented, but merely indicated, and that this indication must be replaceable by a description of the mechanism of belief. A description in which the word-sequence “p” would occur, like the cards in the description of the Jacquard loom. And that this description would then be the full expression of belief. Let us compare believing with uttering the sentence; here too very complicated processes take place in our larynx, speech muscles, nerves, etc. These _accompany_ the sentence uttered. And it remains the only thing that interests us, not as a component of a mechanism, but of a calculus.
+Our feeling then is that in the sentence “I believe that p is the case” something essential, the actual process of believing, is not represented, but merely indicated, and that this indication must be replaceable by a description of the mechanism of belief. A description in which the word-sequence “p” would occur, like the cards in the description of the Jacquard loom. And that this description would then be the <span class="doubt">full</span> expression of belief. Let us compare believing with uttering the sentence; here too very complicated processes take place in our larynx, speech muscles, nerves, etc. These _accompany_ the sentence uttered. And it remains the only thing that interests us, not as a component of a mechanism, but of a calculus.
 
 ### [Ms-114](/ms-114/#75v.2) <span class="fac">[75v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/75v.webp)</span>
 
@@ -1099,7 +1091,7 @@ But in response to the answer “Surely you know how the sentence does it – af
 
 ### [Ms-114](/ms-114/#75v.3+76r.1) <span class="fac">[75v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/75v.webp),[76r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/76r.webp)</span>
 
-It seems to us that we are in the same position with a thought as with a landscape we have seen & are to describe, but cannot remember accurately enough to describe it in all its connections. So we think that we cannot describe thinking afterwards because by then we have lost the many finer processes. We would like to see these delicate interlacings under a magnifying glass, so to speak. (Think of the sentence: “Everything flows”.)
+It seems to us that we are in the same position with a thought as with a landscape we have seen & are to describe, but cannot remember accurately enough to describe it <span class="doubt">in</span> all its connections. So we think that we cannot describe thinking afterwards because by then we have lost the many <span class="doubt">finer</span> processes. We would like to see these delicate interlacings under a magnifying glass, so to speak. (Think of the sentence: “Everything flows”.)
 
 ### [Ms-114](/ms-114/#76r.3+76v.1) <span class="fac">[76r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/76r.webp),[76v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/76v.webp)</span>
 
@@ -1115,7 +1107,7 @@ We ask: “What is a thought; what kind of thing must something be to be able to
 
 ### [Ms-114](/ms-114/#76v.3+77r.1) <span class="fac">[76v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/76v.webp),[77r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/77r.webp)</span>
 
-It is one of the most dangerous ideas for our investigations that we think _with the head_, or in the head. The idea of a process in the head, in that completely enclosed space, lends thinking an air of the occult. “Thinking goes on in the head” really means nothing more than: the head has something to do with thinking. – To be sure, one also says “I think with my pen” & this specification of place is at least as good. To say that thinking is an activity of the mind, as writing is an activity of the hand, is a travesty of the truth. (Love in the heart. Head & heart as localities of the mind.)
+It is one of the most dangerous ideas for our investigations that we think _with the head_, or in the head. The idea of a process in the head, in that completely enclosed space, lends thinking an air of the occult. “Thinking goes on in the head” really means nothing more than: the head <span class="doubt">has something to do with thinking</span>. – To be sure, one also says “I think with my pen” & this specification of place is at least as good. To say that thinking is an activity of the mind, as writing is an activity of the hand, is a travesty of the truth. (Love in the heart. Head & heart as localities of the mind.)
 
 ### [Ms-114](/ms-114/#125r.2+125v.1) <span class="fac">[125r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/125r.webp),[125v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/125v.webp)</span>
 
@@ -1131,11 +1123,11 @@ One could say: in all cases, by “thought” one means what is _alive_ in the s
 
 ### [Ms-114](/ms-114/#77r.3) <span class="fac">[77r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/77r.webp)</span>
 
-When we speak of thought & its expression, thought is not a kind of mood brought on by the sentence as by a drug. And communication through language is not a process in which I use a poison to bring on in someone else the same pains as I have. (What process could one call “thought-transmission” & “thought-reading”?)
+When we speak of thought & its expression, thought is not a kind of mood brought on by the sentence as by a <span class="doubt">drug</span>. And communication through language is not a process in which I use a poison to bring on in someone else the same pains as I have. (What process could one call “thought-transmission” & “thought-reading”?)
 
 ### [Ms-114](/ms-114/#77r.4+77v.1) <span class="fac">[77r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/77r.webp),[77v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/77v.webp)</span>
 
-<span class="series-number">66</span> A French politician has said that the French language is distinguished by the fact that in it the words stand in the order in which one thinks. The idea that one language can have a word order corresponding to the order of thinking, in contrast to other languages, comes from the view that thinking goes on separately from the expression of thoughts; & is an essentially different process. “The grammatical possibilities of the negation sign do, of course, reveal themselves only little by little in the use of the sign, but I _think_ the negation all at once. The sign ‘not’ merely points to the thought ‘not’; it just gives me a nudge so that I think the right thing (it is only a signal).”
+<span class="series-number">66</span> A French politician has said that the French language is distinguished by the fact that in it the words <span class="doubt">stand</span> in the order in which one thinks. The idea that one language can have a word order corresponding to the order of thinking, in contrast to other languages, comes from the view that thinking goes on separately from the expression of thoughts; & is an essentially different process. “The grammatical possibilities of the negation sign do, of course, reveal themselves only little by little in the use of the sign, but I _think_ the negation all at once. The sign ‘not’ merely points to the thought ‘not’; it just gives me a nudge so that I think the right thing (it is only a signal).”
 
 ### [Ms-114](/ms-114/#77v.1) <span class="fac">[77v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/77v.webp)</span>
 
@@ -1156,8 +1148,6 @@ Is it, as it were, a contamination of the sense that we express it in a particul
 ### [Ms-114](/ms-114/#78v.2) <span class="fac">[78v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/78v.webp)</span>
 
 Thought can only be something altogether commonplace, ordinary. (One is in the habit of thinking of it as something ethereal, unexplored; as if it were something of which we know only the outside, but whose essence is still unexplored – rather like our brain.) One would like to say: “The thought, this strange being”
-
-Again we can only make explicit the grammar of the word “think”. (And likewise of the words “expect”, “believe”, etc.)
 
 ### [Ms-114](/ms-114/#126r.2+126v.1) <span class="fac">[126r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/126r.webp),[126v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/126v.webp)</span>
 
@@ -1185,7 +1175,7 @@ If one were to drag me into the fire, I would resist & would not go willingly; &
 
 ### [Ms-114](/ms-114/#79v.2+80r.1) <span class="fac">[79v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/79v.webp),[80r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/80r.webp)</span>
 
-<span class="series-number">68</span> I assume that this house, in which I am writing, will not collapse in the course of the next half-hour. – When do I assume that; all the time? And what kind of activity is this assuming? It may mean a psychological disposition; but it may also mean the thinking, expressing, of a particular thought. In the second case I utter, for example, a sentence which is in turn a step in a line of reasoning (calculation). Now one says: But you must have a reason for assuming that, otherwise the assumption is unsupported & worthless. – (Remember that although we stand on the earth, the earth in turn does not stand on anything; & children think it must fall if it is not supported.) Well, I do have reasons for my assumption. They go something like this: that the house has already stood for years, but not so long that it could already be dilapidated; etc., etc.. – _What_ counts as a reason for an assumption can be stated in advance, & determines a calculus; a system of transitions. But if a reason for this calculus is now asked for, we see that there is none. Is the calculus therefore arbitrarily assumed by us? No more so than fear of fire, or of an angry person approaching us. “Surely the rules of grammar by which we proceed & operate are not arbitrary!” – Very well, then, why does a person think as he does, why does he go through these acts of thinking? (The question here is, of course, about reasons, not causes.) Well, reasons can be given within the calculus, & at the end one is then tempted to say: “it is simply very likely that things now stand as they have always stood”, – or something of the sort. A phrase which conceals the beginning of the justification. (The Creator as an explanation at the beginning of the world.) What is so hard to see is roughly this: that, _as long as_ we remain within the domain of true-or-false games, a change of grammar can only take us from _one_ such game to another, but not from something true to something false. And if, on the other hand, we step outside the domain of these games, we no longer call it ‘language’ & ‘grammar’, & again we do not come into contradiction with reality.
+<span class="series-number">68</span> I assume that this house, in which I am writing, will not collapse in the course of the next half-hour. – When do I assume that; all the time? And what kind of activity is this assuming? It may mean a psychological disposition; but it may also mean the thinking, expressing, of a particular thought. In the second case I utter, for example, a sentence which is in turn a step in a line of reasoning (calculation). Now one says: But you must have a reason for assuming that, otherwise the assumption is unsupported & worthless. – (Remember that although we stand on the earth, the earth in turn does not stand on anything; & children think it must fall if it is not supported.) Well, I do have reasons for my assumption. They go something like this: that the house has already stood for years, but not so long that it could already be dilapidated; etc., etc.. – _What_ counts as a reason for an assumption can be stated in advance, & determines a calculus; a system of transitions. But if a reason for this calculus is now asked for, we see that there is none. Is the calculus therefore arbitrarily assumed by us? No more so than fear of fire, or of an angry person approaching us. “Surely the rules of grammar by which we proceed & operate are not arbitrary!” – Very well, then, why does a person think as he does, why does he go through these acts of thinking? (The question here is, of course, about reasons, not causes.) Well, reasons can be given within the calculus, & at the end one is then tempted to say: “it is simply very likely that things now stand as they have always stood”, – or something of the sort. A phrase which conceals the beginning of the justification. (The Creator as an explanation at the beginning of the world.) What is so hard to see <span class="doubt">is roughly this</span>: that, _as long as_ we remain within the domain of true-or-false games, a change of grammar can only take us from _one_ such game to another, but not from something true to something false. And if, on the other hand, we step outside the domain of these games, we no longer call it ‘language’ & ‘grammar’, & again we do not come into contradiction with reality.
 
 ### [Ms-114](/ms-114/#80r.2+80v.1) <span class="fac">[80r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/80r.webp),[80v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/80v.webp)</span>
 
@@ -1205,11 +1195,11 @@ The word “sentence” does not yet designate a sharply bounded concept. If we 
 
 ### [Ms-114](/ms-114/#81v.2) <span class="fac">[81v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/81v.webp)</span>
 
-<span class="series-number">70</span> “What happens when a _new_ sentence is admitted into the language: what is the criterion for its being a _sentence_?” Let us imagine such a case. We become acquainted with a new experience, say the tingling of an electric shock, & say that it is unpleasant. By what right do I call this newly formed statement a “sentence”? Well, by what right did I speak of a new “experience”, or of a new “muscular sensation”? Surely by analogy with my earlier use of these words. But, on the other hand, _did I have to_ use the word “experience” & the word “sentence” in the new case? Is anything already said about the tingling by my using the word experience for it? And what would it matter if I excluded the expression “the tingling is unpleasant” from the concept of a sentence because I had already definitively drawn its boundaries?
+<span class="series-number">70</span> “What happens when a _new_ sentence is admitted into the language: what is the criterion for its being a _sentence_?” Let us imagine such a case. We become acquainted with a new experience, say the <span class="doubt">tingling</span> of an electric shock, & say that it is unpleasant. By what right do I call this newly formed statement a “sentence”? Well, by what right did I speak of a new “experience”, or of a new “muscular sensation”? Surely by analogy with my earlier use of these words. But, on the other hand, _did I have to_ use the word “experience” & the word “sentence” in the new case? Is anything already said about the tingling by my using the word experience for it? And what would it matter if I excluded the expression “the tingling is unpleasant” from the concept of a sentence because I had already definitively drawn its boundaries?
 
 ### [Ms-114](/ms-114/#81v.3+82r.1) <span class="fac">[81v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/81v.webp),[82r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/82r.webp)</span>
 
-Compare the concept of a sentence with the concept of ‘number’, & on the other hand with that of a cardinal number. We count cardinal numbers, rational numbers, irrational numbers, complex numbers as numbers; whether we call further constructions numbers, on account of their similarity to these, or want to draw the boundary definitively here or elsewhere, is up to us. The concept of number is analogous in this respect to the concept of a sentence. On the other hand, one can call the concept of a cardinal number [1, ξ, ξ + 1] a strictly circumscribed one, i.e. it is a ‘concept’ in another sense of this word.
+Compare the concept of a sentence with the concept of ‘number’, & on the other hand with that of a cardinal number. We count cardinal numbers, rational numbers, irrational numbers, complex numbers as numbers; whether we call further constructions numbers, on account of their similarity to these, or want to draw the boundary definitively here or elsewhere, <span class="doubt">is up to us</span>. The concept of number is analogous in this respect to the concept of a sentence. On the other hand, one can call the concept of a cardinal number [1, ξ, ξ + 1] a strictly circumscribed one, i.e. it is a ‘concept’ in another sense of this word.
 
 ### [Ms-114](/ms-114/#82r.2) <span class="fac">[82r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/82r.webp)</span>
 
@@ -1221,7 +1211,7 @@ This is also what I meant by saying “that there are surprises in reality, but 
 
 ### [Ms-114](/ms-114/#92v.1) <span class="fac">[92v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/92v.webp)</span>
 
-“But language can expand, after all.” – Certainly; but if this word “expand” has a sense here, then I must already know _now_ what is meant by it, must be able to say how I imagine such an expansion. And what I cannot think now, I cannot express now, & cannot even hint at. And the word “now” means here: “in this calculus”, or: “when the words are used according to _these_ grammatical rules”. Here we also have this nagging problem: how it is possible even to think of the existence of things when all we ever see are mental images – likenesses of them. – copied out – We ask: “But how did I come by this concept at all?” It is quite right to supply the following afterthought to this question: “I could not have transcended my own thinking”, “I could not have meaningfully transcended what has sense for me”. It is the feeling that I cannot arrive by a roundabout route (surreptitiously) at the thought of something I am barred from thinking by the direct route.
+“But language can expand, after all.” – Certainly; but if this word “expand” has a sense here, then I must already know _now_ what is meant by it, must be able to say how I imagine such an expansion. And what I cannot think now, I cannot express now, & cannot even hint at. And the word “now” means <span class="doubt">here</span>: “in this calculus”, or: “when the words are used according to _these_ grammatical rules”. Here we also have this nagging problem: how it is possible even to think of the existence of things when all we ever see are mental images – likenesses of them. – copied out – We ask: “But how did I come by this concept at all?” It is quite right to supply the following afterthought to this question: “I could not have transcended my own thinking”, “I could not have meaningfully transcended what has sense for me”. It is the feeling that I cannot arrive by a roundabout route (surreptitiously) at the thought of something I am barred from thinking by the direct route.
 
 ### [Ms-114](/ms-114/#82v.2) <span class="fac">[82v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/82v.webp)</span>
 
@@ -1249,7 +1239,7 @@ And philosophy deals with calculi in the same sense in which it deals with thoug
 
 ### [Ms-114](/ms-114/#83v.1+84r.1) <span class="fac">[83v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/83v.webp),[84r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/84r.webp)</span>
 
-<span class="series-number">73</span> How, then, do we use the word “rule” when, for instance, we talk about games? In contrast to what? – We say, for example, “that follows from this rule”, but then we could quote the relevant rule & so replace the word “rule”. Or we speak of “all the rules of the game” & have then either listed them (& then the first case arises again), or we speak of the rules as a group of expressions which are generated in a particular way from given basic rules, & then the word “rule” stands for the expression of _these_ basic rules & operations. Or we say: “_this_ is a rule, _that_ isn’t”, – when the second, say, is only a single word or an incomplete sentence in the sense of German grammar, or the illustration of a position of the game pieces. (Or: “no, that too is a rule under the new agreement”.) – If, for instance, we had to write out the list of rules of the game, something like this might be said & then it would mean: _this_ goes in, _that_ doesn’t. But not by virtue of a particular property (namely, that of being a rule); as when one wants to pack nothing but apples into a crate, & says: “no, that doesn’t go in, that’s a pear”. Yes, but surely we call some things “games”, & others not, & some things “rules”, & others not! – But drawing a boundary between everything we call a game and everything else is never what matters. For us, games are _the_ games we have heard of, the ones we can list, & perhaps a few more newly devised by analogy; & if someone were to write a book about games, he would not really need to use the word “game” in the title of the book either; instead, the title could be a list of the names of the individual games. And if asked: But what is the _common_ feature of all these things, on account of which you group them together? – he could say: I don’t know how to specify it in one sentence, – but you can see plenty of analogies. Besides, the question seems idle to me, since I can also proceed by analogy, through imperceptible steps, to constructions that no one in ordinary life would still call a “game”. I therefore call “game” what is on this list, as well as whatever is similar to these games to a certain degree (which I have not specified more precisely). And I reserve the right to decide in each new case whether or not to count something among the games.
+<span class="series-number">73</span> How, then, do we use the word “rule” when, for instance, we talk about games? In contrast to what? – We say, for example, “that follows from this rule”, but then we could quote the relevant rule & so <span class="doubt">replace</span> the word “rule”. Or we speak of “all the rules of the game” & have then either listed them (& then the first case arises again), or we speak of the rules as a group of expressions which are generated in a particular way from given basic rules, & then the word “rule” stands for the expression of _these_ basic rules & operations. Or we say: “_this_ is a rule, _that_ isn’t”, – when the second, say, is only a single word or an incomplete sentence in the sense of German grammar, or the illustration of a position of the game pieces. (Or: “no, that too is a rule under the new agreement”.) – If, for instance, we had to write out the list of rules of the game, something like this might be said & then it would mean: _this_ goes in, _that_ doesn’t. But not by virtue of a particular property (namely, that of being a rule); as when one wants to pack nothing but apples into a crate, & says: “no, that doesn’t go in, that’s a pear”. Yes, but surely we call some things “games”, & others not, & some things “rules”, & others not! – But drawing a boundary between everything we call a game and everything else is never what matters. For us, games are _the_ games we have heard of, the ones we can list, & perhaps a few more newly devised by analogy; & if someone were to write a book about games, he would not really need to use the word “game” in the title of the book either; instead, the title could be a list of the names of the individual games. And if asked: But what is the _common_ feature of all these things, on account of which you group them together? – he could say: I don’t know how to specify it <span class="doubt">in one sentence</span>, – but you can see plenty of analogies. Besides, the question seems idle to me, since I can also proceed by analogy, through imperceptible steps, to constructions that no one in ordinary life would still call a “game”. I therefore call “game” what is on this list, as well as whatever is similar to these games to a certain degree (which I have not specified more precisely). And I reserve the right to decide in each new case whether or not to count something among the games.
 
 ### [Ms-114](/ms-114/#84r.2+84v.1) <span class="fac">[84r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/84r.webp),[84v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/84v.webp)</span>
 
@@ -1257,7 +1247,7 @@ And the same applies to the concept of ‘rule’, ‘sentence’, ‘language�
 
 ### [Ms-114](/ms-114/#127r.1+127v.1) <span class="fac">[127r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/127r.webp),[127v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/127v.webp)</span>
 
-<span class="series-number">74</span> How did we learn to understand the word “plant”? If I leave aside the fact that we may perhaps have learnt a definition of the concept, in botany say, which then plays a role only in botany, it is clear that we learnt the meaning of the word through examples. And if we now leave hypothetical dispositions aside, these examples stand only for themselves. Hypotheses about learning & using language & causal connections do not interest us. We therefore do not assume that the examples evoke something in the learner, call forth before his mind an essence, the meaning of the concept-word, the concept ‘plant’. If the examples should have an effect by producing, say, a particular visual image in the learner, the causal connection between the examples & this image is no concern of ours, & for us they stand _side by side_. And we can then leave the examples entirely aside & regard only the image as a symbol of the concept; or the image & examples together. When one says “we understand the word ‘chair’ because we know what all chairs have in common” –, what does it mean that we _know_ this? That we are ready to say it, perhaps (as in the case “we know that 6 × 6 is 36”)? And what, then, is the common element? Or do we say here that we know what they have in common only because we can apply the word “chair”? Aren’t we perhaps misled here by an analogy such as this: Suppose I explained the word “red” by pointing to a red wall, a red book, a red cloth & someone then made a sample of the colour red by making a little red tile. In this case one could say he had shown that he had grasped what all the examples I had given him had in common.
+<span class="series-number">74</span> How did we learn to understand the word “plant”? If I leave aside the fact that we may perhaps have learnt a definition of the concept, in botany say, which then plays a role only in botany, it is clear that we learnt the meaning of the word through examples. And if we now leave hypothetical dispositions aside, these examples stand only for themselves. Hypotheses about learning & using language & causal connections do not interest us. We therefore do not assume that the examples evoke something in the learner, call forth before his mind an essence, the meaning of the concept-word, the concept ‘plant’. If the examples should have an effect by producing, say, a particular visual image in the learner, the causal connection between the examples & this image is no concern of ours, & for us they stand _side by side_. And we can then leave the examples entirely aside & regard only the image as a symbol of the concept; or the image & examples together. When one says “we understand the word ‘chair’ <span class="doubt">because</span> we know what all chairs have in common” –, what does it mean that we _know_ this? That we are ready to say it, perhaps (as in the case “we know that 6 × 6 is 36”)? And what, then, is the common element? Or do we say here that we know what they have in common only because we can apply the word “chair”? Aren’t we perhaps misled here by an analogy such as this: Suppose I explained the word “red” by pointing to a red wall, a red book, a red cloth & someone then made a sample of the colour red by making a little red tile. In this case one could say he had shown that he had grasped what all the examples I had given him had in common.
 
 ### [Ms-114](/ms-114/#127v.2) <span class="fac">[127v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/127v.webp)</span>
 
@@ -1265,7 +1255,7 @@ The grammatical place of the word “game”, “rule”, etc. is given by examp
 
 ### [Ms-114](/ms-114/#127v.3+128r.1) <span class="fac">[127v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/127v.webp),[128r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/128r.webp)</span>
 
-<span class="series-number">75</span> One thinks of meaning as something that _floats before one_ when one hears the word. What floats before one when one hears the word certainly characterizes the meaning. But what floats before me is an example, a case of application of the word. And this floating before one does not really consist in a particular image being present whenever I say or hear the word, but in applications of the word _occurring to me_ when I am asked about the meaning of the word.
+<span class="series-number">75</span> One thinks of meaning as something that _floats before one_ when one hears the word. What floats before one when one hears the word certainly characterizes the meaning. But what floats before me is an example, a case of application of the word. And this floating before one does not <span class="doubt">really</span> consist in a particular image being present whenever I say or hear the word, but in applications of the word _occurring to me_ when I am asked about the meaning of the word.
 
 ### [Ms-114](/ms-114/#128r.2) <span class="fac">[128r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/128r.webp)</span>
 
@@ -1281,7 +1271,7 @@ But can one not also use the word “game” in its broadest meaning? But which 
 
 ### [Ms-114](/ms-114/#128v.2) <span class="fac">[128v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/128v.webp)</span>
 
-Someone may want to write in the list of rules of a game that the game was invented in such-and-such a year. I say: “(No,) that does not belong in the list of rules, that is not a rule”. So here I exclude sentences about the history of the game from the rules. And I would likewise exclude a sentence such as: “this game can only be learnt through long practice” from the rules as an empirical proposition. But it would easily mislead us to say that one had thereby drawn boundaries around the domain of rules.
+Someone may want to write in the list of rules of a game that the game was invented in such-and-such a year. I say: “(<span class="doubt">No</span>,) that does not belong in the list of rules, that is not a rule”. So here I exclude sentences about the history of the game from the rules. And I would likewise exclude a sentence such as: “this game can only be learnt through long practice” from the rules as an empirical proposition. But it would easily mislead us to say that one had thereby drawn boundaries around the domain of rules.
 
 ### [Ms-114](/ms-114/#128v.3+129r.1) <span class="fac">[128v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/128v.webp),[129r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/129r.webp)</span>
 
@@ -1291,7 +1281,7 @@ Someone may want to write in the list of rules of a game that the game was inven
 
 ### [Ms-114](/ms-114/#84v.2+85r.1) <span class="fac">[84v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/84v.webp),[85r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/85r.webp)</span>
 
-The use of the words “sentence”, “language”, etc. has the vagueness of the normal use of all the concept-words of our language. To believe that they are therefore unusable, or at least not quite suited to their purpose, would be like saying: “the scent of this rose is useless because one does not know where it begins & where it ends”. If, for the sake of clarification & to avoid misunderstandings, I want to draw sharp boundaries in the domain of such linguistic usage, these will stand to the flowing boundaries in natural linguistic usage as sharp contours in a pen drawing stand to the gradual transitions of patches of colour in the reality depicted.
+The use of the words “sentence”, “language”, etc. has the vagueness of the normal use of all the concept-words of our language. To believe that they are therefore unusable, or at least not quite suited to their purpose, would be like saying: “the <span class="doubt">scent of this</span> <span class="doubt">rose</span> is useless because one does not know where it begins & where it ends”. If, for the sake of clarification & to avoid misunderstandings, I want to draw sharp boundaries in the domain of such linguistic usage, these will stand to the flowing boundaries in natural linguistic usage as sharp contours in a pen drawing stand to the gradual transitions of patches of colour in the reality depicted.
 
 ### [Ms-114](/ms-114/#85r.2) <span class="fac">[85r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/85r.webp)</span>
 
@@ -1329,7 +1319,7 @@ Let us imagine the German language changed so that the order of the words in the
 
 ### [Ms-114](/ms-114/#86v.3+87r.1) <span class="fac">[86v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/86v.webp),[87r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/87r.webp)</span>
 
-<span class="series-number">79</span> The explanation: “a sentence is anything that can be true or false” fixes the concept of a sentence in a particular language system as that which can be an argument of a truth-function in that system. And when we speak of what is essential to sentential form as such, we are inclined to mean the truth-functions. “A sentence is anything that can be true or false” means the same as: “a sentence is anything that can be negated”.
+<span class="series-number">79</span> The explanation: “a sentence is anything that can be true or false” fixes the concept of a sentence in a <span class="doubt">particular</span> language system as that which can be an argument of a truth-function in that system. And when we speak of what is essential to sentential form as such, we are inclined to mean the truth-functions. “A sentence is anything that can be true or false” means the same as: “a sentence is anything that can be negated”.
 
 ### [Ms-114](/ms-114/#87r.2) <span class="fac">[87r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/87r.webp)</span>
 
@@ -1356,15 +1346,15 @@ If one explains: “(x) ∙ fx” is true when “f( )” produces true sentence
 
 ### [Ms-114](/ms-114/#88r.2) <span class="fac">[88r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/88r.webp)</span>
 
-Of course one cannot say that a sentence is what one can predicate “true” & “false” of, in the sense that one could try out which symbols the words “true” & “false” fitted & decide on that basis whether something is a sentence. For this attempt could determine something only if “true” & “false” already had particular meanings, & they can have them only if the context in which they may occur has already been fixed. (Think also of determining parts of speech by questions. “Who or what …?”)
+Of course one cannot say that a sentence is what one can predicate “true” & “false” of, in the sense that one could try out which symbols the words “true” & “false” fitted & decide on that basis whether something is a sentence. For this attempt could determine something only if “true” & “false” already had particular meanings, & they can have them only if the context in which they may occur has already been fixed. (Think <span class="doubt">also</span> of determining parts of speech by questions. “Who or what …?”)
 
 ### [Ms-114](/ms-114/#88v.4) <span class="fac">[88v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/88v.webp)</span>
 
-<span class="series-number">80</span> In the schema “such & such is the case”, “is the case” is really where the truth-functions take hold. “Is the case” is therefore an expression in a notation for the truth-functions. An expression that shows us which part of grammar comes into operation here.
+<span class="series-number">80</span> In the schema “such & such is the case”, “is the case” is really where the truth-functions take hold. “Is the case” is <span class="doubt">therefore</span> an expression in a notation for the truth-functions. An expression that shows us which part of grammar comes into operation here.
 
 ### [Ms-114](/ms-114/#88v.3) <span class="fac">[88v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/88v.webp)</span>
 
-If I accept “such & such is the case” as the general sentential form, then I must count “2 + 2 = 4” among the sentences. Further rules are needed to exclude the sentences of arithmetic.
+If I accept “such & such is the case” as the general sentential form, then I must count “2 + 2 = 4” among the sentences. <span class="doubt">Further</span> rules are needed to exclude the sentences of arithmetic.
 
 ### [Ms-114](/ms-114/#88r.3+88v.1) <span class="fac">[88r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/88r.webp),[88v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/88v.webp)</span>
 
@@ -1406,7 +1396,7 @@ Even if one regards the proposition as a picture of the state of affairs describ
 
 ### [Ms-114](/ms-114/#90v.3+91r.1) <span class="fac">[90v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/90v.webp),[91r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/91r.webp)</span>
 
-“Possible” means here something like “thinkable”; but “thinkable” can mean “paintable”, “modellable”, “imaginable”, that is: representable in a particular system. Now, it depends on the system. – One asks, for example: “is it thinkable that a row of trees continues in a straight line without ever coming to an end?” – Why should that not be ‘thinkable’; it is at any rate expressible in a grammatical system. But what is the application of the sentence, how is it verified, what relation does its verification have to that of a sentence such as: “this row of trees ends with the 100<sup>th</sup> tree”? That will show us how much this thinkability is, so to speak, worth.
+“Possible” means here something like “thinkable”; but “thinkable” can mean “paintable”, “modellable”, “imaginable”, that is<span class="doubt">:</span> representable in a particular system. Now, it depends on the system. – One asks, for example: “is it thinkable that a row of trees continues in a straight line without ever coming to an end?” – Why should that not be ‘thinkable’; it is at any rate expressible in a grammatical system. But what is the application of the sentence, how is it verified, what relation does its verification have to that of a sentence such as: “this row of trees ends with the 100<sup>th</sup> tree”? That will show us how much this thinkability is, so to speak, worth.
 
 chemically possible: <img class="math math-block math-display" src="../math/114,91r-1.svg" alt="\begin{array}{ccccc} O &amp; - &amp; O &amp; - &amp; H \\ | &amp;  &amp;  &amp;  &amp;  \\ O &amp; - &amp; H &amp;  &amp;  \end{array}" style="display:block;width:8.898em;height:4.050em">
 
@@ -1420,19 +1410,19 @@ chemically possible: <img class="math math-block math-display" src="../math/114,
 
 ### [Ms-114](/ms-114/#91v.2+92r.1) <span class="fac">[91v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/91v.webp),[92r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/92r.webp)</span>
 
-When one wants to demonstrate the senselessness of metaphysical ways of speaking, one often says: “I could not imagine the opposite of it”, or: “what would it be like if it were otherwise”. (If, for example, someone had said that my images were private, that only I alone can know when I feel pain, etc..) Now, if I cannot imagine what it would be like if it were otherwise, then I cannot imagine that it is _so_ either. For “I cannot imagine” does not here indicate a lack of powers of imagination. I cannot even _try_ to imagine it: it makes no sense to say, “I imagine it”. And that means that no connection has been made between this sentence & the mode of representation of imagination (or drawing). But why does one say precisely: “I cannot imagine what it would be like if it were _otherwise_” & not “I cannot imagine this”? One regards the nonsensical sentence (e.g. “this rod has a length”) as a (kind of) tautology, in contrast to a contradiction. One says, as it were: “Yes, it has a length; but how could it be otherwise; so why say it!” We shall not reply to the sentence “this rod has a length” with “Nonsense!”, but with “Of course!”. We could also put it this way: When we hear the two sentences “this rod has a length” & its negation “this rod has no length”, we are biased & incline towards the first sentence; instead of declaring both nonsense. But the reason for this one-sidedness is a confusion: We see the first sentence as verified (& the second as falsified) by “the rod being 4 m long”. “And 4 m is surely a length”, – but one forgets that this is a sentence of grammar.
+When one wants to demonstrate the senselessness of metaphysical ways of speaking, one often says: “I could not imagine the opposite of it”, or: “what would it be like if it were otherwise”. (If, for example, someone had said that my images were private, that only I alone can know when I feel pain, etc..) Now, if I cannot imagine what it would be like if it were otherwise, then I cannot imagine that it is _so_ either. For “I cannot imagine” does not here indicate a lack of powers of imagination. I cannot even _try_ to imagine it: it makes no sense to say, “I imagine it”. And that means that no connection has been made between this sentence & the mode of representation of imagination (or drawing). But why does one say precisely: “I cannot imagine what it would be like if it were _otherwise_” & not “I cannot imagine this”? One regards the nonsensical sentence (e.g. “this rod has a length”) as a (<span class="doubt">kind</span> of) tautology, in contrast to a contradiction. One says, as it were: “Yes, it has a length; but how could it be otherwise; so why say it!” We shall not reply to the sentence “this rod has a length” with “Nonsense!”, but with “Of course!”. We could also put it this way: When we hear the two sentences “this rod has a length” & its negation “this rod has no length”, we are biased & incline towards the first sentence; instead of declaring both nonsense. But the reason for this one-sidedness is a confusion: We see the first sentence as verified (& the second as falsified) by “the rod being 4 m long”. “And 4 m is surely a length”, – but one forgets that this is a sentence of grammar.
 
 ### [Ms-114](/ms-114/#93r.1) <span class="fac">[93r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/93r.webp)</span>
 
-One can also show that a sentence is meant metaphysically by asking: “Is what you assert supposed to be an empirical fact? Can you conceive (imagine) that it might be otherwise?” – Do you want to say that substance has never been destroyed, or that it is _unthinkable_ that it should be destroyed? Do you want to say that experience teaches that human beings always prefer what is more pleasant to what is more unpleasant?
+One can <span class="doubt">also</span> show that a sentence is meant metaphysically by asking: “Is what you assert supposed to be an empirical fact? Can you conceive (imagine) that it might be otherwise?” – Do you want to say that substance has never been destroyed, or that it is _unthinkable_ that it should be destroyed? Do you want to say that experience teaches that human beings always prefer what is more pleasant to what is more unpleasant?
 
 ### [Ms-114](/ms-114/#93r.2) <span class="fac">[93r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/93r.webp)</span>
 
-Strange that one should be able to say that such & such a state of affairs is unthinkable! Even if we see thinking as essentially an accompaniment to expression, it follows that the words which indicate the unthinkable state of affairs in this statement must be unaccompanied. So what sense is it supposed to have? Unless it says that these words are senseless. But then it is not, as it were, that their sense is senseless; rather, they are excluded from our language, like any arbitrary noise, & the reason for their _express_ exclusion can only lie in _our being tempted_ to mistake them for a sentence of our language.
+Strange that one should be able to say that such & such a state of affairs is unthinkable! Even if we see thinking as <span class="doubt">essentially</span> an accompaniment to expression, it follows that the words which indicate the unthinkable state of affairs in <span class="doubt">this</span> statement must be unaccompanied. So what sense is it supposed to have? Unless it says that these words are senseless. But then it is not, as it were, that their sense is senseless; rather, they are excluded from our language, like any arbitrary noise, & the reason for their _express_ exclusion can only lie in _our being tempted_ to mistake them for a sentence of our language.
 
 ### [Ms-114](/ms-114/#93r.3+93v.1) <span class="fac">[93r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/93r.webp),[93v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/93v.webp)</span>
 
-<span class="series-number">84</span> The role the sentence plays in the calculus is its sense. The _method_ of measurement (of measuring a length, for example) stands in exactly the same relation to a particular measurement as the sense of a sentence does to its truth or falsity.
+<span class="series-number">84</span> The role the sentence plays in the calculus is its sense. The _method_ of measurement (of measuring a length, for example) stands in <span class="doubt">exactly</span> the same relation to a particular measurement as the sense of a sentence does to its truth or falsity.
 
 ### [Ms-114](/ms-114/#93v.2) <span class="fac">[93v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/93v.webp)</span>
 
@@ -1444,7 +1434,7 @@ Does it make sense to say: “I have as many friends as the one solution of x³ 
 
 ### [Ms-114](/ms-114/#93v.3) <span class="fac">[93v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/93v.webp)</span>
 
-This gives a splendid example of what it means: to understand a sentence.
+This gives a <span class="doubt">splendid</span> example of what it means: to understand a sentence.
 
 ### [Ms-114](/ms-114/#93v.4+94r.1) <span class="fac">[93v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/93v.webp),[94r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/94r.webp)</span>
 
@@ -1478,7 +1468,7 @@ I said that the proposition was like a scale applied to reality: this, like all 
 
 ### [Ms-114](/ms-114/#129r.2+129v.1) <span class="fac">[129r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/129r.webp),[129v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/129v.webp)</span>
 
-When we give a command, it may seem as if the last thing the command wishes for (after all) must remain unexpressed, since there is always a gap between the command & compliance with it. Say I wish someone to make a certain movement, to raise his arm, for instance. In order to make it quite clear, I demonstrate the movement to him. This picture seems unambiguous, except for the question: how does he know that _he should make this movement_? – How does he even know how to use whatever signs I give him? I might now try to supplement the command with further signs, by pointing from myself to the other, making gestures of encouragement, etc. Here it seems as if the command begins to stammer. Suppose I wanted to prescribe to someone that he square the number 4 & did so with the schema:
+When we give a command, it may seem as if the last thing the command wishes for (<span class="doubt">after all</span>) must remain unexpressed, since there is always a gap between the command & compliance with it. Say I wish someone to make a certain movement, to raise his arm, for instance. In order to make it quite clear, I demonstrate the movement to him. This picture seems unambiguous, except for the question: how does he know that _he should make this movement_? – How does he even know how to use whatever signs I give him? I might now try to supplement the command with further signs, by pointing from myself to the other, making gestures of encouragement, etc. Here it seems as if the command begins to stammer. Suppose I wanted to prescribe to someone that he square the number 4 & did so with the schema:
 
 <img class="math math-block" src="../math/114,129v-1.svg" alt="\begin{array}{c|c} x &amp; 4 \\ \hline x^{2} &amp; ? \end{array}" style="display:block;width:3.507em;height:2.820em">
 
@@ -1486,19 +1476,7 @@ I am now tempted to say that the question mark indicates something but does not 
 
 ### [Ms-114](/ms-114/#95r.3+95v.1) <span class="fac">[95r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/95r.webp),[95v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/95v.webp)</span>
 
-The command to square the numbers 1 to 4, if I express it, for example, by the table
-
-<img class="math math-block" src="../math/ms-114-95r-squares.svg" alt="\begin{array}{c|cccc}x&amp;1&amp;2&amp;3&amp;4\\\hline x^2&amp;&amp;&amp;&amp;\end{array}" style="display:block;width:8.007em;height:2.820em">
-
-seems to us incomplete in a certain sense; it is as if something were merely hinted at which is not expressed. (Namely, compliance with the command.) It seems to us that, when we understand the command, we add something which fills the gap. So that we can reply to someone who said “but you understand it, so it is complete”: “Yes, but only because I add something: namely the interpretation.” – But what prompts you to give precisely _this_ interpretation? If it is the command, then it was already unambiguous, since it commanded this interpretation. Or did you add the interpretation arbitrarily? – then you did not understand the command either, but only what you made of it, on your own initiative. We want to say that it is only hinted at, that the sign merely suggests indistinctly what we are to do. It is indistinct, for example, in the sense in which the arrow
-
-<img class="math math-block math-drawing" src="../math/ms-114-95v-arrow.svg" alt="→" style="display:block;width:3.500em;height:0.900em">
-
-_is less distinct than the arrow_
-
-<img class="math math-block math-drawing" src="../math/ms-114-95v-arrow-feather.svg" alt="↣" style="display:block;width:3.500em;height:0.900em">
-
-The appearance of clumsiness with which the sign, like a mute person, tries to make itself understood through all kinds of suggestive gestures, – disappears when we consider that the sign fulfils its function only in a grammatical system. For us the command is clear when it is unambiguous; & there is no clearer one (What is not needed in logic does not _help_ either.)
+The appearance of clumsiness with which the sign, like a mute person, tries to make itself understood through all kinds of suggestive gestures, – disappears when we consider that the sign <span class="doubt">fulfils</span> its function only in a grammatical system. (What is not needed in logic does not _help_ either.)
 
 ### [Ms-114](/ms-114/#96r.1) <span class="fac">[96r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/96r.webp)</span>
 
@@ -1518,9 +1496,9 @@ But it is not like this either: I feel like having an apple; so whatever satisfi
 
 ### [Ms-114](/ms-114/#96r.3+96v.1+97r.1) <span class="fac">[96r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/96r.webp),[96v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/96v.webp),[97r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/97r.webp)</span>
 
-<span class="series-number">88</span> The paradox is expressed in this: when the event I expected occurs, it does not differ from the event I expected. So if one asks: “How does this person differ from the one you expected; for the real person was not present in your expectation, otherwise you could not have expected him”, the answer is nevertheless: this person _is_ the one I expected. I say: “That is exactly how I imagined it”; & someone replies, for example: “That is impossible, for the one was a mental image & the other is not; & did you perhaps take your mental image for reality?”
+<span class="series-number">88</span> The paradox is expressed in this: when the event I expected occurs, it does not differ from the event I expected. I say: “That is exactly how I imagined it”; & someone replies, for example: “That is impossible, for the one was a mental image & the other is not; & did you perhaps take your mental image for reality?”
 
-I see someone aiming the rifle & I say: “I expect a shot.” The shot is fired. – What, you expected that? So was this din somehow already in your expectation? Or does your expectation only agree in some other respect with what has happened; was this noise not contained in your expectation & did it come in only as an accident when the expectation was fulfilled? But no, if the noise had not occurred, my expectation would not have been fulfilled; the noise fulfilled it; it did not come as an addition to the fulfilment, like a second guest to the one I had expected. – Was the part of the event that was not also in the expectation an accident, something added by fate? – But what then was _not_ an addition, – before the shot, did anything already occur in my expectation? – And what was the addition, – for did I not expect the whole shot?
+I see someone aiming the rifle & I say: “I expect a shot.” The shot is fired. – What, you expected that? So was this din somehow already in your expectation? Or does your expectation only agree in some other respect with what has happened; was this noise not contained in your expectation & did it come in only as an accident when the expectation was fulfilled? But no, if the noise had not occurred, my expectation would not have been fulfilled; the noise fulfilled it; it did not come <span class="doubt">as an addition</span> to the fulfilment, like a second guest to the one I had expected. – Was the part of the event that was not also in the expectation an accident, something added by fate? – But what then was _not_ an addition, – before the shot, did anything already occur in my expectation? – And what was the addition, – for did I not expect the whole shot?
 
 “The bang was quieter than I had expected.” – “So did it bang louder in your expectation?”
 
@@ -1538,11 +1516,9 @@ The possibility of this misunderstanding also lies in the double sense of the ex
 
 (Could one point to something that is _not red_ in order to explain the word “red”? This would be like having to explain the word “bescheiden” (“modest”) to someone who does not know German & pointing, by way of explanation, to an arrogant person & saying: “this person is _not_ bescheiden”. It is not an argument against such a method of explanation that it is ambiguous. Every explanation can be misunderstood.
 
-One could, for example, always point to the complementary colour in order to explain a colour-word; but without first agreeing that one will point to the complementary colour: just as one does not now agree that one will point to an object of the colour itself. Compare the signpost whose hand points in the opposite direction to the way.)
-
 ### [Ms-114](/ms-114/#129v.2+130r.1) <span class="fac">[129v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/129v.webp),[130r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/130r.webp)</span>
 
-However, one could ask: should we still call this an “explanation”? – Because it plays a different role in the calculus from what we usually call an ostensive explanation of the word “red”, even if it had the same practical consequence, the same _effect_ on the learner.
+However, one could ask: should we still call this an “explanation”? – Because it plays a different role in the calculus from what we usually call an ostensive explanation of the word “red”, even if it had the same practical consequence, the same _effect_ on the <span class="doubt">learner</span>.
 
 ### [Ms-114](/ms-114/#97r.3) <span class="fac">[97r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/97r.webp)</span>
 
@@ -1554,7 +1530,7 @@ Reality is not a property that is still lacking in what is expected & that is no
 
 ### [Ms-114](/ms-114/#97v.2) <span class="fac">[97v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/97v.webp)</span>
 
-“How do you know that you are expecting a _red_ patch; that is, how do you know that a red patch is the fulfilment of what you are expecting?” But I could just as well ask: “how do you know that that _is_ a red patch?” How do you know that what you did really was to recite the alphabet in your mind? – But how do you know that what you recite aloud really _is_ the alphabet? This is of course the same question as: “How do you know that what you call ‘red’ really is the same as what the other person calls ‘red’”. And one question, used as a metaphysical question, has just as little sense as the other.
+“How do you know that you are expecting a _red_ patch; that is, how do you know that a red patch is the fulfilment of what you are expecting?” But I could just as well ask: “how do you know that that _is_ a red patch?” How do you know that what you did really was to recite the alphabet in your mind? – But how do you know that what you recite aloud really _is_ the alphabet? This is of course the same question as: “<span class="doubt">How</span> do you know that what you call ‘red’ really is the same as what the other person calls ‘red’”. And one question, used as a metaphysical question, has just as little sense as the other.
 
 ### [Ms-114](/ms-114/#97v.4+98r.1) <span class="fac">[97v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/97v.webp),[98r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/98r.webp)</span>
 
@@ -1562,11 +1538,11 @@ So, I would like to say, you can see from these examples how the words are actua
 
 ### [Ms-114](/ms-114/#98r.3) <span class="fac">[98r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/98r.webp)</span>
 
-<span class="series-number">90</span> One might think: What an extraordinary process wanting must be, for me to be able to want _that_ now which I will only do in five minutes! How can I expect the event; it is not there at all yet?
+<span class="series-number">90</span> One might think: What an <span class="doubt">extraordinary</span> process wanting must be, for me to be able to want _that_ now which I will only do in five minutes! How can I expect the event; it is not there at all yet?
 
 ### [Ms-114](/ms-114/#98r.4+98v.1) <span class="fac">[98r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/98r.webp),[98v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/98v.webp)</span>
 
-“Socrates: So if one imagines what is not; does one imagine nothing? – Theaetetus: So it seems. – Socrates: But if one imagines nothing, surely one does not imagine at all? – Th.: Apparently, as we see.” If we substitute the word “kill” for the word “imagine” in this argument, then there is a rule for the use of this word; it makes no sense to say “I kill something that does not exist”. I can imagine a deer in this meadow that is not there, but I cannot kill one that is not there. And “imagining a deer in this meadow” means: imagining that a deer is there. But killing a deer does not mean: killing that etc. But if someone says: “in order for me to imagine a deer, there must surely be such a deer in some sense”, – then the answer is: no, there need not _be_ such a deer in any sense for that. And if the reply were: “but surely there must be, for example, the colour brown for me to be able to imagine it”, – then one must say: “There is such a colour as brown” means nothing at all; except perhaps that it appears here or there as the colour of an object, & that is not necessary for me to imagine a brown deer.
+“Socrates: So if one imagines what is not; does one imagine nothing? – Theaetetus: So it seems. – Socrates: But if one imagines nothing, surely one does not imagine at all? – Th.: Apparently, as we see.” If we substitute the word “kill” for the word “imagine” in this argument, then there is a rule for the use of this word; it makes no sense to say “I kill something that does not exist”. I can imagine a deer in this meadow that is not there, but I cannot kill one that is not there. And “imagining a deer in this meadow” means: imagining that a deer is there. But killing a deer does not mean: killing that etc. But if someone says: “in order for me to imagine a deer, there must surely be such a deer in some sense”, – then the answer is: no, there need not _be_ such a deer in any sense for that. And if the reply were: “but surely there must be, for example, the colour brown for me to be able to imagine it”, – then one must say: “There is such a colour as brown” means nothing at all; except perhaps that it <span class="doubt">appears</span> here or there as the colour of an object, & that is not necessary for me to imagine a brown deer.
 
 ### [Ms-114](/ms-114/#98v.3+99r.1) <span class="fac">[98v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/98v.webp),[99r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/99r.webp)</span>
 
@@ -1596,9 +1572,9 @@ One can say of the bearer of the name that he does not exist; & this is, of cour
 
 One might have the feeling that in the sentence “I expect that he comes” one uses the words “he comes” in a different sense from the one they have in the assertion “he comes”. But if that were so, how could I talk about my expectation being fulfilled?
 
-But now I might say while walking up & down: “I expect that he comes in”. – Now there is a similarity! But what kind is it?! But now one could ask: What does it look like when he comes? – The door opens, a man enters, etc. What does it look like when I expect that he comes? – I walk up & down the room, occasionally look at the clock, etc. – But the one process has absolutely no similarity with the other! How then can one use the same words to describe them? Where are the hollow form & the solid form here? But I could also walk up & down my room without expecting him to come, & also look at the clock, etc. I would not describe these processes with the words “I expect that he comes”. What, for example, would make it the case that it is _him_ in particular I am expecting? I said that the process of expectation was supposed to be such that I would have to be able to see from it what is expected. If one calls those actions of the person waiting expectation, then it is a hunger & the fulfilment of the expectation is what satisfies the hunger. What interests us is expectation as thought, that is, as the expression of expectation.
+But now I might say while walking up & down: “I expect that he comes in”. – Now there is a similarity! But what kind is it?! But now one could ask: What does it look like when he comes? – The door opens, a man enters, etc. What does it look like when I expect that he comes? – I walk up & down the room, occasionally look at the clock, etc. – But the one process has absolutely no similarity with the other! How then can one use the same words to describe them? Where are the hollow form & the solid form here? But I could also walk up & down my room without expecting him to come, & also look at the clock, etc. I would not describe these processes with the words “I expect that he comes”. What, for example, would make it the case that it is _him_ in particular I am expecting?
 
-And the words “he comes” mean the same in the expression of expectation & in the description of fulfilment, for if I wanted to explain the two words, say by ostensive explanations, the same explanations would apply to both sentences.
+And the words “he comes” mean the same in the expression of expectation & in the <span class="doubt">description</span> of fulfilment, for if I wanted to explain the two words, say by ostensive explanations, the same explanations would apply to both sentences.
 
 ### [Ms-114](/ms-114/#130r.2+130v.1) <span class="fac">[130r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/130r.webp),[130v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/130v.webp)</span>
 
@@ -1608,7 +1584,7 @@ I can quite well say: pacing restlessly up & down in my room, looking towards th
 
 What characterizes all these cases is that what is expected can be read off from the action of the person expecting by means of the definition. It is not later experience that decides _what_ we expect. And I can say: In language, expectation & fulfilment touch each other.
 
-### [Ms-114](/ms-114/#100v.3) <span class="fac">[100v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/100v.webp)</span>
+### [Ms-114](/ms-114/#100v.3) <span class="fac">[100v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/100v.webp)</span> {.crossed}
 
 In language, expectation & fulfilment touch each other.
 
@@ -1622,7 +1598,7 @@ The action of the person expecting is thus one that I can translate, according t
 
 ### [Ms-114](/ms-114/#131r.2) <span class="fac">[131r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/131r.webp)</span>
 
-Someone might want to say: “Expectation is a thought.” This obviously corresponds to a use of the word “expect”. And let us just remember that the process of thought can be _very varied_. And if the expectation is the thought “I expect that p will happen”, then it is nonsensical to say that I may only later recognize _what_ I expected.
+Someone might want to say: “Expectation is a thought.” This obviously corresponds to a use of the word “expect”. And let us just remember that the process <span class="doubt">of</span> thought can be _very varied_. And if the expectation is the thought “I expect that p will happen”, then it is nonsensical to say that I may only later recognize _what_ I expected.
 
 ### [Ms-114](/ms-114/#131r.3) <span class="fac">[131r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/131r.webp)</span>
 
@@ -1634,11 +1610,11 @@ But it is different when one calls _hunger_ a “wish”, namely the wish for th
 
 ### [Ms-114](/ms-114/#131v.2) <span class="fac">[131v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/131v.webp)</span>
 
-The idea that thought is a strange process in the human mind makes it possible to imagine it transformed into an amorphous continuing state.
+The idea that thought is a <span class="doubt">strange</span> process in the human mind makes it possible to imagine it transformed into an amorphous continuing state.
 
 ### [Ms-114](/ms-114/#131v.3) <span class="fac">[131v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/131v.webp)</span>
 
-When I say “I expected him all day”, “expecting” does not mean a continuing state that contained the person expected & his coming as components, as dough contains flour, sugar, eggs evenly mixed together. Expectation consisted rather in a sequence of actions, thoughts (&) feelings.
+When I say “I expected him all day”, “expecting” does not mean a continuing state that contained the person expected & his coming as components, as dough contains flour, sugar, eggs evenly mixed together. Expectation consisted rather in a sequence of actions, thoughts (<span class="doubt">&</span>) feelings.
 
 ---
 
@@ -1658,11 +1634,11 @@ What does the process or state of wishing to eat an apple consist in? Perhaps I 
 
 ### [Ms-114](/ms-114/#102r.2+102v.1) <span class="fac">[102r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/102r.webp),[102v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/102v.webp)</span>
 
-<span class="series-number">95</span> The same is to be said of intention. If a device is _supposed_ to act as a brake, but in fact, for whatever reasons, does not slow the machine down, then the intention which the device is supposed to serve is not immediately recognizable from it & its mode of operation. If one says “that is a brake, but it does not work”, one is speaking of the intention. – But if it were now the case that whenever the device did not work as a brake a particular person became annoyed, would the intention of the device not be expressed in this mode of operation? No, for one could then say that the lever sometimes operates the brake and sometimes the annoyance? For how is it expressed that that person is annoyed _about_ the lever’s not operating the brake? “Being annoyed that the device does not work in that way” means, once again, something similar to “wishing that it worked in that way”. – And here we have the old problem which we would like to express as follows: “that the thought that p is the case does not presuppose that it is the case; but that, on the other hand, something in the fact must nevertheless be a presupposition for the thought itself (I cannot think that something is red if the colour red does not exist)”. It is the problem of the harmony between world & thought. – One can reply that thoughts are in the same space as what is in doubt & lie against it as the scale lies against what is measured.
+<span class="series-number">95</span> The same is to be said of intention. If a device is _supposed_ to act as a brake, but in fact, for whatever reasons, does not slow the machine down, then the intention which the device is supposed to serve is not immediately recognizable from it & its mode of operation. If one says “that is a brake, but it does not work”, one is speaking of the intention. – But if it were now the case that whenever the device did not work as a brake a particular person became annoyed, would the intention of the device not be expressed in this mode of operation? No, for one could then say that the lever sometimes operates the brake and sometimes the annoyance? For how is it expressed that that person is annoyed _about_ the lever’s not operating the brake? “Being annoyed that the device does not work in that way” means, once again, something similar to “wishing that it worked in that way”. – And here we have the old problem which we would like to express as follows: “that the thought that p is the case does not presuppose that it is the case; but that, on the other hand, something in the fact must nevertheless be a presupposition for <span class="doubt">the thought</span> itself (I cannot think that something is red if the colour red does not exist)”. It is the problem of the harmony between world & thought. – One can reply that thoughts are in the same space as what is in doubt & lie against it as the scale lies against what is measured.
 
-For what I really want to say is: that the wish ‘he should come’ is the wish that it should really be _he_ who should really _come_. And if one wanted a further explanation of this assurance, we would say: “& by ‘he’ I mean this person here, & by ‘come’ I mean this action …”. But these are precisely explanations of grammar, explanations which constitute the language.
+For what I really want to say is: that the wish ‘he should come’ is the wish that it should really be _he_ who should really _come_. And if one wanted a further explanation of this assurance, we would say: “& by ‘he’ I mean this person here, & by ‘come’ I mean this action …”. But these are precisely explanations of grammar, explanations which <span class="doubt">constitute</span> the language.
 
-The sentence “I could not think that something is red if red did not exist” really refers to the mental image of something red, or to the existence of a red sample, _as part of our language_. But of course one cannot say that our language _must_ contain such a sample either. If it does not contain one, it is simply a different language. But one can say & emphasize that it does contain one.
+The sentence “I could not think that something is red if red did not exist” really <span class="doubt">refers</span> to the mental image of something red, or to the existence of a red sample, _as part of our language_. But of course one cannot say that our language _must_ contain such a sample either. If it does not contain one, it is simply a different language. But one can say & emphasize that it does contain one.
 
 ### [Ms-114](/ms-114/#102v.2) <span class="fac">[102v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/102v.webp)</span>
 
@@ -1670,17 +1646,17 @@ _In language_ everything is settled.
 
 ### [Ms-114](/ms-114/#132r.2+132v.1) <span class="fac">[132r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/132r.webp),[132v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/132v.webp)</span>
 
-<span class="series-number">96</span> It somehow seems as if one would never recognize the intention as an _intention_ by viewing it from outside; as if one had to intend it oneself in order to understand it as an act of meaning. But that would mean not regarding it as a phenomenon, not as a fact in itself; but as something intended, – something to which a direction has been given. And what this direction is, we do not know. (It is something the appearance as such lacks.) –
+<span class="series-number">96</span> It somehow seems as if one would never recognize the intention as an _intention_ by viewing it from outside; as if one had to intend it oneself in order to understand it as an act of meaning. But that would mean not regarding it as a phenomenon, not as a <span class="doubt">fact in itself</span>; but as something intended, – something to which a direction has been given. And what this direction is, we do not know. (It is something the appearance as such lacks.) –
 
 This is of course the previous problem again. For the point is that one must be able to tell from the thought that it is the thought that such & such is the case. If one cannot tell this from it (any more than one can tell from stomach pains where they come from), then it is of no logical interest.
 
-My view seems nonsensical if one puts it _like this_: One is supposed to be able to see what someone is thinking about if one opens up his head; how is that possible? The objects he is thinking about are not in his head at all (any more than they are in his thoughts) (!)
+My view seems nonsensical if one puts it _like this_: One is supposed to be able to see what someone is thinking about if one opens up his head; how is that possible? The objects he is thinking about are not in his head at all (any more than they are in his thoughts) <span class="doubt">(!)</span>
 
 One must understand thoughts, intentions, etc. “viewed from outside” as such, _without_ being told anything about the _meaning_ of something. For meaning then simply belongs to the phenomenon of the thought.
 
 ### [Ms-114](/ms-114/#132v.2) <span class="fac">[132v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/132v.webp)</span>
 
-So when one looks at the thought, there can no longer be any question of understanding; for if one sees it, one must recognize it as the thought with this content; there is nothing to interpret. – But that is how it really is when we think; there is no interpreting. –
+So when one looks at the thought, there can no longer be any question of understanding; for if one sees it, one must recognize it as the thought with this content<span class="doubt">;</span> there is nothing to interpret. – But that is how it really is when we think; there is no interpreting. –
 
 ### [Ms-114](/ms-114/#132v.3) <span class="fac">[132v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/132v.webp)</span>
 
@@ -1690,11 +1666,11 @@ So when one looks at the thought, there can no longer be any question of underst
 
 “The intention seen from outside”, that has to do with the question whether a machine could think.
 
-“Whatever phenomenon one saw, it could never be the intention. For the intention must contain what is intended. And every phenomenon would be something complete in itself, unconcerned with anything outside it, lying there dead when one considered it on its own.” And it is analogous when we say: “The will cannot be a phenomenon, for every phenomenon _once again merely happens_, is taken as given by us, but is not something we _do_. The will is not something I see happening; rather, it consists, as it were, in our being in the action; in our being the action.” Look at your arm & move it & you will feel this very strongly: “You do not observe how it moves, you are not having an experience – or not merely an experience – but you are _doing_ something.” You can then tell yourself that you could quite well imagine a case where precisely the same thing happened with your hand, but was observed by you, not willed by you. – But close your eyes & move your arm; you are having an experience then too, after all, & now ask yourself whether you could again imagine having the same experience but without willing it.
+“Whatever phenomenon one saw, it could never be the intention. For the intention must contain what is intended. And every phenomenon would be something complete in itself, unconcerned with anything outside it, lying there dead when one considered it on its own.” And it is analogous when we say: “The will cannot be a phenomenon, for every phenomenon _once again merely happens_, is taken as given by us, but is not something we _do_. The will is not something I see happening; rather, it consists, as it were, in our being in the action; in our being the action.” Look at your arm & move it & you will feel this very strongly: “You do not observe how it moves, you are not having an experience – or not merely an experience – but you are _doing_ something.” You can then tell yourself that you could quite well imagine a case <span class="doubt">where</span> precisely the same thing happened with your hand, but was observed by you, not willed by you. – But close your eyes & move your arm; you are having an experience then too, after all, & now ask yourself whether you could again imagine having the same experience but without willing it.
 
 ### [Ms-114](/ms-114/#133v.2+134r.1) <span class="fac">[133v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/133v.webp),[134r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/134r.webp)</span>
 
-If one wants to distinguish voluntary from involuntary movements & it is said, for example, that voluntary movements of the arm differ from involuntary ones through a feeling of innervation, one is driven to say: “But surely I am not _undergoing_ this experience, I am _doing_ it!” – But in the experience of innervation, can there still be any question of a distinction between undergoing & doing? I would like to say: “When I will, surely nothing happens to me, neither the movement nor a feeling, but I am the agent.” Good, but it is surely the case that you _also_ have experiences when you move your arm voluntarily; for you do _see_ (& feel) it moving, whether or not you adopt an _observing_ attitude towards it. So try distinguishing between _all the experiences_ of acting plus the doing (which is not an experience) & _all_ these experiences without the element of doing. Consider whether you still need this element, or whether it now seems obsolete to you. – And of course you can rightly say that when you do something nothing happens to you; for the phenomena of doing are simply different from those of observing, say, a reflex movement. This becomes clear only when one considers the very different cases of what we call willed actions & what we call unwilled or involuntary processes of our life. (More on this elsewhere.)
+If one wants to distinguish voluntary from involuntary movements & it is <span class="doubt">said</span>, for example, that voluntary movements of the arm differ from involuntary ones through a feeling of innervation, <span class="doubt">one is driven</span> to say: “But surely I am not _undergoing_ this experience, I am _doing_ it!” – But in the experience of innervation, can there still be any question of a distinction between undergoing & doing? I would like to say: “When I will, surely nothing happens to me, neither the movement nor a feeling, but I am the agent.” Good, but it is surely the case that you _also_ have experiences when you move your arm voluntarily; for you do _see_ (& feel) it moving, whether or not you adopt an _observing_ attitude towards it. So try distinguishing between _all the experiences_ of acting plus the doing (which is not an experience) & _all_ these experiences without the element of doing. Consider whether you still need this element, or whether it now seems obsolete to you. – And of course you can rightly say that when you do something nothing happens to you; for the phenomena of doing are simply different from those of observing, say, a reflex movement. This becomes clear only when one considers the very different cases of what we call willed actions & what we call unwilled or involuntary processes of our life. (More on this elsewhere.)
 
 ### [Ms-114](/ms-114/#134r.2+134v.1) <span class="fac">[134r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/134r.webp),[134v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/134v.webp)</span>
 
@@ -1710,9 +1686,9 @@ We could also say that we do not live in the sign language, but rather in the pa
 
 ### [Ms-114](/ms-114/#134v.4+135r.1+135v.1) <span class="fac">[134v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/134v.webp),[135r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/135r.webp),[135v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/135v.webp)</span>
 
-“Only the intended picture reaches up to reality as a scale. Seen from outside, it at once stands there dead & isolated.” It is as if we first looked at a picture in such a way that we live in it & the objects in it surround us as real, & then stepped back & were now outside, seeing the frame & the picture as a painted surface. So, when we intend, the pictures of the intention surround us & we live among them. But when we step out of the intention, they are merely spots on a canvas, without life & without interest for us. (We could also say:) When we intend, we live in the space of the intention, among the shadows of the intention, together with the real things. Imagine us sitting in a darkened cinema & living in the film. Now let the hall be illuminated, but let the play of light on the screen continue. But now we suddenly see it “from outside” as movements of light & dark spots on a screen.
+“Only the intended picture reaches up to reality as a scale. Seen from outside, it at once stands there dead & isolated.” It is as if we first looked at a picture in such a way that we live in it & the objects in it surround us as real, & then stepped back & were now outside, seeing the frame & the picture as a painted surface. So, when we intend, the <span class="doubt">pictures</span> of the intention surround us & we live among them. But when we step out of the intention, they are merely spots on a canvas, without life & without interest for us. (<span class="doubt">We could also say</span>:) When we intend, we live in the space of the intention, among the shadows of the intention, together with the real things. Imagine us sitting in a darkened cinema & living in the film. Now let the hall be illuminated, but let the play of light on the screen continue. But now we suddenly see it “from outside” as movements of light & dark spots on a screen.
 
-(In a dream, it sometimes happens that we first read a story, & suddenly act in it ourselves. And after waking up from a dream it is sometimes as if we have stepped back out of the dream & now see it as an unfamiliar picture before us.) And it also means something to “live in the pages of a book”. This is connected with the fact that our body is entirely irrelevant to the existence of our experience. (Compare with this the remark: When we understand a sentence, it acquires depth for us.)
+(In a dream, it sometimes happens that we first read a story, & <span class="doubt">suddenly</span> act in it ourselves. And after waking up from a dream it is sometimes as if we have stepped back out of the dream & now see it as an unfamiliar picture before us.) And it also means something to “live in the pages of a book”. This is connected with the fact that our body is entirely irrelevant to the existence of our experience. (Compare with this the remark: When we understand a sentence, it acquires depth for us.)
 
 ### [Ms-114](/ms-114/#135v.2) <span class="fac">[135v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/135v.webp)</span>
 
@@ -1720,16 +1696,16 @@ We could also say that we do not live in the sign language, but rather in the pa
 
 ### [Ms-114](/ms-114/#135v.3) <span class="fac">[135v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/135v.webp)</span>
 
-If I look at the imagined symbol “from outside”, I become aware that it _could_ be interpreted in this way or that; if it is a stage in my path of thought, it is a natural stopping place for me & the possibility of interpreting it further does not concern (& trouble) me. – Just as I carry the table, the railway timetable, about with me without being concerned that a table can be interpreted in different ways.
+If I look at the imagined symbol “from outside”, I become aware that it _could_ be interpreted in this way or that; if it is a stage in my path of thought, it is a natural stopping place for me & the possibility of interpreting it further does not concern (& trouble) me. – Just as I <span class="doubt">carry</span> the table, the railway timetable, about with me without being concerned that a table can be interpreted in different ways.
 
 ### [Ms-114](/ms-114/#135v.4+136r.1+136v.1) <span class="fac">[135v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/135v.webp),[136r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/136r.webp),[136v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/136v.webp)</span>
 
-When I spoke of how my mental image must also bear the name of the person depicted if it is to be a portrait, I did not mean that I must imagine him together with his name. For if I say, for instance: “surely I do not merely see a picture before me that looks like N (but perhaps also like other people), but I know, after all, that it is him, that it depicts him”, then I could ask: _when_ do I know this, & what does it mean to know it? But nothing need take place during the imagining that I could call this “knowledge”. Such a thing might take place after the imagining, when I pass from the picture to the name; perhaps I say that I had imagined N, whereas at the time of the imagining nothing characterized it as the imagining of N except perhaps a likeness. Something could precede the imagining which constituted the reference to N. And so interpretation does not accompany the imagining, but lies in the path that leads through the mental image. All this appears clearer if, instead of imagining, one assumes the _drawing_ of a picture.
+When I spoke of how my mental image must also bear the name of the person depicted if it is to be a portrait, I did not mean that I must imagine him together with his name. For if I say, for instance: “surely I do not merely see a picture before me that looks like N (but perhaps also like other people), but I know, after all, that it is him, that it depicts him”, then I could ask: _when_ do I know this, & what does it mean to know it? But nothing need take place during the imagining that I could call this “knowledge”. Such a thing might take place after the imagining, when I pass from the picture to the name; perhaps I say that I had imagined N, whereas at the time of the imagining nothing characterized it as the imagining of N except perhaps a likeness. Something could precede the imagining which constituted the reference to N. And so interpretation does not accompany the imagining, but <span class="doubt">lies in the</span> path that leads through the mental image. All this appears clearer if, instead of imagining, one assumes the _drawing_ of a picture.
 
 ### [Ms-114](/ms-114/#136v.2+137r.1) <span class="fac">[136v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/136v.webp),[137r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/137r.webp)</span>
 
 <span class="series-number">100</span> If I want to describe the process of intention, I feel above all that it can best achieve what it should when it contains a very faithful picture of what it intends. But further, that even that is not enough, because the picture, whatever it is, can be interpreted in different ways; so that this picture again stands isolated. As soon as one considers the picture by itself, it is suddenly dead & it is as if something had been taken away from it that had enlivened it before. It is no thought, no intention & however we think of it as accompanied by articulated or unarticulated processes & by whatever sensations, it remains isolated, does not point from itself to a reality outside itself.\
-Now one says: “Of course, the picture does not intend, but we must intend (something) with it.” But if this intending, meaning (again), is something that happens to the picture, I do not see why it should be bound to a human being. One can also study the process of digestion as a chemical process independently of whether it takes place in a living being. We want to say: “Intending is essentially a mental process, a process of conscious life, not of dead matter.” But what could constitute such a process, other than the specific nature of what goes on – as long as we are talking about a process. And now it seems to us as if no process, of whatever kind, can be the intending. – What we are dissatisfied with here is the grammar of _process_, not the specific nature of _one_ process. – One could say: we would call every process ‘dead’ in this sense!
+Now one says: “Of course, the picture does not intend, but we must intend (<span class="doubt">something</span>) with it.” But if this intending, meaning (<span class="doubt">again</span>), is something <span class="doubt">that happens to the picture</span>, I do not see why it should be bound to a human being. One can also study the process of digestion as a chemical process independently of whether it takes place in a living being. We want to say: “<span class="doubt">Intending</span> is essentially a mental process, a process of conscious life, not of dead matter.” But what could constitute such a process, other than the specific nature of what goes on – as long as we are talking about a process. And now it seems to us as if no process, of whatever kind, can be the intending. – What we are dissatisfied with here is the grammar of _process_, not the specific nature of _one_ process. – One could say: we would call every process ‘dead’ in this sense!
 
 ### [Ms-114](/ms-114/#137r.2) <span class="fac">[137r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/137r.webp)</span>
 
@@ -1739,7 +1715,7 @@ Let us say that the wish that this table were a little higher is the act of my h
 
 “What one means has a _direction_ (a sense) that no mere process has.”
 
-(One could almost say: “what one means _moves_, while every process stands still”.)
+(One could almost say: “what one means _moves_, while every <span class="doubt">process</span> stands still”.)
 
 ### [Ms-114](/ms-114/#137v.2) <span class="fac">[137v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/137v.webp)</span>
 
@@ -1763,11 +1739,11 @@ If one asks: “why do we not take issue with the mere processes when we think, 
 
 ### [Ms-114](/ms-114/#138r.3) <span class="fac">[138r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/138r.webp)</span>
 
-But of course, if you call the picture the wish (e.g. that the table were higher), what you are doing then is comparing the picture with an expression of _language_ & of course it does not correspond to that, unless it is part of a system that can be translated into our language.
+But of course, if you call the picture the wish (<span class="doubt">e.g.</span> that the table were higher), what you are doing then is comparing the picture with an expression of _language_ & of course it does not correspond to that, unless it is part of a system that can be translated into our language.
 
 ### [Ms-114](/ms-114/#138r.4+138v.1) <span class="fac">[138r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/138r.webp),[138v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/138v.webp)</span>
 
-One says: how can this posture of the hand, this picture, be the wish that such & such were the case; it is nothing more than a hand over a table & stands alone & without _sense_! Like a single piece of scenery from a performance of a play that has been left standing alone. It only had life in the play.
+One says: how can this posture of the hand, this picture, be the wish that such & such were the case; it is nothing more than a hand over a table & stands alone & without _sense_! Like a single <span class="doubt">piece of scenery</span> from a performance of a play that has been left standing alone. It only had life in the play.
 
 ### [Ms-114](/ms-114/#138v.2) <span class="fac">[138v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/138v.webp)</span>
 
@@ -1811,11 +1787,11 @@ Someone describes to me what he did when, as he says, he wished the table were 1
 
 ### [Ms-114](/ms-114/#140r.3+140v.1) <span class="fac">[140r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/140r.webp),[140v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/140v.webp)</span>
 
-<span class="series-number">104</span> We say “the sentence is not a mere series of sounds, it is more”; we remember that a Chinese sentence is for us a mere series of sounds, that this simply means that we do not understand it & we say that this is because we have no thought in the case of the Chinese sentence (e.g. the Chinese word for ‘red’ does not produce a red mental image in us). “So what distinguishes the sentence that has sense from mere sounds is the mental process it evokes.” The sentence is like the bit of a key whose individual teeth are so arranged as to move the levers of the mind in a certain way. The sentence, as it were, plays a theme (a thought) on the instrument of the mind. But why should I now assume, besides the systematic play of words, a parallel play of mental elements? It merely adds something of the same kind to language.
+<span class="series-number">104</span> We say “the sentence is not a mere series of sounds, it is more”; we remember that a Chinese sentence is for us a mere series of sounds, that this simply means that we do not understand it & we say that this is because we have no thought in the case of the Chinese sentence (e.g. the Chinese word for ‘red’ does not produce a red mental image in us). “So what distinguishes the sentence that has sense from mere sounds is the mental process it evokes.” The sentence is like the bit of a key whose individual <span class="doubt">teeth</span> are so arranged as to move the levers of the mind in a certain way. The sentence, as it were, plays a theme (a thought) on the instrument of the mind. But why should I now assume, besides the systematic play of words, a parallel play of mental elements? It merely adds something of the same kind to language.
 
 ### [Ms-114](/ms-114/#140v.2+141r.1) <span class="fac">[140v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/140v.webp),[141r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/141r.webp)</span>
 
-Let the sentence be: “N went to Senate House this afternoon”. The sentence is not a mere sound to me; it evokes in me an image, say of a man near Senate House. But the sentence & this image are not merely a sound & a faint image; rather, the sentence has it in itself, so to speak, to evoke this image, but also to have other consequences, & _that_ is its sense. The image seems to be only a faint likeness of this sense, or, let us say, only _one_ view of this sense. – But what do I mean by this; am I not seeing the sentence as a member of a system of consequences?
+Let the sentence be: “N went to Senate House this afternoon”. The sentence is not a mere <span class="doubt">sound</span> to me; it evokes in me an image, say of a man near Senate House. But the sentence & this image are not merely a sound & a faint image; rather, the sentence has it in itself, so to speak, to evoke this image, but also to have other consequences, & _that_ is its sense. The image seems to be only a faint likeness of this sense, or, let us say, only _one_ view of this sense. – But what do I mean by this; am I not seeing the sentence as a member of a system of consequences?
 
 ### [Ms-114](/ms-114/#141r.2) <span class="fac">[141r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/141r.webp)</span>
 
@@ -1837,7 +1813,7 @@ In keeping with the words “I grasp the sense” or “I think the thought of t
 
 ### [Ms-114](/ms-114/#142r.2) <span class="fac">[142r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/142r.webp)</span>
 
-<span class="series-number">105</span> “The thought, this strange being”: but it does not seem strange to us when we think it. It seems strange to us when we say to ourselves that it assembles the objects in the mind, because it is precisely the thought that _this_ person _does that_; it is not a sign or picture, for then I would first have to know again how it is meant; the thought is not something dead, since _for me_ what I think then _really_ happens. Where does this strange way of looking at it come from? What makes one think that the thought, the sentence as thought, contains reality, is that one is ready to pass from it to reality & feels this transition as something already potentially contained in it (when one thinks about it), for we say: “this word _meant him_”. We feel this transition to be legitimate, like the permitted move in a game.
+<span class="series-number">105</span> “The thought, this strange being”: but it does not seem strange to us when we think it. It seems strange to us when we say to ourselves that it assembles the objects in the mind, because it is precisely the thought that _this_ person _does that_; it is not a sign or picture, for then I would first have to know again how it is meant; the thought is not something dead, since _for me_ what I think then _really_ happens. Where does this strange way of looking at it come from? What makes one think that the thought, the sentence as thought, contains reality, is that one is ready to pass from it to reality & feels this transition as something already potentially contained in it (when one thinks about it), for we say: “this word _meant him_”. We feel this transition <span class="doubt">to be</span> legitimate, like the permitted move in a game.
 
 ### [Ms-114](/ms-114/#142r.3+142v.1) <span class="fac">[142r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/142r.webp),[142v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/142v.webp)</span>
 
@@ -1849,7 +1825,7 @@ The thought seems mysterious to us. But not while we are thinking. Nor do we mea
 
 ### [Ms-114](/ms-114/#142v.3) <span class="fac">[142v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/142v.webp)</span>
 
-It seems a strange process to us not when we _look at it_, but when we allow ourselves to be led by language, when we look at what we say about it. We transfer this mystery into the nature of the process. (We interpret the mysteriousness produced by our failure to understand our form of language as the mysteriousness of a process incomprehensible to us.)
+It seems a strange process to us not when we _look at it_, but when we allow ourselves to be led by language, when we look at what we say about it. We transfer this mystery into the nature of the process. (We interpret the mysteriousness <span class="doubt">produced</span> <span class="doubt">by</span> our <span class="doubt">failure to understand</span> our form of language as the mysteriousness of a process incomprehensible to us.)
 
 ### [Ms-114](/ms-114/#143r.1) <span class="fac">[143r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/143r.webp)</span>
 
@@ -1869,7 +1845,7 @@ A thought experiment comes to the same thing as an experiment that one sketches,
 
 ### [Ms-114](/ms-114/#143v.1) <span class="fac">[143v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/143v.webp)</span>
 
-“Only someone who is _convinced_ of it can say that.” How does this conviction help him (with that) when he says it? – Is it then present alongside the spoken expression? (Or is it covered up by it, like a soft tone by a loud one, so that it can, as it were, no longer be heard when it is expressed aloud?) What if someone said: “in order to be able to sing a melody from memory, one must hear it in one’s mind & sing what one hears”?
+“Only someone who is _convinced_ of it can say that.” How does this conviction help him (<span class="doubt">with that</span>) when he says it? – Is it then present alongside the spoken expression? (Or is it covered up by it, like a soft tone by a loud one, so that it can, as it were, no longer be heard when it is expressed aloud?) What if someone said: “in order to be able to sing a melody from memory, one must hear it in one’s mind & sing what one hears”?
 
 ### [Ms-114](/ms-114/#143v.2) <span class="fac">[143v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/143v.webp)</span>
 
@@ -1999,7 +1975,7 @@ But one can also say that what appears as an object of comparison for the senten
 
 <span class="series-number">114</span> The sense of the sentence, the sense of a picture. If we compare the sentence with a picture, then we must consider whether we are comparing it with a portrait (a historical depiction) or with a genre painting. And both comparisons make sense.
 
-(Sentences in works of literature correspond to genre paintings.) “If I look at a genre painting, it ‘tells me something’, even if I do not for a moment believe (imagine) that the people I see in it are real, or that there were real people in this situation.” “It tells me something” can here only mean that I have a certain attitude towards it, see it in a certain way. For what if I asked: “_what_ did it tell me?”
+(Sentences in works of literature correspond to genre paintings.) “If I look at a genre painting, it ‘tells me something’, even if I do not for a moment believe (imagine) that the people I see in it are real, or that there were real people in this situation.” For what if I asked: “_what_ did it tell me?”
 
 Consider the entirely different grammar of the expressions: “this picture depicts people in a village tavern”,
 
@@ -2013,7 +1989,7 @@ Consider the entirely different grammar of the expressions: “this picture depi
 
 Does it tell me, for example, “two people are sitting in a tavern & drinking wine”? Only if this sentence occurs in some form _in addition to the picture_ in the process of understanding. If, for example, when looking at the picture I say to myself: “two people are sitting here etc.” If the picture tells me something in this sense, it tells me _words_. But in what sense does it _explain_ itself with these words? For reality, explaining itself through language is surely a detour. So it is not essential to the picture’s telling me something that words should come to mind at the sight of it. For surely the picture was supposed to be the more direct language.
 
-Here it is important to understand that instead of a picture one could also have looked at a section of physical reality. For the relation we have to a painted table does indeed have its historical origin in our relation to real tables, but the latter does not enter into the former.
+Here it is important to <span class="doubt">understand</span> that instead of a picture one could also have looked at a section of physical reality. For the relation we have to a painted table does indeed have its historical origin in our relation to real tables, but the latter does not enter into the former.
 
 ### [Ms-115](/ms-115/#1.1) <span class="fac">[1\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-115/1.webp)</span>
 
@@ -2043,7 +2019,7 @@ What is the nature of ‘familiarity’? What does it consist in, that a sight i
 
 ### [Ms-115](/ms-115/#4.2) <span class="fac">[4\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-115/4.webp)</span>
 
-Suppose familiarity consists in my recognizing that what I see is a flower. I now say: uttering the words “that is a flower” is the reaction of recognition; but the criterion of recognition is not that I name the object correctly, but that I utter a combination of sounds with a particular experience when I see it. For that the combination of sounds is the correct German word, or a word of an existing language at all, is not contained in the experience of uttering it.
+Suppose familiarity consists in my recognizing that what I see is a flower. I now say: uttering the words “that is a flower” is the reaction of recognition; but the criterion of recognition is not that I name the object correctly, but that I utter a combination of sounds with a particular experience when I see it. For that the combination of sounds is the correct German word, or a word of an existing language at all, is not contained in the <span class="doubt">experience of uttering</span> it.
 
 ### [Ms-115](/ms-115/#5.2) <span class="fac">[5\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-115/5.webp)</span>
 
@@ -2051,11 +2027,11 @@ I want to eliminate everything ‘historical’ from my way of looking at famili
 
 ### [Ms-115](/ms-115/#5.3) <span class="fac">[5\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-115/5.webp)</span>
 
-The multiplicity of familiarity, as I understand it, is thus that of resting in a sight. It might consist in my gaze not wandering restlessly (searchingly) over the object, in my not changing the aspect of what is seen but settling into an aspect & remaining there.
+The multiplicity of familiarity, as I understand it, is thus that of resting in a sight. It might consist in my gaze not wandering restlessly (searchingly) over the object, in my not changing the aspect of what is seen but settling into an aspect <span class="doubt">& remaining there</span>.
 
 ### [Ms-115](/ms-115/#5.4) <span class="fac">[5\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-115/5.webp)</span>
 
-I see a picture of a thick coat & have a feeling of warmth & comfort; I see a picture of a wintry landscape & feel cold. These reactions, one might say, are justified by earlier experience. But we are not concerned now with the history of our experiences & hence not with such a justification either.
+I see a picture of a thick coat & have a feeling of warmth & comfort; I see a picture of a wintry landscape & feel cold. These reactions, one might say, are justified by earlier experience. But we are not concerned <span class="doubt">now</span> with the history of our experiences & hence not with such a justification either.
 
 ### [Ms-115](/ms-115/#6.1) <span class="fac">[6\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-115/6.webp)</span>
 
@@ -2119,11 +2095,11 @@ Here it is easy to get into that dead end of philosophizing where one believes t
 
 ### [Ms-115](/ms-115/#10.3) <span class="fac">[10\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-115/10.webp)</span>
 
-And here one must remember that all the phenomena that now seem so strange to us are quite ordinary ones which, when they occur, do not strike us in the least. They only seem strange to us in the strange light that we now cast upon them when we philosophize.
+And here one must remember that all the phenomena that now seem so strange to us are quite ordinary ones which, when they <span class="doubt">occur</span>, do not strike us in the least. They only seem strange to us in the strange light that we now cast upon them when we philosophize.
 
 ### [Ms-115](/ms-115/#10.4+11.1) <span class="fac">[10\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-115/10.webp),[11\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-115/11.webp)</span>
 
-<span class="series-number">121</span> “The picture tells me itself”, I would like to say. That is, its telling me something consists in its own structure, in _its_ forms & colours. Such a case would be, for example, if “it tells me something” or “it is a picture” meant: it shows some combination of cubes & cylinders.
+<span class="series-number">121</span> “The picture tells me itself”, I would like to say. That is, its telling me something consists in its own structure, in _its_ forms & colours. Such a case would be, for example, if “it tells me something” or “it is a picture” meant: it <span class="doubt">shows</span> some combination of cubes & cylinders.
 
 ### [Ms-115](/ms-115/#11.2) <span class="fac">[11\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-115/11.webp)</span>
 
@@ -2179,7 +2155,7 @@ Let us imagine a picture story told in schematic pictures, so that it is more li
 
 ### [Ms-115](/ms-115/#14.1) <span class="fac">[14\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-115/14.webp)</span>
 
-Let us also remember how we do not first have to translate such pictures [<img class="graphic graphic-inline" src="../graphics/115,14.svg" alt="" style="width:6.700em;height:3.324em;vertical-align:-1.382em">] into realistic ones in order to ‘understand’ them, just as we never translate photographs or the pictures of a film into pictures in colour, although in reality people or plants etc. in black & white would seem indescribably strange & terrible to us. What if we now said: “a picture is something only in a picture language”?
+Let us also remember how we do not first have to translate such pictures [<img class="graphic graphic-inline" src="../graphics/115,14.svg" alt="" style="width:6.700em;height:3.324em;vertical-align:-1.382em">] into realistic ones in order to ‘understand’ them, just as we never translate photographs or the pictures of a film into pictures in colour, although in reality people or plants etc. in black & white would <span class="doubt">seem</span> indescribably strange & terrible to us. What if we now said: “a picture is something only in a picture language”?
 
 ### [Ms-115](/ms-115/#14.2) <span class="fac">[14\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-115/14.webp)</span>
 
@@ -2187,7 +2163,7 @@ A sentence of a narrative gives us the same satisfaction as a picture.
 
 ### [Ms-115](/ms-115/#14.3+15.1) <span class="fac">[14\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-115/14.webp),[15\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-115/15.webp)</span>
 
-<span class="series-number">124</span> We can (on the other hand) imagine a language in whose use the impression that a sign makes on us plays no role; in which there is no understanding in the sense of such an impression. The signs are perhaps transmitted to us in writing, & we can _memorize_ _them_. (That is, the only impression being discussed is the image of the sign.) If it is now a command, then we translate the sign into action according to rules, tables. There is no impression similar to that of a picture at all & one does not write stories in this language. But there is perhaps a kind of light reading consisting in translating certain sequences of signs into bodily movements that form a kind of dance. (Compare the remark about understanding & cipher.)
+<span class="series-number">124</span> We can (<span class="doubt">on the other hand</span>) imagine a language in whose use the impression that a sign makes on us plays no role; in which there is no understanding in the sense of such an impression. The signs are perhaps transmitted to us in writing, & we can _memorize_ _them_. (That is, the only impression being discussed is the image of the sign.) If it is now a command, then we translate the sign into action according to rules, tables. There is no impression similar to that of a picture at all & one does not write stories in this language. But there is perhaps a kind of light reading consisting in translating certain sequences of signs into bodily movements that form a kind of dance. (Compare the remark about understanding & cipher.)
 
 ### [Ms-115](/ms-115/#15.4) <span class="fac">[15\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-115/15.webp)</span>
 
@@ -2239,7 +2215,7 @@ We can look into a human face that we know well without receiving any impression
 
 ### [Ms-115](/ms-115/#19.3) <span class="fac">[19\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-115/19.webp)</span>
 
-Let us imagine that the sight of a face produces a strong impression on us, that it perhaps instils fear in us. Am I then to say: above all, there must be an impression of familiarity; the form of the human face as such must make the impression of familiarity on me; & to this impression is now added that of fear? – Is it not rather the case that what I call the impression of familiarity with the type is a characteristic of every strong impression that a face makes on me? Perhaps the characteristic of definiteness. I did say that the impression of familiarity consisted, for instance, in our resting in a sight, not changing the aspect, & so on.
+Let us imagine that the sight of a face <span class="doubt">produces</span> <span class="doubt">a strong impression on us</span>, that it perhaps instils fear in us. Am I then to say: above all, there must <span class="doubt">be</span> an impression of familiarity; the form of the human face as such must make the impression of familiarity on me; & to this impression is now added that of fear? – Is it not rather the case that what I call the impression of familiarity with the type is a characteristic of every strong impression that a face makes on me? Perhaps the characteristic of definiteness. I did say that the impression of familiarity consisted, for instance, in our resting in a sight, not changing the aspect, & so on.
 
 ### [Ms-115](/ms-115/#19.4+20.1) <span class="fac">[19\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-115/19.webp),[20\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-115/20.webp)</span>
 
@@ -2251,7 +2227,7 @@ What if one said: “imagine this butterfly, exactly as it is, but ugly instead 
 
 ### [Ms-115](/ms-115/#20.3+21.1) <span class="fac">[20\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-115/20.webp),[21\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-115/21.webp)</span>
 
-“It is very difficult to imagine … away”: here it seems as if it were a psychological difficulty, a difficulty of introspection or the like. (This applies to a large area of philosophical problems: think of the problem of the _exact_ reproduction, description, of what is seen in the visual field; of the description of the ever-flowing phenomenon; also of this: “how many raindrops do you see when you look into the rain”.)
+“It is very difficult to imagine … away”: here it seems as if it were a <span class="doubt">psychological difficulty, a difficulty of introspection</span> or the like. (This applies to a large area of philosophical problems: think of the problem of the _exact_ reproduction, description, of what is seen in the visual field; of the description of the ever-flowing phenomenon; also of this: “how many raindrops do you see when you look into the rain”.)
 
 Compare: “It is difficult to _want_ to move this table from a distance”.
 
@@ -2267,11 +2243,11 @@ I say to myself: I shall try to look at a printed German word and see it as if I
 
 ### [Ms-115](/ms-115/#22.2) <span class="fac">[22\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-115/22.webp)</span>
 
-A pictorial representation of the inside of a radio receiver will be a jumble of senseless lines for someone who has no knowledge of such things. But if he has become acquainted with the apparatus & its function, that drawing will be a meaningful picture for him. Now, given a particular physical shape that is currently senseless to me (for example, in a picture), can I at will imagine it as having a sense? That would be like asking: can I imagine an arbitrarily shaped object as an object for use? But for what use? Now, at least, one can methodically think of a class of physical forms as dwellings for animals or people. Another class as weapons. One, for example, as models of landscapes, etc. etc. And here, then, I know how I can give sense to a senseless form.
+A pictorial representation of the inside of a radio receiver will be a jumble of senseless lines for someone who has no knowledge of such things. But if he has become acquainted with the apparatus & its function, that drawing will be a meaningful picture for him. Now, given a particular physical shape that is currently senseless to me (for example, in a picture), can I at will imagine it as having a sense? That would be like asking: can I imagine an arbitrarily shaped object as an object for use? But for what use? Now, at least, one can methodically think of a class of physical forms as dwellings for animals or people. Another class as weapons. One, for example, as models of landscapes, etc. etc. And here, then, I know how I can <span class="doubt">give</span> sense to a senseless form.
 
 ### [Ms-115](/ms-115/#23.1) <span class="fac">[23\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-115/23.webp)</span>
 
-<span class="series-number">128</span> When I say that this face has the expression of mildness, goodness, cowardice, I seem not only to mean that we associate such & such feelings with the sight of the face, but I am tempted to say that the face is an aspect of cowardice, goodness, etc., itself. (Compare, for example, Weininger.) – One can say: I read cowardice into this face (& could also read it into another), but in any case it seems not merely associated with the face, externally connected with it, but fear has the multiplicity of the facial features. And if, for example, the features change a little, we can speak of a corresponding change in the fear. If we were asked: “can you also imagine this face as an expression of courage?”, we would, as it were, not know how to accommodate courage in these features. I might say something like: “I don’t know what it would mean if this face were a courageous face.” But what does the solution to such a question look like? One might say: “Yes, now I understand it; the face is, as it were, indifferent to the external world”. So we have read courage into the face. Courage, one might say, now _fits_ the face again. But _what_ fits _what_ here?
+<span class="series-number">128</span> When I say that this face has the expression of mildness, goodness, cowardice, I seem not only to mean that we associate such & such feelings with the sight of the face, but I am tempted to say that the face is an <span class="doubt">aspect</span> of cowardice, goodness, etc., itself. (Compare, for example, Weininger.) – One can say: I read cowardice into this face (& could also read it into another), but in any case it seems not merely associated with the face, externally connected with it, but fear has the multiplicity of the facial features. And if, for example, the features change a little, we can speak of a corresponding change in the fear. If we were asked: “can you also imagine this face as an expression of courage?”, we would, as it were, not know how to accommodate courage in these features. I might say something like: “I don’t know what it would mean if this face were a courageous face.” But what does the solution to such a question look like? One might say: “Yes, now I understand it; the face is, as it were, indifferent to the external world”. So we have read courage into the face. Courage, one might say, now _fits_ the face again. But _what_ fits _what_ here?
 
 ### [Ms-115](/ms-115/#24.1) <span class="fac">[24\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-115/24.webp)</span>
 
@@ -2283,19 +2259,19 @@ Could different interpretations of a facial expression not consist in my imagini
 
 ### [Ms-115](/ms-115/#27.2) <span class="fac">[27\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-115/27.webp)</span>
 
-This is connected with the contrast between _saying_ & _meaning_. “Every expression can (after all) lie”: But just think what you mean by “lying”. How do you imagine the lie? Do you not set one expression against another? Surely you set against the expression a process which could also be an expression.
+This is connected with the contrast between _saying_ & _meaning_. “Every expression can (<span class="doubt">after all</span>) lie”: But just think what you mean by “lying”. How do you imagine the lie? Do you not set one expression against another? Surely you set against the expression a process which could also be an expression.
 
 ### [Ms-115](/ms-115/#25.2) <span class="fac">[25\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-115/25.webp)</span>
 
-<span class="series-number">129</span> What does it mean: “to _read_ friendliness _into_ the smile”? Perhaps it means that I make a face coordinated in a particular way with the smiling face. I might make my face correspond to the other in such a way that mine exaggerates one or another feature of the other.
+<span class="series-number">129</span> What does it mean: “to _read_ friendliness _into_ the smile”? Perhaps it means that I make a face coordinated in a <span class="doubt">particular</span> way with the smiling face. I might make my face correspond to the other in such a way that mine exaggerates one or another feature of the other.
 
 ### [Ms-115](/ms-115/#25.3+26.1) <span class="fac">[25\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-115/25.webp),[26\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-115/26.webp)</span>
 
-A friendly mouth, a friendly eye. How does one imagine a friendly hand? – Probably open & not clenched into a fist. – And could one imagine a person’s hair colour as an expression of friendliness, or the opposite? But, put in this way, this seems to ask whether we shall _succeed_ in doing so. The question should be: do we want to call something a friendly, or unfriendly, hair colour? If we want to give such words sense, we might imagine a person whose hair turns dark when he gets angry. But we should be reading the angry expression into the dark hair by means of an already formed idea. One can say: the friendly eye, the friendly mouth, the wagging of the dog’s tail are, among other things, primary & independent symbols of friendliness; I mean by this: they are parts of the phenomena that one calls friendliness. If one wants to think of other phenomena as an expression of friendliness, one reads those symbols into them. We say “he puts on a dark look”; perhaps because the eyes are more heavily shaded by the eyebrows; & now we transfer the idea of darkness to the colour of the hair. He puts on dark hair. If one asked me whether I could imagine a chair with a friendly expression, I would certainly want to imagine it above all with a friendly _facial expression_, reading a friendly _face_ into it.
+A friendly mouth, a friendly eye. How does one imagine a friendly hand? – Probably open & not clenched into a fist. – And could one imagine a person’s hair colour as an expression of friendliness, or the opposite? But, put in this way, <span class="doubt">this</span> seems to ask whether we shall _succeed_ in doing so. The question should be: do we want to call something a friendly, or unfriendly, hair colour? If we want to give such words sense, we might imagine a person whose hair turns dark when he gets angry. But we should be reading the angry expression into the dark hair by means of an already formed idea. One can say: the friendly eye, the friendly mouth, the wagging of the dog’s tail are, among other things, primary & independent symbols of friendliness; I mean by this: they are parts of the phenomena that one calls friendliness. If one wants to think of other phenomena as an expression of friendliness, one reads those symbols into them. We say “he puts on a dark look”; perhaps because the eyes are more heavily shaded by the eyebrows; & now we transfer the idea of darkness to the colour of the hair. He puts on dark hair. If one asked me whether I could imagine a chair with a friendly expression, I would certainly want to imagine it above all with a friendly _facial expression_, reading a friendly _face_ into it.
 
 ### [Ms-115](/ms-115/#26.2+27.1) <span class="fac">[26\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-115/26.webp),[27\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-115/27.webp)</span>
 
-I say: “This face (which at first gives an impression of timidity) I can also think of as a courageous one”. _We do not mean_ that I can imagine someone with this face, say, saving another’s life (one can, of course, imagine this for any face). Rather, I am talking about an aspect of the face itself. Nor do I mean that I can imagine this person changing his face into a courageous one, in the ordinary sense; rather, that it can, in a very specific way, change into one. The reinterpretation of a facial expression, however, is comparable to the reinterpretation of a chord in music, when we ‘_hear_’ it now as a transition to one key, now to another. (Compare also the difference between mixed colour and intermediate colour.)
+I say: “This face (which <span class="doubt">at first</span> gives an impression of timidity) I can also think of as a courageous one”. _We do not mean_ that I can imagine someone with this face, say, saving another’s life (one can, of course, imagine this for any face). Rather, I am talking about an aspect of the face itself. Nor do I mean that I can imagine this person changing his face into a courageous one, in the ordinary sense; rather, that it can, in a very specific way, change into one. The reinterpretation of a facial expression, <span class="doubt">however</span>, is comparable to the reinterpretation of a chord in music, when we ‘_hear_’ it now as a transition to one key, now to another. (Compare also the difference between mixed colour and intermediate colour.)
 
 ### [Ms-115](/ms-115/#27.3) <span class="fac">[27\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-115/27.webp)</span>
 
@@ -2319,7 +2295,7 @@ Think of the diversity of what we call “language”. Word-language, picture-la
 
 ### [Ms-115](/ms-115/#29.2) <span class="fac">[29\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-115/29.webp)</span>
 
-When I now speak of the model in the catalogue of my mind, or of the case into which the object fits when it is familiar to me, I want the case to be in my mind, so to speak, as a “form of representation”, so that I cannot say that a model is in my mind which is (really) not there. – The model withdraws, so to speak, into my mind, and is therefore no longer an object for it. But that only means: there was no sense in speaking of a model at all. (The spatial spectacles which we cannot take off.)
+When I now speak of the model in the catalogue of my mind, or of the case into which the object fits when it is familiar to me, I want the case to be in my mind, so to speak, as a “form of representation”, so that I cannot say that a model is in my mind which is (<span class="doubt">really</span>) not there. – The model withdraws, so to speak, into my mind, and is therefore no longer an object for it. But that only means: there was no sense in speaking of a model at all. (The spatial spectacles which we cannot take off.)
 
 ### [Ms-115](/ms-115/#29.3+30.1) <span class="fac">[29\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-115/29.webp),[30\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-115/30.webp)</span>
 
@@ -2327,7 +2303,7 @@ When we speak of familiarity as the object’s fitting into a case, it is not qu
 
 ### [Ms-115](/ms-115/#30.5+31.1) <span class="fac">[30\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-115/30.webp),[31\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-115/31.webp)</span>
 
-It should not really say: “yes, I recognize it, it is a face” but rather: “I recognize it, I see it as a face”. (The word face could here mean for me the mere ornament <img class="graphic graphic-inline" src="../graphics/115,30.svg" alt="" style="width:2.506em;height:2.506em;vertical-align:-0.640em;margin:-0.423em 0 -0.363em"> (without any relation to a human face), and would therefore be on the same level as any other figure familiar to us, for example a swastika.) For the question is: _What_ do I recognize _as what_? For “recognizing a thing as itself” means nothing.
+It should not really say: “yes, I recognize it, it is a face” but rather: “I recognize it, I see it as a face”. (The word face could here mean for me the mere ornament <img class="graphic graphic-inline" src="../graphics/115,30.svg" alt="" style="width:2.506em;height:2.506em;vertical-align:-0.640em;margin:-0.423em 0 -0.363em"> (without any relation to a human face), and would therefore be on the same level as any other figure <span class="doubt">familiar to us</span>, for example a swastika.) For the question is: _What_ do I recognize _as what_? For “recognizing a thing as itself” means nothing.
 
 ### [Ms-115](/ms-115/#31.2) <span class="fac">[31\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-115/31.webp)</span>
 
@@ -2361,11 +2337,11 @@ Incidentally, when I treat the objects around me as familiar, do I think of this
 
 ### [Ms-114](/ms-114/#108v.3) <span class="fac">[108v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/108v.webp)</span>
 
-<span class="series-number">132</span> If one takes it for granted that human beings delight in their imagination, one should consider that this imagination is not like a painted picture or a sculpted model; but a complicated structure made up of heterogeneous components: words, pictures, etc. One will then no longer contrast operating with written – & spoken signs with operating with “mental images” of events.
+<span class="series-number">132</span> If one takes it for granted that human beings delight in their imagination, one should consider that this imagination is not like a painted picture or a sculpted model; but a complicated structure made up of heterogeneous components: words, pictures, etc. One will then no longer contrast operating with written – & spoken signs with operating with “mental images” <span class="doubt">of events</span>.
 
 ### [Ms-114](/ms-114/#108v.4+109r.1) <span class="fac">[108v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/108v.webp),[109r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/109r.webp)</span>
 
-The illustration in a book joins the word, as one related aid joins another. (The ugliness of a person can be repulsive in a picture, in a painting, as in reality, but also in a description, in words.)
+(The ugliness of a person can be repulsive in a picture, in a painting, as in reality, but also in a description, in words.)
 
 ### [Ms-114](/ms-114/#109r.2) <span class="fac">[109r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/109r.webp)</span>
 
@@ -2415,8 +2391,6 @@ I do not call rules of representation conventions when they can be justified by 
 
 ### [Ms-114](/ms-114/#111r.2+111v.1) <span class="fac">[111r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/111r.webp),[111v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/111v.webp)</span>
 
-I do not call rules of representation conventions when they can be justified by the fact that the representation, when it conforms to those rules, agrees with reality. The rules of grammar cannot be justified by a characterization of what is to be represented. For whatever the grammar of this characterization permits, why should the grammar that I am trying to justify not permit as well?
-
 ---
 
 And whatever this justification can say, whatever its grammar permits, – why should the grammar that I am trying to justify not permit as well?
@@ -2425,11 +2399,11 @@ Why should both forms of expression not have the same freedom? And how can what 
 
 ### [Ms-115](/ms-115/#34.3+35.1) <span class="fac">[34\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-115/34.webp),[35\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-115/35.webp)</span>
 
-But can the justification not simply _point_ to reality? In what respect, though, is this pointing a justification? Does it have the multiplicity of a justification? It may, of course, be the cause of our saying this sentence instead of that one. But is there a reason for it? Do we call _that_ “justification”?
+But can the justification not simply _point_ to reality? In what respect, though, is this pointing a justification? Does it have the multiplicity of a justification? It may, of course, be the cause <span class="doubt">of</span> our saying this sentence instead of that one. But is there a reason for it? Do we call _that_ “justification”?
 
 ### [Ms-114](/ms-114/#111v.2+112r.1) <span class="fac">[111v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/111v.webp),[112r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/112r.webp)</span>
 
-No one will deny that studying the nature of the rules of a game must be useful for studying grammatical rules, since there is undoubtedly some similarity. – In general it is better to look at the rules of a game without a preconceived judgement or prejudice about the analogy between grammar & games, & guided only by the sure instinct that there is an affinity here. And here again one should simply report what one sees & not fear that one is thereby undermining a meaningful & correct view; or for that matter wasting one’s time on something superfluous.
+No one will deny that studying the nature of the rules of a game must be useful for studying grammatical rules, since there is undoubtedly some similarity. – In general it is better to look at the rules of a game without a preconceived judgement or prejudice about the analogy between grammar & games, & guided only by the sure instinct that there is an affinity here. And here again one should simply report what one sees & not fear that one is thereby undermining a <span class="doubt">meaningful & correct</span> view; or for that matter wasting one’s time on something superfluous.
 
 ### [Ms-114](/ms-114/#112r.2) <span class="fac">[112r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/112r.webp)</span>
 
@@ -2441,7 +2415,7 @@ One can imagine that a person invents language; that he invents a way of getting
 
 ### [Ms-114](/ms-114/#112v.2) <span class="fac">[112v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/112v.webp)</span>
 
-Can one say that grammar describes language; language, that part of the psychological mechanism by means of which we make a human machine work for us by uttering words, as if by pressing the buttons of a keyboard? Grammar then describes that part of the whole machine. The right language, then, would be the one that brought about the desired activity, the one that worked; a language that did not do this would be like a steam engine constructed according to false principles (so, strictly speaking, not a steam engine).
+Can one say that grammar describes language; language, that part of the psychological mechanism by means of which we make a human machine work for us by uttering words, as if by pressing the buttons of a keyboard? Grammar then describes that part of the whole machine. The right language, then, would be the one that <span class="doubt">brought about</span> the desired activity.
 
 ### [Ms-114](/ms-114/#112v.3+113r.1) <span class="fac">[112v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/112v.webp),[113r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/113r.webp)</span>
 
@@ -2453,7 +2427,7 @@ Suppose I discovered that someone, for example, brings me sugar [Zucker] in resp
 
 ### [Ms-114](/ms-114/#113v.2) <span class="fac">[113v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/113v.webp)</span>
 
-“This is the sign for sugar” does not state an effect of this sign but expresses an intention. That is, it connects the word “sugar” with another expression of the language. I do not use “This is the sign for sugar” analogously to the sentence: “if I press this button I get a lump of sugar”.
+I do not use “This is the sign for sugar” analogously to the sentence: “if I press this button I get a lump of sugar”.
 
 ### [Ms-114](/ms-114/#113v.3+114r.1) <span class="fac">[113v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/113v.webp),[114r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/114r.webp)</span>
 
@@ -2485,7 +2459,7 @@ Language interests me as a phenomenon & not as the means to a specific purpose.
 
 ### [Ms-114](/ms-114/#115r.3+115v.1) <span class="fac">[115r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/115r.webp),[115v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/115v.webp)</span>
 
-To be sure, an ostensive explanation of a word establishes a connection between a word & ‘a thing’ & the purpose of this connection is, say, for the mechanism of which our language is a part to function in a certain way. The explanation can thus bring about proper functioning, like the connection between key & hammer in a piano; but the connection does not consist in the fact that hearing the word now has _the_ effect, even if it perhaps does have this effect because the connection was made (in this way). And it is the connection, not the effect, that determines the meaning.
+To be sure, an ostensive explanation of a word establishes a connection between a word & ‘a thing’ & the purpose of this connection is, say, for the mechanism of which our language is a part to function in a certain way. The explanation can thus bring about proper functioning, like the connection between key & hammer in a piano; but the connection does not consist in the fact that hearing the word now has _the_ effect, even if it perhaps does have this effect because the connection was made (<span class="doubt">in this way</span>). And it is the connection, not the effect, that determines the meaning.
 
 ### [Ms-114](/ms-114/#115v.3) <span class="fac">[115v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/115v.webp)</span>
 
@@ -2493,7 +2467,7 @@ When someone is taught a language, does he learn what has sense & what is nonsen
 
 ### [Ms-114](/ms-114/#115v.4+116r.1) <span class="fac">[115v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/115v.webp),[116r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/116r.webp)</span>
 
-When he learns musical notation, he is taught a kind of grammar. It says: this note corresponds to this key on the piano, the sign # raises a tone, the sign ♮ cancels the effect of #, etc. etc.. If the student asked whether there was a difference between <img class="graphic graphic-inline" src="../graphics/114,115v-1.svg" alt="" style="width:1.275em;height:1.882em;vertical-align:-0.640em;margin:-0.111em 0 -0.051em"> & <img class="graphic graphic-inline" src="../graphics/114,115v-2.svg" alt="" style="width:1.275em;height:2.316em;vertical-align:-0.640em;margin:-0.328em 0 -0.268em"> or what the sign <img class="graphic graphic-inline" src="../graphics/114,115v-3.svg" alt="" style="width:1.275em;height:2.631em;vertical-align:-0.640em;margin:-0.485em 0 -0.425em"> meant, we would tell him that the distance of the note head from the lines does not express anything, etc. These instructions can be understood as serving to turn the student into a machine for playing music (pianola). And so what in the pianola corresponds to the grammar of the language of the music roll is embodied in the construction of the pianola. Insofar as one can read the purpose from the construction, grammar is expressed in the construction. The effect cannot be read from it.
+When he learns musical notation, he is taught a kind of grammar. It says: this note corresponds to this key on the piano, the sign # raises a tone, the sign ♮ cancels the <span class="doubt">effect</span> of #, etc. etc.. If the student asked whether there was a difference between <img class="graphic graphic-inline" src="../graphics/114,115v-1.svg" alt="" style="width:1.275em;height:1.882em;vertical-align:-0.640em;margin:-0.111em 0 -0.051em"> & <img class="graphic graphic-inline" src="../graphics/114,115v-2.svg" alt="" style="width:1.275em;height:2.316em;vertical-align:-0.640em;margin:-0.328em 0 -0.268em"> or what the sign <img class="graphic graphic-inline" src="../graphics/114,115v-3.svg" alt="" style="width:1.275em;height:2.631em;vertical-align:-0.640em;margin:-0.485em 0 -0.425em"> meant, we would tell him that the distance of the note head from the lines does not express anything, etc. These instructions can be understood as serving to turn the student into a machine for playing music (pianola).
 
 ### [Ms-114](/ms-114/#116r.2) <span class="fac">[116r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/116r.webp)</span>
 
@@ -2509,7 +2483,7 @@ Let us imagine that someone explained: “Language is everything by means of whi
 
 ### [Ms-115](/ms-115/#35.2) <span class="fac">[35\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-115/35.webp)</span>
 
-“Language” is a word like “keyboard”. There are machines which contain a keyboard. Now I might, for some reason or other, be interested in forms of keyboards (those in use & others merely invented by me). And inventing a keyboard could mean inventing something that has the desired effect; but it could also mean devising new forms analogous to the old ones in various ways.
+“Language” is a word like “keyboard”. There are machines which <span class="doubt">contain</span> a keyboard. Now I might, for some reason or other, be interested in forms of keyboards (those in use & others merely invented by me). And inventing a keyboard could mean inventing something that has the desired effect; but it could also mean devising new forms analogous to the old ones in various ways.
 
 ### [Ms-114](/ms-114/#116v.3) <span class="fac">[116v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/116v.webp)</span>
 
@@ -2541,7 +2515,7 @@ But one can say: “without the mouth people could not communicate with one anot
 
 ### [Ms-115](/ms-115/#35.4+36.1) <span class="fac">[35\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-115/35.webp),[36\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-115/36.webp)</span>
 
-<span class="series-number">141</span> Is philosophy a creature of word-language? Is word-language a condition for the existence of philosophy? It would be more accurate to ask: is there anything analogous to philosophy outside the domain of our word-languages as well? For philosophy – (that) is the philosophical problems, i.e. the particular individual disquietudes that we call “philosophical problems”. What is _common_ to them extends as far as what is common between different domains of our language. Now consider a particular philosophical problem, say this one: “How is it possible to measure a period of time when (after all) past & future are not present & the present is only a point” –; what is characteristic of it is that a confusion is expressed here in the form of a question which does not acknowledge this confusion. That the questioner is _delivered_ from his problem by a particular change in his way of expressing himself.
+<span class="series-number">141</span> Is philosophy a creature of word-language? Is word-language a condition for the existence of philosophy? It would be more accurate to ask: is there anything analogous to philosophy outside the domain of our word-languages as well? For philosophy – (<span class="doubt">that</span>) is the philosophical problems, i.e. the particular individual disquietudes that we call “philosophical problems”. What is _common_ to them extends as far as what is common between different domains of our language. Now consider a particular philosophical problem, say this one: “How is it possible to measure a period of time when (<span class="doubt">after all</span>) past & future are not present & the present is only a point” –; what is characteristic of it is that a confusion is expressed here in the form of a question which does not acknowledge this confusion. That the questioner is _delivered_ from his problem by a particular change in his way of expressing himself.
 
 ### [Ms-114](/ms-114/#118v.2) <span class="fac">[118v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/118v.webp)</span>
 
@@ -2569,6 +2543,6 @@ can be _derived_ from the sign abbcd; but rather from abbcd and the table
 
 One can now say: grammar _explains_ the meaning of the signs & thereby makes the language pictorial. I can justify the choice of a word by grammar. But that does not mean that I justify, or have to justify, by explanations the words that I use, say, in a description.
 
-### [Ms-114](/ms-114/#120r.2+120v.1) <span class="fac">[120r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/120r.webp),[120v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/120v.webp)</span>
+### [Ms-114](/ms-114/#120r.2+120v.1) <span class="fac">[120r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/120r.webp),[120v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/120v.webp)</span> {.crossed}
 
-We speak rather of the possibility of this justification. And that stands to the case that actually occurs much as a train of thought in which I reason that 12 × 12 = 144 stands to a reproduction of that train of thought in which the multiplication has actually been carried out on paper. We _compare_ the actual process in the use of the sign with one in which a justification is given. We supplement what is actually carried out to form a particular calculus, in order to view it from this particular point of view. This is comparable to the way in which ordinary grammar supplements an elliptical sentence, that is, regards this configuration as an abbreviated _sentence_.
+We speak rather of the possibility of this justification. And that stands to the case that actually occurs much as a train of thought in which I reason that 12 × 12 = 144 stands to a reproduction of that train of thought in which the multiplication has actually been carried out on paper. We _compare_ the actual process in the use of the sign with one in which a justification is given. We supplement what is actually carried out to form a particular calculus, in order to view it from this particular point of view. This is comparable to the way in which <span class="doubt">ordinary</span> grammar supplements an elliptical sentence, that is, regards this configuration as an abbreviated _sentence_.

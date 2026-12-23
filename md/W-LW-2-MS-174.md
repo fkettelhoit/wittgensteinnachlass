@@ -28,7 +28,7 @@ Daß unsre Evidenz das Erlebnis des Andern nur wahrscheinlich macht, das führt 
 
 ### [Ms-174](/ms-174/#2r.4+2v.1) <span class="fac">[2r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/2r.webp),[2v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/2v.webp)</span>
 
-Daß dies Schwankende ein wichtiger Teil unsres Lebens ist. Wie aber kann man dann überhaupt sagen, es sei etwas _Schwankendes_? Woran messe ich sein Schwanken? Nun, es gibt unzählige Gestalten des Lächelns, z.B.. Und Lächeln, welches ein Lächeln ist, & Lächeln, welches keins ist.
+Daß dies Schwankende ein wichtiger Teil unsres Lebens ist. Wie aber kann man dann überhaupt sagen, es sei etwas _Schwankendes_? Woran <span class="doubt">messe</span> ich sein Schwanken? Nun, es gibt unzählige Gestalten des Lächelns, z.B.. Und Lächeln, welches ein Lächeln ist, & Lächeln, welches keins ist.
 
 ### [Ms-174](/ms-174/#2v.2) <span class="fac">[2v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/2v.webp)</span>
 
@@ -84,7 +84,7 @@ Ja, dies könnte sogar unser gewöhnlicher Ausdruck sein: “Sein inneres Gesich
 
 ### [Ms-174](/ms-174/#4v.2) <span class="fac">[4v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/4v.webp)</span>
 
-Erste Frage: Wie weiß man, wie beurteilt man, ob sein inneres Gesicht lächelt? Zweite Frage: Welche Wichtigkeit hat es? – Aber die beiden hängen zusammen. Und man könnte eine _andere_, wenngleich verwandte, Frage so stellen: Welche Wichtigkeit hat sein – _äußeres_ – Lächeln? Denn, ist das innere von Wichtigkeit, so muß es – in einer (etwas) andern Art– auch das äußere sein.
+<span class="doubt">Erste</span> Frage: Wie weiß man, wie beurteilt man, ob sein inneres Gesicht lächelt? Zweite Frage: Welche Wichtigkeit hat es? – Aber die beiden hängen zusammen. Und man könnte eine _andere_, wenngleich verwandte, Frage so stellen: Welche Wichtigkeit hat sein – _äußeres_ – Lächeln? Denn, ist das innere von Wichtigkeit, so muß es – in einer (etwas) andern Art– auch das äußere sein.
 
 ### [Ms-174](/ms-174/#4v.3) <span class="fac">[4v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/4v.webp)</span>
 
@@ -96,7 +96,7 @@ Wenn aber nun Ich weiß, daß er sich gefreut hat” _gewiß nicht_ heißt: Ich 
 
 ### [Ms-174](/ms-174/#5r.3) <span class="fac">[5r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/5r.webp)</span>
 
-Denn das innere Lächeln könnte man sogar zur Not durch ein äußeres ersetzen, & es bliebe (noch immer) die Frage nach der _Bedeutung_ bestehen.
+Denn das innere Lächeln könnte man sogar <span class="doubt">zur Not</span> durch ein äußeres ersetzen, & es bliebe (noch immer) die Frage nach der _Bedeutung_ <span class="doubt">bestehen</span>.
 
 ### [Ms-174](/ms-174/#5v.1) <span class="fac">[5v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/5v.webp)</span>
 
@@ -160,7 +160,7 @@ Ich bin z.B. überzeugt, daß mein Freund sich gefreut hat mich zu sehen. Nun ab
 
 ### [Ms-174](/ms-174/#9v.2) <span class="fac">[9v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/9v.webp)</span>
 
-Es gibt ein ‘warum’, worauf die Antwort keine Vorhersagen zuläßt. So ist es z.B. mit animistischen Erklärungen. Viele von Freuds Erklärungen, oder Göthes in der Farbenlehre sind von dieser Art. Die Erklärung gibt uns eine Analogie. Und nun ist die Erscheinung nicht mehr isoliert, sondern mit andern verknüpft.
+Es gibt ein ‘warum’, worauf die Antwort keine Vorhersagen zuläßt. So ist es z.B. mit animistischen Erklärungen. Viele von Freuds Erklärungen, oder Göthes in der Farbenlehre sind von dieser Art. Die Erklärung <span class="doubt">gibt</span> uns eine Analogie. Und nun ist die Erscheinung nicht mehr isoliert, sondern mit andern verknüpft.
 
 ### [Ms-174](/ms-174/#9v.3+10r.1) <span class="fac">[9v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/9v.webp),[10r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/10r.webp)</span>
 
@@ -188,7 +188,7 @@ Aber heißt denn, kein sicheres Kriterium anerkennen: nie sicher sein, daß der 
 
 ### [Ms-174](/ms-174/#11r.2) <span class="fac">[11r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/11r.webp)</span>
 
-Wie würde es aussehen, wenn Alle Menschen immer über die Gefühle des Andern unsicher wären? Sie würden scheinbar immer etwas zweifelhaft sein, immer etwa eine zweifelhafte Miene oder Gebärde machen, während sie den Andern bemitleiden etc.. – Aber wenn wir nun diese _ständige_ Gebärde weglassen, _weil_ sie ständig ist, welches Benehmen bleibt dann? Etwa ein kühles, oder gleichgültiges nur oberflächliches interessiertes? Aber dann brauchen wir ihr Benehmen wieder nicht als Ausdruck des Zweifelns deuten. – Also heißt es nichts, daß _Alle immer_ ‥‥
+Wie würde es aussehen, wenn Alle Menschen immer über die Gefühle des Andern unsicher wären? Sie würden <span class="doubt">scheinbar</span> immer etwas zweifelhaft sein, immer etwa eine zweifelhafte Miene oder Gebärde machen, während sie den Andern bemitleiden etc.. – Aber wenn wir nun diese _ständige_ Gebärde weglassen, _weil_ sie ständig ist, welches Benehmen bleibt dann? Etwa ein kühles, oder gleichgültiges nur oberflächliches interessiertes? Aber dann brauchen wir ihr Benehmen wieder nicht als Ausdruck des Zweifelns deuten. – Also heißt es nichts, daß _Alle immer_ ‥‥
 
 ### [Ms-174](/ms-174/#11r.3) <span class="fac">[11r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/11r.webp)</span>
 

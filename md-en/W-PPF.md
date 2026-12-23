@@ -30,7 +30,7 @@ And do you want to tell me that he doesn't feel it?! How else would he _know_ it
 
 ### [Ms-144](/ms-144/#1v.3) <span class="fac">[1v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-144/1v.webp)</span>
 
-For consider the sensations evoked by the _gestures_ of dread: the words “I dread it” are also a gesture of that kind; & when I hear & feel them as I say them, that belongs to those other sensations. Why should the unspoken gesture be the basis for the spoken one?
+For consider the sensations evoked by the _gestures_ of dread<span class="doubt">:</span> the words “I dread it” are also a gesture of that kind; & when I hear & feel them as I say them, that belongs to those other sensations. Why should the unspoken gesture be the basis for the spoken one?
 
 ### [Ms-144](/ms-144/#4r.1) <span class="fac">[4r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-144/4r.webp)</span>
 
@@ -146,7 +146,7 @@ Does an assumption not exist where a doubt exists? And the doubt may be complete
 
 ### [Ms-144](/ms-144/#9r.3) <span class="fac">[9r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-144/9r.webp)</span>
 
-Here it is like the relationship: physical object & sense impressions. We have (here) _two_ language-games, & their relationships to each other are of a complicated kind. – If one wants to reduce these relationships to a _simple_ formula, one goes wrong.
+Here it is like the relationship: physical object & sense impressions. We have (<span class="doubt">here</span>) _two_ language-games, & their relationships to each other are of a complicated kind. – If one wants to reduce these relationships to a _simple_ formula, one goes wrong.
 
 ### [Ms-144](/ms-144/#10r.1) <span class="fac">[10r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-144/10r.webp)</span>
 
@@ -154,7 +154,7 @@ Here it is like the relationship: physical object & sense impressions. We have (
 
 ### [Ms-144](/ms-144/#10r.2) <span class="fac">[10r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-144/10r.webp)</span>
 
-What would we say to someone who told us that for _him_, understanding is an inner process? – – What would we say to him if he said that for him, the ability to play chess is an inner process? – That nothing that happens in him interests us if we want to know whether he can play chess. – And if he now replies that it does interest us: – namely, whether he can play chess – then we would have to point him to the criteria that would prove his ability to us, & on the other hand, to the criteria of ‘inner states’. Even if someone could do such & such only when, & only for as long as, he felt something in particular, the feeling would not be the ability.
+What would we say to someone who told us that for _him_, understanding is an inner process? – – What would we say to him if he said that for him, the ability to play chess is an inner process? – That nothing that happens in him interests us if we want to know whether he can play chess. – And if he now replies that it does interest us: – namely, whether he can play chess – then we would have to point him to the criteria that would prove his ability to us, & on the other hand, to the criteria of ‘inner states’. Even if someone <span class="doubt">could do such & such</span> only when, & only for as long as, he felt something in particular, the feeling would not be the ability.
 
 ### [Ms-144](/ms-144/#10v.1) <span class="fac">[10v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-144/10v.webp)</span>
 
@@ -234,7 +234,7 @@ The evolution of higher animals & of man & the awakening of consciousness at a c
 
 ### [Ms-144](/ms-144/#15r.1) <span class="fac">[15r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-144/15r.webp)</span>
 
-<span class="series-number">viii</span> “My kinaesthetic sensations inform me about the movements & positions of my limbs.” I let my index finger make a slight swinging movement of small amplitude. I hardly feel it, or not at all. Perhaps a little in the fingertip as a slight tension. (Not at all in the joint.) And does this sensation inform me about the movement? – for I can describe it precisely.
+<span class="series-number">viii</span> “My kinaesthetic sensations inform me about the movements & positions of my limbs.” I let my index finger make a slight swinging movement of small amplitude. I hardly feel it, or not at all. Perhaps a little in the fingertip as a slight tension. (Not at all in the joint.) And does this sensation inform me about the movement? – for I can describe <span class="doubt">it</span> precisely.
 
 ### [Ms-144](/ms-144/#15r.2) <span class="fac">[15r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-144/15r.webp)</span>
 
@@ -845,7 +845,7 @@ The duck-rabbit. One wonders: How is it possible that the eye, this _point_, gaz
 
 ### [Ms-144](/ms-144/#34v.2) <span class="fac">[34v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-144/34v.webp)</span>
 
-(I am not striving for completeness with all these examples. Not a classification of psychological concepts. They are only intended to enable the reader to deal with conceptual confusions for himself.)
+(I am not striving for completeness with all these examples. Not a classification of psychological concepts. They are only intended to enable the reader to deal with conceptual <span class="doubt">confusions</span> for himself.)
 
 ### [Ms-144](/ms-144/#34v.3) <span class="fac">[34v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-144/34v.webp)</span>
 

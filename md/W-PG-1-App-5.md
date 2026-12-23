@@ -12,13 +12,13 @@
 
 _Ist die Zeit den Sätzen wesentlich? Vergleich von: Zeit und Wahrheitsfunktionen._
 
-### [Ts-213](/ts-213/#113r.3) <span class="fac">[113r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/113r.webp)</span>
+### [Ts-213](/ts-213/#113r.3) <span class="fac">[113r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/113r.webp)</span> {.crossed}
 
-Die Grammatik, wenn sie in der Form eines Buches uns vorläge, bestünde nicht aus einer Reihe bloß nebengeordneter Artikel, sondern würde eine andere Struktur zeigen. Und in dieser müßte man – wenn ich Recht habe – auch den Unterschied zwischen Phänomenologischem und Nicht-Phänomenologischem sehen. Es wäre da etwa ein Kapitel von den Farben, worin der Gebrauch der Farbwörter geregelt wäre; aber dem vergleichbar wäre nicht, was über die Wörter “nicht”, “oder”, etc. (die “logischen Konstanten”) in der Grammatik gesagt würde. Es würde z.B. aus den Regeln hervorgehen, daß diese letzteren Wörter in jedem Satz anzuwenden seien (nicht aber die Farbwörter). Und dieses “jedem” hätte nicht den Charakter einer erfahrungsmäßigen Allgemeinheit; sondern der _inappellablen_ Allgemeinheit einer obersten Spielregel. Es scheint mir ähnlich, wie das Schachspiel wohl ohne gewisse Figuren zu spielen (oder doch fortzusetzen) ist, aber nie ohne das Schachbrett. [Das ist nicht wahr, man könnte ganz gut mit einem Teil des Brettes auskommen.]
+Die Grammatik, wenn sie in der Form eines Buches uns vorläge, bestünde nicht aus einer Reihe bloß nebengeordneter Artikel, sondern würde eine andere Struktur zeigen. Und in dieser müßte man – wenn ich Recht habe – auch den Unterschied zwischen Phänomenologischem und Nicht-Phänomenologischem sehen. Es wäre da etwa ein Kapitel von den Farben, worin der Gebrauch der Farbwörter geregelt wäre; aber dem vergleichbar wäre nicht, was über die Wörter “nicht”, “oder”, etc. (die “logischen Konstanten”) in der Grammatik gesagt würde. Es würde z.B. aus den Regeln hervorgehen, daß diese letzteren Wörter in jedem Satz anzuwenden seien (nicht aber die Farbwörter). Und dieses “jedem” hätte nicht den Charakter einer erfahrungsmäßigen Allgemeinheit; sondern der <span class="doubt">inappellablen</span> Allgemeinheit einer obersten Spielregel. Es scheint mir ähnlich, wie das Schachspiel wohl ohne gewisse Figuren zu spielen (oder doch fortzusetzen) ist, aber nie ohne das Schachbrett. [Das ist nicht wahr, man könnte ganz gut mit einem Teil des Brettes auskommen.]
 
 ### [Ts-213](/ts-213/#113r.4+114r.1) <span class="fac">[113r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/113r.webp),[114r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/114r.webp)</span>
 
-Wie offenbart sich die Zeitlichkeit der Tatsachen, wie drückt sie sich aus, als dadurch, daß gewisse Ausdrücke in _unsern_ Sätzen vorkommen müssen. D.h.: Wie drückt sich die Zeitlichkeit der Tatsachen aus, als grammatisch?
+Wie offenbart sich die Zeitlichkeit der Tatsachen, wie drückt sie sich aus, als dadurch, daß gewisse Ausdrücke in <span class="doubt">unsern</span> Sätzen vorkommen müssen. D.h.: Wie drückt sich die Zeitlichkeit der Tatsachen aus, als grammatisch?
 
 “Zeitlichkeit” damit ist nicht gemeint daß ich um 5 <sup>h</sup> komme sondern daß ich irgendwann komme d.h. daß mein Satz die Struktur hat, die er hat.
 
@@ -36,11 +36,11 @@ Konnte man auch so fragen: “Woher kommt es daß man alle Erfahrungstatsachen m
 
 ### [Ts-213](/ts-213/#114r.5) <span class="fac">[114r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/114r.webp)</span>
 
-Jene zweifache Art der Allgemeinheit wäre so seltsam, wie wenn von zwei Regeln eines Spiels, die beide gleich ausnahmslos gelten, die eine als die fundamentalere angesprochen würde. Als könnte man also _fragen_, ob der König oder das Schachbrett für das Schachspiel essentieller wäre. Welches von beiden das Wesentlichere, welches das Zufälligere wäre.
+Jene zweifache Art der Allgemeinheit wäre so seltsam, wie wenn von zwei Regeln eines Spiels, die beide gleich ausnahmslos gelten, die eine als die fundamentalere angesprochen würde. Als könnte man also <span class="doubt">fragen</span>, ob der König oder das Schachbrett für das Schachspiel essentieller wäre. Welches von beiden das Wesentlichere, welches das Zufälligere wäre.
 
-### [Ts-213](/ts-213/#115r.1) <span class="fac">[115r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/115r.webp)</span>
+### [Ts-213](/ts-213/#115r.1) <span class="fac">[115r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/115r.webp)</span> {.crossed}
 
-Zum mindesten scheint eine Frage berechtigt: Wenn ich die Grammatik aufgeschrieben hätte und die verschiedenen Kapitel, über die Farbwörter, etc. etc. der Reihe nach da stünden, wie Regeln über alle die Figuren des Schachspiels, wie wüßte ich dann, daß dies nun _alle_ Kapitel sind? Und wenn sich nun in allen vorhandenen Kapiteln eine gemeinsame Eigentümlichkeit findet, so haben wir es _hier scheinbar_ mit einer logischen Allgemeinheit, aber keiner wesentlichen, d.h. voraussehbaren Allgemeinheit, zu tun. Man kann aber doch nicht sagen, daß die Tatsache, daß das Schachspiel mit 16 Figuren gespielt wird, ihm weniger wesentlich ist, als, daß es auf dem Schachbrett gespielt wird.
+Zum mindesten scheint eine Frage berechtigt: Wenn ich die Grammatik aufgeschrieben hätte und die verschiedenen Kapitel, über die Farbwörter, etc. etc. der Reihe nach da stünden, wie Regeln über alle die Figuren des Schachspiels, wie wüßte ich dann, daß dies nun _alle_ Kapitel sind? Und wenn sich nun in allen vorhandenen Kapiteln eine gemeinsame Eigentümlichkeit findet, so haben wir es <span class="doubt">hier scheinbar</span> mit einer logischen Allgemeinheit, aber keiner wesentlichen, d.h. voraussehbaren Allgemeinheit, zu tun. Man kann aber doch nicht sagen, daß die Tatsache, daß das Schachspiel mit 16 Figuren gespielt wird, ihm weniger wesentlich ist, als, daß es auf dem Schachbrett gespielt wird.
 
 ### [Ts-213](/ts-213/#115r.2) <span class="fac">[115r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/115r.webp)</span>
 
@@ -52,15 +52,15 @@ Es kommt mir so vor, als wäre die Gegenwart, wie sie in dem Satz “der Himmel 
 
 ### [Ts-213](/ts-213/#113r.2) <span class="fac">[113r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/113r.webp)</span>
 
-Tritt die Zeit in ein Landschaftsbild ein? oder in ein Stilleben? Literatur die aus Landschaftsschilderungen besteht.
+Tritt die Zeit in ein Landschaftsbild ein<span class="doubt">?</span> oder in ein Stilleben? Literatur die aus Landschaftsschilderungen besteht.
 
 ### [Ts-213](/ts-213/#115r.4) <span class="fac">[115r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/115r.webp)</span>
 
-Es ist merkwürdig, daß die Zeit, von der ich hier rede, nicht die im physikalischen Sinne ist. Es handelt sich hier nicht um eine Zeitmessung. Und es ist verdächtig, daß etwas, was mit einer solchen Messung nichts zu tun hat, in den Sätzen eine _ähnliche_ Rolle spielen soll, wie die physikalische Zeit in den Hypothesen der Physik.
+Es ist merkwürdig, daß die Zeit, von der ich hier rede, nicht die im physikalischen Sinne ist. Es handelt sich hier nicht um eine Zeitmessung. Und es ist verdächtig, daß etwas, was mit einer solchen Messung nichts zu tun hat, in den Sätzen eine <span class="doubt">ähnliche</span> Rolle spielen soll, wie die physikalische Zeit in den Hypothesen der Physik.
 
 ### [Ts-213](/ts-213/#116r.1) <span class="fac">[116r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/116r.webp)</span>
 
-Diskutiere: Der Unterschied zwischen der Logik des Inhalts und der Logik der Satzform überhaupt. Das eine erscheint gleichsam bunt, das andere _matt_. Das eine scheint von dem zu handeln, was das Bild darstellt, das andere wie der Rahmen des Bildes ein Charakteristikum der Bildform zu sein.
+Diskutiere: Der Unterschied zwischen der Logik des Inhalts und der Logik der Satzform überhaupt. Das eine erscheint gleichsam bunt, das andere <span class="doubt">matt</span>. Das eine scheint von dem zu handeln, was das Bild darstellt, das andere wie der Rahmen des Bildes ein Charakteristikum der Bildform zu sein.
 
 ### [Ts-213](/ts-213/#116r.2) <span class="fac">[116r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/116r.webp)</span>
 

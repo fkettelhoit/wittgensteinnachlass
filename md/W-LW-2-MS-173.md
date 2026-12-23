@@ -102,7 +102,7 @@ Ja. Das _Wesen_ ist nicht etwas, was aufgezeigt werden kann, es kann nur in sein
 
 ### [Ms-173](/ms-173/#37r.3+37v.1) <span class="fac">[37r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/37r.webp),[37v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/37v.webp)</span>
 
-Aber spricht dagegen nicht ein Vorurteil? Wir können freilich die _Eigenschaften_ des Tintenfasses nach & nach aufzählen, aber sein _Wesen_, muß es nicht ein für allemal feststehen, ist es uns nicht eben mit diesem Gegenstand den wir vor uns haben, gegeben? Was wir da vor uns haben, ist doch nicht der ‘Gebrauch eines Wortes’! Freilich nicht; aber der Begriff ‘Tintenfaß’, der doch hier notwendig ist, steht nicht greifbar vor uns, noch trägt, was vor uns steht, diesen Begriff in sich. Und um ihn darzustellen genügt es nicht Einem ein Tintenfaß in die Hand zu geben. Und das nicht, weil der Mensch zu begriffsstützig ist, den Begriff aus dem Gegenstand heraus zu lesen.
+Aber spricht dagegen nicht ein Vorurteil? Wir können freilich die _Eigenschaften_ des Tintenfasses nach & nach aufzählen, aber sein _Wesen_, muß es nicht ein für allemal feststehen, ist es uns nicht eben mit diesem Gegenstand den wir vor uns haben, gegeben? Was wir da vor uns haben, ist doch nicht der ‘Gebrauch eines Wortes’! Freilich nicht; aber der Begriff ‘Tintenfaß’, <span class="doubt">der doch hier notwendig ist</span>, steht nicht greifbar vor uns, noch trägt, was vor uns steht, diesen Begriff in sich. Und um ihn darzustellen genügt es nicht Einem ein Tintenfaß in die Hand zu geben. Und das nicht, weil der Mensch zu begriffsstützig ist, den Begriff aus dem Gegenstand heraus zu lesen.
 
 ### [Ms-173](/ms-173/#37v.2+38r.1) <span class="fac">[37v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/37v.webp),[38r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/38r.webp)</span>
 
@@ -110,7 +110,7 @@ Ich kann Einem einen Gegenstand zeigen, weil seine _Farbe_ auffallend ist & ich 
 
 ### [Ms-173](/ms-173/#38r.2) <span class="fac">[38r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/38r.webp)</span>
 
-Ja, er mag beim Anblick des Gegenstands staunen, daß er aber ‘über die Farbe staunt’, daß die Farbe der _Grund_ des Staunens, & nicht etwa bloß die _Ursache_ seines Erlebnisses ist, dazu braucht er den Begriff der Farbe, nicht nur das Sehen.
+Ja, er mag beim Anblick des Gegenstands staunen, daß er aber ‘über die Farbe staunt’, daß die Farbe der _Grund_ des Staunens, & nicht etwa bloß die _Ursache_ <span class="doubt">seines Erlebnisses</span> ist, dazu braucht er den Begriff der Farbe, nicht nur das Sehen.
 
 ### [Ms-173](/ms-173/#38r.3) <span class="fac">[38r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/38r.webp)</span>
 
@@ -280,7 +280,7 @@ Wenn Menschen sich so benehmen, daß wir Verstellung vermuten möchten, aber die
 
 ### [Ms-173](/ms-173/#88r.4+88v.1) <span class="fac">[88r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/88r.webp),[88v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/88v.webp)</span>
 
-Wir könnten gewisse Leute auf der Bühne darstellen & ihnen Selbstgespräche (asides) in ihren Mund legen, die sie natürlich im wirklichen Leben nicht aussprachen, die aber doch ihren Gedanken entsprächen. Fremdartige Menschen aber könnten wir so nicht darstellen. Selbst, wenn wir ihre Handlungen voraussehen könnten, könnten wir ihnen keine passenden Selbstgespräche in den Mund legen. Und doch ist auch in dieser Betrachtungsweise etwas Falsches. Denn Einer könnte, während er handelt, wirklich etwas zu sich selbst sagen, & dies könnte einfach ganz konventionell sein.
+Wir könnten gewisse Leute auf der Bühne darstellen & ihnen Selbstgespräche (asides) in ihren Mund legen, die sie natürlich im wirklichen Leben nicht aussprachen, die aber doch ihren Gedanken entsprächen. Fremdartige Menschen aber könnten wir so nicht darstellen. Selbst, wenn wir ihre Handlungen voraussehen könnten, könnten wir ihnen keine <span class="doubt">passenden</span> Selbstgespräche in den Mund legen. Und doch ist auch in dieser Betrachtungsweise etwas Falsches. Denn Einer könnte, während er handelt, wirklich etwas zu sich selbst sagen, & dies könnte einfach ganz konventionell sein.
 
 ### [Ms-173](/ms-173/#88v.2) <span class="fac">[88v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/88v.webp)</span>
 
@@ -348,7 +348,7 @@ Was ist eigentlich die ‘Welt des Bewußtseins’? – Was in meinem Bewußtsei
 
 ### [Ms-173](/ms-173/#93r.2) <span class="fac">[93r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/93r.webp)</span>
 
-Ich beobachte diesen Fleck. “Jetzt ist er _so_” – dabei zeige ich etwa auf ein Bild. Ich mag ständig das gleiche _beobachten_, & mag dabei gleichbleiben, oder _sich_ verändern. Was ich beobachte & was ich sehe hat nicht die gleiche (Art der) Identität. Denn die Worte “dieser Fleck” z.B. lassen die (Art der) Identität, die ich meine, nicht erkennen.
+Ich beobachte diesen Fleck. “Jetzt ist er _so_” – dabei zeige ich etwa auf ein Bild. Ich mag ständig das gleiche _beobachten_, & mag dabei gleichbleiben, oder _sich_ verändern. Was ich beobachte & was ich sehe hat nicht die gleiche <span class="doubt">(Art der)</span> Identität. Denn die Worte “dieser Fleck” z.B. lassen die <span class="doubt">(Art der)</span> Identität, die ich meine, nicht erkennen.
 
 ### [Ms-173](/ms-173/#93r.3+93v.1+94r.1) <span class="fac">[93r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/93r.webp),[93v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/93v.webp),[94r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/94r.webp)</span>
 
@@ -386,11 +386,11 @@ Beobachten ist nicht das gleiche wie betrachten, oder anblicken. “Betrachte di
 
 Man sagt etwa: “Betrachte diese Farbe für einige Zeit”. Das tut man aber nicht, um mehr zu _sehen_, als man auf den ersten Blick gesehen hätte.
 
-### [Ms-173](/ms-173/#96v.2) <span class="fac">[96v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/96v.webp)</span>
+### [Ms-173](/ms-173/#96v.2) <span class="fac">[96v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/96v.webp)</span> {.crossed}
 
 Könnte in einer “Psychologie” der Satz stehen: “Es gibt Menschen, welche _sehen_”? Nun, wäre das falsch? – Aber wem wird hier etwas mitgeteilt? (Und ich meine nicht nur: was mitgeteilt wird, sei schon längst bekannt.)
 
-### [Ms-173](/ms-173/#96v.3) <span class="fac">[96v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/96v.webp)</span>
+### [Ms-173](/ms-173/#96v.3) <span class="fac">[96v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/96v.webp)</span> {.crossed}
 
 Ist mir bekannt, daß ich sehe?
 
@@ -398,7 +398,7 @@ Ist mir bekannt, daß ich sehe?
 
 Man könnte sagen wollen: Wenn es solche Menschen nicht gäbe, so auch den Begriff des _Sehens_ nicht. – Aber könnten nicht Marsbewohner so etwas sagen? Sie haben etwa durch Zufall zuerst lauter Blinde bei uns kennen gelernt.
 
-### [Ms-173](/ms-173/#97r.1) <span class="fac">[97r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/97r.webp)</span>
+### [Ms-173](/ms-173/#97r.1) <span class="fac">[97r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/97r.webp)</span> {.crossed}
 
 Und wie kann es unsinnig sein, zu sagen “Es gibt Menschen, welche sehen”, wenn es nicht unsinnig ist, zu sagen, es gibt Menschen, welche blind sind? Aber der Sinn des Satzes “Es gibt Menschen, welche sehen” d.h. seine mögliche Verwendung ist jedenfalls nicht sogleich klar.
 
@@ -426,7 +426,7 @@ Damit, daß ein Satz von der Form einer Mitteilung eine Verwendung hat, ist noch
 
 Kann der Psychologe mir mitteilen, was Sehen ist? Was _nennt_ man “mitteilen, was Sehen ist”? Nicht der Psychologe lehrt mich den Gebrauch des Wortes “sehen”.
 
-### [Ms-173](/ms-173/#98r.3) <span class="fac">[98r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/98r.webp)</span>
+### [Ms-173](/ms-173/#98r.3) <span class="fac">[98r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/98r.webp)</span> {.crossed}
 
 Wenn der Psychologe sagt: “Es gibt Menschen, welche sehen”, so können wir ihn fragen: “Und was nennst Du “Menschen, welche sehen””. Darauf wäre die Antwort von der Art “Menschen, die unter den & den Umständen so & so reagieren, sich so & so benehmen”. “sehen” wäre ein Fachwort des Psychologen, das er uns erklärt. Sehen ist dann etwas was er an den Menschen beobachtet hat.
 

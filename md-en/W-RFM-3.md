@@ -16,7 +16,7 @@
 
 ### [Ms-122](/ms-122/#5v.2+6r.1+6v.1) <span class="fac">[5v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/5v.webp),[6r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/6r.webp),[6v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/6v.webp)</span>
 
-It must be easy to write down _exactly_ this proof again. This is the advantage of the written proof over the drawn proof. The latter has often been misunderstood in its essence. The drawing of a Euclidean proof can be inaccurate in the sense that the lines are not straight, the circular arcs are not exactly circular, etc. etc. & yet the drawing is an exact proof & this shows that this drawing does not – for example – demonstrate that such a construction results in a polygon with 5 sides of equal length, that it proves a theorem of geometry, not one about the properties of paper, compass, ruler & pencil.
+It must be easy to write down _exactly_ this proof again. This is the advantage of the written proof over the drawn proof. The latter has often been misunderstood <span class="doubt">in its essence</span>. The drawing of a Euclidean proof can be inaccurate in the sense that the lines are not straight, the circular arcs are not exactly circular, etc. etc. & yet the drawing is an exact proof & this shows that this drawing does not – for example – demonstrate that such a construction results in a polygon with 5 sides of equal length, that it proves a theorem of geometry, not one about the properties of paper, compass, ruler & pencil.
 
 ### [Ms-122](/ms-122/#6v.3+7r.1) <span class="fac">[6v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/6v.webp),[7r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/7r.webp)</span>
 
@@ -42,11 +42,11 @@ One can also perform this multiplication in the Russellian calculus, only in a d
 
 ### [Ms-122](/ms-122/#8v.2+9r.1) <span class="fac">[8v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/8v.webp),[9r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/9r.webp)</span>
 
-Let us now imagine the cardinal numbers defined as 1, 1 + 1, (1 + 1) + 1, ((1 + 1) + 1) + 1, and so on. You say that the definitions that introduce the digits of the decimal system serve only for convenience; one could also perform the calculation 703000 × 40000101 in that lengthy notation. But is that true? – “Of course it is true! I can write down, construct, a calculation in that notation that corresponds to the calculation in decimal notation.” – But how do I know that it corresponds to it? – Well, because I have derived it from the other one according to a certain method. – But if I look at it again after half an hour, couldn’t it have changed? After all, it is not surveyable.
+Let us now imagine the cardinal numbers defined as 1, 1 + 1, (1 + 1) + 1, ((1 + 1) + 1) + 1, and so on. You say that the definitions that introduce the digits of the decimal system serve only for convenience; one could also perform the calculation 703000 × 40000101 in that lengthy notation. But is that true? – “Of course it is true! I can write down, construct, a calculation in <span class="doubt">that</span> notation that corresponds to the calculation in decimal notation.” – But how do I know that it corresponds to it? – Well, because I have derived it from the other one according to a certain method. – But if I look at it again after half an hour, couldn’t it have changed? After all, it is not surveyable<span class="doubt">.</span>
 
 ### [Ms-122](/ms-122/#9r.2) <span class="fac">[9r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/9r.webp)</span>
 
-Now I ask: could we also be convinced of the truth of the sentence 7034174 + 6594321 = 13628495 by a proof that is carried out in the first notation? – Is there such a proof of this sentence? – The answer is: no.
+Now I ask: could we also be convinced of the truth of the sentence 7034174 + 6594321 = 13628495 by a proof that <span class="doubt">is</span> carried out in the first notation? – Is there such a proof of this sentence? – The answer is: no.
 
 ### [Ms-122](/ms-122/#11r.2) <span class="fac">[11r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/11r.webp)</span>
 
@@ -56,7 +56,7 @@ Now I ask: could we also be convinced of the truth of the sentence 7034174 + 659
 
 30.10.1939
 
-Suppose we prove, using Russell's method, that (∃a‥‥․g) ‥‥ (∃a‥‥․i) ⊃ (∃a‥‥․s) is a tautology; could we now express our result by saying that g + i = s? This does, however, presuppose that I can take the three segments of the alphabet as representatives of the proof. But does Russell's proof show this? Surely, I could also have carried out Russell's proof with groups of signs in the parentheses whose order would have had nothing characteristic about it for me, so that it would not have been possible to represent a group of signs in parentheses by its last member.
+Suppose we prove, using Russell's method, that (∃a‥‥․g) ‥‥ (∃a‥‥․i) ⊃ (∃a‥‥․s) is a tautology; could we now express our result <span class="doubt">by saying</span> that g + i = s? This does, however, presuppose that I can take the three segments of the alphabet as representatives of the proof. But does Russell's proof show this? Surely, I could also have carried out Russell's proof with groups of signs in the parentheses whose order would have had nothing characteristic about it for me, so that it would not have been possible to represent a group of signs in parentheses by its last member.
 
 ### [Ms-122](/ms-122/#11v.2+12r.1) <span class="fac">[11v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/11v.webp),[12r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/12r.webp)</span>
 
@@ -70,7 +70,7 @@ Russell, therefore, teaches us a different calculus to get from 2 and 3 to 5; & 
 
 ### [Ms-122](/ms-122/#12v.2+13r.1) <span class="fac">[12v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/12v.webp),[13r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/13r.webp)</span>
 
-The _application_ of calculation must take care of itself. And this is what is right about ‘formalism’. The reduction of arithmetic to symbolic logic is supposed to show the application of arithmetic; as it were, the fitting by which arithmetic sits on its application. It is as if one were first shown a trumpet without the mouthpiece – & then the mouthpiece, which shows us how a trumpet is used, how it is blown. But the fitting that Russell gives us is, on the one hand, too narrow, and on the other hand, too wide; too general and too specific. Calculation takes care of its own application.
+The _application_ of calculation must take care of itself. And this is what is right about ‘formalism’. The reduction of arithmetic to symbolic logic is supposed to show the application of arithmetic; as it were, the fitting <span class="doubt">by</span> <span class="doubt">which</span> arithmetic sits on its application. It is as if one were first shown a trumpet without the mouthpiece – & then the mouthpiece, which shows us how a trumpet is used, how it is blown. But the fitting that Russell gives us is, on the one hand, too narrow, and on the other hand, too wide; too general and too specific. Calculation takes care of its own application.
 
 ### [Ms-122](/ms-122/#13r.2+13v.1) <span class="fac">[13r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/13r.webp),[13v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/13v.webp)</span>
 
@@ -94,7 +94,7 @@ Should I, then, for example, put a _question_ here instead of the answer that on
 
 <span class="series-number">6</span> 01.11.1939
 
-The proof that <img class="math math-inline math-stacked" src="../math/122,14v-1.svg" alt="{(}^{1}){(}^{2})⊃{(}^{3})" style="width:5.187em;height:1.018em;vertical-align:-0.164em"> is a tautology consists in crossing off one member of the 3<sup>rd</sup> pair of parentheses for each member of 1 or 2. And there are indeed many methods of matching them up. Or one could also say: there are many different ways of establishing that the 1 → 1 correspondence has been achieved. One way would be, for example, to construct star-shaped patterns, one for the left, one for the right side of the implication, & to compare them again by forming an ornament from both. One could, therefore, give the rule: “If you want to know whether the numbers A & B really add up to C, write an expression of the form … & put the variables in the parentheses into correspondence by writing down (or trying to write down) the proof that the expression is a tautology.” My objection to this is now _not_ that it is arbitrary to prescribe precisely this method of matching them up, but that in this way one cannot establish that 1000 + 1000 = 2000.
+The proof that <img class="math math-inline math-stacked" src="../math/122,14v-1.svg" alt="{(}^{1}){(}^{2})⊃{(}^{3})" style="width:5.187em;height:1.018em;vertical-align:-0.164em"> is a tautology consists in crossing off one member of the 3<sup>rd</sup> pair of parentheses for each member of 1 or 2. And there are indeed many <span class="doubt">methods</span> of matching them up. Or one could also say: there are many different ways of establishing that the 1 → 1 correspondence has been achieved. One way would be, for example, to construct star-shaped patterns, one for the left, one for the right side of the implication, & to compare them again by forming an ornament from both. One could, therefore, give the rule: “If you want to know whether the numbers A & B really add up to C, write an expression of the form … & put the variables in the parentheses into correspondence by writing down (or trying to write down) the proof that the expression is a tautology.” My objection to this is now _not_ that it is arbitrary to prescribe precisely this method of matching them up, but that in this way one cannot establish that 1000 + 1000 = 2000.
 
 ### [Ms-122](/ms-122/#16r.4+16v.1) <span class="fac">[16r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/16r.webp),[16v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/16v.webp)</span>
 
@@ -104,7 +104,7 @@ Suppose you have written a mile-long ‘formula,’ & show by transformation tha
 
 ### [Ms-122](/ms-122/#16v.2+17r.1) <span class="fac">[16v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/16v.webp),[17r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/17r.webp)</span>
 
-Could one say: “R. teaches us to write as many signs in the 3<sup>rd</sup> pair of parentheses as there are in the first two together”? But actually: he teaches us to write one variable in (3) for each variable in (1) & in (2). But do we learn from this what number is the sum of two given numbers? Perhaps one says: “Indeed, because in the 3<sup>rd</sup> pair of parentheses there is now the paradigm, the archetype, of the new number.” But in what sense is ∣∣∣∣∣∣∣∣∣∣∣∣∣∣∣∣ the paradigm of a number? Consider how one can use it as such.
+Could one say: “R. teaches us to write as many signs in the 3<sup>rd</sup> pair of parentheses as there are in the first two together”? But actually: he teaches us to write one variable in (3) for each variable in (1) & in (2). But do we learn from this what number is the sum of two <span class="doubt">given</span> numbers? Perhaps one says: “Indeed, because in the 3<sup>rd</sup> pair of parentheses there is now the paradigm, the archetype, of the new number.” But in what sense is ∣∣∣∣∣∣∣∣∣∣∣∣∣∣∣∣ the paradigm of a number? Consider how one can use it as such.
 
 ### [Ms-122](/ms-122/#21v.3+22r.1) <span class="fac">[21v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/21v.webp),[22r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/22r.webp)</span>
 
@@ -150,11 +150,11 @@ The numeral for 1000 in the 1 + 1 + 1 + 1… system cannot be recognized by its 
 
 Is this figure a proof for 27 + 16 = 43: because one arrives at “27” by counting the strokes on the left side, at “16” on the right side, & at “43” when counting the entire row?
 
-What is strange here – if one calls this figure the proof of this sentence? Surely it lies in how this proof can be reproduced or recognized, in the fact that it has no characteristic visual shape. –
+What is strange here – if one calls this figure the proof of this sentence? Surely it lies in how this proof can be reproduced or recognized, in the fact that it has no <span class="doubt">characteristic</span> visual shape. –
 
 ### [Ms-122](/ms-122/#28v.3+29r.1) <span class="fac">[28v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/28v.webp),[29r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/29r.webp)</span>
 
-Now, even if that proof has no visual shape, I can still copy it exactly (reproduce it)—so isn’t the figure the proof after all? I could, for example, engrave it on a piece of steel & pass it from hand to hand. I would thus say to someone: “Here you have the proof that 27 + 16 = 43.” – – Well, can’t one _still_ say: he proves the sentence with the help of the figure? Yes; but the figure is not the proof.
+Now, even if that proof has no visual shape, I can still copy it exactly <span class="doubt">(</span>reproduce it<span class="doubt">)</span>—so isn’t the figure the proof after all? I could, for example, engrave it on a piece of steel & pass it from hand to hand. I would thus say to someone: “Here you have the proof that 27 + 16 = 43.” – – Well, can’t one _still_ say: he proves the sentence with the help of the figure? Yes; but the figure is not the proof.
 
 ### [Ms-122](/ms-122/#29r.2+29v.1) <span class="fac">[29r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/29r.webp),[29v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/29v.webp)</span>
 
@@ -230,7 +230,7 @@ then I almost always arrive at ‘26’ for ‘z’.
 
 ### [Ms-122](/ms-122/#37r.3+37v.1+38r.1) <span class="fac">[37r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/37r.webp),[37v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/37v.webp),[38r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/38r.webp)</span>
 
-There is (such) a thing as: knowing a series of words by heart. When does one say that I know the poem … by heart? The criteria are quite complicated. Agreement with the printed text is one of them. What would have to happen to make me doubt that I really know the ABC by heart? It’s hard to imagine.
+There is <span class="doubt">(such)</span> a thing as: knowing a series of words by heart. When does one say that I know the poem … by heart? The criteria are quite complicated. Agreement with the printed text is one of them. What would have to happen to make me doubt that I really know the ABC by heart? It’s hard to imagine.
 
 But I now use reciting, or writing down from memory, a sequence of words as a criterion of equality in number, equality in quantity.
 
@@ -266,7 +266,7 @@ The notation ‘<img class="math math-inline math-stacked" src="../math/122,39v-
 
 ### [Ms-122](/ms-122/#39v.4+40r.1) <span class="fac">[39v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/39v.webp),[40r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/40r.webp)</span>
 
-Let me ask this: isn't it possible that the 1 → 1 correspondence in the R-proof cannot be reliably carried out, that, _e.g._, if we want to use it for adding, a result contradicting the usual result regularly emerges, & that we attribute that to fatigue, which, without us knowing it, causes us to skip certain steps? And couldn't we then say: – if only we did not tire, this result would emerge –? Because _logic_ demands it? Does it demand it? Aren't we (here) checking logic against another calculus?
+Let me ask this: isn't it possible that the 1 → 1 correspondence in the R-proof cannot be reliably carried out, that, _e.g._, if we want to use it for adding, a result contradicting the usual result regularly emerges, & that we attribute that to fatigue, which, without us knowing it, causes us to skip certain steps? And couldn't we then say: – if only we did not tire, this result would emerge –? Because _logic_ demands it? <span class="doubt">Does it demand it</span>? Aren't we (here) checking logic against another calculus?
 
 ### [Ms-122](/ms-122/#40v.1) <span class="fac">[40v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/40v.webp)</span>
 
@@ -320,7 +320,7 @@ Calculating with curves or with a slide rule. Of course, if we check one kind of
 
 <span class="series-number">21</span> 04.12.1939
 
-Where doubt can arise as to whether _this_ is really the picture of _this_ proof, where we are ready to doubt the identity of a proof, there the derivation has lost its probative force. For the proof serves us as a measure.
+Where doubt can arise as to whether _this_ is really the picture of _this_ proof, where we are ready to doubt the identity of a proof, there <span class="doubt">the derivation</span> has lost its probative force. For the proof serves us as a measure.
 
 ### [Ms-122](/ms-122/#44r.3) <span class="fac">[44r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/44r.webp)</span>
 
@@ -328,7 +328,7 @@ Could one say: A proof includes a criterion, accepted by us, for the correct rep
 
 ### [Ms-122](/ms-122/#44r.4+44v.1) <span class="fac">[44r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/44r.webp),[44v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/44v.webp)</span>
 
-That is, (applied to the ordinary case), it must be firmly established for us that we have not overlooked any sign in giving a proof (e.g.). That no little devil could have deceived us by making signs disappear without our knowledge, adding them, etc.
+That is, <span class="doubt">(applied to the ordinary case)</span>, it must be firmly established for us that we have not overlooked any sign in giving a proof (e.g.). That no little devil could have deceived us by making signs disappear without our knowledge, adding them, etc.
 
 ### [Ms-122](/ms-122/#44v.3) <span class="fac">[44v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/44v.webp)</span>
 
@@ -342,7 +342,7 @@ The proof, one could say, does not merely show _that_ it is so, but: _how_ it is
 
 ### [Ms-122](/ms-122/#45r.3) <span class="fac">[45r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/45r.webp)</span>
 
-“The proof must be surveyable” – means: we must be prepared to use it as a guide for our [(non-mathematical)] judgement.
+“The proof must be surveyable” – means: we must be prepared to use it as a guide for our <span class="doubt">[(non-mathematical)]</span> judgement.
 
 ### [Ms-122](/ms-122/#45r.4) <span class="fac">[45r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/45r.webp)</span>
 
@@ -360,7 +360,7 @@ The proof must, of course, be exemplary.
 
 08.12.1939
 
-The proof(, (the proof picture)) shows us the result of a process (the construction); & we are convinced that a procedure regulated in _this_ way (always) leads to this picture.
+The proof(<span class="doubt">, (the proof picture)</span>) shows us the result of a process (the construction); & we are convinced that a procedure regulated in _this_ way (<span class="doubt">always</span>) <span class="doubt">leads</span> to this picture.
 
 ### [Ms-122](/ms-122/#47r.1) <span class="fac">[47r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/47r.webp)</span>
 
@@ -382,7 +382,7 @@ One could say that the proof must originally be a kind of experiment – but the
 
 ### [Ms-122](/ms-122/#47v.2) <span class="fac">[47v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/47v.webp)</span>
 
-If I pour 200 apples & 200 apples together & count them, & the result is 400, that is not a proof of 200 + 200 = 400. That is, we would not want to use this fact as a paradigm for assessing all similar situations.
+If I pour 200 apples & 200 apples together & count them, & the result is 400, that is not a proof of 200 + 200 = 400. That is, we would not want to <span class="doubt">use</span> this fact as a paradigm for assessing all similar situations.
 
 ### [Ms-122](/ms-122/#47v.3) <span class="fac">[47v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/47v.webp)</span>
 
@@ -412,7 +412,7 @@ The proof _defines_ ‘correctly adding together’.
 
 ### [Ms-122](/ms-122/#48v.4+49r.1) <span class="fac">[48v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/48v.webp),[49r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/49r.webp)</span>
 
-The proof is our model of a particular _yielding_—which serves as an object of comparison (standard) for real changes.
+The proof is our model of a particular _yielding_—which serves as an object of comparison (standard) for <span class="doubt">real changes</span>.
 
 ### [Ms-122](/ms-122/#50r.2) <span class="fac">[50r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/50r.webp)</span>
 
@@ -424,11 +424,11 @@ Therefore, the statement that the proof convinces us of the truth of this senten
 
 ### [Ms-122](/ms-122/#50r.4+50v.1) <span class="fac">[50r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/50r.webp),[50v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/50v.webp)</span>
 
-When I say: “the proof convinces me of something,” the sentence that expresses this conviction need not be constructed in the proof. For example, we multiply, but we don’t necessarily write the result in the form of the sentence … × … = …. One would probably say that the multiplication gives us this conviction, without the _sentence_ that expresses it ever being uttered.
+When I say: “the proof convinces me of something,” the sentence that expresses this conviction need not be constructed in the proof. For example, we multiply, but we don’t necessarily write the result in the form of the sentence … × … = …. One would probably say that the multiplication <span class="doubt">gives</span> us this conviction, without the _sentence_ that expresses it ever being uttered.
 
 ### [Ms-122](/ms-122/#51r.2) <span class="fac">[51r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/51r.webp)</span>
 
-A psychological disadvantage of proofs that construct _sentences_ is that they more easily make us forget that the _sense_ of the result (is) to be read not from the result alone, but from the _proof_. In this respect, the penetration of Russellian symbolism into proofs has done much harm.
+A psychological disadvantage of proofs that construct _sentences_ is that they more easily make us forget that the _sense_ of the result (is) to be read not from the result alone, but from the _proof_. In this <span class="doubt">respect</span>, the penetration of Russellian symbolism into proofs has done much harm.
 
 ### [Ms-122](/ms-122/#51r.3+51v.1) <span class="fac">[51r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/51r.webp),[51v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/51v.webp)</span>
 
@@ -442,11 +442,11 @@ Let us bear in mind that in mathematics we are convinced of _grammatical_ senten
 
 ### [Ms-122](/ms-122/#52v.2) <span class="fac">[52v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/52v.webp)</span>
 
-Nothing is more likely than that the verbal expression of the result of a mathematical proof is apt to palm off a myth on us. How could it be otherwise, since every expression in these sentences is used in a very special & at the same time, in a way, figurative meaning.
+Nothing is more likely than that the verbal expression of the result of a mathematical proof is apt to <span class="doubt">palm off</span> a myth on us. How could it be otherwise, since every expression in these sentences is used in a very special & at the same time, in a way, figurative meaning.
 
 ### [Ms-122](/ms-122/#53r.1) <span class="fac">[53r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/53r.webp)</span>
 
-<span class="series-number">27</span> What I want to say is roughly this: Even if the mathematical sentence that has been proved seems to point to a reality outside (itself), (even so) it is only (the) expression of the acceptance of a new measure (of reality).
+<span class="series-number">27</span> What I want to say is roughly this: Even if the mathematical sentence that has been proved seems to point to a reality outside <span class="doubt">(itself</span>), (even so) it is only (the) expression of the acceptance of a new measure (of reality).
 
 ### [Ms-122](/ms-122/#53r.2) <span class="fac">[53r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/53r.webp)</span>
 
@@ -454,11 +454,11 @@ Thus, we take (from these foundations, in this way) the constructibility (provab
 
 ### [Ms-122](/ms-122/#53r.3+53v.1) <span class="fac">[53r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/53r.webp),[53v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/53v.webp)</span>
 
-Have we struggled our way to an insight in the proof? And does the last sentence express this insight? Is this insight now free from the proof (is the umbilical cord cut)? — Well, the sentence is now used alone & without the appendage of the proof.
+Have we struggled our way to an insight <span class="doubt">in the proof</span>? And does the last sentence express this insight? Is this insight now free from the proof (is the umbilical cord cut)? — Well, the sentence is now used alone & without the appendage of the proof.
 
 ### [Ms-122](/ms-122/#53v.2) <span class="fac">[53v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/53v.webp)</span>
 
-Why shouldn’t I say: I struggled my way, in the proof, to a decision?
+Why shouldn’t I say: I struggled my way, in the proof, to a <span class="doubt">decision</span>?
 
 ### [Ms-122](/ms-122/#53v.3) <span class="fac">[53v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/53v.webp)</span>
 
@@ -484,7 +484,7 @@ The mathematical sentence is supposed to show us what it makes _sense_ to say.
 
 ### [Ms-122](/ms-122/#54r.3+54v.1) <span class="fac">[54r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/54r.webp),[54v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/54v.webp)</span>
 
-The proof constructs a sentence; but what matters is _how_ it constructs it. Sometimes, for example, it first constructs a _number_ & then the sentence follows, stating that there is such a number. If we say that the construction must _convince_ us of the sentence, this means that it must bring us to apply this sentence in such & such a way. That it must get us to accept this as making sense and that as not making sense.
+The proof constructs a sentence; but what matters is _how_ it constructs it. Sometimes, for example, it first constructs a _number_ & then the sentence follows, stating that there is such a number. If we say that the construction must _convince_ us of the sentence, this means that it must <span class="doubt">bring</span> us to apply this sentence in such & such a way. That it must get us to accept this as making sense and that as not making sense.
 
 ### [Ms-122](/ms-122/#54v.2) <span class="fac">[54v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/54v.webp)</span>
 
@@ -529,19 +529,19 @@ I want to say that the _must_ corresponds to a track that I lay in the language.
 ### [Ms-122](/ms-122/#56v.3+57r.1) <span class="fac">[56v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/56v.webp),[57r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/57r.webp)</span>
 
 <span class="series-number">31</span> 24.12.1939
-When I said that a proof introduces a new concept, I meant something like this: the proof adds a new paradigm to the paradigms of language; for example, as if one mixed a special reddish-blue colour, fixed the particular mixture in some way, & gave it a name. But even if we are inclined to call a proof such a new paradigm – what is the precise similarity between a proof and such a paradigm? One would like to say: the proof changes the grammar of our language, changes our concepts. It makes new connections & creates the concept of these connections. (It does not establish that they are there; they do not exist until it makes them.)
+When I said that a proof introduces a new concept, I meant something like this: the proof adds a new paradigm to <span class="doubt">the</span> <span class="doubt">paradigms</span> of language<span class="doubt">;</span> for example, as if one mixed a special reddish-blue colour, fixed the particular mixture in some way, & gave it a name. But even if we are inclined to call a proof such a new paradigm – what is the precise similarity between a proof and such a <span class="doubt">paradigm</span>? One would like to say: the proof changes the grammar of our language, changes our concepts. It makes new connections & creates the concept of these connections. (It does not establish that they are there; they do not exist until it makes them.)
 
 ### [Ms-122](/ms-122/#57v.2) <span class="fac">[57v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/57v.webp)</span>
 
-<span class="series-number">32</span> What concept does ‘p⊃p’ create? And yet, it seems to me as if one could say that “p⊃p” serves us as a concept-sign. “p⊃p” is a formula. Does a formula establish a concept? One can say: “from this, according to the formula …, such & such follows”. Or also: “from this, in the manner (& way) …, such & such follows”. But is this the kind of sentence I want? But what about “Draw the consequence from this in the manner …”?
+<span class="series-number">32</span> What concept does ‘p⊃p’ <span class="doubt">create</span>? And yet, it seems to me as if one could say that “p⊃p” serves us as a concept-sign. “p⊃p” is a formula. Does a formula establish a concept? One can say: “from this, according to the formula …, such & such follows”. Or also: “from this, in the manner (<span class="doubt">& way</span>) …, such & such follows”. But is this the kind of sentence I want? But what about “Draw the consequence from this in the manner …”?
 
 ### [Ms-122](/ms-122/#58r.2) <span class="fac">[58r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/58r.webp)</span>
 
-<span class="series-number">33</span> If I say that the proof is a model (a picture), then I must say the same of a Russellian primitive proposition (as the egg cell of a proof).
+<span class="series-number">33</span> If I say that the proof is a model (<span class="doubt">a picture</span>), then I must say the same of a Russellian primitive proposition (as the egg cell of a proof).
 
 ### [Ms-122](/ms-122/#58r.3+58v.1) <span class="fac">[58r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/58r.webp),[58v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/58v.webp)</span>
 
-One might ask: How did one come to utter the sentence “p⊃p” as a true assertion? Well, one did not use it in practical communication—but one was nevertheless inclined to utter it _with conviction_ under special circumstances (e.g., when engaging in logic).
+One might ask: How did one come to utter the sentence “p⊃p” as a true assertion? Well, one did not use it in <span class="doubt">practical communication</span>—but one was nevertheless inclined to utter it _with conviction_ under special circumstances (e.g., when engaging in logic).
 
 ### [Ms-122](/ms-122/#59r.5+59v.1) <span class="fac">[59r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/59r.webp),[59v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/59v.webp)</span>
 
@@ -563,7 +563,7 @@ The ‘use’ of the proof is, of course, related to that use of its signs.
 
 ### [Ms-122](/ms-122/#64v.2) <span class="fac">[64v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/64v.webp)</span>
 
-<span class="series-number">36</span> If I were to see the standard metre in Paris, but did not know the institution of measurement & its connection with the ‘standard metre’ – could I say that I know the concept of the standard metre?
+<span class="series-number">36</span> If I were to see the standard metre in Paris, but did not know the institution of measurement & its connection with the ‘standard metre’ – could I say that I <span class="doubt">know</span> the concept of the standard metre?
 
 ### [Ms-122](/ms-122/#64v.3) <span class="fac">[64v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/64v.webp)</span>
 
@@ -585,7 +585,7 @@ The proof is an instrument – but why do I say: “an instrument of language”
 
 ### [Ms-122](/ms-122/#69r.2+69v.1) <span class="fac">[69r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/69r.webp),[69v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/69v.webp)</span>
 
-Can I now say that the conception of the proof as a ‘proof of the constructibility’ of the sentence proved is in some sense a simpler, more primary conception than any other conception? Can I say: ‘Every proof proves _above all_ that this sign form must come out if I apply these rules to these sign forms’?
+Can I now say that the conception of the proof as a <span class="doubt">‘</span>proof of the constructibility<span class="doubt">’</span> of the sentence proved is in some sense a simpler, more primary conception than any other conception? Can I say: ‘Every proof proves _above all_ that this sign form must come out if I apply these rules to <span class="doubt">these</span> sign forms’?
 
 Or: ‘The proof proves above all that this sign form can arise if one operates with these signs according to these transformation rules. – This would point to a geometric application. For the proposition whose truth, as I say, is proven here, is a geometric proposition, a sentence of grammar concerning the transformation of signs. One could, for example, say: it has been proven that it _makes sense_ to say that someone obtained the sign … from … & … according to these rules, but that it makes no sense, etc. etc.’
 
@@ -621,7 +621,7 @@ To accept a sentence as unshakably certain – I want to say – means to use it
 
 ### [Ms-122](/ms-122/#72v.3+73r.1) <span class="fac">[72v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/72v.webp),[73r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/73r.webp)</span>
 
-What _proves_ something is not that matching things up leads to this result – but that we are persuaded to take these phenomena (pictures) as models of what it looks like when ….
+What _proves_ something is not that matching things up leads to this result – but that we are persuaded to take these phenomena (pictures) as models <span class="doubt">of</span> what it looks like when ….
 
 ### [Ms-122](/ms-122/#73r.2) <span class="fac">[73r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/73r.webp)</span>
 
@@ -629,7 +629,7 @@ The proof is our new model for how it looks when nothing is lost & nothing is ad
 
 ### [Ms-122](/ms-122/#73r.3+73v.1) <span class="fac">[73r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/73r.webp),[73v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/73v.webp)</span>
 
-I want to say: with the logic of Principia Mathematica, one could ground an arithmetic in which 1000 + 1 = 1000; & all that would be needed is to doubt the sensory correctness of the calculations. But if we do not doubt their sensory correctness, then it is not our conviction of the truth of logic that is to blame.
+I want to say: with the logic of Principia Mathematica, one could ground an arithmetic in which 1000 + 1 = 1000; & all that would be needed is to doubt the <span class="doubt">sensory</span> correctness of the calculations. But if we do not doubt their sensory correctness, then it is not our conviction of the truth of logic that is to blame.
 
 ### [Ms-122](/ms-122/#73v.2) <span class="fac">[73v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/73v.webp)</span>
 
@@ -651,7 +651,7 @@ That is: it must not take a physical investigation of the proof picture to show 
 
 ### [Ms-122](/ms-122/#75r.3+75v.1) <span class="fac">[75r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/75r.webp),[75v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/75v.webp)</span>
 
-<span class="series-number">40</span> When looking at two people in a picture, we do not say _first of all_: one appears smaller than the other, & _only then_ that he appears to be farther away. It is, one might say, quite possible that we do not notice the difference in height at all, but _merely_ that he is in the background. (This seems to me to be connected with the question of the ‘geometric’ conception of proof.)
+<span class="series-number">40</span> When looking at two people in a picture, we do not say _first of all_: one appears smaller than the other<span class="doubt">,</span> & _only then_ that he appears to be farther away. It is, one might say, quite possible that we do not notice the difference in height at all, but _merely_ that he is in the background. (This seems to me to be connected with the question of the ‘geometric’ conception of proof.)
 
 ### [Ms-122](/ms-122/#75v.2) <span class="fac">[75v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/75v.webp)</span>
 
@@ -661,11 +661,11 @@ That is: it must not take a physical investigation of the proof picture to show 
 
 ### [Ms-122](/ms-122/#75v.3) <span class="fac">[75v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/75v.webp)</span>
 
-But what is the transition from “(x) ∙ φx” to “φa” supposed to be a model of? At most, of how one can infer from signs of the kind “(x) ∙ φx”. I had imagined the model as a justification, but here it is not a justification. The diagram (x) ∙ φx :. φa does not _justify_ the inference. If we want to speak of a justification for the inference, it lies outside this symbolic scheme.
+But what is the transition from “(x) ∙ φx” to “φa” supposed to be a model of? At most, of how one can infer from signs of the kind “(x) ∙ φx”. I had imagined the model as a justification, but here it is not a justification. The diagram (x) ∙ φx :. φa does not _justify_ <span class="doubt">the</span> inference. If we want to speak of a justification for the inference, it lies outside this symbolic scheme.
 
 ### [Ms-122](/ms-122/#76r.1) <span class="fac">[76r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/76r.webp)</span>
 
-And yet, there is something to the idea that the mathematical proof creates a new concept. – Every proof is, as it were, a commitment to a certain use of signs.
+And yet, there is something to the idea that the <span class="doubt">mathematical</span> proof creates a new concept. – Every proof is, as it were, a commitment to a certain use of signs.
 
 ### [Ms-122](/ms-122/#76r.2) <span class="fac">[76r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/76r.webp)</span>
 
@@ -705,7 +705,7 @@ Are you actually saying something other than: the proof is accepted as a _proof_
 
 ### [Ms-122](/ms-122/#80r.3) <span class="fac">[80r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/80r.webp)</span>
 
-The proof must be a process we can grasp by inspection. Or again: the proof is the process we can _grasp by inspection_.
+The proof must be a process we can grasp by inspection. <span class="doubt">Or again</span>: the proof is the process we can _grasp by inspection_.
 
 ### [Ms-122](/ms-122/#80r.4) <span class="fac">[80r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/80r.webp)</span>
 
@@ -727,11 +727,11 @@ Or: Logic will not do as the basis of all mathematics, if only because the proba
 
 ### [Ms-122](/ms-122/#83r.3+83v.1) <span class="fac">[83r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/83r.webp),[83v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/83v.webp)</span>
 
-That is: a logical proof, say one of Russell’s kind, has probative force only so long as it also has the power to convince us geometrically. And an ‘abbreviation’ of such a logical proof can have this power to convince us & by virtue of it be a proof, when the construction carried out (in full) in Russell’s manner is not.
+That is: a logical proof, say one of Russell’s kind, has probative force only so long as it also has the power to convince us geometrically. And an ‘abbreviation’ of such a logical proof can have this power to convince us & by virtue of it be a proof, when the construction carried out (<span class="doubt">in full</span>) in Russell’s manner is not.
 
 ### [Ms-122](/ms-122/#83v.2+84r.1) <span class="fac">[83v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/83v.webp),[84r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/84r.webp)</span>
 
-We tend to believe that the _logical_ proof has its own, absolute probative force, which derives from the unconditional certainty of the basic laws of logic & the laws of inference. Whereas the sentences thus proven cannot be more certain than the correctness of the _application_ of those laws of inference.
+We tend <span class="doubt">to</span> <span class="doubt">believe</span> that the _logical_ proof has its own, absolute probative force, which derives from the unconditional certainty of the basic laws of logic & the laws of inference. Whereas the sentences thus proven cannot be more certain than the correctness of the _application_ of those laws of inference.
 
 ### [Ms-122](/ms-122/#84r.2) <span class="fac">[84r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/84r.webp)</span>
 
@@ -749,7 +749,7 @@ For example, if the sign “∣∣∣∣∣∣∣∣∣∣” appears in the pro
 
 ### [Ms-122](/ms-122/#84v.2) <span class="fac">[84v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/84v.webp)</span>
 
-The question is what should be regarded as the criterion for the reproduction of the proof – the sameness of proofs. How are they to be compared in order to establish whether they are the same? Are they the same if they look the same?
+The question is what should be regarded as the criterion for the reproduction of the proof – the sameness of <span class="doubt">proofs</span>. How are they to be compared in order to establish whether they are the same? Are they the same if they look the same?
 
 ### [Ms-122](/ms-122/#84v.3) <span class="fac">[84v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/84v.webp)</span>
 
@@ -757,7 +757,7 @@ I would like, as it were, to show that we can outrun logical proofs in mathemati
 
 ### [Ms-122](/ms-122/#85r.1+85v.1) <span class="fac">[85r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/85r.webp),[85v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/85v.webp)</span>
 
-<span class="series-number">45</span> “By means of corresponding definitions we can prove ‘25 × 25 = 625’ in Russell’s logic.” – And can I explain the ordinary technique of proof by means of Russell’s? But how can one technique of proof _be explained_ by another? How can one explain _the essence_ of another? For if one is an ‘abbreviation’ of the other, it must surely be a _systematic_ abbreviation. After all, proof is required that I can systematically abbreviate the long proofs & thus obtain a system of proofs once again. The long proofs now (at first) always accompany the short ones &, as it were, sanction them. But eventually they can no longer follow the short ones, & these demonstrate their independence.
+<span class="series-number">45</span> “By means of corresponding definitions we can prove ‘25 × 25 = 625’ in Russell’s logic.” – And can I explain the ordinary technique of proof by means of Russell’s? But how can one technique of proof _be explained_ by another? How can one explain _the essence_ of another? For if one is an ‘abbreviation’ of the other, it must surely be a _systematic_ abbreviation. After all, proof is required that I can systematically abbreviate the long proofs & thus obtain a system of proofs once again. The long proofs now (<span class="doubt">at first</span>) always accompany the short ones &, as it were, sanction them. But eventually they can no longer follow the short ones, & these demonstrate their independence.
 
 ### [Ms-122](/ms-122/#85v.2) <span class="fac">[85v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/85v.webp)</span>
 
@@ -769,7 +769,7 @@ Looking at the _long_ logical proofs that cannot be surveyed as a whole is merel
 
 ### [Ms-122](/ms-122/#86r.3) <span class="fac">[86r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/86r.webp)</span>
 
-And this ultimately amounts to the same thing as saying: If one possessed a system, such as Russell’s, & generated systems such as differential calculus from it ‘by means of corresponding definitions’, one would invent a new piece of mathematics. (As I said earlier.)
+And this ultimately amounts to the same thing as saying: If one <span class="doubt">possessed</span> a system, such as Russell’s, & generated systems such as differential calculus from it ‘by means of corresponding definitions’, one would invent a new piece of mathematics. (As I said earlier.)
 
 ### [Ms-122](/ms-122/#86r.4+86v.1) <span class="fac">[86r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/86r.webp),[86v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/86v.webp)</span>
 
@@ -777,7 +777,7 @@ Well, one could simply say: If a person had invented calculation in the decimal 
 
 ### [Ms-122](/ms-122/#86v.2+87r.1) <span class="fac">[86v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/86v.webp),[87r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/87r.webp)</span>
 
-What if one puts one system of proof into correspondence with another? Then there is a rule of translation by means of which one can translate the sentences proven in <img class="math math-inline math-stacked" src="../math/122,86v-1.svg" alt="{S}&#95;{1}" style="width:0.993em;height:0.858em;vertical-align:-0.152em"> into those proven in <img class="math math-inline math-stacked" src="../math/122,86v-2.svg" alt="{S}&#95;{2}" style="width:0.993em;height:0.858em;vertical-align:-0.152em">. One can imagine that some – or all – of the systems of proof of modern mathematics were put into correspondence in this way with one system, say Russell’s. So that all proofs, even if cumbersome, could be carried out in this system. So there would then be only the one system – & no longer the many systems? – But it must be possible to show of the _one_ system that it can be represented in the many. – _One_ part of the system will have the peculiarities of trigonometry, another those of algebra, etc. One _can_ say that different techniques are used in these parts.
+What if one puts one system of proof into correspondence with another? Then there is a rule of translation by means of which one can translate the sentences proven in <img class="math math-inline math-stacked" src="../math/122,86v-1.svg" alt="{S}&#95;{1}" style="width:0.993em;height:0.858em;vertical-align:-0.152em"> into those proven in <img class="math math-inline math-stacked" src="../math/122,86v-2.svg" alt="{S}&#95;{2}" style="width:0.993em;height:0.858em;vertical-align:-0.152em">. One can imagine that some – or all – of the systems of proof of <span class="doubt">modern</span> mathematics were put into correspondence in <span class="doubt">this</span> way with one system, say Russell’s. So that all proofs, even if cumbersome, could be carried out in this system. So there would then be only the one system – & no longer the many systems? – But it must be possible to show of the _one_ system that it can be represented in the many. – _One_ part of the system will have the peculiarities of trigonometry, another those of algebra, etc. One _can_ say that different techniques are used in these parts.
 
 ### [Ms-122](/ms-122/#87r.2) <span class="fac">[87r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/87r.webp)</span>
 
@@ -789,7 +789,7 @@ I said: the person who invented calculation in decimal notation made a mathemati
 
 ### [Ms-122](/ms-122/#87v.2) <span class="fac">[87v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/87v.webp)</span>
 
-It seems to me that we are, without knowing it, introducing new concepts into Russell’s logic. – – E.g., by establishing what signs of the form (∃x,y,z…) are to be regarded as equivalent to each other & which are not to be regarded as equivalent. Is it self-evident that “(∃x,y,z)” is not the same sign as “(∃x,y,z,u)”?
+It seems to me that we are, without knowing it, introducing new concepts into Russell’s logic. – – E.g., by establishing what signs of the form (∃x,y,z…) are to be regarded as <span class="doubt">equivalent</span> to each other & which are not to be regarded as <span class="doubt">equivalent</span>. Is it self-evident that “(∃x,y,z)” is not the <span class="doubt">same sign</span> as “(∃x,y,z,u)”?
 
 ### [Ms-122](/ms-122/#87v.3+88r.1) <span class="fac">[87v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/87v.webp),[88r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/88r.webp)</span>
 
@@ -801,7 +801,7 @@ It is clear that I could have introduced the concept of number in this way, even
 
 ### [Ms-122](/ms-122/#89r.1) <span class="fac">[89r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/89r.webp)</span>
 
-In what sense can it be correct to say that one introduced a new concept into logic with the sequence ~p, ~~p, ~~~p, etc.? – Well, first one could say that one did it with the ‘_etc._’. For this ‘etc.’ stands for a law of sign formation that is new to me. Characteristic of this, the fact that a _recursive_ definition is needed to explain decimal notation.
+In what sense can it be correct to say that one introduced a new concept into logic with the <span class="doubt">sequence</span> ~p, ~~p, ~~~p, etc.? – Well, first one could say that one did it with the ‘_etc._’. For this ‘etc.’ stands for a law of sign formation that is new to me. Characteristic of this<span class="doubt">,</span> the fact that a _recursive_ definition is <span class="doubt">needed</span> to explain decimal notation.
 
 ### [Ms-122](/ms-122/#89r.2) <span class="fac">[89r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/89r.webp)</span>
 
@@ -823,7 +823,7 @@ I would like to say: Russell’s justification of mathematics postpones the intr
 
 <span class="series-number">47</span> 11.01.1940
 
-Can one now express what I want to say _in this way_: “If we had learned from the beginning to write all mathematics in Russell’s system, the invention of Russell’s calculus would not, of course, have amounted to the invention of differential calculus, for example. Whoever discovered this type of calculation _in the Russellian calculus_ – – –.”
+Can one now express what I want to say _in this way_: “If we had learned from the beginning to <span class="doubt">write</span> all mathematics in Russell’s system, the invention of Russell’s calculus would not, of course, have amounted to the invention of differential calculus, for example. Whoever discovered this type of calculation _in the Russellian calculus_ – – –.”
 
 ### [Ms-122](/ms-122/#91r.2) <span class="fac">[91r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/91r.webp)</span>
 
@@ -831,11 +831,11 @@ Suppose I had Russellian proofs of the sentences
 
 <img class="math math-block" src="../math/122,91r-1.svg" alt="\begin{array}{rcl} {\text{‘}p} &amp; ≡ &amp; {∼∼p\text{’}} \\ {\text{‘}∼p} &amp; ≡ &amp; {∼∼∼p\text{’}} \\ {\text{‘}p} &amp; ≡ &amp; {∼∼∼∼p\text{’}} \end{array}" style="display:block;width:9.939em;height:4.128em">
 
-before me & now found a shortened way to prove the sentence ‘<img class="math math-inline math-stacked" src="../math/122,91r-2.svg" alt="p≡{{\sim}}^{10}p" style="width:3.864em;height:1.130em;vertical-align:-0.276em">’. It is as if I have discovered a new type of calculation within the old calculus. What does the discovery consist in?
+before me & now found a shortened way to prove the sentence ‘<img class="math math-inline math-stacked" src="../math/122,91r-2.svg" alt="p≡{{\sim}}^{10}p" style="width:3.864em;height:1.130em;vertical-align:-0.276em">’. It is as if I have discovered a new type of calculation within the <span class="doubt">old</span> calculus. What does the discovery consist in?
 
 ### [Ms-122](/ms-122/#91r.3+91v.1) <span class="fac">[91r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/91r.webp),[91v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/91v.webp)</span>
 
-Tell me: have I introduced a new type of calculation if I had learned to multiply & now multiplications in which all the factors are equal strike me as a special branch of these calculations & I therefore introduce the notation ‘a<sup>n</sup> = …’?
+Tell me: have I introduced a new type of calculation if I had learned to multiply & now multiplications in which all the factors are equal strike me as a special branch of these <span class="doubt">calculations</span> & I therefore introduce the notation ‘a<sup>n</sup> = …’?
 
 ### [Ms-122](/ms-122/#91v.3+92r.1) <span class="fac">[91v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/91v.webp),[92r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/92r.webp)</span>
 
@@ -847,7 +847,7 @@ Apparently, the mere ‘abbreviated’, or _different_, way of writing – ‘16
 
 ### [Ms-122](/ms-122/#92r.2+92v.1+93r.1) <span class="fac">[92r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/92r.webp),[92v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/92v.webp),[93r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/93r.webp)</span>
 
-When I ask, “What is new about the ‘new method of calculation’ of exponentiation?”—it is hard to say. The term ‘new aspect’ is vague. It means we now see the matter differently—but the question is: what is the essential, the _important_, expression of this ‘looking at it differently’? First, I want to say: “One might never have _noticed_ that in certain products all factors are the same”—or: “‘product of identical factors’ is a new concept”—or: “The novelty lies in the fact that we group the calculations differently.” In exponentiation, it is apparently essential that we attend to the _number_ of factors. It is not a given that we have ever paid attention to the number of factors. It may strike us for the first time that there are products with 2, 3, 4, etc., factors, even though we have been calculating such products for a long time. A new aspect—but again: What is its _important_ side? What do I use this new aspect for?—Well, first of all, I might perhaps record it in a notation. So I write, for example, ‘<img class="math math-inline math-stacked" src="../math/122,93r-1.svg" alt="{a}^{2}" style="width:0.881em;height:0.861em;vertical-align:-0.011em">’ instead of ‘a × a’. In doing so, I refer to the sequence of numbers (allude to it), which had not happened before. So I am indeed establishing a new connection! – A connection – between which things? Between the technique of counting factors & the technique of multiplying.
+When I ask, “What is new about the ‘new method of calculation’ of exponentiation?”—it is hard to say. The term ‘new aspect’ is vague. It means we now see the matter differently—but the question is: what is the essential, the _important_<span class="doubt">,</span> expression of this ‘looking at it differently’? First, I want to say: “One might never have _noticed_ that in certain products all factors are the same”—or: “‘product of identical factors’ is a new concept”—or: “The novelty lies in the fact that we group the calculations differently.” In exponentiation, it is apparently <span class="doubt">essential</span> that we attend to the _number_ of factors. It is not a given that we have ever paid attention to the number of factors. It may strike us for the first time that there are products with 2, 3, 4, etc., factors, even though we have been calculating such products for a long time. A new aspect—but again: What is its _important_ side? What do I use this new aspect for?—Well, first of all, I might perhaps record it in a notation. So I write, for example, ‘<img class="math math-inline math-stacked" src="../math/122,93r-1.svg" alt="{a}^{2}" style="width:0.881em;height:0.861em;vertical-align:-0.011em">’ instead of ‘a × a’. In doing so, I refer to the sequence of numbers (allude to it), which had not happened before. So I am indeed establishing a new connection! – A connection – between which things? Between the technique of counting factors & the technique of multiplying.
 
 ### [Ms-122](/ms-122/#93v.2) <span class="fac">[93v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/93v.webp)</span>
 
@@ -897,7 +897,7 @@ It is not the introduction of numerals as abbreviations that is important, but t
 
 ### [Ms-122](/ms-122/#96v.2+97r.1) <span class="fac">[96v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/96v.webp),[97r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/97r.webp)</span>
 
-<span class="series-number">49</span> ‘I can also provide a proof in Russell’s system that 127 : 18 = 7˙055.’ Why not? – But must the result of Russell’s proof be the same as that of ordinary division? The two are, of course, connected by a _calculation_ (through translation rules, for example); but is it not still risky to perform the division using the ‘secondary’ technique?
+<span class="series-number">49</span> ‘I can also provide a proof in Russell’s system that 127 : 18 = 7˙055.’ Why not? – But must the result of Russell’s proof be the same as that of <span class="doubt">ordinary</span> division? The two are, of course, connected by a _calculation_ (through translation rules, <span class="doubt">for example</span>); but is it not still risky to perform the division using the <span class="doubt">‘secondary’</span> technique?
 
 ### [Ms-122](/ms-122/#97r.2) <span class="fac">[97r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/97r.webp)</span>
 
@@ -907,7 +907,7 @@ But if someone now said: “Nonsense – such concerns play no role at all!” �
 
 14.01.1940
 
-– But it is not a matter of uncertainty, for we are (indeed) certain of our conclusions, but rather of whether we are still doing (Russellian) logic when, for example, we _divide_. How do I know how to apply a Russellian proof as a division? For example, I check how many times one length is contained in another: how does a Russellian proof show me this application? – For example, counting need not occur in Russellian proofs. But can I not still translate a sentence like ‘127 : 18 = 7˙05’ into Russellian notation? – Yes, if I _accept_ a particular translation. But isn’t that simply a translation according to a definition? ‒ ‒
+– But it is not a matter of uncertainty, for we are (indeed) certain of our conclusions, but rather of whether we are still doing (<span class="doubt">Russellian</span>) logic when, for example, we _divide_. How do I know how to apply a Russellian proof as a division? For example, I check how many times one length is contained in another: how does a Russellian proof show me this application? – For example, counting need not occur in Russellian proofs. But can I not <span class="doubt">still</span> translate a sentence like ‘127 : 18 = 7˙05’ into Russellian notation? – Yes, if I _accept_ a particular translation. But isn’t that simply <span class="doubt">a</span> translation <span class="doubt">according to</span> a definition? ‒ ‒
 
 ### [Ms-122](/ms-122/#98v.1) <span class="fac">[98v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/98v.webp)</span>
 
@@ -923,11 +923,11 @@ Is calculating with a slide rule _surveyable_?
 
 ### [Ms-122](/ms-122/#99r.3) <span class="fac">[99r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/99r.webp)</span>
 
-If one has to determine the cosine of an angle by measurement, is a sentence of the form cos α = n a _mathematical_ sentence? What is the criterion for this decision? Does the sentence say something external about our rulers, etc., or something internal about our concepts? – How is this to be decided?
+If one has to determine the cosine of an angle by measurement, is a sentence of the form cos α = n a _mathematical_ sentence? What is the criterion for this decision? Does the sentence say something external about our rulers, etc., or something internal about our concepts? <span class="doubt">–</span> How is this to be decided?
 
 ### [Ms-122](/ms-122/#99r.4+99v.1) <span class="fac">[99r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/99r.webp),[99v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/99v.webp)</span>
 
-Do the figures (illustrations) in trigonometry belong to pure mathematics, or are they only examples of a possible _application_?
+Do the figures <span class="doubt">(illustrations)</span> in trigonometry belong to pure mathematics, or are they only examples of a possible _application_?
 
 ### [Ms-122](/ms-122/#99v.4) <span class="fac">[99v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/99v.webp)</span>
 
@@ -937,7 +937,7 @@ If there is anything true in what I want to say, then, _e.g._, calculating in de
 
 ![](../graphics/122,99v.svg)
 
-& therefore perform the four arithmetic operations in this notation. But the life of decimal notation would have to be independent of that of stroke notation.
+& therefore perform the four arithmetic operations in this notation. But the life of decimal notation would have to be independent of <span class="doubt">that of stroke notation</span>.
 
 ### [Ms-122](/ms-122/#100r.1) <span class="fac">[100r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/100r.webp)</span>
 
@@ -951,13 +951,13 @@ What does someone who wants to show that mathematics is not logic want to show? 
 
 ### [Ms-122](/ms-122/#101r.2) <span class="fac">[101r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/101r.webp)</span>
 
-He does not want to show that it is impossible to construct, for every mathematical proof, a Russellian proof that (somehow) ‘corresponds’ to it; but that the assumption of such a correspondence is not based on logic.
+He does not want to show that it is impossible to construct, for every mathematical proof, a Russellian proof that (<span class="doubt">somehow</span>) <span class="doubt">‘</span><span class="doubt">corresponds</span><span class="doubt">’</span> to it; but that the assumption of <span class="doubt">such a</span> correspondence is not based on logic.
 
 ### [Ms-122](/ms-122/#101r.3+101v.1) <span class="fac">[101r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/101r.webp),[101v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/101v.webp)</span>
 
 18.01.1940
 
-“But we can always go back to the primitive logical method!” Well, assuming that we can – how is it that we don’t _have_ to? Or are we hasty, careless, when we don’t do it? But how do we go back to the primitive expression? Do we, for example, go through the secondary proof & from its end back into the primary system & see where we end up; or do we proceed in both systems & then connect the end points? And how do we know that in the primary system we arrive at the same result in both cases? Doesn’t the procedure in the secondary system carry conviction with it?
+“But we can always go back to the primitive <span class="doubt">logical</span> <span class="doubt">method</span>!” Well, assuming that we can – how is it that we don’t _have_ to? Or are we hasty, careless, when we don’t do it? But how do we go back to the primitive expression? Do we, for example, go through the secondary proof & from its end back into the primary system & see where we end up; or do we proceed in both systems & then connect the end points? And how do we know that in the primary system we arrive at the same result in both cases? Doesn’t the procedure in the secondary system carry conviction with it?
 
 ### [Ms-122](/ms-122/#101v.2+102r.1) <span class="fac">[101v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/101v.webp),[102r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/102r.webp)</span>
 
@@ -969,7 +969,7 @@ And why do we accept one in place of the other? For _logical_ reasons?
 
 ### [Ms-122](/ms-122/#102r.3) <span class="fac">[102r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/102r.webp)</span>
 
-“But can’t one logically prove that both transformations must lead to the same result?” – But here we are dealing with transformations of signs – how is logic supposed to pass judgement here?
+“But can’t one logically prove that both transformations must lead to the same result?” – But here we are dealing with transformations of signs – how is logic supposed to <span class="doubt">pass judgement</span> here?
 
 ### [Ms-122](/ms-122/#104v.2) <span class="fac">[104v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/104v.webp)</span>
 
@@ -981,11 +981,11 @@ Well, – isn’t the proof in the decimal system here like a _construction_ in 
 
 ### [Ms-122](/ms-122/#104v.4+105r.1) <span class="fac">[104v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/104v.webp),[105r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/105r.webp)</span>
 
-May I put it this way: “The translation of the stroke system into the decimal system presupposes a recursive definition. However, this definition does not introduce the abbreviation of _one_ expression by another. The inductive proof in the decimal system, however, naturally does not contain the set of those symbols that would have to be translated into stroke signs by the recursive definition. This general proof cannot therefore be translated into a proof in the stroke system by means of the recursive definition.”?
+May I put it this way: “The translation of the stroke system into the decimal system presupposes a <span class="doubt">recursive</span> definition. However, this definition does not introduce the abbreviation of _one_ expression by another. The inductive proof in the decimal system, however, naturally does not contain the set of those symbols that would have to be translated into stroke signs by the recursive definition. This general proof cannot therefore be translated into a proof in the stroke system by means of the recursive definition.”?
 
 ### [Ms-122](/ms-122/#105r.2+105v.1) <span class="fac">[105r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/105r.webp),[105v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/105v.webp)</span>
 
-The recursive proof introduces a new technique for signs. – It must therefore make the transition into a new ‘geometry’. (Can we say): we obtain a new method for recognizing a sign?
+The recursive proof introduces a new technique for signs. – It must therefore make the transition into a new ‘geometry’. (<span class="doubt">Can we say</span>): we obtain a new method for recognizing a sign?
 
 ### [Ms-122](/ms-122/#105v.3+106r.1+106v.1) <span class="fac">[105v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/105v.webp),[106r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/106r.webp),[106v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/106v.webp)</span>
 
@@ -997,11 +997,11 @@ That is to say: we reproduce not only the _conditions_ under which this result o
 
 ### [Ms-122](/ms-122/#106v.2) <span class="fac">[106v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/106v.webp)</span>
 
-On the one hand, we must be able to reproduce the proof in its entirety automatically, & on the other hand, this reproduction must itself be the _proof_ of the result.
+On the one hand, we must be able to reproduce the proof in its entirety automatically, & <span class="doubt">on the other hand</span>, this reproduction must itself be the _proof_ of the result.
 
 ### [Ms-122](/ms-122/#106v.3+107r.1) <span class="fac">[106v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/106v.webp),[107r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/107r.webp)</span>
 
-“The proof must be surveyable” is really meant to direct our attention to the difference between the concepts: ‘repeating a proof,’ ‘repeating an experiment.’ Repeating a proof does not mean reproducing the conditions under which a certain result was once obtained, but rather repeating every step _& the result_. And although the proof is thus something that must be capable of being reproduced entirely—automatically—every such reproduction must nevertheless contain the force of proof compelling us to acknowledge the result.
+“The proof must be surveyable” is really meant to direct our attention to the difference between the concepts: ‘repeating a proof,’ ‘repeating an experiment.’ Repeating a proof does not mean reproducing the conditions under which a <span class="doubt">certain</span> result was <span class="doubt">once</span> obtained, but rather repeating every step _& the result_. And although the proof is thus something that must be capable of being reproduced entirely—automatically—every such reproduction must nevertheless contain the force of proof compelling us to acknowledge the result.
 
 ### [Ms-122](/ms-122/#109v.2) <span class="fac">[109v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/109v.webp)</span>
 
@@ -1015,11 +1015,11 @@ Why do we call part of Russell's calculus the one corresponding to differential 
 
 <span class="series-number">57</span> 26.01.1940
 
-Now, it must be clearly stated that the calculations in the stroke notation <img class="math math-inline math-stacked" src="../math/122,110v-1.svg" alt="({S}&#95;{N})" style="width:2.055em;height:0.870em;vertical-align:-0.164em"> will normally always agree with those in the decimal notation. Perhaps, in order to achieve reliable agreement, we will have to resort to having the calculation with strokes checked by _several_ people. And we shall do the same with calculations with even higher numbers in the decimal system. But this already shows that the proofs in the stroke system do not make the proofs in the decimal system compelling.
+Now, it must be clearly stated that the calculations in the stroke notation <img class="math math-inline math-stacked" src="../math/122,110v-1.svg" alt="({S}&#95;{N})" style="width:2.055em;height:0.870em;vertical-align:-0.164em"> will normally always agree with those in the decimal notation. Perhaps, in order to achieve reliable agreement, we will have to resort to having the calculation with strokes <span class="doubt">checked</span> by _several_ people. And we shall do the same <span class="doubt">with</span> calculations with even higher numbers in the decimal system. But this already shows that the proofs in the stroke system do not make the proofs in the decimal system compelling.
 
 ### [Ms-122](/ms-122/#111r.2+111v.1) <span class="fac">[111r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/111r.webp),[111v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/111v.webp)</span>
 
-“But if one did not have these, then one could use those to prove the same thing.” – The same? What is the same? – So, the stroke proof will convince me of the same thing, even if not in the same way. – What if I said: “The place to which a proof leads us cannot be determined independently of this proof.” – Have I been convinced by a proof in the stroke system that the proven sentence has the applicability that the proof in the decimal system gives it – is it, for example, shown in the stroke system that the sentence can also be proven in the decimal system?
+“But if one did not have these, then one could use those to prove the same thing.” – The same? What is the same? – So, the stroke proof will convince me of the same thing, even if not in the same way. – What if I said: <span class="doubt">“</span>The place to which a proof leads us cannot be determined independently of this proof.<span class="doubt">”</span> – Have I been convinced by a proof in the stroke system that the proven sentence has the applicability that the proof in the decimal system gives it – is it, for example, shown in the stroke system that the sentence can also be proven in the decimal system?
 
 ### [Ms-122](/ms-122/#111v.3+112r.1) <span class="fac">[111v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/111v.webp),[112r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/112r.webp)</span>
 
@@ -1041,7 +1041,7 @@ One can bring me to accept this rule in different ways.
 
 ### [Ms-117](/ms-117/#154.1) <span class="fac">[154\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-117/154.webp)</span>
 
-<span class="series-number">59</span> “Every proof shows not only the sentence proved, but also that it can be proven _in this way_.” – But the latter can also be proven in other ways. – “Yes, but the proof proves it in a certain way & therefore proves that it can be demonstrated in this way.” – But _that_, too, could be shown by another proof. – “Yes, but not in this way.” – That means roughly: This proof is a mathematical entity that cannot be replaced by any other entity; one can say that it can convince us of something that nothing else can convince us of, & one can therefore assign to it a sentence that one does not assign to any other proof.
+<span class="series-number">59</span> “Every proof shows not only the sentence proved, but also that it can be proven _in this way_.” – But the latter can also be proven in other ways. – “Yes, but the proof proves it in a certain way & therefore proves that it can be demonstrated in this way.” – But _that_, too, could be shown by another proof. – “Yes, but not in this way.” – That means <span class="doubt">roughly</span>: This proof is a mathematical entity that cannot be replaced by any other entity; one can say that it can convince us of something that nothing else can convince us of, & one can therefore assign to it a sentence that one does not assign to any other proof.
 
 ### [Ms-117](/ms-117/#155.2) <span class="fac">[155\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-117/155.webp)</span>
 
@@ -1081,11 +1081,11 @@ Let us consider that it is not enough for two proofs to meet at the same proposi
 
 ### [Ms-117](/ms-117/#160.7) <span class="fac">[160\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-117/160.webp)</span>
 
-<span class="series-number">63</span> The _exact_ correspondence of a correct (convincing) transition in music & in mathematics.
+<span class="series-number">63</span> The _exact_ correspondence of a <span class="doubt">correct</span> (convincing) transition in music & in mathematics.
 
 ### [Ms-117](/ms-117/#164.3) <span class="fac">[164\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-117/164.webp)</span>
 
-<span class="series-number">64</span> Suppose I gave someone the task: ‘Find a proof of the theorem …’—the answer is, after all, that he presents me with certain signs. All right: _what_ condition must these signs satisfy? They must be a proof of that theorem—but is that a _geometric_ condition? Or a psychological one? Sometimes one could call it a geometric condition; where the means of proof are already prescribed & only a specific arrangement is sought.
+<span class="series-number">64</span> Suppose I gave someone the task: ‘Find a proof of the theorem …’—the <span class="doubt">answer</span> is, after all, that he presents me with certain signs. All right: _what_ condition must these signs satisfy? They must be a proof of that theorem—but is that a _geometric_ condition? Or a psychological one? Sometimes one could call it a geometric condition; where the means of proof are already prescribed & only a specific arrangement is sought.
 
 ### [Ms-117](/ms-117/#172.2) <span class="fac">[172\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-117/172.webp)</span>
 
@@ -1161,7 +1161,7 @@ We do not say: “So _this is how_ we go!”, but rather: “So _this is how_ it
 
 23.02.1940
 
-“And that is what we _call_ ‘the same thing’.” If there were no agreement on what we call ‘red,’ etc., etc., language would cease to exist. But what about the agreement in what we call “agreement”? We can describe the phenomenon of linguistic confusion;—but what are the signs of linguistic confusion for us? Not necessarily turmoil & confusion in action. So, then: that I am at a loss when people speak; that I cannot react in accord with them.
+“And that is what we _call_ ‘the same thing’.” If there were no agreement on what we call ‘red,’ etc., etc., language would cease to exist. But what about the agreement in what we call “agreement”? We can describe the phenomenon of linguistic confusion;—but what are the signs of linguistic confusion for us? Not necessarily turmoil & <span class="doubt">confusion in action</span>. So, then: that I am at a loss when people speak; that I cannot <span class="doubt">react</span> in accord with them.
 
 ### [Ms-117](/ms-117/#184b.2) <span class="fac">[184b\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-117/184b.webp)</span>
 
@@ -1181,7 +1181,7 @@ _‘**The Limits of Empiricism**’_
 
 ### [Ms-117](/ms-117/#185.3+186.1) <span class="fac">[185\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-117/185.webp),[186\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-117/186.webp)</span>
 
-<span class="series-number">72</span> When I do the multiplication, – is the result that people will generally agree with it? There is, after all, a science of conditioned reflexes in calculation; is that mathematics? That science will be based on experiments: & these experiments will be _calculations_. But what if this science were to become quite exact, & ultimately even a ‘mathematical’ science? Is the result of these experiments now that (the) people agree in their calculations, or that they agree in what they call “agreeing”? And so it goes on.
+<span class="series-number">72</span> When I do the multiplication, – is the result that people will generally agree with it? There is, after all, a science of conditioned reflexes in calculation; is that mathematics? That science will be based on experiments: & these experiments will be _calculations_. But what if this science were to become quite exact, & ultimately even a ‘mathematical’ science? Is <span class="doubt">the</span> result of these experiments now that (<span class="doubt">the</span>) people agree in their calculations, or that they agree in what they call “agreeing”? And so it goes on.
 
 ### [Ms-117](/ms-117/#186.2) <span class="fac">[186\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-117/186.webp)</span>
 
@@ -1193,15 +1193,15 @@ It is clear that we can use a mathematical work to study anthropology. But one t
 
 ### [Ms-117](/ms-117/#187.4+188.1) <span class="fac">[187\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-117/187.webp),[188\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-117/188.webp)</span>
 
-<span class="series-number">73</span> Can I, having reached the end of a multiplication, say: “So I agree _with that_! –”? – But can I say it at a _step_ in the multiplication? For example, at the step “2 × 3 = 6”? No more than I can, looking at this paper, say: “So that’s what I call ‘_white_’!”?
+<span class="series-number">73</span> Can I, having reached the end of a multiplication, say: “So I agree _with that_! <span class="doubt">–</span>”? – But can I say it at a _step_ in the multiplication? For example, at the step “2 × 3 = 6”? No more than I can, looking at this paper, say: “So that’s what I call ‘_white_’!”?
 
 ### [Ms-117](/ms-117/#188.2) <span class="fac">[188\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-117/188.webp)</span>
 
-It seems to me that the case would be similar if someone said: “When I recall what I did today, I perform an experiment (I let myself run down) & the memory that then comes serves to show me what others who have seen me will say when asked what I did.”
+It seems to me that the case would be similar if someone <span class="doubt">said</span>: “When I recall what I did today, I perform an experiment (I let myself run down) & the memory that then comes serves to show me what others who have seen me will say when asked what I did.”
 
 ### [Ms-117](/ms-117/#188.3+189.1) <span class="fac">[188\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-117/188.webp),[189\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-117/189.webp)</span>
 
-What would happen if we often found ourselves in a situation where we make a calculation & find it correct; then we check it & find it is wrong: we believe we must have overlooked something earlier—when we check it again, our second calculation seems incorrect to us, and so on. Should I call this calculating, or not? – In any case, he cannot use his calculation as a basis for predicting that he will end up there again next time. – But could I say that he calculated _incorrectly_ this time, because he did not calculate that way again the next time? I could say: where there was _this_ uncertainty, there would be no calculating.
+What would happen if we often found ourselves in a situation where we make a calculation & <span class="doubt">find it correct</span>; then we check it & find it is wrong: we believe we must have overlooked something earlier—when we check it again, our second calculation seems incorrect to us, and so on. Should I call this calculating, or not? – In any case, he cannot use his calculation as a basis for predicting that he will end up there again next time. – But could I say that he calculated _incorrectly_ this time, because he did not calculate that way again the next time? I could say: where there was _this_ uncertainty, there would be no calculating.
 
 ### [Ms-117](/ms-117/#189.2) <span class="fac">[189\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-117/189.webp)</span>
 
@@ -1211,7 +1211,7 @@ But on the other hand, I say again: ‘the way one calculates—that is the righ
 
 <span class="series-number">74</span> 24.02.1940
 
-If I check a calculation several times to be sure that I have calculated correctly, & if I then accept it as correct—have I not repeated an experiment to be sure that I will run down in the same way the next time?—But why should checking it three times convince me that I will run down in the same way the fourth time? – I would say: I checked to be sure ‘that I hadn’t overlooked anything.’ The danger here, I think, is to provide a justification for our approach where there is no justification, & we should simply say: _this is how we do it_.
+If I check a calculation several times to be sure that I have calculated correctly, & if I then accept it as correct—have I not repeated an experiment to be sure that I will run down in the same way the next time?—But why should checking it three times convince me that I will run down in the same way the fourth time? – I would say: I checked to be sure ‘that I hadn’t overlooked anything.’ The danger here, I think, is to <span class="doubt">provide</span> a justification for our approach where there is no justification, & we should simply say: _this is how we do it_.
 
 ### [Ms-117](/ms-117/#190.2) <span class="fac">[190\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-117/190.webp)</span>
 
@@ -1223,7 +1223,7 @@ What if I were to say: “When someone measures the table with a folding ruler, 
 
 ### [Ms-117](/ms-117/#192.2) <span class="fac">[192\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-117/192.webp)</span>
 
-<span class="series-number">75</span> Calculation would lose its sense if _confusion_ were to arise. Just as the use of the words “green” & “blue” would lose its point. And yet it seems nonsensical to say—that an arithmetical sentence _states_ that no confusion will arise. – Is the solution simply that the arithmetical sentence does not become _false_, but useless, if confusion were to arise? Just as the sentence “this room is 16 feet long” would not become _false_ if confusion were to arise in the measuring rods & in measuring. Its sense, not its truth, is based on the proper conduct of the measurements. (But do not be dogmatic here. There are transitions that complicate the analysis.)
+<span class="series-number">75</span> Calculation would lose its sense if _confusion_ were to arise. Just as the use of the words “green” & “blue” would lose its point. And yet it seems nonsensical to say<span class="doubt">—</span>that an arithmetical sentence _states_ that no confusion will arise. – Is the solution simply that the arithmetical sentence does not become _false_, but useless, if confusion were to arise? Just as the sentence “this room is 16 feet long” would not become _false_ if confusion were to arise in the measuring rods & in measuring. Its sense, not its truth, is based on the proper conduct of the measurements. (But do not be dogmatic here. There are transitions that complicate the analysis.)
 
 ### [Ms-117](/ms-117/#192.3+193.1) <span class="fac">[192\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-117/192.webp),[193\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-117/193.webp)</span>
 
@@ -1261,7 +1261,7 @@ The conception of calculation as an experiment easily seems to us to be the only
 
 ### [Ms-117](/ms-117/#196.2) <span class="fac">[196\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-117/196.webp)</span>
 
-Everything else – we think – is drivel. In the experiment, we have something tangible. It is almost as if one said: “A poet, when he writes poetry, conducts a psychological experiment; only in this way can it be explained that a poem can have value.” One misinterprets the essence of ‘_experiment_’, – by believing that every process whose end we eagerly await is what we call “experiment”.
+Everything else <span class="doubt">–</span> we think <span class="doubt">–</span> is drivel. In the experiment, we have something tangible. It is almost as if one said: “A poet, when he writes poetry, conducts a psychological experiment; only in this way can it be explained that a poem can have value.” One misinterprets the essence of ‘_experiment_’, – by believing that every process whose end we eagerly await is what we call “experiment”.
 
 ### [Ms-117](/ms-117/#197.1) <span class="fac">[197\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-117/197.webp)</span>
 
@@ -1281,7 +1281,7 @@ But what does it mean: not to know _why_ it always has to turn out that way? Wel
 
 ### [Ms-117](/ms-117/#205.2) <span class="fac">[205\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-117/205.webp)</span>
 
-It’s almost like saying: What’s the mistake in this piece of music? It doesn’t sound right on the instruments. – Well, one doesn’t _have to_ look for the mistake in the instrumentation; one _could_ look for it in the themes.
+It’s <span class="doubt">almost</span> like saying: What’s the mistake in this piece of music? It doesn’t sound right on the instruments. – Well, one doesn’t _have to_ look for the mistake in the instrumentation; one _could_ look for it in the themes.
 
 ### [Ms-117](/ms-117/#205.3) <span class="fac">[205\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-117/205.webp)</span>
 
@@ -1293,7 +1293,7 @@ How can I put this so that it becomes clear to me? – I want to say: “& it ce
 
 ### [Ms-117](/ms-117/#205.5+206.1) <span class="fac">[205\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-117/205.webp),[206\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-117/206.webp)</span>
 
-That is, I want to say that one can also interpret it in such a way that the other person did not _point something out_ to us; rather, he taught us a different game instead of our game. – But how could the new game make the old one obsolete? – We now see something different, & we can no longer go on playing naively. The game consisted on the one hand in our actions (moves in the game) on the board; and I could now perform these moves just as well as before. But on the other hand, it was essential to the game that I was trying to win blindly; & I can no longer do that.
+That is, I want to say that one can also interpret <span class="doubt">it</span> in such a way that the other person did not _point something out_ to us; rather, he taught us a different game instead of our game. – But how could the new game make the old one obsolete? – We now see something different, & we can no longer go on playing naively. The game consisted on the one hand in our actions (moves in the game) on the board; and I could now perform these moves just as well as before. But on the other hand, it was essential to the game that I was trying to win blindly; & I can no longer do that.
 
 ### [Ms-117](/ms-117/#206.2) <span class="fac">[206\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-117/206.webp)</span>
 
@@ -1301,11 +1301,11 @@ That is, I want to say that one can also interpret it in such a way that the oth
 
 ### [Ms-117](/ms-117/#206.3+207.1) <span class="fac">[206\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-117/206.webp),[207\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-117/207.webp)</span>
 
-And if they now demand a proof of consistency, because otherwise they would be in danger of falling into the swamp at every step—what are they demanding? Well, they are demanding an _order_. But was there _no_ order before?—Well, they are demanding an order that now reassures them.—But are they then like (little) children & are they merely to be lulled?
+And if they now demand a proof of consistency, because otherwise they would be in danger of <span class="doubt">falling into the swamp</span> at every step—what are they demanding? Well, they are demanding an _order_. But was there _no_ order before?—Well, they are demanding an order that now reassures them.—But are they then like (<span class="doubt">little</span>) children & are they merely to be lulled?
 
 ### [Ms-117](/ms-117/#207.2) <span class="fac">[207\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-117/207.webp)</span>
 
-Well, multiplication would become practically unusable because of its ambiguity—that is, for the earlier, normal purposes. Predictions that we had based on multiplications would no longer come true. (If I wanted to predict how long a line of soldiers would be that could be formed from a square of 50 × 50, I would repeatedly get wrong results.) So is this type of calculation wrong? – Well, it is unusable for _these_ purposes. (Perhaps usable for others.) Isn’t it as if I were on one occasion to divide instead of multiplying? (As can actually happen.)
+Well, multiplication would become practically unusable because of its ambiguity—that is, for the earlier, normal purposes. Predictions that we had based on multiplications would no longer come true. (If I wanted to predict how long a line of soldiers would be that could be formed from a square of 50 × 50, I would repeatedly get <span class="doubt">wrong</span> <span class="doubt">results</span>.) So is this type of calculation wrong? – Well, it is unusable for _these_ purposes. (Perhaps usable for others.) Isn’t it as if I were on one occasion to divide instead of multiplying? (As can <span class="doubt">actually</span> happen.)
 
 ### [Ms-117](/ms-117/#207.3) <span class="fac">[207\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-117/207.webp)</span>
 
@@ -1313,7 +1313,7 @@ What does it mean: “You must _multiply_ here, not divide!” –
 
 ### [Ms-117](/ms-117/#207.4+208.1) <span class="fac">[207\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-117/207.webp),[208\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-117/208.webp)</span>
 
-Is ordinary multiplication a _proper_ game; is it _impossible_ to slip up? And is the calculation with (a ‒ a) not a proper game—is it impossible _not_ to slip up?
+Is ordinary multiplication a _proper_ game; is it _impossible_ to slip up? And is the calculation with (a ‒ a) <span class="doubt">not a proper</span> game—is it impossible _not_ to <span class="doubt">slip up</span>?
 
 ### [Ms-117](/ms-117/#208.2) <span class="fac">[208\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-117/208.webp)</span>
 
@@ -1357,7 +1357,7 @@ at another as:
 
 ### [Ms-117](/ms-117/#222.3+223.1) <span class="fac">[222\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-117/222.webp),[223\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-117/223.webp)</span>
 
-We would like to say: ‘heteronomous is not heteronomous; therefore, according to the definition, one can call it “heteronomous”.’ And it sounds perfectly right, goes [English?] quite smoothly, & we needn’t even notice the contradiction. If we become aware of the contradiction, we would first like to say that in the two cases, we do not mean the same thing by the statement that ξ is heteronomous. In one case, it is the unabbreviated statement, in the other, the abbreviated statement according to the definition. We would then like to get out of the situation by saying: <img class="math math-inline" src="../math/ms-117-222-phi.svg" alt="\text{“}{\sim}\;\Phi(\Phi)={\Phi}&#95;{1}\;(\Phi)\text{”}" style="width:9.162em;height:0.873em;vertical-align:-0.164em">. ← But why should we lie to ourselves like that? Here, two _opposing_ paths really lead – to the _same_ thing. Or also: – _it is just as natural_ to say ‘~Φ(Φ)’ in this case as to say ‘Φ(Φ)’. According to the rule, it is just as natural to say that C lies to the right of point A as it is to say that it lies to the left.
+We would like to say: ‘heteronomous is not heteronomous; therefore, according to the definition, one can call it “heteronomous”.’ And it sounds perfectly right, <span class="doubt">goes [English?] quite smoothly</span>, & we needn’t even notice the contradiction. If we become aware of the contradiction, we would <span class="doubt">first</span> like to say that in the two cases, we do not mean the same thing by the statement that ξ is heteronomous. In one case, it is the unabbreviated statement, in the other, the abbreviated statement according to the definition. We would then like to get out of the situation by saying: <img class="math math-inline" src="../math/ms-117-222-phi.svg" alt="\text{“}{\sim}\;\Phi(\Phi)={\Phi}&#95;{1}\;(\Phi)\text{”}" style="width:9.162em;height:0.873em;vertical-align:-0.164em">. ← But why should we lie to ourselves like that? Here, two _opposing_ paths really lead – to the _same_ thing. Or also: – _it is just as natural_ to say ‘~Φ(Φ)’ in this case as to say ‘Φ(Φ)’. According to the rule, it is just as natural to say that C lies to the right of point A as it is to say that it lies to the left.
 
 ![](../graphics/117,223.svg)
 
@@ -1383,7 +1383,7 @@ A language-game can now lose its _sense_, its character as a language-game, thro
 
 ### [Ms-117](/ms-117/#229.2) <span class="fac">[229\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-117/229.webp)</span>
 
-Here too, one could say that, of course, the consideration of language-games has its importance in the fact that language-games (actually) (repeatedly) function. That their importance thus lies in the fact that people can be trained to react to sounds in this way.
+Here too, one could say that, of course, the consideration of language-games has its importance in the fact that language-games (<span class="doubt">actually</span>) (<span class="doubt">repeatedly</span>) function. That their importance thus lies in the fact that people can be trained to react to sounds in this way.
 
 ### [Ms-117](/ms-117/#229.3) <span class="fac">[229\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-117/229.webp)</span>
 
@@ -1395,7 +1395,7 @@ Calculation is a phenomenon that we know from calculation itself. As language is
 
 ### [Ms-117](/ms-117/#230.2+231.1) <span class="fac">[230\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-117/230.webp),[231\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-117/231.webp)</span>
 
-Can one say: ‘The contradiction is harmless if it can be isolated’? But what prevents us from isolating it? That we do not know our way around the calculus. _That_ is the harm. And that is what one means when one says that the contradiction indicates that something is not in order in our calculus. It is merely the _symptom_ of an illness of the whole body. But the body is only ill if we do not know our way around. To say that the calculus has a hidden illness means: what we have before us is, as it is, not a calculus, & _we do not know our way around_ – _i.e._, we cannot give a calculus that corresponds ‘in essentials’ to this calculus-like thing & excludes only what is false in it.
+Can one say: ‘The contradiction is harmless if it can be isolated’? But what prevents us from isolating it? That we do not know our way around the calculus. _That_ is <span class="doubt">the harm</span>. And that is what one means when <span class="doubt">one says</span> that the contradiction indicates that something is not in order in our calculus. It is merely the _symptom_ of an illness of the whole body. But the body is only ill if we do not know our way around. To say that the calculus has a hidden illness means: what we have before us is, as it is, not a calculus, & _we do not know our way around_ – _i.e._<span class="doubt">,</span> we cannot give a calculus that corresponds ‘in essentials’ to this calculus-like thing & excludes only what is <span class="doubt">false</span> in it.
 
 ### [Ms-117](/ms-117/#231.2) <span class="fac">[231\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-117/231.webp)</span>
 
@@ -1437,11 +1437,11 @@ These people would never really use expressions of the form f(f), but they would
 
 ### [Ms-117](/ms-117/#234.4+235.1) <span class="fac">[234\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-117/234.webp),[235\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-117/235.webp)</span>
 
-“Do I see an _order_ that prevents me from inadvertently arriving at a contradiction?” That’s like saying: Show me an order in my technique that convinces me that I can never arrive in this way at a number smaller than that one. I then show him, for example, a recursive proof.
+“Do I see an _order_ that prevents me from inadvertently arriving at a contradiction?” That’s like saying: Show me an order in my technique that convinces me that I can never arrive in this way at a number <span class="doubt">smaller than that one</span>. I then show him, for example, a recursive proof.
 
 ### [Ms-117](/ms-117/#235.2) <span class="fac">[235\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-117/235.webp)</span>
 
-But is it wrong to say: “Well, I’ll continue on my way. If I _see_ a contradiction, then it’s time to do something.” – Does that mean: not really calculating? Why should that _not_ be calculating?! I’ll calmly continue down this path; should I come to an abyss, I’ll try to turn back. Doesn’t that count as ‘walking’?
+But is it wrong to say: “Well, I’ll continue on my way. If I _see_ a contradiction, then it’s time to do something.” – Does that mean: not really calculating? Why should that _not_ be calculating?<span class="doubt">!</span> I’ll <span class="doubt">calmly</span> continue down this path; should I come to an abyss, I’ll try to turn back. Doesn’t that count as ‘walking’?
 
 ### [Ms-117](/ms-117/#235.3+236.1) <span class="fac">[235\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-117/235.webp),[236\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-117/236.webp)</span>
 
@@ -1449,25 +1449,25 @@ Let’s imagine the following case: The people of a certain tribe can only calcu
 
 ### [Ms-117](/ms-117/#236.2+237.1) <span class="fac">[236\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-117/236.webp),[237\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-117/237.webp)</span>
 
-We trust, for example, ‘mechanical’ means of calculation or counting more than our memory. Why? – Does that have to be the case? I may have miscounted, but the machine, once constructed by us in such & such a way, cannot have miscounted. Must I take that position? – “Well, experience has (just) taught us that calculating with the machine is more reliable than calculating with memory. It has taught us that our lives go more smoothly if we calculate with machines.” But must smoothness necessarily be our ideal (must our ideal be that everything is wrapped in cellophane)? Couldn’t I also trust my memory & not trust the machine? And couldn’t I distrust the _experience_ that ‘deludes me into thinking’ that the machine is more reliable?
+We trust, for example, ‘mechanical’ means of calculation or counting more than our memory. Why? – Does that have to be the case? I may have miscounted, but the machine, once constructed by us in such & such a way, cannot have miscounted. Must I take that position? – “Well, experience has (<span class="doubt">just</span>) taught us that calculating with the machine is more reliable than calculating with memory. It has taught us that our lives go more smoothly if we calculate with machines.” But must smoothness necessarily be our ideal (must our ideal be that everything is wrapped in cellophane)? Couldn’t I also trust my memory & not trust the machine? And couldn’t I distrust the _experience_ that ‘deludes me into thinking’ that the machine is more reliable?
 
 ### [Ms-117](/ms-117/#239.3+240.1) <span class="fac">[239\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-117/239.webp),[240\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-117/240.webp)</span>
 
-<span class="series-number">82</span> My goal is unclear to me: The goal of these remarks (is unclear to me). For I can, after all, know my way around _after_ the proof of consistency in places where I did not know my way around before the proof. Just as, before the proof showing that only _these_ regular n-gons can be constructed with straightedge & compasses, I tried to construct such polygons at random, & gave it up afterwards. Before that, I was not sure that among the types of multiplication that correspond to _this_ description, there is none that yields a result other than the accepted one. But let us assume that my uncertainty is one that began only at a certain distance from the normal methods of calculation; & let us assume we said: There it does no harm, for if I calculate in a very abnormal way, I simply have to reconsider everything. Would that not be quite all right?
+<span class="series-number">82</span> My goal is unclear to me: The goal of these remarks (<span class="doubt">is unclear to me</span>). For I can, after all, know my way around _after_ the proof of consistency in places where I did not know my way around before the proof. Just as, before the proof showing that only _these_ regular n-gons <span class="doubt">can be constructed</span> with straightedge & compasses, I tried to construct such polygons at random, & gave it up afterwards. Before that, I was not sure that among the types of multiplication that correspond to _this_ description, there is none that yields a result other than the accepted one. But let us assume that my uncertainty is one that began only at a certain distance from the normal methods of calculation; & let us assume we said: There it does no harm, for if I calculate in a very abnormal way, I simply have to reconsider everything. Would that not be quite all right?
 
 ### [Ms-117](/ms-117/#240.2) <span class="fac">[240\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-117/240.webp)</span>
 
-I want to ask: _Must_ a proof of consistency (or unambiguity) (necessarily) give me greater certainty than I have without it? And, if I really set out on adventures, _can_ I not also embark on those in which this proof no longer offers me any certainty?
+I want to ask: _Must_ a proof of consistency (or unambiguity) (<span class="doubt">necessarily</span>) give me greater certainty than I have without it? And, if I really set out on adventures, _can_ I not also embark on those in which this proof no longer offers me any certainty?
 
 ### [Ms-117](/ms-117/#240.3+241.1) <span class="fac">[240\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-117/240.webp),[241\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-117/241.webp)</span>
 
-My goal is to change our _attitude_ to contradiction & to the proof of consistency. (_Not_ to show that this proof shows only (something) unimportant. How _could_ that even be the case!)
+My goal is to change our _attitude_ to contradiction & to the proof of consistency. (_Not_ to show that this proof shows only (<span class="doubt">something</span>) unimportant. How _could_ that even be the case!)
 
 ### [Ms-117](/ms-117/#241.2) <span class="fac">[241\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-117/241.webp)</span>
 
 08.03.1940
 
-If I, for example, were interested in creating contradictions, perhaps for aesthetic purposes, then I would now unreservedly accept the inductive proof (of consistency) & say: it is hopeless to want to create a contradiction in this calculus; the proof shows you that it is not possible. (Proof in the theory of harmony.) – – –
+If I, for example, were interested in creating contradictions, perhaps for aesthetic purposes, then I would now unreservedly accept the inductive proof (<span class="doubt">of consistency</span>) & say: it is hopeless to want to create a contradiction in this calculus; the proof shows you that it is not possible. (Proof in the theory of harmony.) – – –
 
 ### [Ms-117](/ms-117/#242.5+243.1) <span class="fac">[242\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-117/242.webp),[243\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-117/243.webp)</span>
 
@@ -1497,7 +1497,7 @@ What kind of sentence is this: you can entrust yourself to the calculus only _th
 
 ### [Ms-117](/ms-117/#244.2+245.1) <span class="fac">[244\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-117/244.webp),[245\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-117/245.webp)</span>
 
-I create order; I say: ‘there are only _these_ possibilities: …’. It is like when I determine the number of possible permutations of the elements A, B, C: before the order was there, I might have had only a very vague idea of how many possibilities there were. The order is a means of not overlooking any permutation, not repeating any. It is now quite certain that I have not overlooked anything. – But so certain that I could hang the eternal bliss of the calculus on this certainty? Is it now certain that people will never want to calculate differently? That people will never look at our calculus the way we look at the counting of natives whose numbers (only) reach five? – that we will never want to look at reality _differently_? [Lessingian] But _that_ is not the certainty that this order is supposed to give us. It is not the eternal correctness of the calculus that is to be secured.
+I create order; I say: ‘there are only _these_ possibilities: …’. It is like when I <span class="doubt">determine</span> the number of possible permutations of the elements A, B, C: before <span class="doubt">the order was there</span>, I might have had only a very vague idea of how many possibilities there were. The order is a means of not overlooking any permutation, not repeating any. It is now quite certain that I have not overlooked anything. – But so certain that I could hang the eternal bliss of the calculus on this certainty? Is it now certain that people will never want to calculate differently? That people will never look at our calculus the way we look at the counting of natives whose numbers (only) reach five? – that we will never want to look at reality _differently_? [Lessingian] But _that_ is not the certainty that this order is supposed to give us. It is not the eternal correctness of the calculus that is to be secured.
 
 ### [Ms-117](/ms-117/#245.2) <span class="fac">[245\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-117/245.webp)</span>
 
@@ -1515,7 +1515,7 @@ Could I imagine that one would be just as afraid of the possibility of construct
 
 ### [Ms-117](/ms-117/#246.3+247.1) <span class="fac">[246\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-117/246.webp),[247\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-117/247.webp)</span>
 
-How does it come about that we are at all tempted (or are close to it) to cancel (3 ‒ 3) in (3 ‒ 3) ∙ 2 = (3 ‒ 3) ∙ 5? How does it come about that this step seems plausible according to the rules, & how does it come about that it is nevertheless unusable? When one wants to describe this situation, it is extremely easy to make a mistake in the description. (It is therefore very difficult to describe.) The descriptions that immediately come to our lips are (all) misleading – that is how our language is structured.
+How does it come about that we are at all tempted (or are close to it) to cancel (3 ‒ 3) in (3 ‒ 3) ∙ 2 = (3 ‒ 3) ∙ 5? How does it come about that this step seems plausible according to the rules, & how does it come about that it is nevertheless unusable? When one wants to describe this situation, it is extremely easy to make a mistake in the description. (It is therefore very difficult to describe.) The descriptions that immediately come to our lips are (<span class="doubt">all</span>) misleading – that is how our language is structured.
 
 ### [Ms-117](/ms-117/#247.2) <span class="fac">[247\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-117/247.webp)</span>
 
@@ -1523,15 +1523,15 @@ In doing so, one will also always slip from describing into explaining.
 
 ### [Ms-117](/ms-117/#247.3+248.1+249.1) <span class="fac">[247\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-117/247.webp),[248\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-117/248.webp),[249\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-117/249.webp)</span>
 
-It was, or seems to be, _something like_ this: We have a calculus, let us say, with the beads of an abacus; we replace this with a calculus using written symbols; this calculus suggests to us an extension of the method of calculation that the first calculus did not suggest—or perhaps better: the second calculus _blurs_ a distinction that was impossible to overlook in the first. If the point of the first calculus is that this distinction is made—and it is not made in the second—then the second has thereby lost its usefulness as a substitute for the first. And now the problem might arise—so it seems—: _where_ have we departed from the original calculus, and which boundaries in the new one correspond to the natural boundaries of the old? I have a system of rules for a calculus, rules that were modelled _roughly_ on another calculus. I took it as my model. But I have gone beyond it. This was indeed an advantage; but now the new calculus has become unusable in certain respects (at least for the old purposes). I therefore seek to modify it: that is, to replace it with a _somewhat_ different one. Namely, one that has the advantages of the new one without its disadvantages. But is this a clearly _defined_ task? Is there—one might also ask—_the correct_ logical calculus, only without the contradictions? Could one say, for example, that while R’s Theory of Types avoids contradiction, R’s calculus is not _the_ general logical calculus, but rather an artificially restricted, mutilated one? Could one say that the _pure_, _general_ logical calculus has yet to be found??
+It was, or seems to be, _something like_ this: We have a calculus, let us say, with the beads of an abacus; we replace this with a calculus using written symbols; this calculus suggests to us an extension of the <span class="doubt">method</span> of calculation that the first calculus did not suggest—or perhaps better: the second calculus _blurs_ a distinction that was impossible to overlook in the first. If the point of the first calculus is that this distinction is made—and it is not made in the second—then the second has thereby lost its usefulness as a <span class="doubt">substitute for the first</span>. And now the problem might arise—so it seems—: _where_ have we departed from the original calculus, and which boundaries in the new one correspond to the natural boundaries of the old? I have a system of rules for a calculus, rules that were modelled _roughly_ on another calculus. I took <span class="doubt">it</span> as my model. But I have gone beyond it. This was indeed an advantage; but now the new calculus has become unusable in certain respects (at least for the old purposes). I therefore seek to modify it: that is, to replace it with a _somewhat_ different one. Namely, one that has the advantages of the new one without its disadvantages. But is this a clearly _defined_ task? Is there—one might also ask—_the correct_ logical calculus<span class="doubt">,</span> only without the contradictions? Could one say, for example, that while R’s Theory of Types avoids contradiction, R’s calculus is not _the_ general logical calculus, but rather an artificially restricted, mutilated one? Could one say that the _pure_, _general_ logical calculus has yet to be found??
 
 ### [Ms-117](/ms-117/#249.2+250.1) <span class="fac">[249\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-117/249.webp),[250\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-117/250.webp)</span>
 
-I played a game & followed certain rules in doing so: but _how_ I followed them depended on ⋎ circumstances & this dependence was not laid down in black and white. (This is a somewhat misleading account.) Now I wanted to play this game in such a way that I followed the rules ‘mechanically’ & I ‘formalized’ the game. In doing so, however, I came to places where the game lost _all_ its point; I therefore wanted to avoid these ‘mechanically’. – The formalization of logic had not been carried out satisfactorily. But why had it been attempted in the first place? (What was it good for?) Did this idea not spring from a mistaken conception?
+I played a game & followed certain rules in doing so: but _how_ I followed them depended on ⋎ circumstances & this dependence was not laid down in black and white. (This is a somewhat misleading account.) Now I wanted to play this game in such a way that I followed the rules ‘mechanically’ & I ‘formalized’ the game. In doing so, however, I came to places where the game lost _all_ its point; I therefore wanted to avoid these ‘mechanically’. – The formalization of logic had not been carried out satisfactorily. But why had it been attempted in the first place? (What was it good for?) Did <span class="doubt">this</span> idea not spring from a mistaken conception?
 
 ### [Ms-117](/ms-117/#250.2+251.1) <span class="fac">[250\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-117/250.webp),[251\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-117/251.webp)</span>
 
-The question “What was it good for?” was a thoroughly _essential_ question. For the calculus had not been invented for a practical purpose, but rather to ‘establish the foundations of arithmetic’. But who says that arithmetic is logic; or what one must do with logic to make it, in some sense, the foundation of arithmetic? If, for example, aesthetic considerations had led us to attempt this, who says that we could succeed? (Who says that this English poem can be translated into German to our satisfaction?!) (Even _though_ it is clear that, in _one_ sense, there is a German translation for every English sentence.)
+The question “What was it good for?” was a thoroughly _essential_ question. For the calculus had not been invented for a practical purpose, but rather to ‘establish the foundations of arithmetic’. But who says that arithmetic is logic; or what one must do with logic to make it, in some sense, the foundation of arithmetic? If, for example, aesthetic <span class="doubt">considerations</span> had led us to attempt this, who says that we could succeed? (Who says that this English poem can be translated into German to our satisfaction?!) (Even _though_ it is clear that, in _one_ sense, there is a German translation for every English sentence.)
 
 ### [Ms-117](/ms-117/#251.3) <span class="fac">[251\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-117/251.webp)</span>
 
@@ -1543,7 +1543,7 @@ If I allow cancellation of the factor (3 ‒ 3), calculation loses its point. Bu
 
 ### [Ms-117](/ms-117/#251.5+252.1) <span class="fac">[251\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-117/251.webp),[252\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-117/252.webp)</span>
 
-At certain points the calculus tempted me to do away with the calculus itself. I now want a calculus that does not do this, & I exclude these points. – But does that mean that every calculus in which such an exclusion has not taken place is an uncertain one? ‘Well, the discovery of these points served as a warning to me.’ – But haven’t you _misunderstood_ this ‘warning’?!
+At certain points the calculus tempted me to do away with the calculus itself. I now want a calculus that does not do this, & I exclude these points. – But does that mean that every calculus in which such an exclusion has not <span class="doubt">taken place</span> is an uncertain one? ‘Well, the discovery of these points served as a warning to me.’ – But haven’t you _misunderstood_ this ‘warning’?<span class="doubt">!</span>
 
 ### [Ms-117](/ms-117/#252.2) <span class="fac">[252\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-117/252.webp)</span>
 
@@ -1553,17 +1553,17 @@ Can one prove that one has overlooked nothing? – Certainly. And must one not p
 
 ### [Ms-117](/ms-117/#252.3+253.1) <span class="fac">[252\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-117/252.webp),[253\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-117/253.webp)</span>
 
-The proof of consistency must give us grounds for a prediction; & that is its _practical purpose_. This does not mean that this proof is a proof from the physics of our technique of calculation—that is, a proof of applied mathematics—but that the application that comes most readily to mind, & the one for whose sake we care about this proof, is that prediction. The prediction is not: “_in this way_, no disorder will arise” (for that is not a prediction, but the mathematical sentence) but rather: “no disorder will arise.”
+The proof of consistency must give us grounds for a prediction; & that is its _practical purpose_. This does not mean that this proof is a proof from the physics of our technique of calculation—that is, a proof of applied mathematics—<span class="doubt">but</span> that the application that comes most readily to mind, & the one for whose sake we care about this proof, is that prediction. The prediction is not: “_in this way_, no disorder will arise” (for that is not a prediction, but the mathematical sentence) but rather: “no disorder will arise.”
 
 ### [Ms-117](/ms-117/#253.3) <span class="fac">[253\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-117/253.webp)</span>
 
-I wanted to say: The proof of consistency can only _reassure_ us if it is a valid reason for that prediction.
+I wanted to say: The proof of consistency can only _reassure_ us if it is a valid reason for <span class="doubt">that</span> prediction.
 
 ### [Ms-117](/ms-117/#253.4) <span class="fac">[253\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-117/253.webp)</span>
 
 <span class="series-number">87</span> 12.03.1940
 
-Where it is enough for me that it is proven that a contradiction, or a trisection of the angle, cannot be constructed in _this_ way, the inductive proof does what is expected of it. But if I had to fear that something, somehow, might one day be interpreted as a construction of a contradiction, then no proof can take away this indefinite fear.
+Where it is enough for me that it is proven that a contradiction, or a trisection of the angle, cannot be constructed in _this_ way, the inductive proof does what is expected of it. But if I had to fear that <span class="doubt">something, somehow</span>, <span class="doubt">might</span> one day be interpreted <span class="doubt">as a construction of a</span> contradiction, then no proof can take away this indefinite fear.
 
 ### [Ms-117](/ms-117/#255.4) <span class="fac">[255\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-117/255.webp)</span>
 
@@ -1579,11 +1579,11 @@ How could a proof put the calculus in order at a fundamental level? How could it
 
 ### [Ms-117](/ms-117/#256.4) <span class="fac">[256\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-117/256.webp)</span>
 
-We will see the contradiction in a completely different light if we consider its occurrence & its consequences, as it were, anthropologically—than if we look at it with the mathematician’s indignation. That is, we will see it differently if we only try to _describe_ how the contradiction influences language-games, as opposed to looking at it from the point of view of a mathematical legislator.
+We will see the contradiction in a completely different light if we consider its occurrence & its consequences, <span class="doubt">as it were</span>, anthropologically—than if we look at it with the mathematician’s indignation. That is, we will see it differently if we only try to _describe_ how the contradiction influences language-games, as opposed to looking at it from the point of view of a mathematical legislator.
 
 ### [Ms-117](/ms-117/#258.2) <span class="fac">[258\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-117/258.webp)</span>
 
-<span class="series-number">88</span> But hold on! Is it not clear that no one wants to arrive at a contradiction? That therefore, the person to whom you present the possibility of a contradiction will do everything to make such a contradiction impossible? (That therefore, whoever does not do so is a sleepyhead.)
+<span class="series-number">88</span> But hold on! Is it not clear that no one wants to arrive at a contradiction? That therefore, the person to whom you <span class="doubt">present</span> the possibility of a contradiction will do everything to make such a contradiction impossible? (That therefore, whoever does not do so is a sleepyhead.)
 
 ### [Ms-117](/ms-117/#258.3) <span class="fac">[258\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-117/258.webp)</span>
 

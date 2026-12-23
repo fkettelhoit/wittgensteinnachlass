@@ -118,6 +118,27 @@ fn extract_html_tags(text: &str) -> Vec<String> {
         .collect()
 }
 
+const DOUBT: &str = "<span class=\"doubt\">";
+
+/// The HTML tags without doubt marks (`<span class="doubt">` and its closing tag),
+/// and the number of doubt marks. A translation may have no word for a doubtful one.
+fn split_doubt_tags(tags: Vec<String>) -> (Vec<String>, usize) {
+    let (mut kept, mut open, mut doubts) = (vec![], vec![], 0);
+    for tag in tags {
+        if tag == DOUBT {
+            open.push(true);
+            doubts += 1;
+        } else if tag.starts_with("<span") {
+            open.push(false);
+            kept.push(tag);
+        } else if tag == "</span>" && open.pop() == Some(true) {
+        } else {
+            kept.push(tag);
+        }
+    }
+    (kept, doubts)
+}
+
 /// Extract all image references from text.
 fn extract_images(text: &str) -> Vec<String> {
     static DRAWING: LazyLock<Regex> = LazyLock::new(|| {
@@ -206,8 +227,16 @@ pub fn verify_remark(
     }
 
     // Structural check — HTML tags (outside math) must match
-    let de_tags = extract_html_tags(de_body);
-    let en_tags = extract_html_tags(en_body);
+    let (de_tags, de_doubts) = split_doubt_tags(extract_html_tags(de_body));
+    let (en_tags, en_doubts) = split_doubt_tags(extract_html_tags(en_body));
+    if en_doubts > de_doubts {
+        issues.push(Issue {
+            file: file_name.to_string(),
+            remark_id: remark_id.to_string(),
+            check: "structure",
+            description: format!("{en_doubts} doubt marks in EN, only {de_doubts} in DE"),
+        });
+    }
     if de_tags != en_tags {
         issues.push(Issue {
             file: file_name.to_string(),

@@ -2619,7 +2619,7 @@ For I would now have to find, in the terminology of this theory, an expression f
 
 ### [Ms-102](/ms-102/#119r.2) <span class="fac">[119r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/119r.webp)</span>
 
-But how is this measure of how much is said to be found?
+But how is this measure of <span class="doubt">how much is said</span> to be found?
 
 ### [Ms-102](/ms-102/#119r.3) <span class="fac">[119r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/119r.webp)</span>
 
@@ -4429,7 +4429,7 @@ But it is not merely accompanied by the _wish_! But by the will.
 
 ### [Ms-103](/ms-103/#75r.3) <span class="fac">[75r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/75r.webp)</span>
 
-We feel, so to speak, responsible for the movement.
+We feel, <span class="doubt">so to speak</span>, responsible for the movement.
 
 ### [Ms-103](/ms-103/#75r.4) <span class="fac">[75r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/75r.webp)</span>
 

@@ -50,11 +50,11 @@ Nor is the house a complex made up of the bricks and their spatial relations. Th
 
 ### [Ts-214a1](/ts-214a1/#2.7+3.1) <span class="fac">[2\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-214a1/2.webp),[3\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-214a1/3.webp)</span>
 
-Now one can indeed point to a configuration and say: this configuration consists entirely of _objects_ I already know; but one cannot ‘point to a false fact’ and say this.
+Now one can indeed point to a configuration and say: this configuration consists entirely of <span class="doubt">objects</span> I already know; but one cannot ‘point to a false fact’ and say this.
 
 ### [Ts-214a1](/ts-214a1/#3.2) <span class="fac">[3\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-214a1/3.webp)</span>
 
-The expression “to describe a fact” or “the description of a fact” for the statement that asserts that the fact obtains is also _misleading_, because it sounds like “to describe the animal I saw”.
+The expression “to describe a fact” or “the description of a fact” for the statement that asserts that the fact obtains is also <span class="doubt">misleading</span>, because it sounds like “to describe the animal I saw”.
 
 ### [Ts-214a1](/ts-214a1/#3.3) <span class="fac">[3\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-214a1/3.webp)</span>
 

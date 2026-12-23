@@ -30,7 +30,7 @@ Und willst Du mir sagen, er spürt das nicht?! Wie _weiß_ er's denn sonst? – 
 
 ### [Ms-144](/ms-144/#1v.3) <span class="fac">[1v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-144/1v.webp)</span>
 
-Denn denk Dir die Empfindungen hervorgerufen durch die _Gebärden_ des Grauns: die Worte “mir graut davor” sind ja auch so eine Gebärde; & wenn ich sie beim Aussprechen höre & fühle, gehört das zu jenen übrigen Empfindungen. Warum soll denn die ungesprochene Gebärde die gesprochene begründen?
+Denn denk Dir die Empfindungen hervorgerufen durch die _Gebärden_ des Grauns<span class="doubt">:</span> die Worte “mir graut davor” sind ja auch so eine Gebärde; & wenn ich sie beim Aussprechen höre & fühle, gehört das zu jenen übrigen Empfindungen. Warum soll denn die ungesprochene Gebärde die gesprochene begründen?
 
 ### [Ms-144](/ms-144/#4r.1) <span class="fac">[4r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-144/4r.webp)</span>
 
@@ -146,7 +146,7 @@ Besteht eine Voraussetzung nicht, wo ein Zweifel besteht? Und der Zweifel kann g
 
 ### [Ms-144](/ms-144/#9r.3) <span class="fac">[9r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-144/9r.webp)</span>
 
-Es ist hier wie mit dem Verhältnis: physikalischer Gegenstand & Sinneseindrücke. Wir haben (hier) _zwei_ Sprachspiele, & ihre Beziehungen zu einander sind komplizierter Art. – Will man diese Beziehungen auf eine _einfache_ Formel bringen, so geht man fehl.
+Es ist hier wie mit dem Verhältnis: physikalischer Gegenstand & Sinneseindrücke. Wir haben (<span class="doubt">hier</span>) _zwei_ Sprachspiele, & ihre Beziehungen zu einander sind komplizierter Art. – Will man diese Beziehungen auf eine _einfache_ Formel bringen, so geht man fehl.
 
 ### [Ms-144](/ms-144/#10r.1) <span class="fac">[10r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-144/10r.webp)</span>
 
@@ -154,7 +154,7 @@ Es ist hier wie mit dem Verhältnis: physikalischer Gegenstand & Sinneseindrück
 
 ### [Ms-144](/ms-144/#10r.2) <span class="fac">[10r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-144/10r.webp)</span>
 
-Was würden wir denn Einem entgegnen, der uns mitteilte bei _ihm_ sei das Verstehen ein innerer Vorgang? ‒ ‒ Was würden wir ihm entgegnen, wenn er sagte, bei ihm sei das Schachspielenkönnen ein innerer Vorgang? – Daß nichts, was in ihm vorgeht, uns interessiert, wenn wir wissen wollen, ob er Schach spielen kann. – Und wenn er nun darauf antwortet, es interessiere uns eben doch: – nämlich, ob er Schach spielen könne, – da müßten wir ihn auf die Kriterien aufmerksam machen, die uns seine Fähigkeit beweisen würden, & anderseits auf die Kriterien der ‘inneren Zustände’. Auch wenn Einer nur dann, & nur solange, das & das könnte, als er etwas bestimmtes fühlt, wäre das Gefühl nicht die Fähigkeit.
+Was würden wir denn Einem entgegnen, der uns mitteilte bei _ihm_ sei das Verstehen ein innerer Vorgang? ‒ ‒ Was würden wir ihm entgegnen, wenn er sagte, bei ihm sei das Schachspielenkönnen ein innerer Vorgang? – Daß nichts, was in ihm vorgeht, uns interessiert, wenn wir wissen wollen, ob er Schach spielen kann. – Und wenn er nun darauf antwortet, es interessiere uns eben doch: – nämlich, ob er Schach spielen könne, – da müßten wir ihn auf die Kriterien aufmerksam machen, die uns seine Fähigkeit beweisen würden, & anderseits auf die Kriterien der ‘inneren Zustände’. Auch wenn Einer nur dann, & nur solange, <span class="doubt">das & das könnte,</span> als er etwas bestimmtes fühlt, wäre das Gefühl nicht die Fähigkeit.
 
 ### [Ms-144](/ms-144/#10v.1) <span class="fac">[10v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-144/10v.webp)</span>
 
@@ -230,11 +230,11 @@ Und heißt das, es sei unsinnig, je die Frage zu stellen: ob der Traum wirklich 
 
 ### [Ms-144](/ms-144/#14v.2) <span class="fac">[14v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-144/14v.webp)</span>
 
-Die Evolution der höheren Tiere & des Menschen & das Erwachen des Bewußtseins auf einer bestimmten Stufe. Das Bild ist etwa dies: Die Welt ist, trotz aller Ätherschwingungen, die sie durchziehen, dunkel. Eines Tages aber macht der Mensch sein sehendes Auge auf, & es wird hell. Unsere Sprache beschreibt zuerst einmal ein Bild. Was mit dem Bild zu geschehen hat, wie es zu verwenden ist, bleibt im Dunkeln. Aber es ist ja klar, daß es erforscht werden muß, wenn man den Sinn unsrer Aussage verstehen will. Das Bild aber scheint uns dieser Arbeit zu überheben; es deutet schon auf eine bestimmte Verwendung. Dadurch hat es uns zum Besten.
+Die Evolution der höheren Tiere & des Menschen & das Erwachen des Bewußtseins auf einer bestimmten Stufe. Das Bild ist etwa dies: Die Welt ist, trotz aller Ätherschwingungen, die sie durchziehen, dunkel. Eines Tages aber macht der Mensch sein sehendes Auge auf, & es wird hell. Unsere Sprache beschreibt zuerst einmal ein Bild. Was mit dem Bild zu geschehen hat, wie es zu verwenden ist, bleibt im Dunkeln. Aber es ist ja klar, daß es erforscht werden muß, wenn man den Sinn unsrer Aussage verstehen will. Das Bild aber scheint uns dieser Arbeit zu überheben; es deutet schon auf eine bestimmte Verwendung. Dadurch hat es uns zum <span class="doubt">B</span>esten.
 
 ### [Ms-144](/ms-144/#15r.1) <span class="fac">[15r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-144/15r.webp)</span>
 
-<span class="series-number">viii</span> “Meine kinästhetischen Empfindungen belehren mich über die Bewegungen & Lagen meiner Glieder.” Ich lasse meinen Zeigefinger eine leichte pendelnde Bewegung mit kleinem Ausschlag machen. Ich spüre sie kaum, oder gar nicht. Vielleicht ein wenig in der Fingerspitze als ein leichtes Spannen. (Gar nicht im Gelenk.) Und diese Empfindung belehrt mich über die Bewegung? – denn ich kann sie genau beschreiben.
+<span class="series-number">viii</span> “Meine kinästhetischen Empfindungen belehren mich über die Bewegungen & Lagen meiner Glieder.” Ich lasse meinen Zeigefinger eine leichte pendelnde Bewegung mit kleinem Ausschlag machen. Ich spüre sie kaum, oder gar nicht. Vielleicht ein wenig in der Fingerspitze als ein leichtes Spannen. (Gar nicht im Gelenk.) Und diese Empfindung belehrt mich über die Bewegung? – denn ich kann <span class="doubt">sie</span> genau beschreiben.
 
 ### [Ms-144](/ms-144/#15r.2) <span class="fac">[15r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-144/15r.webp)</span>
 
@@ -278,7 +278,7 @@ Ein ‘Gefühl’ hat für uns ein ganz _bestimmtes_ Interesse. Und dazu gehört
 
 ### [Ms-144](/ms-144/#18r.1) <span class="fac">[18r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-144/18r.webp)</span>
 
-<span class="series-number">ix</span> Wer den eigenen Kummer beobachtet, mit welchen Sinnen beobachtet er ihn? Mit einem besondern Sinn; mit einem, der den Kummer _fühlt_? So fühlt er ihn _anders_, wenn er ihn beobachtet? Und welchen beobachtet er nun; den, welcher nur da ist, während er beobachtet wird? ‘Beobachten’ erzeugt nicht das Beobachtete. (Das ist eine begriffliche Feststellung.) Oder: Ich ‘beobachte’ nicht _das_, was durch's Beobachten erst entsteht. Das Objekt des Beobachtens ist ein Anderes.
+<span class="series-number">ix</span> Wer den eigenen Kummer beobachtet, mit welchen Sinnen beobachtet er ihn? Mit einem besondern Sinn; mit einem, der den Kummer _fühlt_? So fühlt er ihn _anders_, wenn er ihn beobachtet? Und welchen beobachtet er nun; den<span class="doubt">,</span> welcher nur da ist, während er beobachtet wird? ‘Beobachten’ erzeugt nicht das Beobachtete. (Das ist eine begriffliche Feststellung.) Oder: Ich ‘beobachte’ nicht _das_, was durch's Beobachten erst entsteht. Das Objekt des Beobachtens ist ein Anderes.
 
 ### [Ms-144](/ms-144/#18r.2) <span class="fac">[18r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-144/18r.webp)</span>
 
@@ -532,7 +532,7 @@ Man zeigt mir einen Bildhasen & fragt mich, was das sei; ich sage “Das ist ein
 
 ### [Ms-144](/ms-144/#26r.3) <span class="fac">[26r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-144/26r.webp)</span>
 
-Der Aspektwechsel. “Du würdest doch sagen, daß sich das Bild jetzt gänzlich geändert hat!” Aber was ist anders: mein Eindruck? meine Stellungnahme? – Kann ich's sagen? Ich _beschreibe_ die Änderung, wie eine Wahrnehmung; ganz als hätte sich der Gegenstand vor meinen Augen geändert.
+Der Aspektwechsel. “Du würdest doch sagen, daß sich das Bild jetzt gänzlich geändert hat!” Aber was ist anders: mein Eindruck? meine Stellungnahme? – Kann ich's sagen? Ich _beschreibe_ die Änderung<span class="doubt">,</span> wie eine Wahrnehmung; ganz als hätte sich der Gegenstand vor meinen Augen geändert.
 
 ### [Ms-144](/ms-144/#26r.4) <span class="fac">[26r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-144/26r.webp)</span>
 
@@ -841,7 +841,7 @@ Der H.-E.-Kopf. Man fragt sich: Wie ist es möglich, daß das Auge, dieser _Punk
 
 ### [Ms-144](/ms-144/#34v.2) <span class="fac">[34v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-144/34v.webp)</span>
 
-(Ich strebe nicht mit allen diesen Beispielen irgend eine Vollständigkeit an. Nicht eine Klassifikation der psychologischen Begriffe. Sie sollen nur den Leser in den Stand setzen, sich in begrifflichen Unklarheiten zu helfen.)
+(Ich strebe nicht mit allen diesen Beispielen irgend eine Vollständigkeit an. Nicht eine Klassifikation der psychologischen Begriffe. Sie sollen nur den Leser in den Stand setzen, sich in begrifflichen <span class="doubt">Unklarheiten</span> zu helfen.)
 
 ### [Ms-144](/ms-144/#34v.3) <span class="fac">[34v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-144/34v.webp)</span>
 

@@ -356,7 +356,7 @@ Was denkbar ist, ist auch möglich.
 
 ### [Ms-104](/ms-104/#8.8) <span class="fac">[8\[8\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/8.webp)</span>
 
-<span class="series-number">4˙05</span> Es liegt im Wesen des Satzes, daß er uns einen uns _neuen_ Sinn mitteilen kann.
+<span class="series-number">4˙05</span> Es liegt im Wesen des Satzes, daß er uns einen <span class="doubt">uns</span> _neuen_ Sinn mitteilen kann.
 
 ### [Ms-104](/ms-104/#8.9) <span class="fac">[8\[9\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/8.webp)</span>
 

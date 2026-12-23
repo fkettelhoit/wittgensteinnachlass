@@ -2619,7 +2619,7 @@ Ich müßte nämlich jetzt in der Redeweise dieser Theorie einen Ausdruck dafür
 
 ### [Ms-102](/ms-102/#119r.2) <span class="fac">[119r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/119r.webp)</span>
 
-Aber wie ist dies Maß Vielsagendheit zu finden?
+Aber wie ist dies Maß <span class="doubt">Vielsagendheit</span> zu finden?
 
 ### [Ms-102](/ms-102/#119r.3) <span class="fac">[119r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/119r.webp)</span>
 
@@ -4429,7 +4429,7 @@ Aber sie ist nicht nur vom _Wunsch_ begleitet! Sondern vom Willen.
 
 ### [Ms-103](/ms-103/#75r.3) <span class="fac">[75r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/75r.webp)</span>
 
-Wir fühlen uns sozusagen für die Bewegung verantwortlich.
+Wir fühlen uns <span class="doubt">sozusagen</span> für die Bewegung verantwortlich.
 
 ### [Ms-103](/ms-103/#75r.4) <span class="fac">[75r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/75r.webp)</span>
 

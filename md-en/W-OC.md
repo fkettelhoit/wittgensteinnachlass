@@ -22,7 +22,7 @@
 
 ### [Ms-172](/ms-172/#1.4+2.1) <span class="fac">[1\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-172/1.webp),[2\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-172/2.webp)</span>
 
-<span class="series-number">4</span> “I know that I am a human being.” In order to see how unclear the sense of the sentence is, consider its negation. One could most likely understand it in this way: “I know that I have human organs.” (For example, a brain, which no one has yet seen.) But what about a sentence like “I know that I have a brain”? Can I doubt it? I have no grounds to _doubt_! ‘Everything points to’ my having … Nevertheless, one can imagine that during an operation my skull turns out to be empty.
+<span class="series-number">4</span> “I know that I am a human being.” In order to see how unclear the sense of the sentence is, consider its negation. One could most likely understand it in this way: “I know that I have human organs.” (For example, a brain, which no one has yet seen.) But what about a sentence like “I know that I have a brain”? Can I doubt it? I have no grounds to _doubt_<span class="doubt">!</span> ‘Everything points to’ my having … Nevertheless, one can imagine that during an operation my skull turns out to be empty.
 
 ### [Ms-172](/ms-172/#2.2) <span class="fac">[2\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-172/2.webp)</span>
 
@@ -30,7 +30,7 @@
 
 ### [Ms-172](/ms-172/#2.3) <span class="fac">[2\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-172/2.webp)</span>
 
-<span class="series-number">6</span> Can one now (like Moore) enumerate what one knows? Not just like that, I think. Otherwise the expression “I know” is misused. And through this misuse, a strange & very important state of mind seems to emerge.
+<span class="series-number">6</span> Can one now (like Moore) enumerate what one knows? Not just like that, I think. Otherwise the expression “I know” is misused. And through this misuse, a <span class="doubt">strange</span> & very important state of mind seems to emerge.
 
 ### [Ms-172](/ms-172/#2.4) <span class="fac">[2\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-172/2.webp)</span>
 
@@ -46,7 +46,7 @@
 
 ### [Ms-172](/ms-172/#3.3+4.1) <span class="fac">[3\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-172/3.webp),[4\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-172/4.webp)</span>
 
-<span class="series-number">10</span> I know that a sick person is lying here? Nonsense! I sit by his bedside, looking attentively at his features. – So, do I not know that a sick person is lying there? – Neither the question nor the statement has any sense. Just as little as the statement “I am here,” which I could use at any moment if the appropriate opportunity arose. – So, is “2 × 2 = 4” also nonsense & not a true arithmetical proposition, except on certain occasions? “2 × 2 = 4” is a true proposition of arithmetic – not “on certain occasions,” nor “always,” – but the spoken or written signs “2 × 2 = 4” could have a different or no meaning in Chinese, & from this one can see that the sentence only has sense in a language-game. And “I know that a sick person is lying here,” used in an _inappropriate_ situation, seems not to be nonsense but to state the obvious only because it is relatively easy to imagine an appropriate situation for it, & because one thinks that the words “I know that …” can be said wherever there is no doubt (i.e., also where the expression of doubt would be incomprehensible).
+<span class="series-number">10</span> I know that a sick person is lying here? Nonsense! I sit by his bedside, looking attentively at his features. – So, do I not know that a sick person is lying there? – Neither the question nor the statement has any sense. Just as little as the statement “I am here,” which I could use at any moment if the appropriate opportunity arose. – So, is “2 × 2 = 4” also nonsense & not a true arithmetical proposition, except on certain occasions? “2 × 2 = 4” is a true proposition of arithmetic – not “on certain occasions,” nor “always,” – but the spoken or written signs “2 × 2 = 4” could have a different or no meaning in Chinese, & from this one can see that the sentence only has sense in a language-game. And “I know that a sick person is lying here,” used in an _inappropriate_ situation, seems not to be nonsense but to state the obvious only because it is <span class="doubt">relatively</span> easy to imagine an appropriate situation for it, & because one thinks that the words “I know that …” can be said wherever there is no doubt (i.e., also where the expression of doubt would be incomprehensible).
 
 ### [Ms-172](/ms-172/#4.2) <span class="fac">[4\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-172/4.webp)</span>
 
@@ -90,7 +90,7 @@
 
 ### [Ms-172](/ms-172/#7.2) <span class="fac">[7\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-172/7.webp)</span>
 
-<span class="series-number">21</span> Moore’s view actually amounts to saying that the concept ‘know’ is analogous to the concepts ‘believe’, ‘suppose’, ‘doubt’, ‘be convinced’ in that the statement “I know …” cannot be an error. And if that _is_ so, one can infer the truth of an assertion from an utterance. And here the form “I believed I knew” is overlooked. – But if this is not to be allowed, then an error must also be logically impossible in the _assertion_. And this is something that anyone who knows the language-game must understand; and believing the assurance of a credible person “I _know_ it” cannot help him.
+<span class="series-number">21</span> Moore’s view actually amounts to saying that the concept ‘know’ is analogous to the concepts ‘believe’, ‘suppose’, ‘doubt’, ‘be convinced’ in that the statement “I know …” cannot be an error. And if that _is_ so, one can infer the truth of an assertion from an utterance. And here the form “I believed I knew” is overlooked. – But if this is not to be allowed, then an error must also be logically impossible in the _assertion_. And this is something that anyone who knows the language-game must understand<span class="doubt">;</span> and believing the assurance of a credible person “I _know_ it” cannot help him.
 
 ### [Ms-172](/ms-172/#7.3) <span class="fac">[7\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-172/7.webp)</span>
 
@@ -130,7 +130,7 @@
 
 ### [Ms-172](/ms-172/#10.2) <span class="fac">[10\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-172/10.webp)</span>
 
-<span class="series-number">31</span> I would like to eliminate from philosophical language the sentences that one sees again & again, as if spellbound, without making any progress.
+<span class="series-number">31</span> I would like to eliminate from philosophical language the sentences that one <span class="doubt">sees</span> again & again, as if spellbound, without making any progress.
 
 ### [Ms-172](/ms-172/#10.3) <span class="fac">[10\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-172/10.webp)</span>
 
@@ -154,7 +154,7 @@
 
 ### [Ms-172](/ms-172/#12.3+13.1) <span class="fac">[12\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-172/12.webp),[13\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-172/13.webp)</span>
 
-<span class="series-number">37</span> But is it a sufficient answer to the arguments of the idealists or the realists: “There are physical objects” is nonsense? For them, it is not nonsense. One would have to say: this assertion, or its opposite, is a failed attempt to express (that) which cannot be expressed in that way. And that it fails can be shown; but that does not yet settle their case. One must simply come to realize that what presents itself to us as the first expression of a difficulty or its solution may still be a completely false expression. Just as someone who rightly criticizes a picture will criticize it where there is nothing to criticize, & an _investigation_ is needed to find the correct expression of the criticism. We encounter such failed attempts at every turn.
+<span class="series-number">37</span> But is it a sufficient answer to the arguments of the idealists or the realists: “There are physical objects” is nonsense? For them, it is not nonsense. One would have to say: this assertion, or its opposite, is a failed attempt to express (that) which cannot be expressed in that way. And that it fails can be shown; but that does not yet settle their case. One must simply come to realize that what presents itself to us as the first expression of a difficulty or its solution may still be a completely false expression. Just as someone who rightly criticizes a picture will criticize it where there is nothing to criticize, & an _investigation_ <span class="doubt">is needed</span> to find the correct expression of the criticism. We encounter such failed attempts at every turn.
 
 ### [Ms-172](/ms-172/#13.2) <span class="fac">[13\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-172/13.webp)</span>
 
@@ -186,7 +186,7 @@
 
 ### [Ms-172](/ms-172/#15.3) <span class="fac">[15\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-172/15.webp)</span>
 
-<span class="series-number">44</span> If you demand a rule from which it follows that one could not have miscalculated here, the answer is that we did not learn this through a rule, but through learning to calculate.
+<span class="series-number">44</span> If you demand a rule from which it follows that one could not have miscalculated here, the <span class="doubt">answer</span> is that we did not learn this through a rule, but through learning to calculate.
 
 ### [Ms-172](/ms-172/#15.4) <span class="fac">[15\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-172/15.webp)</span>
 
@@ -214,15 +214,15 @@
 
 ### [Ms-172](/ms-172/#16.5) <span class="fac">[16\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-172/16.webp)</span>
 
-<span class="series-number">51</span> What kind of sentence is this: “What would an error look like here!”? It would have to be a logical sentence. But it is a logic that is not needed, because what it teaches is not taught through sentences. – It is a logical sentence, because it describes the conceptual (linguistic) situation.
+<span class="series-number">51</span> What kind of sentence is this: “What would an error look like here!”? It would have to be a logical sentence. But it is a logic <span class="doubt">that is not needed</span>, because what it teaches is not taught through sentences. – It is a logical sentence, because it describes the conceptual (linguistic) situation.
 
 ### [Ms-172](/ms-172/#16.7+17.1) <span class="fac">[16\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-172/16.webp),[17\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-172/17.webp)</span>
 
-<span class="series-number">52</span> This situation is therefore not the same for a sentence like “At this distance from the sun, a planet exists” & “Here is a hand” (namely, mine). One cannot call the second a hypothesis. But there is no sharp boundary between them.
+<span class="series-number">52</span> This situation is therefore not the same for a sentence like “At this distance from the sun, a planet <span class="doubt">exists</span>” & “Here is a hand” (namely, mine). One cannot call the second a hypothesis. But there is no sharp boundary between them.
 
 ### [Ms-172](/ms-172/#17.2) <span class="fac">[17\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-172/17.webp)</span>
 
-<span class="series-number">53</span> One could therefore agree with Moore if one interprets him as saying that a sentence that says that there is a physical object can have a similar logical status to one that says that there is a red spot.
+<span class="series-number">53</span> One could therefore agree with Moore if one interprets him as saying that a sentence that says that <span class="doubt">there is</span> a physical object can have a similar logical status to one that says that there is a red spot.
 
 ### [Ms-172](/ms-172/#17.3) <span class="fac">[17\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-172/17.webp)</span>
 
@@ -282,7 +282,7 @@ For it is what we learn when the word is first incorporated into our language.
 
 ### [Ms-172](/ms-172/#20.2) <span class="fac">[20\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-172/20.webp)</span>
 
-<span class="series-number">65</span> If the language-games change, the concepts change, & with the concepts, the meanings of the words change.
+<span class="series-number">65</span> If the language-games change, the concepts change, <span class="doubt">& with the concepts, the meanings</span> of the words change.
 
 ### [Ms-174](/ms-174/#14v.3+15r.1) <span class="fac">[14v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/14v.webp),[15r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/15r.webp)</span>
 
@@ -434,7 +434,7 @@ For example, the sentence that M. has spent his entire life at a short distance 
 
 ### [Ms-174](/ms-174/#22v.3) <span class="fac">[22v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/22v.webp)</span>
 
-<span class="series-number">102</span> Could I not believe that I was once, without knowing it, perhaps in an unconscious state, far from the Earth, indeed, that others know this but do not tell me? But this would not fit at all with my other convictions. Not as if I could describe the system of these convictions. But my convictions form a system, a building.
+<span class="series-number">102</span> Could I not believe that I was once, without knowing it, perhaps in an unconscious state, far from the Earth, indeed, that others know this but do not tell me? But this would not fit at all with my other convictions. Not as if I could describe the system of these convictions. But my convictions form a system, <span class="doubt">a building</span>.
 
 ### [Ms-174](/ms-174/#22v.4+23r.1) <span class="fac">[22v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/22v.webp),[23r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/23r.webp)</span>
 
@@ -528,7 +528,7 @@ I want to say: That I have not been on the moon is _just as_ firmly established 
 
 ### [Ms-174](/ms-174/#27r.3) <span class="fac">[27r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/27r.webp)</span>
 
-<span class="series-number">125</span> If a blind man were to ask me, “Do you have two hands?”, I would not verify this by looking. Indeed, I don’t know why I should trust my eyes if I doubted it at all. Indeed, why shouldn’t I test my _eyes_ by looking to see if I see both hands? _What_ is to be tested _by what_?! (Who decides _what_ stands fast?) And what does the statement that something stands fast mean?
+<span class="series-number">125</span> If a blind man were to ask me, “Do you have two hands?”, I would not verify <span class="doubt">this</span> by looking. Indeed, I don’t know why I should trust my eyes if I doubted it at all. Indeed, why shouldn’t I test my _eyes_ by looking to see if I see both hands? _What_ is to be tested _by what_?! (Who decides _what_ stands fast?) And what does the statement that something stands fast mean?
 
 ### [Ms-174](/ms-174/#27r.4+27v.1) <span class="fac">[27r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/27r.webp),[27v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/27v.webp)</span>
 
@@ -564,7 +564,7 @@ I want to say: That I have not been on the moon is _just as_ firmly established 
 
 ### [Ms-174](/ms-174/#28v.2+29r.1) <span class="fac">[28v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/28v.webp),[29r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/29r.webp)</span>
 
-<span class="series-number">134</span> When I put a book in a drawer, I now assume that it is in there, unless… “Experience always proves me right. No well-substantiated case has ever occurred in which a book (simply) disappeared.” It has _often_ happened that a book was never found again, although we thought we knew for certain where it was. – But experience really does teach us that a book, for example, does not disappear. (For example, it does not gradually evaporate.) – But is it this experience with books, etc., that leads us to assume that the book has not disappeared? Well, suppose we were to find that under certain new circumstances books do disappear – would we not change our assumption? Can one deny the effect of experience on our system of assumptions?
+<span class="series-number">134</span> When I put a book in a drawer, I now assume that it is in there, unless… “Experience always proves me right. No well-substantiated case has ever occurred in which a book (simply) disappeared.” It has _often_ happened that a book was never found again, although we thought we knew for certain where it was. – But experience really does teach us that a book, for example, does not disappear. (For example, it does not gradually evaporate.) – But is it this experience with books, etc., that leads us to <span class="doubt">assume</span> that the book has not disappeared? Well, suppose we were to find that under certain new circumstances books do disappear – would we not change our <span class="doubt">assumption</span>? Can one deny the effect of experience on our system of <span class="doubt">assumptions</span>?
 
 ### [Ms-174](/ms-174/#29r.2) <span class="fac">[29r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/29r.webp)</span>
 
@@ -676,7 +676,7 @@ I want to say: That I have not been on the moon is _just as_ firmly established 
 
 ### [Ms-174](/ms-174/#35r.1) <span class="fac">[35r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/35r.webp)</span>
 
-<span class="series-number">162</span> I generally consider what is stated in textbooks, say in geography, to be true. Why? I say: All these facts have been confirmed a hundred times. But how do I know that? What is my evidence for it? I have a world-picture. Is it true or false? It is primarily the substrate of all my investigating & asserting. Not all the sentences that describe it are subject to testing to the same extent.
+<span class="series-number">162</span> I generally consider what is stated in textbooks, say in geography, to be true. Why? I say: All these facts have been confirmed a hundred times. But how do I know that? What is my evidence for it? I have a world-picture. Is it true or false? It is primarily the substrate of all my investigating & asserting. Not all the sentences that <span class="doubt">describe</span> it are subject to testing to the same extent.
 
 ### [Ms-174](/ms-174/#35r.2+35v.1) <span class="fac">[35r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/35r.webp),[35v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/35v.webp)</span>
 
@@ -838,11 +838,11 @@ I want to say: That I have not been on the moon is _just as_ firmly established 
 
 <span class="series-number">202</span> The sentences Moore holds to be certain almost say that we have a right to rely on this evidence.
 
-### [Ms-175](/ms-175/#3v.2) <span class="fac">[3v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/3v.webp)</span>
+### [Ms-175](/ms-175/#3v.2) <span class="fac">[3v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/3v.webp)</span> {.crossed}
 
-<span class="series-number">203</span> What we call historical evidence suggests that the Earth existed long before my birth. The opposite hypothesis has _no_ support.
+<span class="series-number">203</span> What we call historical evidence suggests that the Earth existed long before my birth. The opposite hypothesis has _no_ <span class="doubt">support</span>.
 
-### [Ms-175](/ms-175/#3v.3+4r.1) <span class="fac">[3v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/3v.webp),[4r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/4r.webp)</span>
+### [Ms-175](/ms-175/#3v.3+4r.1) <span class="fac">[3v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/3v.webp),[4r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/4r.webp)</span> {.crossed}
 
 A hypothesis with everything in its favour and nothing against it – is it then objectively true? One can _call_ it that. But does it _unconditionally_ agree with the facts? At best, it shows us what “agree” means. We find it difficult to imagine it as false, but also difficult to apply it. – – – With this question, you are already moving in a circle.
 
@@ -854,7 +854,7 @@ In what can this agreement consist, if not in the fact that what counts as evide
 
 <span class="series-number">204</span> But the grounding, the justification of the evidence, comes to an end; – but the end is not that certain sentences immediately appear to us as true, that is, a kind of _seeing_ on our part, but our _acting_, which lies at the basis of the language-game.
 
-### [Ms-175](/ms-175/#5r.2) <span class="fac">[5r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/5r.webp)</span>
+### [Ms-175](/ms-175/#5r.2) <span class="fac">[5r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/5r.webp)</span> {.crossed}
 
 <span class="series-number">205</span> If the true is what has grounds, then the ground is neither _true_ nor false.
 
@@ -1032,7 +1032,7 @@ However, I could say: “That I have two hands is an unshakeable belief.” That
 
 ### [Ms-175](/ms-175/#18v.2) <span class="fac">[18v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/18v.webp)</span>
 
-<span class="series-number">246</span> “Here I have arrived at a basis for all my knowledge.” “I will _hold_ this position!” But isn’t that simply because I am completely _convinced_ of it? – What does it mean to ‘be completely convinced’?
+<span class="series-number">246</span> “Here I have arrived at a basis for all my knowledge.” “I will _hold_ this position<span class="doubt">!</span>” But isn’t that simply because I am completely _convinced_ of it? – What does it mean to ‘be completely convinced’?
 
 ### [Ms-175](/ms-175/#18v.3+19r.1) <span class="fac">[18v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/18v.webp),[19r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/19r.webp)</span>
 
@@ -1136,7 +1136,7 @@ And one could almost say that this foundation wall is supported by the whole hou
 
 <span class="series-number">270</span> “I have compelling reasons for my certainty.” These reasons make the certainty objective.
 
-### [Ms-175](/ms-175/#25r.1) <span class="fac">[25r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/25r.webp)</span>
+### [Ms-175](/ms-175/#25r.1) <span class="fac">[25r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/25r.webp)</span> {.crossed}
 
 <span class="series-number">271</span> It is not for me to decide what counts as a cogent reason for something.
 
@@ -1228,11 +1228,11 @@ Isn’t that just what one says? But it is not only I who know or believe all th
 
 ### [Ms-175](/ms-175/#32v.2+33r.1) <span class="fac">[32v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/32v.webp),[33r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/33r.webp)</span>
 
-<span class="series-number">291</span> We know that the Earth is round. We have convinced ourselves once and for all that it is round. We will stick to this view, unless our entire view of nature changes. “How do you know that?” – I believe it.
+<span class="series-number">291</span> We know that the Earth is round. We have convinced ourselves once and for all that it is round. We will stick to this view, unless our entire <span class="doubt">view of nature</span> changes. “How do you know that?” – I believe it.
 
 ### [Ms-175](/ms-175/#33r.2) <span class="fac">[33r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/33r.webp)</span>
 
-<span class="series-number">292</span> Further experiments cannot _give the lie to_ the earlier ones, at most they can alter our whole way of looking at things.
+<span class="series-number">292</span> Further experiments cannot _give the lie to_ the earlier ones, at most they can alter our whole <span class="doubt">way of looking at things</span>.
 
 ### [Ms-175](/ms-175/#33r.3) <span class="fac">[33r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/33r.webp)</span>
 
@@ -1484,7 +1484,7 @@ If we act with certainty on the strength of belief at all, should we then be sur
 
 ### [Ms-175](/ms-175/#53v.2+54r.1) <span class="fac">[53v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/53v.webp),[54r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/54r.webp)</span>
 
-<span class="series-number">352</span> Now, if someone says “I know that that is a tree,” I can reply: “Yes, that is a sentence. A German sentence. And what is the point of it?” If he then replies: “I just wanted to remind myself that I _know_ something like that”? – – –
+<span class="series-number">352</span> Now, if someone says “I know that that is a tree,” I can <span class="doubt">reply</span>: “Yes, that is a sentence. A German sentence. And what is the point of it?” If he then replies: “I just wanted to remind myself that I _know_ something like that”? – – –
 
 ### [Ms-175](/ms-175/#54r.2) <span class="fac">[54r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/54r.webp)</span>
 
@@ -1570,7 +1570,7 @@ that I can use statements such as… in language-games in which a doubt about th
 
 ### [Ms-175](/ms-175/#60r.3+60v.1) <span class="fac">[60r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/60r.webp),[60v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/60v.webp)</span>
 
-<span class="series-number">372</span> Only in certain cases is an investigation “Is this really a hand?” (or “my hand”) possible. For the sentence “I doubt whether this is really my (or a) hand” has no sense without further specification. It is not possible to discern from these words alone what kind of doubt is meant.
+<span class="series-number">372</span> Only in certain cases is an investigation “Is this really a hand?” (or “my hand”) possible. For the sentence “I doubt whether this is really my (or a) hand” has no sense without further specification. It is <span class="doubt">not</span> possible to discern from these words alone what kind of doubt is meant.
 
 ### [Ms-175](/ms-175/#60v.2) <span class="fac">[60v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/60v.webp)</span>
 
@@ -1582,7 +1582,7 @@ that I can use statements such as… in language-games in which a doubt about th
 
 ### [Ms-175](/ms-175/#61r.2+61v.1) <span class="fac">[61r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/61r.webp),[61v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/61v.webp)</span>
 
-<span class="series-number">375</span> One must recognize here that a complete absence of doubt on one point, even where, as we would say, ‘justified’ doubts might exist, does not necessarily falsify a language-game. There is also such a thing as a _different_ kind of arithmetic. This admission, I believe, must lie at the root of all understanding of logic.
+<span class="series-number">375</span> One must recognize here that a complete absence of doubt on one point, even where, as we would say, ‘justified’ doubts <span class="doubt">might</span> exist, does not necessarily falsify a language-game. There is also such a thing as a _different_ kind of arithmetic. This admission, I believe, must lie at the root of all understanding of logic.
 
 ### [Ms-175](/ms-175/#61v.2) <span class="fac">[61v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/61v.webp)</span>
 
@@ -1628,7 +1628,7 @@ I can passionately affirm that I know that this (e.g.) is my foot.
 
 ### [Ms-175](/ms-175/#63v.3+64r.1) <span class="fac">[63v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/63v.webp),[64r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/64r.webp)</span>
 
-<span class="series-number">386</span> Whoever, like Moore, says that he _knows_ that… indicates the degree of certainty that something has for him. And it is important that there is a maximum for this degree.
+<span class="series-number">386</span> Whoever, like Moore, says that he _knows_ that… indicates the degree of certainty that something has for him. And it is important that there is <span class="doubt">a maximum</span> for this degree.
 
 ### [Ms-175](/ms-175/#64r.2+64v.1) <span class="fac">[64r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/64r.webp),[64v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/64v.webp)</span>
 
@@ -1662,7 +1662,7 @@ M. wanted to give an example to show that one can really know propositions about
 
 ### [Ms-175](/ms-175/#67r.2) <span class="fac">[67r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/67r.webp)</span>
 
-<span class="series-number">393</span> The sentence “I know that that is a tree” could, when said outside of its language-game, also be a quotation (from a German grammar, for example). – “But what if I _mean_ it as I say it?” The old misunderstanding concerning the word “mean”.
+<span class="series-number">393</span> The sentence “I know that that is a tree” could, when said <span class="doubt">outside</span> of its language-game, also be a quotation (from a German grammar, for example). – “But what if I _mean_ it as I say it?” The old misunderstanding concerning the word “mean”.
 
 ### [Ms-175](/ms-175/#67r.3+67v.1) <span class="fac">[67r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/67r.webp),[67v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/67v.webp)</span>
 
@@ -1712,7 +1712,7 @@ Here I am inclined to tilt at windmills, because I cannot yet say what I actuall
 
 ### [Ms-175](/ms-175/#69v.3+70r.1) <span class="fac">[69v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/69v.webp),[70r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/70r.webp)</span>
 
-<span class="series-number">404</span> I want to say: It is not the case that human beings, in certain respects, know the truth with absolute certainty. Rather, the absolute certainty relates only to their attitude.
+<span class="series-number">404</span> I want to say: It is not the case that human beings, in certain respects, know the truth with absolute certainty. Rather, the absolute certainty relates only to their <span class="doubt">attitude</span>.
 
 ### [Ms-175](/ms-175/#70r.2) <span class="fac">[70r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/70r.webp)</span>
 
@@ -1720,7 +1720,7 @@ Here I am inclined to tilt at windmills, because I cannot yet say what I actuall
 
 ### [Ms-175](/ms-175/#70r.3+70v.1) <span class="fac">[70r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/70r.webp),[70v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/70v.webp)</span>
 
-<span class="series-number">406</span> What I am aiming at also lies in the difference between the casual statement “I know that this …”, as it is used in ordinary life, & this utterance when the philosopher makes it.
+<span class="series-number">406</span> What I am aiming at also lies in the difference between the casual statement “I know that this …”, as it is used in <span class="doubt">ordinary life</span>, & this utterance when the philosopher makes it.
 
 ### [Ms-175](/ms-175/#70v.2) <span class="fac">[70v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/70v.webp)</span>
 
@@ -1782,7 +1782,7 @@ Our knowledge forms a large system. And only in this system does each element ha
 
 ### [Ms-175](/ms-175/#75v.2+76r.1+76v.1) <span class="fac">[75v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/75v.webp),[76r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/76r.webp),[76v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/76v.webp)</span>
 
-<span class="series-number">420</span> Even a sentence such as the one stating that I am currently living in England has these two sides: it is not an _error_ – but on the other hand: what do I know about England? Could I not be completely mistaken in my judgements? Wouldn't it be possible for people to come into my room who would all say the opposite, yes, give me ‘proof’ of it, so that I would suddenly stand alone like a madman among people who are all normal, or a normal person among the insane? Could not doubts arise in me about the simplest things?
+<span class="series-number">420</span> Even a sentence such as the one stating that I am currently living in England has these two sides: it is not an _error_ – but on the other hand: what do I know about England? Could I not be completely mistaken in my judgements? Wouldn't it be possible for people to come into my room who would all say the opposite, yes, give me ‘proof’ of it, so that I would suddenly stand alone like a madman among people who are all normal, or a normal person among the insane? Could not doubts arise in me about the <span class="doubt">simplest things</span>?
 
 ### [Ms-175](/ms-175/#76v.2) <span class="fac">[76v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/76v.webp)</span>
 
@@ -1904,7 +1904,7 @@ One is often bewitched by a word. E.g. by the word “know”.
 
 <span class="series-number">447</span> 28.03.1951
 
-Compare this with 12 × 12 = 144. Here, too, we do not say “perhaps.” For insofar as this sentence rests on the fact that we do not miscount or miscalculate, that our senses do not deceive us when calculating, the two sentences, the arithmetic & the physical, are on the same level. I mean: the arithmetic game is no more uncertain than the physical one. But this can be misunderstood. My remark is a logical one, not a psychological one.
+Compare this with 12 × 12 = 144. Here, too, we do not say “perhaps.” For insofar as this sentence rests on the fact that we do not miscount or miscalculate, that our senses do not deceive us <span class="doubt">when</span> calculating, the two sentences, the arithmetic & the <span class="doubt">physical</span>, are on the same level. I mean: the arithmetic game is no more uncertain than the <span class="doubt">physical</span> one. But this can be misunderstood. My remark is a logical one, not a psychological one.
 
 ### [Ms-176](/ms-176/#28r.2+28v.1) <span class="fac">[28r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/28r.webp),[28v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/28v.webp)</span>
 
@@ -1938,7 +1938,7 @@ Compare this with 12 × 12 = 144. Here, too, we do not say “perhaps.” For in
 
 <span class="series-number">455</span> 29.03.1951
 
-The language-game is based on the fact that words & objects are recognized. We learn that this is a chair with the same certainty as we learn that 2 × 2 = 4.
+The language-game is based on the fact that words & objects are recognized. We learn that this is a chair with the <span class="doubt">same</span> <span class="doubt">certainty</span> as we learn that 2 × 2 = 4.
 
 ### [Ms-176](/ms-176/#30r.3) <span class="fac">[30r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/30r.webp)</span>
 
@@ -1980,7 +1980,7 @@ It is certain that the communication “That is a tree”, if no one could doubt
 
 <span class="series-number">464</span> 03.04.1951
 
-My difficulty can also be demonstrated in this way: I am sitting talking to a friend. Suddenly I say: “I have known all along that you are N.N.” Is this really just a superfluous, albeit true, remark? These words seem to me like saying “Good day” to the other person in the middle of a conversation.
+My difficulty can also be <span class="doubt">demonstrated</span> in this way: I am sitting talking to a friend. Suddenly I say: “I have known all along that you are N.N.” Is this really just a superfluous, albeit true, remark? These words seem to me like saying “Good day” to the other person in the middle of a conversation.
 
 ### [Ms-176](/ms-176/#32v.2+33r.1) <span class="fac">[32v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/32v.webp),[33r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/33r.webp)</span>
 
@@ -2076,7 +2076,7 @@ A: “Do you know, or do you only believe, that this part of the house is a rece
 
 ### [Ms-176](/ms-176/#37v.2) <span class="fac">[37v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/37v.webp)</span>
 
-<span class="series-number">484</span> Here, then, one says “I know” & gives the grounds for one’s knowledge, or at least one can give them.
+<span class="series-number">484</span> Here, then, one says “I know” & gives the <span class="doubt">grounds</span> for one’s knowledge, or at least one can give them.
 
 ### [Ms-176](/ms-176/#37v.3+38r.1) <span class="fac">[37v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/37v.webp),[38r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/38r.webp)</span>
 
@@ -2102,7 +2102,7 @@ A: “Do you know, or do you only believe, that this part of the house is a rece
 
 ### [Ms-176](/ms-176/#38v.3+39r.1) <span class="fac">[38v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/38v.webp),[39r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/39r.webp)</span>
 
-<span class="series-number">490</span> If now I ask, “Do I know, or do I only believe, that my name is …?” then it is of no use to look into myself. But I could say: Not only do I never have the slightest doubt that that is my name, but I could not be certain of any judgement if doubt arose about it.
+<span class="series-number">490</span> If now I ask, “Do I know, or do I only believe, that my name is …?” then it is of no use to look into myself. But I could say: Not only do I never have the slightest doubt that that is my name, but I could not be certain of any <span class="doubt">judgement</span> if doubt arose about it.
 
 ### [Ms-176](/ms-176/#39r.2) <span class="fac">[39r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/39r.webp)</span>
 
@@ -2112,7 +2112,7 @@ A: “Do you know, or do you only believe, that this part of the house is a rece
 
 ### [Ms-176](/ms-176/#39r.3+39v.1) <span class="fac">[39r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/39r.webp),[39v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/39v.webp)</span>
 
-<span class="series-number">492</span> “Do I know, or do I only believe …?” One could also put it this way: What if it _seemed_ to turn out that what had hitherto seemed to me beyond doubt was false? Would I react as if a belief had proven false, or would that seem to knock away the ground on which I judge? – But of course I do not want a _prophecy_ here. Would I simply say “I never would have thought that!” – or would I refuse (or have to refuse) to revise my judgement, because such a ‘revision’ would be equivalent to the annihilation of all standards?
+<span class="series-number">492</span> “Do I know, or do I only believe …?” One could also put it this way: What if it _seemed_ to turn out that what had hitherto seemed to me beyond doubt <span class="doubt">was false</span>? Would I react as if a belief had proven false, or would that seem to knock away the ground on which I judge? – But of course I do not want a _prophecy_ here. Would I simply say “I never would have thought that!” – or would I refuse (or <span class="doubt">have to</span> refuse) to revise my judgement, because such a ‘revision’ would be equivalent to the annihilation of all standards?
 
 ### [Ms-176](/ms-176/#39v.2) <span class="fac">[39v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/39v.webp)</span>
 
@@ -2138,7 +2138,7 @@ But what kind of sentence is that?
 
 ### [Ms-176](/ms-176/#40r.4+40v.1) <span class="fac">[40r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/40r.webp),[40v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/40v.webp)</span>
 
-<span class="series-number">497</span> If someone wanted to raise doubt in me & said: here your memory is deceiving you, there you were cheated, there again you didn’t convince yourself thoroughly enough, etc., & I didn’t allow myself to be shaken & held fast to my certainty – then that cannot be wrong, if only because it defines a game (in the first place).
+<span class="series-number">497</span> If someone wanted to raise doubt in me & said: here your memory is deceiving you, there you were cheated, there again you didn’t convince yourself thoroughly enough, etc., & I didn’t allow myself to be shaken & held fast to my certainty – then that cannot be wrong, if only because it defines a game (<span class="doubt">in the first place</span>).
 
 ### [Ms-176](/ms-176/#40v.2) <span class="fac">[40v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/40v.webp)</span>
 
@@ -2148,7 +2148,7 @@ The strange thing is that, although I think someone is quite right to dismiss wi
 
 ### [Ms-176](/ms-176/#41r.1) <span class="fac">[41r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/41r.webp)</span>
 
-<span class="series-number">499</span> I could also say this: The ‘law of induction’ can no more be _justified_ than certain particular sentences concerning the empirical material.
+<span class="series-number">499</span> I could also say this: The ‘law of induction’ can no more be _justified_ than certain <span class="doubt">particular</span> sentences concerning the empirical material.
 
 ### [Ms-176](/ms-176/#41r.2) <span class="fac">[41r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/41r.webp)</span>
 
@@ -2256,7 +2256,7 @@ Moore’s mistake lies in responding to the claim that one cannot know that by s
 
 ### [Ms-176](/ms-176/#51v.2+52r.1+52v.1+53r.1) <span class="fac">[51v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/51v.webp),[52r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/52r.webp),[52v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/52v.webp),[53r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/53r.webp)</span>
 
-<span class="series-number">524</span> Is it essential for our language-games (e.g., ‘commanding & obeying’) that doubt does not arise at certain points, or is it enough if there is a feeling of certainty, even if tinged with a slight doubt? Is it enough if I don't, as now, _without further ado_, without the interruption of any doubt, call something ‘black’, ‘green’, ‘red’ – but instead say “I am certain that it is red”, as one might say “I am certain that he will come today” (i.e., with the ‘feeling of certainty’)? The accompanying feeling is, of course, irrelevant to us, & we also have no need to worry about the words “I am certain that”. – What is important is whether a difference in the _practice_ of language is associated with this. One might ask whether he says it in all cases where we, for example, make a report with certainty (in an experiment, for example, we look into a tube & report the colour we observe through it), whether he says “I am certain” on this occasion. If he does, one will at first be inclined to check his report. But if it turns out that he is quite reliable, one would explain that his way of speaking is merely an idiosyncrasy that does not affect the matter. One might, for example, assume that he has read sceptical philosophers, has been convinced that one cannot know anything, & has therefore adopted this way of speaking. Once we are used to it, it makes no difference to the practice.
+<span class="series-number">524</span> Is it essential for our language-games (e.g., ‘commanding & obeying’) that doubt does not arise at certain points, or is it enough if there is a feeling of certainty, even if tinged with a slight doubt? Is it enough if I don't, as now, _without further ado_, without the interruption of any doubt, call something ‘black’, ‘green’, ‘red’ – but instead say “I am certain that it is red”, as one might say “I am certain that he will come today” (i.e., with the ‘feeling of certainty’)? The accompanying feeling is, of course, irrelevant to us, & we also have no need to worry about the words “I am certain that”. – What is important is whether a difference in the _practice_ of language is associated with this. One might ask whether he says it in all cases where we, for example, make a report with certainty (in an experiment, for example, we look into a tube & report the colour we observe through it), whether he says “I am certain” on this occasion. If he does, one will at first be inclined to check his report. But if it turns out that he is quite reliable, one would explain that his way of speaking is merely an idiosyncrasy that does not affect the matter. One might, for example, assume that he has read sceptical philosophers, has been convinced that one cannot know anything, & has therefore adopted this way of speaking. Once we are used to it, it makes no difference to <span class="doubt">the practice</span>.
 
 ### [Ms-176](/ms-176/#53r.2) <span class="fac">[53r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/53r.webp)</span>
 
@@ -2286,7 +2286,7 @@ If someone, when looking at an English postbox, said: “I am certain that it is
 
 ### [Ms-176](/ms-176/#54v.1) <span class="fac">[54v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/54v.webp)</span>
 
-<span class="series-number">531</span> But is it not correct to describe my present state _thus_: I _know_ what this colour is called in German? And if that is correct, why should I not describe my state with the corresponding words “I know etc.”?
+<span class="series-number">531</span> But is it not correct to describe my present state _thus_: I _know_ what this colour <span class="doubt">is called</span> in German? And if that is correct, why should I not describe my state with the corresponding words “I know etc.”?
 
 ### [Ms-176](/ms-176/#54v.2) <span class="fac">[54v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/54v.webp)</span>
 
@@ -2298,7 +2298,7 @@ If someone, when looking at an English postbox, said: “I am certain that it is
 
 ### [Ms-176](/ms-176/#55r.2) <span class="fac">[55r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/55r.webp)</span>
 
-<span class="series-number">533</span> Well, if it was correct to describe his state out of context, then it was also correct to utter the words “That is a tree” out of context.
+<span class="series-number">533</span> Well, if it was correct to describe his state <span class="doubt">out of context</span>, then it was also correct to utter the words “That is a tree” <span class="doubt">out of context</span>.
 
 ### [Ms-176](/ms-176/#55r.3+55v.1) <span class="fac">[55r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/55r.webp),[55v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/55v.webp)</span>
 
@@ -2330,7 +2330,7 @@ If someone, when looking at an English postbox, said: “I am certain that it is
 
 ### [Ms-176](/ms-176/#56v.2) <span class="fac">[56v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/56v.webp)</span>
 
-<span class="series-number">541</span> “So far he knows only this one’s name, not yet that one’s.” Strictly speaking, one cannot say this of someone who does not yet have any notion of people having names.
+<span class="series-number">541</span> “So far he knows only this one’s name, not yet that one’s.” <span class="doubt">Strictly speaking</span>, one cannot say this of someone who does not yet have any notion of people having names.
 
 ### [Ms-176](/ms-176/#56v.3) <span class="fac">[56v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/56v.webp)</span>
 
@@ -2396,7 +2396,7 @@ Pretensions are a mortgage on the philosopher’s powers of thought.
 
 <span class="series-number">555</span> 19.04.1951
 
-We say we know that water boils when it is put on the fire. How do we know it? Experience has taught us that. – I say “I know that I had breakfast this morning,” experience has not taught me that. One also says “I know that he is in pain.” Each time, the language-game is different, each time we are _certain_, & each time one will agree with us that we _are in a position_ to know. That is why the principles of physics can also be found in textbooks for everyone. If someone says that he _knows_ something, then it must be something that, according to general opinion, he is in a position to know.
+We say we know that water boils when it is put on the fire. How do we know it? Experience has taught us that. – I say “I know that I had breakfast this morning,” experience has not taught me that. One also says “I know that he is in pain.” Each time, the language-game is different, each time we are _certain_, & each time one will agree with us that we _are in a position_ to know. That is why the principles of physics can also be found in textbooks for everyone. If someone says that he _knows_ something, then it must be something that, according to general <span class="doubt">opinion</span>, he is in a position to know.
 
 ### [Ms-176](/ms-176/#60r.2) <span class="fac">[60r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/60r.webp)</span>
 
@@ -2440,7 +2440,7 @@ We say we know that water boils when it is put on the fire. How do we know it? E
 
 ### [Ms-176](/ms-176/#62v.2+63r.1) <span class="fac">[62v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/62v.webp),[63r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/63r.webp)</span>
 
-<span class="series-number">566</span> Yes, the child who learns my language-game (No. 2) does not learn to say “I know that this is called ‘slab’.” Of course, there is now a language-game in which the child uses _this_ sentence. This presupposes that the child, once it has been given the name, can already use it. As if someone said to me, “This colour is called ‘…’” – So if the child has learned a language-game with building blocks, then one can now say, for example, “And _this_ block is called ‘…’,” & this has thereby _extended_ the original language-game.
+<span class="series-number">566</span> Yes, the child who learns my language-game (No. 2) does not learn to say “I know that this is called ‘slab’.” Of course, there is now a language-game in which <span class="doubt">the child</span> uses _this_ sentence. This presupposes that the child, once it has been given the name, can already use it. As if someone said to me, “This colour is called ‘…’” – So if the child has learned a language-game with building blocks, then one can now say, for example, “And _this_ block is called ‘…’,” & this has thereby _extended_ the original language-game.
 
 ### [Ms-176](/ms-176/#63r.2) <span class="fac">[63r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/63r.webp)</span>
 
@@ -2526,7 +2526,7 @@ It could be that, whenever I said “I know it,” it turned out to be false. (P
 
 ### [Ms-176](/ms-176/#66v.2) <span class="fac">[66v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/66v.webp)</span>
 
-<span class="series-number">587</span> Back to the question of whether “I know that that is a…” says something different from “That is a…”. – The first sentence mentions a person, the second does not. But that does not show that they have different senses. In any case, one often replaces the first form with the second & often gives the latter a special intonation. For one speaks differently when making a statement that goes unchallenged & when maintaining it in the face of a challenge.
+<span class="series-number">587</span> Back to the question of whether “I know that that is a…” says something different from “That is a…”. – The first sentence <span class="doubt">mentions</span> a person, the second does not. But that does not show that they have different senses. In any case, one often replaces the first form with the second & often gives the latter a special intonation. For one speaks differently when making a statement that goes unchallenged & when maintaining it in the face of a challenge.
 
 ### [Ms-176](/ms-176/#67r.1+67v.1) <span class="fac">[67r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/67r.webp),[67v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/67v.webp)</span>
 
@@ -2538,7 +2538,7 @@ It could be that, whenever I said “I know it,” it turned out to be false. (P
 
 ### [Ms-176](/ms-176/#67v.3) <span class="fac">[67v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/67v.webp)</span>
 
-<span class="series-number">590</span> One could more readily speak of recognizing a state when one says “I know what that is.” One can convince oneself here that one actually possesses this knowledge.
+<span class="series-number">590</span> One could more readily speak of recognizing a state when one says “I know what that is.” One can convince oneself <span class="doubt">here</span> that one actually possesses this knowledge.
 
 ### [Ms-176](/ms-176/#67v.4+68r.1) <span class="fac">[67v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/67v.webp),[68r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/68r.webp)</span>
 
@@ -2568,7 +2568,7 @@ It could be that, whenever I said “I know it,” it turned out to be false. (P
 
 ### [Ms-176](/ms-176/#69v.2) <span class="fac">[69v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/69v.webp)</span>
 
-<span class="series-number">597</span> The answer to the question “Can you be mistaken about that?” gives the statement a certain weight. The answer can also be: “I _believe_ not.”
+<span class="series-number">597</span> The answer to the question “Can you be mistaken about that?” gives the statement a <span class="doubt">certain</span> weight. The answer can also be: “I _believe_ not.”
 
 ### [Ms-176](/ms-176/#69v.3+70r.1) <span class="fac">[69v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/69v.webp),[70r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/70r.webp)</span>
 
@@ -2600,7 +2600,7 @@ Should I say, “I believe in physics,” or “I know that physics is true”?
 
 ### [Ms-176](/ms-176/#72v.1) <span class="fac">[72v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/72v.webp)</span>
 
-<span class="series-number">604</span> In a courtroom, the statement of a physicist that water boils at approximately 100˚ C would be accepted as true without question. If I were to distrust this statement, what could I do to undermine it? Should I conduct experiments myself? What would they prove?
+<span class="series-number">604</span> In a courtroom, the statement of a physicist that water boils at approximately 100˚ C would be accepted as true without question. If I were to distrust this <span class="doubt">statement</span>, what could I do to undermine it? Should I conduct experiments myself? What would they prove?
 
 ### [Ms-176](/ms-176/#72v.2) <span class="fac">[72v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/72v.webp)</span>
 
@@ -2636,7 +2636,7 @@ Should I say, “I believe in physics,” or “I know that physics is true”?
 
 ### [Ms-176](/ms-176/#74v.1+75r.1) <span class="fac">[74v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/74v.webp),[75r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/75r.webp)</span>
 
-<span class="series-number">613</span> If I now say “I know that the water in the kettle on the gas flame will not freeze, but boil,” then I seem to be just as justified in this “I know” as in _any_ other. ‘If I know something, I know _that_.’ – Or do I know, with even _greater_ certainty, that the person opposite me is my old friend so-and-so? And how does that compare with the sentence that I look out of two _eyes_ & will see them when I look in the mirror? – I do not know for certain what I should answer to that. – But there is indeed a difference between the cases. If the water on the flame freezes, I will certainly be astonished to the highest degree, but I will assume an influence that is still unknown to me & perhaps leave the matter to physicists to judge. – But what could make me doubt that this person here is N.N., whom I have known for years? Here a doubt would seem to drag everything along with it & create chaos.
+<span class="series-number">613</span> If I now say “I know that the water in the kettle on the gas flame will not freeze, but boil,” then I seem to be just as justified in this “I know” as in _any_ other. ‘If I know something, I know _that_.’ – Or do I know, with even _greater_ certainty, that the person opposite me is my old friend so-and-so? And how does that compare with the sentence that I look out of two _eyes_ & will see them when I look in the mirror? – I do not know for certain what I should answer to that. – But there is indeed a difference between the cases. If the water on the flame freezes, I will certainly be astonished to the highest degree, but I will assume an influence that is still unknown to me & perhaps <span class="doubt">leave</span> the matter to physicists to judge. – But what could make me doubt that this person here is N.N., whom I have known for years? Here a doubt would seem to drag everything along with it & create chaos.
 
 ### [Ms-176](/ms-176/#75r.2+75v.1) <span class="fac">[75r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/75r.webp),[75v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/75v.webp)</span>
 
@@ -2660,7 +2660,7 @@ Should I say, “I believe in physics,” or “I know that physics is true”?
 
 ### [Ms-176](/ms-176/#76r.3+76v.1) <span class="fac">[76r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/76r.webp),[76v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/76v.webp)</span>
 
-<span class="series-number">619</span> Should I say: Even if an irregularity were suddenly to occur in the course of nature, that would not _have_ to throw me out of the saddle. I could, as before, draw conclusions – but whether one would call that “induction” is another question.
+<span class="series-number">619</span> Should I say: Even if an irregularity were suddenly to occur in the course of nature, that would not _have_ to throw me out of the saddle. I could, as before, <span class="doubt">draw conclusions</span> – but whether one would call that “induction” is another question.
 
 ### [Ms-176](/ms-176/#76v.2) <span class="fac">[76v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/76v.webp)</span>
 
@@ -2714,7 +2714,7 @@ If anatomy were being discussed, I would say: “I know that 12 pairs of nerves 
 
 ### [Ms-176](/ms-176/#79v.4+80r.1) <span class="fac">[79v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/79v.webp),[80r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/80r.webp)</span>
 
-<span class="series-number">632</span> Certain & uncertain memory. If certain memory were not, in general, more reliable, i.e., if it were not better confirmed by other verifications than uncertain memory is, then the expression of certainty & uncertainty would not have its present function in language.
+<span class="series-number">632</span> Certain & uncertain memory. If certain memory were not, in general, more reliable, i.e., if it were not better confirmed by other verifications than uncertain memory is, then the expression of certainty & uncertainty would not have its <span class="doubt">present</span> function in language.
 
 ### [Ms-176](/ms-176/#80r.2) <span class="fac">[80r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/80r.webp)</span>
 
@@ -2766,7 +2766,7 @@ If I am mistaken in my assertion, that does not deprive the language-game of its
 
 ### [Ms-177](/ms-177/#2r.2) <span class="fac">[2r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-177/2r.webp)</span>
 
-<span class="series-number">644</span> Otherwise, wouldn’t all assertion be discredited in this way?
+<span class="series-number">644</span> Otherwise, wouldn’t all assertion be discredited <span class="doubt">in this way</span>?
 
 ### [Ms-177](/ms-177/#2r.3) <span class="fac">[2r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-177/2r.webp)</span>
 
@@ -2790,11 +2790,11 @@ If I am mistaken in my assertion, that does not deprive the language-game of its
 
 ### [Ms-177](/ms-177/#3v.3+4r.1) <span class="fac">[3v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-177/3v.webp),[4r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-177/4r.webp)</span>
 
-<span class="series-number">650</span> That is, the possibility of an _error_ can be eliminated in certain (& frequent) cases. – This is (also) how one eliminates calculation errors. For if a calculation has been checked countless times, one can no longer say: “Its correctness is always only _very probable_ – because an error may still have crept in.” For suppose it now seems that an error has been discovered – why should we not suspect an error _here_?
+<span class="series-number">650</span> That is, the possibility of an _error_ can be eliminated in certain (& frequent) cases. – This is (<span class="doubt">also</span>) how one eliminates calculation errors. For if a calculation has been checked countless times, one can no longer say: “Its correctness is always only _very probable_ – because an error may still have crept in.” For suppose it now seems that an error has been discovered – why should we not suspect an error _here_?
 
 ### [Ms-177](/ms-177/#4r.2+4v.1) <span class="fac">[4r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-177/4r.webp),[4v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-177/4v.webp)</span>
 
-<span class="series-number">651</span> I cannot be mistaken in thinking that 12 × 12 = 144. And one cannot set _mathematical_ certainty against the relative uncertainty of empirical propositions. For the mathematical proposition was obtained through a series of actions that do not differ in any way from actions in the rest of life & which are equally subject to forgetting, oversight, and deception.
+<span class="series-number">651</span> I cannot be mistaken in thinking that 12 × 12 = 144. And one cannot set _mathematical_ certainty against the relative uncertainty of empirical propositions. For the mathematical proposition was obtained through a series of actions that do not differ in any way from actions in the <span class="doubt">rest of</span> life & which are equally subject to forgetting, oversight, and deception.
 
 ### [Ms-177](/ms-177/#4v.2) <span class="fac">[4v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-177/4v.webp)</span>
 
@@ -2860,7 +2860,7 @@ But that is not true. I could, for example, have dozed off immediately after the
 
 ### [Ms-177](/ms-177/#8r.3) <span class="fac">[8r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-177/8r.webp)</span>
 
-<span class="series-number">666</span> But what about, for example, anatomy (or a large part of it)? Is not what it describes also beyond all doubt?
+<span class="series-number">666</span> But what about, for example, anatomy (or a large part of it)? Is not what it describes also <span class="doubt">beyond</span> all doubt?
 
 ### [Ms-177](/ms-177/#8r.4) <span class="fac">[8r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-177/8r.webp)</span>
 

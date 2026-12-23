@@ -62,7 +62,7 @@ Das Resultat einer Kalkulation in der Wortsprache ausgedrückt ist mit Mißtraue
 
 <span class="series-number">9</span> _[Ansätze]_
 
-Wie wäre es mit dieser Konstruktionsmethode: Die Diagonalzahl wird durch Addition oder Subtraktion von 1 erzeugt, aber ob zu addieren oder zu subtrahieren ist erfährt man erst, wenn man die ursprüngliche Reihe um mehrere Stellen fortgesetzt hat. Wie wenn man nun sagte: die Entwicklung der Diagonalreihe holt die Entwicklung der andern Reihen nie ein; – gewiß die Diagonalreihe weicht jeder der Reihen aus wenn sie sie trifft, aber das nützt ihr nichts da die Entwicklung der andern Reihen ihr wieder voraus ist. Ich kann hier doch sagen: es gibt _immer_ eine der Reihen für die nicht bestimmt ist ob sie von der Diagonalreihe verschieden ist oder nicht. Man kann sagen: sie laufen einander ins Unendliche nach aber immer die ursprüngliche Reihe voran. “Aber Deine Regel reicht doch schon in's Unendliche, also weißt Du doch schon genau daß die Diagonal-Reihe von jeder andern verschieden sein wird!”– – –
+Wie wäre es mit dieser Konstruktionsmethode: Die Diagonalzahl wird durch Addition oder Subtraktion von 1 erzeugt, aber ob zu addieren oder zu subtrahieren ist erfährt man erst, wenn man die ursprüngliche Reihe um mehrere Stellen fortgesetzt hat. Wie wenn man nun sagte: die Entwicklung der Diagonalreihe holt die Entwicklung der andern Reihen nie ein; – gewiß die Diagonalreihe weicht jeder <span class="doubt">der</span> Reihen aus wenn sie sie trifft, aber das nützt ihr nichts da die Entwicklung der andern Reihen ihr wieder voraus ist. Ich kann hier doch sagen: es gibt _immer_ eine der Reihen für die nicht bestimmt ist ob sie von der Diagonalreihe verschieden ist oder nicht. Man kann sagen: sie laufen einander ins Unendliche nach aber immer die ursprüngliche Reihe voran. “Aber Deine Regel reicht doch schon in's Unendliche, also weißt Du doch schon genau daß die Diagonal-Reihe von jeder andern verschieden sein wird!”– – –
 
 ### [Ms-117](/ms-117/#102.2+103.1) <span class="fac">[102\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-117/102.webp),[103\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-117/103.webp)</span>
 
@@ -90,11 +90,11 @@ Hier haben wir eben verschiedene Bilder; & ihnen entsprechen verschiedene Redewe
 
 ### [Ms-117](/ms-117/#104.3) <span class="fac">[104\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-117/104.webp)</span>
 
-<span class="series-number">13</span> Man könnte doch sagen– wenn Einer tagaus tagein versuchte ‘alle Irrationalzahlen in eine Reihe zu bringen’: “Laß das! es heißt nichts; siehst Du nicht: wenn Du eine Reihe aufgestellt hättest, so käme ich Dir mit der Diagonalreihe!” Das könnte ihn von seiner Beschäftigung abbringen. Nun, das wäre ein Nutzen. Und mir kommt vor das wäre auch der ganze & eigentliche Zweck dieser Methode. Sie bedient sich des vagen Begriffes dieses Menschen, der gleichsam idiotisch drauflos arbeitet & bringt ihn durch ein Bild zur Ruhe. (Man könnte ihn aber durch ein andres Bild auch wieder zur Weiterführung seines Unternehmens bringen.)
+<span class="series-number">13</span> Man könnte doch sagen– wenn Einer tagaus tagein versuchte ‘alle Irrationalzahlen in eine Reihe zu bringen’: “Laß das! es heißt nichts; siehst Du nicht: wenn Du eine Reihe aufgestellt hättest, so käme ich Dir mit der Diagonalreihe!” Das könnte ihn von seiner Beschäftigung abbringen. Nun, das wäre ein Nutzen. Und mir kommt vor das wäre auch der ganze & eigentliche Zweck dieser Methode. Sie bedient sich des vagen Begriffes dieses Menschen, der gleichsam idiotisch <span class="doubt">drauflos</span> arbeitet & bringt ihn durch ein Bild zur Ruhe. (Man könnte ihn aber durch ein andres Bild auch wieder zur Weiterführung seines Unternehmens bringen.)
 
 ### [Ms-117](/ms-117/#105.1) <span class="fac">[105\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-117/105.webp)</span>
 
-<span class="series-number">14</span> Die Methode führt etwas vor, – was man auf sehr vage Weise die Demonstration davon nennen kann, daß sich _diese_ Rechnungsmethoden nicht in eine Reihe ordnen lassen. Und die Bedeutung des “_diese_” ist hier eben vag gehalten.
+<span class="series-number">14</span> Die <span class="doubt">Methode</span> führt etwas vor, – was man auf sehr vage Weise die Demonstration davon nennen kann, daß sich _diese_ Rechnungsmethoden nicht in eine Reihe ordnen lassen. Und die Bedeutung des “_diese_” ist hier eben vag gehalten.
 
 ### [Ms-117](/ms-117/#105.2) <span class="fac">[105\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-117/105.webp)</span>
 
@@ -132,7 +132,7 @@ Das Kind denkt sich: Wie soll ich das machen ich müßte ja auf alle die Zahlen 
 
 ### [Ms-117](/ms-117/#109.4+110.1) <span class="fac">[109\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-117/109.webp),[110\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-117/110.webp)</span>
 
-<span class="series-number">22</span> Der gebräuchliche Ausdruck fingiert einen Vorgang eine Methode des Ordnens die hier zwar anwendbar ist aber nicht zum Ziele führt wegen der Zahl der Gegenstände die größer ist als selbst die der Kardinalzahlen. Wenn gesagt würde: “Die Überlegung über das Diagonalverfahren zeigt Euch, daß der _Begriff_ ‘reelle Zahl’ viel weniger Analogie mit dem Begriff Kardinalzahl hat, als man, durch gewisse Analogien verführt, zu glauben geneigt ist” so hätte das einen guten & ehrlichen Sinn. Es geschieht aber gerade das _Gegenteil_: indem die ‘Menge’ der reellen Zahlen angeblich der Größe nach mit der der Kardinalzahlen verglichen wird. Die Artverschiedenheit der beiden Konzeptionen wird durch eine schiefe Ausdrucksweise als Verschiedenheit der Ausdehnung dargestellt. Ich glaube & hoffe eine künftige Generation wird über diesen Hokus Pokus lachen.
+<span class="series-number">22</span> Der gebräuchliche Ausdruck fingiert einen Vorgang eine Methode des Ordnens die hier zwar anwendbar ist aber nicht zum Ziele führt wegen der Zahl der Gegenstände die größer ist als selbst die der Kardinalzahlen. Wenn gesagt würde: “Die Überlegung über das Diagonalverfahren zeigt Euch, daß der _Begriff_ ‘reelle Zahl’ viel weniger Analogie mit dem Begriff Kardinalzahl hat, als man, durch gewisse Analogien verführt, zu glauben geneigt ist” so hätte das einen guten & <span class="doubt">ehrlichen</span> Sinn. Es geschieht aber gerade das _Gegenteil_: indem die ‘Menge’ der reellen Zahlen angeblich der Größe nach mit der der Kardinalzahlen verglichen wird. Die Artverschiedenheit der beiden Konzeptionen wird durch eine schiefe Ausdrucksweise als Verschiedenheit der Ausdehnung <span class="doubt">dargestellt</span>. Ich glaube & hoffe eine künftige Generation wird über diesen Hokus Pokus lachen.
 
 ### [Ms-121](/ms-121/#27r.4+27v.1) <span class="fac">[27r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-121/27r.webp),[27v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-121/27v.webp)</span>
 
@@ -148,11 +148,11 @@ Wie macht man denn von dem Satz Verwendung: “Es gibt keine größte Kardinalza
 
 ### [Ms-121](/ms-121/#28v.3+29r.1) <span class="fac">[28v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-121/28v.webp),[29r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-121/29r.webp)</span>
 
-<span class="series-number">25</span> Vor allem ist zu bemerken, daß wir dies überhaupt fragen, was darauf deutet, daß die Antwort nicht (ganz) auf der Hand liegt. Und ferners, wenn man die Frage rasch beantworten will gleitet man leicht aus. Es ist hier ähnlich wie mit der Frage, welche Erfahrung uns zeigt, daß unser Raum dreidimensional ist.
+<span class="series-number">25</span> Vor allem ist zu bemerken, daß wir dies überhaupt fragen, was darauf deutet, daß die Antwort nicht (<span class="doubt">ganz</span>) auf der Hand liegt. Und ferners, wenn man die Frage rasch beantworten will gleitet man leicht <span class="doubt">aus</span>. Es ist hier ähnlich wie mit der Frage, welche Erfahrung uns zeigt, daß unser Raum dreidimensional ist.
 
 ### [Ms-121](/ms-121/#29r.2) <span class="fac">[29r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-121/29r.webp)</span>
 
-<span class="series-number">26</span> Von einer _Erlaubnis_ sagen wir, sie habe kein Ende.
+<span class="series-number">26</span> Von einer _<span class="doubt">Erlaubnis</span>_ sagen wir, sie habe kein Ende.
 
 ### [Ms-121](/ms-121/#29r.3) <span class="fac">[29r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-121/29r.webp)</span>
 
@@ -202,7 +202,7 @@ Er ist vorläufig ein Stück mathematischen Gerüsts, das in der Luft hängt, so
 
 ### [Ms-121](/ms-121/#42r.2) <span class="fac">[42r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-121/42r.webp)</span>
 
-<span class="series-number">36</span> Gewisse Überlegungen können uns dahin führen, zu sagen daß 10¹⁰ Seelen in einem cm³ Platz haben. Warum sagen wir es aber trotzdem nicht? Weil es zu nichts nütze ist. Weil es zwar ein Bild heraufruft, aber eins, womit wir weiter nichts machen können.
+<span class="series-number">36</span> Gewisse Überlegungen können uns dahin führen, zu sagen daß 10¹⁰ Seelen in einem cm³ Platz haben. Warum sagen wir es aber trotzdem nicht? Weil es zu nichts nütze ist. Weil es zwar ein Bild <span class="doubt">heraufruft</span>, aber eins, womit wir weiter nichts machen können.
 
 ### [Ms-121](/ms-121/#42r.3) <span class="fac">[42r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-121/42r.webp)</span>
 
@@ -210,11 +210,11 @@ Er ist vorläufig ein Stück mathematischen Gerüsts, das in der Luft hängt, so
 
 ### [Ms-121](/ms-121/#43r.1+43v.1+44r.1+44v.1) <span class="fac">[43r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-121/43r.webp),[43v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-121/43v.webp),[44r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-121/44r.webp),[44v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-121/44v.webp)</span>
 
-<span class="series-number">38</span> Eine interessante Frage ist: Welchen Zusammenhang hat ℵ<sub>0</sub> mit den Kardinalzahlen, deren Zahl es sein soll? ℵ<sub>0</sub> wäre offenbar das _Prädikat “endlose Reihe_”, in seiner Anwendung auf die Reihe der Kardinalzahlen & ähnliche mathematische Bildungen. Es ist hier wichtig, das Verhältnis zwischen einer Reihe im nicht-mathematischen Sinn & einer im mathematischen Sinn zu erfassen. Es ist natürlich klar, daß wir in der Mathematik das Wort “Zahlenreihe” _nicht_ im Sinne von “Reihe von Zahlzeichen” gebrauchen, wenn, natürlich, auch ein Zusammenhang zwischen dem Gebrauch des einen Ausdrucks & des andern besteht. Eine Eisenbahn ist nicht ein Eisenbahnzug; sie ist auch nicht etwas einem Eisenbahnzug ähnliches. Reihe im mathematischen Sinn ist eine Konstruktionsart für Reihen sprachlicher Ausdrücke. Wir haben also eine grammatische Klasse “endlose Folge” & äquivalent mit diesem Ausdruck ein Wort, dessen Grammatik (eine gewisse) Ähnlichkeit mit der eines Zahlworts hat: “endlos”, oder “<img class="math math-inline math-stacked" src="../math/121,43v-1.svg" alt="{ℵ}&#95;{0}" style="width:1.100em;height:0.894em;vertical-align:-0.164em">”. Dies hängt damit zusammen, daß wir unter den Kalkülen der Mathematik eine Technik haben, die wir ‘mit einem gewissen Recht 1-1 Zuordnung der Glieder zweier endloser Folgen’ nennen können, weil sie mit einem solchen gegenseitigen Zuordnen der Glieder sogenannter ‘endlicher’ Klassen Ähnlichkeit hat. Daraus nun, daß wir (eine) Verwendung für eine _Art von_ Zahlwort haben, welches, gleichsam, die Anzahl der Glieder einer endlosen Reihe bezeichnet, folgt nicht daß es auch irgendeinen Sinn hat von der Zahl des Begriffes “endlose Folge” zu reden, daß wir _hier_ irgendwelche Verwendung für etwas Zahlwort-ähnliches haben. Es gibt eben keine grammatische Technik, die die Verwendung so eines Wortes nahelegte. Denn ich kann freilich den Ausdruck bilden: “Klasse aller Klassen, die (mit) der Klasse ‘endlose Folge’ zahlengleich sind” (wie auch den: “Klasse aller Engel die auf einer Nadelspitze Platz haben”) aber dieser Ausdruck ist leer, solang es keine Verwendung für ihn gibt. Eine solche ist nicht: noch zu entdecken, sondern: erst zu _erfinden_.
+<span class="series-number">38</span> Eine interessante Frage ist: Welchen Zusammenhang hat ℵ<sub>0</sub> mit den Kardinalzahlen, deren Zahl es sein soll? ℵ<sub>0</sub> wäre offenbar das _Prädikat “endlose Reihe_”, in seiner Anwendung auf die Reihe der Kardinalzahlen & ähnliche mathematische Bildungen. Es ist hier wichtig, das Verhältnis zwischen einer Reihe im nicht-mathematischen Sinn & einer im mathematischen Sinn zu erfassen. Es ist natürlich klar, daß wir in der Mathematik das Wort “Zahlenreihe” _nicht_ im Sinne von “Reihe von Zahlzeichen” gebrauchen, wenn, natürlich, auch ein Zusammenhang zwischen dem Gebrauch des einen Ausdrucks & des andern besteht. Eine Eisenbahn ist nicht ein Eisenbahnzug; sie ist auch nicht etwas einem Eisenbahnzug ähnliches. Reihe im mathematischen Sinn ist eine Konstruktionsart für Reihen sprachlicher Ausdrücke. Wir haben also eine grammatische Klasse “endlose Folge” & äquivalent mit diesem Ausdruck ein Wort, dessen Grammatik (<span class="doubt">eine gewisse</span>) Ähnlichkeit mit der eines Zahlworts hat: “endlos”, oder “<img class="math math-inline math-stacked" src="../math/121,43v-1.svg" alt="{ℵ}&#95;{0}" style="width:1.100em;height:0.894em;vertical-align:-0.164em">”. Dies hängt damit zusammen, daß wir unter den Kalkülen der Mathematik eine Technik haben, die wir ‘mit einem gewissen Recht 1-1 Zuordnung der Glieder zweier endloser Folgen’ nennen können, weil sie mit einem solchen gegenseitigen Zuordnen der Glieder sogenannter ‘endlicher’ Klassen Ähnlichkeit hat. Daraus nun, daß wir (<span class="doubt">eine</span>) Verwendung für eine _Art von_ Zahlwort haben, welches, gleichsam, die Anzahl der Glieder einer endlosen Reihe bezeichnet, folgt nicht daß es auch irgendeinen Sinn hat von der Zahl des Begriffes “endlose Folge” zu reden, daß wir _hier_ irgendwelche Verwendung für etwas Zahlwort-ähnliches haben. Es gibt eben keine grammatische Technik, die die Verwendung so eines Wortes nahelegte. Denn ich kann freilich den Ausdruck bilden: “Klasse aller Klassen, die (<span class="doubt">mit</span>) der Klasse ‘endlose Folge’ zahlengleich sind” (wie auch den: “Klasse aller Engel die auf einer Nadelspitze Platz haben”) aber dieser Ausdruck ist leer, solang es keine Verwendung für ihn gibt. Eine solche ist nicht: noch zu entdecken, sondern: erst zu _erfinden_.
 
 ### [Ms-121](/ms-121/#44v.2) <span class="fac">[44v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-121/44v.webp)</span>
 
-<span class="series-number">39</span> Denke, ich legte ein dem Schachbrett ähnliches Spielbrett vor Dich, setzte Schachfiguren ähnliche Figuren darauf, – erklärte: “Das ist der ‘_König_’, das sind die ‘_Ritter_’, das die ‘_Bürger_. – Mehr wissen wir von dem Spiel noch nicht; aber das ist immerhin etwas. – Und mehr wird vielleicht noch entdeckt werden.”
+<span class="series-number">39</span> Denke, ich legte ein dem Schachbrett ähnliches <span class="doubt">Spielbrett</span> vor Dich, setzte Schachfiguren ähnliche Figuren darauf, – erklärte: “Das ist der ‘_König_’, das sind die ‘_Ritter_’, das die ‘_Bürger_. – Mehr wissen wir von dem Spiel noch nicht; aber das ist immerhin etwas. – Und mehr wird vielleicht noch entdeckt werden.”
 
 ### [Ms-121](/ms-121/#60r.2+60v.1) <span class="fac">[60r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-121/60r.webp),[60v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-121/60v.webp)</span>
 
@@ -228,11 +228,11 @@ Er ist vorläufig ein Stück mathematischen Gerüsts, das in der Luft hängt, so
 
 ### [Ms-121](/ms-121/#61v.1+62r.1+62v.1+63r.1) <span class="fac">[61v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-121/61v.webp),[62r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-121/62r.webp),[62v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-121/62v.webp),[63r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-121/63r.webp)</span>
 
-<span class="series-number">42</span> Wenn ich mir bei dem Satz, die Brüche können nicht ihrer Größe nach in eine Reihe geordnet werden, das Bild einer unendlichen Reihe von Dingen mache, & zwischen je zwei Nachbarbäumen neue Bäume in die Höhe schießen & nun wieder zwischen jedem Baum & seinem Nachbar neue Bäume & so fort ohne Ende, so haben wir hier (sicher) etwas, wovor einem schwindlig werden kann. Sehen wir aber, daß dieses Bild zwar sensationell, aber ganz unzutreffend ist, daß wir uns nicht von den Worten “Reihe”, “ordnen”, “existieren” & andern fangen lassen dürfen, so werden wir auf eine Darstellung des Sachverhalts zurückgehen, in der alles wieder trivial & gewöhnlich aussieht. (so werden wir (wieder) auf die (Darstellung der) Technik des Bruchrechnens zurückgreifen an der nun nichts _Seltsames_ mehr ist.)
+<span class="series-number">42</span> Wenn ich mir bei dem Satz, die Brüche können nicht ihrer Größe nach in eine Reihe geordnet werden, das Bild einer unendlichen Reihe von Dingen mache, & zwischen jedem Ding & seinem Nachbar werden neue Dinge sichtbar, & wieder zwischen jedem Ding & seinem Nachbar neue, & so fort ohne Ende, so haben wir hier (<span class="doubt">sicher</span>) etwas, wovor einem schwindlig werden kann. Sehen wir <span class="doubt">aber</span>, daß dieses Bild, zwar sehr aufregend, die Sache aber doch nicht trifft daß wir uns nicht von den Worten “Reihe”, “ordnen”, “existieren” & andern fangen lassen dürfen, (so werden wir (<span class="doubt">wieder</span>) auf die (Darstellung der) Technik des Bruchrechnens zurückgreifen an der nun nichts _Seltsames_ mehr ist.)
 
 ### [Ms-121](/ms-121/#63r.2) <span class="fac">[63r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-121/63r.webp)</span>
 
-<span class="series-number">43</span> Daß wir eine Technik erfinden, in der der Ausdruck “der nächst größere Bruch” keinen Sinn hat, daß wir ihm keinen Sinn gegeben haben, ist nichts Erstaunliches.
+<span class="series-number">43</span> Daß wir eine Technik <span class="doubt">erfinden</span>, in der der Ausdruck “der nächst größere Bruch” keinen Sinn hat, daß wir ihm keinen Sinn gegeben haben, ist nichts Erstaunliches.
 
 ### [Ms-121](/ms-121/#63r.3) <span class="fac">[63r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-121/63r.webp)</span>
 
@@ -268,7 +268,7 @@ Er ist vorläufig ein Stück mathematischen Gerüsts, das in der Luft hängt, so
 
 ### [Ms-121](/ms-121/#67v.2) <span class="fac">[67v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-121/67v.webp)</span>
 
-<span class="series-number">52</span> Er lernt diese Technik – aber lernt er nicht auch, daß es so eine Technik gibt? Ich habe allerdings in einem wichtigen Sinne gelernt, daß es so eine Technik gibt; ich habe nämlich eine Technik gelernt, die sich jetzt auf alles mögliche Andre anwenden läßt.
+<span class="series-number">52</span> Er lernt diese Technik – aber lernt er nicht auch, daß es so eine Technik gibt? Ich habe allerdings in einem wichtigen Sinne gelernt, daß es so eine Technik gibt; ich habe nämlich eine Technik gelernt, die sich <span class="doubt">jetzt</span> auf alles mögliche Andre anwenden läßt.
 
 ### [Ms-121](/ms-121/#67v.3+68r.1) <span class="fac">[67v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-121/67v.webp),[68r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-121/68r.webp)</span>
 
@@ -286,7 +286,7 @@ Nicht, “eine Methode die Zahlenpaare fortlaufend zu numerieren”? Und könnte
 
 ### [Ms-121](/ms-121/#68v.1) <span class="fac">[68v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-121/68v.webp)</span>
 
-<span class="series-number">55</span> Wenn Einer sagt, ich habe den Satz bewiesen, daß man Zahlenpaare in eine Reihe ordnen könne; so ist zu antworten, daß dies ja kein mathematischer Satz ist, da man mit den Worten “Man”, “kann”, “die”, “Zahlenpaare” etc. nicht rechnet. Der Satz “man kann die etc.” ist vielmehr nur eine beiläufige Beschreibung der Technik die man lehrt, etwa ein nicht unpassender _Titel_, eine Überschrift zu diesem Kapitel. Aber ein Titel mit dem man (vorderhand) nicht _rechnen_ kann.
+<span class="series-number">55</span> Wenn Einer sagt, ich habe den Satz bewiesen, daß man Zahlenpaare in eine Reihe ordnen könne; so ist zu antworten, daß dies ja kein mathematischer Satz ist, da man mit den Worten “Man”, “kann”, “die”, “Zahlenpaare” etc. nicht rechnet. Der Satz “man kann die etc.” ist <span class="doubt">vielmehr nur</span> eine beiläufige Beschreibung der Technik die man lehrt, etwa ein nicht unpassender _Titel_, eine Überschrift zu diesem Kapitel. Aber ein Titel mit dem man (vorderhand) nicht _rechnen_ kann.
 
 ### [Ms-121](/ms-121/#68v.2+69r.1) <span class="fac">[68v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-121/68v.webp),[69r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-121/69r.webp)</span>
 
@@ -302,15 +302,15 @@ Wenn hier das Interesse an dem Satz haftet der ‘bewiesen wurde’, so haftet e
 
 ### [Ms-121](/ms-121/#87v.3+88r.1) <span class="fac">[87v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-121/87v.webp),[88r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-121/88r.webp)</span>
 
-<span class="series-number">58</span> “Soll man das Wort ‘unendlich’ in der Mathematik vermeiden?” Ja; dort, wo es eine Bedeutung in den Kalkül mitzubringen scheint statt sie erst von ihm zu erhalten.
+<span class="series-number">58</span> “Soll man das Wort ‘unendlich’ in der Mathematik vermeiden?” Ja; dort, wo es eine Bedeutung in den Kalkül <span class="doubt">mitzubringen scheint</span> statt sie erst von ihm zu erhalten.
 
 ### [Ms-121](/ms-121/#88r.2+88v.1) <span class="fac">[88r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-121/88r.webp),[88v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-121/88v.webp)</span>
 
-<span class="series-number">59</span> Die Redeweise: “wenn man aber in den Kalkül sieht, ist gar nichts Unendliches da” – natürlich eine ungeschickte Redeweise – aber sie bedeutet: ist es hier wirklich nötig das Bild des Unendlichen (der ungeheuern Größe) hier heraufzubeschwören? & wie ist dieses Bild mit dem _Kalkül_ in Verbindung? denn seine Verbindung ist nicht die des Bildes ∣∣∣∣ mit 4.
+<span class="series-number">59</span> Die Redeweise: “wenn man aber in den Kalkül sieht, ist gar nichts Unendliches da” – natürlich eine ungeschickte Redeweise – <span class="doubt">aber</span> sie bedeutet: ist es hier wirklich nötig das Bild des Unendlichen (der ungeheuern Größe) hier heraufzubeschwören? & wie ist dieses Bild mit dem _Kalkül_ in Verbindung? denn seine Verbindung ist nicht die des Bildes ∣∣∣∣ mit 4.
 
 ### [Ms-121](/ms-121/#88v.2+88v.3+88v.4+89r.1) <span class="fac">[88v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-121/88v.webp),[88v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-121/88v.webp),[88v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-121/88v.webp),[89r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-121/89r.webp)</span>
 
-<span class="series-number">60</span> So zu tun, als sei man enttäuscht, nichts Unendliches im Kalkül gefunden zu haben ist (freilich) komisch; nicht aber, die Frage zu stellen: welches ist denn die alltägliche Verwendung des Wortes “unendlich”, die ihm seine Bedeutung für uns gibt, & was ist nun seine Verbindung mit diesen mathematischen Kalkülen?
+<span class="series-number">60</span> So zu tun, als sei man enttäuscht, nichts Unendliches im Kalkül gefunden zu haben ist (<span class="doubt">freilich) komisch</span>; nicht aber, die Frage zu stellen: welches ist denn die alltägliche Verwendung des Wortes “unendlich”, die ihm seine Bedeutung für uns gibt, & was ist nun seine Verbindung mit diesen mathematischen Kalkülen?
 
 ### [Ms-121](/ms-121/#89r.2) <span class="fac">[89r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-121/89r.webp)</span>
 
@@ -327,6 +327,3 @@ Wenn hier das Interesse an dem Satz haftet der ‘bewiesen wurde’, so haftet e
 “Denke Dir alle Stellen der Zahl π in einer Reihe aufgeschrieben. – – Du wirst mir doch nicht sagen, Du verstehst nicht, was ich meine!” – So gut, wie ich verstehe, was es heißt, 1000 Seelen gehen in einen cm³. Daß ich Bilder mit einem Ausdruck Bilder verbinde, ist kein Beweis dafür, daß ich über seine Verwendung nicht völlig im Unklaren bin oder seine Berechtigung beurteilen kann.
 
 wenn uns die Bilder nämlich nicht den Weg zu seiner Verwendung weisen.
-
-\[Zu der Bemerkung 4 Seiten früher]:\
-Ich mache darauf aufmerksam: Man kennt seine Berechtigung – weil seine Verwendung – noch nicht, weil man Bilder mit ihm verbindet.

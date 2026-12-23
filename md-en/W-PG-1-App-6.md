@@ -34,7 +34,7 @@ According to my principle, the two assumptions must be identical in sense if all
 
 ### [Ts-213](/ts-213/#118r.4) <span class="fac">[118r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/118r.webp)</span>
 
-Representation of a line as a straight line with deviations. The equation of the line contains a parameter whose variation _expresses_ the deviations from the straight line. It is not essential that these deviations be “slight”. They can be so great that the line does not look like a straight line. The “straight line with deviations” is only a form of description. It makes it easier for me to leave out, to disregard, a certain part of the description if I want to. (The form “rule with exceptions”.)
+Representation of a line as a straight line with deviations. The equation of the line contains a parameter whose variation <span class="doubt">expresses</span> the deviations from the straight line. It is not essential that these deviations be “slight”. They can be so great that the line does not look like a straight line. The “straight line with deviations” is only a form of description. It makes it easier for me to leave out, to disregard, a certain part of the description if I want to. (The form “rule with exceptions”.)
 
 ### [Ts-213](/ts-213/#118r.5) <span class="fac">[118r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/118r.webp)</span>
 
@@ -42,7 +42,7 @@ What does it mean to be certain that one will have toothache? (If one _cannot_ b
 
 ### [Ts-213](/ts-213/#119r.1) <span class="fac">[119r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/119r.webp)</span>
 
-One says: “When I say that I see a chair there, I say more than I know for certain.” And then what one usually says is: “But there is _one_ thing I do know for certain.” But when one tries to say what that is, one finds oneself in some difficulty. “I see something _brown_ – that is certain”; what one _really_ means to say by this is that the brown colour is seen, and is not perhaps merely surmised (as, for instance, when I surmise it from certain other indications). And one does also simply say: “I _see_ something brown.”
+One says: “When I say that I see a chair there, I say more than I know for certain.” And then what one usually says is: “But there is _one_ thing I do know for certain.” But when one tries to say what that is, one finds oneself in some difficulty. “I see something _brown_ – that is certain”; what one <span class="doubt">really</span> means to say by this is that the brown colour is seen, and is not perhaps merely surmised (as, for instance, when I surmise it from certain other indications). And one does also simply say: “I _see_ something brown.”
 
 ### [Ts-213](/ts-213/#119r.2) <span class="fac">[119r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/119r.webp)</span>
 
@@ -50,7 +50,7 @@ If I am told: “Look through this telescope and draw me a picture of what you s
 
 ### [Ts-213](/ts-213/#119r.3) <span class="fac">[119r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/119r.webp)</span>
 
-When I say “there is a chair here”, by this – as one says – “more” is meant than a description of what I perceive. And this can only mean that this proposition _need not be true,_ even if the description of what is seen is correct. Under what circumstances, then, will I say that the proposition was not true? Clearly: when certain other propositions that were included in the first are not true. But it is not as if the first had been a logical product.
+When I say “there is a chair here”, by this – as one says – “more” is meant than a description of what I perceive. And this can only mean that this proposition <span class="doubt">need not be true,</span> even if the description of what is seen is correct. Under what circumstances, then, will I say that the proposition was not true? Clearly: when certain other propositions that were included in the first are not true. But it is not as if the first had been a logical product.
 
 ### [Ts-213](/ts-213/#119r.4) <span class="fac">[119r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/119r.webp)</span>
 
@@ -86,7 +86,7 @@ There is nothing hypothetical in what connects the proposition with the given fa
 
 ### [Ts-213](/ts-213/#121r.2) <span class="fac">[121r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/121r.webp)</span>
 
-It is surely clear that reality – I mean immediate experience – answers a hypothesis sometimes with yes, sometimes with no; (though here “yes” and “no” express only confirmation and _lack of confirmation_) and that one can give expression to this affirmation and negation.
+It is surely clear that reality – I mean immediate experience – answers a hypothesis sometimes with yes, sometimes with no; (though here “yes” and “no” express only confirmation and <span class="doubt">lack of confirmation</span>) and that one can give expression to this affirmation and negation.
 
 ### [Ts-213](/ts-213/#121r.3) <span class="fac">[121r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/121r.webp)</span>
 
@@ -98,7 +98,7 @@ Whether the body I see is a sphere may be doubtful, but that from here, say, it 
 
 ### [Ts-213](/ts-213/#121r.5+122r.1) <span class="fac">[121r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/121r.webp),[122r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/122r.webp)</span>
 
-If I said “I saw a chair”, the sentence “there wasn’t one there” does not contradict it (in _one_ sense). For I would also _use_ the first sentence in describing a dream, and no one would then contradict me with the words of the second. But describing the dream in those words sheds light on the sense of the words “_I saw_”. In the sentence “but there wasn’t one there”, incidentally, the “there” can have different meanings.
+If I said “I saw a chair”, the sentence “there wasn’t one there” does not contradict it (in _one_ sense). For I would also <span class="doubt">use</span> the first sentence in describing a dream, and no one would then contradict me with the words of the second. But describing the dream in those words sheds light on the sense of the words “_I saw_”. In the sentence “but there wasn’t one there”, incidentally, the “there” can have different meanings.
 
 ### [Ts-213](/ts-213/#122r.2) <span class="fac">[122r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/122r.webp)</span>
 

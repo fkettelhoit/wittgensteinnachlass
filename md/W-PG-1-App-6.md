@@ -34,7 +34,7 @@ Nach meinem Prinzip müssen die beiden Annahmen ihrem Sinne nach identisch sein,
 
 ### [Ts-213](/ts-213/#118r.4) <span class="fac">[118r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/118r.webp)</span>
 
-Darstellung einer Linie als Gerade mit Abweichungen. Die Gleichung der Linie enthält einen Parameter, dessen Verlauf die Abweichungen von der Geraden _ausdrückt_. Es ist nicht wesentlich, daß diese Abweichungen “gering” seien. Sie können so groß sein, daß die Linie einer Geraden nicht ähnlich sieht. Die “Gerade mit Abweichungen” ist nur eine Form der Beschreibung. Sie erleichtert es mir, einen bestimmten Teil der Beschreibung auszuschalten, zu vernachlässigen, wenn ich will. (Die Form “Regel mit Ausnahmen”.)
+Darstellung einer Linie als Gerade mit Abweichungen. Die Gleichung der Linie enthält einen Parameter, dessen Verlauf die Abweichungen von der Geraden <span class="doubt">ausdrückt</span>. Es ist nicht wesentlich, daß diese Abweichungen “gering” seien. Sie können so groß sein, daß die Linie einer Geraden nicht ähnlich sieht. Die “Gerade mit Abweichungen” ist nur eine Form der Beschreibung. Sie erleichtert es mir, einen bestimmten Teil der Beschreibung auszuschalten, zu vernachlässigen, wenn ich will. (Die Form “Regel mit Ausnahmen”.)
 
 ### [Ts-213](/ts-213/#118r.5) <span class="fac">[118r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/118r.webp)</span>
 
@@ -42,7 +42,7 @@ Was heißt es, sicher zu sein, daß man Zahnschmerzen haben wird. (_Kann_ man ni
 
 ### [Ts-213](/ts-213/#119r.1) <span class="fac">[119r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/119r.webp)</span>
 
-Man sagt: “Wenn ich sage, daß ich einen Sessel dort sehe, so sage ich mehr, als ich sicher weiß”. Und nun heißt es meistens: “Aber _eines_ weiß ich doch sicher”. Wenn man aber nun sagen will, was das ist, so kommt man in eine gewisse Verlegenheit. “Ich sehe etwas _Braunes_, – das ist sicher”; damit will man _eigentlich_ sagen, daß die braune Farbe gesehen, und nicht vielleicht auch nur vermutet ist (wie etwa in dem Fall, wo ich es aus gewissen anderen Anzeichen vermute). Und man sagt ja auch einfach: “Etwas Braunes _sehe_ ich”.
+Man sagt: “Wenn ich sage, daß ich einen Sessel dort sehe, so sage ich mehr, als ich sicher weiß”. Und nun heißt es meistens: “Aber _eines_ weiß ich doch sicher”. Wenn man aber nun sagen will, was das ist, so kommt man in eine gewisse Verlegenheit. “Ich sehe etwas _Braunes_, – das ist sicher”; damit will man <span class="doubt">eigentlich</span> sagen, daß die braune Farbe gesehen, und nicht vielleicht auch nur vermutet ist (wie etwa in dem Fall, wo ich es aus gewissen anderen Anzeichen vermute). Und man sagt ja auch einfach: “Etwas Braunes _sehe_ ich”.
 
 ### [Ts-213](/ts-213/#119r.2) <span class="fac">[119r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/119r.webp)</span>
 
@@ -50,7 +50,7 @@ Wenn mir gesagt wird: “Sieh in dieses Fernrohr und zeichne mir auf, was Du sie
 
 ### [Ts-213](/ts-213/#119r.3) <span class="fac">[119r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/119r.webp)</span>
 
-Wenn ich sage “hier steht ein Sessel”, so ist damit – wie man sagt – “mehr” gemeint, als die Beschreibung dessen, was ich wahrnehme. Und das kann nur heißen, daß dieser Satz nicht _wahr sein muß,_ auch wenn die Beschreibung des Gesehenen stimmt. Unter welchen Umständen werde ich nun sagen, daß jener Satz nicht wahr war? Offenbar: wenn gewisse andere Sätze nicht wahr sind, die in dem ersten mit beinhaltet waren. Aber es ist nicht so, als ob nun der erste ein logisches Produkt gewesen wäre.
+Wenn ich sage “hier steht ein Sessel”, so ist damit – wie man sagt – “mehr” gemeint, als die Beschreibung dessen, was ich wahrnehme. Und das kann nur heißen, daß dieser Satz nicht <span class="doubt">wahr sein muß,</span> auch wenn die Beschreibung des Gesehenen stimmt. Unter welchen Umständen werde ich nun sagen, daß jener Satz nicht wahr war? Offenbar: wenn gewisse andere Sätze nicht wahr sind, die in dem ersten mit beinhaltet waren. Aber es ist nicht so, als ob nun der erste ein logisches Produkt gewesen wäre.
 
 ### [Ts-213](/ts-213/#119r.4) <span class="fac">[119r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/119r.webp)</span>
 
@@ -86,7 +86,7 @@ In dem, was den Satz mit der gegebenen Tatsache verbindet, ist nichts Hypothetis
 
 ### [Ts-213](/ts-213/#121r.2) <span class="fac">[121r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/121r.webp)</span>
 
-Es ist doch klar, daß eine Hypothese von der Wirklichkeit – ich meine von der unmittelbaren Erfahrung – einmal mit ja, einmal mit nein beantwortet wird; (wobei freilich das “ja” und “nein” hier nur Bestätigung und _Fehlen der Bestätigung_ ausdrückt) und daß man dieser Bejahung und Verneinung Ausdruck verleihen kann.
+Es ist doch klar, daß eine Hypothese von der Wirklichkeit – ich meine von der unmittelbaren Erfahrung – einmal mit ja, einmal mit nein beantwortet wird; (wobei freilich das “ja” und “nein” hier nur Bestätigung und <span class="doubt">Fehlen der Bestätigung</span> ausdrückt) und daß man dieser Bejahung und Verneinung Ausdruck verleihen kann.
 
 ### [Ts-213](/ts-213/#121r.3) <span class="fac">[121r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/121r.webp)</span>
 
@@ -98,7 +98,7 @@ Ob der Körper, den ich sehe, eine Kugel ist, kann zweifelhaft sein, aber, daß 
 
 ### [Ts-213](/ts-213/#121r.5+122r.1) <span class="fac">[121r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/121r.webp),[122r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/122r.webp)</span>
 
-Wenn ich sagte “ich sah einen Sessel”; so widerspricht dem (in _einem_ Sinne) nicht der Satz “es war keiner da”. Denn den ersten Satz würde ich auch in der Beschreibung eines Traums _verwenden_ und niemand würde mir dann mit den Worten des zweiten widersprechen. Aber die Beschreibung des Traums mit jenen Worten wirft ein Licht auf den Sinn der Worte “_ich sah_”. In dem Satz “es war ja keiner da” kann das “da” übrigens verschiedene Bedeutung haben.
+Wenn ich sagte “ich sah einen Sessel”; so widerspricht dem (in _einem_ Sinne) nicht der Satz “es war keiner da”. Denn den ersten Satz würde ich auch in der Beschreibung eines Traums <span class="doubt">verwenden</span> und niemand würde mir dann mit den Worten des zweiten widersprechen. Aber die Beschreibung des Traums mit jenen Worten wirft ein Licht auf den Sinn der Worte “_ich sah_”. In dem Satz “es war ja keiner da” kann das “da” übrigens verschiedene Bedeutung haben.
 
 ### [Ts-213](/ts-213/#122r.2) <span class="fac">[122r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/122r.webp)</span>
 

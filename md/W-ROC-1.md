@@ -62,7 +62,7 @@
 
 ### [Ms-176](/ms-176/#5r.2) <span class="fac">[5r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/5r.webp)</span>
 
-<span class="series-number">14</span> Wenn es aber auch Menschen gäbe, denen es natürlich wäre, das Wort “rötlichgrün” oder “gelblichblau” in einer konsequenten Weise zu verwenden & dabei vielleicht auch Fähigkeiten verrieten, die wir nicht haben, so wären wir dennoch nicht gezwungen anzuerkennen, sie sähen _Farben_, die wir nicht sehen. Es gibt ja kein allgemein anerkanntes Kriterium dafür, was eine Farbe sei, es sei denn, daß es eine unserer Farben ist.
+<span class="series-number">14</span> Wenn es aber auch Menschen gäbe, denen es natürlich wäre, das Wort “rötlichgrün” oder “gelblichblau” in einer konsequenten Weise zu verwenden & dabei vielleicht auch Fähigkeiten verrieten, die wir nicht haben, so wären wir dennoch nicht gezwungen anzuerkennen, sie sähen _Farben_, die wir nicht sehen. Es gibt ja kein <span class="doubt">allgemein</span> anerkanntes Kriterium dafür, was eine Farbe sei, es sei denn, daß es eine unserer Farben ist.
 
 ### [Ms-176](/ms-176/#5v.1) <span class="fac">[5v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/5v.webp)</span>
 
@@ -94,7 +94,7 @@
 
 ### [Ms-176](/ms-176/#7r.3+7v.1) <span class="fac">[7r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/7r.webp),[7v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/7v.webp)</span>
 
-<span class="series-number">22</span> Wir wollen keine Theorie der Farben finden (weder eine physiologische, noch eine psychologische), sondern die Logik der Farbbegriffe. Und diese leistet, was man sich oft mit Unrecht von einer Theorie erwartet hat.
+<span class="series-number">22</span> Wir wollen keine Theorie der Farben finden (weder eine physiologische, noch eine psychologische), sondern die Logik der Farbbegriffe. Und diese leistet, was man sich <span class="doubt">oft</span> mit Unrecht von einer Theorie erwartet hat.
 
 ### [Ms-176](/ms-176/#7v.2) <span class="fac">[7v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/7v.webp)</span>
 

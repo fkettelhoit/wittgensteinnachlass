@@ -46,7 +46,7 @@
 
 ### [Ts-221a](/ts-221a/#250.3+251.1) <span class="fac">[250\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-221a/250.webp),[251\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-221a/251.webp)</span>
 
-<span class="series-number">10</span> “But P cannot be provable, for if it were proved, then the sentence that it is not provable would be proved.” But if this were now proved, or if I believed – perhaps mistakenly – that I had proved it, why should I not accept the proof and say that I must withdraw my interpretation “_unprovable_”?
+<span class="series-number">10</span> “But P cannot be provable, for if it were proved, then the sentence that it is not provable would be proved.” But if this were now proved, or if I believed – perhaps mistakenly – that I had proved it, why should I not accept the proof and say that I must withdraw my interpretation “<span class="doubt">unprovable</span>”?
 
 ### [Ts-221a](/ts-221a/#251.2) <span class="fac">[251\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-221a/251.webp)</span>
 
@@ -54,7 +54,7 @@
 
 ### [Ts-221a](/ts-221a/#251.3) <span class="fac">[251\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-221a/251.webp)</span>
 
-<span class="series-number">12</span> Does the contradiction that arises when someone says: “I am lying. – So I am not lying. – So I am lying. Etc.” do any harm? I mean: is our language made less useful by the fact that in this case one can infer the opposite of a sentence from it according to the usual rules, and then infer the original sentence from its opposite? – The sentence _itself_ is useless, and so is this drawing of inferences; but why shouldn't one do it? – It is a pointless exercise! – It is a language-game that is similar to the game of trying to catch one’s own thumb.
+<span class="series-number">12</span> Does the contradiction that arises when someone says: “I am lying. – So I am not lying. – So I am lying. Etc.” do any harm? I mean: is our language made less useful by the fact that in this case one can infer the opposite of a sentence from it according to the usual rules, and then infer the original sentence from its opposite? – The sentence <span class="doubt">itself</span> is useless, and so is this drawing of inferences; but why shouldn't one do it? – It is a pointless exercise! – It is a language-game that is similar to the game of trying to catch one’s own thumb.
 
 ### [Ts-221a](/ts-221a/#252.1) <span class="fac">[252\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-221a/252.webp)</span>
 
@@ -86,4 +86,4 @@
 
 ### [Ts-221a](/ts-221a/#255.2) <span class="fac">[255\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-221a/255.webp)</span>
 
-<span class="series-number">20</span> Here, one must remember that the sentences of logic are constructed in such a way that, as _information_, they have _no_ application in practice. One could therefore quite rightly say that they are not _sentences_ at all, and that writing them down requires justification. If we now add another sentence-like structure of a different kind to these ‘sentences,’ then we are even more in the dark about what this system of combinations of signs is supposed to be used for, what sense it is supposed to have, because the mere fact that these combinations of signs have the _ring of a sentence_ does not yet give them a meaning.
+<span class="series-number">20</span> Here, one must remember that the sentences of logic are constructed in such a way that, as <span class="doubt">information</span>, they have _no_ application in practice. One could therefore quite rightly say that they are not _sentences_ at all, and that writing them down requires justification. If we now add another sentence-like structure of a different kind to these ‘sentences,’ then we are even more in the dark about what this system of combinations of signs is supposed to be used for, what sense it is supposed to have, because the mere fact that these combinations of signs have the _ring of a sentence_ does not yet give them a meaning.

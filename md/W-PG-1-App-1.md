@@ -50,11 +50,11 @@ Auch ist das Haus nicht ein Komplex aus den Ziegeln und ihren räumlichen Bezieh
 
 ### [Ts-214a1](/ts-214a1/#2.7+3.1) <span class="fac">[2\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-214a1/2.webp),[3\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-214a1/3.webp)</span>
 
-Man kann nun zwar auf eine Konstellation zeigen und sagen: diese Konstellation besteht ganz aus _Gegenständen_, die ich schon kenne; aber man kann nicht ‘auf eine falsche Tatsache zeigen’ und dies sagen.
+Man kann nun zwar auf eine Konstellation zeigen und sagen: diese Konstellation besteht ganz aus <span class="doubt">Gegenständen</span>, die ich schon kenne; aber man kann nicht ‘auf eine falsche Tatsache zeigen’ und dies sagen.
 
 ### [Ts-214a1](/ts-214a1/#3.2) <span class="fac">[3\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-214a1/3.webp)</span>
 
-Der Ausdruck “eine Tatsache beschreiben” oder “die Beschreibung einer Tatsache” für die Aussage, die das Bestehen der Tatsache behauptet, ist auch _irreführend_, weil es so klingt, wie “das Tier beschreiben, das ich gesehen habe”.
+Der Ausdruck “eine Tatsache beschreiben” oder “die Beschreibung einer Tatsache” für die Aussage, die das Bestehen der Tatsache behauptet, ist auch <span class="doubt">irreführend</span>, weil es so klingt, wie “das Tier beschreiben, das ich gesehen habe”.
 
 ### [Ts-214a1](/ts-214a1/#3.3) <span class="fac">[3\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-214a1/3.webp)</span>
 

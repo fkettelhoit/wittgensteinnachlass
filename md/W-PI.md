@@ -976,7 +976,7 @@ Die Kriterien, die wir für das ‘Passen’, “Können”, “Verstehen” gel
 
 ### [Ts-227a](/ts-227a/#141.2) <span class="fac">[141\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-227a/141.webp)</span>
 
-<span class="series-number">195</span> “Aber ich meine nicht, daß, was ich jetzt (beim Erfassen) tue, die künftige Verwendung _kausal_ und erfahrungsmäßig bestimmt, sondern daß, in einer _seltsamen_ Weise, diese Verwendung selbst in irgend einem Sinne gegenwärtig ist.” – Aber ‘in _irgend_ einem Sinne’ ist sie es ja! Eigentlich ist an dem, was du sagst, falsch nur der Ausdruck “in seltsamer Weise”. Das Übrige ist richtig; und seltsam erscheint der Satz nur, wenn man sich zu ihm ein anderes Sprachspiel vorstellt, als das, worin wir ihn tatsächlich verwenden. (Jemand sagte mir, er habe sich als Kind darüber gewundert, daß der Schneider ‘_**ein Kleid** **nähen** könne_’ – er dachte dies heiße, es werde durch (bloßes) Nähen ein Kleid erzeugt; indem man Faden an Faden näht.)
+<span class="series-number">195</span> “Aber ich meine nicht, daß, was ich jetzt (beim Erfassen) tue, die künftige Verwendung _kausal_ und erfahrungsmäßig bestimmt, sondern daß, in einer _seltsamen_ Weise, diese Verwendung selbst in irgend einem Sinne gegenwärtig ist.” – Aber ‘in _irgend_ einem Sinne’ ist sie es ja! Eigentlich ist an dem, was du sagst, falsch nur der Ausdruck “in seltsamer Weise”. Das Übrige ist richtig; und seltsam erscheint der Satz nur, wenn man sich zu ihm ein anderes Sprachspiel vorstellt, als das, worin wir ihn tatsächlich verwenden. (Jemand sagte mir, er habe sich als Kind darüber gewundert, daß der Schneider ‘<span class="doubt">_ein Kleid nähen_ könne</span>’ – er dachte dies heiße, es werde durch (bloßes) Nähen ein Kleid erzeugt; indem man Faden an Faden näht.)
 
 ### [Ts-227a](/ts-227a/#141.3) <span class="fac">[141\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-227a/141.webp)</span>
 
@@ -1296,7 +1296,7 @@ Nehmen wir an, ich irre mich beständig bei ihrer Identifizierung, so macht es g
 
 ### [Ts-227a](/ts-227a/#174.2) <span class="fac">[174\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-227a/174.webp)</span>
 
-<span class="series-number">271</span> “Denke dir einen Menschen, der es nicht im Gedächtnis behalten könnte, _was_ das Wort ‘Schmerz’ bedeutet; und der daher immer wieder etwas Anderes so nennt – das Wort aber dennoch in Übereinstimmung mit den gewöhnlichen Anzeichen und Voraussetzungen des Schmerzes verwendete!” – der es also verwendet, wie wir Alle. _Hier_ möchte ich sagen: das Rad gehört nicht zur Maschine, das man drehen kann, ohne daß Anderes sich mitbewegt.
+<span class="series-number">271</span> “Denke dir einen Menschen, der es nicht im Gedächtnis behalten könnte, _was_ das Wort ‘Schmerz’ bedeutet; und der daher immer wieder etwas Anderes so nennt – das Wort aber dennoch in Übereinstimmung mit den gewöhnlichen Anzeichen und Voraussetzungen des Schmerzes verwendete!” – der es also verwendet, wie wir Alle. <span class="doubt">Hier</span> möchte ich sagen: das Rad gehört nicht zur Maschine, das man drehen kann, ohne daß Anderes sich mitbewegt.
 
 ### [Ts-227a](/ts-227a/#175.2) <span class="fac">[175\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-227a/175.webp)</span>
 
@@ -1412,7 +1412,7 @@ Nehmen wir an, ich irre mich beständig bei ihrer Identifizierung, so macht es g
 
 ### [Ts-227a](/ts-227a/#186.6+187.1) <span class="fac">[186\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-227a/186.webp),[187\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-227a/187.webp)</span>
 
-<span class="series-number">300</span> Zu dem Sprachspiel mit den Worten “er hat Schmerzen” gehört – möchte man sagen – nicht nur das Bild des Benehmens, sondern auch das Bild des Schmerzes. Oder: nicht nur das Paradigma des Benehmens, sondern auch das des Schmerzes. – Zu sagen “Das Bild des Schmerzes tritt ins Sprachspiel mit dem Worte ‘Schmerz’ ein”, ist ein Mißverständnis. Die Vorstellung des Schmerzes ist kein Bild, und _diese_ Vorstellung ist im Sprachspiel auch nicht durch etwas ersetzbar, was wir ein Bild nennen würden. – Wohl tritt die Vorstellung des Schmerzes _in einem Sinn_ ins Sprachspiel ein; nur nicht als Bild.
+<span class="series-number">300</span> Zu dem Sprachspiel mit den Worten “er hat Schmerzen” gehört – möchte man sagen – nicht nur das Bild des Benehmens, sondern auch das Bild des Schmerzes. Oder: nicht nur das Paradigma des Benehmens, sondern auch das des Schmerzes. – Zu sagen “Das Bild des Schmerzes tritt ins Sprachspiel mit dem Worte ‘Schmerz’ ein”, ist ein Mißverständnis. Die Vorstellung des Schmerzes ist kein Bild, und _diese_ Vorstellung ist im Sprachspiel auch nicht durch etwas ersetzbar, was wir ein Bild nennen würden. – Wohl tritt die Vorstellung des Schmerzes <span class="doubt">in einem Sinn</span> ins Sprachspiel ein; nur nicht als Bild.
 
 ### [Ts-227a](/ts-227a/#187.2) <span class="fac">[187\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-227a/187.webp)</span>
 
@@ -1616,7 +1616,7 @@ Nehmen wir an, ich irre mich beständig bei ihrer Identifizierung, so macht es g
 
 ### [Ts-227a](/ts-227a/#207.2+208.1) <span class="fac">[207\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-227a/207.webp),[208\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-227a/208.webp)</span>
 
-<span class="series-number">351</span> Wir möchten doch immer sagen: “Schmerzgefühl ist Schmerzgefühl – ob _er_ es hat, oder _ich_ es habe; und wie immer ich erfahre, ob er eines hat oder nicht.” – Damit könnte ich mich einverstanden erklären. – Und wenn du mich fragst: “Weißt du denn nicht, was ich meine, wenn ich sage, der Ofen habe Schmerzen?”– so kann ich antworten: Diese Worte können mich zu allerlei Vorstellungen führen; aber weiter geht ihr Nutzen nicht. Und ich kann mir auch etwas bei den Worten vorstellen “Es war gerade 5 Uhr nachmittag auf der Sonne”– nämlich etwa eine Pendeluhr, die auf 5 zeigt. – Noch besser wäre aber das Beispiel der Anwendung von “oben” und “unten” auf die Erdkugel. Hier haben wir alle eine ganz deutliche Vorstellung davon, was “oben” und “unten” bedeutet. Ich sehe doch, daß ich oben bin; Die Erde ist doch unter mir! (Lächle ja nicht über dieses Beispiel. Es wird uns zwar schon in der Volksschule beigebracht, daß es dumm ist, so etwas zu sagen. Aber es ist eben viel leichter, ein Problem zuzuschütten, als es zu lösen.) Und erst eine Überlegung zeigt uns, daß in diesem Fall “oben” und “unten” nicht auf die gewohnte Weise zu gebrauchen sind. (Daß wir z.B. von den Antipoden als den Menschen ‘unter’ unserem Erdteil reden können, es aber nun für richtig anerkennen müssen, wenn sie auf uns den gleichen Ausdruck anwenden.)
+<span class="series-number">351</span> Wir möchten doch immer sagen: “<span class="doubt">Schmerzgefühl ist Schmerzgefühl</span> – ob _er_ es hat, oder _ich_ es habe; und wie immer ich erfahre, ob er eines hat oder nicht.” – Damit könnte ich mich einverstanden erklären. – Und wenn du mich fragst: “Weißt du denn nicht, was ich meine, wenn ich sage, der Ofen habe Schmerzen?”– so kann ich antworten: Diese Worte können mich zu allerlei Vorstellungen führen; aber weiter geht ihr Nutzen nicht. Und ich kann mir auch etwas bei den Worten vorstellen “Es war gerade 5 Uhr nachmittag auf der Sonne”– nämlich etwa eine Pendeluhr, die auf 5 zeigt. – Noch besser wäre aber das Beispiel der Anwendung von “oben” und “unten” auf die Erdkugel. Hier haben wir alle eine ganz deutliche Vorstellung davon, was “oben” und “unten” bedeutet. Ich sehe doch, daß ich oben bin; Die Erde ist doch unter mir! (Lächle ja nicht über dieses Beispiel. Es wird uns zwar schon in der Volksschule beigebracht, daß es dumm ist, so etwas zu sagen. Aber es ist eben viel leichter, ein Problem zuzuschütten, als es zu lösen.) Und erst eine Überlegung zeigt uns, daß in diesem Fall “oben” und “unten” nicht auf die gewohnte Weise zu gebrauchen sind. (Daß wir z.B. von den Antipoden als den Menschen ‘unter’ unserem Erdteil reden können, es aber nun für richtig anerkennen müssen, wenn sie auf uns den gleichen Ausdruck anwenden.)
 
 ### [Ts-227a](/ts-227a/#208.2+209.1) <span class="fac">[208\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-227a/208.webp),[209\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-227a/209.webp)</span>
 
@@ -1780,7 +1780,7 @@ Ist das Rechnen in der Vorstellung in gewissem Sinne unwirklicher, als das auf d
 
 ### [Ts-227a](/ts-227a/#223.3) <span class="fac">[223\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-227a/223.webp)</span>
 
-<span class="series-number">391</span> Ich kann mir vielleicht auch vorstellen (obwohl es nicht leicht ist), jeder der Leute, die ich auf der Straße sehe, habe furchtbare Schmerzen, verberge sie aber kunstvoll. Und es ist wichtig, daß ich mir hier ein kunstvolles Verbergen vorstellen muß. Daß ich mir also nicht einfach sage: “Nun, seine Seele hat Schmerzen; aber was hat das mit seinem Leib zu tun!”, oder “das muß sich schließlich am Leib nicht zeigen!” – Und wenn ich mir das nun vorstelle,– was tue ich; was sage ich zu mir selbst; wie sehe ich die Leute an? Ich schaue etwa Einen an und denke mir “Das muß schwer sein, zu lachen, wenn man solche Schmerzen hat”, und vieles dergleichen. Ich spiele gleichsam eine Rolle, _tue so_, als hätten die Andern Schmerzen. _Wenn ich das tue_, sagt man etwa, ich stelle mir vor, ….
+<span class="series-number">391</span> Ich kann mir vielleicht auch vorstellen (obwohl es nicht leicht ist), jeder der Leute, die ich auf der Straße sehe, habe furchtbare Schmerzen, verberge sie aber kunstvoll. Und es ist wichtig, daß ich mir hier ein kunstvolles Verbergen vorstellen muß. Daß ich mir also nicht einfach sage: “Nun, seine Seele hat Schmerzen; aber was hat das mit seinem Leib zu tun!”, oder “das muß sich schließlich am Leib nicht zeigen!” – Und wenn ich mir das nun vorstelle,– was tue ich; was sage ich zu mir selbst; wie sehe ich die Leute an? Ich schaue etwa Einen an und denke mir “Das muß schwer sein, zu lachen, wenn man solche Schmerzen hat”, und vieles dergleichen. Ich spiele gleichsam eine Rolle, _tue so_, als hätten die Andern Schmerzen. <span class="doubt">Wenn ich das tue</span>, sagt man etwa, ich stelle mir vor, ….
 
 ### [Ts-227a](/ts-227a/#224.1) <span class="fac">[224\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-227a/224.webp)</span>
 
@@ -1876,7 +1876,7 @@ Zu 2): Denk an Fälle, in denen mein Fuß anästhesiert oder gelähmt ist. Unt
 
 Zu 3): Dabei könnte man auf ein Bild im Spiegel weisen. Unter gewissen Umständen aber könnte man einen Körper betasten und die Frage stellen. Unter andern Umständen bedeutet sie das gleiche, wie: “Sieht _so_ mein Körper aus?”
 
-Zu 4): Welche ist denn _diese_ Empfindung? D.h.: wie verwendet man hier das hinweisende Fürwort? Doch anders, als z.B. im ersten Beispiel! _Verirrungen_ entstehen hier wieder dadurch, daß man sich einbildet, man zeige auf eine Empfindung, indem man seine Aufmerksamkeit auf sie richtet.
+Zu 4): Welche ist denn _diese_ Empfindung? D.h.: wie verwendet man hier das hinweisende Fürwort? Doch anders, als z.B. im ersten Beispiel! <span class="doubt">Verirrungen</span> entstehen hier wieder dadurch, daß man sich einbildet, man zeige auf eine Empfindung, indem man seine Aufmerksamkeit auf sie richtet.
 
 ### [Ts-227a](/ts-227a/#232.2+233.1) <span class="fac">[232\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-227a/232.webp),[233\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-227a/233.webp)</span>
 
@@ -2092,7 +2092,7 @@ Zu 4): Welche ist denn _diese_ Empfindung? D.h.: wie verwendet man hier das hi
 
 ### [Ts-227a](/ts-227a/#250.5+251.1) <span class="fac">[250\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-227a/250.webp),[251\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-227a/251.webp)</span>
 
-<span class="series-number">465</span> “Eine Erwartung ist so gemacht, daß, was immer kommt, mit ihr übereinstimmen muß oder nicht.” Wenn man nun fragt: Ist also die Tatsache durch die Erwartung auf ja und nein bestimmt, oder nicht,– d.h., ist es bestimmt, in welchem Sinne die Erwartung durch ein Ereignis – welches immer eintreffen mag – beantwortet werden wird; so muß man antworten “Ja; es sei denn, daß der Ausdruck der Erwartung unbestimmt ist, daß er etwa eine Disjunktion verschiedener Möglichkeiten enthält.”
+<span class="series-number">465</span> “Eine Erwartung ist so gemacht, daß, was immer kommt, mit ihr übereinstimmen muß oder nicht.” Wenn man nun fragt: Ist <span class="doubt">also</span> die Tatsache durch die Erwartung auf ja und nein bestimmt, oder nicht,– d.h., ist es bestimmt, in welchem Sinne die Erwartung durch ein Ereignis – welches immer eintreffen mag – beantwortet werden wird<span class="doubt">;</span> so muß man antworten “Ja; es sei denn, daß der Ausdruck der Erwartung unbestimmt ist, daß er etwa eine Disjunktion verschiedener Möglichkeiten enthält.”
 
 ### [Ts-227a](/ts-227a/#251.2) <span class="fac">[251\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-227a/251.webp)</span>
 
@@ -2232,7 +2232,7 @@ Zu 4): Welche ist denn _diese_ Empfindung? D.h.: wie verwendet man hier das hi
 
 ### [Ts-227a](/ts-227a/#260.2) <span class="fac">[260\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-227a/260.webp)</span>
 
-<span class="series-number">500</span> Wenn gesagt wird, ein Satz sei sinnlos, so ist nicht, quasi, sein Sinn sinnlos. Sondern eine Wortverbindung wird _aus der Sprache ausgeschlossen_, aus dem Verkehr gezogen.
+<span class="series-number">500</span> Wenn gesagt wird, ein Satz sei sinnlos, so ist nicht, quasi, sein Sinn sinnlos. Sondern eine Wortverbindung wird <span class="doubt">aus der Sprache ausgeschlossen</span>, aus dem Verkehr gezogen.
 
 ### [Ts-227a](/ts-227a/#260.3) <span class="fac">[260\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-227a/260.webp)</span>
 
@@ -2550,7 +2550,7 @@ d) Es kann keine Diskussion darüber geben, ob diese Regeln, oder andere die ric
 
 ### [Ts-227a](/ts-227a/#285.1+285.2) <span class="fac">[285\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-227a/285.webp),[285\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-227a/285.webp)</span>
 
-<span class="series-number">577</span> Wir sagen “Ich erwarte ihn”, wenn wir glauben, er werde kommen, sein Kommen uns aber nicht _beschäftigt_. (“Ich erwarte ihn” hieße hier “Ich wäre erstaunt, wenn er nicht käme”– und das wird man nicht die Beschreibung eines Seelenzustands nennen.) Wir sagen aber auch “Ich erwarte ihn”, wenn dies heißen soll: Ich harre auf ihn. Wir könnten uns eine Sprache denken, die in diesen Fällen konsequent verschiedene Verben benützt. Und ebenso mehr als ein Verbum dort, wo wir von ‘glauben’, ‘hoffen’, u.s.w. reden. Die Begriffe dieser Sprache wären für ein Verständnis der Psychologie _vielleicht_ geeigneter, als die Begriffe unsrer Sprache.
+<span class="series-number">577</span> Wir sagen “Ich erwarte ihn”, wenn wir glauben, er werde kommen, sein Kommen uns aber nicht _beschäftigt_. (“Ich erwarte ihn” hieße hier “Ich wäre erstaunt, wenn er nicht käme”– und das wird man nicht die Beschreibung eines Seelenzustands nennen.) Wir sagen aber auch “Ich erwarte ihn”, wenn dies heißen soll: Ich harre auf ihn. Wir könnten uns eine Sprache denken, die in diesen Fällen konsequent verschiedene Verben benützt. Und ebenso mehr als ein Verbum dort, wo wir von ‘glauben’, ‘hoffen’, u.s.w. reden. Die Begriffe dieser Sprache wären für ein Verständnis der Psychologie <span class="doubt">vielleicht</span> geeigneter, als die Begriffe unsrer Sprache.
 
 ### [Ts-227a](/ts-227a/#285.3+286.1) <span class="fac">[285\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-227a/285.webp),[286\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-227a/286.webp)</span>
 
@@ -2630,7 +2630,7 @@ d) Es kann keine Diskussion darüber geben, ob diese Regeln, oder andere die ric
 
 ### [Ts-227a](/ts-227a/#293.1) <span class="fac">[293\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-227a/293.webp)</span>
 
-<span class="series-number">597</span> Wie dem Deutschen, der gut Englisch spricht, Germanismen _unterlaufen_, obgleich er nicht erst den deutschen Ausdruck bildet und ihn dann ins Englische übersetzt; wie er also Englisch spricht, _als übersetze er_, ‘unbewußt’, aus dem Deutschen, so denken wir oft, als läge unserm Denken ein Denkschema zu Grunde; als übersetzten wir aus einer primitiveren Denkweise in die unsre.
+<span class="series-number">597</span> Wie dem Deutschen, der gut Englisch spricht, Germanismen <span class="doubt">unterlaufen</span>, obgleich er nicht erst den deutschen Ausdruck bildet und ihn dann ins Englische übersetzt; wie er also Englisch spricht, _als übersetze er_, ‘unbewußt’, aus dem Deutschen, so denken wir oft, als läge unserm Denken ein Denkschema zu Grunde; als übersetzten wir aus einer primitiveren Denkweise in die unsre.
 
 ### [Ts-227a](/ts-227a/#293.2) <span class="fac">[293\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-227a/293.webp)</span>
 

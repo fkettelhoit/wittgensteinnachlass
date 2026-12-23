@@ -136,7 +136,7 @@ It is true that M. knows that this is a tree; this is shown in his entire behavi
 
 ### [Ms-171](/ms-171/#13.1) <span class="fac">[13\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-171/13.webp)</span>
 
-What seems very significant to us is not that …, but rather that this is evidence for us.
+What we find remarkable is not that …; rather, we direct our gaze to the fact that _this_ …
 
 ---
 

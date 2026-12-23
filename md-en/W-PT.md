@@ -356,7 +356,7 @@ What is thinkable is also possible.
 
 ### [Ms-104](/ms-104/#8.8) <span class="fac">[8\[8\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/8.webp)</span>
 
-<span class="series-number">4˙05</span> It is essential to propositions, that they can communicate a sense _new_ to us.
+<span class="series-number">4˙05</span> It is essential to propositions, that they can communicate a sense _new_ <span class="doubt">to us</span>.
 
 ### [Ms-104](/ms-104/#8.9) <span class="fac">[8\[9\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/8.webp)</span>
 

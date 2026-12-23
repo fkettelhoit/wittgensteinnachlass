@@ -602,6 +602,11 @@
     "source_sha256": "52e65eaea0396148daf1c8d74d9ec2cadc2a5470b4f7f19d3874b0576a49cc27"
   },
   {
+    "source": "math/ts-212-147-7-defs.svg",
+    "alt": "\\begin{array}{l} ((1)+1) \\overset{\\text{I}}{=} 2 \\ldots \\text{Def.} \\qquad ((((1)+1)+1)+1) \\overset{\\text{II}}{=} 4 \\ldots \\text{Def.} \\\\ a+(b+1) \\overset{\\text{III}}{=} (a+b)+1 \\ldots \\text{Def.} \\\\ 2+2 \\overset{\\text{I}}{=} ((1)+1)+((1)+1) \\overset{\\text{III}}{=} (((1)+1)+1)+1 \\overset{\\text{II}}{=} 4, \\qquad {:}. \\; 2+2=4 \\end{array}",
+    "source_sha256": "1f2d7fe1956f20114cbc1e038557f1932ea7de6702e491e43c6246713f17ae01"
+  },
+  {
     "source": "math/ts-213-79v-projections.svg",
     "alt": "A journey across the two hemispheres. A dashed line continues outside the right circle.",
     "source_sha256": "07e8d5214a09de5d3163d4a2a29048521d6005dfbb24662b5826bd3c4b65eb7d"
@@ -892,11 +897,6 @@
     "source": "math/ms-113-24v-key.svg",
     "alt": "“a ↗, b ↘, c →, d ←”?",
     "source_sha256": "49df43ac658c8535d14c824bc6e1893bae248f3a369cf789bc16fd6378281553"
-  },
-  {
-    "source": "math/ts-213-244r-formulas.svg",
-    "alt": "\\begin{array}{ll} \\text{old}: & \\text{new}: \\\\ (∃x,y).\\;f(x,y)\\;.......... & (∃x,y).\\;f(x,y):\\vee:(∃x).\\;f(x,x) \\\\ (∃x,y).\\;f(x,y).\\;\\&\\;.x≠y\\;...... & (∃x,y).\\;f(x,y) \\end{array}\\\\\\text{etc..}",
-    "source_sha256": "f70b00294856ae36e2570a1984c682577cab311571fba1f29547a6de9a216612"
   },
   {
     "source": "math/ts-304-3-bodies.svg",

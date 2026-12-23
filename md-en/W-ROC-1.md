@@ -62,7 +62,7 @@
 
 ### [Ms-176](/ms-176/#5r.2) <span class="fac">[5r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/5r.webp)</span>
 
-<span class="series-number">14</span> But even if there were people for whom it would be natural to use the word “reddish-green” or “yellowish-blue” in a consistent way, & who in doing so might also reveal abilities that we do not have, we would still not be compelled to acknowledge that they see _colours_ that we do not see. After all, there is no generally accepted criterion for what a colour is, unless it is one of our colours.
+<span class="series-number">14</span> But even if there were people for whom it would be natural to use the word “reddish-green” or “yellowish-blue” in a consistent way, & who in doing so might also reveal abilities that we do not have, we would still not be compelled to acknowledge that they see _colours_ that we do not see. After all, there is no <span class="doubt">generally</span> accepted criterion for what a colour is, unless it is one of our colours.
 
 ### [Ms-176](/ms-176/#5v.1) <span class="fac">[5v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/5v.webp)</span>
 
@@ -94,7 +94,7 @@
 
 ### [Ms-176](/ms-176/#7r.3+7v.1) <span class="fac">[7r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/7r.webp),[7v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/7v.webp)</span>
 
-<span class="series-number">22</span> We do not want to find a theory of colours (neither a physiological nor a psychological one), but the logic of colour concepts. And this provides what one has often expected of a theory, but wrongly.
+<span class="series-number">22</span> We do not want to find a theory of colours (neither a physiological nor a psychological one), but the logic of colour concepts. And this provides what one has <span class="doubt">often</span> expected of a theory, but wrongly.
 
 ### [Ms-176](/ms-176/#7v.2) <span class="fac">[7v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/7v.webp)</span>
 

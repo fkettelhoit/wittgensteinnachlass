@@ -574,9 +574,14 @@ details.similar details[open] {
   }
 }
 
-/* A remark Wittgenstein crossed out as a whole (see css/transcription.css): its text muted,
-   its heading labelled. */
-section:has(> h3.crossed) > div {
+/* A remark Wittgenstein crossed out as a whole (see css/transcription.css): its text grey,
+   its images faded, its heading labelled. */
+section:has(> h3.crossed) > div,
+section:has(> h3.crossed) > div :is(.de, .en) {
+  color: var(--color-translation);
+}
+
+section:has(> h3.crossed) > div img {
   opacity: 0.55;
 }
 

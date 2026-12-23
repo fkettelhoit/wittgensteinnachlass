@@ -136,7 +136,7 @@ Es ist wahr, daß M. weiß, daß dies ein Baum ist, dies zeigt sich in seinem ga
 
 ### [Ms-171](/ms-171/#13.1) <span class="fac">[13\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-171/13.webp)</span>
 
-Nicht das scheint uns sehr bedeutsam, daß … aber wohl das, daß dies für uns eine Evidenz ist.
+Nicht das finden wir bemerkenswert, daß …, sondern darauf richten wir den Blick, daß _dies_ …
 
 ---
 

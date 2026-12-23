@@ -34,7 +34,7 @@
 
 ### [Ts-232](/ts-232/#601.2+602.1) <span class="fac">[601\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/601.webp),[602\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/602.webp)</span>
 
-<span class="series-number">7</span> Imagine now that someone has to build a structure, with building blocks, or ‘Mechano’. He now tries different pieces, attempts to put them together, perhaps makes a sketch, etc. etc. Now one says that he was _thinking_ during this activity! – Certainly, one distinguishes this activity from one of a very different kind. But is it a good description of this difference: in one case, something else also accompanies the manual action? Could one perhaps isolate this other thing and let it happen without the rest of the activity? It is not true that thinking is a kind of speaking, as I once said. The concept of ‘thinking’ is _categorically_ different from the concept of ‘speaking’. But of course, thinking is not an accompaniment of speaking, nor of any other process. That is to say: one cannot, for example, let the ‘process of thinking’ take place unaccompanied. It also does not have sections that correspond to the sections of the other activity (speaking, for example). That is to say: when one speaks of a ‘process of thinking’, it is something like operating (in writing or orally) with signs. One could call drawing inferences and calculating a ‘process of thinking’.
+<span class="series-number">7</span> Imagine now that someone has to build a structure, with building blocks, or ‘Mechano’. He now tries different pieces, attempts to put them together, perhaps makes a sketch, etc. etc. Now one says that he was _thinking_ during this activity! – Certainly, one distinguishes this activity from one of a very different kind. But is it a good description of this difference: in one case, something else also accompanies the manual action? Could one perhaps isolate this other thing and let it happen without the rest of the activity? It is not true that thinking is a kind of speaking, as I once said. The concept of ‘thinking’ is <span class="doubt">categorically</span> different from the concept of ‘speaking’. But of course, thinking is not an accompaniment of speaking, nor of any other process. That is to say: one cannot, for example, let the ‘process of thinking’ take place unaccompanied. It also does not have sections that correspond to the sections of the other activity (speaking, for example). That is to say: when one speaks of a ‘process of thinking’, it is something like operating (in writing or orally) with signs. One could call drawing inferences and calculating a ‘process of thinking’.
 
 ### [Ts-232](/ts-232/#602.2) <span class="fac">[602\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/602.webp)</span>
 
@@ -66,7 +66,7 @@
 
 ### [Ts-232](/ts-232/#604.2) <span class="fac">[604\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/604.webp)</span>
 
-<span class="series-number">15</span> Someone says: “Man hopes.” How would one describe this phenomenon of natural history? – One could observe a child and wait until one day it expresses hope; and then one could say: “Today it hoped for the first time.” But that sounds rather odd! Although it would be quite natural to say, “Today it said ‘I hope’ for the first time.” And why odd? One does not say of an infant that it hopes …, and yet one does say it of the adult. – Well, _daily life_ gradually becomes something in which there is room for hope.
+<span class="series-number">15</span> Someone says: “Man hopes.” How would one describe this phenomenon of natural history? – One could observe a child and wait until one day it expresses hope; and then one could say: “Today it hoped for the first time.” But that sounds rather odd! Although it would be quite natural to say, “Today it said ‘I hope’ for the first time.” And why odd? One does not say of an infant that it hopes …, and yet one does say it of the adult. – Well, <span class="doubt">daily life</span> gradually becomes something in which there is room for hope.
 
 ### [Ts-232](/ts-232/#604.3) <span class="fac">[604\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/604.webp)</span>
 
@@ -158,7 +158,7 @@
 
 ### [Ts-232](/ts-232/#609.6+610.1) <span class="fac">[609\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/609.webp),[610\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/610.webp)</span>
 
-<span class="series-number">38</span> For the question is not what I do when … (this could only be a psychological question) – but what meaning the utterance has, what can be inferred from it, _what consequences it has_.
+<span class="series-number">38</span> For the question is not what I do when … (this could only be a psychological question) – but what meaning the utterance has, what can be inferred from it, <span class="doubt">what consequences it has</span>.
 
 ### [Ts-232](/ts-232/#610.2) <span class="fac">[610\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/610.webp)</span>
 
@@ -178,7 +178,7 @@
 
 ### [Ts-232](/ts-232/#610.5+611.1) <span class="fac">[610\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/610.webp),[611\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/611.webp)</span>
 
-<span class="series-number">42</span> You say that the normal person would see the figure <img class="graphic graphic-inline" src="../graphics/135,90v.svg" alt="" style="width:6.915em;height:1.693em;vertical-align:-0.596em;margin:-0.016em 0 -0.000em"> as two circles intersected by a straight line. But how does that manifest itself? If he copies the figure, should I say that it shows itself in _how_ he does it? If he describes the figure with words, does it show itself in which description he chooses? This choice could be _determined_ by the convenience of the representation. Yes, if the child were to come up with different ways of graphically representing it (sequence of strokes), would _that_ be our criterion for the change of aspect? – But if it says “Now it is … – now …,” if it speaks as if it _saw_ a different object each time, then we will say that it sees the figure _in different ways_.
+<span class="series-number">42</span> You say that the normal person would see the figure <img class="graphic graphic-inline" src="../graphics/135,90v.svg" alt="" style="width:6.915em;height:1.693em;vertical-align:-0.596em;margin:-0.016em 0 -0.000em"> as two circles intersected by a straight line. But how does that manifest itself? If he copies the figure, should I say that it shows itself in _how_ he does it? If he describes the figure with words, does it show itself in which description he chooses? This choice could be <span class="doubt">determined</span> by the convenience of the representation. Yes, if the child were to come up with different ways of graphically representing it (sequence of strokes), would _that_ be our criterion for the change of aspect? – But if it says “Now it is … – now …,” if it speaks as if it _saw_ a different object each time, then we will say that it sees the figure <span class="doubt">in different ways</span>.
 
 ### [Ts-232](/ts-232/#611.2) <span class="fac">[611\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/611.webp)</span>
 
@@ -190,7 +190,7 @@
 
 ### [Ts-232](/ts-232/#611.4+612.1) <span class="fac">[611\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/611.webp),[612\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/612.webp)</span>
 
-<span class="series-number">45</span> I want to talk about a ‘state of consciousness’ and use that term for seeing a certain picture, hearing a sound, a sensation of pain, a taste sensation, etc. I want to say: believing, understanding, knowing, intending, etc. are not states of consciousness. If _for a moment_ I call the latter “dispositions”, then an important difference between dispositions and states of consciousness is that a disposition is not interrupted by an interruption of consciousness or a shift of attention. (And this is of course not a causal remark.) One presumably hardly ever says that one has “uninterruptedly” believed or understood something since yesterday. An interruption of belief, however, would be a period of disbelief, not, for example, turning one’s attention away from what one believes, or, for example, sleep. (The difference between ‘knowing’ and ‘being aware of’.)
+<span class="series-number">45</span> I want to talk about a ‘state of consciousness’ and use that term for seeing a certain picture, hearing a sound, a sensation of pain, a taste sensation, etc. I want to say: believing, understanding, knowing, intending, etc. are not states of consciousness. If <span class="doubt">for a moment</span> I call the latter “dispositions”, then an important difference between dispositions and states of consciousness is that a disposition is not interrupted by an interruption of consciousness or a shift of attention. (And this is of course not a causal remark.) One presumably hardly ever says that one has “uninterruptedly” believed or understood something since yesterday. An interruption of belief, however, would be a period of disbelief, not, for example, turning one’s attention away from what one believes, or, for example, sleep. (The difference between ‘knowing’ and ‘being aware of’.)
 
 ### [Ts-232](/ts-232/#612.2) <span class="fac">[612\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/612.webp)</span>
 
@@ -206,7 +206,7 @@
 
 ### [Ts-232](/ts-232/#612.5) <span class="fac">[612\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/612.webp)</span>
 
-<span class="series-number">49</span> Observe yourself while writing and how the hand forms the letters, without your _actually_ bringing it about. You probably feel something in your hand, all sorts of tensions and pressures, but you know nothing of _their_ being necessary to produce these letters.
+<span class="series-number">49</span> Observe yourself while writing and how the hand forms the letters, without your <span class="doubt">actually</span> bringing it about. You probably feel something in your hand, all sorts of tensions and pressures, but you know nothing of _their_ being necessary to produce these letters.
 
 ### [Ts-232](/ts-232/#613.1) <span class="fac">[613\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/613.webp)</span>
 
@@ -254,7 +254,7 @@
 
 ### [Ts-232](/ts-232/#615.2) <span class="fac">[615\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/615.webp)</span>
 
-<span class="series-number">61</span> And if one asks this, then the senses, so to speak, immediately move further apart than they seem to _at first glance_.
+<span class="series-number">61</span> And if one asks this, then the senses, so to speak, immediately move further apart than they seem to <span class="doubt">at first glance</span>.
 
 ### [Ts-232](/ts-232/#615.3) <span class="fac">[615\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/615.webp)</span>
 
@@ -440,7 +440,7 @@ But the will can fight against them. But isn’t calling it voluntary like calli
 
 ### [Ts-232](/ts-232/#627.3+628.1) <span class="fac">[627\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/627.webp),[628\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/628.webp)</span>
 
-<span class="series-number">106</span> For example, it is quite common to _bet_ on the truth of a prediction. If we now bet on the assertion “If p occurs, then q will occur”, one will also say “If you are right, I will pay you …, if not …”; but if p does not occur, the bet will not be valid. Here, we are dealing with two different uses of the negation of a sentence. And just as “not not p” is not p, if the doubling of the negation means an intensification of the negation, so “p ⌵ not p”, as _we_ use the negation, is not _necessarily_ a tautology. In the above case, the assertion that the conditional sentence is either true or false should actually assert the unconditional occurrence of the event. For that assertion is, after all, that the conditional sentence will not remain undecided.
+<span class="series-number">106</span> For example, it is quite common to _bet_ on the truth of a prediction. If we now bet on the assertion “If p occurs, then q will occur”, one will also say “If you are right, I will pay you …, if not …”; but if p does not occur, the bet will not be valid. Here, we are dealing with two different uses of the negation of a sentence. And just as “not not p” is not p, if the doubling of the negation means an intensification of the negation, so “p ⌵ not p”, as _we_ use the negation, is not <span class="doubt">necessarily</span> a tautology. In the above case, the assertion that the conditional sentence is either true or false should actually assert the unconditional occurrence of the event. For that assertion is, after all, that the conditional sentence will not remain undecided.
 
 ### [Ts-232](/ts-232/#628.2) <span class="fac">[628\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/628.webp)</span>
 
@@ -492,7 +492,7 @@ But the will can fight against them. But isn’t calling it voluntary like calli
 
 ### [Ts-232](/ts-232/#631.1) <span class="fac">[631\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/631.webp)</span>
 
-<span class="series-number">119</span> Could we not _think_ of _this_ phenomenon: that, while looking at a screen, we are able at will, ‘through mere will’, to create pictures on it, move them, make them disappear, etc., pictures that not only the person who creates them but also the other person sees. – Would what I see on this screen be something like a mental image? Or perhaps, to put the question more precisely: Would “I see … on the screen” mean something similar to “I imagine …”? – Or should I say that the sentence “Now … appears on the screen” corresponds to “I imagine …”? – No; _that_ is not how it is. The difficulty here is that I don’t have a clear concept of ‘creating the pictures through the will’ etc. For actually the case is not entirely fantastic: I can really imagine all sorts of things on a stained wall; and if the other person, when he looks at the wall, always knew what I was imagining, then the case would be similar to the one _just described_. ((But could one not also say of someone who draws pictures on the wall that he creates them there through mere will?)) “To move [something] through mere will” – what does that mean? Does it mean that the pictures always follow my will exactly, while my drawing hand, my pencil, does not? After all, it would still be possible to say: “Usually I imagine exactly what I want to; today it turned out differently.” Is there such a thing as a ‘failure of imagining’?
+<span class="series-number">119</span> Could we not _think_ of _this_ phenomenon: that, while looking at a screen, we are able at will, ‘through mere will’, to create pictures on it, move them, make them disappear, etc., pictures that not only the person who creates them but also the other person sees. – Would what I see on this screen be something like a mental image? Or perhaps, to put the question more precisely: Would “I see … on the screen” mean something similar to “I imagine …”? – Or should I say that the sentence “Now … appears on the screen” corresponds to “I imagine …”? – No; _that_ is not how it is. The difficulty here is that I don’t have a clear concept of ‘creating the pictures through the will’ etc. For actually the case is not entirely fantastic: I can really imagine all sorts of things on a stained wall; and if the other person, when he looks at the wall, always knew what I was imagining, then the case would be similar to the one <span class="doubt">just described</span>. ((But could one not also say of someone who draws pictures on the wall that he creates them there through mere will?)) “To move [something] through mere will” – what does that mean? Does it mean that the pictures always follow my will exactly, while my drawing hand, my pencil, does not? After all, it would still be possible to say: “Usually I imagine exactly what I want to; today it turned out differently.” Is there such a thing as a ‘failure of imagining’?
 
 ### [Ts-232](/ts-232/#631.2+632.1) <span class="fac">[631\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/631.webp),[632\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/632.webp)</span>
 
@@ -504,7 +504,7 @@ But the will can fight against them. But isn’t calling it voluntary like calli
 
 ### [Ts-232](/ts-232/#632.3) <span class="fac">[632\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/632.webp)</span>
 
-<span class="series-number">122</span> For the things of which one _normally_ says that they follow the will, or do not follow it, are not ‘inner images’. It is therefore not clear that one can apply the concept of this following _without further ado_ to the other category.
+<span class="series-number">122</span> For the things of which one <span class="doubt">normally</span> says that they follow the will, or do not follow it, are not ‘inner images’. It is therefore not clear that one can apply the concept of this following <span class="doubt">without further ado</span> to the other category.
 
 ### [Ts-232](/ts-232/#632.4) <span class="fac">[632\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/632.webp)</span>
 
@@ -600,7 +600,7 @@ But the will can fight against them. But isn’t calling it voluntary like calli
 
 ### [Ts-232](/ts-232/#638.2) <span class="fac">[638\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/638.webp)</span>
 
-<span class="series-number">146</span> “If exception and rule exchange their roles, then it is simply no longer the same!” – But what does that mean? Does it mean that our attitude to the _game_ will change abruptly? Is it as if, after one pan of the balance had gradually been made heavier and the other lighter, the beam tipped, but _not_ gradually?
+<span class="series-number">146</span> “If exception and rule exchange their roles, then it is simply no longer the same!” – But what does that mean? Does it mean that our attitude to the <span class="doubt">game</span> will change abruptly? Is it as if, after one pan of the balance had gradually been made heavier and the other lighter, the beam tipped, but _not_ gradually?
 
 ### [Ts-232](/ts-232/#638.3) <span class="fac">[638\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/638.webp)</span>
 
@@ -608,7 +608,7 @@ But the will can fight against them. But isn’t calling it voluntary like calli
 
 ### [Ts-232](/ts-232/#638.4+639.1+640.1) <span class="fac">[638\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/638.webp),[639\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/639.webp),[640\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/640.webp)</span>
 
-<span class="series-number">148</span> Continuation of the classification of psychological concepts. Emotions. They all share genuine duration, a course. (Anger flares up, subsides, disappears; likewise: joy, depression, fear.) Difference from sensations: they are not localized (not even diffusely!). In common: they have characteristic expressive behaviour. (Facial expression.) And from this it already follows: also characteristic sensations. Thus grief often goes hand in hand with weeping, and with the weeping go characteristic sensations. (The voice heavy with tears.) But the sensations are not the emotions. (In the sense that the digit 2 is not the number 2.) Among the emotions, one could distinguish directed from undirected ones. Fear _of_ something, joy _about_ something. This something is the object, not the cause of the emotion. The language-game “I am afraid” already contains the object. One could call anxiety undirected fear, insofar as its manifestations are _related_ to those of fear. The _content_ of an emotion – one imagines something like a _picture_, or something of which a picture can be made. (The darkness of depression, descending upon one, the flames of anger.) One could also call the human face such a picture and represent the _course_ of passion through its changes. Unlike sensations: they do not instruct us about the external world. (Grammatical remarks.) Love and hate could be called emotional dispositions; also fear in a certain sense. It is one thing to experience acute fear, and another to ‘chronically’ fear someone. But fear is not a sensation. ‘Terrible fear’: is it the _sensations_ that are so terrible? Typical causes of pain on the one hand, and of depression, grief, joy on the other. The cause of these is also their object. The behaviour of pain and the behaviour of sadness. – One can only describe these with their external _occasions_. (If the mother leaves the child alone, it may cry with sadness; if it falls down, with pain.) Behaviour and kind of occasion belong together.
+<span class="series-number">148</span> Continuation of the classification of psychological concepts. Emotions. They all share genuine duration, a course. (Anger flares up, subsides, disappears; likewise: joy, depression, fear.) Difference from sensations: they are not localized (not even diffusely!). In common: they have characteristic expressive behaviour. (Facial expression.) And from this it already follows: also characteristic sensations. Thus grief often goes hand in hand with weeping, and with the weeping go characteristic sensations. (The voice heavy with tears.) But the sensations are not the emotions. (In the sense that the digit 2 is not the number 2.) Among the emotions, one could distinguish directed from undirected ones. Fear _of_ something, joy _about_ something. This something is the object, not the cause of the emotion. The language-game “I am afraid” already contains the object. One could call anxiety undirected fear, insofar as its manifestations are <span class="doubt">related</span> to those of fear. The _content_ of an emotion – one imagines something like a _picture_, or something of which a picture can be made. (The darkness of depression, descending upon one, the flames of anger.) One could also call the human face such a picture and represent the _course_ of passion through its changes. Unlike sensations: they do not instruct us about the external world. (Grammatical remarks.) Love and hate could be called emotional dispositions; also fear in a certain sense. It is one thing to experience acute fear, and another to ‘chronically’ fear someone. But fear is not a sensation. ‘Terrible fear’: is it the _sensations_ that are so terrible? Typical causes of pain on the one hand, and of depression, grief, joy on the other. The cause of these is also their object. The behaviour of pain and the behaviour of sadness. – One can only describe these with their external <span class="doubt">occasions</span>. (If the mother leaves the child alone, it may cry with sadness; if it falls down, with pain.) Behaviour and kind of occasion belong together.
 
 ### [Ts-232](/ts-232/#640.2) <span class="fac">[640\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/640.webp)</span>
 
@@ -620,7 +620,7 @@ But the will can fight against them. But isn’t calling it voluntary like calli
 
 ### [Ts-232](/ts-232/#640.4) <span class="fac">[640\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/640.webp)</span>
 
-<span class="series-number">151</span> Only amid certain _normal_ manifestations of life is there an expression of pain. Only amid a manifestation of life specified in much greater detail is there the expression of grief, or of affection. And so on.
+<span class="series-number">151</span> Only amid certain <span class="doubt">normal</span> manifestations of life is there an expression of pain. Only amid a manifestation of life specified in much greater detail is there the expression of grief, or of affection. And so on.
 
 ### [Ts-232](/ts-232/#640.5) <span class="fac">[640\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/640.webp)</span>
 
@@ -660,7 +660,7 @@ But the will can fight against them. But isn’t calling it voluntary like calli
 
 ### [Ts-232](/ts-232/#643.5+644.1) <span class="fac">[643\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/643.webp),[644\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/644.webp)</span>
 
-<span class="series-number">161</span> In response to the _utterance_ “I cannot think about it without fear …” one might say: “There is no reason to fear, because …” This is in any case _one_ means of eliminating fear, in contrast to pain. Is disgust a sensation? – Does it have a location? – And it has an object, as does fear. And there are characteristic sensations here.
+<span class="series-number">161</span> In response to the <span class="doubt">utterance</span> “I cannot think about it without fear …” one might say: “There is no reason to fear, because …” This is in any case _one_ means of eliminating fear, in contrast to pain. Is disgust a sensation? – Does it have a location? – And it has an object, as does fear. And there are characteristic sensations here.
 
 ### [Ts-232](/ts-232/#644.2) <span class="fac">[644\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/644.webp)</span>
 
@@ -706,7 +706,7 @@ For in truth, this is a crude interpretation. I do not, in general, suspect fear
 
 ### [Ts-232](/ts-232/#647.2) <span class="fac">[647\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/647.webp)</span>
 
-<span class="series-number">172</span> This also brings to mind hearing a noise _from a particular direction_. It is almost as if one felt the _discomfort_ in the stomach from the direction of the fear. What this really means is that “I feel sick with fear” does not indicate a _cause_ of the fear.
+<span class="series-number">172</span> This also brings to mind hearing a noise _from a particular direction_. It is almost as if one felt the <span class="doubt">discomfort</span> in the stomach from the direction of the fear. What this really means is that “I feel sick with fear” does not indicate a _cause_ of the fear.
 
 ### [Ts-232](/ts-232/#647.3) <span class="fac">[647\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/647.webp)</span>
 
@@ -796,7 +796,7 @@ One does not say of the table and chair that they think, nor of the plant, nor o
 
 ### [Ts-232](/ts-232/#653.2) <span class="fac">[653\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/653.webp)</span>
 
-<span class="series-number">194</span> One must never forget that “think” is a _word from everyday language_, just like all other psychological designations. It is not to be expected that this word has a uniform use; there is much more reason to expect that it does not.
+<span class="series-number">194</span> One must never forget that “think” is a <span class="doubt">word from everyday language</span>, just like all other psychological designations. It is not to be expected that this word has a uniform use; there is much more reason to expect that it does not.
 
 ### [Ts-232](/ts-232/#653.3) <span class="fac">[653\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/653.webp)</span>
 
@@ -900,7 +900,7 @@ One does not say of the table and chair that they think, nor of the plant, nor o
 
 ![](../graphics/136,60a.svg)
 
-, although the dissimilarity of one angle to a nose, of the other to a forehead, etc., is incredibly great, or there is hardly any similarity. As I said, one has no difficulty in seeing a human face in these lines; one would say: “Such a face _exists_”. Or also: “It is true that this is a caricature of a human face, but it is still one that is possible in reality.” – Just as one has no difficulty in seeing the human face in the grey and white of a photograph. – – And what does that mean? Well, we _watch_ a film, for example, and follow all the events with interest, as if we had real people in front of us.
+, although the dissimilarity of one angle to a nose, of the other to a forehead, etc., is incredibly great, or there is hardly any similarity. As I said, one has no difficulty in seeing a human face in these lines; one would say: “Such a face _exists_”. Or also: “It is true that this is a caricature of a human face, but it is still one that is possible in reality.” – Just as one has no difficulty in seeing the human face in the grey and white of a photograph. – – And what does that mean? Well, we <span class="doubt">watch</span> a film, for example, and follow all the events with interest, as if we had real people in front of us.
 
 ### [Ts-232](/ts-232/#660.3) <span class="fac">[660\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/660.webp)</span>
 
@@ -976,7 +976,7 @@ One does not say of the table and chair that they think, nor of the plant, nor o
 
 ### [Ts-232](/ts-232/#665.4+666.1) <span class="fac">[665\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/665.webp),[666\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/666.webp)</span>
 
-<span class="series-number">238</span> What do I do with the communication that, while reading the sentence, he thought of something completely different? What conclusions of interest to me can I draw from such a communication? Well, for example, that he is preoccupied with that matter; that I cannot expect him to know what the passage he read was about; that what he read made no impression on him of any kind; and so on. Therefore, it would also not make sense if someone, after having had a pleasant conversation with me, assured me that he had spoken without thinking at all. And not because it contradicts all experience that someone who can speak like that does so without the accompanying processes of thinking. But because it becomes clear here that we are not interested in the accompanying processes at all, and that they do not _constitute_ the thinking. We don’t give a damn about his accompanying processes when he has a conversation with us in a normal way.
+<span class="series-number">238</span> What do I do with the communication that, while reading the sentence, he thought of something completely different? What conclusions of interest to me can I draw from such a communication? Well, for example, that he is preoccupied with that matter; that I cannot expect him to know what the passage he read was about; that what he read made no impression on him of any kind; and so on. Therefore, it would also not make sense if someone, after having had a pleasant conversation with me, assured me that he had spoken without thinking at all. And not because it contradicts all experience that someone who can speak like that does so without the accompanying processes of thinking. But because it becomes clear here that we are not interested in the accompanying processes at all, and that they do not <span class="doubt">constitute</span> the thinking. We don’t give a damn about his accompanying processes when he has a conversation with us in a normal way.
 
 ### [Ts-232](/ts-232/#666.2) <span class="fac">[666\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/666.webp)</span>
 
@@ -1004,7 +1004,7 @@ One does not say of the table and chair that they think, nor of the plant, nor o
 
 ### [Ts-232](/ts-232/#667.3) <span class="fac">[667\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/667.webp)</span>
 
-<span class="series-number">245</span> The fact that one can nevertheless ‘pronounce the word once with one meaning and another time with a different meaning’ in isolation, far removed from any intention, is a phenomenon that does not throw light on the essence of meaning in such a way that one could say, “See, one can also do _this_ with a meaning.” – – Just as little as one could say: “Look at all the things one can do with an apple: one can eat it, see it, wish to have it, try to imagine it.” Just as little as it is characteristic of the _concept_ of ‘needle’ and ‘soul’ that we can ask how many souls can fit on the point of a needle. – This is, so to speak, an _outgrowth_ of the concept.
+<span class="series-number">245</span> The fact that one can nevertheless ‘pronounce the word once with one meaning and another time with a different meaning’ in isolation, far removed from any intention, is a phenomenon that does not throw light on the essence of meaning in such a way that one could say, “See, one can also do _this_ with a meaning.” – – Just as little as one could say: “Look at all the things one can do with an apple: one can eat it, see it, wish to have it, try to imagine it.” Just as little as it is characteristic of the <span class="doubt">concept</span> of ‘needle’ and ‘soul’ that we can ask how many souls can fit on the point of a needle. – This is, so to speak, an _outgrowth_ of the concept.
 
 ### [Ts-232](/ts-232/#667.4+668.1) <span class="fac">[667\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/667.webp),[668\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/668.webp)</span>
 
@@ -1048,7 +1048,7 @@ One does not say of the table and chair that they think, nor of the plant, nor o
 
 ### [Ts-232](/ts-232/#669.6+670.1+671.1) <span class="fac">[669\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/669.webp),[670\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/670.webp),[671\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/671.webp)</span>
 
-<span class="series-number">256</span> Let us imagine this case: I am supposed to remind someone at 12 o’clock that he should go to the bank to get money. At 12 o’clock my gaze falls on the clock and I say “Bank!” (Turning to him or not) perhaps I make a gesture that one sometimes makes when one suddenly remembers something that needs to be done. – If asked, “Do you mean the …bank?”, I will say yes. – If asked, “Did you mean the …bank when you spoke?”, I will say yes to that too. – What if I answered no to the latter? What would that communicate to the other person? Perhaps that I meant something different by the sentence when I spoke, but still wanted to use it for _this_ purpose. Well, that can happen. It could also be that when my gaze falls on the clock, I pronounce the word “Bank” in a strange, automatic way, so that I then report: “I suddenly heard myself say the word, without associating any meaning with it. Only after a few seconds did I remember that you were supposed to go to the bank.” – The answer that I had at first meant something different by the word clearly referred to the time of speaking; and I could also have expressed it like this: “When speaking, I was thinking of _this_ bank, not of …”. – The question now is: is this ‘thinking of …’ an experience? It is often, perhaps always, accompanied by an experience, one might say. To say that at the time one thought of _this_ thing, which one can now point to, describe, etc., is almost as if one said: This word, this sentence, was the beginning of this train of thought, of this movement. But not as if I knew this through subsequent experience; rather, the utterance “I thought of … as I said these words” itself links up with that moment. And if I made it in the present instead of the past, it _would mean something_ _else_.
+<span class="series-number">256</span> Let us imagine <span class="doubt">this</span> case: I am supposed to remind someone at 12 o’clock that he should go to the bank to get money. At 12 o’clock my gaze falls on the clock and I say “Bank!” (Turning to him or not) perhaps I make a gesture that one sometimes makes when one suddenly remembers something that needs to be done. – If asked, “Do you mean the …bank?”, I will say yes. – If asked, “Did you mean the …bank when you spoke?”, I will say yes to that too. – What if I answered no to the latter? What would that communicate to the other person? Perhaps that I meant something different by the sentence when I spoke, but still wanted to use it for this purpose. Well, that can happen. It could also be that when my gaze falls on the clock, I pronounce the word “Bank” in a strange, automatic way, so that I then report: “I suddenly heard myself say the word, without associating any meaning with it. Only after a few seconds did I remember that you were supposed to go to the bank.” – The answer that I had at first meant something different by the word clearly referred to the time of speaking; and I could also have expressed it like this: “When speaking, I was thinking of _this_ bank, not of …”. – The question now is: is this ‘thinking of …’ an experience? It is often, perhaps always, accompanied by an experience, one might say. To say that at the time one thought of _this_ thing, which one can now point to, describe, etc., is almost as if one said: This word, this sentence, was the beginning of this train of thought, of this movement. But not as if I knew this through subsequent experience; rather, the utterance “I thought of … as I said these words” itself links up with that moment. And if I made it in the present instead of the past, it _would mean something_ _else_.
 
 ### [Ts-232](/ts-232/#671.2) <span class="fac">[671\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/671.webp)</span>
 
@@ -1088,7 +1088,7 @@ One does not say of the table and chair that they think, nor of the plant, nor o
 
 ### [Ts-232](/ts-232/#673.4) <span class="fac">[673\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/673.webp)</span>
 
-<span class="series-number">266</span> Yes; “As I said these words, I thought …” certainly refers to the time of speaking; but if I am now to _characterize_ the ‘process’, I cannot describe it as an event that took place during this period, e.g., I cannot say that such and such a phase of the process took place in _this_ interval. So _not_ as I can describe the speaking itself, for example. That is the reason why one cannot very well call thinking a process. ((Nor an accompaniment to speaking.))
+<span class="series-number">266</span> Yes; “As I said these words, I thought …” certainly refers to the time of speaking; but if I am now to <span class="doubt">characterize</span> the ‘process’, I cannot describe it as an event that took place during this period, e.g., I cannot say that such and such a phase of the process took place in _this_ interval. So _not_ as I can describe the speaking itself, for example. That is the reason why one cannot very well call thinking a process. ((Nor an accompaniment to speaking.))
 
 ### [Ts-232](/ts-232/#673.5+674.1) <span class="fac">[673\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/673.webp),[674\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/674.webp)</span>
 
@@ -1312,7 +1312,7 @@ Writing is certainly a voluntary movement, and yet an automatic one. And of cour
 
 ### [Ts-232](/ts-232/#687.4+688.1) <span class="fac">[687\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/687.webp),[688\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/688.webp)</span>
 
-<span class="series-number">321</span> James says that one cannot think of an emotion or mood without the corresponding (constituent) bodily sensations. If one were to imagine these away, one would feel, according to James, that one was thereby doing away with the very existence of the emotion. This happens something like this: I imagine myself grieving, and now I try to see and feel myself, in my imagination, rejoicing at the same time. To do so I might, for example, take a deep breath and imitate a radiant face. And now I cannot, indeed, imagine the grief very well; for imagining it meant acting it out. But it does not follow from this that what we feel in the body is the grief or something similar to the grief. – The grieving person cannot, of course, convincingly laugh and rejoice, and if he could, what we call the expression of grief would not be an expression of grief, and the rejoicing would not be an expression of another emotion. – If the death of the friend and the recovery of the friend alike made us rejoice or – to judge by our behaviour – grieve, then these forms of behaviour would not be what we call the expression of joy or grief. Is it a priori _clear_ that whoever imitates joy will feel joy? Could it not be that the mere attempt to laugh in grief intensifies it enormously?
+<span class="series-number">321</span> James says that one cannot think of an emotion or mood without the corresponding (constituent) bodily sensations. If one were to imagine these away, one would feel, according to James, that one was thereby doing away with the very existence of the emotion. This happens something like this: I imagine myself grieving, and now I try to see and feel myself, in my imagination, rejoicing at the same time. To do so I might, for example, take a deep breath and imitate a radiant face. And now I cannot, indeed, imagine the grief very well; for imagining it meant acting it out. But it does not follow from this that what we feel in the body is the grief or something similar to the grief. – The grieving person cannot, of course, convincingly laugh and rejoice, and if he could, what we call the expression of grief would not be an expression of grief, and the rejoicing would not be an expression of another emotion. – If the death of the friend and the recovery of the friend alike made us rejoice or – to judge by our behaviour – grieve, then these forms of behaviour would not be what we call the expression of joy or grief. Is it a priori <span class="doubt">clear</span> that whoever imitates joy will feel joy? Could it not be that the mere attempt to laugh in grief intensifies it enormously?
 
 ### [Ts-232](/ts-232/#688.2) <span class="fac">[688\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/688.webp)</span>
 
@@ -1348,7 +1348,7 @@ Writing is certainly a voluntary movement, and yet an automatic one. And of cour
 
 ### [Ts-232](/ts-232/#690.5) <span class="fac">[690\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/690.webp)</span>
 
-<span class="series-number">330</span> We tend to think of the matter as if the visual *sensation* were a new _object_ that the child gets to know after it has learned the first primitive language-games _with_ visual perceptions. “It seems red to me.” – “And what is red like?” – “_Like this_” Here, one must point to the correct paradigm.
+<span class="series-number">330</span> We tend to think of the matter as if the visual *sensation* were a new _object_ that the child gets to know after it has learned the first primitive language-games <span class="doubt">with</span> visual perceptions. “It seems red to me.” – “And what is red like?” – “_Like this_” Here, one must point to the correct paradigm.
 
 ### [Ts-232](/ts-232/#690.6) <span class="fac">[690\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/690.webp)</span>
 
@@ -1434,7 +1434,7 @@ Writing is certainly a voluntary movement, and yet an automatic one. And of cour
 
 ### [Ts-232](/ts-232/#694.6+695.1) <span class="fac">[694\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/694.webp),[695\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/695.webp)</span>
 
-<span class="series-number">351</span> “It tastes exactly like sugar.” How does it come about that I can be so sure of that? But even if it turns out to be false. – And what surprises me about that? That I bring the concept of sugar into such a _firm_ connection with the sensation of taste. That I seem to recognize the substance sugar directly in the taste. But instead of the expression “It tastes exactly …” I could, more primitively, _use_ the exclamation “Sugar!” And can one say that at the word ‘the substance sugar floats before my mind’? How does it do that?
+<span class="series-number">351</span> “It tastes exactly like sugar.” How does it come about that I can be so sure of that? But even if it turns out to be false. – And what surprises me about that? That I bring the concept of sugar into such a _firm_ connection with the sensation of taste. That I seem to recognize the substance sugar directly in the taste. But instead of the expression “It tastes exactly …” I could, more primitively, <span class="doubt">use</span> the exclamation “Sugar!” And can one say that at the word ‘the substance sugar floats before my mind’? How does it do that?
 
 ### [Ts-232](/ts-232/#695.2) <span class="fac">[695\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/695.webp)</span>
 
@@ -1458,7 +1458,7 @@ Writing is certainly a voluntary movement, and yet an automatic one. And of cour
 
 ### [Ts-232](/ts-232/#696.4) <span class="fac">[696\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/696.webp)</span>
 
-<span class="series-number">357</span> How a letter appears to me, therefore, depends on whether it is formed strictly according to the norm or whether, and how, it deviates from it. Then it is _also understandable_ that it makes a difference whether we know only one explanation of the form of a letter or two.
+<span class="series-number">357</span> How a letter appears to me, therefore, depends on whether it is formed strictly according to the norm or whether, and how, it deviates from it. Then it is <span class="doubt">also understandable</span> that it makes a difference whether we know only one explanation of the form of a letter or two.
 
 ### [Ts-232](/ts-232/#696.5) <span class="fac">[696\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/696.webp)</span>
 
@@ -1498,7 +1498,7 @@ Writing is certainly a voluntary movement, and yet an automatic one. And of cour
 
 ### [Ts-232](/ts-232/#698.5) <span class="fac">[698\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/698.webp)</span>
 
-<span class="series-number">367</span> Can I now see his father’s face in his face, and yet not _think_ of his father? To see his father’s face in his face was, after all, _evidently_ a way of imagining that face. And one must remember that one does not _recognize_ the mental image of a person as an image of that person.
+<span class="series-number">367</span> Can I now see his father’s face in his face, and yet not _think_ of his father? To see his father’s face in his face was, after all, <span class="doubt">evidently</span> a way of imagining that face. And one must remember that one does not _recognize_ the mental image of a person as an image of that person.
 
 ### [Ts-232](/ts-232/#698.6+699.1) <span class="fac">[698\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/698.webp),[699\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/699.webp)</span>
 
@@ -1574,7 +1574,7 @@ Writing is certainly a voluntary movement, and yet an automatic one. And of cour
 
 ### [Ts-232](/ts-232/#703.4) <span class="fac">[703\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/703.webp)</span>
 
-<span class="series-number">386</span> So you see it as if you knew _that_ about it. And if this seems like a foolish way of putting it, then one must simply _keep in mind_ that the _concept_ of seeing is modified by it.
+<span class="series-number">386</span> So you see it as if you knew _that_ about it. And if this seems like a foolish way of putting it, then one must simply <span class="doubt">keep in mind</span> that the _concept_ of seeing is modified by it.
 
 ### [Ts-232](/ts-232/#703.5) <span class="fac">[703\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/703.webp)</span>
 
@@ -1582,7 +1582,7 @@ Writing is certainly a voluntary movement, and yet an automatic one. And of cour
 
 ### [Ts-232](/ts-232/#704.1) <span class="fac">[704\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/704.webp)</span>
 
-<span class="series-number">388</span> We could decide to call what we now call “seeing the figure as …” “_construing_ it as such-and-such”. – If we had done that, it would of course not have eliminated the problems, but we would now be studying the use of “construing”, and in particular _the peculiarity_ that this construing is something stationary, a state that begins _now_, ends _now_.
+<span class="series-number">388</span> We could decide to call what we now call “seeing the figure as …” “_construing_ it as such-and-such”. – If we had done that, it would of course not have eliminated the problems, but we would now be studying the use of “construing”, and in particular <span class="doubt">the peculiarity</span> that this construing is something stationary, a state that begins _now_, ends _now_.
 
 ### [Ts-232](/ts-232/#704.2) <span class="fac">[704\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/704.webp)</span>
 
@@ -1666,7 +1666,7 @@ it is a seeing only insofar as …
 
 ### [Ts-232](/ts-232/#709.4) <span class="fac">[709\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/709.webp)</span>
 
-<span class="series-number">407</span> “If only he has seen the right thing, the one among the infinitely many relations that I am trying to get him to see, – once he has grasped it, he will now continue the series correctly without further ado. I admit, he can only guess this relation that I mean (guess it intuitively) – but if he succeeds, then _the game is won”_ – But this ‘right’ thing that I mean does not exist at all. The comparison is false. There is not, as it were, a little cogwheel here for him to grasp, the right machine that, once chosen, automatically carries him onward. It could be that something like this takes place in our brain, but that does not interest us.
+<span class="series-number">407</span> “If only he has seen the right thing, the one among the infinitely many relations that I am trying to get him to see, – once he has grasped it, he will now continue the series correctly without further ado. I admit, he can only guess this relation that I mean (guess it intuitively) – but if he succeeds, then <span class="doubt">the game is won”</span> – But this ‘right’ thing that I mean does not exist at all. The comparison is false. There is not, as it were, a little cogwheel here for him to grasp, the right machine that, once chosen, automatically carries him onward. It could be that something like this takes place in our brain, but that does not interest us.
 
 ### [Ts-232](/ts-232/#709.5) <span class="fac">[709\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/709.webp)</span>
 
@@ -1678,7 +1678,7 @@ it is a seeing only insofar as …
 
 ### [Ts-232](/ts-232/#710.2) <span class="fac">[710\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/710.webp)</span>
 
-<span class="series-number">410</span> I could, for example, guess which continuation would give the other person _pleasure_ (perhaps by looking at his face). One could only guess the application of the rule in so far as one can already choose _one_ from various applications.
+<span class="series-number">410</span> I could, for example, guess which continuation would give the other person _pleasure_ (perhaps by looking at his face). One could only guess the application of the rule in so far as <span class="doubt">one</span> can already choose one from various applications.
 
 ### [Ts-232](/ts-232/#710.3) <span class="fac">[710\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/710.webp)</span>
 
@@ -1706,7 +1706,7 @@ it is a seeing only insofar as …
 
 ### [Ts-232](/ts-232/#711.4) <span class="fac">[711\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/711.webp)</span>
 
-<span class="series-number">417</span> It is the invisible application that shows its face here. We are not conscious of the _particular technique_; it flows, as it were, underground, without us noticing it; and we only _suddenly become conscious_ of it where it comes into open conflict with our mistaken conception. Where we notice, for example, that a sentence has no sense, we do not even know what to do with it, _a sentence of which one would not readily_ have suspected this. Can one communicate to the doctor as a symptom of a mental illness, “I believe …”? – But one can say, for example: “I always believe that I hear voices.” “I always assume that he is unfaithful to me, but he is not.” The line of the concept seems to be broken! –
+<span class="series-number">417</span> It is the invisible application that shows its face here. We are not conscious of the _particular technique_; it flows, as it were, underground, without us noticing it; and we only <span class="doubt">suddenly become conscious</span> of it where it comes into open conflict with our mistaken conception. Where we notice, for example, that a sentence has no sense, we do not even know what to do with it, <span class="doubt">a sentence of which one would not readily</span> have suspected this. Can one communicate to the doctor as a symptom of a mental illness, “I believe …”? – But one can say, for example: “I always believe that I hear voices.” “I always assume that he is unfaithful to me, but he is not.” The line of the concept seems to be broken! –
 
 ### [Ts-232](/ts-232/#712.1) <span class="fac">[712\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/712.webp)</span>
 
@@ -1878,7 +1878,7 @@ d) that I am now seeing the drawing in this aspect. Each of these communications
 
 ### [Ts-232](/ts-232/#719.7+720.1) <span class="fac">[719\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/719.webp),[720\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/720.webp)</span>
 
-<span class="series-number">458</span> I arrive at the idea of the picture-being, which is not unlike a mathematical idea, through _certain_ ways of representing things, under _certain_ circumstances. If someone sees a sheet of paper I have written on, and if he can read and write Latin script, he will easily be able to copy it quite accurately. He only needs to read it and write it down again. Despite the differences in handwriting, he will easily produce a reasonably good picture of the lines on my sheet. If he had not learned to read and write Latin script, he would have succeeded in copying those intricate lines only with the greatest difficulty. Should I now say that someone who has learned _this_ _would see_ the sheet with the writing on it quite differently from someone else? – What do we know about that? It could be that we gave someone the sheet to copy before he learned to write and read, and then again after he had learned to write and read. And he might then say to us: “Yes, now I see these lines completely differently.” He might also explain: “Now I actually see only the script I am reading; everything else is just so much paraphernalia that doesn’t concern me and that I hardly notice.” Well, that means: he sees the picture differently – if he actually reacts to it differently. Similarly, someone who has learned to read will be able to give a different account of the sheet with writing running lengthwise and crosswise than someone who cannot read. And something analogous applies to speaking and the accompanying sounds.
+<span class="series-number">458</span> I arrive at the idea of the picture-being, which is not unlike a mathematical idea, through _certain_ ways of representing things, under _certain_ circumstances. If someone sees a sheet of paper I have written on, and if he can read and write Latin script, he will easily be able to copy it quite accurately. He only needs to read it and write it down again. Despite the differences in handwriting, he will easily produce a reasonably good picture of the lines on my sheet. If he had not learned to read and write Latin script, he would have succeeded in copying those intricate lines only with the greatest difficulty. Should I now say that someone who has learned <span class="doubt">this</span> _would see_ the sheet with the writing on it quite differently from someone else? – What do we know about that? It could be that we gave someone the sheet to copy before he learned to write and read, and then again after he had learned to write and read. And he might then say to us: “Yes, now I see these lines completely differently.” He might also explain: “Now I actually see only the script I am reading; everything else is just so much paraphernalia that doesn’t concern me and that I hardly notice.” Well, that means: he sees the picture differently – if he actually reacts to it differently. Similarly, someone who has learned to read will be able to give a different account of the sheet with writing running lengthwise and crosswise than someone who cannot read. And something analogous applies to speaking and the accompanying sounds.
 
 ### [Ts-232](/ts-232/#720.2) <span class="fac">[720\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/720.webp)</span>
 
@@ -1924,7 +1924,7 @@ _We_ say “At first, there was something like an image”.
 
 ### [Ts-232](/ts-232/#723.2) <span class="fac">[723\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/723.webp)</span>
 
-<span class="series-number">469</span> Understanding _a theme_ is neither a sensation nor a sum of sensations. But calling it an experience is nevertheless correct in the sense that _this_ concept of understanding has certain affinities with other concepts of experience. One says, “I experienced this passage quite differently this time.” But nevertheless, this expression ‘describes’ ‘what happened’ only for someone who is familiar with a particular system of concepts. (Analogy: “I won the game.”)
+<span class="series-number">469</span> Understanding <span class="doubt">a theme</span> is neither a sensation nor a sum of sensations. But calling it an experience is nevertheless correct in the sense that _this_ concept of understanding has certain affinities with other concepts of experience. One says, “I experienced this passage quite differently this time.” But nevertheless, this expression ‘describes’ ‘what happened’ only for someone who is familiar with a particular system of concepts. (Analogy: “I won the game.”)
 
 ### [Ts-232](/ts-232/#723.3) <span class="fac">[723\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/723.webp)</span>
 
@@ -1998,7 +1998,7 @@ It is clear that for the pupil who has only just become acquainted with the conc
 
 ### [Ts-232](/ts-232/#726.2) <span class="fac">[726\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/726.webp)</span>
 
-<span class="series-number">487</span> One could, however, imagine this method of teaching the pupil to see in that way: next to the triangle one draws a second one showing it before it has fallen over. Later, this is left out, and he can now see the triangle as having fallen over. – But must he understand this illustration, or _at least_ see it correctly? – It could be that it only confuses him further. If this illustration says nothing to someone, other pictures will not speak to him as they do to us either; he will not react to them as we do. (Not as a matter of experience.) Analogy with the picture of the running horse.
+<span class="series-number">487</span> One could, however, imagine this method of teaching the pupil to see in that way: next to the triangle one draws a second one showing it before it has fallen over. Later, this is left out, and he can now see the triangle as having fallen over. – But must he understand this illustration, or <span class="doubt">at least</span> see it correctly? – It could be that it only confuses him further. If this illustration says nothing to someone, other pictures will not speak to him as they do to us either; he will not react to them as we do. (Not as a matter of experience.) Analogy with the picture of the running horse.
 
 ### [Ts-232](/ts-232/#726.3) <span class="fac">[726\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/726.webp)</span>
 
@@ -2054,7 +2054,7 @@ It is clear that for the pupil who has only just become acquainted with the conc
 
 ### [Ts-232](/ts-232/#729.2+730.1) <span class="fac">[729\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/729.webp),[730\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/730.webp)</span>
 
-<span class="series-number">501</span> Does that mean there aren’t sensations that often recur when one enjoys music? Not at all. (At some passages he may feel tears coming, and he feels it in his larynx.) A poem makes an impression on us while we are reading it. “Do you feel the same thing while reading it as when you read something that leaves you indifferent?” – How have I learned to answer this question? I might say: “Of course not!” – which means something like: _this_ moves me, and the other does not. “I experience something different in the process.” – And what is the nature of this? – I cannot give a satisfactory answer. For what I mention is nothing important. – “But didn’t you enjoy it _while_ reading?” Of course – – – because the opposite answer would mean that I enjoyed it earlier or later; and that is not what I want to say. But now you remember certain sensations, images, and thoughts you had while reading, specifically ones that were not irrelevant to the enjoyment, to the impression. – But I would like to say that they owed their rightness solely to their surroundings: to the reading of the poem, to my _knowledge_ of the language, of the metre, and of _countless other things_. (These eyes smile only in _this_ face and in _this_ temporal context.) But you must ask yourself: how did we learn the expression “Isn’t that wonderful!” (for example) in the first place? – No one explained it to us by referring to sensations, images, or thoughts that accompany listening! Indeed, we would not doubt that he enjoyed it if he could not name any such experiences; but we would doubt it if it turned out that he did not understand certain connections.
+<span class="series-number">501</span> Does that mean there aren’t sensations that often recur when one enjoys music? Not at all. (At some passages he may feel tears coming, and he feels it in his larynx.) A poem makes an impression on us while we are reading it. “Do you feel the same thing while reading it as when you read something that leaves you indifferent?” – How have I learned to answer this question? I might say: “Of course not!” – which means something like: _this_ moves me, and the other does not. “I experience something different in the process.” – And what is the nature of this? – I cannot give a satisfactory answer. For what I mention is nothing important. – “But didn’t you enjoy it _while_ reading?” Of course – – – because the opposite answer would mean that I enjoyed it earlier or later; and that is not what I want to say. But now you remember certain sensations, images, and thoughts you had while reading, specifically ones that were not irrelevant to the enjoyment, to the impression. – But I would like to say that they owed their rightness solely to their surroundings: to the reading of the poem, to my _knowledge_ of the language, of the metre, and of <span class="doubt">countless other things</span>. (These eyes smile only in _this_ face and in _this_ temporal context.) But you must ask yourself: how did we learn the expression “Isn’t that wonderful!” (for example) in the first place? – No one explained it to us by referring to sensations, images, or thoughts that accompany listening! Indeed, we would not doubt that he enjoyed it if he could not name any such experiences; but we would doubt it if it turned out that he did not understand certain connections.
 
 ### [Ts-232](/ts-232/#730.2) <span class="fac">[730\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/730.webp)</span>
 
@@ -2062,7 +2062,7 @@ It is clear that for the pupil who has only just become acquainted with the conc
 
 ### [Ts-232](/ts-232/#730.3) <span class="fac">[730\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/730.webp)</span>
 
-<span class="series-number">503</span> One can also say that understanding a musical _phrase_ is understanding a _language_.
+<span class="series-number">503</span> One can also say that understanding a musical <span class="doubt">phrase</span> is understanding a _language_.
 
 ### [Ts-232](/ts-232/#730.4) <span class="fac">[730\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/730.webp)</span>
 
@@ -2394,11 +2394,11 @@ But some might not understand this question. Just as some people don’t underst
 
 ### [Ts-232](/ts-232/#746.3) <span class="fac">[746\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/746.webp)</span>
 
-<span class="series-number">585</span> Someone tells me that he just did a calculation in his head, of how much … × … is. He gives an obviously incorrect result, and when asked how he obtained it, he recites the calculation; it is complete nonsense, as he now realizes, but at the time, he says, it seemed perfectly correct to him. (Something similar happens in dreams.) Could this not happen? His mental calculation, _I mean,_ must first prove itself.
+<span class="series-number">585</span> Someone tells me that he just did a calculation in his head, of how much … × … is. He gives an obviously incorrect result, and when asked how he obtained it, he recites the calculation; it is complete nonsense, as he now realizes, but at the time, he says, it seemed perfectly correct to him. (Something similar happens in dreams.) Could this not happen? His mental calculation, <span class="doubt">I mean,</span> must first prove itself.
 
 ### [Ts-232](/ts-232/#746.4) <span class="fac">[746\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/746.webp)</span>
 
-<span class="series-number">586</span> ‘He is hiding something from me, he can hide it in such a way that not only will I never find it, but my finding it is inconceivable.’ That would be a metaphysical hiding. – But what if, without knowing it, he gives signs that betray him? That would be possible. – But whether those signs have really betrayed him – isn’t _he_ the only one who can decide that? – But could I not insist that he has forgotten what was going on in him – not accept his statement? (Without declaring it a lie.) That is to say: declare it worthless; or only grant it value as a phenomenon, from which conclusions can perhaps be drawn about _his_ state.
+<span class="series-number">586</span> ‘He is hiding something from me, he can hide it in such a way that not only will I never find it, but my finding it is inconceivable.’ That would be a metaphysical hiding. – But what if, without knowing it, he gives signs that betray him? That would be possible. – But whether those signs have really betrayed him – isn’t _he_ the only one who can decide that? – But could I not insist that he has forgotten what was going on in him – not accept <span class="doubt">his</span> statement? (Without declaring it a lie.) That is to say: declare it worthless; or only grant it value as a phenomenon, from which conclusions can perhaps be drawn about his state.
 
 ### [Ts-232](/ts-232/#747.1) <span class="fac">[747\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/747.webp)</span>
 

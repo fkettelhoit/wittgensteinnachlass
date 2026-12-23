@@ -79,6 +79,7 @@ Formulas are SVGs in `math/`. Each formula uses an `<img class="math math-inline
 - `# Heading` — document or work title (one per file)
 - `## Heading` — section titles within remarks (e.g. chapter headings in the manuscripts)
 - `### <span class="fac">[1\[1\]](url),[2\[1\]](url)</span>` — a remark heading with two pages. Links to works can precede the span. In a work, the span follows a source link such as `[Ts-227a](/ts-227a/#1.1)`.
+- `### … {.crossed}` — a remark Wittgenstein struck through as a whole, with an X or with single strokes: he rejected it, or crossed it off after copying it elsewhere. Its text is kept and shown muted. Text struck through within a remark is a deletion and is omitted, together with the rest of its sentence where that would otherwise be left as a fragment.
 - `_text_` — emphasis (italic), used for Wittgenstein's underlinings
 - `*text*` — the same emphasis (italic) where it occurs inside a word, e.g. `Empfindungs*begriff*`, since Markdown ignores `_` inside words
 - `**text**` — strong emphasis (bold), used for emphasis nested inside an emphasized passage
@@ -95,8 +96,8 @@ The HTML that may appear is closed: `tools/html-whitelist.txt` lists every allow
 - `<img class="math …">` — formulas (see above): `math-inline` (optionally `math-stacked` or `math-drawing`), `math-block` (optionally `math-display` or `math-drawing`), and `math-block-part` for the pieces of a long formula broken over several lines.
 - `<img class="graphic graphic-inline">` — a drawing within a line of text (drawings on their own line are Markdown images).
 - `<sup>text</sup>` and `<sub>text</sub>` — superscripts and subscripts.
-- `<s>text</s>` — strikethrough, representing Wittgenstein's deletions that remain legible. A deletion spanning several paragraphs is struck in each paragraph separately.
 - `<span class="barover">text</span>` and `<span class="dot-over">text</span>` — an overline or a dot over letters, used for certain notational conventions.
+- `<span class="doubt">text</span>` — a doubt mark: Wittgenstein's wavy underline (or the broken underline his typists used for it) under words he was unsure of. It is shown as a wavy underline, not as emphasis.
 - `<span class="pre-block-punct">text</span>` and `<span class="post-block-punct">text</span>` — punctuation marks that appear immediately before or after a block-level element (image or math block).
 - `<table class="correspondence-table">` — the correspondence table of Ts-231, with `<tr>`, `<td>`, and `<th>` elements.
 - `<details>` and `<summary>` — collapsible sections at the start of a document, containing metadata and the SVG visualization.

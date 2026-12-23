@@ -976,7 +976,7 @@ The criteria that we accept for ‘fit’, “can”, “understand” are much 
 
 ### [Ts-227a](/ts-227a/#141.2) <span class="fac">[141\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-227a/141.webp)</span>
 
-<span class="series-number">195</span> “But I don't mean that what I do now (in grasping) _causally_ and empirically determines the future use, but that, in a _strange_ way, this use itself is, in some sense, present.” – But ‘in _some_ sense’ it is! Actually, the only thing wrong with what you say is the expression “in a strange way”. The rest is correct; and the sentence only seems strange if one imagines a different language-game for it than the one in which we actually use it. (Someone told me that as a child he was surprised that the tailor ‘_could **sew** **a dress**_’ – he thought this meant that a dress was created by (mere) sewing; by sewing thread to thread.)
+<span class="series-number">195</span> “But I don't mean that what I do now (in grasping) _causally_ and empirically determines the future use, but that, in a _strange_ way, this use itself is, in some sense, present.” – But ‘in _some_ sense’ it is! Actually, the only thing wrong with what you say is the expression “in a strange way”. The rest is correct; and the sentence only seems strange if one imagines a different language-game for it than the one in which we actually use it. (Someone told me that as a child he was surprised that the tailor ‘<span class="doubt">could _sew a dress_</span>’ – he thought this meant that a dress was created by (mere) sewing; by sewing thread to thread.)
 
 ### [Ts-227a](/ts-227a/#141.3) <span class="fac">[141\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-227a/141.webp)</span>
 
@@ -1296,7 +1296,7 @@ Let us assume that I consistently make mistakes in identifying it; it makes no d
 
 ### [Ts-227a](/ts-227a/#174.2) <span class="fac">[174\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-227a/174.webp)</span>
 
-<span class="series-number">271</span> “Imagine a person who could not remember _what_ the word ‘pain’ means; and who therefore keeps calling something different by this name – but nevertheless uses the word in accordance with the usual signs and preconditions of pain!” – that is, he uses it as we all do. _Here_ I would like to say: a wheel that one can turn without anything else moving with it does not belong to the machine.
+<span class="series-number">271</span> “Imagine a person who could not remember _what_ the word ‘pain’ means; and who therefore keeps calling something different by this name – but nevertheless uses the word in accordance with the usual signs and preconditions of pain!” – that is, he uses it as we all do. <span class="doubt">Here</span> I would like to say: a wheel that one can turn without anything else moving with it does not belong to the machine.
 
 ### [Ts-227a](/ts-227a/#175.2) <span class="fac">[175\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-227a/175.webp)</span>
 
@@ -1412,7 +1412,7 @@ Let us assume that I consistently make mistakes in identifying it; it makes no d
 
 ### [Ts-227a](/ts-227a/#186.6+187.1) <span class="fac">[186\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-227a/186.webp),[187\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-227a/187.webp)</span>
 
-<span class="series-number">300</span> To the language-game with the words “he is in pain” belongs – one might say – not only the picture of the behaviour, but also the picture of the pain. Or: not only the paradigm of the behaviour, but also that of the pain. – To say “The picture of the pain enters the language-game with the word ‘pain’” is a misunderstanding. The mental image of pain is not a picture, and _this_ mental image cannot be replaced in the language-game by anything we would call a picture. – The mental image of pain does enter the language-game _in a sense_; only not as a picture.
+<span class="series-number">300</span> To the language-game with the words “he is in pain” belongs – one might say – not only the picture of the behaviour, but also the picture of the pain. Or: not only the paradigm of the behaviour, but also that of the pain. – To say “The picture of the pain enters the language-game with the word ‘pain’” is a misunderstanding. The mental image of pain is not a picture, and _this_ mental image cannot be replaced in the language-game by anything we would call a picture. – The mental image of pain does enter the language-game <span class="doubt">in a sense</span>; only not as a picture.
 
 ### [Ts-227a](/ts-227a/#187.2) <span class="fac">[187\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-227a/187.webp)</span>
 
@@ -1616,7 +1616,7 @@ Let us assume that I consistently make mistakes in identifying it; it makes no d
 
 ### [Ts-227a](/ts-227a/#207.2+208.1) <span class="fac">[207\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-227a/207.webp),[208\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-227a/208.webp)</span>
 
-<span class="series-number">351</span> But we always want to say: “The sensation of pain is the sensation of pain – whether _he_ has it or _I_ have it; and however I learn whether he has it or not.” – With that, I could agree. – And if you ask me: “Don’t you know what I mean when I say that the stove is in pain?” – then I can answer: These words can lead me to all sorts of images; but their use goes no further. And I can also picture something at the words “It was exactly 5 o’clock in the afternoon on the sun” – namely, say, a pendulum clock pointing to 5. – But the example of the application of “above” and “below” to the globe would be even better. Here, we all have a very clear conception of what “above” and “below” mean. I can see that I am above; the earth is below me! (Don’t smile at this example. We are taught as early as primary school that it is silly to say such a thing. But it is much easier to bury a problem than to solve it.) And only on reflection do we see that in this case “above” and “below” cannot be used in the usual way. (That, for example, we can speak of the antipodes as the people ‘below’ our part of the earth, but we must then recognize that they are right to apply the same expression to us.)
+<span class="series-number">351</span> But we always want to say: “<span class="doubt">The sensation of pain is the sensation of pain</span> – whether _he_ has it or _I_ have it; and however I learn whether he has it or not.” – With that, I could agree. – And if you ask me: “Don’t you know what I mean when I say that the stove is in pain?” – then I can answer: These words can lead me to all sorts of images; but their use goes no further. And I can also picture something at the words “It was exactly 5 o’clock in the afternoon on the sun” – namely, say, a pendulum clock pointing to 5. – But the example of the application of “above” and “below” to the globe would be even better. Here, we all have a very clear conception of what “above” and “below” mean. I can see that I am above; the earth is below me! (Don’t smile at this example. We are taught as early as primary school that it is silly to say such a thing. But it is much easier to bury a problem than to solve it.) And only on reflection do we see that in this case “above” and “below” cannot be used in the usual way. (That, for example, we can speak of the antipodes as the people ‘below’ our part of the earth, but we must then recognize that they are right to apply the same expression to us.)
 
 ### [Ts-227a](/ts-227a/#208.2+209.1) <span class="fac">[208\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-227a/208.webp),[209\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-227a/209.webp)</span>
 
@@ -1780,7 +1780,7 @@ Is calculation in the imagination, in a certain sense, more unreal than calculat
 
 ### [Ts-227a](/ts-227a/#223.3) <span class="fac">[223\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-227a/223.webp)</span>
 
-<span class="series-number">391</span> I can perhaps also imagine (although it is not easy) that each of the people I see in the street is in terrible pain, but cleverly conceals it. And it is important that I must imagine a clever concealment here. That I do not simply say: “Well, his mind is in pain; but what does that have to do with his body!”, or “after all, it need not show in the body!” – And if I now imagine this, what do I do; what do I say to myself; how do I look at the people? For instance, I look at someone and think, “It must be hard to laugh when one has such pain,” and many such things. I am, as it were, playing a role, _acting as if_ the others were in pain. _If I do this_, one might say that I am imagining …
+<span class="series-number">391</span> I can perhaps also imagine (although it is not easy) that each of the people I see in the street is in terrible pain, but cleverly conceals it. And it is important that I must imagine a clever concealment here. That I do not simply say: “Well, his mind is in pain; but what does that have to do with his body!”, or “after all, it need not show in the body!” – And if I now imagine this, what do I do; what do I say to myself; how do I look at the people? For instance, I look at someone and think, “It must be hard to laugh when one has such pain,” and many such things. I am, as it were, playing a role, _acting as if_ the others were in pain. <span class="doubt">If I do this</span>, one might say that I am imagining …
 
 ### [Ts-227a](/ts-227a/#224.1) <span class="fac">[224\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-227a/224.webp)</span>
 
@@ -1876,7 +1876,7 @@ Regarding 2): Think of cases in which my foot is anaesthetized or paralysed. U
 
 Regarding 3): One could point to an image in a mirror. But under certain circumstances, one could touch a body and ask the question. Under other circumstances, it means the same as: “Does my body look _like this_?”
 
-Regarding 4): Which is _this_ sensation? That is: how does one use the demonstrative pronoun here? Differently, surely, from the way one uses it in the first example, for instance! _Errors_ arise here again because one imagines that one is pointing to a sensation by directing one’s attention to it.
+Regarding 4): Which is _this_ sensation? That is: how does one use the demonstrative pronoun here? Differently, surely, from the way one uses it in the first example, for instance! <span class="doubt">Errors</span> arise here again because one imagines that one is pointing to a sensation by directing one’s attention to it.
 
 ### [Ts-227a](/ts-227a/#232.2+233.1) <span class="fac">[232\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-227a/232.webp),[233\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-227a/233.webp)</span>
 
@@ -2092,7 +2092,7 @@ Regarding 4): Which is _this_ sensation? That is: how does one use the demonst
 
 ### [Ts-227a](/ts-227a/#250.5+251.1) <span class="fac">[250\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-227a/250.webp),[251\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-227a/251.webp)</span>
 
-<span class="series-number">465</span> “An expectation is made in such a way that whatever comes must agree with it or not.” If one now asks: Does the expectation thus determine whether the fact counts as a yes or a no, or does it not – i.e., is it determined in what sense the expectation will be answered by an event – whatever event may occur? – then one must answer “Yes; unless the expression of the expectation is indeterminate, for example because it contains a disjunction of different possibilities.”
+<span class="series-number">465</span> “An expectation is made in such a way that whatever comes must agree with it or not.” If one now asks: Does the expectation <span class="doubt">thus</span> determine whether the fact counts as a yes or a no, or does it not – i.e., is it determined in what sense the expectation will be answered by an event – whatever event may occur? – then one must answer “Yes; unless the expression of the expectation is indeterminate, for example because it contains a disjunction of different possibilities.”
 
 ### [Ts-227a](/ts-227a/#251.2) <span class="fac">[251\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-227a/251.webp)</span>
 
@@ -2232,7 +2232,7 @@ Regarding 4): Which is _this_ sensation? That is: how does one use the demonst
 
 ### [Ts-227a](/ts-227a/#260.2) <span class="fac">[260\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-227a/260.webp)</span>
 
-<span class="series-number">500</span> When it is said that a sentence is senseless, it is not, as it were, its sense that is senseless. Rather, a combination of words is _excluded from language_, removed from circulation.
+<span class="series-number">500</span> When it is said that a sentence is senseless, it is not, as it were, its sense that is senseless. Rather, a combination of words is <span class="doubt">excluded from language</span>, removed from circulation.
 
 ### [Ts-227a](/ts-227a/#260.3) <span class="fac">[260\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-227a/260.webp)</span>
 
@@ -2550,7 +2550,7 @@ d) There can be no discussion about whether these rules, or others, are the righ
 
 ### [Ts-227a](/ts-227a/#285.1+285.2) <span class="fac">[285\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-227a/285.webp),[285\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-227a/285.webp)</span>
 
-<span class="series-number">577</span> We say “I expect him” when we believe that he will come, but his coming does not _occupy_ our thoughts. (“I expect him” would here mean “I would be surprised if he didn’t come” – and one would not call that a description of a state of mind.) But we also say “I expect him” when this means: I am waiting for him. We could imagine a language that consistently uses different verbs in these cases. And likewise more than one verb where we talk about ‘believing,’ ‘hoping,’ etc. The concepts of this language would _perhaps_ be more suitable for an understanding of psychology than the concepts of our language.
+<span class="series-number">577</span> We say “I expect him” when we believe that he will come, but his coming does not _occupy_ our thoughts. (“I expect him” would here mean “I would be surprised if he didn’t come” – and one would not call that a description of a state of mind.) But we also say “I expect him” when this means: I am waiting for him. We could imagine a language that consistently uses different verbs in these cases. And likewise more than one verb where we talk about ‘believing,’ ‘hoping,’ etc. The concepts of this language would <span class="doubt">perhaps</span> be more suitable for an understanding of psychology than the concepts of our language.
 
 ### [Ts-227a](/ts-227a/#285.3+286.1) <span class="fac">[285\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-227a/285.webp),[286\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-227a/286.webp)</span>
 
@@ -2630,7 +2630,7 @@ d) There can be no discussion about whether these rules, or others, are the righ
 
 ### [Ts-227a](/ts-227a/#293.1) <span class="fac">[293\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-227a/293.webp)</span>
 
-<span class="series-number">597</span> Just as Germanisms _creep_ into the speech of a German who speaks good English, although he does not first form the German expression and then translate it into English; just as he speaks English, _as if he were translating_, ‘unconsciously’, from German, so we often think as if there were a thought-schema underlying our thinking; as if we were translating from a more primitive way of thinking into our own.
+<span class="series-number">597</span> Just as Germanisms <span class="doubt">creep</span> into the speech of a German who speaks good English, although he does not first form the German expression and then translate it into English; just as he speaks English, _as if he were translating_, ‘unconsciously’, from German, so we often think as if there were a thought-schema underlying our thinking; as if we were translating from a more primitive way of thinking into our own.
 
 ### [Ts-227a](/ts-227a/#293.2) <span class="fac">[293\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-227a/293.webp)</span>
 

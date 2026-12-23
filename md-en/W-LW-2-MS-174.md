@@ -28,7 +28,7 @@ The fact that our evidence only makes the experience of another probable does no
 
 ### [Ms-174](/ms-174/#2r.4+2v.1) <span class="fac">[2r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/2r.webp),[2v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/2v.webp)</span>
 
-The fact that this fluctuating thing is an important part of our lives. But how can one even say that it is something _fluctuating_? What do I measure its fluctuation against? Well, there are countless forms of smiling, for example. And smiling that is a smile, & smiling that is not.
+The fact that this fluctuating thing is an important part of our lives. But how can one even say that it is something _fluctuating_? What do I <span class="doubt">measure</span> its fluctuation against? Well, there are countless forms of smiling, for example. And smiling that is a smile, & smiling that is not.
 
 ### [Ms-174](/ms-174/#2v.2) <span class="fac">[2v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/2v.webp)</span>
 
@@ -84,7 +84,7 @@ Yes, this could even be our usual expression: “His inner face smiled when he s
 
 ### [Ms-174](/ms-174/#4v.2) <span class="fac">[4v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/4v.webp)</span>
 
-First question: how does one know, how does one judge whether his inner face is smiling? Second question: what importance does it have? – But the two are connected. And one could pose a _different_, albeit related, question in this way: what importance does his – _outer_ – smile have? For if the inner is of importance, then the outer must also be of importance – in a (somewhat) different way.
+<span class="doubt">First</span> question: how does one know, how does one judge whether his inner face is smiling? Second question: what importance does it have? – But the two are connected. And one could pose a _different_, albeit related, question in this way: what importance does his – _outer_ – smile have? For if the inner is of importance, then the outer must also be of importance – in a (somewhat) different way.
 
 ### [Ms-174](/ms-174/#4v.3) <span class="fac">[4v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/4v.webp)</span>
 
@@ -96,7 +96,7 @@ But if “I know that he was pleased” _certainly does not_ mean: I know that h
 
 ### [Ms-174](/ms-174/#5r.3) <span class="fac">[5r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/5r.webp)</span>
 
-For indeed, if necessary, one could even replace the inner smile with an outer one, & the question of its _meaning_ would (still) remain.
+For indeed, <span class="doubt">if necessary</span>, one could even replace the inner smile with an outer one, & the question of its _meaning_ would (still) <span class="doubt">remain</span>.
 
 ### [Ms-174](/ms-174/#5v.1) <span class="fac">[5v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/5v.webp)</span>
 
@@ -160,7 +160,7 @@ For example, I am convinced that my friend was pleased to see me. But now, while
 
 ### [Ms-174](/ms-174/#9v.2) <span class="fac">[9v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/9v.webp)</span>
 
-There is a ‘why’ for which the answer does not allow predictions. This is the case, for example, with animistic explanations. Many of Freud’s explanations, or Goethe’s in the Theory of Colours, are of this kind. The explanation gives us an analogy. And now the phenomenon is no longer isolated, but connected with others.
+There is a ‘why’ for which the answer does not allow predictions. This is the case, for example, with animistic explanations. Many of Freud’s explanations, or Goethe’s in the Theory of Colours, are of this kind. The explanation <span class="doubt">gives</span> us an analogy. And now the phenomenon is no longer isolated, but connected with others.
 
 ### [Ms-174](/ms-174/#9v.3+10r.1) <span class="fac">[9v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/9v.webp),[10r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/10r.webp)</span>
 
@@ -188,7 +188,7 @@ But does acknowledging no sure criterion mean: never being sure that the other p
 
 ### [Ms-174](/ms-174/#11r.2) <span class="fac">[11r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/11r.webp)</span>
 
-What would it look like if all people were always uncertain about the feelings of others? They would apparently always be somewhat doubtful, always making some doubtful facial expression or gesture while pitying others, etc. – But if we now leave out this _constant_ gesture, _because_ it is constant, what behaviour remains? Perhaps cool behaviour, or indifferent behaviour showing only superficial interest? But then, once again, we don't need to interpret their behaviour as an expression of doubt. – So it means nothing that _all are always_‥‥
+What would it look like if all people were always uncertain about the feelings of others? They would <span class="doubt">apparently</span> always be somewhat doubtful, always making some doubtful facial expression or gesture while pitying others, etc. – But if we now leave out this _constant_ gesture, _because_ it is constant, what behaviour remains? Perhaps cool behaviour, or indifferent behaviour showing only superficial interest? But then, once again, we don't need to interpret their behaviour as an expression of doubt. – So it means nothing that _all are always_‥‥
 
 ### [Ms-174](/ms-174/#11r.3) <span class="fac">[11r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/11r.webp)</span>
 

@@ -102,7 +102,7 @@ Yes. The _essence_ is not something that can be pointed out; it can only be desc
 
 ### [Ms-173](/ms-173/#37r.3+37v.1) <span class="fac">[37r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/37r.webp),[37v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/37v.webp)</span>
 
-But doesn’t a prejudice speak against this? Of course, we can enumerate the _properties_ of the inkwell one by one, but must not its _essence_ be fixed once & for all? Is it not given to us with this very object that we have before us? What we have before us is not, after all, the ‘use of a word’! Certainly not; but the concept ‘inkwell’, which is nevertheless necessary here, does not stand tangibly before us, nor does what is before us contain this concept within itself. And to represent it, it is not enough to put an inkwell into someone’s hand. And that is not because people are too slow on the uptake to read the concept off the object.
+But doesn’t a prejudice speak against this? Of course, we can enumerate the _properties_ of the inkwell one by one, but must not its _essence_ be fixed once & for all? Is it not given to us with this very object that we have before us? What we have before us is not, after all, the ‘use of a word’! Certainly not; but the concept ‘inkwell’, <span class="doubt">which is nevertheless necessary here</span>, does not stand tangibly before us, nor does what is before us contain this concept within itself. And to represent it, it is not enough to put an inkwell into someone’s hand. And that is not because people are too slow on the uptake to read the concept off the object.
 
 ### [Ms-173](/ms-173/#37v.2+38r.1) <span class="fac">[37v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/37v.webp),[38r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/38r.webp)</span>
 
@@ -110,7 +110,7 @@ I can show someone an object because its _colour_ is striking & it is _that_ I w
 
 ### [Ms-173](/ms-173/#38r.2) <span class="fac">[38r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/38r.webp)</span>
 
-Yes, he may be amazed at the sight of the object. But for him to be ‘amazed at the colour’, for the colour to be the _reason_ for his amazement & not, say, merely the _cause_ of his experience, he needs the concept of colour, not just sight.
+Yes, he may be amazed at the sight of the object. But for him to be ‘amazed at the colour’, for the colour to be the _reason_ for his amazement & not, say, merely the _cause_ of <span class="doubt">his experience</span>, he needs the concept of colour, not just sight.
 
 ### [Ms-173](/ms-173/#38r.3) <span class="fac">[38r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/38r.webp)</span>
 
@@ -280,7 +280,7 @@ If people behave in such a way that we might suspect them of pretending, but the
 
 ### [Ms-173](/ms-173/#88r.4+88v.1) <span class="fac">[88r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/88r.webp),[88v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/88v.webp)</span>
 
-We could depict certain people on stage & put soliloquies (asides) into their mouths that they would not, of course, utter in real life, but which would nevertheless correspond to their thoughts. But we could not depict people alien to us in this way. Even if we could foresee their actions, we could not put suitable soliloquies into their mouths. And yet there is something wrong with this way of thinking. For someone could actually say something to himself in the course of his actions, & this could simply be quite conventional.
+We could depict certain people on stage & put soliloquies (asides) into their mouths that they would not, of course, utter in real life, but which would nevertheless correspond to their thoughts. But we could not depict people alien to us in this way. Even if we could foresee their actions, we could not put <span class="doubt">suitable</span> soliloquies into their mouths. And yet there is something wrong with this way of thinking. For someone could actually say something to himself in the course of his actions, & this could simply be quite conventional.
 
 ### [Ms-173](/ms-173/#88v.2) <span class="fac">[88v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/88v.webp)</span>
 
@@ -348,7 +348,7 @@ What exactly is the ‘world of consciousness’? – What is in my consciousnes
 
 ### [Ms-173](/ms-173/#93r.2) <span class="fac">[93r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/93r.webp)</span>
 
-I am observing this spot. “Now it is _like this_” – and I might, for example, point to a picture. I might be _observing_ the same thing all along, & it might stay the same or _itself_ change. What I observe & what I see do not have the same (kind of) identity. For the words “this spot”, for example, do not reveal the (kind of) identity that I have in mind.
+I am observing this spot. “Now it is _like this_” – and I might, for example, point to a picture. I might be _observing_ the same thing all along, & it might stay the same or _itself_ change. What I observe & what I see do not have the same <span class="doubt">(kind of)</span> identity. For the words “this spot”, for example, do not reveal the <span class="doubt">(kind of)</span> identity that I have in mind.
 
 ### [Ms-173](/ms-173/#93r.3+93v.1+94r.1) <span class="fac">[93r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/93r.webp),[93v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/93v.webp),[94r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/94r.webp)</span>
 
@@ -386,11 +386,11 @@ Observing is not the same as contemplating something or looking at it. “Contem
 
 One might say: “Contemplate this colour for a while.” However, one does not do this in order to _see_ more than one would have seen at first glance.
 
-### [Ms-173](/ms-173/#96v.2) <span class="fac">[96v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/96v.webp)</span>
+### [Ms-173](/ms-173/#96v.2) <span class="fac">[96v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/96v.webp)</span> {.crossed}
 
 Could a “psychology” contain the sentence: “There are people who _see_”? Well, would that be wrong? – But to whom is something being communicated here? (And I don’t just mean: what is being communicated has long been known.)
 
-### [Ms-173](/ms-173/#96v.3) <span class="fac">[96v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/96v.webp)</span>
+### [Ms-173](/ms-173/#96v.3) <span class="fac">[96v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/96v.webp)</span> {.crossed}
 
 Is it known to me that I see?
 
@@ -398,7 +398,7 @@ Is it known to me that I see?
 
 One might want to say: if such people did not exist, then neither would the concept of _seeing_. – But could not Martians say something like that? Suppose that, by chance, everyone they met here at first was blind.
 
-### [Ms-173](/ms-173/#97r.1) <span class="fac">[97r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/97r.webp)</span>
+### [Ms-173](/ms-173/#97r.1) <span class="fac">[97r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/97r.webp)</span> {.crossed}
 
 And how can it be nonsensical to say “There are people who see,” if it is not nonsensical to say that there are people who are blind? But the sense of the sentence “There are people who see,” i.e. its possible use, is in any case not immediately clear.
 
@@ -426,7 +426,7 @@ The fact that a sentence of the form of a communication has a use does not yet s
 
 Can the psychologist communicate to me what seeing is? What does one _call_ “communicating what seeing is”? It is not the psychologist who teaches me the use of the word “to see”.
 
-### [Ms-173](/ms-173/#98r.3) <span class="fac">[98r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/98r.webp)</span>
+### [Ms-173](/ms-173/#98r.3) <span class="fac">[98r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/98r.webp)</span> {.crossed}
 
 If the psychologist says: “There are people who see,” then we can ask him: “And what do you call ‘people who see’?” The answer to this would be of the kind: “People who, under such & such circumstances, react in such & such a way, behave in such & such a way.” “to see” would be a technical term of the psychologist that he explains to us. Seeing is then something that he has observed in people.
 

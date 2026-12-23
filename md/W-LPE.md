@@ -62,7 +62,7 @@ Wie kann man denn die genaue Erfahrung in ‘Poet*a*’ etc. beschreiben?
 
 ### [Ms-148](/ms-148/#2r.3) <span class="fac">[2r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/2r.webp)</span>
 
-The philosophical problem is: “What is it that puzzles me about this matter?”
+The philosophical problem is: “What is it that puzzles me <span class="doubt">about this matter</span>?”
 
 ### [Ms-148](/ms-148/#2r.4) <span class="fac">[2r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/2r.webp)</span>
 
@@ -230,123 +230,123 @@ On a beau dire ….
 
 “Man kann nie einen ganzen Körper sehen sondern nur immer einen Teil seiner Oberfläche.”
 
-### [Ms-148](/ms-148/#31r.1) <span class="fac">[31r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/31r.webp)</span>
+### [Ms-148](/ms-148/#31r.1) <span class="fac">[31r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/31r.webp)</span> {.crossed}
 
 “Wouldn't one like to know with _real_ certainty whether the other had pains?”
 
-### [Ms-148](/ms-148/#31r.2) <span class="fac">[31r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/31r.webp)</span>
+### [Ms-148](/ms-148/#31r.2) <span class="fac">[31r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/31r.webp)</span> {.crossed}
 
 Feeling of pastness. “The experiences bound up with the gesture etc. aren't the experience of pastness, for they could be there without the feeling of pastness”. – But, on the other hand, would it be that experience of pastness without those experiences bound up with the gesture? – Why should we say that the characteristic part is the part outside those experiences? Isn't the experience at least partially described if I have described the gestures etc.?
 
-### [Ms-148](/ms-148/#31r.3) <span class="fac">[31r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/31r.webp)</span>
+### [Ms-148](/ms-148/#31r.3) <span class="fac">[31r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/31r.webp)</span> {.crossed}
 
 Auch so: Die Worte “lang ist es her –” rufen in mir manchmal ein bestimmtes Gefühl wach. Manchmal nicht. Aber wenn sie es wachrufen so sind sie, ihr Ton, Teil der charakteristischen Erfahrung.
 
-### [Ms-148](/ms-148/#31r.4) <span class="fac">[31r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/31r.webp)</span>
+### [Ms-148](/ms-148/#31r.4) <span class="fac">[31r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/31r.webp)</span> {.crossed}
 
 Sprechen mit Andern & mit mir selbst: “Wenn ich eine gewisse Erfahrung habe, gebe ich (nur) das Zeichen + ….”
 
-### [Ms-148](/ms-148/#31v.1) <span class="fac">[31v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/31v.webp)</span>
+### [Ms-148](/ms-148/#31v.1) <span class="fac">[31v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/31v.webp)</span> {.crossed}
 
 When one says “I talk to myself” one generally means just that one speaks & is the only person listening.
 
-### [Ms-148](/ms-148/#31v.2) <span class="fac">[31v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/31v.webp)</span>
+### [Ms-148](/ms-148/#31v.2) <span class="fac">[31v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/31v.webp)</span> {.crossed}
 
 If I look at something red & say, to myself, this is red, am I giving myself an information? Am I communicating a personal experience to myself. Some philosophising people might be inclined to say that this is the only real case of communication of personal experience because only I know what I really mean by ‘red’.
 
-### [Ms-148](/ms-148/#31v.3) <span class="fac">[31v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/31v.webp)</span>
+### [Ms-148](/ms-148/#31v.3) <span class="fac">[31v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/31v.webp)</span> {.crossed}
 
 Remember in which special cases only it has sense to inform a person that the colour he sees now is red.
 
-### [Ms-148](/ms-148/#31v.4) <span class="fac">[31v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/31v.webp)</span>
+### [Ms-148](/ms-148/#31v.4) <span class="fac">[31v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/31v.webp)</span> {.crossed}
 
 One doesn't say to oneself “This is a chair. – Oh really?”
 
-### [Ms-148](/ms-148/#31v.5) <span class="fac">[31v\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/31v.webp)</span>
+### [Ms-148](/ms-148/#31v.5) <span class="fac">[31v\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/31v.webp)</span> {.crossed}
 
 Wie kann ich denn einer Erfahrung (etwa einem Schmerz) einen Namen geben? Ist es nicht als wollte ich ihm, etwa, einen Hut aufsetzen?
 
-### [Ms-148](/ms-148/#31v.6+32r.1) <span class="fac">[31v\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/31v.webp),[32r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/32r.webp)</span>
+### [Ms-148](/ms-148/#31v.6+32r.1) <span class="fac">[31v\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/31v.webp),[32r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/32r.webp)</span> {.crossed}
 
 Nehmen wir an man sagte: “Man kann ihm nur indirekt einen Hut aufsetzen” so würde ich fragen: Glaubst Du daß man je auf die Idee gekommen wäre davon zu reden wenn man nicht daran gedacht hätte daß man dem Menschen der Schmerzen hat einen Hut aufsetzen kann? Zu sagen man könne dem Schmerz nur indirekt einen Hut aufsetze macht es erscheinen als gäbe es dennoch einen direkten Weg der nur tatsächlich nicht gangbar sei. [blasse Spuren]
 
-### [Ms-148](/ms-148/#32r.2) <span class="fac">[32r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/32r.webp)</span>
+### [Ms-148](/ms-148/#32r.2) <span class="fac">[32r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/32r.webp)</span> {.crossed}
 
 The difficulty is that we feel that we have said something about the nature of pain when we say that one person can't have another person's pain. Perhaps we shouldn't be inclined to say that we had anything physiological or even psychological but something metapsychological metaphysical. Something about the essence, nature, of pain as opposed to its causal connections to other phenomena.
 
-### [Ms-148](/ms-148/#32r.3+32v.1) <span class="fac">[32r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/32r.webp),[32v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/32v.webp)</span>
+### [Ms-148](/ms-148/#32r.3+32v.1) <span class="fac">[32r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/32r.webp),[32v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/32v.webp)</span> {.crossed}
 
 Es scheint uns etwa als wäre es zwar nicht falsch sondern unsinnig zu sagen “ich fühle seine Schmerzen”, aber als wäre dies so infolge der Natur des Schmerzes, der Person etc.. Als wäre also jene Aussage letzten Endes doch eine Aussage über die Natur der Dinge. Wir sprechen also etwa von einer Asymmetrie unserer Ausdrucksweise & fassen diese auf als ein Spiegelbild des Wesens der Dinge.
 
-### [Ms-148](/ms-148/#32v.2) <span class="fac">[32v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/32v.webp)</span>
+### [Ms-148](/ms-148/#32v.2) <span class="fac">[32v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/32v.webp)</span> {.crossed}
 
 Intangibility of impressions. (Anguish) Some we should say were more tangible than others. Seeing more tangible than a faint pain; & this more tangible than a vague fear, longing etc. In what way are these intangible experiences less easy to communicate to describe than the ‘simpler’ ones? In what way do we use the phrase: “This experience is difficult to describe.” And can it be even impossible to describe certain experiences?
 
-### [Ms-148](/ms-148/#32v.3) <span class="fac">[32v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/32v.webp)</span>
+### [Ms-148](/ms-148/#32v.3) <span class="fac">[32v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/32v.webp)</span> {.crossed}
 
-Was für einen Sinn hat es zu sagen diese Erfahrung ist nicht beschreibbar? Wir möchten sagen: sie ist zu komplex, zu subtil.
+Was für einen Sinn hat es zu sagen diese <span class="doubt">Erfahrung</span> ist nicht beschreibbar? Wir möchten sagen: sie ist zu komplex, zu subtil.
 
-### [Ms-148](/ms-148/#32v.4) <span class="fac">[32v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/32v.webp)</span>
+### [Ms-148](/ms-148/#32v.4) <span class="fac">[32v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/32v.webp)</span> {.crossed}
 
 “Diese Erfahrung ist nicht mitteilbar, aber _ich_ kenne sie, – weil ich sie habe.”
 
-### [Ms-148](/ms-148/#33r.1) <span class="fac">[33r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/33r.webp)</span>
+### [Ms-148](/ms-148/#33r.1) <span class="fac">[33r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/33r.webp)</span> {.crossed}
 
-“Es gibt die Erfahrung, & die Beschreibung der Erfahrung. – Daher kann es nicht gleichgültig sein, ob der Andere die selbe Erfahrung hat, wie ich, oder nicht; – & daher muß es wenn ich mit mir selbst rede auf diese Erfahrung ankommen. Es muß dabei eine entscheidende Rolle spielen daß ich diese Erfahrung kenne (während ich mit der des Andern nicht direkt vertraut bin).”
+“Es gibt die Erfahrung, & die Beschreibung der Erfahrung. – Daher kann es nicht gleichgültig sein, ob der Andere die selbe Erfahrung hat, wie ich, oder nicht; – & daher muß es wenn ich mit mir selbst rede auf <span class="doubt">diese</span> Erfahrung ankommen. Es muß dabei eine entscheidende Rolle spielen daß ich diese Erfahrung kenne (während ich mit der des Andern nicht direkt vertraut bin).”
 
-### [Ms-148](/ms-148/#33r.2) <span class="fac">[33r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/33r.webp)</span>
+### [Ms-148](/ms-148/#33r.2) <span class="fac">[33r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/33r.webp)</span> {.crossed}
 
 Kann man sagen: “In dem was ich über die Erfahrung des Andern sage, spielt seine Erfahrung (selbst) nicht hinein. In dem was ich über meine Erfahrung sage spielt diese Erfahrung selbst hinein.”? “Ich spreche über meine Erfahrung, sozusagen, in ihrer Anwesenheit”.
 
-### [Ms-148](/ms-148/#33r.3) <span class="fac">[33r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/33r.webp)</span>
+### [Ms-148](/ms-148/#33r.3) <span class="fac">[33r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/33r.webp)</span> {.crossed}
 
 Wie wenn jemand sagen würde: “Es gibt nicht nur die Beschreibung des Tisches sondern auch den Tisch.”
 
-### [Ms-148](/ms-148/#33r.4) <span class="fac">[33r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/33r.webp)</span>
+### [Ms-148](/ms-148/#33r.4) <span class="fac">[33r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/33r.webp)</span> {.crossed}
 
 “Es gibt nicht nur das Wort ‘Zahnschmerz’, es gibt auch such a thing as den Zahnschmerz selbst.”
 
-### [Ms-148](/ms-148/#33v.1) <span class="fac">[33v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/33v.webp)</span>
+### [Ms-148](/ms-148/#33v.1) <span class="fac">[33v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/33v.webp)</span> {.crossed}
 
 Es scheint, daß, da ich etwa eine Erfahrung nicht beschreiben kann, sie aber habe, daß ich sie daher genauer _kennen_ kann, als irgend ein Anderer. Aber was heißt, die Erfahrung kennen, wenn es nicht heißt, sie beschreiben & nicht heißt, sie haben. Gibt es eine _Kenntnis_ der Erfahrung, die wir nicht mitteilen können?
 
-### [Ms-148](/ms-148/#33v.2) <span class="fac">[33v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/33v.webp)</span>
+### [Ms-148](/ms-148/#33v.2) <span class="fac">[33v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/33v.webp)</span> {.crossed}
 
 Hat es Sinn zu sagen “ich kenne diese Erfahrung besser als irgend ein Anderer sie kennen kann”? Gibt es Erfahrungen die der Andere ebensogut kennen kann wie ich & solche, die er nicht so gut kennen kann? Heißt das: er kann diese selbe komplizierte Erfahrung nicht haben? – Es heißt wohl: “Er kann sie haben, aber wir können nie wissen, daß er gerade diese gehabt hat”. Z.B. scheint es als könnten wir sagen: “Wir können in einem Sinn wissen daß er gerade diese einfärbige, glatte, rote Fläche sieht, aber nicht, daß er genau dieses _Flimmern_ sieht.” Weil sich das genaue Gesichtsbild beim Flimmern nicht beschreiben läßt.
 
-### [Ms-148](/ms-148/#33v.3+34r.1) <span class="fac">[33v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/33v.webp),[34r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/34r.webp)</span>
+### [Ms-148](/ms-148/#33v.3+34r.1) <span class="fac">[33v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/33v.webp),[34r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/34r.webp)</span> {.crossed}
 
 Es gibt ja auch den Fall, in dem wir ein Gesichtsbild genauer durch ein gemaltes Bild als durch Worte beschreiben können.
 
-### [Ms-148](/ms-148/#34r.2) <span class="fac">[34r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/34r.webp)</span>
+### [Ms-148](/ms-148/#34r.2) <span class="fac">[34r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/34r.webp)</span> {.crossed}
 
 Wie ist es damit: “Man kann eine Figur genauer mit Hilfe von Maßzahlen als ohne diese beschreiben”.
 
-### [Ms-148](/ms-148/#34r.3) <span class="fac">[34r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/34r.webp)</span>
+### [Ms-148](/ms-148/#34r.3) <span class="fac">[34r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/34r.webp)</span> {.crossed}
 
 Aber die Erfahrung, die ich _habe_ scheint eine Beschreibung dieser Erfahrung, im gewissen Sinne, zu ersetzen. “Sie ist ihre eigene Beschreibung”.
 
-### [Ms-148](/ms-148/#34r.4) <span class="fac">[34r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/34r.webp)</span>
+### [Ms-148](/ms-148/#34r.4) <span class="fac">[34r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/34r.webp)</span> {.crossed}
 
-Vermischen wir hier nicht zwei Dinge: die Zusammengesetztheit der Erfahrung &, was man ihren ursprünglichen Geschmack nennen könnte? Ihre eigentliche natürliche Farbe?
+Vermischen wir hier nicht zwei Dinge: die Zusammengesetztheit der Erfahrung &, was man ihren ursprünglichen <span class="doubt">Geschmack</span> nennen könnte? Ihre eigentliche natürliche Farbe?
 
-### [Ms-148](/ms-148/#34r.5) <span class="fac">[34r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/34r.webp)</span>
+### [Ms-148](/ms-148/#34r.5) <span class="fac">[34r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/34r.webp)</span> {.crossed}
 
-Es ist die Auffassung, daß von der ursprünglichen Erfahrung nur ein Teil bei der Mitteilung erhalten bleibt, & etwas anderes von ihr verloren geht. Nämlich eben ‘ihr timbre’, oder wie man es nennen möchte. Es kommt einem hier so vor als könnte man, sozusagen nur die farblose Zeichnung vermitteln & der Andere setzte in sie _seine_ Farben ein. Aber das ist natürlich (eine) Täuschung.
+Es ist die Auffassung, daß von der ursprünglichen Erfahrung nur ein Teil bei der Mitteilung erhalten bleibt, & etwas anderes von ihr verloren geht. Nämlich eben ‘ihr timbre’, oder wie man es nennen möchte. Es kommt einem hier so vor als könnte man, sozusagen nur die farblose Zeichnung vermitteln & der Andere setzte in sie _seine_ Farben ein. Aber das ist natürlich (<span class="doubt">eine</span>) Täuschung.
 
-### [Ms-148](/ms-148/#34r.6+34v.1) <span class="fac">[34r\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/34r.webp),[34v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/34v.webp)</span>
+### [Ms-148](/ms-148/#34r.6+34v.1) <span class="fac">[34r\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/34r.webp),[34v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/34v.webp)</span> {.crossed}
 
-Aber können wir nicht wirklich sagen, wir hätten in dem Andern durch unsere Beschreibung ein Bild hervorgebracht aber wir können nicht wissen ob dieses Bild nun genau das gleiche ist, wie das unsere? Denken wir hier an den Gebrauch des Wortes “gleich” in solchen Sätzen wie: “Diese Kreise sind dem Augenschein nach ganz gleich.”
+Aber können wir nicht wirklich sagen, wir hätten in dem Andern durch unsere Beschreibung ein Bild hervorgebracht aber wir können nicht wissen ob dieses Bild nun genau das gleiche ist, wie das unsere? Denken wir hier an den Gebrauch des Wortes “gleich” in solchen Sätzen wie: “Diese Kreise sind dem <span class="doubt">Augenschein</span> nach ganz gleich.”
 
-### [Ms-148](/ms-148/#34v.2) <span class="fac">[34v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/34v.webp)</span>
+### [Ms-148](/ms-148/#34v.2) <span class="fac">[34v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/34v.webp)</span> {.crossed}
 
 Hierher gehört auch, daß wir gewöhnlich unser Gesichtsbild nicht als etwas in uns empfinden wie etwa einen Schmerz im Auge daß wir aber wenn wir philosophieren geneigt sind diesem Bild gemäß zu denken.
 
-### [Ms-148](/ms-148/#34v.3) <span class="fac">[34v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/34v.webp)</span>
+### [Ms-148](/ms-148/#34v.3) <span class="fac">[34v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/34v.webp)</span> {.crossed}
 
 The ‘if-sensation’. Compare with the ‘table-sensation’. There is the question “What's the table-sensation like” & the answer is a picture of a table. In what sense is the if-sensation analogous to the table-sensation? Is there a description of this sensation & _what do we call a description of it_. Putting the gestures instead of the sensation means just giving the nearest rough description there is of the Experience.
 
-### [Ms-148](/ms-148/#34v.4+35r.1+35v.1+36r.1+36v.1) <span class="fac">[34v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/34v.webp),[35r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/35r.webp),[35v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/35v.webp),[36r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/36r.webp),[36v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/36v.webp)</span>
+### [Ms-148](/ms-148/#34v.4+35r.1+35v.1+36r.1+36v.1) <span class="fac">[34v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/34v.webp),[35r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/35r.webp),[35v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/35v.webp),[36r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/36r.webp),[36v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/36v.webp)</span> {.crossed}
 
 Example
 
@@ -356,7 +356,7 @@ Example
 
  α) We should say this question was decided if he arose from his grave & we then made the experiment with him. Or his ghost appeared to us in a spiritualist séance & told us that he has a certain experience.
 
- β) We don't accept any evidence. But what if we didn't accept the evidence in 5) either & said (something like) “We can't be sure that he is the identical man who was trained in the room”, or: “he is the identical man but we can't know whether he _would have_ behaved like this in the past time when he was trained”.
+ β) We don't accept any evidence. But what if we didn't accept the evidence in 5) either & said <span class="doubt">(something like)</span> “We can't be sure that he is the identical man who was trained in the room”, or: “he is the identical man but we can't know whether he _would have_ behaved like this in the past time when he was trained”.
 
 7) We introduce a new notation for the expression “If P happens then always (as a rule) Q happens. P didn't happen this time & Q didn't happen.” We say instead: “If P had happened Q would have happened”. E.g. “If the gunpowder is dry under these circumstances a spark of this strength explodes it. It wouldn't dry this time & under the same circumstances didn't explode.” We say instead “If the gunpowder had been dry this time it would have exploded”. The point of this notation is that it nears the form of this preposition very much to the form: “The gunpowder was dry this time so it exploded”. I mean the new form doesn't stress the fact that it did not explode but, we might say, paints a vivid picture of it exploding this time. We could imagine two forms of expression in a picture language corresponding to the two kinds of notations in the word language. The second notation will be particularly appropriate e.g. if we wish to give a person a shock by making him vividly imagine that which would have happened, stressing only slightly that it didn't happen.
 
@@ -368,23 +368,17 @@ Example
 
 We must be clear that our examples are not preparations to the analysis of the actual meaning of the expression so & so (Nicod) but giving them effects that “analysis”.
 
-11) Have we now shown that to say in 5 “We can't know whether he would have behaved …” makes no sense? We should say the sentence under these circumstances has lost its point which it would have had under other circumstances but this doesn't mean that we can't give it another point.
+11) Have we now shown that to say in 5 “We can't know whether he would have behaved …” makes no sense? We should say the sentence under these circumstances has lost <span class="doubt">its</span> point which it would have had under other circumstances but this doesn't mean that we can't give it another point.
 
-10) We say “We can't know whether this spark would have been sufficient to ignite that mixture; because we can't reproduce the exact mixture not having the exact ingredients or not having a balance to weigh them etc. etc.” But suppose we could reproduce all the circumstances & someone said “we can't know whether it would have exploded” as we can't know whether _under these circumstances_ it would have exploded _then_.” This answer would set our head whirling. We should feel he wasn't playing the same game with that expression as we do. We should be inclined to say “This makes no sense!” And this means that we are at a loss not knowing what reasoning, what actions go with this expression. Moreover we believe that he made up a sentence analogous to sentences used in certain language games not noticing that he took the _point_ away. In which case do we say that a sentence has a point? That comes to asking in which case do we call something a language game. I can only answer. Look at the family of language games & that will show you whatever can be shown about the matter.
+10) We say “We can't know whether this spark would have been sufficient to ignite that mixture; because we can't reproduce the exact mixture not having the exact ingredients or not having a balance to weigh them etc. etc.” But suppose we could reproduce all the circumstances & someone said “we can't know whether it would have exploded” as we can't know whether _under these circumstances_ it would have exploded _then_.” This answer would set our head whirling. We should feel he wasn't playing the same game with that expression as we do. We should be inclined to say “This makes no sense!” And this means that we are at a loss not knowing what reasoning, what actions go with this expression. Moreover we believe that he made up a sentence analogous to sentences used in certain language games not noticing that he took the _point_ away. In which case do we say that a sentence has a point? That comes to asking in which case do we call something a language game. I can only answer. Look at the family of language games & that will show you whatever can be <span class="doubt">shown</span> about the matter.
 
-### [Ms-148](/ms-148/#36v.2+37r.1) <span class="fac">[36v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/36v.webp),[37r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/37r.webp)</span>
+### [Ms-148](/ms-148/#36v.2+37r.1) <span class="fac">[36v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/36v.webp),[37r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/37r.webp)</span> {.crossed}
 
-<img class="graphic graphic-inline" src="../graphics/148,37r.svg" alt="" style="width:6.600em;height:0.900em;float:right;margin-left:0.9em;margin-bottom:0.3em"> 12\) (The private visual image.) B is trained to describe his afterimage when he has looked say into a bright red light. He is made to look into the light, & then to shut his eyes & he is then asked “What do you see?”. This question before was put to him only if he looked at physical objects. We suppose he reacts by a description of what he sees with closed eyes. – But halt! This description of the training seems wrong for what if I had had to describe my own, not B's, training. Would I then also have said: “I reacted to the question by …” & not rather: “When I had closed my eyes I saw an image & described it”. If I say “I saw an image & described it I say this as opposed to the case where I gave a description without seeing an image. (I might have lied or not.) Now we could of course also distinguish these cases if B describes an afterimage. But we don't wish to consider now cases in which the mechanism of lying plays any part. For if you say “I always know whether I am lying but not whether the other person is”, I say: in the case I'm considering I can't be said to _know_ that I'm not lying, or let us say not saying the untruth, because the dilemma saying the truth or the untruth is in this case unknown to me. Remember that when I'm asked “what do you see here” I don't always ask myself: “Now shall I say the truth or something else?” If you say “but surely if you in fact speak the truth then you did see something & you saw what you said you saw” I answer: How can I know that I see what I say I see? Do I have a criterion or use one for the colour I see actually being red?
+<img class="graphic graphic-inline" src="../graphics/148,37r.svg" alt="" style="width:6.600em;height:0.900em;float:right;margin-left:0.9em;margin-bottom:0.3em"> 12\) (The private visual image.) B is trained to describe his afterimage when he has looked say into a bright red light. He is made to look into the light, & then to shut his eyes & he is then asked “What do you see?”. This question before was put to him only if he looked at physical objects. We suppose he reacts by a description of what he sees with closed eyes. – But halt! This description of the training seems wrong for what if I had had to describe my own, not B's, training. Would I then also have said: “I reacted to the question by …” & not rather: “When I had closed my eyes I saw an image & described it”. If I say “I saw an image & described it I say this as opposed to the case where I gave a description without seeing an image. (I might have lied or <span class="doubt">not</span>.) Now we could of course also distinguish these cases if B describes an afterimage. But we don't wish to consider now cases in which the mechanism of lying plays any part. For if you say “I always know whether I am lying but not whether the other person is”, I say: in the case I'm considering I can't be said to _know_ that I'm not lying, or let us say not saying the untruth, because the dilemma saying the truth or the untruth is in this case unknown to me. Remember that when I'm asked “what do you see here” I don't always ask myself: “Now shall I say the truth or something else?” If you say “but surely if you in fact speak the truth then you did see something & you saw what you said you saw” I answer: How can I know that I see what I say I see? Do I have a criterion or use one for the colour I see actually being red?
 
 ### [Ms-148](/ms-148/#37v.1+38r.1) <span class="fac">[37v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/37v.webp),[38r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/38r.webp)</span>
 
-13) We imagine that the expression “I can't see what you see” has been given sense by explaining it to mean: “I can't see what you see being in a different position relative to the object we are looking at”, or “ … having not as good eyes as you”, or “ … having found as in … that B sees something which we don't though we look at the same Object.” etc. I can't see your afterimage might be explained to mean I can't see what you see if I close my eyes meaning you say you see a red circle, I see a yellow one.
-
-14) Identity of physical objects, of shapes, colours, dreams, toothache.
-
-15) (The object we see) The physical Object & its appearance. Form of expression: different views of the same physical object are different objects seen. We ask “What do you see” & he can either answer “a chair”, or „this” (& draw the particular view of the chair). So we are now inclined to say that each man sees a different object & one which no other person sees, for even if they look at the same chair from the same spot it may appear different to them & the objects before the other mind's eye I can't look at.
-
-16) (I can't know whether he sees anything at all or only behaves as I do when I see something.) There seems to be an undoubted asymmetry in the use of the word “to see” (& all words relating to personal experience). One can state this in the way that “I know when I see something by just seeing it, without hearing what I say or observing the rest of my behaviour whereas I know _that_ he sees & _what_ he sees only by observing his behaviour, i.e. indirectly”.
+There seems to be an undoubted asymmetry in the use of the word “to see” (& all words relating to personal experience). One can state this in the way that “I know when I see something by just seeing it, without hearing what I say or observing the rest of my behaviour whereas I know _that_ he sees & _what_ he sees only by observing his behaviour, i.e. indirectly”.
 
  a) There is a mistake in this arg: “I know what I see because I see it”. What does it mean to know that.
 
@@ -394,91 +388,91 @@ We must be clear that our examples are not preparations to the analysis of the a
 
 ### [Ms-148](/ms-148/#38r.2+38v.1) <span class="fac">[38r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/38r.webp),[38v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/38v.webp)</span>
 
-Does the person who has not learnt language know that he sees red but can't express it? – Or should we say: “he knows what he sees but can't express it”? – So besides seeing it he also knows what he sees? Imagine we described a totally different experiment; say this, that I sting someone with a needle & observe whether he cries out or not. Then surely it would interest us if the subject whenever we stung him saw, say, a red circle. And we would distinguish the case when he cried out & saw a circle from the case when he cried out & didn't see one. This case is quite straightforward & there is no problem about it.
+Or should we say: “he knows what he sees but can't express it”? – So besides seeing it he also knows what he sees? Imagine we described a totally different experiment; say this, that I sting someone with a needle & observe whether he cries out or not. And we would distinguish the case when he cried out & saw a circle from the case when he cried out & didn't see one. This case is quite straightforward & there is no problem about it.
 
-### [Ms-148](/ms-148/#38v.2) <span class="fac">[38v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/38v.webp)</span>
+### [Ms-148](/ms-148/#38v.2) <span class="fac">[38v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/38v.webp)</span> {.crossed}
 
 If I say “I tell myself that I see red, I tell myself what I see” it seems that after having told myself I now know better what I see, am better acquainted with it, than before. (Now in a sense this may be so …)
 
-### [Ms-148](/ms-148/#38v.3) <span class="fac">[38v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/38v.webp)</span>
+### [Ms-148](/ms-148/#38v.3) <span class="fac">[38v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/38v.webp)</span> {.crossed}
 
-“When he asked me what colours I saw, I guessed what he meant & told him.”
+“When he asked me what colours I saw, I guessed what he <span class="doubt">meant</span> & told him.”
 
-### [Ms-148](/ms-148/#38v.4) <span class="fac">[38v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/38v.webp)</span>
+### [Ms-148](/ms-148/#38v.4) <span class="fac">[38v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/38v.webp)</span> {.crossed}
 
 “It is not enough to distinguish between the cases in which B or I say that I see red & do see red & the case in which I say this but don't see red; but we must distinguish between the cases in which I see red, say I see red & mean to describe what I see & the cases in which I don't mean this.
 
-### [Ms-148](/ms-148/#39r.1) <span class="fac">[39r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/39r.webp)</span>
+### [Ms-148](/ms-148/#39r.1) <span class="fac">[39r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/39r.webp)</span> {.crossed}
 
 Consider the case in which I don't say what I see in words but by pointing to a sample. Here again I distinguish now between the cases in which I ‘just react by pointing’ & the case in which I _see_ & point.
 
-### [Ms-148](/ms-148/#39r.2) <span class="fac">[39r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/39r.webp)</span>
+### [Ms-148](/ms-148/#39r.2) <span class="fac">[39r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/39r.webp)</span> {.crossed}
 
 Now suppose I asked: “how do I know that I see & that I see red? “I.e. how do I know that I do what you call seeing (& seeing red)?” For we use the word ‘seeing’ & ‘red’ between us.
 
-### [Ms-148](/ms-148/#39r.3) <span class="fac">[39r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/39r.webp)</span>
+### [Ms-148](/ms-148/#39r.3) <span class="fac">[39r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/39r.webp)</span> {.crossed}
 
 Don't you say: “In order to be a description of our personal experience _what we say_ must not just be our reaction but must be _justified_”? But does the justification need another justification?
 
-### [Ms-148](/ms-148/#39r.4) <span class="fac">[39r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/39r.webp)</span>
+### [Ms-148](/ms-148/#39r.4) <span class="fac">[39r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/39r.webp)</span> {.crossed}
 
 Suppose, we play the game 2) & B calls out the word “red”. Suppose A now asks B: “do you only say ‘red’ or did you really see it?”.
 
-### [Ms-148](/ms-148/#39r.5+39v.1) <span class="fac">[39r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/39r.webp),[39v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/39v.webp)</span>
+### [Ms-148](/ms-148/#39r.5+39v.1) <span class="fac">[39r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/39r.webp),[39v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/39v.webp)</span> {.crossed}
 
 “Surely there are two phenomena: one, just speaking, the other, seeing & speaking accordingly.” Answer: Certainly we speak of these two cases but we shall here have to show how these expressions are used; or, in other words, how they are taught. For the mere fact that we possess a picture of them does not help us as we must describe in what way this picture is used. More especially as we are inclined to assume a use different from the actual one. We have therefore to explain under what conditions we say: “I say ‘red’ but don't see red” or “I say ‘red’ & see red”, or “I said ‘red’ but didn't see red” etc. etc.. Imagine that saying red was often followed by some agreeable event. We found that the child enjoyed that event & often instead of ‘green’ said ‘red’. We would use this reaction to play another language game with the child. We would say “you cheat, it's red”. Now again we are dependent upon the subsequent reaction of the child. Such games are actually played with children: Telling a person the untruth & enjoying his surprise at finding out what really happened.
 
-### [Ms-148](/ms-148/#39v.2+40r.1) <span class="fac">[39v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/39v.webp),[40r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/40r.webp)</span>
+### [Ms-148](/ms-148/#39v.2+40r.1) <span class="fac">[39v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/39v.webp),[40r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/40r.webp)</span> {.crossed}
 
-But couldn't we imagine some kind of perversity in a child which made it say red when it saw green & vice versa & at the same time this not being discovered because it happened to see red in those cases when we say green? But if here we talk of perversity we could also assume that we all were perverse. For how are we or B ever to find out that he is perverse? The idea is, that he finds out (& we do) when later on he learns how the word ‘perverse’ is used & then he remembers that he was that way all along. Imagine this case: The child looks at the lights: says the name of the right colour to himself in an aside & then loud the wrong word. It chuckles while doing so. This is, one may say, a rudimentary form of cheating. One might even say: “This child is going to be a liar”. But if it had not said the aside but only imagined itself pointing to one colour on the chart & then said the wrong word, – was this cheating too? Can a child cheat like a banker without the knowledge of the banker?
+But couldn't we imagine some kind of perversity in a child which made it say red when it saw green & vice versa & at the same time this not being discovered because it happened to see red in those cases when we say green? But if here we talk of perversity we could also assume that we all were perverse. For how are we or B ever to find out that he is perverse? The idea is, that he finds out (& we do) when later on he learns how the word ‘perverse’ is used & then he remembers that he was that way all along. Imagine this case: The child looks at the lights: says the name of the right colour to himself in an aside & then loud the wrong word. It chuckles while doing so. This is, one may say, a <span class="doubt">rudimentary</span> form of cheating. One might even say: “This child is going to be a liar”. But if it had not said the aside but only imagined itself pointing to one colour on the chart & then said the wrong word, – was this cheating too? Can a child cheat like a banker without the knowledge of the banker?
 
 ### [Ms-148](/ms-148/#40r.2) <span class="fac">[40r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/40r.webp)</span> {.crossed}
 
 “I can assure you that before when I said ‘I see red’ I saw black.”
 
-### [Ms-148](/ms-148/#40v.1) <span class="fac">[40v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/40v.webp)</span>
+### [Ms-148](/ms-148/#40v.1) <span class="fac">[40v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/40v.webp)</span> {.crossed}
 
 “He tells us his private experience, that experience which nobody but he knows anything about”.
 
-### [Ms-148](/ms-148/#40v.2) <span class="fac">[40v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/40v.webp)</span>
+### [Ms-148](/ms-148/#40v.2) <span class="fac">[40v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/40v.webp)</span> {.crossed}
 
 “Surely his memory is worth more than our direct criteria, as only he could know what he saw.”
 
-### [Ms-148](/ms-148/#40v.3) <span class="fac">[40v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/40v.webp)</span>
+### [Ms-148](/ms-148/#40v.3) <span class="fac">[40v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/40v.webp)</span> {.crossed}
 
-But let us see;– We sometimes say outside philosophy such things as “of course only he knows how he feels” or “I can't know what you feel”. Now how do we apply such a statement? Mostly it is an expression of helplessness like “I don't know what to do”. But this helplessness is not due to an unfortunate metaphysical fact, ‘the privacy of personal experience’, or it would worry us always. Our expression is comparable to this: “What's done can't be undone!”.
+But let us see;– We sometimes say outside philosophy such things as “of <span class="doubt">course</span> only he knows how he feels” or “I can't know what you feel”. Now how do we apply such a statement? Mostly it is an expression of helplessness like “I don't know what to do”. But this helplessness is not due to an unfortunate metaphysical fact, ‘the privacy of personal experience’, or it would worry us always. Our expression is comparable to this: “What's done can't be undone!”.
 
-### [Ms-148](/ms-148/#40v.4) <span class="fac">[40v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/40v.webp)</span>
+### [Ms-148](/ms-148/#40v.4) <span class="fac">[40v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/40v.webp)</span> {.crossed}
 
 We also say to the Doctor “Surely I must know whether I have pains or not!” How do we use this statement?
 
-### [Ms-148](/ms-148/#40v.5+41r.1) <span class="fac">[40v\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/40v.webp),[41r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/41r.webp)</span>
+### [Ms-148](/ms-148/#40v.5+41r.1) <span class="fac">[40v\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/40v.webp),[41r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/41r.webp)</span> {.crossed}
 
 “All right if we can't talk in this way about someone else I can certainly say of myself that _I_ either saw red at that time or didn't. I may not remember now, but at the time I saw one thing or the other!” This is like saying “one of these two pictures must have fitted”. And my answer is not that perhaps neither of them fits but that I'm not yet clear about what ‘fitting’ in this case means.
 
-### [Ms-148](/ms-148/#41r.2) <span class="fac">[41r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/41r.webp)</span>
+### [Ms-148](/ms-148/#41r.2) <span class="fac">[41r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/41r.webp)</span> {.crossed}
 
 Now is it the same case or are these different cases: A blind man sees everything just as we do but he acts as a blind man does & on the other hand he sees nothing & acts as a blind man does. At first sight we should say: here we have obviously two clearly different cases although we admit that we can't know which we have before us. I should say: We obviously use two different pictures which one could describe like this: …. But we use the pictures in such a way that the two games ‘come to the same’.
 
-### [Ms-148](/ms-148/#41r.3) <span class="fac">[41r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/41r.webp)</span>
+### [Ms-148](/ms-148/#41r.3) <span class="fac">[41r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/41r.webp)</span> {.crossed}
 
 By the way, – would you say that he surely knew that he was blind if he was so? Why do you feel more reluctant about this statement?
 
-### [Ms-148](/ms-148/#41v.1) <span class="fac">[41v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/41v.webp)</span>
+### [Ms-148](/ms-148/#41v.1) <span class="fac">[41v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/41v.webp)</span> {.crossed}
 
 “Surely he knew that he saw red but he couldn't say so!” – Does that mean “Surely he knew that he saw the colour which we call ‘red’ …” – or would you say it means “he knew that he saw _this_ colour” (pointing to a red patch). But did he while he knew it point to this patch?
 
-### [Ms-148](/ms-148/#41v.2) <span class="fac">[41v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/41v.webp)</span>
+### [Ms-148](/ms-148/#41v.2) <span class="fac">[41v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/41v.webp)</span> {.crossed}
 
 Use of: “He knows what colour he sees”. “I knew what colour I saw” etc.
 
-### [Ms-148](/ms-148/#41v.3) <span class="fac">[41v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/41v.webp)</span>
+### [Ms-148](/ms-148/#41v.3) <span class="fac">[41v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/41v.webp)</span> {.crossed}
 
 “Nachdunkeln der Erinnerung” does this expression make sense & in what cases.
 
 And isn't on the other hand the picture which we use quite clear in all cases?
 
-### [Ms-148](/ms-148/#41v.4) <span class="fac">[41v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/41v.webp)</span>
+### [Ms-148](/ms-148/#41v.4) <span class="fac">[41v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/41v.webp)</span> {.crossed}
 
 The case of old people usually having memories of the time in which they learnt to speak & understand speech:
 
@@ -486,111 +480,111 @@ a) They say or paint that such & such things have happened although other recor
 
 b) The memories agree with the records. Only in this case shall we say that they remember ….
 
-### [Ms-148](/ms-148/#41v.5+42r.1) <span class="fac">[41v\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/41v.webp),[42r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/42r.webp)</span>
+### [Ms-148](/ms-148/#41v.5+42r.1) <span class="fac">[41v\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/41v.webp),[42r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/42r.webp)</span> {.crossed}
 
 Suppose they paint the scenes they say they remember & paint the faces very dark;– shall we say that they saw them that dark or that the colour had become darker in their memory?
 
-### [Ms-148](/ms-148/#42r.2) <span class="fac">[42r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/42r.webp)</span>
+### [Ms-148](/ms-148/#42r.2) <span class="fac">[42r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/42r.webp)</span> {.crossed}
 
 How do we know what colour a person sees? By the sample he points to? And how do we know what relation the sample is meant to have to the original? Now are we to say “we never know …”? Or had we better cut these “we never know …” out of our language & consider how as a matter of fact we are wont to use the word “to know”?
 
-### [Ms-148](/ms-148/#42r.3) <span class="fac">[42r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/42r.webp)</span>
+### [Ms-148](/ms-148/#42r.3) <span class="fac">[42r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/42r.webp)</span> {.crossed}
 
 What if someone asked: “How do I know that what I call seeing red is not an _entirely_ different experience every time & that I am not deluded into thinking that it is the same or nearly the same?”? Here again the answer “I can't know & the subsequent removal of the question”.
 
-### [Ms-148](/ms-148/#42r.4) <span class="fac">[42r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/42r.webp)</span>
+### [Ms-148](/ms-148/#42r.4) <span class="fac">[42r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/42r.webp)</span> {.crossed}
 
 Is it ever true that when I call a colour ‘red’ I serve myself of memory??
 
-### [Ms-148](/ms-148/#42r.5+42v.1) <span class="fac">[42r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/42r.webp),[42v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/42v.webp)</span>
+### [Ms-148](/ms-148/#42r.5+42v.1) <span class="fac">[42r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/42r.webp),[42v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/42v.webp)</span> {.crossed}
 
 To use the memory of what happened when we were taught language is all right as long as we don't think that this memory teaches us something essentially private.
 
-### [Ms-148](/ms-148/#42v.2) <span class="fac">[42v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/42v.webp)</span>
+### [Ms-148](/ms-148/#42v.2) <span class="fac">[42v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/42v.webp)</span> {.crossed}
 
 “A rod has one length or another how ever we find it out.” Here again the picture <img class="graphic graphic-inline" src="../graphics/148,42v.svg" alt="" style="width:3.224em;height:1.991em;vertical-align:-0.640em;margin:-0.165em 0 -0.105em">.
 
-### [Ms-148](/ms-148/#42v.3) <span class="fac">[42v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/42v.webp)</span>
+### [Ms-148](/ms-148/#42v.3) <span class="fac">[42v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/42v.webp)</span> {.crossed}
 
 “Though he can't say what it is he sees while he is learning № 1, he'll tell us afterwards what he saw. We mix this case up with the one: “When his gag will have been removed he'll tell us what he saw”.
 
-### [Ms-148](/ms-148/#42v.4) <span class="fac">[42v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/42v.webp)</span>
+### [Ms-148](/ms-148/#42v.4) <span class="fac">[42v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/42v.webp)</span> {.crossed}
 
 What does it mean ‘to tell someone what one sees’? Or (perhaps), ‘to show someone what one sees’?
 
-### [Ms-148](/ms-148/#42v.5) <span class="fac">[42v\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/42v.webp)</span>
+### [Ms-148](/ms-148/#42v.5) <span class="fac">[42v\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/42v.webp)</span> {.crossed}
 
 When we say “he'll tell us what he saw” we have an idea that then we'll know what he _really_ saw in a direct way (“at least if he isn't lying”).
 
-### [Ms-148](/ms-148/#42v.6) <span class="fac">[42v\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/42v.webp)</span>
+### [Ms-148](/ms-148/#42v.6) <span class="fac">[42v\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/42v.webp)</span> {.crossed}
 
 “He is in a better position to say what he sees than we are.” – That depends. –
 
-### [Ms-148](/ms-148/#42v.7+43r.1) <span class="fac">[42v\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/42v.webp),[43r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/43r.webp)</span>
+### [Ms-148](/ms-148/#42v.7+43r.1) <span class="fac">[42v\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/42v.webp),[43r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/43r.webp)</span> {.crossed}
 
 If we say “he'll tell us what he saw”, it is as though he would now make a use of language which we had never taught him.
 
-### [Ms-148](/ms-148/#43r.2) <span class="fac">[43r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/43r.webp)</span>
+### [Ms-148](/ms-148/#43r.2) <span class="fac">[43r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/43r.webp)</span> {.crossed}
 
 It is as if now we got an _insight_ into something which before we had only seen from the outside.
 
-### [Ms-148](/ms-148/#43r.3) <span class="fac">[43r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/43r.webp)</span>
+### [Ms-148](/ms-148/#43r.3) <span class="fac">[43r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/43r.webp)</span> {.crossed}
 
 Inside & outside!
 
-### [Ms-148](/ms-148/#43r.4) <span class="fac">[43r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/43r.webp)</span>
+### [Ms-148](/ms-148/#43r.4) <span class="fac">[43r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/43r.webp)</span> {.crossed}
 
 “Our teaching connects the word ‘red’ (or is meant to connect it) with a particular impression of his (a private impression an impression in him). He then communicates this impression– indirectly, of course– through the medium of speech.”
 
-### [Ms-148](/ms-148/#43r.5) <span class="fac">[43r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/43r.webp)</span>
+### [Ms-148](/ms-148/#43r.5) <span class="fac">[43r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/43r.webp)</span> {.crossed}
 
 Where is our idea of “direct & indirect communication” taken from?
 
-### [Ms-148](/ms-148/#43r.6) <span class="fac">[43r\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/43r.webp)</span>
+### [Ms-148](/ms-148/#43r.6) <span class="fac">[43r\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/43r.webp)</span> {.crossed}
 
 How, if we said, as we sometimes might be inclined: “We can only hope that this– indirect way of communication really succeeds”.
 
-### [Ms-148](/ms-148/#43r.7) <span class="fac">[43r\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/43r.webp)</span>
+### [Ms-148](/ms-148/#43r.7) <span class="fac">[43r\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/43r.webp)</span> {.crossed}
 
 We so long see the facts about the usage of our words crookedly as long as we are still tempted here to talk of direct & indirect.
 
-### [Ms-148](/ms-148/#43r.8+43v.1) <span class="fac">[43r\[8\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/43r.webp),[43v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/43v.webp)</span>
+### [Ms-148](/ms-148/#43r.8+43v.1) <span class="fac">[43r\[8\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/43r.webp),[43v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/43v.webp)</span> {.crossed}
 
-As long as you use the picture indirect-direct in this case you can't trust yourself about judging the grammatical situation rightly otherwise.
+As long as you use the picture indirect-direct in this case you can't trust yourself about judging the grammatical situation rightly <span class="doubt">otherwise</span>.
 
-### [Ms-148](/ms-148/#43v.2) <span class="fac">[43v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/43v.webp)</span>
+### [Ms-148](/ms-148/#43v.2) <span class="fac">[43v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/43v.webp)</span> {.crossed}
 
-Is telling what one sees something like turning one's inside out? And learning to say what one sees, learning to let others see inside us?
+Is telling what one sees <span class="doubt">something like</span> turning one's inside out? And learning to say what one sees, learning to let others see inside us?
 
-### [Ms-148](/ms-148/#43v.3) <span class="fac">[43v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/43v.webp)</span>
+### [Ms-148](/ms-148/#43v.3) <span class="fac">[43v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/43v.webp)</span> {.crossed}
 
 “We teach him to make us see what he sees”. He seems in an indirect way to show us _the object_ which he sees, the object which is before his mind's eye. “We can't look at it, it is in him.”
 
-### [Ms-148](/ms-148/#43v.4) <span class="fac">[43v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/43v.webp)</span>
+### [Ms-148](/ms-148/#43v.4) <span class="fac">[43v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/43v.webp)</span> {.crossed}
 
 The idea of the private _object_ of vision. Appearance, sense-datum.
 
-### [Ms-148](/ms-148/#43v.5) <span class="fac">[43v\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/43v.webp)</span>
+### [Ms-148](/ms-148/#43v.5) <span class="fac">[43v\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/43v.webp)</span> {.crossed}
 
 The visual field. (Not to be confused with visual space.)
 
-### [Ms-148](/ms-148/#43v.6) <span class="fac">[43v\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/43v.webp)</span>
+### [Ms-148](/ms-148/#43v.6) <span class="fac">[43v\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/43v.webp)</span> {.crossed}
 
 Telling someone what one sees seems like showing him, if indirectly, the object which is before one's mind's eye.
 
-### [Ms-148](/ms-148/#43v.7+44r.1) <span class="fac">[43v\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/43v.webp),[44r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/44r.webp)</span>
+### [Ms-148](/ms-148/#43v.7+44r.1) <span class="fac">[43v\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/43v.webp),[44r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/44r.webp)</span> {.crossed}
 
 The idea of the object before one's mind's eye is (firmly) tied up with the idea of a comparison of such objects in different persons compared to which the comparison really used is an indirect one.
 
-### [Ms-148](/ms-148/#44r.2) <span class="fac">[44r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/44r.webp)</span>
+### [Ms-148](/ms-148/#44r.2) <span class="fac">[44r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/44r.webp)</span> {.crossed}
 
 Whence the idea of the privacy of sensedata?
 
-### [Ms-148](/ms-148/#44r.3) <span class="fac">[44r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/44r.webp)</span>
+### [Ms-148](/ms-148/#44r.3) <span class="fac">[44r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/44r.webp)</span> {.crossed}
 
 “But do you really wish to say that they are not private that one person can see the picture before the other person's eye?”
 
-### [Ms-148](/ms-148/#44r.4) <span class="fac">[44r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/44r.webp)</span>
+### [Ms-148](/ms-148/#44r.4) <span class="fac">[44r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/44r.webp)</span> {.crossed}
 
 Surely you wouldn't think that _telling_ someone what one sees is a more direct way of communicating than showing him by pointing to a sample!
 
@@ -598,21 +592,21 @@ Surely you wouldn't think that _telling_ someone what one sees is a more direct 
 
 “He'll tell us later what it was he saw” means that we'll get to know in a (comparatively) direct & a sure way what he saw as opposed to the guesses we could make before.
 
-### [Ms-148](/ms-148/#44r.6) <span class="fac">[44r\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/44r.webp)</span>
+### [Ms-148](/ms-148/#44r.6) <span class="fac">[44r\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/44r.webp)</span> {.crossed}
 
 We don't realize that the answer he gives us now is only part of a game like № 1 only more complicated.
 
-### [Ms-148](/ms-148/#44v.1) <span class="fac">[44v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/44v.webp)</span>
+### [Ms-148](/ms-148/#44v.1) <span class="fac">[44v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/44v.webp)</span> {.crossed}
 
 We don't deny that he can remember having dreamt so & so before he was born. Denying this to us would be like denying that he can say he remembers having dreamt so & so before he was born. I.e. we don't deny that he can make this move but we say that the move alone or together with all the sensations, feelings etc. he might have while he is making it does not tell us what game it is a move of.
 
 We might e.g. never try to connect up a statement of this sort with anything past (in an other sense). We might treat it as an interesting phenomenon & possibly connect it up with the persons writing in a Freudian way or on the other hand we may look for some phenomena in the brain of the embryo which might be called dreams etc. etc.. Or we may just say: “old people are liable to say such things” & leave it at that.
 
-### [Ms-148](/ms-148/#44v.2+45r.1) <span class="fac">[44v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/44v.webp),[45r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/45r.webp)</span>
+### [Ms-148](/ms-148/#44v.2+45r.1) <span class="fac">[44v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/44v.webp),[45r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/45r.webp)</span> {.crossed}
 
 Suppose now someone remembered that yesterday he called red ‘green’ & vice versa but that this didn't appear as he also saw green what today he sees red & vice versa. Now here is a case in which we might be inclined to say that we learn from him today something about the working of his mind yesterday, that yesterday we judged by the outside while today we are allowed to look at the inside of what happened. It is as though we looked back but now got a glance at something that was closed to us yesterday.
 
-### [Ms-148](/ms-148/#45r.2) <span class="fac">[45r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/45r.webp)</span>
+### [Ms-148](/ms-148/#45r.2) <span class="fac">[45r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/45r.webp)</span> {.crossed}
 
 If I say what it is I see how do I compare what I say with what I see in order to know whether I say the truth? Lying about what I see, you might say, is knowing what I see & saying something else. Supposing I said it just consists of saying to myself ‘this is red’ & aloud ‘this is green’.
 
@@ -628,11 +622,11 @@ Collating what you say & what you see.
 
 Is there always a collating?
 
-### [Ms-148](/ms-148/#45v.1) <span class="fac">[45v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/45v.webp)</span>
+### [Ms-148](/ms-148/#45v.1) <span class="fac">[45v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/45v.webp)</span> {.crossed}
 
 Or could you call it giving a picture of the colour I see if I say the word “red”? Unless it be a picture by its connection with a sample.
 
-### [Ms-148](/ms-148/#45v.2) <span class="fac">[45v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/45v.webp)</span>
+### [Ms-148](/ms-148/#45v.2) <span class="fac">[45v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/45v.webp)</span> {.crossed}
 
 But isn't it giving a picture if I point to a sample?
 
@@ -644,17 +638,17 @@ But isn't it giving a picture if I point to a sample?
 
 We are thinking of a game in which there is an inside in the normal sense.
 
-### [Ms-148](/ms-148/#45v.5) <span class="fac">[45v\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/45v.webp)</span>
+### [Ms-148](/ms-148/#45v.5) <span class="fac">[45v\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/45v.webp)</span> {.crossed}
 
 We must get clear about how the metaphor of revealing (outside & inside) is actually applied by us; otherwise we shall be tempted to look for an inside behind that which in our metaphor is the inside.
 
-### [Ms-148](/ms-148/#45v.6+46r.1) <span class="fac">[45v\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/45v.webp),[46r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/46r.webp)</span>
+### [Ms-148](/ms-148/#45v.6+46r.1) <span class="fac">[45v\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/45v.webp),[46r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/46r.webp)</span> {.crossed}
 
-We are used to describing the case by means of a picture which say contains 3 steps. But when we think about language we forget how this picture is actually applied in practical cases. We then are often tempted to apply it as it wasn't meant originally & are puzzled about a third step in the facts.
+We are used to describing the case by means of a picture which say contains 3 steps. But when we think about language we <span class="doubt">forget</span> how this picture is actually applied in practical cases. We then are often tempted to apply it as it wasn't meant originally & are puzzled about a third step in the facts.
 
-### [Ms-148](/ms-148/#46r.2) <span class="fac">[46r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/46r.webp)</span>
+### [Ms-148](/ms-148/#46r.2) <span class="fac">[46r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/46r.webp)</span> {.crossed}
 
-“I see a particular sense-datum & say a particular thing”. This is all right if I realise the way in which I specify what I see & what I say.
+“I see a particular <span class="doubt">sense-datum</span> & say a particular thing”. This is all right if I realise the way in which I specify what I see & what I say.
 
 ### [Ms-148](/ms-148/#46r.3) <span class="fac">[46r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/46r.webp)</span>
 
@@ -670,9 +664,9 @@ Further we are not inclined to say that only hitherto we have not known the mind
 
 “So if I say ‘he has toothache’ I am supposing that he has what I have if I have toothache.” Suppose I said: “If I say _‘I suppose’_ he has toothache, I am supposing that he has what I have if I have toothache”, – this would be like saying “If I say ‘this cushion is red’ I mean that it has the same colour which the sofa has if it is red”. But this wasn't what I intended to say with the first sentence. I wished to say that talking about his toothache at all was based upon a supposition, a supposition which by its very essence could not be verified.
 
-### [Ms-148](/ms-148/#46v.3) <span class="fac">[46v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/46v.webp)</span>
+### [Ms-148](/ms-148/#46v.3) <span class="fac">[46v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/46v.webp)</span> {.crossed}
 
-But if you look closer you will see that this is an entire misrepresentation of the use of the word “toothache”.
+But if you look closer you will see that this <span class="doubt">is</span> an entire misrepresentation of the use of the word “toothache”.
 
 ### [Ms-148](/ms-148/#47r.1) <span class="fac">[47r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-148/47r.webp)</span>
 
@@ -768,33 +762,33 @@ What if the other person always correctly described what I saw, & imagined, woul
 
 … it wrongly on some occasion? Mustn't I say he was mistaken?” Why should I say this & not rather, he has forgotten the meanings of his words.
 
-### [Ms-149](/ms-149/#1r.2) <span class="fac">[1r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/1r.webp)</span>
+### [Ms-149](/ms-149/#1r.2) <span class="fac">[1r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/1r.webp)</span> {.crossed}
 
 But after all only I can lastly decide whether what he said, is right. “We can't assume that _he_ knows what I see & _I don't!_” We can absolutely do this!
 
-### [Ms-149](/ms-149/#1r.3) <span class="fac">[1r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/1r.webp)</span>
+### [Ms-149](/ms-149/#1r.3) <span class="fac">[1r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/1r.webp)</span> {.crossed}
 
 Can a man doubt whether what he sees is red or green? [Elaborate this]
 
-### [Ms-149](/ms-149/#1r.4) <span class="fac">[1r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/1r.webp)</span>
+### [Ms-149](/ms-149/#1r.4) <span class="fac">[1r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/1r.webp)</span> {.crossed}
 
 “Surely if he knows anything he must know that he sees!” – It is true that the game of “showing or telling what one sees” is one of the most fundamental language games, which means that what we in ordinary life call using language mostly presupposes this game.
 
-### [Ms-149](/ms-149/#1r.5) <span class="fac">[1r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/1r.webp)</span>
+### [Ms-149](/ms-149/#1r.5) <span class="fac">[1r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/1r.webp)</span> {.crossed}
 
 I can for what I see use the impersonal form of description & the fact that I say “for what I see” doesn't say at all that after all this is only a disguised personal description! For I just expressed myself in English.
 
-### [Ms-149](/ms-149/#1v.1) <span class="fac">[1v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/1v.webp)</span>
+### [Ms-149](/ms-149/#1v.1) <span class="fac">[1v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/1v.webp)</span> {.crossed}
 
 Ist ein Würfel ein äußerst regelmäßiger symmetrischer Körper, oder das Unregelmäßige was ich sehe, wenn ich ihn von einer Ecke aus sehe? Was soll ich hervorheben? Soll ich sagen er sei primär unregelmäßig aber man könne ihn als etwas Regelmäßiges unregelmäßig projiziert darstellen, oder er sei primär regelmäßig sei aber unregelmäßig projiziert gesehen?
 
 ![](../graphics/149,1v.svg)
 
-### [Ms-149](/ms-149/#1v.2) <span class="fac">[1v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/1v.webp)</span>
+### [Ms-149](/ms-149/#1v.2) <span class="fac">[1v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/1v.webp)</span> {.crossed}
 
 What's the difference between me being angry and he being angry?
 
-### [Ms-149](/ms-149/#1v.3) <span class="fac">[1v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/1v.webp)</span>
+### [Ms-149](/ms-149/#1v.3) <span class="fac">[1v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/1v.webp)</span> {.crossed}
 
 If I wish to write down my experiences the two experiences that I am angry & that he is angry are absolutely entirely different (although the words used to describe them are very similar.) I might therefore naturally object to this way of expression.
 
@@ -958,7 +952,7 @@ The grammar of ‘seeing red’ connected to the expression of seeing red closer
 
 ### [Ms-149](/ms-149/#6r.4+6v.1+7r.1+7v.1) <span class="fac">[6r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/6r.webp),[6v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/6v.webp),[7r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/7r.webp),[7v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/7v.webp)</span>
 
-“You talk as though one couldn't see a red patch if one can't say that one does; as if seeing something was saying that one sees it”. “Seeing something” of course doesn't mean the same as saying that one sees something but the senses of these expressions are closer related than it might appear to you. We say a blind man does not see anything. But not only do we say so but he too says that he does not see. I don't mean “he agrees with us that he does not see”, “he does not dispute it”, but rather, he too describes the facts in this way having learnt the same language as we have. Now whom do we call blind, what is our criterion for blindness? A certain kind of behaviour. And if the person behaves in that particular way we not only call him blind but teach him to call himself blind. And in _this_ sense his behaviour also determines the meaning of blindness for _him_. But now you will say: “Surely blindness isn't a behaviour; it's clear that a man can behave like a blind man & not be blind. Therefore ‘blindness’ means something different: this behaviour only helps him to understand what we _mean_ by ‘blindness’. The outward circumstances are what both he & we know. Whenever he behaves in a certain way we say that he sees nothing & he notices that a certain private experience of his coincides with all these cases & thereby knows that we mean this experience of his by saying that he sees nothing. The idea is that we teach a person the meaning of expressions relating to personal experiences _indirectly_. – Such an indirect mode of teaching we could imagine as follows. № ) I teach a child the names of colours & a game, say, of bringing objects of a certain colour when the ‘name of the colour’ is called out. I don't however teach him the colournames by pointing to a sample which I & he see saying e.g. the word ‘red’. Instead I have various spectacles each of which when I look through it makes me see the white paper in a different colour. These spectacles are also distinguished by their outside appearance: the one that makes me see red has circular glasses another one elliptical ones etc. We now teach the child in this way that when I see it putting the circular ones on his nose I say the word ‘red’, when the elliptical ones ‘green’ & so forth. This one might call teaching the child the meanings of the colournames in an indirect way because one could here say that I led the child to correlate the word red with something that I didn't see but hoped the child would see if it looked through the circular glasses. And this way is indirect as opposed to the direct way of pointing to a red object etc..
+“You talk as though one couldn't see a red patch if one can't say that one does; as if seeing something was saying that one sees it”. “Seeing something” of course doesn't mean the same as saying that one sees something but the senses of these expressions are closer related than it might appear to you. We say a blind man does not see anything. But not only do we say so but he too says that he does not see. I don't mean “he agrees with us that he does not see”, “he does not dispute it”, but rather, he too describes the facts in this way having learnt the same language as we have. Now whom do we call blind, what is our criterion for blindness? A certain kind of behaviour. And if the person behaves in that particular way we not only call him blind but teach him to call himself blind. And in _this_ sense his behaviour also determines the meaning of blindness for _him_. But now you will say: “Surely blindness isn't a behaviour; it's clear that a man can behave like a blind man & not be blind. Therefore ‘blindness’ means something different: this behaviour only helps him to understand what we _mean_ by ‘blindness’. The outward circumstances are what both he & we know. Whenever he behaves in a certain way we say that he sees nothing & he notices that a certain private experience of his coincides with all these cases & thereby knows that we mean this experience of his by saying that he sees nothing. The idea is that we teach a person the meaning of expressions <span class="doubt">relating to</span> personal experiences _indirectly_. – Such an indirect mode of teaching we could imagine as follows. № ) I teach a child the names of colours & a game, say, of bringing objects of a certain colour when the ‘name of the colour’ is called out. I don't however teach him the colournames by pointing to a sample which I & he see saying e.g. the word ‘red’. Instead I have various spectacles each of which when I look through it makes me see the white paper in a different colour. These spectacles are also distinguished by their outside appearance: the one that makes me see red has circular glasses another one elliptical ones etc. We now teach the child in this way that when I see it putting the circular ones on his nose I say the word ‘red’, when the elliptical ones ‘green’ & so forth. This one might call teaching the child the meanings of the colournames in an indirect way because one could here say that I led the child to correlate the word red with something that I didn't see but hoped the child would see if it looked through the circular glasses. And this way is indirect as opposed to the direct way of pointing to a red object etc..
 
 ### [Ms-149](/ms-149/#7v.2) <span class="fac">[7v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/7v.webp)</span>
 
@@ -966,18 +960,17 @@ The grammar of ‘seeing red’ connected to the expression of seeing red closer
 
 ### [Ms-149](/ms-149/#7v.3+8r.1+8v.1) <span class="fac">[7v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/7v.webp),[8r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/8r.webp),[8v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/8v.webp)</span>
 
-From this it should follow that we sometimes rightly sometimes wrongly teach a man to say that he is blind: For what if he saw all the time but nevertheless behaved exactly like a blind man? – Or should we say: “Nature wouldn't play such a trick on us!”. We can see here that we don't quite understand the real use of the expression “to see something” or “to see nothing”. And what is so misleading to us when we consider this use is the following: We say “Surely we can see something without ever saying or showing that we do & on the other hand we can say that we see so & so without seeing it, therefore seeing is _one_ process & expressing that we see another, & all they have to do with each other is that they sometimes coincide; they have the same connection as being red & being sweet. Sometimes what is red is sweet etc.” Now this is obviously not quite true & not quite false. It seems we somehow look at the use of these words with some prejudice. It is clear that we in our language use the words ‘seeing red’ in such a way that we can say “he sees …, but doesn't show it” on the other hand it is easy to see that we would have no use for these words if their application was severed from the criteria of behaviour, that is to say, to the language game which we play with these words it is, both, essential that the people who play it (should) behave in the particular way we call expressing what they see, & also that sometimes they should more or less or entirely conceal what they see. Balance: The point of the game depends upon what _usually_ happens.
+From this it should follow that we sometimes rightly sometimes wrongly teach a man to say that he is blind: For what if he saw all the time but nevertheless behaved exactly like a blind man? – Or should we say: “Nature wouldn't play such a trick on us!”. Balance: The point of the game depends upon what _usually_ happens.
 
-Point of a game\
-How does he know that he sees red i.e. how does he connect the word ‘red’ with ‘a particular colour’? In fact what does the expression ‘a particular’ here mean. What is the criterion for his connecting it always to the same colour? Is it not often just that he calls it red?
+Point of a game
 
-### [Ms-149](/ms-149/#8v.2) <span class="fac">[8v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/8v.webp)</span>
+### [Ms-149](/ms-149/#8v.2) <span class="fac">[8v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/8v.webp)</span> {.crossed}
 
 But doesn't then the word “seeing red” mean to me a particular process or (mental) event – which surely is utterly different from saying certain words?
 
-### [Ms-149](/ms-149/#8v.3+9r.1) <span class="fac">[8v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/8v.webp),[9r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/9r.webp)</span>
+### [Ms-149](/ms-149/#8v.3+9r.1) <span class="fac">[8v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/8v.webp),[9r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/9r.webp)</span> {.crossed}
 
-In fact if he is to play a language game the possibility of this will depend upon his own & the other people's reactions. The game depends upon the agreement of these reactions i.e. they must describe the same things ‘red’. “But if he speaks to himself surely this is different. For then he needn't consult other people's reactions & he just gives the name ‘red’ now to _the same colour_ to which he gave it on a previous occasion. But how does he know that it is the _same colour_. Does he also recognize the sameness of colour as what he used to call sameness of colour & so on ad inf.? It is quite true he uses, in agreement with ordinary use, the word ‘red’ & the same colour such that he would not say that he saw now the colour he had seen before that that colour is red but that what he sees now is not red etc. It is quite true, he connects the word & the experience.
+In fact if he is to play a language game the possibility of this will depend upon his own & the other people's reactions. The game depends upon the agreement of these reactions i.e. they must describe the same things ‘red’. “But if he speaks to himself surely this is different. For then he needn't consult other people's <span class="doubt">reactions</span> & he just gives the name ‘red’ now to _the same colour_ to which he gave it on a previous occasion. But how does he know that it is the _same colour_. Does he also recognize the sameness of colour as what he used to call sameness of colour & so on ad inf.? It is quite true he uses, in agreement with ordinary use, the word ‘red’ & the same colour such that he would not say that he saw now the colour he had seen before that that colour is red but that what he sees now is not red etc. It is quite true, he connects the word & the experience.
 
 ### [Ms-149](/ms-149/#9r.2) <span class="fac">[9r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/9r.webp)</span>
 
@@ -985,11 +978,11 @@ The words “‘seeing red’ means a part experience” are senseless unless we
 
 ### [Ms-149](/ms-149/#9r.3+9v.1) <span class="fac">[9r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/9r.webp),[9v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/9v.webp)</span>
 
-But I could use language just for making entries in my diary & without even having learnt it I could have invented a name for the particular colour sensation say the name ‘red’ & then used this name to write down whenever I had that colour sensation. That means, you (would) play a private language game with yourself. But let's see, how are we to describe this game?
+But I could use language just for making entries in my diary & without even having learnt it I could have invented a name for the particular colour sensation say the name ‘red’ & then used this name to write down whenever I had that colour sensation. That means, you (<span class="doubt">would</span>) play a private language game with yourself. But let's see, how are we to describe this game?
 
 ### [Ms-149](/ms-149/#9v.2) <span class="fac">[9v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/9v.webp)</span>
 
-When you say “the expression ‘– – –’ means to you a certain private experience” you are (indeed) supplementing this statement by imagining a red colour, or looking at a red object, (which supply the ‘namely this’), but how do you use the expression & the experience you thus connect with it? For what we call the meaning of the word lies in the game we play with it.
+When you say “the expression ‘– – –’ means to you a certain <span class="doubt">private experience</span>” you are (<span class="doubt">indeed</span>) supplementing this statement by imagining <span class="doubt">a red colour</span>, or looking at a red object, (which supply the ‘namely this’), but how do you use the expression & the experience you thus connect with it? For what we call the meaning of the word lies in the game we play with it.
 
 ### [Ms-149](/ms-149/#9v.3) <span class="fac">[9v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/9v.webp)</span>
 
@@ -997,31 +990,31 @@ But it seems to me that I either see red or don't see red. Whether I express it 
 
 ### [Ms-149](/ms-149/#9v.4+10r.1+10v.1) <span class="fac">[9v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/9v.webp),[10r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/10r.webp),[10v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/10v.webp)</span>
 
-“Surely seeing is one thing, & showing that I see is another thing”. – This certainly, is like saying “skipping is one thing & jumping another”. But there is a supplement to this statement “skipping is this (showing it) & jumping this (showing it)”. Now how about this supplement in the first case? “Seeing red is this (showing it) & showing that we see red, this (showing it).” The point is just that there isn't a ‘showing that I see’ except showing that I see. “But can't I say: seeing red is what I'm doing now” (looking at something red)? And although in a sense the other man can't directly see what I'm talking about, I certainly know what it is that I'm talking about. That is although for him I can't point directly to the my seeing red, for myself I can point to it, & in this sense I can give an ostensive definition of the expression to myself. ← But an ostensive definition is not a magic act. If I explain to someone the use of – – – by – – – Giving the ostensive definition simply consists in – – –. One might be inclined to say that castling was not just the act of …. But it is the game of which it is part ….
+“Surely seeing is one thing, & showing that I see is another thing”. – This certainly, is like saying “skipping is one thing & jumping another”. But there is a supplement to this statement “skipping is this (showing it) & jumping this (showing it)”. Now how about this supplement in the first case? “Seeing red is this (showing it) & showing that we see red, this (showing it).” The point is just that there isn't a ‘showing that I see’ except showing that I see. “But can't I say: seeing red is what I'm doing now” (looking at something red)? And although in a sense the other man can't directly <span class="doubt">see</span> what I'm talking about, I certainly know what it is that I'm talking about. That is although for him I can't point directly to the my seeing red, for myself I can point to it, & in this sense I can give an ostensive definition of the expression to myself. ← But an ostensive definition is not a magic act. If I explain to someone the use of – – – by – – – Giving the ostensive definition simply consists in – – –. One might be inclined to say that castling was not just the act of …. But it is the game of which it is part ….
 
-So what does giving to myself the ostensive definition of red consist in? – Now how am I to describe it shall I say seeing red & saying to myself _‘I see red.’_– Or is it “seeing a certain colour sensation & saying ‘I see red’”? The first version it seems doesn't account for the fact as it isn't essential to us that when I do for myself what I call ‘seeing red’ that should necessarily be what the others mean by seeing red. So I would rather leave it open what colour I am concentrating my attention on. But then how can I call it a colour? Isn't it just as uncertain that I mean by colour what he means as that I mean by red what they mean & the same of course applies to ‘seeing’ (for what here I mean by the word is not an activity of the human eye). (The second version is justified only if I wish to say that it does not matter here to which of the colours (say, red, green, blue, yellow) he assigns the name ‘red’ & so we might have said “he sees a same colour, say, blue & says ‘I see red.’”.)
+So what does giving to myself the ostensive definition of red consist in?
 
 ### [Ms-149](/ms-149/#10v.2+11r.1) <span class="fac">[10v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/10v.webp),[11r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/11r.webp)</span>
 
-But it's a blatant error to mix up ‘seeing red’ with showing that you see red! I know what seeing red is & I know what showing … is. Couldn't we say that knowing what showing … is, is seeing showing now what is knowing what seeing is. Consider the proposition: He makes sure what it means _to him_ by …. Would you say the word had meaning to him if it ‘meant something else’ every time? And what is the criterion of the same colour coming twice. In knowing what seeing red is you seem to give yourself a sample but you don't because the usual criteria for the sameness of the sample don't apply. I can say I call ‘red’ always the _same_ colour or whenever I explain red I point to a sample of the same colour.
+But it's a blatant error to mix up ‘seeing red’ with showing that you see red! I know what seeing red is & I know what showing … is.
 
-### [Ms-149](/ms-149/#11r.2) <span class="fac">[11r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/11r.webp)</span>
+### [Ms-149](/ms-149/#11r.2) <span class="fac">[11r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/11r.webp)</span> {.crossed}
 
 If we describe a game which he plays with himself is it relevant that he should use the word red for the same colour in our sense or would we also call it a language game if he used it anyhow. Then what is the criterion for using it in the same way? Not merely the connection between ‘same’, ‘colour’ & ‘red’?
 
-### [Ms-149](/ms-149/#11r.3) <span class="fac">[11r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/11r.webp)</span>
+### [Ms-149](/ms-149/#11r.3) <span class="fac">[11r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/11r.webp)</span> {.crossed}
 
 Which is the same colour as that I saw? Not the one to which I apply the words ‘this is the same colour’?
 
-### [Ms-149](/ms-149/#11r.4) <span class="fac">[11r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/11r.webp)</span>
+### [Ms-149](/ms-149/#11r.4) <span class="fac">[11r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/11r.webp)</span> {.crossed}
 
 “Let me see if I still know which of these colours is red? – (looking about) Yes I know.” (Here I could have said “is called red”.)
 
-### [Ms-149](/ms-149/#11r.5+11v.1) <span class="fac">[11r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/11r.webp),[11v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/11v.webp)</span>
+### [Ms-149](/ms-149/#11r.5+11v.1) <span class="fac">[11r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/11r.webp),[11v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/11v.webp)</span> {.crossed}
 
 So he can make sure of what it means in this private way! Making sure that you know what ‘seeing red’ means is good only if you can make use of this knowledge in a future case. Now what if I see a colour again, can I say I made sure I knew what ‘red’ was so now I shall know that I'll recognize it correctly? In what sense is having said the words ‘this is red’ before a guarantee that I now see the same colour when I say again I see red?
 
-### [Ms-149](/ms-149/#11v.2) <span class="fac">[11v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/11v.webp)</span>
+### [Ms-149](/ms-149/#11v.2) <span class="fac">[11v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/11v.webp)</span> {.crossed}
 
 We can indeed imagine a Robinson using a language for himself but then he must _behave_ in a certain way or we shouldn't say that he plays language games with himself.
 
@@ -1057,11 +1050,11 @@ Das Interessante ist nicht daß ich nicht auf mein Benehmen achten muß um zu wi
 
 Changing the meaning of a word. Meaning connected with the use of the ostensive definition.
 
-### [Ms-149](/ms-149/#12r.7+12v.1) <span class="fac">[12r\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/12r.webp),[12v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/12v.webp)</span>
+### [Ms-149](/ms-149/#12r.7+12v.1) <span class="fac">[12r\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/12r.webp),[12v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/12v.webp)</span> {.crossed}
 
 In the use of the word meaning it is essential that the same meaning is kept throughout a game.
 
-### [Ms-149](/ms-149/#12v.2) <span class="fac">[12v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/12v.webp)</span>
+### [Ms-149](/ms-149/#12v.2) <span class="fac">[12v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/12v.webp)</span> {.crossed}
 
 Consider a game in which this isn't so. Would you call this sort of activity a game?
 
@@ -1069,15 +1062,15 @@ Consider a game in which this isn't so. Would you call this sort of activity a g
 
 “Are you sure that you call ‘toothache’ always the same private experience?”
 
-### [Ms-149](/ms-149/#12v.4) <span class="fac">[12v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/12v.webp)</span>
+### [Ms-149](/ms-149/#12v.4) <span class="fac">[12v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/12v.webp)</span> {.crossed}
 
 ‘I recognize it as being the same’. And are you also recognizing the meaning of the word the same, so you can be sure that “recognizing it to be the same” now means the same to you which it did before?
 
-### [Ms-149](/ms-149/#12v.5) <span class="fac">[12v\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/12v.webp)</span>
+### [Ms-149](/ms-149/#12v.5) <span class="fac">[12v\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/12v.webp)</span> {.crossed}
 
 “But in ostensively defining a word for myself I impress its meaning on me so as not to forget it later on”. But how do you know that this helps. How do you know later on whether you remember it rightly or wrongly.
 
-### [Ms-149](/ms-149/#12v.6) <span class="fac">[12v\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/12v.webp)</span>
+### [Ms-149](/ms-149/#12v.6) <span class="fac">[12v\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/12v.webp)</span> {.crossed}
 
 Can you recognize something to be red which isn't red?
 
@@ -1095,21 +1088,15 @@ What's the use here of being sure if it doesn't follow that it is so & if your b
 
 That means: This isn't at all a case of being sure, of conviction.
 
-### [Ms-149](/ms-149/#13r.4) <span class="fac">[13r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/13r.webp)</span>
+### [Ms-149](/ms-149/#13r.4) <span class="fac">[13r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/13r.webp)</span> {.crossed}
 
 The word ‘recognizing as …’ is used where you can be wrong in recognizing.
 
-### [Ms-149](/ms-149/#13r.5) <span class="fac">[13r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/13r.webp)</span>
+### [Ms-149](/ms-149/#13r.5) <span class="fac">[13r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/13r.webp)</span> {.crossed}
 
 – Sometimes these bodies change their weight & then we look for the cause (of it) & find, say, that something's come off the body.
 
 ### [Ms-149](/ms-149/#13v.1+14r.1) <span class="fac">[13v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/13v.webp),[14r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/14r.webp)</span>
-
-Sometimes however the weight of a body changes & we can't account for the change at all. But we nevertheless don't say that weighing it had lost its point “because now the body really doesn't have any one weight”. Rather we say that the body had changed somehow that this was the cause of the change of weight but that hitherto we have not found this cause. That is, we shall go on playing the game of weighing & we try to find an explanation for the exceptional behaviour. We use the formal expression “the weight of a body” to designate something inherent in the body something which could only be demolished by destroying part of the body. The same body – the same weight. (And this is a grammatical proposition.)
-
-Green.
-
-Supposing what in fact is the rule became the exception. Under certain peculiar circumstances indeed a body kept on weighing the same. Say iron in the presence of mercury. A piece of cheese on the other hand though keeping its size, calories, etc., weighed different weights at different times unaccountably. Would we still …
 
 On the one hand it seems that if there wasn't the behaviour of toothache … “So & so has excellent teeth, he never had to go to the dentist, never complained about toothache; but as toothache is a private experience we can't know whether he hasn't had terrible toothache all his life”.
 
@@ -1125,7 +1112,7 @@ Assuming: a state of mind. Assuming: a gesture.
 
 ### [Ms-149](/ms-149/#14r.4+14v.1) <span class="fac">[14r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/14r.webp),[14v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/14v.webp)</span>
 
-“But the point is just that we don't _assume_ that _we_ have toothache. Therefore even if we have no ground for assuming that anyone else has toothache we may nevertheless know that we have.” But would we in this case at all talk of a (particular) behaviour as a symptom of pains? “Suppose no one knew pains except I, & I just invented a name ‘abracadabra’ for it!”
+“But the point is just that we don't _assume_ that _we_ have toothache. Therefore even if we have no ground for assuming that anyone else has toothache we may nevertheless know that we have.” But would we in this case at all talk of a (<span class="doubt">particular</span>) behaviour as a symptom of pains? “Suppose no one knew pains except I, & I just invented a name ‘abracadabra’ for it!”
 
 ### [Ms-149](/ms-149/#14v.2) <span class="fac">[14v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/14v.webp)</span>
 
@@ -1159,7 +1146,7 @@ But what is it like to give a sensation a name? Say it is pronouncing the name w
 
 “I know what toothache is”. But how do I know that I know it? Because something comes before my mind? But how do I know that that is the right thing? Because I recognize it? But then it doesn't matter what _it is_, as long as I recognize it as toothache! …
 
-### [Ms-149](/ms-149/#15v.2) <span class="fac">[15v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/15v.webp)</span>
+### [Ms-149](/ms-149/#15v.2) <span class="fac">[15v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/15v.webp)</span> {.crossed}
 
 “But when you ask me “do you know what toothache is” I answer yes after having brought before my mind a certain sensation.” But now is this _certain_ sensation characterised? Only by that that it comes when you say the word ‘toothache’? Or that it comes & you are in some way satisfied?
 
@@ -1187,27 +1174,27 @@ The ‘private definition’ is not _binding_.
 
 ---
 
-### [Ms-149](/ms-149/#16r.4+16v.1) <span class="fac">[16r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/16r.webp),[16v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/16v.webp)</span>
+### [Ms-149](/ms-149/#16r.4+16v.1) <span class="fac">[16r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/16r.webp),[16v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/16v.webp)</span> {.crossed}
 
 In our private language game we had, it seemed, given a name to an impression, – in order, of course, to use the name for this impression in the future. The def., that is, should have determined on future occasions for what impressions to use the name & for which not to use it. Now we said that on certain occasions after having given the def. we did use the word and on other we didn't; but we described these occasions only by saying that we had ‘certain impressions’ that is we didn't describe them at all. The only thing that characterized them was that we used such & such words. What seemed to be a definition didn't play the role of a def. at all, it did not justify one subsequent use of the word and all that remains of one's private language game is therefore that I sometimes without justifying my particular reason write the word ‘red’ into my diary – without any justification whatever.
 
-### [Ms-149](/ms-149/#16v.2+17r.1) <span class="fac">[16v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/16v.webp),[17r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/17r.webp)</span>
+### [Ms-149](/ms-149/#16v.2+17r.1) <span class="fac">[16v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/16v.webp),[17r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/17r.webp)</span> {.crossed}
 
 “But surely I feel justified when normally I use the word ‘red’ although I don't think of a def. while doing so.” Do you mean that whenever normally you use the word ‘red’ you have a particular feeling which you call a feeling of justification. I wonder if that is true. But true or not by ‘justification’ I didn't mean a feeling. But I think I know what makes you say that on saying e.g. this chair is red you have a feeling of being justified in using the word. For you might ask: isn't there an obvious difference between the case in which I apply a word in its well known meaning as when I say to someone ‘the sky is blue today’ & the case in which I say any arbitrary word on such an occasion e.g. ‘the sky is moo’. In this case, you will say, I either know that I am just fixing a meaning to the word ‘moo’ or else I shall feel that I have no justification whatever to use the word. The word is just _any_ word & not the appropriate word. I quite agree that there is a difference in experience between the cases of ‘using the name of the colour’, ‘giving a new name to the colour’ & ‘using some arbitrary word in the place of the name of the colour’. But that doesn't mean that it is correct to say that I have a feeling of appropriateness in the first case which is absent in the third. “But ‘red’ somehow seems to us to fit this colour”. We certainly may be inclined to say this sentence on certain occasions but it would be wrong to say that therefore we had a feeling of fitting when ordinarily we said that something was red.
 
-### [Ms-149](/ms-149/#17r.2+17v.1+18r.1) <span class="fac">[17r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/17r.webp),[17v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/17v.webp),[18r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/18r.webp)</span>
+### [Ms-149](/ms-149/#17r.2+17v.1+18r.1) <span class="fac">[17r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/17r.webp),[17v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/17v.webp),[18r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/18r.webp)</span> {.crossed}
 
-“But do you mean that one man couldn't play a game of chess with himself & without anyone else knowing that he did?”– I suppose you would say e.g. that he imagines a chessboard with the chessmen on it, that he imagines certain moves etc.. And if you were asked what it means to imagine a _chessboard_, you would explain it by pointing to a real chessboard or, say to a picture of one and analogously if you were asked what does it mean to imagine the king of chess, a pawn, a knight's move etc. Or should you have said: He must go through certain …. But what private experiences are there & will any of them do in this case? For instance feeling hot? “No!” The private experience I am talking of must have the multiplicity of the game of chess: But again does he recognize two private experiences to be different by a further private experience & this to be the
+“But do you mean that one man couldn't play a game of chess with himself & without anyone else knowing that he did?”– What, would you say, he should do in order that we may say he is playing with himself a private game of chess? Just anything? – Would you say he must go through certain private experiences which I can indirectly describe by saying that they are the experiences which he has when playing a certain game chess (in the ordinary sense of the word)? I suppose you would say e.g. that he imagines a chessboard with the chessmen on it, that he imagines certain moves etc.. And if you were asked what it means to imagine a _chessboard_, you would explain it by pointing to a real chessboard or, say to a picture of one and analogously if you were asked what does it mean to imagine the king of chess, a pawn, a knight's move etc. Or should you have said: He must go through certain …. But what private experiences are there & will any of them do in this case? For instance feeling hot? “No!” The private experience I am talking of must have the multiplicity of the game of chess: But again does he recognize two private experiences to be different by a further private experience & this to be the
 
 _[Private experiences in fiction.]_
 
 same in the different cases? Mustn't we say in this case that we can't say anything whatever about private experiences & are in fact not entitled to use the words experiences at all? What makes us believe that we are is, that we really think of the case in which we can describe his private experiences describing different ways of playing chess in one's imagination.
 
-### [Ms-149](/ms-149/#18r.2) <span class="fac">[18r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/18r.webp)</span>
+### [Ms-149](/ms-149/#18r.2) <span class="fac">[18r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/18r.webp)</span> {.crossed}
 
 How can we say he may see red although nobody may be able to find it out?
 
-### [Ms-149](/ms-149/#18r.3+18v.1) <span class="fac">[18r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/18r.webp),[18v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/18v.webp)</span>
+### [Ms-149](/ms-149/#18r.3+18v.1) <span class="fac">[18r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/18r.webp),[18v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/18v.webp)</span> {.crossed}
 
 If we go through with this idea of the private experience which we don't know we can't talk of a certain private experience either, because this expression is taken from the case in which what we don't know is say, whether if he says he sees red he sees red & not perhaps blue green or yellow. In which it alludes to a certain class of experiences which we know though we don't know which one of its members he has. Rather the private experiences which we imagine as the background to the foreground of our actions dissolve into a mist which we wished to talk about & imagined to be back of our action
 
@@ -1219,27 +1206,23 @@ One might suggest–: The word ‘toothache’ stands on the one hand for a beha
 
 What is so confusing here is to talk of the meaning of the word instead of the use. The idea of different kinds of objects.
 
-### [Ms-149](/ms-149/#19r.3) <span class="fac">[19r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/19r.webp)</span>
+### [Ms-149](/ms-149/#19r.3) <span class="fac">[19r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/19r.webp)</span> {.crossed}
 
 Why should you know better what experiencing is like with the other person than what seeing red is like? If you were very careful you would say “a certain something”.
 
-### [Ms-149](/ms-149/#19r.4) <span class="fac">[19r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/19r.webp)</span>
+### [Ms-149](/ms-149/#19r.4) <span class="fac">[19r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/19r.webp)</span> {.crossed}
 
 What is it that happens when in one case I say “I have toothache & mean it, & am not lying, & on the other hand I say the words but know that they are not true, or say them not knowing what exactly they mean etc.?
 
 ### [Ms-149](/ms-149/#19r.5+19v.1) <span class="fac">[19r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/19r.webp),[19v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/19v.webp)</span>
 
-The criteria for it being the truth have to be laid down beforehand in common _language_. “But how am I to know how in the particular case to apply them?” – For in so far as they are laid down in common language they join the rest of what is thus laid down i.e. they don't help me in any particular case. They join in with all the rest of … not helping me in my particular private decision.
+The criteria for it being the truth have to be laid down beforehand in common _language_. “But how am I to know how in the particular case to apply them?” –
 
-They join the rest of the rules of common language.
-
-Is there such a thing as justifying what in the particular case I do just by what then further is the case and not by rule? Can I say: I am now justified in using the sentence just by what is now the case …? No! Nor can I say I am justified “when I _feel_ justified”. For about feeling justified the same things can be said as about feeling toothache.
-
-### [Ms-149](/ms-149/#19v.2) <span class="fac">[19v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/19v.webp)</span>
+### [Ms-149](/ms-149/#19v.2) <span class="fac">[19v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/19v.webp)</span> {.crossed}
 
 My criteria for having toothache are the same as for the others saying I have toothache, for I can't say that feeling, or having, toothache is my criterion for having a right to say it.
 
-### [Ms-149](/ms-149/#19v.3+20r.1) <span class="fac">[19v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/19v.webp),[20r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/20r.webp)</span>
+### [Ms-149](/ms-149/#19v.3+20r.1) <span class="fac">[19v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/19v.webp),[20r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/20r.webp)</span> {.crossed}
 
 Examine: ‘These two operations bring about the same pain’. The pain which they all bring about I shall call toothache. What does this shew?? Now I might explain. Did I give the name ‘toothache’ to a behaviour? Did I call a _behaviour_ “having toothache”? Did I call a behaviour “having the same pain”? But showing toothache can never be saying …
 
@@ -1249,35 +1232,35 @@ I must assume an expression which is _not_ lying.
 
 Now do I say that there is not the experience of toothache but only the behaviour?!?
 
-### [Ms-149](/ms-149/#20r.2) <span class="fac">[20r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/20r.webp)</span>
+### [Ms-149](/ms-149/#20r.2) <span class="fac">[20r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/20r.webp)</span> {.crossed}
 
 When I say that moaning is the expression of toothache then under certain circumstances the possibility of it being the expression without the feeling behind it mustn't enter my game.
 
-### [Ms-149](/ms-149/#20r.3) <span class="fac">[20r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/20r.webp)</span>
+### [Ms-149](/ms-149/#20r.3) <span class="fac">[20r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/20r.webp)</span> {.crossed}
 
 Es ist Unsinn zu sagen: der Ausdruck kann immer lügen.
 
-### [Ms-149](/ms-149/#20r.4) <span class="fac">[20r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/20r.webp)</span>
+### [Ms-149](/ms-149/#20r.4) <span class="fac">[20r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/20r.webp)</span> {.crossed}
 
 The language games with expressions of feelings (private experiences) are based on games with expressions of which we don't say that they may lie.
 
-### [Ms-149](/ms-149/#20r.5) <span class="fac">[20r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/20r.webp)</span>
+### [Ms-149](/ms-149/#20r.5) <span class="fac">[20r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/20r.webp)</span> {.crossed}
 
 “But was I when a baby taught that toothache meant my expression of toothache?” – I was told that a certain behaviour was called expression of toothache.
 
-### [Ms-149](/ms-149/#20r.6) <span class="fac">[20r\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/20r.webp)</span>
+### [Ms-149](/ms-149/#20r.6) <span class="fac">[20r\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/20r.webp)</span> {.crossed}
 
 “But isn't it possible that a child should behave just as a normal child when it has toothache & not have toothache?”
 
-### [Ms-149](/ms-149/#20v.1) <span class="fac">[20v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/20v.webp)</span>
+### [Ms-149](/ms-149/#20v.1) <span class="fac">[20v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/20v.webp)</span> {.crossed}
 
 But does if we speak of the baby, ‘having toothache’ mean the same as ‘behaving such & such’?
 
-### [Ms-149](/ms-149/#20v.2) <span class="fac">[20v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/20v.webp)</span>
+### [Ms-149](/ms-149/#20v.2) <span class="fac">[20v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/20v.webp)</span> {.crossed}
 
 We say “poor thing, it moans”.
 
-### [Ms-149](/ms-149/#20v.3) <span class="fac">[20v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/20v.webp)</span>
+### [Ms-149](/ms-149/#20v.3) <span class="fac">[20v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/20v.webp)</span> {.crossed}
 
 “Can't I in the child too, separate the moaning from the pain. Can't I say that I pity it because it has pain not because it moans?
 
@@ -1285,23 +1268,23 @@ We say “poor thing, it moans”.
 
 You ought I suppose to say that you pity it because you believe that it has pains. But what is believing that it has pains like, as opposed to believing that it moans? It doesn't here consist in believing that he doesn't cheat but in a different experience.
 
-### [Ms-149](/ms-149/#20v.5+21r.1) <span class="fac">[20v\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/20v.webp),[21r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/21r.webp)</span>
+### [Ms-149](/ms-149/#20v.5+21r.1) <span class="fac">[20v\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/20v.webp),[21r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/21r.webp)</span> {.crossed}
 
-“Something clicked in my brain when I came to this colour”. (This is a gesture.) But did you know from the clicking that it was red. Supposing looking at this colour your eyes opened wider & you gave a jerk, – was it _by_ its producing this reaction that you recognized the colour as being red?
+“Something clicked in my brain when I came to this colour”. (This is a gesture.) But did you know from the clicking that it was red. Supposing looking at this colour your eyes opened wider & you gave a jerk, – was it _by_ its producing this reaction that you recognized the colour as being red? I saw a particular colour concentrated on it & the word red came without tension. Indeed this is the phenomenon we call recognition but we call it that because it happens under circumstances where we have other criteria for saying that we've recognized the object.
 
-### [Ms-149](/ms-149/#21r.2) <span class="fac">[21r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/21r.webp)</span>
+### [Ms-149](/ms-149/#21r.2) <span class="fac">[21r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/21r.webp)</span> {.crossed}
 
 “But surely there is a case in which I'm justified to say “I see red”, where I'm not lying, & one where I'm not justified in saying so!” Of course I can be justified by the ostensive def. or by asking the others “now isn't this red?” & they answer that it is. But you didn't mean this justification, but one that justifies me privately whatever others will say.
 
-### [Ms-149](/ms-149/#21r.3) <span class="fac">[21r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/21r.webp)</span>
+### [Ms-149](/ms-149/#21r.3) <span class="fac">[21r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/21r.webp)</span> {.crossed}
 
 “But do you mean to say that the truth or falsehood of my saying ‘I see red’ does not consist in there being red before my mind's eye in one case & not in the other; but that it depends on such things as whether I say it in this or that tone of voice?”
 
-### [Ms-149](/ms-149/#21v.1) <span class="fac">[21v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/21v.webp)</span>
+### [Ms-149](/ms-149/#21v.1) <span class="fac">[21v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/21v.webp)</span> {.crossed}
 
 If I say “I see red” without _reason_, how can I distinguish between saying it with truth & saying it as a lie?
 
-### [Ms-149](/ms-149/#21v.2) <span class="fac">[21v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/21v.webp)</span>
+### [Ms-149](/ms-149/#21v.2) <span class="fac">[21v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/21v.webp)</span> {.crossed}
 
 It is important here that there is no such case as saying the untruth by mistake.
 
@@ -1311,7 +1294,7 @@ Hier haben wir keinen Vergleich des Satzes mit der Wirklichkeit! (Kollationen)
 
 ### [Ms-149](/ms-149/#21v.4) <span class="fac">[21v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/21v.webp)</span>
 
-Don't I know, when I say “I see red” & am lying, that I am lying? – When do I translate my experience into the words expressing my knowledge? One might say: knowing that I am lying doesn't mean saying that I do but being ready to say it.
+Don't I know, when I say “I see red” & am lying, that I am lying? – When do I translate my experience into the words expressing my knowledge? One might say: knowing that I am lying doesn't mean saying that I do but being <span class="doubt">ready</span> to say it.
 
 ### [Ms-149](/ms-149/#21v.5) <span class="fac">[21v\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/21v.webp)</span>
 
@@ -1319,29 +1302,29 @@ I could say: Lying is characterised by a _peculiar_ tension. What is it like to 
 
 ### [Ms-149](/ms-149/#21v.6+22r.1) <span class="fac">[21v\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/21v.webp),[22r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/22r.webp)</span>
 
-“Well it is simply not seeing red & saying “I see red”! There is nothing problematic about this, as seeing & saying something are utterly independent.”
+“Well it is simply not seeing red & saying “I see red”!
 
-### [Ms-149](/ms-149/#22r.2) <span class="fac">[22r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/22r.webp)</span>
+### [Ms-149](/ms-149/#22r.2) <span class="fac">[22r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/22r.webp)</span> {.crossed}
 
 _“What I now call …”_
 
-### [Ms-149](/ms-149/#22r.3) <span class="fac">[22r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/22r.webp)</span>
+### [Ms-149](/ms-149/#22r.3) <span class="fac">[22r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/22r.webp)</span> {.crossed}
 
-[We never dispute the opinions of common sense but we question the expression of common sense.]
+[We never dispute the opinions of common sense but we <span class="doubt">question</span> the expression of common sense.]
 
 ### [Ms-149](/ms-149/#22r.4) <span class="fac">[22r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/22r.webp)</span>
 
-Suppose I said “I see red” & was lying for I actually saw red – but had made a slip of the tongue. But which lie was it I had said, or (rather) thought? Of course I may say later “I wanted to say “I see green”” but did anything correspond to these words while I said “I see red”?
+Suppose I said “I see red” & was lying for I actually saw red – but had made a slip of the tongue. But which lie was it I had said, or (<span class="doubt">rather</span>) thought? Of course I may say later “I wanted to say “I see green”” but did anything correspond to these words while I said “I see red”?
 
 ### [Ms-149](/ms-149/#22r.5) <span class="fac">[22r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/22r.webp)</span>
 
 But suppose that he felt that he was lying but never said so, – did he know that he was lying or not?
 
-### [Ms-149](/ms-149/#22r.6) <span class="fac">[22r\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/22r.webp)</span>
+### [Ms-149](/ms-149/#22r.6) <span class="fac">[22r\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/22r.webp)</span> {.crossed}
 
 “Did he know that he was doing, what we call lying?” “Did he know that he was doing what on other occasions he called lying?”
 
-### [Ms-149](/ms-149/#22r.7+22v.1) <span class="fac">[22r\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/22r.webp),[22v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/22v.webp)</span>
+### [Ms-149](/ms-149/#22r.7+22v.1) <span class="fac">[22r\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/22r.webp),[22v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/22v.webp)</span> {.crossed}
 
 What is his criterion for saying – wanting to speak the truth, – that he is lying? Is there a criterion?
 
@@ -1383,7 +1366,7 @@ One could imagine someone constantly lying _subjectively_ but not objectively.
 
 ### [Ms-149](/ms-149/#23r.6) <span class="fac">[23r\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/23r.webp)</span>
 
-Imagine this case: Someone has a particular way; if lying, he … He always lies calling red ‘green’ & green ‘red’, but as a matter of fact what he says agrees with the usage of the other people & so his lying is never noticed. taken notice of.
+Imagine this case: Someone has a particular way; if lying, he … He always lies calling red ‘green’ & green ‘red’, but as a matter of fact what he says agrees with the usage of the other people & so his lying is never <span class="doubt">noticed</span>. taken notice of.
 
 ### [Ms-149](/ms-149/#23v.1) <span class="fac">[23v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/23v.webp)</span>
 
@@ -1407,7 +1390,7 @@ Wenn ich nun sage “der lügt, der sagt ‘ich sehe rot’ & sieht grün”, so
 
 ### [Ms-149](/ms-149/#24r.3) <span class="fac">[24r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/24r.webp)</span>
 
-“Der lügt, der sagt “ich sehe rot” & sieht die Farbe, die er selbst mit dem Worte grün _bezeichnen würde_.” Aber das heißt _doch_ _wahrheitsgemäß_ so bezeichnen würde. Oder können wir sagen, “_für sich_ so bezeichnen würde”? Daher ja die Idee daß man lügen kann indem man laut das eine & leise das andre sagt & was man laut sagt ist hier die Lüge.
+“Der lügt, der sagt “ich sehe rot” & sieht die Farbe, die er selbst mit dem Worte grün _bezeichnen würde_.” Aber das heißt _doch_ _wahrheitsgemäß_ so bezeichnen würde. Oder können wir sagen, “_für sich_ so bezeichnen würde”? Daher ja die Idee daß man lügen kann indem man laut das eine & leise das andre sagt & was man laut sagt ist <span class="doubt">hier</span> die Lüge.
 
 ### [Ms-149](/ms-149/#24r.4) <span class="fac">[24r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/24r.webp)</span>
 
@@ -1495,21 +1478,21 @@ What troubles me are the propositions in which an action is described accompanie
 
 “You either have a feeling of being unjustified or you don't!”
 
-### [Ms-149](/ms-149/#26v.1+27r.1) <span class="fac">[26v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/26v.webp),[27r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/27r.webp)</span>
+### [Ms-149](/ms-149/#26v.1+27r.1) <span class="fac">[26v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/26v.webp),[27r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/27r.webp)</span> {.crossed}
 
-“But surely there is a case in which I say ‘I see red’ & am telling the (subjective) truth & one in which I lie!” – Yes, that is, we distinguish between telling the truth & not telling the truth. – But what does lying in this case, consist in? We may try all sorts of explanations: “It consists in saying … & seeing green”, “It consists in saying … & knowing that I see …”, “It consists in saying … & feeling that I'm not justified in saying this” & others. Now let me ask: do all these explanations come to the same or do they describe different facts? We might say: if they describe different cases the differences are quite unimportant to us (here). For our purpose they can all be said to describe the same fact. (We might have said lying consists in saying “I see red” & having stomach ache but as stomach ache is a private sensation why not rather consider the private sensation of seeing a colour other than red?) We may say therefore that these explanations for our purpose _were no explanations at all_. They left us just where we were, and they only (seem) (to) confirm that the cases of lying & saying the truth are distinguished by the private experience accompanying the sentence. So let us put our questions like this: _lying_ in our case consists in saying “I see red” & seeing green, What does seeing green consist in? As an answer we immediately give ourselves a sample of green. But is it essential that this sample should be what the others also call green? No it might be what they call yellow or blue or red etc.. But are you inclined to say “it might be what they call hot, cold or tepid”? Then after all you are thinking of games played with others though you left a certain latitude ….
+“But surely there is a case in which I say ‘I see red’ & am telling the (subjective) truth & one in which I lie!” – Yes, that is, we distinguish between telling the truth & not telling the truth. – But what does lying in this case, consist in? We may try all sorts of explanations: “It consists in saying … & seeing green”, “It consists in saying … & knowing that I see …”, “It consists in saying … & feeling that I'm not justified in saying this” & others. Now let me ask: do all these explanations come to the same or do they describe different facts? We might say: if they describe different cases the differences are quite unimportant to us (<span class="doubt">here</span>). For our purpose they can all be said to describe the same fact. (We might have said lying consists in saying “I see red” & having stomach ache but as stomach ache is a private sensation why not rather consider the private sensation of seeing a colour other than red?) We may say therefore that these explanations for our purpose _were no explanations at all_. They left us just where we were, and they only (<span class="doubt">seem</span>) (<span class="doubt">to</span>) <span class="doubt">confirm</span> that the cases of lying & saying the truth are distinguished by the private experience accompanying the sentence. So let us put our questions like this: _lying_ in our case consists in saying “I see red” & seeing green, What does seeing green consist in? As an answer we immediately give ourselves a sample of green. But is it essential that this sample should be what the others also call green? No it might be what they call yellow or blue or red etc.. But are you inclined to say “it might be what they call hot, cold or tepid”? Then after all you are thinking of games played with others though you left a certain latitude ….
 
-### [Ms-149](/ms-149/#27r.2) <span class="fac">[27r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/27r.webp)</span>
+### [Ms-149](/ms-149/#27r.2) <span class="fac">[27r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/27r.webp)</span> {.crossed}
 
 When we talk of the _private_ experience which the others don't know we don't originally mean to talk of a shapeless nothing but of a variable with certain definite values.
 
-### [Ms-149](/ms-149/#27r.3+27v.1) <span class="fac">[27r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/27r.webp),[27v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/27v.webp)</span>
+### [Ms-149](/ms-149/#27r.3+27v.1) <span class="fac">[27r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/27r.webp),[27v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/27v.webp)</span> {.crossed}
 
-It is said sometimes that if I & someone else are looking at some object I can never know what colour the other really sees. But with what right do we here use ‘colour’ & seeing? Some philosophers (e.g. Driesch) would here be inclined to think that they can solve the puzzle by using the senseless phrase “We can't know _what the other has_”. Compare Driesch:
+It is said sometimes that if I & someone else are looking at some object I can never know what colour the other really sees. But with what right do we here use ‘colour’ & seeing? Some philosophers (e.g. Driesch) would here be inclined to think that they can <span class="doubt">solve the puzzle</span> by using the senseless phrase “We can't know _what the other has_”. Compare Driesch:
 
 …. But as long as ‘to have’ here has any meaning at all it can't help us & when it has no meaning at all I think it can't help us either.
 
-### [Ms-149](/ms-149/#27v.2+28r.1) <span class="fac">[27v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/27v.webp),[28r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/28r.webp)</span>
+### [Ms-149](/ms-149/#27v.2+28r.1) <span class="fac">[27v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/27v.webp),[28r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/28r.webp)</span> {.crossed}
 
 “We distinguish between … & …” that means: We sometimes use the expression “I lied when I said that I saw green” as opposed to “I told the truth when I said ‘ …’”. But isn't this enough? – “But _under what circumstances_ do you use the expression ‘ …’”? But must I necessarily stop giving you circumstances when I have given you a sample? Why not when I have given you a word, a verbal expression? Is the use of such an expression necessarily indefinite as compared with the use of a sample – can't a sample be used, compared with objects, in many different ways?
 
@@ -1537,7 +1520,7 @@ The philosophical puzzle seems insoluble if we are frank with ourselves, & _is_,
 
 ### [Ms-149](/ms-149/#29r.2) <span class="fac">[29r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/29r.webp)</span>
 
-“But I always know whether I'm lying or not!” – You are now obsessed with the use of the word ‘lying’. As a rule you talk without thinking of lying & of whether you lie or not.
+“But I always know whether I'm lying or not!” – You are now obsessed with the use of the word ‘lying’. As a rule you talk without thinking <span class="doubt">of lying & of whether you lie</span> or not.
 
 ### [Ms-149](/ms-149/#29r.3) <span class="fac">[29r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/29r.webp)</span>
 
@@ -1545,17 +1528,17 @@ But (then) I'm always either lying or not lying! (Whether I always know it or no
 
 ### [Ms-149](/ms-149/#29r.5) <span class="fac">[29r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/29r.webp)</span>
 
-Suppose a child learnt the word ‘toothache’ as an equivalent for its moaning & noticed that whenever it said the word or moaned the grown-ups treated it particularly well. The child then uses moaning or the word ‘toothache’ as a means to bring about the desired effect: is the child lying?
+Suppose a child learnt the word ‘toothache’ as an equivalent for its moaning & noticed that whenever it said the word or moaned the grown-ups treated it particularly well. The child then uses moaning or the word ‘toothache’ as a means to bring about the <span class="doubt">desired effect</span>: is the child lying?
 
 ### [Ms-149](/ms-149/#29r.6+29v.1) <span class="fac">[29r\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/29r.webp),[29v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/29v.webp)</span>
 
-You say: “Surely I can moan with toothache & I can moan without toothache, so why shouldn't it be so with the child? Of course I only see & hear the child's behaviour but from my own experience I know what toothache is (like) I know toothache apart from behaviour & I am led to believe that the others sometimes have the pains I have”. – The first sentence already is misleading: It isn't the question whether I _can_ moan with & with*out* toothache, the point is that I distinguish ‘moaning with toothache’ & ‘moaning without toothache’ & now we can't go on to say that of course in the child we make the same distinction. In fact we don't. We teach the child to use the words “I have toothache” to replace its moans, & this was how I myself was taught the expression. How do I know that I have learnt the word toothache to mean what they wanted me to express? I ought to say _I believe_ I have toothache? Now one can moan because one has pain, or e.g., one can moan on the stage. How do I know that the child, small as it is, doesn't already act & in this case I teach it to mean by ‘toothache’ something I don't intend it to mean?
+You say: “Surely I can moan with toothache & I can moan without toothache, so why shouldn't it be so with the child? Of course I only see & hear the child's behaviour but from my own experience I know what toothache is (<span class="doubt">like</span>) I know toothache apart from behaviour & I am led to believe that the others sometimes have the pains I have”. – The first sentence already is misleading: It isn't the question whether I _can_ moan with & with*out* toothache, the point is that I distinguish ‘moaning with toothache’ & ‘moaning without toothache’ & now we can't go on to say that of course in the child we make the same distinction. In fact we don't. We teach the child to use the words “I have toothache” to replace its moans, & this was how I myself was taught the expression. How do I know that I have learnt the word toothache to mean what they wanted me to express? I ought to say _I believe_ I have toothache? Now one can moan because one has pain, or e.g., one can moan on the stage. How do I know that the child, small as it is, doesn't already act & in this case I teach it to mean by ‘toothache’ something I don't intend it to mean?
 
 ### [Ms-149](/ms-149/#29v.2+30r.1) <span class="fac">[29v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/29v.webp),[30r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/30r.webp)</span>
 
 I have taught the child to use the expression ‘I have toothache’ under certain circumstances and now it uses the words under these circumstances. – But what are these circumstances? Shall I say “the circumstances under which it moaned”, and what are these?
 
-But now I also teach the child to moan on the stage! That is to say I even _teach_ it to use this expression in a different game. I also teach it to read out the sentence ‘I have toothache’ from a book, when it hasn't toothache. In fact I could teach it to lie, as a separate language game. (In fact we often play this kind of game with children.)
+But now I also teach the child to moan on the stage! That is to say I <span class="doubt">even</span> _teach_ it to use this expression in a different game. I also teach it to read out the sentence ‘I have toothache’ from a book, when it hasn't toothache. In fact I could teach it to lie, as a separate language game. (In fact we often play this kind of game with children.)
 
 ### [Ms-149](/ms-149/#30r.2) <span class="fac">[30r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/30r.webp)</span>
 
@@ -1573,15 +1556,15 @@ But now I also teach the child to moan on the stage! That is to say I even _teac
 
 ### [Ms-149](/ms-149/#30v.3+31r.1) <span class="fac">[30v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/30v.webp),[31r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/31r.webp)</span>
 
-But here solipsism teaches us a lesson; It is the thought which is _on the way_ to destroy this error. For if the _world_ is idea it isn't any person's idea. (Solipsism stops short of saying this & says that it is my idea). But then how could I say what the world is if the realm of ideas has no neighbour. What I do comes to defining the word world. ‘I neglect that which goes without saying.’
+But here solipsism teaches us a lesson; It is the thought <span class="doubt">which is</span> _on the way_ to destroy this error. For if the _world_ is idea it isn't any person's idea. (Solipsism stops short of saying this & says that it is my idea). But then how could I say what the world is if the realm of ideas has no neighbour. What I do comes to defining the word world. ‘I neglect that which goes without saying.’
 
 ### [Ms-149](/ms-149/#31r.2) <span class="fac">[31r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/31r.webp)</span>
 
-“What is seen _I_ see” (pointing to my body), I point at my geometrical eye, saying this. Or I point with closed eyes & touch my breast & feel it. In no case do I make a connection between what is seen & a person.
+“What is seen _I_ see” (pointing to <span class="doubt">my body</span>), I point at my geometrical eye, saying this. Or I point with closed eyes & touch my breast & feel it. In no case do I make a connection between what is seen & a person.
 
 ### [Ms-149](/ms-149/#31r.3) <span class="fac">[31r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/31r.webp)</span>
 
-Back to ‘neglecting’! It seems that I neglect life. But not life physiologically understood but life as consciousness. And consciousness not physiologically understood; or, understood from the outside, but consciousness as the very essence of experience, & the appearance of the world, the world.
+Back to ‘neglecting’! It seems that I neglect life. But not life physiologically understood but life as consciousness. And consciousness not physiologically understood; or, understood from the outside, but consciousness as the very essence of experience, <span class="doubt">&</span> the appearance of the world, the world.
 
 ### [Ms-149](/ms-149/#31r.4) <span class="fac">[31r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/31r.webp)</span>
 
@@ -1601,7 +1584,7 @@ How am I to describe the way the child learns the word ‘toothache’ – like 
 
 ### [Ms-149](/ms-149/#31v.4+32r.1) <span class="fac">[31v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/31v.webp),[32r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/32r.webp)</span>
 
-– – –But why shouldn't I say “_I_ have toothache in his tooth”. I would insist on his tooth being extracted. Who is supposed to cry out if it is?
+– – –But why shouldn't I say “_I_ have toothache in his tooth”. I would insist on his tooth being <span class="doubt">extracted</span>. Who is supposed to cry out if it is?
 
 ### [Ms-149](/ms-149/#32r.2) <span class="fac">[32r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/32r.webp)</span>
 
@@ -1697,7 +1680,7 @@ But what I now see, this room, plays a unique role, it is the visual world!
 
 ### [Ms-149](/ms-149/#34v.4) <span class="fac">[34v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/34v.webp)</span>
 
-“A red patch is (now) at the center”. All others must say “_I see_ …”. But is this distinction necessary, as I know anyhow who's saying it, whether I or one of the others?
+“A red patch is (<span class="doubt">now</span>) at the center”. All others must say “_I see_ …”. But is this distinction necessary, as I know anyhow who's saying it, whether I or one of the others?
 
 ### [Ms-149](/ms-149/#34v.5) <span class="fac">[34v\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/34v.webp)</span>
 
@@ -1723,7 +1706,7 @@ Where is _my_ toothache? I.e. how is its place determined?
 
 ### [Ms-149](/ms-149/#35r.5+35v.1) <span class="fac">[35r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/35r.webp),[35v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/35v.webp)</span>
 
-“What I now see justifies me in saying that I see red”. And what do you now see? If the answer is “this” it is no answer I give to myself. I don't see what I see more definitely if at the same time I see my finger pointing to it. (The question ought to have been what are you now looking at). I don't tell myself what it is I see by seeing my finger pointing to something. Suppose I said: “What I now see justifies me in saying “I see red” because it is the same colour as this sample”, this is a justification only if I use the word “the same colour” in a _fixed_ way. That is when we judge how this word is used on the ordinary grounds of behaviour etc.
+That is when we judge how this word is used on the ordinary grounds of behaviour etc.
 
 ### [Ms-149](/ms-149/#35v.2) <span class="fac">[35v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/35v.webp)</span>
 
@@ -1735,7 +1718,7 @@ How does one feel whether I am _strongly_ inclined?
 
 ### [Ms-149](/ms-149/#35v.4) <span class="fac">[35v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/35v.webp)</span>
 
-What would I say if I in my private judgements came into contradiction with all other people. I.e. if I could no longer play a language game with them. Or if all the facts around me became extraordinary? Would I stick to my judgements?
+What would I say if I in my private judgements came into contradiction with all other people. I.e. if I could no longer play a language game with them. Or if all the facts around me became <span class="doubt">extraordinary</span>? Would I stick to my judgements?
 
 ### [Ms-149](/ms-149/#35v.5+36r.1) <span class="fac">[35v\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/35v.webp),[36r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/36r.webp)</span>
 
@@ -1753,7 +1736,7 @@ We call something a calculation if, for instance, it leads to a house being buil
 
 ### [Ms-149](/ms-149/#36r.4) <span class="fac">[36r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/36r.webp)</span>
 
-But can't he play a game with the colournames against whatever anybody else says? But why should we call it a game with the colournames. “But if _I_ played it I would stick to saying that I was playing a game with the colournames.” But is that all I can say about it; is all that I can say for its being this kind of game that I stick to calling it so?
+But can't he play a game with the colournames against whatever anybody else says? But why should we call it a game with the colournames. “But if _I_ played it I would stick to saying that I was playing a game with the colournames.” But is that all I can say about it; is all that I can say for its being <span class="doubt">this kind of</span> game that I stick to calling it so?
 
 ### [Ms-149](/ms-149/#36r.5+36v.1) <span class="fac">[36r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/36r.webp),[36v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/36v.webp)</span>
 
@@ -1763,15 +1746,15 @@ We call something a language game if it plays a particular role in our human lif
 
 Under what circumstances do I say I am entitled to say that I'm seeing red. The answer is showing a sample i.e. giving the rule. But if now I came into constant contradiction with what anybody else said, should I not say that I am applying the rule in a way which prevents me from playing their game. That is: is all that is necessary that the rule I give should be the rule they give or isn't besides this an agreement in the application necessary?
 
-### [Ms-149](/ms-149/#36v.3) <span class="fac">[36v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/36v.webp)</span>
+### [Ms-149](/ms-149/#36v.3) <span class="fac">[36v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/36v.webp)</span> {.crossed}
 
 If “having the same pain” _means_ the same as “saying that one has the same pain” then “I have the same pain” means the same as “I say that I have the same pain” & the exclamation ‘oh!’ means “I say ‘oh!’”.
 
-### [Ms-149](/ms-149/#36v.4) <span class="fac">[36v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/36v.webp)</span>
+### [Ms-149](/ms-149/#36v.4) <span class="fac">[36v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/36v.webp)</span> {.crossed}
 
-Roughly speaking: The expression ’I have toothache‘ stands for a moan but it does not mean ‘I moan’.
+<span class="doubt">Roughly speaking</span>: The expression ’I have toothache‘ stands for a moan but it does not mean ‘I moan’.
 
-### [Ms-149](/ms-149/#36v.5+37r.1) <span class="fac">[36v\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/36v.webp),[37r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/37r.webp)</span>
+### [Ms-149](/ms-149/#36v.5+37r.1) <span class="fac">[36v\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/36v.webp),[37r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/37r.webp)</span> {.crossed}
 
 But if “I have toothache” stands for a moan, what does “he has toothache” stand for? One might say: it too stands for a moan, that of compassion.
 
@@ -1809,15 +1792,15 @@ One could from the beginning teach the child the expression “I think he has to
 
 ### [Ms-149](/ms-149/#38v.4) <span class="fac">[38v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/38v.webp)</span>
 
-In “I have toothache” the expression of pain is brought to the same form as a description “I have a matchbox”.
+In “I have toothache” the expression of pain is brought to the same form as a description “I have <span class="doubt">a matchbox</span>”.
 
 ### [Ms-149](/ms-149/#38v.5+39r.1) <span class="fac">[38v\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/38v.webp),[39r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/39r.webp)</span>
 
-We teach the child to say “I have been lying” when it has behaved in a certain way. Imagine here a typical case of a lie. Also this expression goes along with a particular situation, facial expressions, say of shame, tones of reproach etc. But doesn't the child know that it is lying before ever I teach him the word? Is this meant to be a metaphysical question or a question about facts? It doesn't know it as words. And why should it know it at all? – “But do you assume that it has only the facial expression of shame, e.g., without the _feeling_ of shame? Mustn't you describe the inside situation as well as the outside one?” – But what if I said that by facial expression of shame I meant what you mean by the facial expression & the feeling, unless I explicitly distinguish between genuine, & faked facial expressions? It is, I think, misleading to describe the genuine expression as a _sum_ of the expression & something else, though it is just as misleading to say that the genuine expression is nothing but a particular behaviour. We just misunderstand / get the function of our words of language if we :
+We teach the child to say “I have been lying” when it has behaved in a certain way. Imagine here a typical case of a lie. Also this expression goes along with a particular situation, facial expressions, say of shame, tones of reproach etc. But doesn't the child know that it is lying before ever I teach him the word? Is this meant to be a metaphysical question or a question about facts? It doesn't know it as words. And why should it know it at all? – “But do you assume that it has only the facial expression of shame, e.g., without the _feeling_ of shame? Mustn't you describe the inside situation as well as the outside one?” – But what if I said that by facial expression of shame I meant what you mean by the facial expression & the feeling, unless I explicitly distinguish between genuine, & faked facial expressions? It is, I think, misleading to describe the genuine expression as a _sum_ of the expression & something else, though it is just as misleading to say that the genuine expression is nothing but a particular behaviour. We just misunderstand / get the function of our words of language <span class="doubt">if we</span> :
 
 ### [Ms-149](/ms-149/#39v.1) <span class="fac">[39v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/39v.webp)</span>
 
-We teach the child the use of the word “to speak”. = Later it uses the expression “I speak to myself”. = We then say “We never know whether & what a person speaks to himself”.
+We teach the child the use of the word “to speak”. = Later it uses the expression “I speak to myself”. = We then say “We never know whether <span class="doubt">& what</span> a person speaks to himself”.
 
 ### [Ms-149](/ms-149/#39v.2) <span class="fac">[39v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/39v.webp)</span>
 
@@ -1837,7 +1820,7 @@ But couldn't one say that if I speak of a man's angry voice meaning that he was 
 
 ### [Ms-149](/ms-149/#40r.4+40v.1) <span class="fac">[40r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/40r.webp),[40v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/40v.webp)</span>
 
-But how does it do that? The answer to this would be an explanation of the use of the expression. But how could this explanation reach _under the surface_? It is an explanation about symbols & it states in which cases these symbols are used. But how does it characterize these cases? Can it in the end do more than distinguish two expressions? I.e. describe a game with two expressions? “Then is there nothing under the surface?!” But I said that I was going to distinguish two expressions, one for the ‘surface’ & one for ‘what is below the surface’ only remember that these expressions themselves correspond to a _picture_, not to its usage. It is just as misleading to say that there is just surface & nothing underneath it as that there is something below the surface & that there isn't just the surface. Because once we use the picture of the ‘surface’ it is most natural to use it such as to express the distinction as that between something on & something below the surface. Because we naturally use the picture to express the distinction as that between ‘on the surface’ & ‘below the surface’ But we misapply the picture if we ask whether both cases are or aren't on the surface.
+But how does it do that? The answer to this would be an explanation of the use of the expression. But how could this explanation reach _under the surface_? It is an explanation about symbols & it states in which cases these symbols are used. But how does it characterize these cases? Can it in the end do more than distinguish two expressions? I.e. describe a game with two expressions? “Then is there nothing under the surface?!” But I said that I was going to distinguish two expressions, one for the ‘surface’ & one for ‘what is below the surface’ only remember that these expressions themselves correspond to a _picture_, <span class="doubt">not to its usage</span>. It is just as misleading to say that there is just surface & nothing underneath it as that there is something below the surface & that there isn't just the surface. Because once we use the picture of the ‘surface’ it is most natural to use it such as to express the distinction as that between something on & something below the surface. Because we naturally use the picture to express the distinction as that between ‘on the surface’ & ‘below the surface’ But we misapply the picture if we ask whether both cases are or aren't on the surface.
 
 ### [Ms-149](/ms-149/#41r.1+41v.1+42r.1) <span class="fac">[41r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/41r.webp),[41v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/41v.webp),[42r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/42r.webp)</span>
 
@@ -1859,7 +1842,7 @@ Colour: black & white chequered.
 
 ### [Ms-149](/ms-149/#42r.5+42v.1) <span class="fac">[42r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/42r.webp),[42v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/42v.webp)</span>
 
-“Primary colours are those used in flags.” It is queer that one never uses brown on a flag & says it is a blend of yellow, black & red although nobody can really produce a proper brown by mixing these colours.
+“Primary colours are those used in flags.” It is queer that one never uses brown on a flag & says it is a blend of yellow, black & red although nobody can really produce a <span class="doubt">proper</span> brown by mixing these colours.
 
 ### [Ms-149](/ms-149/#42v.2) <span class="fac">[42v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/42v.webp)</span>
 
@@ -1879,7 +1862,7 @@ Shall we say that a pointillist sees the objects as he paints them?
 
 ### [Ms-149](/ms-149/#42v.6+43r.1) <span class="fac">[42v\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/42v.webp),[43r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/43r.webp)</span>
 
-It seems as though, however the outward circumstances change, once the word is fastened to a particular personal experience, it now retains its meaning; and that therefore I can now use it with sense whatever may happen. To say that I can't doubt whether I see red is in a sense absurd as the game I play with the expression “I see red” doesn't contain a doubt of this form. It seems, – whatever the circumstances I always know now whether to apply the word or not. It seems, at first it was a move in a special game, but then it becomes independent of this game. (This reminds one of the way the idea of length seems to become emancipated from any particular method of measuring it.)
+It seems as though, however the outward circumstances change, once the word is fastened to a particular <span class="doubt">personal</span> experience, it now retains its meaning; and that therefore I can now use it with sense whatever may happen. To say that I can't doubt whether I see red is in a sense absurd as the game I play with the expression “I see red” doesn't contain a doubt of this form. It seems, – whatever the circumstances I always know now whether to apply the word or not. It seems, at first it was a move in a special game, but then it becomes independent of this game. (This reminds one of the way the idea of length seems to become emancipated from any particular method of measuring it.)
 
 ### [Ms-149](/ms-149/#43r.2) <span class="fac">[43r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/43r.webp)</span>
 
@@ -1963,7 +1946,7 @@ Frage Dich: Kann das ↗) nur _ich_ sehen, ober kann es auch ein Andrer sehen? W
 
 ### [Ms-149](/ms-149/#46r.2) <span class="fac">[46r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/46r.webp)</span>
 
-Für mich existiert kein Unterschied zwischen _ich_ & _das↗_; & das Wort “ich” ist für mich kein Signal, das einen Ort oder eine Person hervorhebt.
+Für mich existiert kein Unterschied zwischen _ich_ & _das↗_; & das Wort “ich” ist für mich kein Signal, das einen Ort oder eine Person <span class="doubt">hervorhebt</span>.
 
 ### [Ms-149](/ms-149/#46r.3) <span class="fac">[46r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/46r.webp)</span>
 
@@ -2033,7 +2016,7 @@ I can tell you the fact p because I know that p is the case. It has sense to say
 
 (y) f(a)․⊃․~f(y)
 
-Examine the proposition: “There is something there”, referring to the visual sensation I am now having. Aren't we inclined to think that this is a statement making sense & being true? And on the other hand, isn't it a pseudo statement? But what (what entity) do you mean (refer to), when you say that sentence? – Aren't we here up against the old difficulty that it seems to us that meaning something was a special state or activity of mind? For it is true that saying these words I am in a special state of mind, I stare at something, – but this just doesn't constitute meaning.
+Examine the proposition: “There is something there”, referring to the visual sensation I am now having. Aren't we inclined to think that this is a statement making sense & being true? And on the other hand, isn't it a pseudo statement? But what (what entity) do you mean (refer to), when you say that sentence? – Aren't we here up against the old difficulty that it seems to us that meaning something was a special state or activity of mind? For it is true that saying these words I am in a special state of mind, I stare at something, – but this <span class="doubt">just</span> doesn't constitute meaning.
 
 ### [Ms-149](/ms-149/#48v.2) <span class="fac">[48v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-149/48v.webp)</span>
 
@@ -2103,7 +2086,7 @@ Geometrie in welcher zwei Gerade die einen Winkel bilden erst ein Stück mit ein
 
 ### [Ms-151](/ms-151/#3.2) <span class="fac">[3\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-151/3.webp)</span>
 
-If one says to the solipsist John Smith “so you say that of all people only John Smith really sees”, he doesn't really recognize this to be his view. He didn't mean that if you regard him as one man amongst other men he had any special privilege. – He would be inclined to say: “Not John Smith has any particular privilege (it would be ridiculous to say this), but _I_ have, as seen by myself.”
+If one says to the solipsist John Smith “so you say that of all people only John Smith really sees”, he doesn't really recognize this to be his view. He didn't mean that if you regard him as one man amongst other men he had any special privilege. – He would be inclined to say: “Not John Smith has any particular privilege (it would be ridiculous to say this), but _I_ have, <span class="doubt">as seen by myself</span>.”
 
 ### [Ms-151](/ms-151/#3.3) <span class="fac">[3\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-151/3.webp)</span>
 
@@ -2147,11 +2130,11 @@ It seems that the visual image which I'm having is something I can point to; tha
 
 ### [Ms-151](/ms-151/#7.3+8.1) <span class="fac">[7\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-151/7.webp),[8\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-151/8.webp)</span>
 
-This object seems to be inadequately described as “that which I see”, “my visual image”, as it has nothing to do with any particular human being. Rather I should like to call it “what's seen”. And so far it's all right only now I've got to say what can be said about this object, in what sort of language game. “What's seen” is to be used. For at first sight one should feel inclined to use this expression as one uses a word designating a physical object & only on second thought I see that I can't do that. – When I said that here seems to be an object I can point to & talk about, it was just that I was comparing it to a physical object. For only on second thought it appears that the idea of “talking about” isn't applicable here. (I could have compared the ‘object’ to a theatre decoration.)
+This object seems to be inadequately described as “that which I see”, “my visual image”, as it has nothing to do with any particular human being. Rather I should like to call it “what's seen”. And so far <span class="doubt">it's all right</span> only now I've got to say what can be said about this object, in what sort of language game. “What's seen” is to be used. For at first sight one should feel inclined to use this expression as one uses a word designating a physical object & only on second thought I see that I can't do that. – When I said that here seems to be an object I can point to & talk about, it was just that I was comparing it to a physical object. For only on second thought it appears that the idea of “talking about” isn't applicable here. (I could have compared the ‘object’ to a theatre decoration.)
 
 ### [Ms-151](/ms-151/#8.2) <span class="fac">[8\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-151/8.webp)</span>
 
-Now when could I be said to speak about that object? When would I say I did speak about it? – _Obviously_ when I describe – as we should say – my visual image. And perhaps only if _I_ describe it, & only if I describe it to myself. But what is the point in this case of saying that when I describe to myself what I see I describe a (peculiar) object called “what is seen”? Why talk of a particular object here? Isn't this due to a misunderstanding?
+Now when could I be said to speak about that object? When would I say I did speak about it? – _Obviously_ when I describe – as we should say – my visual image. And perhaps only if _I_ describe it, & only if I describe it to myself. But what is the point <span class="doubt">in this case</span> of saying that when I describe to myself what I see I describe a (<span class="doubt">peculiar</span>) object called “what is seen”? Why talk of a particular object here? Isn't this due to a misunderstanding?
 
 ### [Ms-151](/ms-151/#8.3+9.1) <span class="fac">[8\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-151/8.webp),[9\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-151/9.webp)</span>
 
@@ -2251,7 +2234,7 @@ First of all it seems that we are partial for ‘behaviour’ that we wish to ex
 
 ### [Ms-151](/ms-151/#26.2) <span class="fac">[26\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-151/26.webp)</span>
 
-There is an ordinary (& unproblematic) way of using such a word as “toothache”, but we are inclined on philosophizing about it to give it a different use finding out however that we can then do away with it entirely because that proposed use as a matter of fact makes it into a useless symbol.
+There is an ordinary (<span class="doubt">& unproblematic</span>) way of using such a word as “toothache”, but we are inclined on philosophizing about it to give it a different use finding out however that we can then do away with it entirely because that proposed use as a matter of fact makes it into a useless symbol.
 
 ### [Ms-151](/ms-151/#26.3) <span class="fac">[26\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-151/26.webp)</span>
 
@@ -2291,7 +2274,7 @@ Why should I say that the ‘expression’ derives its meaning from the feeling 
 
 ### [Ms-151](/ms-151/#29.4+30.1) <span class="fac">[29\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-151/29.webp),[30\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-151/30.webp)</span>
 
-We feel the queer temptation to describe our language & its use, introducing into our description an element of which we ourselves say that it is not part of the language. It is a peculiar phenomenon of iridescence which seems to fool us.
+We <span class="doubt">feel</span> the queer temptation to describe our language & its use, introducing into our description an element of which we ourselves say that it is not part of the language. It is a peculiar phenomenon of iridescence which seems to fool us.
 
 ### [Ms-151](/ms-151/#30.2) <span class="fac">[30\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-151/30.webp)</span>
 
@@ -2363,7 +2346,7 @@ Examine: “If you don't know that you're having toothache, you don't have tooth
 
 ### [Ms-151](/ms-151/#34.3+35.1) <span class="fac">[34\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-151/34.webp),[35\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-151/35.webp)</span>
 
-“I know what the word ‘toothache’ means, it produces one particular idea in my mind”. But _what_ image? – “That can't be explained.” – But if it can't be explained what was the meaning of saying that it produced one particular image? You could say the same about the words “image in your mind”. And all that it comes to is that you are using certain words without an explanation. “But can't I explain them to myself? Or understand them myself without giving an explanation? Can't I give a private explanation? But is this anything you can call an explanation?” Is staring a private explanation?
+“I know what the word ‘toothache’ means, it produces one particular <span class="doubt">idea</span> in my mind”. But _what_ image? – “That can't be explained.” – But if it can't be explained what was the meaning of saying that it produced one particular image? You could say the same about the words “image in your mind”. And all that it comes to is that you are using certain words without an explanation. “But can't I explain them to myself? Or understand them myself without giving an explanation? Can't I give a private explanation? But is this anything you can call an explanation?” Is staring a private explanation?
 
 ### [Ms-151](/ms-151/#35.2) <span class="fac">[35\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-151/35.webp)</span>
 

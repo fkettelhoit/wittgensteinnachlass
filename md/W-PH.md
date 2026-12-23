@@ -38,19 +38,19 @@ Beiläufig gesprochen, hat es in der alten Auffassung – etwa der, der (großen
 
 ### [Ts-213](/ts-213/#408r.2) <span class="fac">[408r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/408r.webp)</span>
 
-Ist die Grammatik, _wie ich das Wort gebrauche_, nur die Beschreibung der tatsächlichen Handhabung der Sprache? So daß ihre Sätze eigentlich wie Sätze einer Naturwissenschaft aufgefaßt werden könnten? Das könnte man die deskriptive Wissenschaft vom Sprechen nennen, im Gegensatz zu der vom Denken.
+Ist die Grammatik, <span class="doubt">wie ich das Wort gebrauche</span>, nur die Beschreibung der tatsächlichen Handhabung der Sprache? So daß ihre Sätze eigentlich wie Sätze einer Naturwissenschaft aufgefaßt werden könnten? Das könnte man die deskriptive Wissenschaft vom Sprechen nennen, im Gegensatz zu der vom Denken.
 
 ### [Ts-213](/ts-213/#408r.3) <span class="fac">[408r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/408r.webp)</span>
 
-Es könnten ja auch die Regeln _des Schachspiels_ als Sätze aus der Naturgeschichte des Menschen aufgefaßt werden. (Wie die Spiele der Tiere in naturgeschichtlichen Büchern beschrieben werden.)
+Es könnten ja auch die Regeln <span class="doubt">des Schachspiels</span> als Sätze aus der Naturgeschichte des Menschen aufgefaßt werden. (Wie die Spiele der Tiere in naturgeschichtlichen Büchern beschrieben werden.)
 
 ### [Ts-213](/ts-213/#408r.4+409r.1) <span class="fac">[408r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/408r.webp),[409r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/409r.webp)</span>
 
-Wenn ich einen philosophischen Fehler rektifiziere und sage, man hat sich das immer so vorgestellt, aber so ist es nicht, so zeige ich immer auf eine Analogie, nach der man sich gerichtet hat, und, daß diese Analogie nicht _stimmt_.
+Wenn ich einen philosophischen Fehler rektifiziere und sage, man hat sich das immer so vorgestellt, aber so ist es nicht, so zeige ich immer auf eine Analogie, nach der man sich gerichtet hat, und, daß diese Analogie nicht <span class="doubt">stimmt</span>.
 
 ### [Ts-213](/ts-213/#409r.2) <span class="fac">[409r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/409r.webp)</span>
 
-Die Wirkung einer in die Sprache aufgenommenen falschen Analogie: Sie _bedeutet_ einen ständigen Kampf und Beunruhigung (quasi einen ständigen Reiz). Es ist, wie wenn ein Ding aus der Entfernung ein Mensch zu sein scheint, weil wir dann _Gewisses_ nicht wahrnehmen, und in der Nähe sehen wir, daß es ein Baumstumpf ist. Kaum entfernen wir uns ein wenig und verlieren die Erklärungen aus dem Auge, so erscheint uns _eine_ Gestalt; sehen wir daraufhin näher zu, so sehen wir eine andere; nun entfernen wir uns wieder, etc. etc..
+Die Wirkung einer in die Sprache aufgenommenen falschen Analogie: Sie <span class="doubt">bedeutet</span> einen ständigen Kampf und Beunruhigung (quasi einen ständigen Reiz). Es ist, wie wenn ein Ding aus der Entfernung ein Mensch zu sein scheint, weil wir dann <span class="doubt">Gewisses</span> nicht wahrnehmen, und in der Nähe sehen wir, daß es ein Baumstumpf ist. Kaum entfernen wir uns ein wenig und verlieren die Erklärungen aus dem Auge, so erscheint uns _eine_ Gestalt; sehen wir daraufhin näher zu, so sehen wir eine andere; nun entfernen wir uns wieder, etc. etc..
 
 ### [Ts-213](/ts-213/#409r.3) <span class="fac">[409r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/409r.webp)</span>
 
@@ -70,7 +70,7 @@ Der Philosoph liefert uns das Wort, womit man die Sache ausdrücken und unschäd
 
 ### [Ts-213](/ts-213/#410r.1) <span class="fac">[410r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/410r.webp)</span>
 
-(Die Wahl unserer Worte ist so wichtig, weil es gilt, die Physiognomie der Sache _genau_ zu treffen, weil nur der genau gerichtete Gedanke auf die richtige Bahn führen kann. Der Wagen muß _haargenau_ auf die Schiene gesetzt werden, damit er richtig weiterrollen kann.)
+(Die Wahl unserer Worte ist so wichtig, weil es gilt, die Physiognomie der Sache <span class="doubt">genau</span> zu treffen, weil nur der genau gerichtete Gedanke auf die richtige Bahn führen kann. Der Wagen muß <span class="doubt">haargenau</span> auf die Schiene gesetzt werden, damit er richtig weiterrollen kann.)
 
 ### [Ts-213](/ts-213/#410r.2) <span class="fac">[410r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/410r.webp)</span>
 
@@ -102,11 +102,11 @@ Woher nimmt die Betrachtung ihre Wichtigkeit, da sie doch nur alles Interessante
 
 ### [Ts-213](/ts-213/#411r.4+412r.1) <span class="fac">[411r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/411r.webp),[412r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/412r.webp)</span>
 
-Woher nimmt die Betrachtung ihre Wichtigkeit: die uns darauf aufmerksam macht, daß man eine Tabelle auf mehr als _eine_ Weise brauchen kann, daß man sich eine Tabelle als Anleitung zum Gebrauch einer Tabelle _ausdenken_ kann, daß man einen Pfeil auch als Zeiger der Richtung von der Spitze zum Schwanzende auffassen kann, daß ich eine Vorlage auf mancherlei Weise als Vorlage benützen kann?
+Woher nimmt die Betrachtung ihre Wichtigkeit: die uns darauf aufmerksam macht, daß man eine Tabelle auf mehr als _eine_ Weise brauchen kann, daß man sich eine Tabelle als Anleitung zum Gebrauch einer Tabelle <span class="doubt">ausdenken</span> kann, daß man einen Pfeil auch als Zeiger der Richtung von der Spitze zum Schwanzende auffassen kann, daß ich eine Vorlage auf mancherlei Weise als Vorlage benützen kann?
 
 ### [Ts-213](/ts-213/#412r.2) <span class="fac">[412r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/412r.webp)</span>
 
-Wir führen die Wörter von ihrer metaphysischen, wieder auf ihre richtige Verwendung in der Sprache zurück. (Der Mann, der sagte, man könne nicht zweimal in den gleichen Fluß steigen, sagte etwas Falsches; man _kann_ zweimal in den gleichen Fluß steigen.) Und so sieht die Lösung aller philosophischen Schwierigkeiten aus. Ihre Antworten müssen, wenn sie richtig sind, _hausbacken_ und _gewöhnlich_ sein. Aber man muß sie im richtigen Geist anschauen, _dann macht das nichts_.
+Wir führen die Wörter von ihrer metaphysischen, wieder auf ihre <span class="doubt">richtige</span> Verwendung in der Sprache zurück. (Der Mann, der sagte, man könne nicht zweimal in den gleichen Fluß steigen, sagte etwas Falsches; man _kann_ zweimal in den gleichen Fluß steigen.) Und so sieht die Lösung aller philosophischen Schwierigkeiten aus. Ihre Antworten müssen, wenn sie richtig sind, <span class="doubt">hausbacken</span> und <span class="doubt">gewöhnlich</span> sein. Aber man muß sie im richtigen Geist anschauen, <span class="doubt">dann macht das nichts</span>.
 
 ### [Ts-213](/ts-213/#412r.3) <span class="fac">[412r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/412r.webp)</span>
 
@@ -146,7 +146,7 @@ Anderseits wäre es irreführend zu sagen, daß wir das Wesentliche der Grammati
 
 ### [Ts-213](/ts-213/#413r.5) <span class="fac">[413r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/413r.webp)</span>
 
-Eher könnten wir sagen, daß wir doch etwas Anderes Grammatik nennen, als er. Wie wir eben Wortarten unterscheiden, wo für ihn kein Unterschied (_vorhanden_) ist.
+Eher könnten wir sagen, daß wir doch etwas Anderes Grammatik nennen, als er. Wie wir eben Wortarten unterscheiden, wo für ihn kein Unterschied (<span class="doubt">vorhanden</span>) ist.
 
 ### [Ts-213](/ts-213/#413r.6) <span class="fac">[413r\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/413r.webp)</span>
 
@@ -168,7 +168,7 @@ _Das Ziel: Durchsichtigkeit der Argumente. Gerechtigkeit._
 
 ### [Ts-213](/ts-213/#414r.3+415r.1) <span class="fac">[414r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/414r.webp),[415r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/415r.webp)</span>
 
-Es hat Einer gehört, daß der Anker eines Schiffes durch eine Dampfmaschine aufgezogen werde. Er denkt nur an die, welche das Schiff treibt (und nach welcher es Dampfschiff heißt) und kann sich, was er gehört hat, nicht erklären. (Vielleicht fällt ihm die Schwierigkeit auch erst später ein.) Nun sagen wir ihm: Nein, es ist nicht _diese_ Dampfmaschine, sondern außer ihr gibt es noch eine Reihe anderer an Bord und eine von diesen hebt den Anker. – War sein Problem ein philosophisches? War es ein philosophisches, wenn er von der Existenz anderer Dampfmaschinen auf dem Schiff gehört hatte und nur daran erinnert werden mußte? – Ich glaube, seine Unklarheit hat zwei Teile: Was der Erklärende ihm als Tatsache mitteilt, hätte der Fragende sehr wohl als Möglichkeit sich selber ausdenken können, und seine Frage in bestimmter Form, statt in der des bloßen Zugeständnisses der Unklarheit vorlegen können. Diesen Teil des Zweifels hätte er selber beheben können, dagegen konnte ihn Nachdenken nicht über die Tatsachen belehren. Oder: Die Beunruhigung, die davon herkommt, daß er die Wahrheit nicht wußte, konnte ihm kein Ordnen seiner Begriffe nehmen. Die andere Beunruhigung und Unklarheit wird durch die Worte “hier stimmt mir etwas nicht” gekennzeichnet und die Lösung, durch (_die Worte_): “Ach so, Du meinst nicht _die_ Dampfmaschine” oder – für einen andern Fall – “… Du meinst mit Dampfmaschine nicht nur Kolbenmaschine”.
+Es hat Einer gehört, daß der Anker eines Schiffes durch eine Dampfmaschine aufgezogen werde. Er denkt nur an die, welche das Schiff treibt (und nach welcher es Dampfschiff heißt) und kann sich, was er gehört hat, nicht erklären. (Vielleicht fällt ihm die Schwierigkeit auch erst später ein.) Nun sagen wir ihm: Nein, es ist nicht _diese_ Dampfmaschine, sondern außer ihr gibt es noch eine Reihe anderer an Bord und eine von diesen hebt den Anker. – War sein Problem ein philosophisches? War es ein philosophisches, wenn er von der Existenz anderer Dampfmaschinen auf dem Schiff gehört hatte und nur daran erinnert werden mußte? – Ich glaube, seine Unklarheit hat zwei Teile: Was der Erklärende ihm als Tatsache mitteilt, hätte der Fragende sehr wohl als Möglichkeit sich selber ausdenken können, und seine Frage in bestimmter Form, statt in der des bloßen Zugeständnisses der Unklarheit vorlegen können. Diesen Teil des Zweifels hätte er selber beheben können, dagegen konnte ihn Nachdenken nicht über die Tatsachen belehren. Oder: Die Beunruhigung, die davon herkommt, daß er die Wahrheit nicht wußte, konnte ihm kein Ordnen seiner Begriffe nehmen. Die andere Beunruhigung und Unklarheit wird durch die Worte “hier stimmt mir etwas nicht” gekennzeichnet und die Lösung, durch (<span class="doubt">die Worte</span>): “Ach so, Du meinst nicht _die_ Dampfmaschine” oder – für einen andern Fall – “… Du meinst mit Dampfmaschine nicht nur Kolbenmaschine”.
 
 ### [Ts-213](/ts-213/#415r.2) <span class="fac">[415r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/415r.webp)</span>
 
@@ -176,17 +176,17 @@ Die Arbeit des Philosophen ist ein Zusammentragen von Erinnerungen zu einem best
 
 ### [Ts-213](/ts-213/#415r.3) <span class="fac">[415r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/415r.webp)</span>
 
-Eine philosophische Frage ist ähnlich der, nach der Verfassung einer bestimmten Gesellschaft. – Und es wäre etwa so, als ob eine Gesellschaft ohne klar geschriebene Regeln zusammenkäme, aber mit einem Bedürfnis nach solchen: ja, auch mit einem Instinkt, durch welchen sie gewisse Regeln in ihren Zusammenkünften beobachten: nur, daß dies dadurch erschwert wird, daß nichts _hierüber_ klar ausgesprochen ist und keine Einrichtung getroffen, die die Regeln deutlich macht. So betrachten sie tatsächlich Einen von ihnen als Präsidenten, aber er sitzt nicht oben an der Tafel, ist durch nichts kenntlich und das erschwert die Verhandlung. Daher kommen wir und schaffen eine klare Ordnung: Wir setzen den Präsidenten an einen leicht kenntlichen Platz und seinen Sekretär zu ihm an ein eigenes Tischchen und die übrigen gleichberechtigten Mitglieder in zwei Reihen zu beiden Seiten des Tisches etc. etc..
+Eine philosophische Frage ist ähnlich der, nach der Verfassung einer bestimmten Gesellschaft. – Und es wäre etwa so, als ob eine Gesellschaft ohne klar geschriebene Regeln zusammenkäme, aber mit einem Bedürfnis nach solchen: ja, auch mit einem Instinkt, durch welchen sie gewisse Regeln in ihren Zusammenkünften beobachten: nur, daß dies dadurch erschwert wird, daß nichts <span class="doubt">hierüber</span> klar ausgesprochen ist und keine Einrichtung getroffen, die die Regeln deutlich macht. So betrachten sie tatsächlich Einen von ihnen als Präsidenten, aber er sitzt nicht oben an der Tafel, ist durch nichts kenntlich und das erschwert die Verhandlung. Daher kommen wir und schaffen eine klare Ordnung: Wir setzen den Präsidenten an einen leicht kenntlichen Platz und seinen Sekretär zu ihm an ein eigenes Tischchen und die übrigen gleichberechtigten Mitglieder in zwei Reihen zu beiden Seiten des Tisches etc. etc..
 
 ### [Ts-213](/ts-213/#415r.4+416r.1) <span class="fac">[415r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/415r.webp),[416r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/416r.webp)</span>
 
-Wenn man die Philosophie fragt: “_was ist_ – z.B. – Substanz?” so wird um eine Regel gebeten. Eine allgemeine Regel, die für das Wort “Substanz” _gilt_, d.h.: nach welcher ich zu spielen entschlossen bin. – Ich will sagen: die Frage “was ist …” bezieht sich nicht auf einen besonderen – praktischen – Fall, sondern wir fragen sie von unserem Schreibtisch aus. Erinnere Dich nur an den Fall des Gesetzes der Identität, um zu sehen, daß es sich bei der Erledigung einer philosophischen Schwierigkeit nicht um das Aussprechen neuer Wahrheiten über den Gegenstand der Untersuchung (der Identität) handelt. Die Schwierigkeit besteht nur darin, zu verstehen, was uns die Festsetzung einer Regel hilft. Warum die uns beruhigt, nachdem wir so _schwer_ beunruhigt waren. Was uns beruhigt ist offenbar, daß wir ein System sehen, das diejenigen Gebilde (_systematisch_) ausschließt, die uns immer beunruhigt haben, mit denen wir nichts anzufangen wußten und die wir doch respektieren zu müssen glaubten. Ist die Festsetzung einer solchen grammatischen Regel in dieser Beziehung nicht wie die Entdeckung einer Erklärung in der Physik? z.B., des Kopernikanischen Systems? Eine Ähnlichkeit ist vorhanden. – Das Seltsame an der philosophischen Beunruhigung und ihrer Lösung _möchte scheinen_, daß sie ist, wie die _Qual_ des Asketen, der, eine schwere Kugel unter Stöhnen stemmend, da stand und den ein Mann erlöste, indem er ihm sagte: “laß' sie fallen”. Man fragt sich: Wenn Dich diese Sätze beunruhigen, Du nichts mit ihnen anzufangen wußtest, warum ließest Du sie nicht schon früher fallen, was hat Dich daran gehindert? Nun, ich glaube, es war das falsche System, dem er sich anbequemen zu müssen glaubte, etc..
+Wenn man die Philosophie fragt: “_was ist_ – z.B. – Substanz?” so wird um eine Regel gebeten. Eine allgemeine Regel, die für das Wort “Substanz” _gilt_, d.h.: nach welcher ich zu spielen entschlossen bin. – Ich will sagen: die Frage “was ist …” bezieht sich nicht auf einen besonderen – praktischen – Fall, sondern wir fragen sie von unserem Schreibtisch aus. Erinnere Dich nur an den Fall des Gesetzes der Identität, um zu sehen, daß es sich bei der Erledigung einer philosophischen Schwierigkeit nicht um das Aussprechen neuer Wahrheiten über den Gegenstand der Untersuchung (der Identität) handelt. Die Schwierigkeit besteht nur darin, zu verstehen, was uns die Festsetzung einer Regel hilft. Warum die uns beruhigt, nachdem wir so <span class="doubt">schwer</span> beunruhigt waren. Was uns beruhigt ist offenbar, daß wir ein System sehen, das diejenigen Gebilde (<span class="doubt">systematisch</span>) ausschließt, die uns immer beunruhigt haben, mit denen wir nichts anzufangen wußten und die wir doch respektieren zu müssen glaubten. Ist die Festsetzung einer solchen grammatischen Regel in dieser Beziehung nicht wie die Entdeckung einer Erklärung in der Physik? z.B., des Kopernikanischen Systems? Eine Ähnlichkeit ist vorhanden. – Das Seltsame an der philosophischen Beunruhigung und ihrer Lösung <span class="doubt">möchte scheinen</span>, daß sie ist, wie die <span class="doubt">Qual</span> des Asketen, der, eine schwere Kugel unter Stöhnen stemmend, da stand und den ein Mann erlöste, indem er ihm sagte: “laß' sie fallen”. Man fragt sich: Wenn Dich diese Sätze beunruhigen, Du nichts mit ihnen anzufangen wußtest, warum ließest Du sie nicht schon früher fallen, was hat Dich daran gehindert? Nun, ich glaube, es war das falsche System, dem er sich anbequemen zu müssen glaubte, etc..
 
 Henne & Kreidestrich
 
 ### [Ts-213](/ts-213/#416r.2) <span class="fac">[416r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/416r.webp)</span>
 
-(Die besondere Beruhigung, welche eintritt, wenn wir einem Fall, den wir für einzigartig hielten, andere ähnliche Fälle an die Seite stellen können, tritt in unseren Untersuchungen immer wieder ein, wenn wir zeigen, daß ein Wort nicht nur _eine_ Bedeutung (oder, nicht nur zwei) hat, sondern in fünf oder sechs verschiedenen (_Bedeutungen_) gebraucht wird.)
+(Die besondere Beruhigung, welche eintritt, wenn wir einem Fall, den wir für einzigartig hielten, andere ähnliche Fälle an die Seite stellen können, tritt in unseren Untersuchungen immer wieder ein, wenn wir zeigen, daß ein Wort nicht nur _eine_ Bedeutung (oder, nicht nur zwei) hat, sondern in fünf oder sechs verschiedenen (<span class="doubt">Bedeutungen</span>) gebraucht wird.)
 
 ### [Ts-213](/ts-213/#417r.1) <span class="fac">[417r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/417r.webp)</span>
 
@@ -218,11 +218,11 @@ Denn sie kann ihn auch nicht begründen. Sie läßt alles wie es ist. Sie läßt
 
 ### [Ts-213](/ts-213/#418r.2) <span class="fac">[418r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/418r.webp)</span>
 
-(Ein Gleichnis gehört zu unserem _Gebäude_; aber wir können auch aus ihm keine Folgen ziehen; es führt uns nicht über sich selbst hinaus, sondern muß als Gleichnis stehen bleiben. Wir können keine Folgerungen daraus ziehen. So, wenn wir den Satz mit einem Bild vergleichen (wobei ja, was wir unter ‘Bild’ verstehen, schon früher in uns festliegen muß) oder, wenn ich die Anwendung der Sprache mit der, etwa, des Multiplikationskalküls vergleiche. Die Philosophie stellt eben alles bloß hin und erklärt und folgert nichts.)
+(Ein Gleichnis gehört zu unserem <span class="doubt">Gebäude</span>; aber wir können auch aus ihm keine Folgen ziehen; es führt uns nicht über sich selbst hinaus, sondern muß als Gleichnis stehen bleiben. Wir können keine Folgerungen daraus ziehen. So, wenn wir den Satz mit einem Bild vergleichen (wobei ja, was wir unter ‘Bild’ verstehen, schon früher in uns festliegen muß) oder, wenn ich die Anwendung der Sprache mit der, etwa, des Multiplikationskalküls vergleiche. Die Philosophie stellt eben alles bloß hin und erklärt und folgert nichts.)
 
 ### [Ts-213](/ts-213/#418r.3) <span class="fac">[418r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/418r.webp)</span>
 
-Da alles offen daliegt, ist auch nichts zu erklären. Denn was etwa nicht offen daliegt, interessiert uns nicht. Die Antwort auf die Frage _nach der Erklärung_ der Negation ist wirklich: verstehst Du sie denn nicht? Nun, wenn Du sie verstehst, _was gibt es da noch zu erklären_, was hat eine Erklärung da noch zu tun?
+Da alles offen daliegt, ist auch nichts zu erklären. Denn was etwa nicht offen daliegt, interessiert uns nicht. Die Antwort auf die Frage <span class="doubt">nach der Erklärung</span> der Negation ist wirklich: verstehst Du sie denn nicht? Nun, wenn Du sie verstehst, <span class="doubt">was gibt es da noch zu erklären</span>, was hat eine Erklärung da noch zu tun?
 
 ### [Ts-213](/ts-213/#418r.4) <span class="fac">[418r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/418r.webp)</span>
 
@@ -230,7 +230,7 @@ Wir müssen wissen, was _Erklärung_ heißt. Es ist die ständige Gefahr, dieses
 
 ### [Ts-213](/ts-213/#418r.5+419r.1) <span class="fac">[418r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/418r.webp),[419r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/419r.webp)</span>
 
-[→ VII/7] Methodologie, wenn sie von _der_ Messung redet, sagt nicht, aus welchem Material etwa wir den Maßstab am Vorteilhaftesten herstellen, um dies und dies Resultat zu erzielen; obwohl doch das auch zur Methode des Messens gehört. Vielmehr interessiert diese Untersuchung bloß, unter welchen Umständen wir sagen, eine Länge, eine Stromstärke, (u.s.w.) sei gemessen. Sie will die, von uns bereits verwendeten, uns geläufigen, Methoden tabulieren, um dadurch die Bedeutung der Worte “Länge”, “Stromstärke”, etc. festzulegen.)
+[→ VII/7] Methodologie, wenn sie von <span class="doubt">der</span> Messung redet, sagt nicht, aus welchem Material etwa wir den Maßstab am Vorteilhaftesten herstellen, um dies und dies Resultat zu erzielen; obwohl doch das auch zur Methode des Messens gehört. Vielmehr interessiert diese Untersuchung bloß, unter welchen Umständen wir sagen, eine Länge, eine Stromstärke, (u.s.w.) sei gemessen. Sie will die, von uns bereits verwendeten, uns geläufigen, Methoden tabulieren, um dadurch die Bedeutung der Worte “Länge”, “Stromstärke”, etc. festzulegen.)
 
 ### [Ts-213](/ts-213/#419r.2) <span class="fac">[419r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/419r.webp)</span>
 
@@ -242,7 +242,7 @@ Wollte man _Thesen_ in der Philosophie aufstellen, es könnte nie über sie zur 
 
 ### [Ts-213](/ts-213/#419r.4) <span class="fac">[419r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/419r.webp)</span>
 
-Die philosophisch wichtigsten Aspekte der Dinge sind durch ihre Einfachheit und Alltäglichkeit verborgen. (Man kann es nicht bemerken, weil man es immer (_offen_) vor Augen hat.)
+Die philosophisch wichtigsten Aspekte der Dinge sind durch ihre Einfachheit und Alltäglichkeit verborgen. (Man kann es nicht bemerken, weil man es immer (<span class="doubt">offen</span>) vor Augen hat.)
 
 ### [Ts-213](/ts-213/#419r.5) <span class="fac">[419r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/419r.webp)</span>
 
@@ -324,19 +324,19 @@ Lichtenberg: “Unsere ganze Philosophie ist Berichtigung des Sprachgebrauchs, a
 
 ### [Ts-213](/ts-213/#422r.4) <span class="fac">[422r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/422r.webp)</span>
 
-[→ Zu ‘Witz’ ‘Tiefe’] (Die Fähigkeit zur Philosophie besteht in der _Fähigkeit_, von einer Tatsache der Grammatik einen starken _und_ nachhaltigen Eindruck zu empfangen.)
+[→ Zu ‘Witz’ ‘Tiefe’] (Die <span class="doubt">Fähigkeit</span> zur Philosophie <span class="doubt">besteht</span> in der <span class="doubt">Fähigkeit</span>, von einer Tatsache der Grammatik einen starken <span class="doubt">und</span> nachhaltigen Eindruck zu empfangen.)
 
 ### [Ts-213](/ts-213/#422r.5+423r.1) <span class="fac">[422r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/422r.webp),[423r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/423r.webp)</span>
 
-Warum die grammatischen Probleme so hart und anscheinend unausrottbar sind – weil sie mit den ältesten Denkgewohnheiten, d.h. mit den ältesten Bildern, die in unsere Sprache selbst geprägt sind, _zusammenhängen_. ((Lichtenberg.))
+Warum die grammatischen Probleme so hart und anscheinend unausrottbar sind – weil sie mit den ältesten Denkgewohnheiten, d.h. mit den ältesten Bildern, die in unsere Sprache selbst geprägt sind, <span class="doubt">zusammenhängen</span>. ((Lichtenberg.))
 
 ### [Ts-213](/ts-213/#423r.2) <span class="fac">[423r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/423r.webp)</span>
 
-Das Lehren der Philosophie hat dieselbe ungeheure Schwierigkeit, welche der Unterricht in der Geographie hätte, wenn der Schüler eine Menge falsche und viel zu einfache Vorstellungen über den Lauf und _Zusammenhang_ der Flußläufe und Gebirgsketten mitbrächte.
+Das Lehren der Philosophie hat dieselbe ungeheure Schwierigkeit, welche der Unterricht in der Geographie hätte, wenn der Schüler eine Menge falsche und viel zu einfache Vorstellungen über den Lauf und <span class="doubt">Zusammenhang</span> der Flußläufe und Gebirgsketten mitbrächte.
 
 ### [Ts-213](/ts-213/#423r.3) <span class="fac">[423r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/423r.webp)</span>
 
-Die Menschen sind tief in den philosophischen d.i. grammatischen Konfusionen eingebettet. Und, sie daraus zu befreien, _setzt voraus_, daß man sie aus den ungeheuer mannigfachen Verbindungen herausreißt, in denen sie gefangen sind. Man muß sozusagen ihre ganze Sprache umgruppieren. – Aber diese Sprache ist ja so entstanden, weil Menschen die Neigung hatten – und haben – _so_ zu denken. Darum geht das Herausreißen nur bei denen, die in einer instinktiven Auflehnung gegen die Sprache leben. Nicht bei denen, die ihrem ganzen Instinkt nach in _der_ Herde leben, die diese Sprache als ihren _eigentlichen_ Ausdruck geschaffen hat.
+Die Menschen sind tief in den philosophischen d.i. grammatischen Konfusionen eingebettet. Und, sie daraus zu befreien, <span class="doubt">setzt voraus</span>, daß man sie aus den ungeheuer mannigfachen Verbindungen herausreißt, in denen sie gefangen sind. Man muß sozusagen ihre ganze Sprache umgruppieren. – Aber diese Sprache ist ja so entstanden, weil Menschen die Neigung hatten – und haben – _so_ zu denken. Darum geht das Herausreißen nur bei denen, die in einer instinktiven Auflehnung gegen die Sprache leben. Nicht bei denen, die ihrem ganzen Instinkt nach in _der_ Herde leben, die diese Sprache als ihren <span class="doubt">eigentlichen</span> Ausdruck geschaffen hat.
 
 ### [Ts-213](/ts-213/#423r.4) <span class="fac">[423r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/423r.webp)</span>
 
@@ -344,7 +344,7 @@ Die Sprache hat für Alle die gleichen Fallen bereit; das ungeheure Netz gut erh
 
 ### [Ts-213](/ts-213/#424r.1) <span class="fac">[424r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/424r.webp)</span>
 
-Man hört immer wieder die _Bemerkung_, daß die Philosophie eigentlich keinen Fortschritt mache, daß die gleichen philosophischen Probleme, die schon die Griechen beschäftigten, uns noch beschäftigen. Die das aber _sagen_, verstehen nicht den Grund, warum es so ist. Der ist aber, daß unsere Sprache sich gleich geblieben ist und uns immer wieder zu denselben Fragen verführt. Solange es ein Verbum ‘sein’ geben wird, das zu funktionieren scheint wie ‘essen’ und ‘trinken’, solange es Adjektive ‘identisch’, ‘wahr’, ‘falsch’, ‘möglich’ geben wird, solange von einem Fluß der Zeit und von einer Ausdehnung des Raumes die Rede sein wird, u.s.w., u.s.w., solange werden die Menschen immer wieder an die gleichen _rätselhaften Schwierigkeiten_ stoßen, und auf etwas starren, was keine Erklärung scheint wegheben zu können. Und dies befriedigt im Übrigen ein Verlangen nach dem Überirdischen, denn, indem sie die “Grenze des menschlichen Verstandes” zu sehen glauben, glauben sie natürlich, über ihn hinaus sehen zu können.
+Man hört immer wieder die <span class="doubt">Bemerkung</span>, daß die Philosophie eigentlich keinen Fortschritt mache, daß die gleichen philosophischen Probleme, die schon die Griechen beschäftigten, uns noch beschäftigen. Die das aber <span class="doubt">sagen</span>, verstehen nicht den Grund, warum es so ist. Der ist aber, daß unsere Sprache sich gleich geblieben ist und uns immer wieder zu denselben Fragen verführt. Solange es ein Verbum ‘sein’ geben wird, das zu funktionieren scheint wie ‘essen’ und ‘trinken’, solange es Adjektive ‘identisch’, ‘wahr’, ‘falsch’, ‘möglich’ geben wird, solange von einem Fluß der Zeit und von einer Ausdehnung des Raumes die Rede sein wird, u.s.w., u.s.w., solange werden die Menschen immer wieder an die gleichen <span class="doubt">rätselhaften Schwierigkeiten</span> stoßen, und auf etwas starren, was keine Erklärung scheint wegheben zu können. Und dies befriedigt im Übrigen ein Verlangen nach dem Überirdischen, denn, indem sie die “Grenze des menschlichen Verstandes” zu sehen glauben, glauben sie natürlich, über ihn hinaus sehen zu können.
 
 ### [Ts-213](/ts-213/#424r.2) <span class="fac">[424r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/424r.webp)</span>
 
@@ -352,11 +352,11 @@ Ich lese “‥‥ philosophers are no nearer to the meaning of ‘Reality’ th
 
 ### [Ts-213](/ts-213/#424r.3+425.1) <span class="fac">[424r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/424r.webp),[425\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/425r.webp)</span>
 
-Der Konflikt, in welchem wir uns in logischen Betrachtungen immer wieder befinden, ist wie der Konflikt zweier Personen, die miteinander einen Vertrag abgeschlossen haben, dessen letzte Formulierungen in leicht mißdeutbaren _Worten_ niedergelegt sind, wogegen die Erläuterungen zu diesen Formulierungen alles in unmißverständlicher Weise erklären. Die eine der beiden Personen nun hat ein kurzes Gedächtnis, vergißt die Erläuterungen immer wieder, mißdeutet die Bestimmungen des Vertrages und kommt fortwährend in Schwierigkeiten. Die andere muß immer von frischem an die Erläuterungen im Vertrag erinnern und die Schwierigkeit wegräumen.
+Der Konflikt, in welchem wir uns in logischen Betrachtungen immer wieder befinden, ist wie der Konflikt zweier Personen, die miteinander einen Vertrag abgeschlossen haben, dessen letzte Formulierungen in leicht mißdeutbaren <span class="doubt">Worten</span> niedergelegt sind, wogegen die Erläuterungen zu diesen Formulierungen alles in unmißverständlicher Weise erklären. Die eine der beiden Personen nun hat ein kurzes Gedächtnis, vergißt die Erläuterungen immer wieder, mißdeutet die Bestimmungen des Vertrages und kommt fortwährend in Schwierigkeiten. Die andere muß immer von frischem an die Erläuterungen im Vertrag erinnern und die Schwierigkeit wegräumen.
 
 ### [Ts-213](/ts-213/#425r.2) <span class="fac">[425r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/425r.webp)</span>
 
-Erinnere Dich daran, wie schwer es Kindern fällt, zu glauben, (_oder einzusehen_) daß ein Wort wirklich zwei ganz verschiedene Bedeutungen hat.
+Erinnere Dich daran, wie schwer es Kindern fällt, zu glauben, (<span class="doubt">oder einzusehen</span>) daß ein Wort wirklich zwei ganz verschiedene Bedeutungen hat.
 
 ### [Ts-213](/ts-213/#425r.3) <span class="fac">[425r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/425r.webp)</span>
 
@@ -364,11 +364,11 @@ Das Ziel der Philosophie ist es, eine Mauer dort zu errichten, wo die Sprache oh
 
 ### [Ts-213](/ts-213/#425r.4) <span class="fac">[425r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/425r.webp)</span>
 
-Die Ergebnisse der Philosophie sind die Entdeckung irgend eines schlichten Unsinns, und Beulen, die sich der Verstand beim Anrennen an die Grenze der Sprache geholt hat. Sie, die Beulen, lassen uns den Wert jener Entdeckung _verstehen_.
+Die Ergebnisse der Philosophie sind die Entdeckung irgend eines schlichten Unsinns, und Beulen, die sich der Verstand beim Anrennen an die Grenze der Sprache geholt hat. Sie, die Beulen, lassen uns den Wert jener Entdeckung <span class="doubt">verstehen</span>.
 
 ### [Ts-213](/ts-213/#425r.5) <span class="fac">[425r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/425r.webp)</span>
 
-Welcher Art ist unsere Untersuchung? Untersuche ich die Fälle, die ich als Beispiele anführe, auf ihre Wahrscheinlichkeit? oder _Tatsächlichkeit_? Nein, ich führe nur an, was möglich ist, gebe also grammatische Beispiele.
+Welcher Art ist unsere Untersuchung? Untersuche ich die Fälle, die ich als Beispiele anführe, auf ihre Wahrscheinlichkeit? oder <span class="doubt">Tatsächlichkeit</span>? Nein, ich führe nur an, was möglich ist, gebe also grammatische Beispiele.
 
 ### [Ts-213](/ts-213/#425r.6) <span class="fac">[425r\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/425r.webp)</span>
 
@@ -376,11 +376,11 @@ Philosophie wird nicht in Sätzen, sondern in einer Sprache niedergelegt.
 
 ### [Ts-213](/ts-213/#425r.7) <span class="fac">[425r\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/425r.webp)</span>
 
-Wie Gesetze nur Interesse gewinnen, wenn die Neigung besteht, sie zu übertreten, so gewinnen _gewisse_ grammatische Regeln erst dann Interesse, wenn die Philosophen sie übertreten möchten.
+Wie Gesetze nur Interesse gewinnen, wenn die Neigung besteht, sie zu übertreten, so gewinnen <span class="doubt">gewisse</span> grammatische Regeln erst dann Interesse, wenn die Philosophen sie übertreten möchten.
 
 ### [Ts-213](/ts-213/#426r.1) <span class="fac">[426r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/426r.webp)</span>
 
-Die Wilden haben Spiele (oder wir nennen es doch so), für die sie keine geschriebenen Regeln, kein Regelverzeichnis besitzen. Denken wir uns nun die Tätigkeit _eines Forschers_, die Länder dieser Völker zu bereisen und Regelverzeichnisse für ihre Spiele anzulegen. Das ist das ganze Analogon zu dem, was der Philosoph tut. ((Warum sage ich aber nicht: “Die Wilden haben Sprachen (oder wir …), … keine geschriebene Grammatik haben …”?))
+Die Wilden haben Spiele (oder wir nennen es doch so), für die sie keine geschriebenen Regeln, kein Regelverzeichnis besitzen. Denken wir uns nun die Tätigkeit <span class="doubt">eines Forschers</span>, die Länder dieser Völker zu bereisen und Regelverzeichnisse für ihre Spiele anzulegen. Das ist das ganze Analogon zu dem, was der Philosoph tut. ((Warum sage ich aber nicht: “Die Wilden haben Sprachen (oder wir …), … keine geschriebene Grammatik haben …”?))
 
 ### [Ts-213](/ts-213/#427r.1) <span class="fac">[427r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/427r.webp)</span>
 
@@ -428,7 +428,7 @@ Wenn die Philosophen ein Wort gebrauchen und nach seiner Bedeutung forschen, mu�
 
 ### [Ts-213](/ts-213/#430r.2) <span class="fac">[430r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/430r.webp)</span>
 
-(Die Philosophen sind oft wie kleine Kinder, die zuerst mit ihrem Bleistift _beliebige_ Striche auf ein Papier kritzeln und nun den Erwachsenen fragen “was ist das?” – Das ging so zu: Der Erwachsene hatte dem Kind öfters etwas vorgezeichnet und gesagt: “das ist ein Mann”, “das ist ein Haus”, u.s.w.. Und nun macht das Kind auch Striche und fragt: was ist nun _das_?)
+(Die Philosophen sind oft wie kleine Kinder, die zuerst mit ihrem Bleistift <span class="doubt">beliebige</span> Striche auf ein Papier kritzeln und nun den Erwachsenen fragen “was ist das?” – Das ging so zu: Der Erwachsene hatte dem Kind öfters etwas vorgezeichnet und gesagt: “das ist ein Mann”, “das ist ein Haus”, u.s.w.. Und nun macht das Kind auch Striche und fragt: was ist nun _das_?)
 
 ### [Ts-213](/ts-213/#431r.1) <span class="fac">[431r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/431r.webp)</span>
 
@@ -448,7 +448,7 @@ Die Unruhe in der Philosophie kommt daher, daß die Philosophen die Philosophie 
 
 ### [Ts-213](/ts-213/#432r.2) <span class="fac">[432r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/432r.webp)</span>
 
-(Statt der turbulenten Mutmaßungen und Erklärungen wollen wir ruhige _Darlegungen_ sprachlicher Tatsachen geben.)
+(Statt der turbulenten Mutmaßungen und Erklärungen wollen wir ruhige <span class="doubt">Darlegungen</span> sprachlicher Tatsachen geben.)
 
 ### [Ts-213](/ts-213/#432r.3) <span class="fac">[432r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/432r.webp)</span>
 
@@ -456,7 +456,7 @@ Wir müssen die ganze Sprache durchpflügen.
 
 ### [Ts-213](/ts-213/#432r.4) <span class="fac">[432r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/432r.webp)</span>
 
-(Die meisten Menschen, wenn sie eine philosophische Untersuchung anstellen wollen, machen es wie Einer, der äußerst nervös einen Gegenstand in einer Lade sucht. Er wirft Papiere aus der Lade heraus – das Gesuchte mag darunter sein – blättert hastig und ungenau unter den übrigen. Wirft wieder einige in die Lade zurück, bringt sie mit den andern durcheinander, u.s.w.. Man kann ihm dann nur sagen: Halt, wenn Du _so_ suchst, kann ich Dir nicht suchen helfen. Erst mußt Du anfangen, in vollster Ruhe methodisch eins nach dem andern zu untersuchen; dann bin ich auch bereit, mit Dir zu suchen und mich auch _in der Methode_ nach Dir zu richten.)
+(Die meisten Menschen, wenn sie eine philosophische Untersuchung anstellen wollen, machen es wie Einer, der äußerst nervös einen Gegenstand in einer Lade sucht. Er wirft Papiere aus der Lade heraus – das Gesuchte mag darunter sein – blättert hastig und ungenau unter den übrigen. Wirft wieder einige in die Lade zurück, bringt sie mit den andern durcheinander, u.s.w.. Man kann ihm dann nur sagen: Halt, wenn Du _so_ suchst, kann ich Dir nicht suchen helfen. Erst mußt Du anfangen, in vollster Ruhe methodisch eins nach dem andern zu untersuchen; dann bin ich auch bereit, mit Dir zu suchen und mich auch <span class="doubt">in der Methode</span> nach Dir zu richten.)
 
 ### [Ts-213](/ts-213/#433r.1) <span class="fac">[433r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/433r.webp)</span>
 
@@ -480,7 +480,7 @@ Ich möchte sagen: nichts zeigt unsere Verwandtschaft mit jenen Wilden besser, a
 
 ### [Ts-213](/ts-213/#434r.2) <span class="fac">[434r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/434r.webp)</span>
 
-Ja, diese Sonderbarkeit bezieht sich nicht nur auf die Ausdrücke “ghost” und “shade”, und es wird viel zu wenig Aufhebens davon gemacht, daß wir das Wort “Seele”, “Geist” (“spirit”) zu unserem eigenen gebildeten Vokabular zählen. _Dagegen_ ist es eine _Kleinigkeit_, daß wir nicht glauben, daß unsere Seele ißt und trinkt.
+Ja, diese Sonderbarkeit bezieht sich nicht nur auf die Ausdrücke “ghost” und “shade”, und es wird viel zu wenig Aufhebens davon gemacht, daß wir das Wort “Seele”, “Geist” (“spirit”) zu unserem eigenen gebildeten Vokabular zählen. <span class="doubt">Dagegen</span> ist es eine <span class="doubt">Kleinigkeit</span>, daß wir nicht glauben, daß unsere Seele ißt und trinkt.
 
 ### [Ts-213](/ts-213/#434r.3) <span class="fac">[434r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/434r.webp)</span>
 
@@ -492,7 +492,7 @@ Austreiben des Todes oder Umbringen des Todes; aber anderseits wird er als Gerip
 
 ### [Ts-213](/ts-213/#434r.5) <span class="fac">[434r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/434r.webp)</span>
 
-Die primitiven Formen unserer Sprache: Substantiv, Eigenschaftswort und Tätigkeitswort zeigen das einfache Bild, _auf_ dessen Form _sie_ alles zu bringen sucht.
+Die primitiven Formen unserer Sprache: Substantiv, Eigenschaftswort und Tätigkeitswort zeigen das einfache Bild, <span class="doubt">auf</span> dessen Form <span class="doubt">sie</span> alles zu bringen sucht.
 
 ### [Ts-213](/ts-213/#434r.6+435r.1) <span class="fac">[434r\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/434r.webp),[435r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/435r.webp)</span>
 

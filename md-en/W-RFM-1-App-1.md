@@ -17,7 +17,7 @@
 <tr><td>and</td> <td>ne ne p</td> <td>=</td> <td>ne p?</td></tr>
 </table>
 
-(In word-languages, a double negation very often means a negation.) Why do I then call both “negations”? What do they have in common? Well, it is clear that a large part of their use is the same. But that does not yet solve our problem. For we would like to say: It must also be true of both that a double negation is an affirmation, if we only understand the doubling accordingly. But _how_? – Well, in the way that it can, for example, be expressed by parentheses.
+(In word-languages, a double negation very often means a negation.) Why do I then call both “negations”? What do they have in common? Well, it is clear that <span class="doubt">a large part</span> of their use is the same. But that does not yet solve our problem. For we would like to say: It must also be true of both that a double negation is an affirmation, if we only understand the doubling accordingly. But _how_? – Well, in the way that it can, for example, be expressed by parentheses.
 
 (ne ne) p = ne p,  ne (ne p) = p
 
@@ -31,7 +31,7 @@ It just depends on how we add them (connected in series or in parallel).
 
 ### [Ts-222](/ts-222/#137.1) <span class="fac">[137\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/137.webp)</span>
 
-<span class="series-number">2</span> (Here we encounter a remarkable (and characteristic) phenomenon in philosophical investigations: the difficulty – I might say – is not to find the solution, but to recognize as the solution something that looks as if it were only a preliminary stage towards it. We have already said everything. – Not something that follows from it, but precisely _this_ is the solution! I think this is connected with the fact that we wrongly expect an explanation; while a description is the solution to the difficulty, if we give it its proper place in our investigation. If we dwell on it and do not try to go beyond it.)
+<span class="series-number">2</span> (Here we encounter a remarkable (<span class="doubt">and characteristic</span>) phenomenon in philosophical investigations: the difficulty – I might say – is not to find the solution, but to recognize as the solution something that looks as if it were only a preliminary stage towards it. We have already said everything. – Not something that follows from it, but precisely _this_ is the solution! I think this is connected with the fact that we wrongly expect an explanation; while a description is the solution to the difficulty, if we give it its proper place in our investigation. If we dwell on it and do not try to go beyond it.)
 
 ### [Ts-222](/ts-222/#137.2+138.1) <span class="fac">[137\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/137.webp),[138\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/138.webp)</span>
 
@@ -41,17 +41,17 @@ To _interpret_ “non non p” as the negation of the negated sentence, in the s
 
 ### [Ts-222](/ts-222/#137.2+138.1.2) <span class="fac">[137\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/137.webp),[138\[1\].2](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/138.webp)</span>
 
-<span class="series-number">4</span> “If ‘ne’ is a negation, then ‘ne ne p’ must, if only it is understood in the appropriate way, be equivalent to p.” “If one takes ‘ne ne p’ as the negation of p, one must understand the doubling differently.” One would like to say: “‘Doubling’ _means_ something different then, _therefore_ it now yields a negation”, that is, that it now yields a negation is the consequence of its different essence. “I now mean it as an intensification,” one would say. We replace what one means with the expression of what one means. Direct your gaze to the expression of what one means.
+<span class="series-number">4</span> “If ‘ne’ is a negation, then ‘ne ne p’ must, if only it is understood in the appropriate way, be equivalent to p.” “If one takes ‘ne ne p’ as the negation of p, one must understand the doubling differently.” One would like to say: “‘Doubling’ _means_ something different then, _therefore_ it now yields a negation”, that is, that it now yields a negation is the consequence of its different essence. “I now mean it as an intensification,” one would say. We replace what one means with the expression of what one means. Direct your <span class="doubt">gaze to the expression of what one means</span>.
 
 [→ See No. 60]
 
 ### [Ts-222](/ts-222/#138.2) <span class="fac">[138\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/138.webp)</span>
 
-<span class="series-number">5</span> When I uttered the double negation, what could my meaning it as an intensification have consisted in? To mean the doubling as a cancellation was, for example, to insert the parentheses. – “Yes, but these parentheses themselves can play different roles; for who says that in ‘non (non p)’ they are to be understood as parentheses in the usual sense, and not, for example, the first as a separator between the two ‘non’, the second as the full stop at the end of the sentence?” – Nobody says that. And you have now once again replaced your interpretation with words. What the parentheses mean will become apparent in their use and, in another sense, it lies perhaps in the rhythm of the visual impression of ‘non (non‑p)’.
+<span class="series-number">5</span> When I uttered the double negation, what could my meaning it as an intensification have consisted in? To mean the doubling as a cancellation was, for example, to insert the parentheses. – “Yes, but these parentheses themselves can play different roles; for who says that in ‘non (non p)’ they are to be understood as parentheses in the usual sense, and not, for example, the first as a separator between the two ‘non’, the second as the full stop at the end of the sentence?” – Nobody says that. And you have now once again replaced your interpretation with words. What the parentheses mean will become apparent in their use and, in another sense, it lies perhaps in the <span class="doubt">rhythm</span> of the visual impression of ‘non (non‑p)’.
 
 ### [Ts-222](/ts-222/#138.3+139.1) <span class="fac">[138\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/138.webp),[139\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/139.webp)</span>
 
-<span class="series-number">6</span> Should I now say that the meanings of “non” and “ne” are _somewhat_ different? That they are different varieties of negation? – No one would say that. For, one might object, does “do not go into this room!” perhaps not mean exactly the same as usual, if we establish the rule that “not not” should be used as a negation? – However, one might object to that: “If the two sentences ‘ne P’ and ‘non P’ say exactly the same thing, how can ‘ne ne’ not mean the same as ‘non non’?” But here we are simply assuming a symbolism – i.e., taking it as a model – in which it follows from ‘ne p = non p’ that the two words are used in the same way in all cases. In this particular case, a rotation through 180˚ and negation are in fact the same, and applying the proposition ‘non non p = p’ is like applying a particular geometry.
+<span class="series-number">6</span> Should I now say that the meanings of “non” and “ne” are _somewhat_ different? That they are different varieties of negation? – No one would say that. For, one might object, does “do not go into this room!” perhaps not mean exactly the same as usual, if we establish the rule that “not not” should be used as a negation? – However, one might object to that: “If the two sentences ‘ne P’ and ‘non P’ say exactly the same thing, how can ‘ne ne’ not mean the same as ‘non non’?” But here we are simply assuming a symbolism – i.e., taking it as a model – in which it follows from ‘ne p = non p’ that <span class="doubt">the two words</span> are used in the same way in all cases. In this particular case, a rotation through 180˚ and negation are in fact the same, and applying the proposition ‘non non p = p’ is like applying a particular geometry.
 
 ### [Ts-222](/ts-222/#139.3+140.1) <span class="fac">[139\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/139.webp),[140\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/140.webp)</span>
 
@@ -59,7 +59,7 @@ To _interpret_ “non non p” as the negation of the negated sentence, in the s
 
 ### [Ts-222](/ts-222/#140.2) <span class="fac">[140\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/140.webp)</span>
 
-<span class="series-number">8</span> We can (easily) imagine people with a ‘more primitive’ logic, in which something corresponding to our negation only exists for certain sentences; for example, for those that do not contain a negation. In the language of these people, one could then negate a sentence such as “He goes into this house”; but they would understand a doubling of the negation as a mere repetition, never as a cancellation of the negation.
+<span class="series-number">8</span> We can (<span class="doubt">easily</span>) imagine people with a ‘more primitive’ logic, in which something corresponding to our negation only exists for certain sentences; for example, for those that do not contain a negation. In the language of these people, one could then negate a sentence such as “He goes into this house”; but they would understand a doubling of the negation as a mere repetition, never as a cancellation of the negation.
 
 ### [Ts-222](/ts-222/#140.3) <span class="fac">[140\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/140.webp)</span>
 
@@ -93,7 +93,7 @@ But: 2 W = 4 feet, 3 W = 9 feet, etc. – So the sentence “this stick is 1 W l
 
 ### [Ts-222](/ts-222/#142.3) <span class="fac">[142\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/142.webp)</span>
 
-<span class="series-number">15</span> “‘ne’ and ‘non’ mean exactly the same thing in _this_ case.” – And _what_ exactly? – “Well, one should _not_ do such and such.” – But with that, you have only said that in this case ne p = non p, and we do not deny that. If you explain that ne ne p = ne p, non non p = p, then you are simply using the two words in different ways; and if one then adheres to the view that what they yield in certain combinations ‘depends’ on their meaning, on the meaning that they carry with them, then one must say that they must have different meanings if, when composed in the same way, they can yield different results.
+<span class="series-number">15</span> “‘ne’ and ‘non’ mean exactly the same thing in _this_ case.” – And _what_ exactly? – “Well, one should _not_ do such and such.” – But with that, you have only said that in this case ne p = non p, <span class="doubt">and we do not deny that</span>. If you explain that ne ne p = ne p, non non p = p, then you are simply using the two words in different ways; and if one then adheres to the view that what they yield in certain combinations ‘depends’ on their meaning, on the meaning that they carry with them, then one must say that they must have different meanings if, when composed in the same way, they can yield different results.
 
 ### [Ts-222](/ts-222/#142.4+143.1) <span class="fac">[142\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/142.webp),[143\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/143.webp)</span>
 
@@ -103,7 +103,7 @@ But: 2 W = 4 feet, 3 W = 9 feet, etc. – So the sentence “this stick is 1 W l
 
 <span class="series-number">17</span> But if the use of the signs is its meaning … Is it not remarkable that I say the word “is” is used with two different meanings (as ‘ε’ and ‘=’) and do not want to say that its meaning is its use as a copula and a sign of equality?
 
-One might say that these two kinds of use do not give _one_ meaning; the personal union through the same word is an inessential coincidence.
+One might say that these two kinds of use do not give _one_ meaning; the personal union through the same word is an <span class="doubt">inessential</span> coincidence.
 
 ### [Ts-222](/ts-222/#143.3+144.1) <span class="fac">[143\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/143.webp),[144\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/144.webp)</span>
 
@@ -139,7 +139,7 @@ One might say that these two kinds of use do not give _one_ meaning; the persona
 
 ### [Ts-222](/ts-222/#145.5+146.1) <span class="fac">[145\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/145.webp),[146\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/146.webp)</span>
 
-<span class="series-number">26</span> One says: the use of the same word is _here_ inessential, because the sameness does not bridge any transitions. But with this, one only describes the character of the game that one wants to play.
+<span class="series-number">26</span> One says: the use of the same word is <span class="doubt">here</span> inessential, because the sameness does not bridge any transitions. But with this, one only describes the character of the game that one wants to play.
 
 ### [Ts-222](/ts-222/#147.1) <span class="fac">[147\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/147.webp)</span>
 
