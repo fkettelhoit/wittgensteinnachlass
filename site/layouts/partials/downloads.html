@@ -1,8 +1,8 @@
-{{/* The download links after the language switcher: epub, pdf and, for documents
-     (not works), the facsimiles. Context: the page. Returns an HTML string. */}}
+{{/* Only documents with scans have a facsimile PDF. Works link to scans
+     from their source documents. Context: the page. Returns an HTML string. */}}
 {{ $stem := .File.ContentBaseName }}
 {{ $fac := "" }}
-{{ if ne .Params.doctype "Work" }}
+{{ if and (ne .Params.doctype "Work") (in .RawContent (printf "/webp/%s/" $stem)) }}
   {{ $fac = printf `, <a href="https://cdn.wittgensteinnachlass.com/2000px/pdf/%s.pdf">facsimiles</a>` $stem }}
 {{ end }}
 {{ return printf ` (<a href="/epub/%s.epub">epub</a>, <a href="/pdf/%s.pdf">pdf</a>%s)` $stem $stem $fac }}
