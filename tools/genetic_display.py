@@ -3,8 +3,10 @@
 
 Reads a document body on stdin, writes it to stdout with
   - the notation marks of undecided alternatives (⟦ ⟧, the ` // ` between readings, the
-    `/` of a single-word alternative such as `Regel/Regeln`) in <span class="gm">, so
-    they can be set apart from Wittgenstein's text, and
+    `/` of a single-word alternative such as `Regel/Regeln`) and of revisions (`⤳`) in
+    <span class="gm">, so they can be set apart from Wittgenstein's text, and
+  - what a revision replaced or deleted (`könnte` in `⟦könnte ⤳ möchte⟧`) in
+    <span class="earlier">, so that the text can be read in its last state, and
   - doubt marks (⌞ ⌟) as <span class="doubt">, as on the Reading pages, and
   - a group whose readings are all the same (English `is/is` for German `ist/sei`) as that
     one reading (`collapse_identical`).
@@ -27,6 +29,8 @@ READING = rf"(?:_⌞{WORD}⌟_|⌞_{WORD}_⌟|⌞{WORD}⌟|_{WORD}_|{WORD})"
 BARE = re.compile(rf"{READING}(?:/{READING})+")
 PROTECTED = re.compile(r"<[A-Za-z/!][^>]*>|\]\([^)]*\)|^#.*$", re.M)
 DOUBT = re.compile(r"⌞(.*?)⌟", re.S)
+# Lines whose Markdown a <span> would break: tables, headings, list items.
+BLOCK = re.compile(r"\||#|- |<(?:table|div)")
 
 
 def wordlike(c):
@@ -65,6 +69,94 @@ def collapse_identical(text):
     return "".join(out) + text[last:]
 
 
+def settle(text):
+    """The text with every revision at its last state: the Genetic text with the undecided
+    alternatives only, as `settle` in the parser (src/revisions.rs) gives it."""
+    if "⤳" not in text:
+        return text
+    stack = [["", False]]  # [text of the last state, whether the group is a revision]
+    i = 0
+    for m in re.finditer(r"[⟦⟧⤳]", text):
+        if m.start() > i:
+            stack[-1][0] += text[i:m.start()]
+        i = max(i, m.end())
+        if m.group() == "⟦":
+            stack.append(["", False])
+        elif len(stack) == 1:
+            stack[-1][0] += m.group()
+        elif m.group() == "⤳":
+            stack[-1] = ["", True]
+            i += text[i : i + 1] == " "
+        else:
+            shown, revision = stack.pop()
+            out = stack[-1][0]
+            if not revision:
+                stack[-1][0] = f"{out}⟦{shown}⟧"
+                continue
+            if shown[:1] and shown[0] in CLAUSE_END and out.endswith(" "):
+                out = out[:-1]
+            if not shown:
+                # A deletion takes one of the spaces around it along, or its paragraph.
+                after = text[i : i + 1]
+                if out.endswith(" ") and (not after or after in " \n" + CLAUSE_END + "⌟_*⟧"):
+                    out = out[:-1]
+                elif after == "\n" and not out:
+                    while text[i : i + 1] == "\n":
+                        i += 1
+                elif after in ("", "\n") and out.endswith("\n"):
+                    out = out.rstrip("\n")
+                elif after == " " and (not out or out[-1] in "\n(“„‘‚⌞_*⟦"):
+                    i += 1
+            stack[-1][0] = out + shown
+    while len(stack) > 1:
+        shown = stack.pop()[0]
+        stack[-1][0] += "⟦" + shown
+    return stack[0][0] + text[i:]
+
+
+CLAUSE_END = ",;:.?!)”’"
+WORD_GROUP = re.compile(rf"⟦({READING}(?: // {READING})+)⟧")
+
+
+def same_apart_from_revisions(german, english):
+    """Whether the two are the same text but for the revisions, which only the German has.
+    A revision within one of two words gives them brackets: `⟦⟦a ⤳ b⟧ // c⟧` for `b/c`."""
+    def words(text):
+        return WORD_GROUP.sub(lambda m: m.group(1).replace(" // ", "/"), text)
+    return german == english or words(settle(german)) == words(english)
+
+
+def earlier_states(text, protected):
+    """Where the earlier states of the revisions begin and end, as two sets of positions.
+    One <span> for each paragraph, none around blocks and empty states, and none within
+    another."""
+    ranges, stack = [], []
+    for i, c in enumerate(text):
+        if protected[i]:
+            continue
+        if c == "⟦":
+            stack.append([i + 1, None])
+        elif c == "⤳" and stack:
+            stack[-1][1] = i
+        elif c == "⟧" and stack:
+            start, end = stack.pop()
+            if end is not None:
+                # Those within its earlier states are part of them; those within its last
+                # state are marked themselves.
+                ranges = [r for r in ranges if not start <= r[0] < end]
+                ranges.append((start, end))
+    begin, close = set(), set()
+    for start, end in ranges:
+        for m in re.finditer(r"[^\n]+", text[start:end]):
+            a, b = start + m.start(), start + m.end()
+            while b > a and text[b - 1] == " ":
+                b -= 1
+            if b > a and not BLOCK.match(text, a, b):
+                begin.add(a)
+                close.add(b)
+    return begin, close
+
+
 def display(text):
     text = collapse_identical(text)
     protected = [False] * len(text)
@@ -81,13 +173,18 @@ def display(text):
         if wordlike(before[-1] if before else None) or wordlike(after[0] if after else None):
             continue
         bare_slash.update(m.start() + i for i, c in enumerate(m.group(0)) if c == "/")
+    begin, close = earlier_states(text, protected)
     out = []
     i = 0
     while i < len(text):
         c = text[i]
+        if i in close:
+            out.append("</span>")
+        if i in begin:
+            out.append('<span class="earlier">')
         if protected[i]:
             out.append(c)
-        elif c in "⟦⟧":
+        elif c in "⟦⟧⤳":
             out.append(MARK.format(c))
         elif (
             c == "/"

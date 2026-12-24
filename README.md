@@ -25,7 +25,7 @@ The `md/` directory contains Markdown files for individual documents and publish
 
 `index.md` is the home page. `all.md` lists the works and documents in the order used by the translation tool.
 
-The `genetic/` directory contains the **Genetic text** of every document: the same remarks with all readings of Wittgenstein's undecided alternatives (see [Genetic text](#genetic-text)). `md/` is its Reading text, which shows one reading of each alternative: the last one without a wavy underline (see [Format reference](#format-reference)). The parser writes both and checks, remark by remark, that the Genetic text gives back the Reading text exactly. `genetic-en/` is the English Genetic text, and `md-en/` its Reading text, with the same reading of each alternative as the German. The site shows the Genetic text at `/genetic/<document>/` and both Genetic texts side by side at `/en/genetic/<document>/` (staging only for now).
+The `genetic/` directory contains the **Genetic text** of every document: the same remarks with all readings of Wittgenstein's undecided alternatives and with his revisions (see [Genetic text](#genetic-text)). `md/` is its Reading text, which shows the last state of every revision and one reading of each alternative: the last one without a wavy underline (see [Format reference](#format-reference)). The parser writes both and checks, remark by remark, that the Genetic text gives back the Reading text exactly. `genetic-en/` is the English Genetic text (so far with the alternatives only, not the revisions), and `md-en/` its Reading text, with the same reading of each alternative as the German. The site shows the Genetic text at `/genetic/<document>/` and both Genetic texts side by side at `/en/genetic/<document>/` (staging only for now).
 
 The `graphics/` directory contains SVG drawings and diagrams referenced by the Markdown files.
 
@@ -81,7 +81,7 @@ Formulas are SVGs in `math/`. Each formula uses an `<img class="math math-inline
 - `# Heading` — document or work title (one per file)
 - `## Heading` — section titles within remarks (e.g. chapter headings in the manuscripts)
 - `### <span class="fac">[1\[1\]](url),[2\[1\]](url)</span>` — a remark heading with two pages. Links to works can precede the span. In a work, the span follows a source link such as `[Ts-227a](/ts-227a/#1.1)`.
-- `### … {.crossed}` — a remark Wittgenstein struck through as a whole, with an X or with single strokes: he rejected it, or crossed it off after copying it elsewhere. Its text is kept and shown muted. Text struck through within a remark is a deletion and is omitted, together with the rest of its sentence where that would otherwise be left as a fragment.
+- `### … {.crossed}` — a remark Wittgenstein struck through as a whole, with an X or with single strokes: he rejected it, or crossed it off after copying it elsewhere. Its text is kept and shown muted. Text struck through within a remark is a deletion (the Genetic text shows it as one) and is omitted, together with the rest of its sentence where that would otherwise be left as a fragment.
 - `_text_` — emphasis (italic), used for Wittgenstein's underlinings
 - `*text*` — the same emphasis (italic) where it occurs inside a word, e.g. `Empfindungs*begriff*`, since Markdown ignores `_` inside words
 - `**text**` — strong emphasis (bold), used for emphasis nested inside an emphasized passage
@@ -109,16 +109,28 @@ The generated home page (`index.md`) and list of documents (`all.md`) additional
 
 ### Genetic text
 
-The files in `genetic/` and `genetic-en/` use the same format, plus a notation for undecided alternatives that reads as plain text:
+The files in `genetic/` and `genetic-en/` use the same format, plus a notation for undecided alternatives and revisions that reads as plain text:
 
 - `⟦a // b⟧` — an undecided alternative: Wittgenstein left readings `a` and `b` (sometimes more) without choosing. ` // ` (with spaces) separates the readings. Groups nest: `⟦Aber wie ist das/dies möglich? // Aber wie geschieht dies?⟧`. A group that would be a whole reading of another group is written as readings of that group instead (`⟦des Messens // des Gebrauchs des Messens // der Gepflogenheit des Messens⟧`, not `⟦des Messens // ⟦des Gebrauchs des Messens // der Gepflogenheit des Messens⟧⟧`); the first and the last reading stay the same.
 - `a/b` — the same for single words, without brackets: `Regel/Regeln/Regelung`, `sagt/⌞heißt⌟`. Each reading begins and ends with a letter (a wavy underline or emphasis may cover the whole word), so page references such as "S. 89/4" are never alternatives. Next to an emphasis outside it, an emphasised reading keeps its brackets (`_ihn_ ⟦_verstehe_ // auffasse⟧`), since without them the two would read as one.
 - `⟦a //⟧`, `⟦// a⟧` — an alternative between a word and nothing; the position of the empty reading matters.
+- `⟦a ⤳ b⟧` — a revision: Wittgenstein replaced `a` with `b`. `⟦a ⤳⟧` is a deletion, `⟦⤳ b⟧` an insertion, and `⟦a ⤳ b ⤳ c⟧` a revision in several steps. In `⟦a ⤳ b ⤳ a⟧`, `b` was written as an alternative to `a`, usually above the line, and given up again; `a` itself need not have been struck out. Revisions and alternatives nest: in `⟦rot // sehr ⟦⤳ hell⟧ blau⟧`, `hell` was added to the second reading.
 - `⌞text⌟` — a wavy underline; the Reading text writes it as `<span class="doubt">`.
 
-Readings are trimmed: whitespace, and punctuation shared by every reading, stand outside the brackets, except that alternative sentences each keep their own final punctuation. Alternatives that differ only in punctuation or capitalisation aren't shown as alternatives. The Reading text takes the last reading of every group that contains no wavy underline (`⌞ ⌟`) once its own alternatives are resolved in the same way, or simply the last if all of them do: `⟦a // b // ⌞c⌟⟧` → b, `sagt/⌞heißt⌟` → sagt (`src/main.rs`, `reading_projection`). Readings that Wittgenstein struck out as a whole aren't in the Genetic text.
+Readings are trimmed: whitespace, and punctuation shared by every reading, stand outside the brackets, except that alternative sentences each keep their own final punctuation. Alternatives that differ only in punctuation or capitalisation aren't shown as alternatives. The Reading text takes the last reading of every group that contains no wavy underline (`⌞ ⌟`) once its own alternatives are resolved in the same way, or simply the last if all of them do: `⟦a // b // ⌞c⌟⟧` → b, `sagt/⌞heißt⌟` → sagt (`src/main.rs`, `reading_projection`). A reading that Wittgenstein struck out as a whole is an earlier state of the readings that are left: `⟦a ⤳ b⟧`, `⟦a ⤳ ⟦b // c⟧⟧`.
 
-`genetic-en/` mirrors `genetic/` group for group, each English reading translating the German one. Where English can't render a German difference (mood, as in `ist/sei`; relative pronouns; spelling variants), the English readings are the same (`is/is`). The English Reading text takes the readings chosen in the German, group by group; correct the English in `genetic-en/` and `md-en/` together. The file keeps such groups so that it still matches the German, but the site shows just the word (`tools/genetic_display.py`).
+Of every revision, the Reading text takes the last state. Without the revisions, the Genetic text is the text with the alternatives only (`src/revisions.rs`, `settle`; the same in `tools/genetic_display.py`): a deletion takes one of the spaces around it along, or its paragraph, and the space before a last state that begins with punctuation goes too (`Raum ⟦anzugeben ⤳ , gleichsam⟧` → `Raum, gleichsam`).
+
+The revisions are a selection. The Genetic text shows those that add or remove at least one whole word, and the whole word where a change begins or ends inside it. It leaves out:
+
+- changes inside a single word, to punctuation, capitals or emphasis only, false starts, words written twice, and whatever the Bergen transcription records as a slip or an overwritten letter
+- additions in other hands
+- the revisions within a passage that was itself replaced or deleted later: it is shown as it last stood
+- that a whole remark was inserted, and remarks deleted as a whole, which the edition doesn't have
+
+The states of one revision stand in the order in which they were written, as far as the Bergen transcription tells: a version that was kept stands before the ones tried after it and again at the end (`⟦Ergebnisse ⤳ Bemerkungen ⤳ Ergebnisse⟧`). Where the version kept is itself an addition and the other stands in the line, the one in the line came first (`⟦schaut ⤳ zusieht⟧`). Words added to a version and given up again are a deletion (`nennen ⟦können ⤳⟧`). When a revision was made isn't shown, nor which of two revisions came first.
+
+`genetic-en/` mirrors the alternatives of `genetic/` group for group, each English reading translating the German one. It doesn't have the revisions yet. Where English can't render a German difference (mood, as in `ist/sei`; relative pronouns; spelling variants), the English readings are the same (`is/is`). The English Reading text takes the readings chosen in the German, group by group; correct the English in `genetic-en/` and `md-en/` together. The file keeps such groups so that it still matches the German, but the site shows just the word (`tools/genetic_display.py`).
 
 ## Attribution
 

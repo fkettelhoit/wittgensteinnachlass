@@ -2,7 +2,7 @@
 
 This website aims to provide a reader-friendly electronic edition of the writings from Ludwig Wittgenstein’s _Nachlass_.
 
-It consists of a set of normalized transcriptions whose emphasis is on readability rather than on philological richness: we opted for editorial criteria whereby textual variants are not reproduced in the reading text (each document’s Genetic view shows them) and only those features of the originals which have the strongest semantic significance are preserved.
+It consists of a set of normalized transcriptions whose emphasis is on readability rather than on philological richness: we opted for editorial criteria whereby textual variants are not reproduced in the Reading text (each document’s Genetic text shows them, together with the revisions) and only those features of the originals which have the strongest semantic significance are preserved.
 
 The transcriptions are the result of a process in which both the facsimiles and the transcriptions made available in the [Bergen Nachlass Edition](https://wab.uib.no/wittgensteinonline.page) by the Wittgenstein Archives at the University of Bergen, the Wren Library at Trinity College Cambridge, and the Austrian National Library were used, with manual and automated editing leading to transcriptions that largely correspond to the Bergen Nachlass Edition but are more heavily normalized and, in some cases, rewritten.
 
@@ -60,7 +60,7 @@ The remarks can be browsed in two complementary ways:
 - Firstly, in their original arrangement as parts of manuscripts or typescripts. Manuscripts and typescripts, numbered according to von Wright’s catalogue, can in turn be browsed [by name](/#by-name) (i.e., by number), [by date](/#by-date), or [by format](/#by-format);
 - Secondly, in the arrangement they were given by the editors when they were published [as books](/#edited-writings). Please be aware that the remarks thus arranged do not produce a running text that is _identical_ to that of the published editions, because, on the one hand, the editors may have processed variants differently than they were processed on this website and, secondly, they almost always made changes in terms of orthography, punctuation, etc., while this website always displays the original text from the _Nachlass_.
 
-The transcription is a normalized reading text, not a diplomatic transcription. The textual phenomena that have been retained are the following:
+The transcription is normalized, not diplomatic. Each document comes in two forms: the **Reading text**, a clean text without variants and deletions, and the **Genetic text**, which also shows Wittgenstein’s undecided alternatives and his revisions. The textual phenomena that have been retained are the following:
 - Paragraph breaks;
 - Section breaks (marks added by Wittgenstein to signal a change in the topic being addressed);
 - Emphasis (although the difference between “regular” and “strong” emphasis, which often corresponds in Wittgenstein’s manuscripts to the difference between a single and double straight underline, has not been retained);
@@ -68,9 +68,9 @@ The transcription is a normalized reading text, not a diplomatic transcription. 
 - Remarks that Wittgenstein struck through as a whole, usually after copying them into another manuscript or typescript: they are shown muted and labelled “crossed out”.
 
 The transcription simplifies other features of the originals.
-- Variants have not been retained in the reading text: where a choice of words is accompanied by one or more alternatives, usually marked through double slashes, only the last has been retained, passing over any that contain a wavy underline (if all of them do, the last is shown); each document’s Genetic view shows all of them;
-- Deletions have not been retained: struck-out text, including passages struck through within a remark, is omitted entirely. Where a stroke runs through only part of a sentence and would leave a fragment, the whole sentence is omitted;
-- Insertions marked as such have been retained, but they have not been marked in any way and are simply part of the flow of the text;
+- Variants have not been retained in the Reading text: where a choice of words is accompanied by one or more alternatives, usually marked through double slashes, only the last has been retained, passing over any that contain a wavy underline (if all of them do, the last is shown); each document’s Genetic text shows all of them;
+- Deletions have not been retained in the Reading text: struck-out text, including passages struck through within a remark, is omitted entirely. Where a stroke runs through only part of a sentence and would leave a fragment, the whole sentence is omitted. Each document’s Genetic text shows what was deleted or replaced, as far as whole words are concerned; it leaves out changes within a word or to punctuation, slips of the pen, and additions in other hands, and it doesn’t tell apart revisions made at different times;
+- Insertions marked as such have been retained, but in the Reading text they have not been marked in any way and are simply part of the flow of the text; the Genetic text marks them;
 - Marginal signs (_Randzeichen_), which Wittgenstein used to highlight certain passages, to express his doubts about others, etc., have not been retained;
 - The original line breaks within paragraphs have been omitted.
 
