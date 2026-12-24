@@ -852,7 +852,7 @@ Man sagt vom Tisch und Stuhl nicht, daß sie denken, auch von der Pflanze nicht,
 
 ### [Ts-232](/ts-232/#656.4+657.1) <span class="fac">[656\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/656.webp),[657\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/657.webp)</span>
 
-<span class="series-number">208</span> Manchmal ist es wirklich, als ob ein Denken neben dem Reden (Lesen z.B.) einherliefe. Nicht aber, daß man's dann von dem Lesen isolieren könnte.. Viel mehr ist, was die Worte begleitet, wie eine Reihe kleiner Nebenbewegungen. Es ist, als werde man eine Straße entlang geführt, würfe aber Blicke rechts und links in alle Nebengäßchen.
+<span class="series-number">208</span> Manchmal ist es wirklich, als ob ein Denken neben dem Reden (Lesen z.B.) einherliefe. Nicht aber, daß man's dann von dem Lesen isolieren könnte. Viel mehr ist, was die Worte begleitet, wie eine Reihe kleiner Nebenbewegungen. Es ist, als werde man eine Straße entlang geführt, würfe aber Blicke rechts und links in alle Nebengäßchen.
 
 ### [Ts-232](/ts-232/#657.2) <span class="fac">[657\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/657.webp)</span>
 
