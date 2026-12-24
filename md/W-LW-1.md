@@ -1130,7 +1130,7 @@ Glauben, der & der habe keine Schmerzen, weil er keine äußert, – oder weil e
 
 [→ Ts. S. 751] “Konnte er sich nicht verstellen?” – Aber könnte er sich nicht nur _einbilden_, er verstellte sich? (Wäre dies nicht denkbar? & auf die Denkbarkeit kommt es uns hier an, nicht auf die Wahrscheinlichkeit.) Verstellung ist ja eben nur ein besonderer Fall; nur unter besondern Umständen können wir ein Benehmen als Verstellung deuten.
 
-### [Ms-137](/ms-137/#104a.7+104b.1) <span class="fac">[104a\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/104a.webp),[104b\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/104b.webp)</span>
+### [Ms-137](/ms-137/#104a.7+104b.1) <span class="fac">[104a\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/104a.webp),[104b\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/104b.webp)</span> [105a\[6\]\*](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/105a.webp "Relocated from here")
 
 <span class="series-number">253</span> Der Begriff ‘Verstellung’ knüpft an die Vorgänge & Situationen der Verstellung an. Also kann nicht alles Benehmen, unter allen Umständen Verstellung sein?
 

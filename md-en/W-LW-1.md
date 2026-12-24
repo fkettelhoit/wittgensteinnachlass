@@ -1130,7 +1130,7 @@ Believing that such-and-such a person is not in pain because he does not express
 
 [→ Typescript, p. 751] “Could he not have been pretending?” – But couldn’t he merely _imagine_ that he is pretending? (Wouldn’t this be conceivable? & it is the conceivability that matters here, not the probability.) Pretending is only a special case; only under special circumstances can we interpret behaviour as pretending.
 
-### [Ms-137](/ms-137/#104a.7+104b.1) <span class="fac">[104a\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/104a.webp),[104b\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/104b.webp)</span>
+### [Ms-137](/ms-137/#104a.7+104b.1) <span class="fac">[104a\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/104a.webp),[104b\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/104b.webp)</span> [105a\[6\]\*](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/105a.webp "Relocated from here")
 
 <span class="series-number">253</span> The concept of ‘pretending’ is connected to the events & situations of pretending. So not all behaviour, under all circumstances, can be pretending?
 

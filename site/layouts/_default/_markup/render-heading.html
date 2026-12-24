@@ -14,12 +14,12 @@
   {{- with findRESubmatch `^<a href="/((?:ms|ts)-[^/"]+)/#` $.Text 1 -}}
     {{- $id = printf "%s-%s" (index (index . 0) 1) $id -}}
   {{- end -}}
-  {{- /* A slip, insertion or continuation can be photographed on another page.
-    The adjacent links belong in the margin, outside the label used for the id.
-    Merge them only after computing the permanent address above. */ -}}
-  {{- $extra := `(<a href="[^"]+\.webp">[^<]+</a>(?:,<a href="[^"]+\.webp">[^<]+</a>)*)` -}}
-  {{- $text = replaceRE (printf `%s <span class="fac">` $extra) `<span class="fac">$1,` $text -}}
-  {{- $text = replaceRE (printf `</span> %s$` $extra) `,$1</span>` $text -}}
+  {{- /* Pages that hold part of the remark but aren't in its siglum (words Wittgenstein moved
+    there, a continuation, a slip) follow the span, marked with an asterisk and a tooltip:
+    they belong in the margin, but not in the label used for the id. Merge them only after
+    computing the permanent address above. */ -}}
+  {{- $link := `<a href="[^"]+\.webp" title="[^"]*">[^<]+</a>` -}}
+  {{- $text = replaceRE (printf `</span> (%s(?:,%s)*)$` $link $link) `,$1</span>` $text -}}
 {{- end -}}
 {{- /* A remark Wittgenstein crossed out as a whole (`{.crossed}`) is labelled in the margin,
   before the facsimile labels, which remarks.html moves out of the heading. */ -}}

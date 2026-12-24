@@ -1424,7 +1424,7 @@ One could of course say that in fact _only a_ has this relation to a, but in ord
 
 <span class="series-number">4˙10227253</span> For no proposition can answer such a question.
 
-### [Ms-104](/ms-104/#35.7) <span class="fac">[35\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/35.webp)</span>
+### [Ms-104](/ms-104/#35.7) <span class="fac">[35\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/35.webp)</span> [116\[3\]\*](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/116.webp "Relocated from here")
 
 <span class="series-number">4˙10227254</span> Thus one cannot, for example, ask: “Are there unanalysable subject-predicate propositions?” (or “2-place relations” or “relations between relations” etc.).
 
@@ -3652,7 +3652,7 @@ We can determine the general term of the formal series by giving its first term 
 
 <span class="series-number">5˙2522</span> The general term of the formal series a, O'a, O'O'a, ..... I therefore write thus: “[a, x, O'x]”. This expression in brackets is a variable. The first term of the expression is the beginning of the formal series, the second the form of an arbitrary term x of the series, and the third the form of that term of the series which immediately follows x.
 
-### [Ms-104](/ms-104/#116.1) <span class="fac">[116\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/116.webp)</span>
+### [Ms-104](/ms-104/#116.1) <span class="fac">[116\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/116.webp)</span> [35\[7\]\*](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/35.webp "Relocated from here")
 
 <span class="series-number">5˙5</span> Every truth-function is a result of the successive application of the operation (–T) (ξ, ....) to elementary propositions.
 

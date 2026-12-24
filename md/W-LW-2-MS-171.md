@@ -122,7 +122,7 @@ Ein Blinder berührt einen Gegenstand & fragt mich “Was ist das?” – Ich an
 
 Wozu dient die Aussage “Er weiß” & “Ich weiß”? Wie zeigt sich's, daß jemand etwas weiß? Denn nur wenn das klar ist, ist der Begriff des Wissens klar.
 
-### [Ms-171](/ms-171/#10.3) <span class="fac">[10\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-171/10.webp)</span> [12](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-171/12.webp)
+### [Ms-171](/ms-171/#10.3) <span class="fac">[10\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-171/10.webp)</span> [12\[1\]\*](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-171/12.webp "Relocated from here")
 
 Wenn Einer sagt: “Ja, jetzt weiß ich, daß es ein Baum ist” & wenn er's auch bei der richtigen Gelegenheit sagt, so ist das allein noch nicht ein Zeichen, daß er das Wort “wissen” wie wir verwendet.
 

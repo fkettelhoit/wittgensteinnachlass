@@ -44,7 +44,7 @@
 
 <span class="series-number">9</span> “The addition of white blurs the difference between light & dark, light & shadow”: does this define the concepts more precisely? I think so.
 
-### [Ms-172](/ms-172/#22.6) <span class="fac">[22\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-172/22.webp)</span> [23](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-172/23.webp) {.crossed}
+### [Ms-172](/ms-172/#22.6) <span class="fac">[22\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-172/22.webp)</span> [23\*](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-172/23.webp "Also on this page") {.crossed}
 
 <span class="series-number">10</span> If someone didn't find that to be the case, they wouldn't have the opposite experience; rather, we wouldn't understand them.
 

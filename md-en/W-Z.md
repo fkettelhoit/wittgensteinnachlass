@@ -2245,7 +2245,7 @@ Extension of a concept in a _theory_ (e.g. ‘wish-dream’).
 
 <span class="series-number">527</span> Is it not as if one wanted to imagine a facial expression that would not be capable of gradual, subtle changes, but, say, only had five positions; at each change it would pass with a single jerk from one position to the next. Would this rigid smile, for example, really be a smile? And why not? – We call a “smile” a facial expression in a normal sequence of facial expressions. – (Perhaps) I could not behave towards it in the same way as towards a smile. It would not, for example, make me smile myself. “No wonder,” one wants to say, “that we have this concept under _these_ circumstances.”
 
-### [Ts-233b](/ts-233b/#30.3) <span class="fac">[30\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233b/30.webp)</span> [30a](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233b/30a.webp)
+### [Ts-233b](/ts-233b/#30.3) <span class="fac">[30\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233b/30.webp)</span> [30a\*](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233b/30a.webp "Also on this page")
 
 <span class="series-number">528</span> An auxiliary construction. A tribe that we want to enslave. The government and science declare that the people of this
 

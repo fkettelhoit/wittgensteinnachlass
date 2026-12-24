@@ -11,9 +11,10 @@
 {{/* The page's header (layouts: .doc-header) ends before the first remark. */}}
 {{ $c = replace $c "</div></section><section>" (cond (in $c `class="doc-header"`) "</div></header><section>" "<section>") 1 }}
 {{ $c = replaceRE `</a>,<a` ` &amp;</a><br><a` $c }}
-{{ $c = replaceRE `<a href="([^"]*/)([^/"]+)/([^/"]+)(\.webp)">` `<a href="#fac-$2-$3">` $c }}
+{{ $c = replaceRE `<a href="([^"]*/)([^/"]+)/([^/"]+)\.webp"` `<a href="#fac-$2-$3"` $c }}
 {{ $c = replaceRE `<h3 id="([^"]+)"([^>]*)>` `<h3 id="$1"$2><a class="fragment-link" href="#$1">§</a>` $c }}
-{{/* Full facsimile label as a tooltip: long labels are truncated with an ellipsis. */}}
+{{/* Full facsimile label as a tooltip: long labels are truncated with an ellipsis. A page
+     that isn't the remark's own (render-heading.html) keeps its tooltip. */}}
 {{ $c = replaceRE `<a href="(#fac-[^"]*)">([^<]*?)( &amp;)?</a>` `<a href="$1" title="$2">$2$3</a>` $c }}
 {{/* Move fac span from inside h3 to between h3 and content div */}}
 {{ $c = replaceRE `(<span class="fac">.*?</span>)(</h3>)<div>` `${2}${1}<div>` $c }}

@@ -942,7 +942,7 @@ Was ist das für eine Sicherheit, wenn sie darauf beruht, daß unsre Banken tats
 
 Die Regeln des logischen Schließens sind Regeln des _Sprachspiels_.
 
-### [Ms-124](/ms-124/#122.1) <span class="fac">[122\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/122.webp)</span>
+### [Ms-124](/ms-124/#122.1) <span class="fac">[122\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/122.webp)</span> [125\[2\]\*](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/125.webp "Relocated from here")
 
 <span class="series-number">36</span> 12.03.1944
 

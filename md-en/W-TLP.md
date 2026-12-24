@@ -868,7 +868,7 @@ To all of them the logical structure is common.
 
 (Like the two youths, their two horses and their lilies in the story. They are all in a certain sense one.)
 
-### [Ts-202](/ts-202/#12r.5) [11av ↪](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-202/11av.webp),[11bv](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-202/11bv.webp) <span class="fac">[12r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-202/12r.webp)</span>
+### [Ts-202](/ts-202/#12r.5) <span class="fac">[12r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-202/12r.webp)</span> [11av\[1\]\*](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-202/11av.webp "Relocated from here"),[11br\[1\]\*](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-202/11br.webp "Relocated from here"),[11bv\[1\]\*](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-202/11bv.webp "Relocated from here")
 
 <span class="series-number">4.0141</span> In the fact that there is a general rule by which the musician is able to read the symphony out of the score, and that there is a rule by which one could reconstruct the symphony from the line on a gramophone record and from this again – by means of the first rule – construct the score, herein lies the internal similarity between these things which at first sight seem to be entirely different. And the rule is the law of projection which projects the symphony into the language of the musical score. It is the rule of translation of this language into the language of the gramophone record.
 

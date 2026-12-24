@@ -266,7 +266,7 @@ Today I received a letter from Keynes which came via Norway to the regimental he
 
 Worked quite a lot yesterday. Man must not depend on chance. Neither on favourable nor on unfavourable chance. Yesterday the new commander came aboard. — Now they are sending men from the lighting section aboard who are making a mess of things at the searchlight. Do not worry!! Orders have just come to leave for Russia. So things are getting serious again! God be with me.
 
-### [Ms-101](/ms-101/#34v.3+35v.1) <span class="fac">[34v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/34v.webp),[35v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/35v.webp)</span> [35r](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/35r.webp)
+### [Ms-101](/ms-101/#34v.3+35v.1) <span class="fac">[34v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/34v.webp),[35v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/35v.webp)</span> [35r\[1\]\*](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/35r.webp "Relocated from here")
 
 07.10.1914
 
@@ -1377,7 +1377,7 @@ Renewed difficulty over my promotion. Shall probably get away from here. Often _
 
 Working a _great_ deal! Despite _the most loathsome_ circumstances!
 
-### [Ms-103](/ms-103/#IIIr.1) <span class="fac">[IIIr\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/IIIr.webp)</span>
+### [Ms-103](/ms-103/#IIIr.1) <span class="fac">[IIIr\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/IIIr.webp)</span> [IIIv\*](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/IIIv.webp "Also on this page")
 
 Ad. 4/5
 

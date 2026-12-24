@@ -942,7 +942,7 @@ What kind of certainty is this, if it rests on the fact that our banks _are_ gen
 
 The rules of logical inference are rules of the _language-game_.
 
-### [Ms-124](/ms-124/#122.1) <span class="fac">[122\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/122.webp)</span>
+### [Ms-124](/ms-124/#122.1) <span class="fac">[122\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/122.webp)</span> [125\[2\]\*](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/125.webp "Relocated from here")
 
 <span class="series-number">36</span> 12.03.1944
 

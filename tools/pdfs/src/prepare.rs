@@ -47,7 +47,7 @@ pub fn prepare_book(
     author: &str,
     input: &Path,
 ) -> PreparedMarkdown {
-    let link_re = Regex::new(r#"\[([^\]\\]*(?:\\.[^\]\\]*)*)\]\(([^)]+)\)"#).unwrap();
+    let link_re = Regex::new(LINK).unwrap();
 
     // Extract title from index file
     let mut title = String::new();
@@ -80,9 +80,13 @@ pub fn prepare_book(
     PreparedMarkdown { title, content }
 }
 
+/// A Markdown link: its text, and its URL without the optional title (`"Relocated from
+/// here"` on a page that isn't the remark's own).
+const LINK: &str = r#"\[([^\]\\]*(?:\\.[^\]\\]*)*)\]\(([^)\s]+)(?:\s+"[^"]*")?\)"#;
+
 /// Prepare a single markdown file for PDF conversion via pandoc + weasyprint.
 pub fn prepare(raw: &str, author: &str, input: &Path) -> PreparedMarkdown {
-    let link_re = Regex::new(r#"\[([^\]\\]*(?:\\.[^\]\\]*)*)\]\(([^)]+)\)"#).unwrap();
+    let link_re = Regex::new(LINK).unwrap();
 
     let mut title = String::new();
     let mut body_lines: Vec<String> = Vec::new();
@@ -254,7 +258,7 @@ fn collect_links(link_re: &Regex, s: &str) -> Vec<(String, String)> {
     link_re
         .captures_iter(s)
         .map(|cap| {
-            let text = cap[1].replace("\\[", "[").replace("\\]", "]");
+            let text = cap[1].replace("\\[", "[").replace("\\]", "]").replace("\\*", "*");
             let url = cap[2].to_string();
             (text, url)
         })
@@ -467,7 +471,7 @@ mod tests {
     }
 
     fn link_re() -> Regex {
-        Regex::new(r#"\[([^\]\\]*(?:\\.[^\]\\]*)*)\]\(([^)]+)\)"#).unwrap()
+        Regex::new(LINK).unwrap()
     }
 
     #[test]
@@ -509,6 +513,16 @@ mod tests {
         assert!(convert_h3(&re, joined)
             .unwrap()
             .contains("88middle&#8203;87middle[2]"));
+    }
+
+    #[test]
+    fn pages_that_are_not_the_remarks_own_follow_with_their_asterisk() {
+        let re = link_re();
+        let line = r#"### <span class="fac">[5\[1\]](5.webp)</span> [2\[3\]\*](2.webp "Relocated from here")"#;
+        assert_eq!(
+            convert_h3(&re, line).unwrap(),
+            r#"<h3><a href="5.webp">5[1]</a>&nbsp;&amp;<br><a href="2.webp">2[3]*</a></h3>"#
+        );
     }
 
     #[test]

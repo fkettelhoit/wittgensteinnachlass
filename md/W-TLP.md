@@ -868,7 +868,7 @@ Ihnen allen ist der logische Bau gemeinsam.
 
 (Wie im Märchen die zwei Jünglinge, ihre zwei Pferde und ihre Lilien. Sie sind alle im gewissen Sinne Eins.)
 
-### [Ts-202](/ts-202/#12r.5) [11av ↪](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-202/11av.webp),[11bv](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-202/11bv.webp) <span class="fac">[12r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-202/12r.webp)</span>
+### [Ts-202](/ts-202/#12r.5) <span class="fac">[12r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-202/12r.webp)</span> [11av\[1\]\*](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-202/11av.webp "Relocated from here"),[11br\[1\]\*](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-202/11br.webp "Relocated from here"),[11bv\[1\]\*](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-202/11bv.webp "Relocated from here")
 
 <span class="series-number">4.0141</span> Daß es eine allgemeine Regel gibt, durch die der Musiker aus der Partitur die Symphonie entnehmen kann, durch welche man aus der Linie auf der Grammophonplatte die Symphonie und nach der ersten Regel wieder die Partitur ableiten kann, darin besteht eben die innere Ähnlichkeit dieser scheinbar so ganz verschiedenen Gebilde. Und jene Regel ist das Gesetz der Projektion, welches die Symphonie in die Notensprache projiziert. Sie ist die Regel der Übersetzung der Notensprache in die Sprache der Grammophonplatte.
 

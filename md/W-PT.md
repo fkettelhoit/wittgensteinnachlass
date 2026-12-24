@@ -1424,7 +1424,7 @@ Man könnte nun freilich sagen daß eben _nur a_ diese Beziehung zu a habe, aber
 
 <span class="series-number">4˙10227253</span> Denn kein Satz kann eine solche Frage beantworten.
 
-### [Ms-104](/ms-104/#35.7) <span class="fac">[35\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/35.webp)</span>
+### [Ms-104](/ms-104/#35.7) <span class="fac">[35\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/35.webp)</span> [116\[3\]\*](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/116.webp "Relocated from here")
 
 <span class="series-number">4˙10227254</span> Man kann also z.B. nicht fragen: „Gibt es unanalysierbare Subjekt-Prädikat Sätze?”. (oder „2-stellige Relationen” oder „Relationen zwischen Relationen” etc.).
 
@@ -3652,7 +3652,7 @@ Wir können das allgemeine Glied der Formenreihe bestimmen indem wir ihr erstes 
 
 <span class="series-number">5˙2522</span> Das allgemeine Glied einer Formenreihe a, O'a, O'O'a, ..... schreibe ich daher so: „[a, x, O'x]”. Dieser Klammerausdruck ist eine Variable. Das erste Glied des Klammerausdrucks ist der Anfang der Formenreihe, das zweite die Form eines beliebigen Gliedes x der Reihe und das dritte die Form desjenigen Gliedes der Reihe, welches auf x unmittelbar folgt.
 
-### [Ms-104](/ms-104/#116.1) <span class="fac">[116\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/116.webp)</span>
+### [Ms-104](/ms-104/#116.1) <span class="fac">[116\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/116.webp)</span> [35\[7\]\*](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/35.webp "Relocated from here")
 
 <span class="series-number">5˙5</span> Jede Wahrheitsfunktion ist ein Resultat der sukzessiven Anwendung der Operation (–W) (ξ, ....) auf Elementarsätze.
 

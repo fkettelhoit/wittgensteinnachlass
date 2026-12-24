@@ -8,7 +8,7 @@
 
 </details>
 
-### [Ms-140](/ms-140/#1r.1) <span class="fac">[1r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-140/1r.webp)</span>
+### [Ms-140](/ms-140/#1r.1) <span class="fac">[1r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-140/1r.webp)</span> [2v\[1\]\*](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-140/2v.webp "Relocated from here")
 
 <span class="series-number">1</span> Wie kann man vom ‘Verstehen’ & ‘Nicht verstehen’ eines Satzes reden; ist es nicht erst ein Satz, wenn man es versteht?
 

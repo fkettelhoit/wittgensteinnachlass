@@ -1546,7 +1546,7 @@ Was ist die ideale <span class="doubt">Repräsentation</span> der Farbe? Ist es 
 
 Wer jenen Satz sagt, macht eine Unterscheidung. Ziehe eine Grenze; & es mag eine wichtige Grenze sein. – Wird sie durch die tatsächliche Ungewißheit wichtiger?
 
-### [Ms-169](/ms-169/#BCr.3) <span class="fac">[BCr\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/BCr.webp)</span> [FCv](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/FCv.webp)
+### [Ms-169](/ms-169/#BCr.3) <span class="fac">[BCr\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/BCr.webp)</span> [FCv\[1\]\*](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/FCv.webp "Relocated from here")
 
 Man kann dann fragen: Was ist denn das Charakteristikum dessen, was wir wirklich wissen können? Und die Antwort wird sein: _Wissen_ kann man nur wo kein Irrtum möglich ist, oder: wo es klare Regeln der Evidenz gibt.
 

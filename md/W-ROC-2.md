@@ -44,7 +44,7 @@
 
 <span class="series-number">9</span> “Die Beimischung von Weiß verwischt den Unterschied zwischen Hell & Dunkel, Licht & Schatten”: bestimmt das die Begriffe näher? Ich glaube schon.
 
-### [Ms-172](/ms-172/#22.6) <span class="fac">[22\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-172/22.webp)</span> [23](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-172/23.webp) {.crossed}
+### [Ms-172](/ms-172/#22.6) <span class="fac">[22\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-172/22.webp)</span> [23\*](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-172/23.webp "Also on this page") {.crossed}
 
 <span class="series-number">10</span> Wer das nicht fände, hätte nicht die entgegengesetzte Erfahrung; sondern wir würden ihn nicht verstehn.
 

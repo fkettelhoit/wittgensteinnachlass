@@ -2245,7 +2245,7 @@ Ausdehnung eines Begriffs in einer _Theorie_ (z.B. ‘Wunschtraum’).
 
 <span class="series-number">527</span> Ist es nicht so, als wollte man sich einen Gesichtsausdruck vorstellen, der nicht allmählicher, zarter Veränderungen fähig wäre, sondern, sagen wir nur fünf Stellungen hätte; bei einer Veränderung ginge die eine mit einem Ruck in die andere über. Wäre nun dies starre Lächeln z.B. wirklich ein Lächeln? Und warum nicht? – “Lächeln” nennen wir eine Miene in einem normalen Mienenspiel. – Ich könnte mich (vielleicht) nicht so dazu verhalten, wie zu einem Lächeln. Es würde mich z.B. nicht selber zum Lächeln bringen. “Kein Wunder” will man sagen, “daß wir diesen Begriff haben unter _diesen_ Umständen.”
 
-### [Ts-233b](/ts-233b/#30.3) <span class="fac">[30\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233b/30.webp)</span> [30a](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233b/30a.webp)
+### [Ts-233b](/ts-233b/#30.3) <span class="fac">[30\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233b/30.webp)</span> [30a\*](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233b/30a.webp "Also on this page")
 
 <span class="series-number">528</span> Eine Hilfskonstruktion. Ein Stamm, den wir versklaven wollen. Die Regierung und die Wissenschaft geben aus, daß die Leute dieses
 

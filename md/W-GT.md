@@ -266,7 +266,7 @@ Heute erhielt ich einen Brief von Keynes der über Norwegen an's hiesige Regimen
 
 Gestern ziemlich viel gearb.. Der Mensch darf nicht vom Zufall abhängen. Weder von günstigen noch von ungünstigen. Gestern kam der neue Kommandant auf's Schiff. — Jetzt schicken sie Leute von der Beleuchtungsabteilung hierher auf's Schiff die beim Reflektor herumpatzen. Sorge dich nicht!! Soeben kam Befehl nach Rußland abzufahren. Also wird es wieder ernst! Gott mit mir.
 
-### [Ms-101](/ms-101/#34v.3+35v.1) <span class="fac">[34v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/34v.webp),[35v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/35v.webp)</span> [35r](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/35r.webp)
+### [Ms-101](/ms-101/#34v.3+35v.1) <span class="fac">[34v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/34v.webp),[35v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/35v.webp)</span> [35r\[1\]\*](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/35r.webp "Relocated from here")
 
 07.10.1914
 
@@ -1377,7 +1377,7 @@ Erneuerte Schwierigkeit wegen meiner Beförderung. Werde wahrscheinlich von hier
 
 Arbeite _sehr_ viel! Trotz _der widerlichsten_ Umstände!
 
-### [Ms-103](/ms-103/#IIIr.1) <span class="fac">[IIIr\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/IIIr.webp)</span>
+### [Ms-103](/ms-103/#IIIr.1) <span class="fac">[IIIr\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/IIIr.webp)</span> [IIIv\*](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/IIIv.webp "Also on this page")
 
 Ad. 4/5
 

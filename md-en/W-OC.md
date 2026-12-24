@@ -328,7 +328,7 @@ For it is what we learn when the word is first incorporated into our language.
 
 <span class="series-number">76</span> My goal must, of course, be to indicate which statements one would like to make here, but cannot meaningfully make.
 
-### [Ms-174](/ms-174/#16v.3) <span class="fac">[16v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/16v.webp)</span>
+### [Ms-174](/ms-174/#16v.3) <span class="fac">[16v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/16v.webp)</span> [17r\*](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/17r.webp "Also on this page")
 
 <span class="series-number">77</span> I might do a multiplication twice, just to be sure, or have someone else check it. But would I check it twenty times, or have twenty people check it? And is _that_ a certain kind of carelessness? Would one really be more certain if one checked it twenty times?!
 

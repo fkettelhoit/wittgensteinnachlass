@@ -328,7 +328,7 @@ Denn sie ist das, was wir erlernen, wenn das Wort zuerst in unsrer Sprache einve
 
 <span class="series-number">76</span> Mein Ziel muß es natürlich sein, anzugeben, welche Aussagen man hier machen möchte, aber nicht sinnvoll machen kann.
 
-### [Ms-174](/ms-174/#16v.3) <span class="fac">[16v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/16v.webp)</span>
+### [Ms-174](/ms-174/#16v.3) <span class="fac">[16v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/16v.webp)</span> [17r\*](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/17r.webp "Also on this page")
 
 <span class="series-number">77</span> Ich werde eine Multiplikation zur Sicherheit vielleicht zweimal rechnen, vielleicht sie von einem Andern nachrechnen lassen. Aber werde ich sie zwanzigmal nachrechnen, oder sie von zwanzig Leuten nachrechnen lassen? Und ist _das_ eine gewisse Fahrlässigkeit? Wäre die Sicherheit bei zwanzigfacher Nachprüfung wirklich größer?!
 
