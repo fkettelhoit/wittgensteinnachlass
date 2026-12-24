@@ -3814,7 +3814,7 @@ We can call it an articulated process: for it takes place within a _time span_, 
 
 ### [Ms-138](/ms-138/#18b.4) <span class="fac">[18b\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-138/18b.webp)</span>
 
-<span class="series-number">854</span> Imagine _this_ game – I call it “Tennis without a ball”: The players move around on a tennis court just as in tennis, they also have rackets but no ball. Each reacts to the other’s <span class="doubt">stroke</span> just as, or very much as, they would if a ball had determined their reaction. (Manoeuvre) The umpire, who must have an ‘eye’ for the game, judges, in the event of a dispute, whether a ball went into the net, etc. etc. The game clearly has great similarity with tennis & yet, on the other hand, is *fundamentally* different.
+<span class="series-number">854</span> Imagine _this_ game – I call it “Tennis without a ball”: The players move around on a tennis court just as in tennis, they also have rackets but no ball. Each reacts to the other’s <span class="doubt">stroke</span> just as, or very much as, they would if a ball had determined their reaction. (Manoeuvre) The one who must have an ‘eye’ for the game judges, in the event of a dispute, whether a ball went into the net, etc. etc. The game clearly has great similarity with tennis & yet, on the other hand, is *fundamentally* different.
 
 ### [Ms-138](/ms-138/#19a.1) <span class="fac">[19a\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-138/19a.webp)</span>
 

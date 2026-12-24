@@ -3814,7 +3814,7 @@ Wir können es einen artikulierten Vorgang nennen: denn es geht in einer _Zeitsp
 
 ### [Ms-138](/ms-138/#18b.4) <span class="fac">[18b\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-138/18b.webp)</span>
 
-<span class="series-number">854</span> Denk Dir _dieses_ Spiel – ich nenne es “Tennis ohne Ball”: Die Spieler bewegen sich auf einem Tennisplatz ganz wie im Tennis, sie haben auch Schläger aber keinen Ball. Jeder reagiert auf des Andern <span class="doubt">stroke</span> so, oder ungefähr so, als hätte ein Ball ihre Reaktion bestimmt. (Manöver) Der Schiedsrichter der einen ‘Blick’ für das Spiel haben muß beurteilt strittigenfalls, ob ein Ball in's Netz gegangen ist, etc. etc.. Das Spiel hat offenbar große Ähnlichkeit mit dem Tennis & ist doch anderseits *grund*verschieden.
+<span class="series-number">854</span> Denk Dir _dieses_ Spiel – ich nenne es “Tennis ohne Ball”: Die Spieler bewegen sich auf einem Tennisplatz ganz wie im Tennis, sie haben auch Schläger aber keinen Ball. Jeder reagiert auf des Andern <span class="doubt">stroke</span> so, oder ungefähr so, als hätte ein Ball ihre Reaktion bestimmt. (Manöver) Der der einen ‘Blick’ für das Spiel haben muß beurteilt strittigenfalls, ob ein Ball in's Netz gegangen ist, etc. etc.. Das Spiel hat offenbar große Ähnlichkeit mit dem Tennis & ist doch anderseits *grund*verschieden.
 
 ### [Ms-138](/ms-138/#19a.1) <span class="fac">[19a\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-138/19a.webp)</span>
 
