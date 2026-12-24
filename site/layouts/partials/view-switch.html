@@ -1,0 +1,19 @@
+{{- /* The Reading | Genetic switch: the current view as text, the other as a link.
+  Context: dict "views" (partials/view-links.html), "fragment" (appended to the link, e.g.
+  a remark's "#${1}" in a regex replacement) and "bar" (true for a remark's switch in the
+  title bar, which, like the bar, is not in the tab order). Returns an HTML string, empty
+  without views. */ -}}
+{{- $v := .views -}}
+{{- $out := "" -}}
+{{- with $v.current -}}
+  {{- $tab := cond $.bar ` tabindex="-1"` "" -}}
+  {{- $reading := printf `<a class="switch" href="%s%s"%s>Reading</a>` $v.reading $.fragment $tab -}}
+  {{- $genetic := printf `<a class="switch" href="%s%s"%s>Genetic</a>` $v.genetic $.fragment $tab -}}
+  {{- if eq . "reading" -}}
+    {{- $reading = `<span class="switch" aria-current="page">Reading</span>` -}}
+  {{- else -}}
+    {{- $genetic = `<span class="switch" aria-current="page">Genetic</span>` -}}
+  {{- end -}}
+  {{- $out = printf `%s | %s` $reading $genetic -}}
+{{- end -}}
+{{- return $out -}}

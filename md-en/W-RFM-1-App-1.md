@@ -127,7 +127,7 @@ One might say that these two kinds of use do not give _one_ meaning; the persona
 
 ### [Ts-222](/ts-222/#145.2) <span class="fac">[145\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/145.webp)</span>
 
-<span class="series-number">23</span> The game is supposed to be determined by the rules! So if a rule of the game prescribes that the kings are to be taken for drawing lots before the chess game, then this is, essentially, part of the game. What objection could one raise to that? That one does not see the point of this rule. Just as one might not see the point of a rule that requires one to turn each piece over three times before moving it. If we found this rule in a board game, we would be surprised and make guesses about the purpose of such a rule. (“Is this rule intended to prevent one from moving without thinking?”)
+<span class="series-number">23</span> The game is supposed to be determined by the rules! So if a rule of the game prescribes that the kings are to be taken for drawing lots before the chess game, then this is, essentially, part of the game. What objection could one raise to that? That one does not see the point of this prescription. Just as one might not see the point of a rule that requires one to turn each piece over three times before moving it. If we found this rule in a board game, we would be surprised and make guesses about the purpose of such a rule. (“Is this rule intended to prevent one from moving without thinking?”)
 
 ### [Ts-222](/ts-222/#145.3) <span class="fac">[145\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/145.webp)</span>
 

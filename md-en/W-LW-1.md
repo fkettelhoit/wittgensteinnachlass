@@ -500,7 +500,7 @@ But is the word now used with two meanings? No. (Otherwise, we would be obliged 
 
 ### [Ms-137](/ms-137/#88a.7) <span class="fac">[88a\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/88a.webp)</span>
 
-<span class="series-number">110</span> Incurable illness is the rule, not the exception. |
+<span class="series-number">110</span> Incurable illness is the rule, not the exception. ∣
 
 ### [Ms-137](/ms-137/#88a.8+88b.1) <span class="fac">[88a\[8\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/88a.webp),[88b\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/88b.webp)</span>
 
@@ -1018,7 +1018,7 @@ And how could they fail to become conscious of the difference when they complain
 
 ### [Ms-137](/ms-137/#101b.5) <span class="fac">[101b\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/101b.webp)</span>
 
-<span class="series-number">226</span> People whose faces <span class="doubt">immediately</span> betray their sensations to the other person hide their faces when they want to dissemble.
+<span class="series-number">226</span> People whose faces <span class="doubt">immediately</span> betray their sensations to the other person hide them when they want to dissemble.
 
 ### [Ms-137](/ms-137/#101b.6) <span class="fac">[101b\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/101b.webp)</span>
 
@@ -1144,7 +1144,7 @@ Believing that such-and-such a person is not in pain because he does not express
 
 ### [Ms-137](/ms-137/#104b.5) <span class="fac">[104b\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/104b.webp)</span>
 
-<span class="series-number">256</span> Merely recognizing the philosophical problem as a logical one is progress; it brings (with it) the right attitude & the method.| …
+<span class="series-number">256</span> Merely recognizing the philosophical problem as a logical one is progress; it brings (with it) the right attitude & the method.∣ …
 
 ### [Ms-137](/ms-137/#104b.6) <span class="fac">[104b\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/104b.webp)</span>
 
@@ -1566,7 +1566,7 @@ What makes this picture _his_ portrait? – It is designated as such in the cata
 
 ### [Ms-137](/ms-137/#113b.4+114a.1) <span class="fac">[113b\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/113b.webp),[114a\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/114a.webp)</span>
 
-<span class="series-number">352</span> The doctor asks, “How is he doing?” The nurse says, “He is groaning.” A report about behaviour. But does the question of whether the groaning is genuine even need to arise? Couldn’t it be as if this question simply didn’t exist? Couldn’t one, for example, conclude: “If he is groaning, then we must give him another painkiller”? Couldn’t the report about behaviour in this world of thought simply be _used_ _as_ a report about the mental? Couldn’t it be used to serve this role, & isn’t it precisely the role that matters?
+<span class="series-number">352</span> The doctor asks, “How is he doing?” The nurse says, “He is groaning.” A report about behaviour. But does the question of whether the groaning is genuine even need to arise? Couldn’t it be as if this question simply didn’t exist? Couldn’t one, for example, conclude: “If he is groaning, then we must give him another painkiller”? Couldn’t the report about behaviour in this world of thought simply be _used as_ a report about the mental? Couldn’t it be used to serve this role, & isn’t it precisely the role that matters?
 
 ### [Ms-137](/ms-137/#114a.2) <span class="fac">[114a\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/114a.webp)</span>
 
@@ -3126,7 +3126,7 @@ But even if “Now it is a house” does not express the _lighting up_ of the as
 
 ### [Ms-138](/ms-138/#1b.4) <span class="fac">[1b\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-138/1b.webp)</span>
 
-<span class="series-number">704</span> If the cube diagram _deceives someone, so that he_ _takes_ it for a cube, he sees it first of all as this cube, even though he may later try to see it differently & may even succeed. (Comparison with the double cross.)
+<span class="series-number">704</span> If the cube diagram _deceives someone, so that he takes_ it for a cube, he sees it first of all as this cube, even though he may later try to see it differently & may even succeed. (Comparison with the double cross.)
 
 ### [Ms-138](/ms-138/#1b.5+2a.1) <span class="fac">[1b\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-138/1b.webp),[2a\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-138/2a.webp)</span>
 

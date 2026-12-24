@@ -2,12 +2,14 @@
      (single.html) and German/English (bilingual.html) reading pages: wraps each remark
      in a <section>, moves its facsimile labels and links to other versions into the
      margin, and appends the facsimile and viz lightboxes.
-     Context: dict "c" (the rendered content, title already processed) and "page".
+     Context: dict "c" (the rendered content, title already processed), "page" and "views"
+     (partials/view-links.html; optional).
      Returns an HTML string. */}}
 {{ $c := .c }}
 {{ $c = replaceRE `</h3>` `</h3><div>` $c }}
 {{ $c = replaceRE `<h3` `</div></section><section><h3` $c }}
-{{ $c = replace $c "</div></section><section>" "<section>" 1 }}
+{{/* The page's header (layouts: .doc-header) ends before the first remark. */}}
+{{ $c = replace $c "</div></section><section>" (cond (in $c `class="doc-header"`) "</div></header><section>" "<section>") 1 }}
 {{ $c = replaceRE `</a>,<a` ` &amp;</a><br><a` $c }}
 {{ $c = replaceRE `<a href="([^"]*/)([^/"]+)/([^/"]+)(\.webp)">` `<a href="#fac-$2-$3">` $c }}
 {{ $c = replaceRE `<h3 id="([^"]+)"([^>]*)>` `<h3 id="$1"$2><a class="fragment-link" href="#$1">§</a>` $c }}
@@ -32,6 +34,17 @@
   {{ $c = replace $c . (printf `<span class="fac">%s</span>` (delimit $labels "<br>")) }}
 {{ end }}
 {{ $c = printf "%s</div></section>" $c }}
+{{/* Each remark's copy of the title bar's line (partials/sticky-title-line.html), with a
+     Reading | Genetic switch leading to the same remark in the other view
+     (partials/view-switch.html). Hidden in the heading; style.css lays it over the title
+     bar's own line while the remark is the URL's #fragment. */}}
+{{ with .views }}
+  {{ with partial "view-switch.html" (dict "views" . "fragment" "#@@ID@@" "bar" true) }}
+    {{ $line := partial "sticky-title-line.html" (dict "page" $.page "switch" .) }}
+    {{ $line = replace (replace $line "$" "$$") "@@ID@@" "${2}" }}
+    {{ $c = replaceRE `(?s)(<h3 id="([^"]+)"[^>]*>.*?)</h3>` (printf `${1}<span class="remark-bar" aria-hidden="true">%s</span></h3>` $line) $c }}
+  {{ end }}
+{{ end }}
 {{/* Closing a facsimile (× or the backdrop) goes to the first remark on its page, i.e. to
      the text of the page the arrows have led to, which shows the title bar (style.css);
      a page no remark links to closes in place (#_). */}}

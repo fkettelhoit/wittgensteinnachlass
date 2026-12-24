@@ -69,13 +69,17 @@
   --color-series-number-fg: #fff;
   --color-highlight: #fbcba4;
   --color-shade: #000; /* shadows and dimming */
-  --line-thickness: 2px;
+  --line-thickness: 1px; /* lines, borders and link underlines */
+  --line-thickness-hover: 2px; /* a hovered link's underline */
   --max-width: 44rem;
   --margin-col: 5rem;
   --margin-gap: 0.5rem;
   --margin-offset: calc(2 * (var(--margin-col) + var(--margin-gap)));
   --sticky-title-line: 2rem;
-  --sticky-title-padding: 0.5rem;
+  --sticky-title-padding: 0.75rem; /* above and below the line: room for a link's underline */
+  /* Above the page: room for the title bar (shown while a remark is selected) and, below its
+     line, the bar's own padding again. */
+  --page-top: calc(var(--sticky-title-line) + 3 * var(--sticky-title-padding) + var(--line-thickness));
 
   /* The covers' white a shade darker than the page's. */
   --image-filter: none;
@@ -159,7 +163,7 @@ body {
   font-size: 1.125rem;
   max-width: var(--max-width);
   margin: 0 auto;
-  padding: 4rem 1rem 2rem 1rem;
+  padding: var(--page-top) 1rem 2rem 1rem;
   /* How far the sticky title's line reaches beyond the column: over the margin columns. */
   --sticky-title-extend: 0rem;
 
@@ -269,8 +273,6 @@ nav:not(.versions),
 .view-switcher,
 .search-options,
 .search-end,
-.edition-credit,
-.edition-revision,
 .search-input::placeholder {
   font-style: italic;
 }
@@ -313,7 +315,7 @@ details summary,
 summary.linked > span,
 .switch,
 .search-end button {
-  text-decoration: underline 0.1rem var(--color-margin);
+  text-decoration: underline var(--line-thickness) var(--color-margin);
   text-underline-offset: 0.4rem;
 }
 
@@ -322,7 +324,7 @@ details summary:not(.linked):hover, /* a linked one: only its span (else the who
 summary.linked > span:hover,
 .switch:hover,
 .search-end button:hover {
-  text-decoration: underline 0.2rem;
+  text-decoration: underline var(--line-thickness-hover);
   text-underline-offset: 0.35rem;
 }
 
@@ -380,25 +382,29 @@ button {
   display: none;
 }
 
-.lang-switcher {
-  margin: -6rem 0 6rem 0;
+/* A document's or work's header (layouts/_default): the title and its switcher (.doc-title),
+   then what is said about it (.doc-about), as in the title bar: a document's remark count
+   and description (partials/doc-description.html) or a work's edition note, then the
+   summaries (published and similar remarks, a work's sources), as consecutive lines, a line
+   below the switcher. The title's own margin above, the gap before the text below; the
+   spacing is the header's alone, the elements in it have none above or below (the
+   summaries' entries keep their indent). */
+.doc-header {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  margin: 10rem 0 6rem 0;
 
   @media (width < 68rem) {
-    margin: -3rem 0 3rem 0;
-  }
-}
-
-/* A document's remark count and description, right under its title, followed closely by
-   its switcher (partials/doc-description.html). */
-.doc-description {
-  margin: -6rem 0 0.5rem 0;
-
-  @media (width < 68rem) {
-    margin: -3rem 0 0.5rem 0;
+    margin: 5rem 0 3rem 0;
   }
 
-  & + .lang-switcher {
-    margin-top: 0;
+  & h1,
+  & .lang-switcher,
+  & .doc-about p,
+  & .bilingual-notes,
+  & .doc-about details:not([open]) {
+    margin-block: 0;
   }
 }
 
@@ -424,7 +430,8 @@ details {
     }
   }
 
-  &[open] summary::marker {
+  /* Its own summary only: a closed details inside an open one has none. */
+  &[open] > summary::marker {
     content: "▾ ";
     line-height: 0;
   }
@@ -531,7 +538,7 @@ details.similar details[open] {
       top: 0;
       bottom: 0;
       right: calc(var(--margin-gap) / -2);
-      border-right: 1px solid var(--color-margin-link);
+      border-right: var(--line-thickness) solid var(--color-margin-link);
     }
 
     /* Zero-width, so that it takes no room from the margin column. */
@@ -585,6 +592,24 @@ section:has(> h3.crossed) > div img {
   opacity: 0.55;
 }
 
+/* The Genetic view (layouts/_default/genetic.html): the notation of undecided alternatives
+   (⟦ ⟧, //, the / of single-word alternatives; tools/genetic_display.py) is set apart from
+   Wittgenstein's text in the translation grey. */
+.gm {
+  color: var(--color-translation);
+}
+
+/* In the English column, already in that grey, they are fainter than the text. */
+.en .gm {
+  opacity: 0.55;
+}
+
+/* Doubt marks (css/transcription.css) in the margin grey of the current theme. */
+.doubt {
+  -webkit-text-decoration-color: var(--color-margin);
+  text-decoration-color: var(--color-margin);
+}
+
 section > h3 > .crossed-label {
   color: var(--color-margin-link);
 
@@ -615,7 +640,7 @@ section > h3 a:hover,
 section > .fac a:hover,
 .search-result > h3 a:hover,
 .search-result > .fac a:hover {
-  text-decoration: underline 0.1rem;
+  text-decoration: underline var(--line-thickness);
   text-underline-offset: 0.4rem;
 }
 
@@ -624,11 +649,11 @@ section > h3 a:not(.fragment-link),
 .search-result > h3 a,
 .versions details summary {
   color: var(--color-margin-link);
-  text-decoration: underline 0.1rem transparent;
+  text-decoration: underline var(--line-thickness) transparent;
   text-underline-offset: 0.4rem;
 
   &:hover {
-    text-decoration: underline 0.2rem var(--color-margin-link);
+    text-decoration: underline var(--line-thickness-hover) var(--color-margin-link);
     text-underline-offset: 0.35rem;
   }
 }
@@ -904,25 +929,16 @@ body.bilingual {
 /* German/English pages: the notes before the remarks. For the German text, the work's edition
    note and, below it, the overview; for the English, beside the edition note, the
    translation's disclaimer. A document has no edition note: the disclaimer is beside the
-   overview. Where there is one column, they follow each other in that order. */
+   overview, which begins with the document's description. Where there is one column, they
+   follow each other in that order. */
 body.bilingual .bilingual-notes {
-  /* Right above the text, as the overview is on the German page (its details' 1rem). */
-  margin: 0 0 1rem 0;
-
   & > .edition-note {
-    margin: 0 0 3rem 0;
+    margin: 0;
     max-width: none;
   }
 
   & > .preamble {
     display: block;
-  }
-
-  @media (width < 68rem) {
-    /* As close to the switcher as the edition note on the German page. */
-    &:has(> .edition-note) {
-      margin-top: -1.5rem;
-    }
   }
 
   @media (width >= 68rem) {
@@ -931,13 +947,8 @@ body.bilingual .bilingual-notes {
     grid-template-areas:
       "edition disclaimer"
       "overview .";
-    gap: 4rem 2rem;
+    gap: 0 2rem;
     align-items: start;
-
-    /* The first row as close to the switcher as the edition note on the German page. */
-    &:has(> .edition-note) {
-      margin-top: -4rem;
-    }
 
     /* Without one, the overview where it is on the German page, the disclaimer beside it. */
     &:not(:has(> .edition-note)) {
@@ -977,24 +988,17 @@ body.bilingual .bilingual-notes {
   }
 }
 
-/* Its first sentence, the warning, on the covers' peach (as the current switch). */
+/* Its first sentence, the warning, in bold italics and in the text colour, darker than the
+   rest. */
 .translation-warning {
   font-style: italic;
-  background: var(--color-highlight);
-  color: var(--color-current);
-  padding-block: 0.2em;
-  -webkit-box-decoration-break: clone;
-  box-decoration-break: clone;
+  font-weight: bold;
+  color: var(--color-text);
 }
 
-/* Work pages: the published edition's editors, between the switcher and the count. */
+/* Work pages: the published edition's editors, between the switcher and the summaries. */
 .edition-note {
-  margin: -4rem 0 4rem 0;
   max-width: 40rem;
-
-  @media (width < 68rem) {
-    margin: -1.5rem 0 3rem 0;
-  }
 }
 
 .edition-credit,
@@ -1257,7 +1261,7 @@ a.sigil-help {
     height: auto;
     aspect-ratio: 2 / 3; /* reserves the box of a lazy cover */
     display: block;
-    outline: 1px solid var(--cover-outline);
+    outline: var(--line-thickness) solid var(--cover-outline);
   }
 
   &:hover img {
@@ -1496,7 +1500,8 @@ a.sigil-help {
 /* An interpunct between visible groups (a hidden group takes its interpunct with it). */
 .search-options > span:not([hidden]) ~ span:not([hidden])::before,
 .search-end > span:not([hidden]) ~ span:not([hidden])::before,
-.view-switcher > span ~ span::before {
+.view-switcher > span ~ span::before,
+.lang-switcher > .switch-group ~ .switch-group::before {
   content: "·" / "";
   margin: 0 0.75em;
   font-style: normal;
@@ -1556,11 +1561,11 @@ footer {
 
   & a {
     color: var(--color-margin);
-    text-decoration: underline 0.05rem;
+    text-decoration: underline var(--line-thickness);
     text-underline-offset: 0.1rem;
 
     &:hover {
-      text-decoration: underline 0.1rem;
+      text-decoration: underline var(--line-thickness-hover);
       text-underline-offset: 0.1rem;
     }
   }
@@ -1876,6 +1881,90 @@ main [id] {
   }
 }
 
+/* The switch in the title bar's line (partials/sticky-title-line.html): between the title
+   and the description, in the description's font, size and line, on its baseline. */
+.sticky-title-switch {
+  flex: none;
+  margin-left: 0.4em; /* a space */
+  font-family: var(--font-body);
+  font-size: 1.125rem;
+  font-style: italic;
+  line-height: 1;
+  color: var(--color-text);
+
+  @media (width < 68rem) {
+    font-size: 0.9rem;
+  }
+
+  /* The current option in the current option's colour (without the peach); the other in
+     the margin's light grey, underlined as switches are. */
+  & .switch[aria-current] {
+    background: none;
+    color: var(--color-current);
+  }
+
+  & a.switch {
+    color: var(--color-margin);
+    text-decoration: underline var(--line-thickness) var(--color-margin);
+    text-underline-offset: 0.4rem;
+
+    &:hover {
+      color: var(--color-link);
+      text-decoration: underline var(--line-thickness-hover);
+      text-underline-offset: 0.35rem;
+    }
+  }
+}
+
+/* A remark's copy of the title bar's line, with its Reading | Genetic switch
+   (partials/remarks.html): hidden in its heading, except while the remark is the URL's
+   #fragment, when it lies over the bar's own line, in a box like the bar's. */
+.remark-bar {
+  display: none;
+}
+
+main h3:target > .remark-bar {
+  display: block;
+  position: fixed;
+  top: 0;
+  left: 1rem;
+  right: 1rem;
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: var(--sticky-title-padding) 0;
+  z-index: 901;
+  text-align: left;
+  font-style: normal;
+  color: var(--color-text);
+
+  body.bilingual & {
+    max-width: 70rem;
+
+    @media (width < 68rem) {
+      max-width: var(--max-width);
+    }
+  }
+
+  & .sticky-title-text,
+  & .sticky-title-text:hover {
+    color: var(--color-heading);
+    font-style: normal;
+    text-decoration: none;
+  }
+
+  & .sticky-title-meta {
+    font-style: normal;
+  }
+
+  @media print {
+    display: none;
+  }
+}
+
+body:has(main h3:target > .remark-bar) .sticky-title > .sticky-title-line {
+  visibility: hidden;
+}
+
 /* --- Tour (js/tour.js) --- */
 
 /* The highlight dims everything else; it fades in on each page. */
@@ -1924,7 +2013,7 @@ main [id] {
   padding: 1rem 1.25rem;
   background: var(--color-bg);
   color: var(--color-text);
-  border: 1px solid var(--color-margin);
+  border: var(--line-thickness) solid var(--color-margin);
   font-family: var(--font-body);
   font-size: 1rem;
   line-height: 1.5rem;

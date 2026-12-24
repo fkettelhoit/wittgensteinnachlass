@@ -442,7 +442,7 @@ if the scale at which the small square is to be taken has not been determined? I
 
 ### [Ts-229](/ts-229/#215.5+216.1) <span class="fac">[215\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/215.webp),[216\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/216.webp)</span>
 
-<span class="series-number">105</span> Is hearing or thinking a word in one meaning or another a _genuine experience_? – How is this to be judged? – – What speaks against it? Well, that one cannot discover any _content_ in this experience. It is as if one expressed an experience, but were then unable to recall what the experience actually was. As if one could sometimes recall an experience that is simultaneous with the one we are looking for, but what we get to see is only (<span class="doubt">like</span>) a garment, and where what is clothed should be, we see emptiness. And then one is inclined to say: “You simply must not look for _another_ content.” The content <span class="doubt">of the experience</span> can only be described by the _specific expression_ (of the experience). But even this does not satisfy. For why do we still feel that there is _no_ content there? And is this only the case with the experience of meaning? Not also, for example, with the experience of remembering? If I am asked what I have done in the last two hours, I answer directly and do not read the answer from an experience. And yet one says that I have _remembered_, and this is a mental process.
+<span class="series-number">105</span> Is hearing or thinking a word in one meaning or another a _genuine experience_? – How is this to be judged? – – What speaks against it? Well, that one cannot discover any _content_ in this experience. It is as if one expressed an experience, but were then unable to recall what the experience actually was. As if one could sometimes recall an experience that is simultaneous with the one we are looking for, but what we get to see is only (<span class="doubt">like</span>) a garment, and where what is clothed should be, we see emptiness. And then one is inclined to say: “You simply must not look for _another_ content.” The content of the experience can only be described by the _specific expression_ <span class="doubt">(of the experience)</span>. But even this does not satisfy. For why do we still feel that there is _no_ content there? And is this only the case with the experience of meaning? Not also, for example, with the experience of remembering? If I am asked what I have done in the last two hours, I answer directly and do not read the answer from an experience. And yet one says that I have _remembered_, and this is a mental process.
 
 ### [Ts-229](/ts-229/#216.2) <span class="fac">[216\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/216.webp)</span>
 
@@ -470,7 +470,7 @@ if the scale at which the small square is to be taken has not been determined? I
 
 ### [Ts-229](/ts-229/#217.2) <span class="fac">[217\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/217.webp)</span>
 
-<span class="series-number">112</span> I can show someone what a certain pain, an itch, a tingling, etc., <span class="doubt">is like</span> by evoking the feeling in him and <span class="doubt">observing</span> his reaction, the description he gives of it, etc. But <span class="doubt">can</span> I do something like that in the case of the experience of remembering? – In such a way that he can now say: “Yes, now I know what it is like ‘to remember something.’” Yes, I can, of course, teach him what we call “to remember something”; I can teach him the use of these words. But can he then say: “Yes, now I’ve experienced what that’s like!” ((“Yes, now I know what it is to shudder with fright!”)) If he said that, we would be _surprised_, and think: What can he possibly be feeling? For we do not feel anything special.
+<span class="series-number">112</span> I can show someone what a certain pain, an itch, a tingling, etc., <span class="doubt">is like</span> by evoking the feeling in him and <span class="doubt">observing</span> his reaction, the description he gives of it, etc. But can I do something like that in the case of the experience of remembering? – In such a way that he can now say: “Yes, now I know what it is like ‘to remember something.’” Yes, I can, of course, teach him what we call “to remember something”; I can teach him the use of these words. But <span class="doubt">can</span> he then say: “Yes, now I’ve experienced what that’s like!” ((“Yes, now I know what it is to shudder with fright!”)) If he said that, we would be _surprised_, and think: What can he possibly be feeling? For we do not feel anything special.
 
 ### [Ts-229](/ts-229/#217.3) <span class="fac">[217\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/217.webp)</span>
 
@@ -754,7 +754,7 @@ if the scale at which the small square is to be taken has not been determined? I
 
 ### [Ts-229](/ts-229/#233.4) <span class="fac">[233\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/233.webp)</span>
 
-<span class="series-number">183</span> Imagine one of your acquaintances? Now say who it was! – Sometimes the image comes first and the name later. But does that mean that I guess the name from the likeness of the image? – And if the name only follows later, should I say that my imagining the acquaintance <span class="doubt">was already there</span> with the image, or that it was only complete with the name? I didn’t infer the name from the likeness of the image; and that is precisely why I can say that my imagining the acquaintance was already there with the image.
+<span class="series-number">183</span> Imagine one of your acquaintances? Now say who it was! – Sometimes the image comes first and the name later. But does that mean that I guess the name from the likeness of the image? – And if the name only follows later, should I say that my imagining the acquaintance was already there with the image, or that it was only complete with the name? I didn’t infer the name from the likeness of the image; and that is precisely why I can say that my imagining the acquaintance <span class="doubt">was already there</span> with the image.
 
 ### [Ts-229](/ts-229/#234.1) <span class="fac">[234\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/234.webp)</span>
 
@@ -906,7 +906,7 @@ if the scale at which the small square is to be taken has not been determined? I
 
 ### [Ts-229](/ts-229/#242.3+243.1) <span class="fac">[242\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/242.webp),[243\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/243.webp)</span>
 
-<span class="series-number">221</span> The feeling of dependence. How can one _feel_ that one is dependent? How can one _feel_: ‘It does not depend on me’. But what a strange expression of a feeling this is! But if, for example, one had difficulty at first every morning in making certain movements, raising one’s arm, and so on, and had to wait until the paralysis subsided, and this sometimes took a long time, sometimes a short time, and one could not predict it and could not take any medicine to speed it up, – would that not be just what gave us a consciousness of dependence? Is it not the failure of what regularly happens to occur, or the vivid image of that failure, that underlies this consciousness? It is, after all, the consciousness: “It needn’t go this way!” When I get up from the chair, I <span class="doubt">usually</span> don’t say to myself “Well, I can get up.” I might say it after an illness. But of someone who usually said that to himself, or who said afterwards “Well, it worked this time”, one could say that he had a special <span class="doubt">attitude</span> towards life.
+<span class="series-number">221</span> The feeling of dependence. How can one _feel_ that one is dependent? How can one _feel_: ‘It does not depend on me’. But what a strange expression of a feeling this is! But if, for example, one had difficulty at first every morning in making certain movements, raising one’s arm, and so on, and had to wait until the paralysis subsided, and this sometimes took a long time, sometimes a short time, and one could not predict it and could not take any medicine to speed it up, – would that not be just what gave us a consciousness of dependence? Is it not the failure of what regularly happens to occur, or the vivid image of that failure, that underlies this consciousness? It is, after all, the consciousness: “It needn’t go this way!” When I get up from the chair, I usually don’t say to myself “Well, I can get up.” I might say it after an illness. But of someone who <span class="doubt">usually</span> said that to himself, or who said afterwards “Well, it worked this time”, one could say that he had a special <span class="doubt">attitude</span> towards life.
 
 ### [Ts-229](/ts-229/#243.2) <span class="fac">[243\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/243.webp)</span>
 
@@ -1250,7 +1250,7 @@ if the scale at which the small square is to be taken has not been determined? I
 
 ### [Ts-229](/ts-229/#262.2) <span class="fac">[262\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/262.webp)</span>
 
-<span class="series-number">307</span> “How do you know that the experience you have is the one that we call ‘pain’?” – The experience that I have? Which one? How do I specify it: <span class="doubt">for</span> myself, and (for) another.
+<span class="series-number">307</span> “How do you know that the experience you have is the one that we call ‘pain’?” – The experience that I have? Which one? How do I specify it: for myself, and (<span class="doubt">for</span>) another.
 
 ### [Ts-229](/ts-229/#262.3) <span class="fac">[262\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/262.webp)</span>
 
@@ -1302,7 +1302,7 @@ if the scale at which the small square is to be taken has not been determined? I
 
 ### [Ts-229](/ts-229/#264.4) <span class="fac">[264\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/264.webp)</span>
 
-<span class="series-number">320</span> Now, why do I show someone such an analogy? What do I expect from it? What effect does it have? – It does seem to be an explanation. It _is_ _one_ kind of explanation. One also says: “Yes, now I understand the use of this word.” But one also says: “I know what you mean, but I cannot _hear_ it in that way.”
+<span class="series-number">320</span> Now, why do I show someone such an analogy? What do I expect from it? What effect does it have? – It does seem to be an explanation. It _is one_ kind of explanation. One also says: “Yes, now I understand the use of this word.” But one also says: “I know what you mean, but I cannot _hear_ it in that way.”
 
 ### [Ts-229](/ts-229/#264.5) <span class="fac">[264\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/264.webp)</span>
 
@@ -1334,7 +1334,7 @@ if the scale at which the small square is to be taken has not been determined? I
 
 ### [Ts-229](/ts-229/#265.7+266.1) <span class="fac">[265\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/265.webp),[266\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/266.webp)</span>
 
-<span class="series-number">328</span> Even the word “habe” [have] has a face; for the word “die Habe” [possessions] certainly has a _different_ face. It feels different; so “habe” too had to feel some way or other. – But _must_ “Habe” ‘feel’ different from “habe”? What if someone assured me <span class="doubt">that</span> _these_ two words feel exactly the same to him? He says, for example: Yes, the conjunction and the verb “sondern”, they feel different; but not “Habe” and “habe”. Would we not be entitled to believe him? What appeared to be a perfectly obvious utterance, tied to the understanding of the words, (that) now appears in the light of a purely personal utterance. It is as if someone said that the vowels a and e have the same colour for him. Can I now say to him: “You are not playing our game”?
+<span class="series-number">328</span> Even the word “habe” [have] has a face; for the word “die Habe” [possessions] certainly has a _different_ face. It feels different; so “habe” too had to feel some way or other. – But _must_ “Habe” ‘feel’ different from “habe”? What if someone assured me that _these_ two words feel exactly the same to him? He says, for example: Yes, the conjunction and the verb “sondern”, they feel different; but not “Habe” and “habe”. Would we not be entitled to believe him? What appeared to be a perfectly obvious utterance, tied to the understanding of the words, (<span class="doubt">that</span>) now appears in the light of a purely personal utterance. It is as if someone said that the vowels a and e have the same colour for him. Can I now say to him: “You are not playing our game”?
 
 ### [Ts-229](/ts-229/#266.2) <span class="fac">[266\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/266.webp)</span>
 
@@ -1374,7 +1374,7 @@ Someone watching them would find it difficult to guess _what_ they are doing. An
 
 ### [Ts-229](/ts-229/#267.6+268.1) <span class="fac">[267\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/267.webp),[268\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/268.webp)</span>
 
-<span class="series-number">337</span> The atmosphere that is _inseparable_ from the thing – so it is not an atmosphere. Things that are intimately associated with one another, that _were_ associated, seem to _fit_ together. But how do they seem to fit? How is it expressed that they seem to fit? Perhaps like this: We cannot imagine that the man who had this name, looked like this, and signed his name like this did not produce _these_ works, but perhaps quite different ones (the works of another great man)? We cannot imagine that? Do we actually try? –
+<span class="series-number">337</span> The atmosphere that is _indissoluble_ from the thing – so it is not an atmosphere. Things that are intimately associated with one another, that _were_ associated, seem to _fit_ together. But how do they seem to fit? How is it expressed that they seem to fit? Perhaps like this: We cannot imagine that the man who had this name, looked like this, and signed his name like this did not produce _these_ works, but perhaps quite different ones (the works of another great man)? We cannot imagine that? Do we actually try? –
 
 ### [Ts-229](/ts-229/#268.2) <span class="fac">[268\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/268.webp)</span>
 
@@ -1502,7 +1502,7 @@ Yes, one could also feel this way: “Everything belongs to everything else.” 
 
 ### [Ts-229](/ts-229/#275.5+276.1) <span class="fac">[275\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/275.webp),[276\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/276.webp)</span>
 
-<span class="series-number">368</span> Now once again: – After w<span class="doubt">a</span>king up, people tell us a <span class="doubt">story</span>; we then teach them the expression “I dreamed ‥‥” and now comes the story. I then sometimes ask them: “Did you dream anything last night?” and sometimes receive an affirmative answer, sometimes a negative one, sometimes an account of a dream, sometimes none. That is the language-game. (I am now assuming that I myself do not dream. But I also have no feeling of an invisible presence, and others do, and I can ask them about their experiences.) Must I now make an assumption in this case about whether these people’s memory has deceived them or not; whether they _really_ saw these images before them during sleep or whether it only seems to them that way after waking up? And what sense does this question have? – And what interest?! Do we ever ask ourselves this when someone tells us a dream, and if not, is it because we are sure that his memory has not deceived him? (And suppose he were a person with a particularly bad memory!)
+<span class="series-number">368</span> Now once again: – After waking up, people tell us <span class="doubt">a</span> <span class="doubt">story</span>; we then teach them the expression “I dreamed ‥‥” and now comes the story. I then sometimes ask them: “Did you dream anything last night?” and sometimes receive an affirmative answer, sometimes a negative one, sometimes an account of a dream, sometimes none. That is the language-game. (I am now assuming that I myself do not dream. But I also have no feeling of an invisible presence, and others do, and I can ask them about their experiences.) Must I now make an assumption in this case about whether these people’s memory has deceived them or not; whether they _really_ saw these images before them during sleep or whether it only seems to them that way after waking up? And what sense does this question have? – And what interest?! Do we ever ask ourselves this when someone tells us a dream, and if not, is it because we are sure that his memory has not deceived him? (And suppose he were a person with a particularly bad memory!)
 
 ### [Ts-229](/ts-229/#276.2) <span class="fac">[276\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/276.webp)</span>
 
@@ -2160,7 +2160,7 @@ One might ask here: “How do you imagine that I am informed about this state of
 
 ### [Ts-229](/ts-229/#310.7+311.1) <span class="fac">[310\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/310.webp),[311\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/311.webp)</span>
 
-<span class="series-number">532</span> To say of a real or painted face “I have _always_ seen it as a face” would be odd; but not: “It was always a face for me, and I never saw it _as_ _anything else_.”
+<span class="series-number">532</span> To say of a real or painted face “I have _always_ seen it as a face” would be odd; but not: “It was always a face for me, and I never saw it _as anything else_.”
 
 ### [Ts-229](/ts-229/#311.2) <span class="fac">[311\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/311.webp)</span>
 
@@ -2460,7 +2460,7 @@ One might ask here: “How do you imagine that I am informed about this state of
 
 ### [Ts-229](/ts-229/#328.3) <span class="fac">[328\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/328.webp)</span>
 
-<span class="series-number">607</span> “Then something completely different must be going on in him, something we do not know.” – _This_ _shows us_ what we go by in determining whether what is taking place ‘in the other’ is different from, or the same as, what is taking place in us. This shows us _what_ we judge the inner processes by.
+<span class="series-number">607</span> “Then something completely different must be going on in him, something we do not know.” – _This shows us_ what we go by in determining whether what is taking place ‘in the other’ is different from, or the same as, what is taking place in us. This shows us _what_ we judge the inner processes by.
 
 ### [Ts-229](/ts-229/#328.4) <span class="fac">[328\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/328.webp)</span>
 
@@ -3276,7 +3276,7 @@ One might ask here: “How do you imagine that I am informed about this state of
 
 ### [Ts-229](/ts-229/#379.1) <span class="fac">[379\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/379.webp)</span>
 
-<span class="series-number">811</span> Can one say: I _infer_ that he will act as _he_ _intends_ to act?
+<span class="series-number">811</span> Can one say: I _infer_ that he will act as _he intends_ to act?
 
 ### [Ts-229](/ts-229/#379.2) <span class="fac">[379\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/379.webp)</span>
 
@@ -3704,7 +3704,7 @@ One might ask here: “How do you imagine that I am informed about this state of
 
 ### [Ts-229](/ts-229/#405.6+406.1) <span class="fac">[405\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/405.webp),[406\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/406.webp)</span>
 
-<span class="series-number">918</span> “How is it that I see the tree upright, even when I tilt my head to the side, and thus the retinal image is that of a tilted tree?” How is it, then, that I still call the tree upright under these circumstances? – “Well, I am aware of the tilt of my head, and therefore apply the necessary correction to the way I take my visual impressions.” – But does that not mean confusing the primary with the secondary? Imagine that we knew _absolutely_ _nothing_ about the internal structure of the eye – would this problem even _arise_? We are not actually making any corrections _here_; this is merely an explanation. True – – but since the structure of the eye is known, – _how is it_ that we act, that we react in this way? But must there be a physiological explanation here? What if we simply let it be? – But that is not how you would speak if you were examining the behaviour of a machine! – Well, who says that, in this sense, the living being, the animal body, is a machine? –
+<span class="series-number">918</span> “How is it that I see the tree upright, even when I tilt my head to the side, and thus the retinal image is that of a tilted tree?” How is it, then, that I still call the tree upright under these circumstances? – “Well, I am aware of the tilt of my head, and therefore apply the necessary correction to the way I take my visual impressions.” – But does that not mean confusing the primary with the secondary? Imagine that we knew _absolutely nothing_ about the internal structure of the eye – would this problem even _arise_? We are not actually making any corrections _here_; this is merely an explanation. True – – but since the structure of the eye is known, – _how is it_ that we act, that we react in this way? But must there be a physiological explanation here? What if we simply let it be? – But that is not how you would speak if you were examining the behaviour of a machine! – Well, who says that, in this sense, the living being, the animal body, is a machine? –
 
 ### [Ts-229](/ts-229/#406.2) <span class="fac">[406\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/406.webp)</span>
 

@@ -25,6 +25,8 @@ The `md/` directory contains Markdown files for individual documents and publish
 
 `index.md` is the home page. `all.md` lists the works and documents in the order used by the translation tool.
 
+The `genetic/` directory contains the **Genetic text** of every document: the same remarks with all readings of Wittgenstein's undecided alternatives (see [Genetic text](#genetic-text)). `md/` is its Reading text, which shows the first reading of each alternative. The parser writes both and checks, remark by remark, that the Genetic text gives back the Reading text exactly. `genetic-en/` is the English Genetic text, built around the translation in `md-en/`. The site shows the Genetic text at `/genetic/<document>/` and both Genetic texts side by side at `/en/genetic/<document>/` (staging only for now).
+
 The `graphics/` directory contains SVG drawings and diagrams referenced by the Markdown files.
 
 The `math/` directory contains formulas numbered by document and page. For example, `115,153-1.svg` is the first formula on page 153 of Ms-115. Published works reuse the source files.
@@ -104,6 +106,17 @@ The HTML that may appear is closed: `tools/html-whitelist.txt` lists every allow
 - `<img class="viz" src="...">` — embedded SVG visualizations, referencing files in `viz/`.
 
 The generated home page (`index.md`) and list of documents (`all.md`) additionally use some page markup (links, `<div>`, `<section>`, …), allowed only in those two files.
+
+### Genetic text
+
+The files in `genetic/` and `genetic-en/` use the same format, plus a notation for undecided alternatives that reads as plain text:
+
+- `⟦a // b⟧` — an undecided alternative: Wittgenstein left readings `a` and `b` (sometimes more) without choosing. ` // ` (with spaces) separates the readings. Groups nest: `⟦Aber wie ist das/dies möglich? // Aber wie geschieht dies?⟧`. A group that would be a whole reading of another group is written as readings of that group instead (`⟦des Messens // des Gebrauchs des Messens // der Gepflogenheit des Messens⟧`, not `⟦des Messens // ⟦des Gebrauchs des Messens // der Gepflogenheit des Messens⟧⟧`); the first and the last reading stay the same.
+- `a/b` — the same for single words, without brackets: `Regel/Regeln/Regelung`, `sagt/⌞heißt⌟`. Each reading begins and ends with a letter (a doubt mark or emphasis may cover the whole word), so page references such as "S. 89/4" are never alternatives. Next to an emphasis outside it, an emphasised reading keeps its brackets (`_ihn_ ⟦_verstehe_ // auffasse⟧`), since without them the two would read as one.
+- `⟦a //⟧`, `⟦// a⟧` — an alternative between a word and nothing; the position of the empty reading matters.
+- `⌞text⌟` — a doubt mark; the Reading text writes it as `<span class="doubt">`.
+
+Readings are trimmed: whitespace, and punctuation shared by every reading, stand outside the brackets, except that alternative sentences each keep their own final punctuation. Alternatives that differ only in punctuation or capitalisation aren't shown as alternatives. The Reading text takes the first reading of every group (`src/main.rs`, `reading_projection`).
 
 ## Attribution
 

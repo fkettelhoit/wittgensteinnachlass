@@ -2195,7 +2195,7 @@ Nichts ist doch wichtiger, als die Bildung von fiktiven Begriffen, die uns die u
 
 ### [Ms-137](/ms-137/#88a.5) <span class="fac">[88a\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/88a.webp)</span>
 
-Wenn man einen Knäuel nicht entwirren kann, so ist das Gescheiteste, was man tun kann, das einzusehen; & das Anständigste, es zuzugestehen. [Antisemitismus.] Was man tun soll, das Übel zu heilen, ist _nicht_ klar. Was man _nicht_ tun darf, ist von Fall zu Fall klar.|
+Wenn man einen Knäuel nicht entwirren kann, so ist das Gescheiteste, was man tun kann, das einzusehen; & das Anständigste, es zuzugestehen. [Antisemitismus.] Was man tun soll, das Übel zu heilen, ist _nicht_ klar. Was man _nicht_ tun darf, ist von Fall zu Fall klar.∣
 
 ### [Ms-137](/ms-137/#88b.2) <span class="fac">[88b\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/88b.webp)</span>
 
@@ -2263,7 +2263,7 @@ Moore hat mit seinem Paradox in ein philosophisches Wespennest gestochen; & wenn
 
 ### [Ms-137](/ms-137/#122a.5) <span class="fac">[122a\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/122a.webp)</span>
 
-Im Geistigen läßt sich ein Unternehmen meistens nicht fortsetzen, soll auch gar nicht fortgesetzt werden. Diese Gedanken düngen den Boden für neue Gedanken.|
+Im Geistigen läßt sich ein Unternehmen meistens nicht fortsetzen, soll auch gar nicht fortgesetzt werden. Diese Gedanken düngen den Boden für neue Gedanken.∣
 
 ### [Ms-137](/ms-137/#127a.3) <span class="fac">[127a\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/127a.webp)</span>
 

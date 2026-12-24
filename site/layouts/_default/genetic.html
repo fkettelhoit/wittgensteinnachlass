@@ -1,0 +1,18 @@
+{{ define "main" }}
+{{- /* The Genetic view of a document (output/genetic/, shown by tools/genetic_display.py):
+  Wittgenstein's undecided alternatives with all their readings. The switcher:
+  partials/doc-switcher.html. */}}
+<nav>{{ partial "theme-switch.html" . }}<a href="/">{{ .Site.Title }}</a></nav>
+{{ partial "sticky-title.html" . }}
+<script src="/js/fragment-links.js" defer></script>
+<main class="genetic">
+  {{ $views := partial "view-links.html" . }}
+  {{ $c := partial "doc-format-links.html" .Content }}
+  {{ $switcher := printf `</h1>%s</div><div class="doc-about">%s` (partial "doc-switcher.html" (dict "page" . "translated" false)) (partial "doc-description.html" .) }}
+  {{ $c = replace $c "<h1" `<header class="doc-header"><div class="doc-title"><h1` 1 }}
+  {{ $c = replace $c "</h1>" (printf "%s</h1>" (partial "doc-format.html" .Title)) 1 }}
+  {{ $c = replace $c "</h1>" $switcher 1 }}
+  {{ partial "remarks.html" (dict "c" (partial "title-hyphens.html" $c) "page" . "views" $views) | safeHTML }}
+</main>
+{{ partial "footer.html" }}
+{{ end }}

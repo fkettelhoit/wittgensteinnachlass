@@ -100,7 +100,7 @@ Könnte man sagen: Die Logik kümmert die Analysierbarkeit der Funktionen mit de
 
 07.09.1914
 
-Bedenke daß auch ein unanalysierter S.P.-Satz etwas _ganz_ _Bestimmtes_ klar aussagt.
+Bedenke daß auch ein unanalysierter S.P.-Satz etwas _ganz Bestimmtes_ klar aussagt.
 
 ### [Ms-101](/ms-101/#20r.3+21r.1) <span class="fac">[20r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/20r.webp),[21r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/21r.webp)</span>
 
@@ -210,7 +210,7 @@ Sie ist nur durch die Zuordnung der Bestandteile möglich; ein Beispiel bietet d
 
 ### [Ms-101](/ms-101/#26r.5) <span class="fac">[26r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/26r.webp)</span>
 
-❘aRb❘; ❘a    b❘; p = aRb Def
+∣aRb∣; ∣a    b∣; p = aRb Def
 
 Hier wird ein einfaches Zeichen einem Sachverhalt zugeordnet.
 
@@ -420,7 +420,7 @@ Oft macht man eine Bemerkung und sieht erst später _wie_ wahr sie ist.
 
 11.10.1914
 
-Unsere Schwierigkeit liegt jetzt darin daß in der Sprache allem Anscheine nach die Analysierbarkeit oder das Gegenteil nicht wiedergespiegelt wird. Das heißt: wir können, wie es scheint aus der Sprache allein _nicht_ entnehmen ob es z.B. wirkliche Subjekt-Prädikat-Tatsachen gibt oder nicht. Wie aber _könnten_ wir diese Tatsache oder ihr Gegenteil _ausdrücken_? _Dies_ _muß gezeigt_ werden!
+Unsere Schwierigkeit liegt jetzt darin daß in der Sprache allem Anscheine nach die Analysierbarkeit oder das Gegenteil nicht wiedergespiegelt wird. Das heißt: wir können, wie es scheint aus der Sprache allein _nicht_ entnehmen ob es z.B. wirkliche Subjekt-Prädikat-Tatsachen gibt oder nicht. Wie aber _könnten_ wir diese Tatsache oder ihr Gegenteil _ausdrücken_? _Dies muß gezeigt_ werden!
 
 ### [Ms-101](/ms-101/#37r.2+38r.1) <span class="fac">[37r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/37r.webp),[38r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/38r.webp)</span>
 
@@ -899,7 +899,7 @@ Kann man nicht sagen: Es gibt eben verschiedene logische Koordinatensysteme!
 
 ### [Ms-101](/ms-101/#70r.3) <span class="fac">[70r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/70r.webp)</span>
 
-Es gibt eben verschiedene Darstellungsweisen, auch durch das Bild, und das Darstellende ist nicht nur das Zeichen oder Bild sondern auch die Methode der Darstellung. _Aller Darstellung ist gemeinsam daß sie_ _stimmen oder nicht stimmen, wahr oder falsch sein kann_.
+Es gibt eben verschiedene Darstellungsweisen, auch durch das Bild, und das Darstellende ist nicht nur das Zeichen oder Bild sondern auch die Methode der Darstellung. _Aller Darstellung ist gemeinsam daß sie stimmen oder nicht stimmen, wahr oder falsch sein kann_.
 
 ### [Ms-101](/ms-101/#70r.4) <span class="fac">[70r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/70r.webp)</span>
 
@@ -1699,7 +1699,7 @@ Im Satze vertritt den Gegenstand der Name.
 
 Ein Meterstab sagt nicht daß ein zu messendes Objekt einen Meter lang sei.
 
-Auch dann nicht wenn wir wissen daß er zum Messen _eines_ _bestimmten_ Objektes dienen soll.
+Auch dann nicht wenn wir wissen daß er zum Messen _eines bestimmten_ Objektes dienen soll.
 
 ### [Ms-102](/ms-102/#59r.3) <span class="fac">[59r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/59r.webp)</span>
 
@@ -2465,7 +2465,7 @@ Erscheint uns das Gesichtsbild eines minimum visibile wirklich als unteilbar? Wa
 
 ### [Ms-102](/ms-102/#107r.3+108r.1) <span class="fac">[107r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/107r.webp),[108r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/108r.webp)</span>
 
-Der Trieb zum Mystischen kommt von der Unbefriedigtheit unserer Wünsche durch die Wissenschaft. Wir _fühlen_ daß selbst, wenn alle _möglichen_ wissenschaftlichen Fragen beantwortet sind _unser Problem noch gar nicht_ _berührt ist_. Freilich bleibt dann eben keine Frage mehr; und eben dies ist die Antwort.
+Der Trieb zum Mystischen kommt von der Unbefriedigtheit unserer Wünsche durch die Wissenschaft. Wir _fühlen_ daß selbst, wenn alle _möglichen_ wissenschaftlichen Fragen beantwortet sind _unser Problem noch gar nicht berührt ist_. Freilich bleibt dann eben keine Frage mehr; und eben dies ist die Antwort.
 
 ### [Ms-102](/ms-102/#108r.2) <span class="fac">[108r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/108r.webp)</span>
 
@@ -2895,7 +2895,7 @@ Eigentümlich: Die Wörter „Wahr” und „Falsch” beziehen sich auf die Bez
 
 ### [Ms-102](/ms-102/#139r.3+140r.1) <span class="fac">[139r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/139r.webp),[140r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/140r.webp)</span>
 
-Wir sagten: Wenn ein Satz nur von p abhängig ist und wenn er „p” bejaht dann verneint er es nicht, und umgekehrt.: _Ist_ _dies das Bild jener gegenseitigen Ausschließung von p und ~p?_ Der Tatsache, daß ~p _das_ ist, was _außerhalb_ p liegt?
+Wir sagten: Wenn ein Satz nur von p abhängig ist und wenn er „p” bejaht dann verneint er es nicht, und umgekehrt.: _Ist dies das Bild jener gegenseitigen Ausschließung von p und ~p?_ Der Tatsache, daß ~p _das_ ist, was _außerhalb_ p liegt?
 
 ### [Ms-102](/ms-102/#140r.2) <span class="fac">[140r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/140r.webp)</span>
 
@@ -3029,7 +3029,7 @@ _Und immer wieder_ drängt es sich uns auf daß es etwas einfaches Unzerlegbares
 
 ### [Ms-102](/ms-102/#155r.3+156r.1) <span class="fac">[155r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/155r.webp),[156r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/156r.webp)</span>
 
-Es geht zwar nicht gegen unser Gefühl daß _wir_ _Sätze_ nicht soweit zerlegen können um die Elemente namentlich anzuführen aber wir fühlen daß die _Welt_ aus Elementen bestehen muß. Und es scheint als sei das identisch mit dem Satz die Welt müsse eben sein was sie ist, sie müsse bestimmt sein. Oder mit anderen Worten was schwankt sind unsere Bestimmungen nicht die Welt. Es scheint als hieße die Dinge leugnen soviel als zu sagen: Die Welt könne sozusagen unbestimmt sein in dem Sinne etwa in welchem unser Wissen unsicher und unbestimmt ist.
+Es geht zwar nicht gegen unser Gefühl daß _wir Sätze_ nicht soweit zerlegen können um die Elemente namentlich anzuführen aber wir fühlen daß die _Welt_ aus Elementen bestehen muß. Und es scheint als sei das identisch mit dem Satz die Welt müsse eben sein was sie ist, sie müsse bestimmt sein. Oder mit anderen Worten was schwankt sind unsere Bestimmungen nicht die Welt. Es scheint als hieße die Dinge leugnen soviel als zu sagen: Die Welt könne sozusagen unbestimmt sein in dem Sinne etwa in welchem unser Wissen unsicher und unbestimmt ist.
 
 ### [Ms-102](/ms-102/#156r.2) <span class="fac">[156r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/156r.webp)</span>
 
@@ -3301,7 +3301,7 @@ Es ist ja dem klar Sehenden offenbar daß ein Satz wie „Diese Uhr liegt auf de
 
 22.06.1915
 
-Es ist also auch _dem unbefangenen_ _Geist_ klar daß der Sinn des Satzes „die Uhr liegt auf dem Tisch” komplizierter ist als der Satz selbst.
+Es ist also auch _dem unbefangenen Geist_ klar daß der Sinn des Satzes „die Uhr liegt auf dem Tisch” komplizierter ist als der Satz selbst.
 
 ### [Ms-102](/ms-102/#187r.3+188r.1) <span class="fac">[187r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/187r.webp),[188r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/188r.webp)</span>
 
@@ -3461,13 +3461,13 @@ Und sie haben ja beide recht und unrecht. Die Alten sind allerdings insofern kla
 
 11.05.1916
 
-❘p       ❘(a,a)
+∣p       ∣(a,a)
 
-Es gibt eben auch Operationen mit zwei Basen. Und die ‘ ❘ ’-Operation ist von dieser Art.
+Es gibt eben auch Operationen mit zwei Basen. Und die ‘ ∣ ’-Operation ist von dieser Art.
 
 ### [Ms-103](/ms-103/#8r.2) <span class="fac">[8r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/8r.webp)</span>
 
-❘ (ξ,η)… ist ein beliebiges Glied der Reihe der Operationsresultate.
+∣ (ξ,η)… ist ein beliebiges Glied der Reihe der Operationsresultate.
 
 ### [Ms-103](/ms-103/#8r.3) <span class="fac">[8r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/8r.webp)</span>
 
@@ -3705,7 +3705,7 @@ Wenn zwei Operationen gegeben sind die sich nicht auf _eine_ reduzieren lassen, 
 
 ### [Ms-103](/ms-103/#24r.2) <span class="fac">[24r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/24r.webp)</span>
 
-φx, ψy❘χz, (∃x) ∙ , (x) ∙
+φx, ψy∣χz, (∃x) ∙ , (x) ∙
 
 Da sich offenbar leicht erklären läßt wie mit diesen Operationen sich Sätze bilden lassen und wie Sätze nicht zu bilden sind so muß sich dies auch _irgendwie_ exakt ausdrücken lassen.
 

@@ -1825,7 +1825,7 @@ The thought seems mysterious to us. But not while we are thinking. Nor do we mea
 
 ### [Ms-114](/ms-114/#142v.3) <span class="fac">[142v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/142v.webp)</span>
 
-It seems a strange process to us not when we _look at it_, but when we allow ourselves to be led by language, when we look at what we say about it. We transfer this mystery into the nature of the process. (We interpret the mysteriousness <span class="doubt">produced</span> <span class="doubt">by</span> our <span class="doubt">failure to understand</span> our form of language as the mysteriousness of a process incomprehensible to us.)
+It seems a strange process to us not when we _look at it_, but when we allow ourselves to be led by language, when we look at <span class="doubt">what</span> we say about it. We transfer this mystery into the nature of the process. (We interpret the mysteriousness <span class="doubt">produced</span> <span class="doubt">by</span> <span class="doubt">our failure to understand</span> our form of language as the mysteriousness of a process incomprehensible to us.)
 
 ### [Ms-114](/ms-114/#143r.1) <span class="fac">[143r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/143r.webp)</span>
 
@@ -2163,7 +2163,7 @@ A sentence of a narrative gives us the same satisfaction as a picture.
 
 ### [Ms-115](/ms-115/#14.3+15.1) <span class="fac">[14\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-115/14.webp),[15\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-115/15.webp)</span>
 
-<span class="series-number">124</span> We can (<span class="doubt">on the other hand</span>) imagine a language in whose use the impression that a sign makes on us plays no role; in which there is no understanding in the sense of such an impression. The signs are perhaps transmitted to us in writing, & we can _memorize_ _them_. (That is, the only impression being discussed is the image of the sign.) If it is now a command, then we translate the sign into action according to rules, tables. There is no impression similar to that of a picture at all & one does not write stories in this language. But there is perhaps a kind of light reading consisting in translating certain sequences of signs into bodily movements that form a kind of dance. (Compare the remark about understanding & cipher.)
+<span class="series-number">124</span> We can (<span class="doubt">on the other hand</span>) imagine a language in whose use the impression that a sign makes on us plays no role; in which there is no understanding in the sense of such an impression. The signs are perhaps transmitted to us in writing, & we can _memorize them_. (That is, the only impression being discussed is the image of the sign.) If it is now a command, then we translate the sign into action according to rules, tables. There is no impression similar to that of a picture at all & one does not write stories in this language. But there is perhaps a kind of light reading consisting in translating certain sequences of signs into bodily movements that form a kind of dance. (Compare the remark about understanding & cipher.)
 
 ### [Ms-115](/ms-115/#15.4) <span class="fac">[15\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-115/15.webp)</span>
 

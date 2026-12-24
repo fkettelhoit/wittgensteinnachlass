@@ -1,0 +1,19 @@
+{{- /* The title bar's line (partials/sticky-title.html): the title, a link back to the top;
+  then, in the size and on the baseline of what follows, a switch (a remark's Reading |
+  Genetic, partials/remarks.html; optional); then, after an en dash (as in the home page's
+  lists), the first line about the page under its title: a document's remark count and
+  description (doc-description.html), or who edited a work (edition-note.html).
+  Context: dict "page" and "switch" (HTML or ""). Returns an HTML string. */ -}}
+{{- $p := .page -}}
+{{- $meta := partial "doc-description.html" $p -}}
+{{- if not $meta -}}
+  {{- $meta = index (findRE `<span class="edition-credit">.*?</span>` (partial "edition-note.html" $p) 1) 0 | default "" -}}
+{{- end -}}
+{{- $out := printf `<span class="sticky-title-line"><a class="sticky-title-text" href="#" tabindex="-1">%s</a>` ($p.Title | htmlEscape) -}}
+{{- with .switch -}}
+  {{- $out = printf `%s<span class="sticky-title-switch">%s</span>` $out . -}}
+{{- end -}}
+{{- with $meta | plainify | strings.TrimSpace -}}
+  {{- $out = printf `%s<span class="sticky-title-meta">– %s</span>` $out . -}}
+{{- end -}}
+{{- return printf `%s</span>` $out -}}

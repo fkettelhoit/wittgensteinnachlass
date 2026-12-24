@@ -500,7 +500,7 @@ Aber wird nun das Wort in zwei Bedeutungen gebraucht? Nein. (Sonst wären wir ja
 
 ### [Ms-137](/ms-137/#88a.7) <span class="fac">[88a\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/88a.webp)</span>
 
-<span class="series-number">110</span> Die unheilbare Krankheit ist die Regel, nicht die Ausnahme. |
+<span class="series-number">110</span> Die unheilbare Krankheit ist die Regel, nicht die Ausnahme. ∣
 
 ### [Ms-137](/ms-137/#88a.8+88b.1) <span class="fac">[88a\[8\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/88a.webp),[88b\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/88b.webp)</span>
 
@@ -1144,7 +1144,7 @@ Glauben, der & der habe keine Schmerzen, weil er keine äußert, – oder weil e
 
 ### [Ms-137](/ms-137/#104b.5) <span class="fac">[104b\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/104b.webp)</span>
 
-<span class="series-number">256</span> Schon das Erkennen des philosophischen Problems als eines logischen ist ein Fortschritt; es bringt die rechte Einstellung (mit), & die Methode.| …
+<span class="series-number">256</span> Schon das Erkennen des philosophischen Problems als eines logischen ist ein Fortschritt; es bringt die rechte Einstellung (mit), & die Methode.∣ …
 
 ### [Ms-137](/ms-137/#104b.6) <span class="fac">[104b\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/104b.webp)</span>
 

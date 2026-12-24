@@ -1689,7 +1689,7 @@ Every proposition which contradicts another, denies it.
 
 ### [Ts-204](/ts-204/#26r.5) <span class="fac">[26r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/26r.webp)</span>
 
-<span class="series-number">5.1311</span> When we infer q from p⌵q and ~p, the relation between the forms of the propositions “p⌵q” and “~p” is here concealed by the method of symbolizing. But if we write, e.g., instead of “p⌵q” “p ❘ q․ ❘ ․p ❘ q” and instead of “~p” “p ❘ p” (p ❘ q = neither p nor q), then the inner connexion becomes obvious.
+<span class="series-number">5.1311</span> When we infer q from p⌵q and ~p, the relation between the forms of the propositions “p⌵q” and “~p” is here concealed by the method of symbolizing. But if we write, e.g., instead of “p⌵q” “p ∣ q․ ∣ ․p ∣ q” and instead of “~p” “p ∣ p” (p ∣ q = neither p nor q), then the inner connexion becomes obvious.
 
 (The fact that we can infer fx from (x)․fx shows that generality is present also in the symbol “(x)․fx”.)
 

@@ -1142,7 +1142,7 @@ Essential are those which alone enable the proposition to express its sense.
 
 ### [Ms-104](/ms-104/#25.12+26.1) <span class="fac">[25\[12\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/25.webp),[26\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/26.webp)</span>
 
-<span class="series-number">4˙0113</span> And if we penetrate to the essence of this pictorial nature we see that this is _not_ disturbed by _apparent_ _irregularities_ (like the use of # and ♭ in the score).
+<span class="series-number">4˙0113</span> And if we penetrate to the essence of this pictorial nature we see that this is _not_ disturbed by _apparent irregularities_ (like the use of # and ♭ in the score).
 
 ### [Ms-104](/ms-104/#26.2) <span class="fac">[26\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/26.webp)</span>
 
@@ -1944,7 +1944,7 @@ Every correct symbolism must be translatable into every other according to such 
 
 ### [Ms-104](/ms-104/#52.3) <span class="fac">[52\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/52.webp)</span>
 
-<span class="series-number">5˙04112</span> When we infer q from p ⌵ q and ~p, the relation between the forms of the propositions “p ⌵ q” and “~p” is here concealed by the method of symbolizing. But if we write instead of “p ⌵ q” “p ❘ q ∙ ❘ ∙ p ❘ q” and instead of “~p” “p ❘ p” (p ❘ q = neither p nor q), then the inner connexion becomes obvious.
+<span class="series-number">5˙04112</span> When we infer q from p ⌵ q and ~p, the relation between the forms of the propositions “p ⌵ q” and “~p” is here concealed by the method of symbolizing. But if we write instead of “p ⌵ q” “p ∣ q ∙ ∣ ∙ p ∣ q” and instead of “~p” “p ∣ p” (p ∣ q = neither p nor q), then the inner connexion becomes obvious.
 
 ### [Ms-104](/ms-104/#52.4) <span class="fac">[52\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/52.webp)</span>
 
@@ -2254,7 +2254,7 @@ And this is the case, for the symbol “p” and “q” itself presupposes “�
 
 <span class="series-number">5˙326</span> The truth or falsehood of _every_ proposition alters something in the general structure of the world. And the range which is allowed to its structure by the totality of elementary propositions is exactly that which the completely general propositions delimit.
 
-(For if an elementary proposition is true, then, at any rate, there is _one_ _more_ elementary proposition true.)
+(For if an elementary proposition is true, then, at any rate, there is _one more_ elementary proposition true.)
 
 ### [Ms-104](/ms-104/#63.5) <span class="fac">[63\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/63.webp)</span>
 
@@ -2460,7 +2460,7 @@ And this is the case, for the symbol “p” and “q” itself presupposes “�
 
 ### [Ms-104](/ms-104/#70.8) <span class="fac">[70\[8\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/70.webp)</span>
 
-<span class="series-number">6˙02</span> The general form of the cardinal number is: ❘O, α, α + 1❘.
+<span class="series-number">6˙02</span> The general form of the cardinal number is: ∣O, α, α + 1∣.
 
 ### [Ms-104](/ms-104/#71.2) <span class="fac">[71\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/71.webp)</span>
 
@@ -2720,7 +2720,7 @@ All these ways of symbolizing are inadequate because they have not the necessary
 
 ### [Ms-104](/ms-104/#80.6) <span class="fac">[80\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/80.webp)</span>
 
-<span class="series-number">5˙3073</span> It is clear that we are not concerned here with a _number_ _of primitive ideas_ which must be signified but only with the expression of a rule.
+<span class="series-number">5˙3073</span> It is clear that we are not concerned here with a _number of primitive ideas_ which must be signified but only with the expression of a rule.
 
 ### [Ms-104](/ms-104/#80.7) <span class="fac">[80\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/80.webp)</span>
 

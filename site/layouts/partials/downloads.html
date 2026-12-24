@@ -1,8 +1,9 @@
-{{/* Only documents with scans have a facsimile PDF. Works link to scans
-     from their source documents. Context: the page. Returns an HTML string. */}}
+{{/* The page's files: its EPUB and PDF, and for documents with scans the facsimile PDF
+     (works link to scans from their source documents). Context: the page. Returns a dict
+     (epub, pdf, facsimiles; facsimiles is empty without scans). */}}
 {{ $stem := .File.ContentBaseName }}
 {{ $fac := "" }}
 {{ if and (ne .Params.doctype "Work") (in .RawContent (printf "/webp/%s/" $stem)) }}
-  {{ $fac = printf `, <a href="https://cdn.wittgensteinnachlass.com/2000px/pdf/%s.pdf">facsimiles</a>` $stem }}
+  {{ $fac = printf `https://cdn.wittgensteinnachlass.com/2000px/pdf/%s.pdf` $stem }}
 {{ end }}
-{{ return printf ` (<a href="/epub/%s.epub">epub</a>, <a href="/pdf/%s.pdf">pdf</a>%s)` $stem $stem $fac }}
+{{ return dict "epub" (printf "/epub/%s.epub" $stem) "pdf" (printf "/pdf/%s.pdf" $stem) "facsimiles" $fac }}

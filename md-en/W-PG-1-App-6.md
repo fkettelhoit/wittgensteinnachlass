@@ -50,7 +50,7 @@ If I am told: “Look through this telescope and draw me a picture of what you s
 
 ### [Ts-213](/ts-213/#119r.3) <span class="fac">[119r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/119r.webp)</span>
 
-When I say “there is a chair here”, by this – as one says – “more” is meant than a description of what I perceive. And this can only mean that this proposition <span class="doubt">need not be true,</span> even if the description of what is seen is correct. Under what circumstances, then, will I say that the proposition was not true? Clearly: when certain other propositions that were included in the first are not true. But it is not as if the first had been a logical product.
+When I say “there is a chair here”, by this – as one says – “more” is meant than a description of what I perceive. And this can only mean that this proposition <span class="doubt">need not be true</span>, even if the description of what is seen is correct. Under what circumstances, then, will I say that the proposition was not true? Clearly: when certain other propositions that were included in the first are not true. But it is not as if the first had been a logical product.
 
 ### [Ts-213](/ts-213/#119r.4) <span class="fac">[119r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/119r.webp)</span>
 

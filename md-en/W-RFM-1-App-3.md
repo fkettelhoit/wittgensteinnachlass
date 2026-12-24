@@ -70,7 +70,7 @@
 
 ### [Ts-223](/ts-223/#252.3+253.1.2) <span class="fac">[252\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-223/252.webp),[253\[1\].2](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-223/253.webp)</span>
 
-<span class="series-number">16</span> The sentence “p is unprovable” has a different sense after it has been proved than before. If it has been proved, then it is the final figure in the proof of unprovability. – If it has not been proved, then it is not yet _clear_ _what_ is to count as the criterion of its truth, and its sense is – one might say – still obscured.
+<span class="series-number">16</span> The sentence “p is unprovable” has a different sense after it has been proved than before. If it has been proved, then it is the final figure in the proof of unprovability. – If it has not been proved, then it is not yet _clear what_ is to count as the criterion of its truth, and its sense is – one might say – still obscured.
 
 ### [Ts-221a](/ts-221a/#253.2+254.1) <span class="fac">[253\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-221a/253.webp),[254\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-221a/254.webp)</span>
 

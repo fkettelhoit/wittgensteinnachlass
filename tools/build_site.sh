@@ -12,6 +12,9 @@ set -euo pipefail
 SCRIPT_DIR="$(cd "$(dirname "$0")" && pwd)"
 OUTPUT_DIR="$SCRIPT_DIR/../md"
 EN_DIR="$SCRIPT_DIR/../md-en"
+# The Genetic texts: the documents with Wittgenstein's undecided alternatives (see README).
+GENETIC_DIR="$SCRIPT_DIR/../genetic"
+GENETIC_EN_DIR="$SCRIPT_DIR/../genetic-en"
 SITE_DIR="$SCRIPT_DIR/../site"
 SIMILAR_TSV="$SCRIPT_DIR/../similar/similar.tsv"
 SITE_CONTENT_DIR="$SITE_DIR/content"
@@ -22,13 +25,22 @@ rm -rf "$SITE_DIR/public"
 CONTENT_DIR="$(mktemp -d)"
 # Document copies with links to other versions of each remark (see add_versions.py).
 VERSIONS_DIR="$(mktemp -d)"
-trap 'rm -rf "$VERSIONS_DIR" "$CONTENT_DIR"' EXIT
+# The same for the Genetic texts, made from md/ with the Genetic documents in place of the
+# Reading ones, so that the works and the other documents are there to link to.
+GENETIC_VERSIONS_DIR="$(mktemp -d)"
+GENETIC_SOURCE_DIR="$(mktemp -d)"
+trap 'rm -rf "$VERSIONS_DIR" "$CONTENT_DIR" "$GENETIC_VERSIONS_DIR" "$GENETIC_SOURCE_DIR"' EXIT
 python3 "$SCRIPT_DIR/add_versions.py" "$OUTPUT_DIR" "$SIMILAR_TSV" "$VERSIONS_DIR"
+if [ -d "$GENETIC_DIR" ]; then
+  cp "$OUTPUT_DIR"/*.md "$OUTPUT_DIR"/*.tsv "$GENETIC_SOURCE_DIR"/
+  cp "$GENETIC_DIR"/*.md "$GENETIC_SOURCE_DIR"/
+  python3 "$SCRIPT_DIR/add_versions.py" "$GENETIC_SOURCE_DIR" "$SIMILAR_TSV" "$GENETIC_VERSIONS_DIR"
+fi
 
 # The pages are independent of each other, so they are made in parallel (german_page and
 # bilingual_page, one process per page, as many at a time as there are cores).
 JOBS="$(sysctl -n hw.ncpu 2>/dev/null || nproc 2>/dev/null || echo 4)"
-export SCRIPT_DIR OUTPUT_DIR EN_DIR CONTENT_DIR VERSIONS_DIR
+export SCRIPT_DIR OUTPUT_DIR EN_DIR GENETIC_DIR GENETIC_EN_DIR CONTENT_DIR VERSIONS_DIR GENETIC_VERSIONS_DIR
 run_parallel() { # function, then the files (NUL-separated on stdin)
   xargs -0 -n1 -P "$JOBS" bash -c 'set -euo pipefail; "$0" "$1"' "$1"
 }
@@ -111,6 +123,43 @@ german_page() {
 }
 export -f german_page
 printf '%s\0' "$OUTPUT_DIR"/*.md | run_parallel german_page
+
+# The Genetic view of each document at /genetic/<doc>/ (tools/genetic_display.py).
+genetic_page() {
+  src="$1"
+  filename="$(basename "$src")"
+  title="$(head -1 "$src" | sed 's/^# //')"
+  kind="$(echo "$filename" | cut -d'-' -f1)"
+  rest="${title#*-}"
+  num="$(echo "$rest" | grep -o '^[0-9]*')"
+  if [ "$kind" = "Ms" ]; then weight="$num"; else weight="$((1000 + num))"; fi
+  mkdir -p "$CONTENT_DIR/genetic"
+  {
+    echo "---"
+    echo "title: \"$title\""
+    echo "weight: $weight"
+    echo "doctype: $kind"
+    echo "layout: genetic"
+    if [ -f "$EN_DIR/$filename" ]; then
+      echo "translation: true"
+    fi
+    echo "---"
+    echo ""
+    # From the copy with the overview's links and the links to other versions, as on the
+    # German page (add_versions.py).
+    body_src="$src"
+    if [ -f "$GENETIC_VERSIONS_DIR/$filename" ]; then
+      body_src="$GENETIC_VERSIONS_DIR/$filename"
+    fi
+    python3 "$SCRIPT_DIR/genetic_display.py" < "$body_src" | python3 "$SCRIPT_DIR/sanitize_content.py"
+  } > "$CONTENT_DIR/genetic/$filename"
+}
+export -f genetic_page
+if [ -d "$GENETIC_DIR" ]; then
+  printf '%s\0' "$GENETIC_DIR"/*.md | run_parallel genetic_page
+  # The section itself has no page of its own.
+  printf -- '---\ntitle: "Genetic"\nbuild:\n  render: never\n  list: local\n---\n' > "$CONTENT_DIR/genetic/_index.md"
+fi
 
 # Create full text index at /all
 ALL_SRC="$OUTPUT_DIR/all.md"
@@ -233,7 +282,35 @@ if [ -d "$EN_DIR" ]; then
   }
   export -f bilingual_page
   printf '%s\0' "$EN_DIR"/*.md | run_parallel bilingual_page
-  en_count="$(find "$EN_CONTENT_DIR" -name '*.md' ! -name '_index.md' | wc -l | tr -d ' ')"
+  en_count="$(find "$EN_CONTENT_DIR" -maxdepth 1 -name '*.md' ! -name '_index.md' | wc -l | tr -d ' ')"
+
+  # The German/English Genetic view at /en/genetic/<doc>/: the Genetic texts side by side
+  # (output/genetic and output/genetic-en), on the German/English page's layout and front
+  # matter, marked `genetic: true` (layouts/_default/bilingual.html).
+  genetic_bilingual_page() {
+    en_src="$1"
+    filename="$(basename "$en_src")"
+    page="$EN_CONTENT_DIR/$filename"
+    [ -f "$GENETIC_DIR/$filename" ] && [ -f "$page" ] || return 0
+    mkdir -p "$EN_CONTENT_DIR/genetic"
+    {
+      sed -n '1,/^layout: /p' "$page"
+      echo "genetic: true"
+      echo "---"
+      echo ""
+      de_src="$GENETIC_DIR/$filename"
+      if [ -f "$GENETIC_VERSIONS_DIR/$filename" ]; then
+        de_src="$GENETIC_VERSIONS_DIR/$filename"
+      fi
+      python3 "$SCRIPT_DIR/merge_bilingual.py" "$de_src" "$en_src" \
+        | python3 "$SCRIPT_DIR/genetic_display.py" | python3 "$SCRIPT_DIR/sanitize_content.py"
+    } > "$EN_CONTENT_DIR/genetic/$filename"
+  }
+  export -f genetic_bilingual_page
+  if [ -d "$GENETIC_EN_DIR" ]; then
+    printf '%s\0' "$GENETIC_EN_DIR"/*.md | run_parallel genetic_bilingual_page
+    printf -- '---\ntitle: "Genetic"\nbuild:\n  render: never\n  list: local\n---\n' > "$EN_CONTENT_DIR/genetic/_index.md"
+  fi
 fi
 
 # Only the files whose content changed are rewritten (by checksum, not time).

@@ -100,7 +100,7 @@ Could one say: Logic is _not_ concerned with the analysability of the functions 
 
 07.09.1914
 
-Bear in mind that even an unanalysed S.P. proposition clearly states something _quite_ _definite_.
+Bear in mind that even an unanalysed S.P. proposition clearly states something _quite definite_.
 
 ### [Ms-101](/ms-101/#20r.3+21r.1) <span class="fac">[20r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/20r.webp),[21r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/21r.webp)</span>
 
@@ -210,7 +210,7 @@ It is possible only through the co-ordination of the constituents; the co-ordina
 
 ### [Ms-101](/ms-101/#26r.5) <span class="fac">[26r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/26r.webp)</span>
 
-❘aRb❘; ❘a    b❘; p = aRb Def
+∣aRb∣; ∣a    b∣; p = aRb Def
 
 Here a simple sign is co-ordinated with a state of affairs.
 
@@ -420,7 +420,7 @@ Often one makes a remark and only later sees _how_ true it is.
 
 11.10.1914
 
-Our difficulty now lies in the fact that, to all appearances, analysability or its opposite is not mirrored in language. That is to say: it seems that we can _not_ tell from language alone whether, for example, there are actual subject-predicate facts or not. But how _could_ we _express_ this fact or its opposite? _This_ _must be shown_!
+Our difficulty now lies in the fact that, to all appearances, analysability or its opposite is not mirrored in language. That is to say: it seems that we can _not_ tell from language alone whether, for example, there are actual subject-predicate facts or not. But how _could_ we _express_ this fact or its opposite? _This must be shown_!
 
 ### [Ms-101](/ms-101/#37r.2+38r.1) <span class="fac">[37r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/37r.webp),[38r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/38r.webp)</span>
 
@@ -843,7 +843,7 @@ After all, the truth or falsity of _every_ proposition alters something in the g
 
 29.10.1914
 
-For if an elementary proposition is true, then at any rate there is _one_ _more_ elementary proposition true, and vice versa.
+For if an elementary proposition is true, then at any rate there is _one more_ elementary proposition true, and vice versa.
 
 ### [Ms-101](/ms-101/#67r.2) <span class="fac">[67r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/67r.webp)</span>
 
@@ -899,7 +899,7 @@ Can one not say: There are simply different logical co-ordinate systems!
 
 ### [Ms-101](/ms-101/#70r.3) <span class="fac">[70r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/70r.webp)</span>
 
-There are simply different modes of representation, including different ways of representing by means of a picture, and what does the representing is not just the sign or picture but also the method of representation. _What all representation has in common is that it_ _can be correct or incorrect, true or false_.
+There are simply different modes of representation, including different ways of representing by means of a picture, and what does the representing is not just the sign or picture but also the method of representation. _What all representation has in common is that it can be correct or incorrect, true or false_.
 
 ### [Ms-101](/ms-101/#70r.4) <span class="fac">[70r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/70r.webp)</span>
 
@@ -1105,7 +1105,7 @@ If a picture represents what-is-not-the-case in the way mentioned earlier, this 
 
 ### [Ms-102](/ms-102/#16r.2) <span class="fac">[16r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/16r.webp)</span>
 
-For the picture says, as it were, “it is _not_ _like this_”, and the answer to the question “_how_ is it not?” is precisely the positive proposition.
+For the picture says, as it were, “it is _not like this_”, and the answer to the question “_how_ is it not?” is precisely the positive proposition.
 
 ### [Ms-102](/ms-102/#16r.3) <span class="fac">[16r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/16r.webp)</span>
 
@@ -1389,7 +1389,7 @@ The proposition & the logical co-ordinates: that is the logical place.
 
 20.11.1914
 
-The reality that corresponds to the sense of the proposition cannot be anything other than its constituents, since we do not _know_ _anything_ else.
+The reality that corresponds to the sense of the proposition cannot be anything other than its constituents, since we do not _know anything_ else.
 
 ### [Ms-102](/ms-102/#35r.3) <span class="fac">[35r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/35r.webp)</span>
 
@@ -1699,7 +1699,7 @@ In the proposition the name represents the object.
 
 A metre rule does not say that an object to be measured is a metre long.
 
-Not even if we know that it is to be used to measure _one_ _particular_ object.
+Not even if we know that it is to be used to measure _one particular_ object.
 
 ### [Ms-102](/ms-102/#59r.3) <span class="fac">[59r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/59r.webp)</span>
 
@@ -1953,7 +1953,7 @@ Nor is a melody a mixture of tones, contrary to what all unmusical people believ
 
 12.04.1915
 
-I _can_ _not_ get from the essence of the proposition to the individual logical operations!!!
+I _can not_ get from the essence of the proposition to the individual logical operations!!!
 
 ### [Ms-102](/ms-102/#71r.5+72r.1) <span class="fac">[71r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/71r.webp),[72r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/72r.webp)</span>
 
@@ -2465,7 +2465,7 @@ Does the visual image of a minimum visibile really appear to us indivisible? Wha
 
 ### [Ms-102](/ms-102/#107r.3+108r.1) <span class="fac">[107r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/107r.webp),[108r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/108r.webp)</span>
 
-The urge towards the mystical comes from the failure of science to satisfy our wishes. We _feel_ that even if all _possible_ scientific questions be answered, _our problem has still not been_ _touched at all_. Of course there is then no question left, and just this is the answer.
+The urge towards the mystical comes from the failure of science to satisfy our wishes. We _feel_ that even if all _possible_ scientific questions be answered, _our problem has still not been touched at all_. Of course there is then no question left, and just this is the answer.
 
 ### [Ms-102](/ms-102/#108r.2) <span class="fac">[108r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/108r.webp)</span>
 
@@ -2895,7 +2895,7 @@ Curious: The words “True” and “False” refer to the relation of the propo
 
 ### [Ms-102](/ms-102/#139r.3+140r.1) <span class="fac">[139r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/139r.webp),[140r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/140r.webp)</span>
 
-We said: If a proposition depends only on p and if it affirms “p”, then it does not deny it, and conversely. _Is_ _this the picture of that mutual exclusion of p and ~p?_ Of the fact that ~p is _that_ which lies _outside_ p?
+We said: If a proposition depends only on p and if it affirms “p”, then it does not deny it, and conversely. _Is this the picture of that mutual exclusion of p and ~p?_ Of the fact that ~p is _that_ which lies _outside_ p?
 
 ### [Ms-102](/ms-102/#140r.2) <span class="fac">[140r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/140r.webp)</span>
 
@@ -3083,7 +3083,7 @@ One could also formulate the demand for determinateness in this way!: If a propo
 
 ### [Ms-102](/ms-102/#165r.2+166r.1) <span class="fac">[165r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/165r.webp),[166r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/166r.webp)</span>
 
-It seems to me entirely possible that areas in our visual image are simple objects, since we do not perceive a single point of such an area separately; in the case of visual images of stars this even seems certain. For if, for example, I say that this watch is not in the drawer, it need by no means _follow logically_ that a wheel in the watch is not in the drawer, for perhaps _I did not know_ _at all_ that the wheel was in the watch, and so could not have meant by “this watch” a complex in which the wheel occurs. And it is certain that I do not see – roughly speaking – all the parts of my _theoretical_ visual image. Who knows _whether_ I see infinitely many points!
+It seems to me entirely possible that areas in our visual image are simple objects, since we do not perceive a single point of such an area separately; in the case of visual images of stars this even seems certain. For if, for example, I say that this watch is not in the drawer, it need by no means _follow logically_ that a wheel in the watch is not in the drawer, for perhaps _I did not know at all_ that the wheel was in the watch, and so could not have meant by “this watch” a complex in which the wheel occurs. And it is certain that I do not see – roughly speaking – all the parts of my _theoretical_ visual image. Who knows _whether_ I see infinitely many points!
 
 ### [Ms-102](/ms-102/#167r.1) <span class="fac">[167r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/167r.webp)</span>
 
@@ -3301,7 +3301,7 @@ It is evident to anyone who sees clearly that a proposition such as ‘This watc
 
 22.06.1915
 
-So it is clear even _to the unprejudiced_ _mind_ that the sense of the proposition ‘the watch is lying on the table’ is more complicated than the proposition itself.
+So it is clear even _to the unprejudiced mind_ that the sense of the proposition ‘the watch is lying on the table’ is more complicated than the proposition itself.
 
 ### [Ms-102](/ms-102/#187r.3+188r.1) <span class="fac">[187r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/187r.webp),[188r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/188r.webp)</span>
 
@@ -3461,13 +3461,13 @@ And they both are right and wrong. But the ancients are clearer, in so far as th
 
 11.05.1916
 
-❘p       ❘(a,a)
+∣p       ∣(a,a)
 
-There are, after all, operations with two bases too. And the ‘ ❘ ’ operation is of this kind.
+There are, after all, operations with two bases too. And the ‘ ∣ ’ operation is of this kind.
 
 ### [Ms-103](/ms-103/#8r.2) <span class="fac">[8r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/8r.webp)</span>
 
-❘ (ξ,η)… is an arbitrary member of the series of results of the operation.
+∣ (ξ,η)… is an arbitrary member of the series of results of the operation.
 
 ### [Ms-103](/ms-103/#8r.3) <span class="fac">[8r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/8r.webp)</span>
 
@@ -3705,7 +3705,7 @@ If two operations are given which cannot be reduced to _one_, then it must at le
 
 ### [Ms-103](/ms-103/#24r.2) <span class="fac">[24r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/24r.webp)</span>
 
-φx, ψy❘χz, (∃x) ∙ , (x) ∙
+φx, ψy∣χz, (∃x) ∙ , (x) ∙
 
 As it is obviously easy to explain how propositions can be constructed by means of these operations and how propositions are not to be constructed, it must also be possible _somehow_ to give exact expression to this.
 

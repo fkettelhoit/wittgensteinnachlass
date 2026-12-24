@@ -1,0 +1,49 @@
+{{- /* A document page's switcher, under its title and above its description: the text shown,
+  Reading | Genetic, the one shown with its files where it has any (so far the original
+  Reading text's EPUB and PDF), then Facsimiles; on staging, an interpunct apart (style.css),
+  Original | Original/Translated. Each link keeps the other choice.
+  Context: dict "page" and "translated" (true on a German/English page). Returns an HTML
+  string. */ -}}
+{{- $p := .page -}}
+{{- $translated := .translated -}}
+{{- $base := $p.File.ContentBaseName -}}
+{{- $slug := $base | urlize -}}
+{{- $views := partial "view-links.html" $p -}}
+{{- $genetic := eq (index $views "current") "genetic" -}}
+{{- $dl := partial "downloads.html" $p -}}
+{{- $files := "" -}}
+{{- if and (not $translated) (not $genetic) -}}
+  {{- $files = printf ` (<a href="%s">epub</a>, <a href="%s">pdf</a>)` $dl.epub $dl.pdf -}}
+{{- end -}}
+{{- $text := slice -}}
+{{- with $views.current -}}
+  {{- if eq . "genetic" -}}
+    {{- $text = slice (printf `<a class="switch" href="%s">Reading</a>` $views.reading) (printf `<span class="switch" aria-current="page">Genetic</span>%s` $files) -}}
+  {{- else -}}
+    {{- $text = slice (printf `<span class="switch" aria-current="page">Reading</span>%s` $files) (printf `<a class="switch" href="%s">Genetic</a>` $views.genetic) -}}
+  {{- end -}}
+{{- else -}}
+  {{- $text = slice (printf `<span class="switch" aria-current="page">Reading</span>%s` $files) -}}
+{{- end -}}
+{{- with $dl.facsimiles -}}
+  {{- $text = $text | append (printf `<a class="switch" href="%s">Facsimiles</a>` .) -}}
+{{- end -}}
+{{- $groups := printf `<span class="switch-group">%s</span>` (delimit $text " | ") -}}
+{{- if and (not hugo.IsProduction) (or $p.Params.translation $translated) -}}
+  {{- /* The original and the German/English page of the same view. */ -}}
+  {{- $original := printf "/%s/" $slug -}}
+  {{- $both := printf "/en/%s/" $slug -}}
+  {{- if $genetic -}}
+    {{- with site.GetPage (printf "/genetic/%s" $base) }}{{ $original = .RelPermalink }}{{ end -}}
+    {{- with site.GetPage (printf "/en/genetic/%s" $base) }}{{ $both = .RelPermalink }}{{ end -}}
+  {{- end -}}
+  {{- $a := printf `<a class="switch" href="%s">Original</a>` $original -}}
+  {{- $b := printf `<a class="switch" href="%s">Original/Translated</a>` $both -}}
+  {{- if $translated -}}
+    {{- $b = `<span class="switch" aria-current="page">Original/Translated</span>` -}}
+  {{- else -}}
+    {{- $a = `<span class="switch" aria-current="page">Original</span>` -}}
+  {{- end -}}
+  {{- $groups = printf `%s<span class="switch-group">%s | %s</span>` $groups $a $b -}}
+{{- end -}}
+{{- return printf `<p class="lang-switcher">%s</p>` $groups -}}

@@ -1647,7 +1647,7 @@ By creating a concept, the proof convinces me of something. What it convinces me
 
 ### [Ms-124](/ms-124/#195.4+196.1) <span class="fac">[195\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/195.webp),[196\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/196.webp)</span>
 
-Problem: Does the word “mathematical” mean the same thing every time: when we speak of ‘mathematical’ concepts, ‘mathematical’ sentences, & ‘mathematical’ proofs? |
+Problem: Does the word “mathematical” mean the same thing every time: when we speak of ‘mathematical’ concepts, ‘mathematical’ sentences, & ‘mathematical’ proofs? ∣
 
 ### [Ms-124](/ms-124/#196.2) <span class="fac">[196\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/196.webp)</span>
 
@@ -1677,7 +1677,7 @@ Whoever hears a little about logic for the first time in school is immediately c
 
 ### [Ms-124](/ms-124/#198.2) <span class="fac">[198\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/198.webp)</span>
 
-The proof convinces him that he must adhere to the sentence, to the technique that it prescribes; but it also shows him how he can adhere to the sentence without running the risk of coming into conflict with an experience.
+The proof convinces him that he must adhere to the sentence, to the technique that it prescribes; but at the same time it shows him how he can adhere to the sentence without running the risk of coming into conflict with an experience.
 
 ### [Ms-124](/ms-124/#198.4) <span class="fac">[198\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/198.webp)</span>
 

@@ -752,7 +752,7 @@ Suppose a contradiction in a command, for example, causes amazement & indecision
 
 ### [Ms-127](/ms-127/#88.2+89.1) <span class="fac">[88\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/88.webp),[89\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/89.webp)</span>
 
-<span class="series-number">58</span> Someone comes up to some people & says: “I always lie.” They reply: “Well, then we can trust you!” – But could _he_ have meant what he said? And why not? Is there not a feeling that one is incapable of saying anything really true, whatever it may be? –
+<span class="series-number">58</span> Someone comes up to some people & says: “I always lie.” They reply: “Well, then we can trust you!” – But could _he_ have meant what he said? And why not? Is there not a feeling that one is incapable of saying anything really true, whatever it may be. –
 
 ### [Ms-127](/ms-127/#89.2) <span class="fac">[89\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/89.webp)</span>
 

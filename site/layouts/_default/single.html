@@ -8,26 +8,24 @@
 {{ if $hasRemarks }}
 <main>
   {{ $c := partial "doc-format-links.html" .Content }}
-  {{ $bilingual := "" }}
-  {{ if and .Params.translation (not hugo.IsProduction) }}
-    {{ $bilingual = printf ` | <a class="switch" href="/en/%s/">German/English</a>` (.File.ContentBaseName | urlize) }}
-  {{ end }}
-  {{ $switcher := printf `</h1>%s<p class="lang-switcher"><span class="switch" aria-current="page">German</span>%s%s</p>%s` (partial "doc-description.html" .) (partial "downloads.html" .) $bilingual (partial "edition-note.html" .) }}
+  {{ $views := partial "view-links.html" . }}
+  {{- /* The header (style.css .doc-header): the title and switcher, then what is said about the
+    document or work; remarks.html closes it before the first remark. */}}
+  {{ $switcher := printf `</h1>%s</div><div class="doc-about">%s%s` (partial "doc-switcher.html" (dict "page" . "translated" false)) (partial "doc-description.html" .) (partial "edition-note.html" .) }}
+  {{ $c = replace $c "<h1" `<header class="doc-header"><div class="doc-title"><h1` 1 }}
   {{ $c = replace $c "</h1>" (printf "%s</h1>" (partial "doc-format.html" .Title)) 1 }}
   {{ $c = replace $c "</h1>" $switcher 1 }}
-  {{ partial "remarks.html" (dict "c" (partial "title-hyphens.html" $c) "page" .) | safeHTML }}
+  {{ partial "remarks.html" (dict "c" (partial "title-hyphens.html" $c) "page" . "views" $views) | safeHTML }}
 </main>
 {{ else }}
 <main>
-  {{ $stem2 := .File.ContentBaseName }}
-  {{ $dl2 := partial "downloads.html" . }}
-  {{ $bilingual2 := "" }}
-  {{ if and .Params.translation (not hugo.IsProduction) }}
-    {{ $bilingual2 = printf ` | <a class="switch" href="/en/%s/">German/English</a>` ($stem2 | urlize) }}
-  {{ end }}
-  {{ $sw2 := printf `</h1>%s<p class="lang-switcher"><span class="switch" aria-current="page">German</span>%s%s</p>%s` (partial "doc-description.html" .) $dl2 $bilingual2 (partial "edition-note.html" .) }}
-  {{ $c2 := replace (partial "doc-format-links.html" .Content) "</h1>" (printf "%s</h1>" (partial "doc-format.html" .Title)) 1 }}
-  {{ partial "viz-lightbox.html" (partial "title-hyphens.html" (replace $c2 "</h1>" $sw2 1)) | safeHTML }}
+  {{ $sw2 := printf `</h1>%s</div><div class="doc-about">%s%s` (partial "doc-switcher.html" (dict "page" . "translated" false)) (partial "doc-description.html" .) (partial "edition-note.html" .) }}
+  {{ $c2 := replace (partial "doc-format-links.html" .Content) "<h1" `<header class="doc-header"><div class="doc-title"><h1` 1 }}
+  {{ $c2 = replace $c2 "</h1>" (printf "%s</h1>" (partial "doc-format.html" .Title)) 1 }}
+  {{ $c2 = replace $c2 "</h1>" $sw2 1 }}
+  {{- /* The header (with the work's summary) ends before the list of parts. */}}
+  {{ $c2 = cond (in $c2 "<ul>") (replace $c2 "<ul>" "</div></header><ul>" 1) (print $c2 "</div></header>") }}
+  {{ partial "viz-lightbox.html" (partial "title-hyphens.html" $c2) | safeHTML }}
 </main>
 {{ end }}
 {{ partial "footer.html" }}

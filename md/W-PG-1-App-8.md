@@ -10,7 +10,7 @@
 
 ### [Ts-213](/ts-213/#136r.1) <span class="fac">[136r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/136r.webp)</span>
 
-_Der Begriff “ungefähr”._ _Problem des ‘Sandhaufens’._
+_Der Begriff “ungefähr”. Problem des ‘Sandhaufens’._
 
 ### [Ts-213](/ts-213/#136r.2) <span class="fac">[136r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/136r.webp)</span>
 

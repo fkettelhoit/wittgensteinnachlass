@@ -506,7 +506,7 @@ The signpost is in order – if, under normal circumstances, it fulfils its purp
 
 ### [Ts-227a](/ts-227a/#78.4+79.1) <span class="fac">[78\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-227a/78.webp),[79\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-227a/79.webp)</span>
 
-<span class="series-number">95</span> Or: “Thinking must be something unique.” When we say, _mean_, that things are so and so, we do not, in what we mean, stop somewhere short of the fact: rather, we mean that _this and that – so and so –_ _is_. – But one can also express this paradox (which has the form of something self-evident) like this: One can _think_ what is not the case.
+<span class="series-number">95</span> Or: “Thinking must be something unique.” When we say, _mean_, that things are so and so, we do not, in what we mean, stop somewhere short of the fact: rather, we mean that _this and that – so and so – is_. – But one can also express this paradox (which has the form of something self-evident) like this: One can _think_ what is not the case.
 
 ### [Ts-227a](/ts-227a/#79.2) <span class="fac">[79\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-227a/79.webp)</span>
 

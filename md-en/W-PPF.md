@@ -989,7 +989,7 @@ When someone feels the seriousness of a melody, what does he perceive? – Nothi
 
 ### [Ms-144](/ms-144/#36r.2) <span class="fac">[36r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-144/36r.webp)</span>
 
-Of any written character – this one, for example <img class="math math-inline math-drawing" src="../math/144,36r-1.svg" alt="𝖄" style="width:0.766em;height:0.737em;vertical-align:-0.047em"> – I can imagine that it is a letter of some foreign alphabet written with perfect correctness. Or, it is a poorly written one; & in this case, poorly written in one way or another: e.g., hastily, or in a typically childishly awkward way, or bureaucratically ornate. It could deviate from the correctly written one in various ways. – And depending on the fiction with which I surround it, I can see it in different aspects. And here there is a close kinship with ‘experiencing the meaning of a word’.
+Of any written character – this one, for example <img class="math math-inline math-drawing" src="../math/144,36r-1.svg" alt="𝖄" style="width:0.766em;height:0.737em;vertical-align:-0.047em"> – I can imagine that it is the letter of some foreign alphabet written with perfect correctness. Or, it is a poorly written one; & in this case, poorly written in one way or another: e.g., hastily, or in a typically childishly awkward way, or bureaucratically ornate. It could deviate from the correctly written one in various ways. – And depending on the fiction with which I surround it, I can see it in different aspects. And here there is a close kinship with ‘experiencing the meaning of a word’.
 
 ### [Ms-144](/ms-144/#36v.2) <span class="fac">[36v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-144/36v.webp)</span>
 

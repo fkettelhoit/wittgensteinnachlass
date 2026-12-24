@@ -42,7 +42,7 @@ On what grounds do you say that? On _what_ grounds do you say that?
 
 ### [Ms-164](/ms-164/#3.3+4.1) <span class="fac">[3\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/3.webp),[4\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/4.webp)</span>
 
-How do you test a theme for a contrapuntal property? You transform it according to _this_ rule, combine it _in this way_ with another theme, and so on. In this way, you obtain a specific result. You explain how you would also obtain it by an experiment. Up to this point, what you are doing could also be an experiment. The word “obtain” is used here in a temporal sense; you obtained the result at 3 o’clock. – In the mathematical sentence that I then <span class="doubt">formulate</span>, the verb (“obtains,” “yields,” etc.) is used in a non-temporal way. The activity of testing produced such & such a result. Up to now, then, the test was experimental, so to speak. Now it is conceived of as a proof. And the proof is the _picture_ of this test.
+How do you test a theme for a contrapuntal property? You transform it according to _this_ rule, combine it _in this way_ with another theme, and so on. In this way, you obtain a specific result. You declare it, as you would also obtain it by an experiment. Up to this point, what you are doing could also be an experiment. The word “obtain” is used here in a temporal sense; you obtained the result at 3 o’clock. – In the mathematical sentence that I then <span class="doubt">formulate</span>, the verb (“obtains,” “yields,” etc.) is used in a non-temporal way. The activity of testing produced such & such a result. Up to now, then, the test was experimental, so to speak. Now it is conceived of as a proof. And the proof is the _picture_ of this test.
 
 ### [Ms-164](/ms-164/#5.1) <span class="fac">[5\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/5.webp)</span>
 
@@ -872,8 +872,8 @@ Instead of “The word … has … sounds – in the timeless sense,” one coul
 
 ### [Ms-164](/ms-164/#113.3) <span class="fac">[113\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/113.webp)</span>
 
-<span class="series-number">37</span> p❘p ∙ ❘ ∙ q❘q = p ∙ q\
-p ❘ q ∙ ❘ ∙ p ❘ q = p⌵q
+<span class="series-number">37</span> p∣p ∙ ∣ ∙ q∣q = p ∙ q\
+p ∣ q ∙ ∣ ∙ p ∣ q = p⌵q
 
 <img class="math math-block" src="../math/ms-164-113-definition.svg" alt="x\vert y\cdot\vert\cdot z\vert u\overset{\text{Def}}{=}\Vert\,(x,y,z,u)" style="display:block;width:10.391em;height:1.481em">
 

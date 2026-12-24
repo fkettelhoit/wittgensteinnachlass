@@ -10,7 +10,7 @@
 
 ### [Ts-213](/ts-213/#136r.1) <span class="fac">[136r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/136r.webp)</span>
 
-_The concept “roughly”._ _The problem of the ‘heap of sand’._
+_The concept “roughly”. The problem of the ‘heap of sand’._
 
 ### [Ts-213](/ts-213/#136r.2) <span class="fac">[136r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/136r.webp)</span>
 

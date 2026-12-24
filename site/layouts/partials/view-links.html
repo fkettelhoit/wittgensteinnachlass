@@ -1,0 +1,12 @@
+{{- /* The two views of this page's document in this page's language (German, or
+  German/English): the Reading text and the Genetic text, their URLs and which one this page
+  shows. Empty where the document has no Genetic text. Context: the page. Returns a dict
+  (reading, genetic, current). */ -}}
+{{- $base := .File.ContentBaseName -}}
+{{- $prefix := cond (hasPrefix .RelPermalink "/en/") "/en" "" -}}
+{{- $out := dict -}}
+{{- with site.GetPage (printf "%s/genetic/%s" $prefix $base) -}}
+  {{- $current := cond (or (eq $.Params.layout "genetic") $.Params.genetic) "genetic" "reading" -}}
+  {{- $out = dict "reading" (printf "%s/%s/" $prefix ($base | urlize)) "genetic" .RelPermalink "current" $current -}}
+{{- end -}}
+{{- return $out -}}

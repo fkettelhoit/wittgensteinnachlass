@@ -11,6 +11,11 @@
   the English title under the German one if they differ, and with links to the
   German/English pages, so that readers stay in the translation. */}}
 {{ $translated := findRE `<div class="en"` .RawContent 1 }}
+{{- /* The German/English Genetic view (/en/genetic/<doc>/, `genetic: true`, staging only;
+  tools/build_site.sh) is this page made from the Genetic texts. The switcher:
+  partials/doc-switcher.html. */}}
+{{ $views := partial "view-links.html" . }}
+{{ $sw := partial "doc-switcher.html" (dict "page" . "translated" true) }}
 {{ if and $hasRemarks (not $translated) }}
 <main>
   {{ $c := partial "en-links.html" (partial "doc-format-links.html" .Content) }}
@@ -18,10 +23,11 @@
   {{ if and .Params.entitle (ne .Params.entitle .Title) }}
     {{ $enTitle = printf `<br><span class="en-title">%s</span>` .Params.entitle }}
   {{ end }}
-  {{ $switcher := printf `%s</h1>%s<p class="lang-switcher"><a class="switch" href="/%s/">German</a>%s | <span class="switch" aria-current="page">German/English</span></p>%s` $enTitle (partial "doc-description.html" .) (.File.ContentBaseName | urlize) (partial "downloads.html" .) (partial "edition-note.html" .) }}
+  {{ $switcher := printf `%s</h1>%s</div><div class="doc-about">%s%s` $enTitle $sw (partial "doc-description.html" .) (partial "edition-note.html" .) }}
+  {{ $c = replace $c "<h1" `<header class="doc-header"><div class="doc-title"><h1` 1 }}
   {{ $c = replace $c "</h1>" (printf "%s</h1>" (partial "doc-format.html" .Title)) 1 }}
   {{ $c = replace $c "</h1>" $switcher 1 }}
-  {{ partial "remarks.html" (dict "c" (partial "title-hyphens.html" $c) "page" .) | safeHTML }}
+  {{ partial "remarks.html" (dict "c" (partial "title-hyphens.html" $c) "page" . "views" $views) | safeHTML }}
 </main>
 {{ else if $hasRemarks }}
 <main>
@@ -31,12 +37,20 @@
     {{ $enTitle = printf `<h1 class="en-title" lang="en">%s</h1>` .Params.entitle }}
   {{ end }}
   {{- /* The edition note goes with the notes before the remarks (below), at <!--notes-->. */}}
-  {{ $switcher := printf `</h1>%s</div>%s<p class="lang-switcher"><a class="switch" href="/%s/">German</a>%s | <span class="switch" aria-current="page">German/English</span></p><!--notes-->` $enTitle (partial "doc-description.html" .) (.File.ContentBaseName | urlize) (partial "downloads.html" .) }}
+  {{ $switcher := printf `</h1>%s</div>%s</div><div class="doc-about"><!--notes-->` $enTitle $sw }}
   {{ $c = replace $c "</h1>" (printf "%s</h1>" (partial "doc-format.html" .Title)) 1 }}
-  {{ $c = replace $c `<h1` `<div class="title-row"><h1 class="de-title" lang="de"` 1 }}
+  {{ $c = replace $c `<h1` `<header class="doc-header"><div class="doc-title"><div class="title-row"><h1 class="de-title" lang="de"` 1 }}
   {{ $c = replace $c "</h1>" $switcher 1 }}
-  {{ $c = partial "remarks.html" (dict "c" (partial "title-hyphens.html" $c) "page" .) }}
-  {{- /* The disclaimer, after the warning (on the covers' peach, style.css). */}}
+  {{ $c = partial "remarks.html" (dict "c" (partial "title-hyphens.html" $c) "page" . "views" $views) }}
+  {{- /* The document's description opens the German overview (style.css). */}}
+  {{ with partial "doc-description.html" . }}
+    {{ if in $c `<div class="preamble" lang="de">` }}
+      {{ $c = replace $c `<div class="preamble" lang="de">` (print `<div class="preamble" lang="de">` .) 1 }}
+    {{ else }}
+      {{ $c = replace $c "<!--notes-->" (print `<!--notes--><div class="preamble" lang="de">` . `</div>`) 1 }}
+    {{ end }}
+  {{ end }}
+  {{- /* The disclaimer, after the warning (in bold italics, style.css). */}}
   {{ $warning := `<span class="translation-warning">This translation may contain errors!</span> ` }}
   {{ $note := `It has been generated using a large language model and is provided for orientation only. The German original is the authoritative text. To cite an English translation, use the books published by <a href="https://www.wiley.com/en-us/Philosophical+Investigations%2C+4th+Edition-p-9781405159289">Wiley-Blackwell</a>.` }}
   {{- /* The Tractatus typescripts and the work assembled from them follow the Ogden/Ramsey translation. */}}
@@ -47,15 +61,18 @@
     (the published and similar remarks, between the switcher and the first remark) for the
     German text, the translation's disclaimer for the English. */}}
   {{ $before := print `<div class="bilingual-notes">` (partial "edition-note.html" .) }}
-  {{ $after := print `<div class="disclaimer-note">` $warning $note `</div></div><section>` }}
-  {{ replaceRE `(?s)<!--notes-->(.*?)<section>` (print (replace $before "$" "$$") "${1}" (replace $after "$" "$$")) $c 1 | safeHTML }}
+  {{ $after := print `<div class="disclaimer-note">` $warning $note `</div></div></div></header><section>` }}
+  {{ replaceRE `(?s)<!--notes-->(.*?)</div></header><section>` (print (replace $before "$" "$$") "${1}" (replace $after "$" "$$")) $c 1 | safeHTML }}
 </main>
 {{ else }}
 <main>
   {{ $c := partial "en-links.html" (partial "doc-format-links.html" .Content) }}
-  {{ $switcher := printf `</span></h1>%s<p class="lang-switcher"><a class="switch" href="/%s/">German</a>%s | <span class="switch" aria-current="page">German/English</span></p>%s` (partial "doc-description.html" .) (.File.ContentBaseName | urlize) (partial "downloads.html" .) (partial "edition-note.html" .) }}
+  {{ $switcher := printf `</span></h1>%s</div><div class="doc-about">%s%s` $sw (partial "doc-description.html" .) (partial "edition-note.html" .) }}
+  {{ $c = replace $c "<h1" `<header class="doc-header"><div class="doc-title"><h1` 1 }}
   {{ $c = replaceRE `(<h1[^>]*>)` (printf `${1}<span lang="de">%s</span><br><span class="en-title">` .Title) $c 1 }}
   {{ $c = replace $c "</h1>" $switcher 1 }}
+  {{- /* The header (with the work's summary) ends before the list of parts. */}}
+  {{ $c = cond (in $c "<ul>") (replace $c "<ul>" "</div></header><ul>" 1) (print $c "</div></header>") }}
   {{ partial "viz-lightbox.html" (partial "title-hyphens.html" $c) | safeHTML }}
 </main>
 {{ end }}

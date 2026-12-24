@@ -1689,7 +1689,7 @@ Jeder Satz der einem anderen widerspricht, verneint ihn.
 
 ### [Ts-204](/ts-204/#26r.5) <span class="fac">[26r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-204/26r.webp)</span>
 
-<span class="series-number">5.1311</span> Wenn wir von p⌵q und ~p auf q schließen, so ist hier durch die Bezeichnungsweise die Beziehung der Satzformen von „p⌵q” und „~p” verhüllt. Schreiben wir aber z.B. statt „p⌵q” „p ❘ q․ ❘ ․p ❘ q” und statt „~p” „p ❘ p” (p ❘ q = weder p noch q), so wird der innere Zusammenhang offenbar.
+<span class="series-number">5.1311</span> Wenn wir von p⌵q und ~p auf q schließen, so ist hier durch die Bezeichnungsweise die Beziehung der Satzformen von „p⌵q” und „~p” verhüllt. Schreiben wir aber z.B. statt „p⌵q” „p ∣ q․ ∣ ․p ∣ q” und statt „~p” „p ∣ p” (p ∣ q = weder p noch q), so wird der innere Zusammenhang offenbar.
 
 (Daß man aus (x)․fx auf fx schließen kann, das zeigt, daß die Allgemeinheit auch im Symbol „(x)․fx” vorhanden ist.)
 

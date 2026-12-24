@@ -1142,7 +1142,7 @@ Wesentlich diejenigen, welche allein den Satz befähigen seinen Sinn auszudrück
 
 ### [Ms-104](/ms-104/#25.12+26.1) <span class="fac">[25\[12\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/25.webp),[26\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/26.webp)</span>
 
-<span class="series-number">4˙0113</span> Und wenn wir in das Wesentliche dieser Bildhaftigkeit eindringen, so sehen wir, daß dieselbe durch _scheinbare_ _Unregelmäßigkeiten_ (wie die Verwendung der # und ♭ in der Notenschrift) _nicht_ gestört wird.
+<span class="series-number">4˙0113</span> Und wenn wir in das Wesentliche dieser Bildhaftigkeit eindringen, so sehen wir, daß dieselbe durch _scheinbare Unregelmäßigkeiten_ (wie die Verwendung der # und ♭ in der Notenschrift) _nicht_ gestört wird.
 
 ### [Ms-104](/ms-104/#26.2) <span class="fac">[26\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/26.webp)</span>
 
@@ -1944,7 +1944,7 @@ Jede richtige Zeichensprache muß sich in jede andere nach solchen Regeln übers
 
 ### [Ms-104](/ms-104/#52.3) <span class="fac">[52\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/52.webp)</span>
 
-<span class="series-number">5˙04112</span> Wenn wir von p ⌵ q und ~p auf q schließen, so ist hier durch die Bezeichnungsweise die Beziehung der Satzformen von „p ⌵ q” und „~p” verhüllt. Schreiben wir aber statt „p ⌵ q” „p ❘ q ∙ ❘ ∙ p ❘ q” und statt „~p” „p ❘ p” (p ❘ q = weder p noch q) so wird der innere Zusammenhang offenbar.
+<span class="series-number">5˙04112</span> Wenn wir von p ⌵ q und ~p auf q schließen, so ist hier durch die Bezeichnungsweise die Beziehung der Satzformen von „p ⌵ q” und „~p” verhüllt. Schreiben wir aber statt „p ⌵ q” „p ∣ q ∙ ∣ ∙ p ∣ q” und statt „~p” „p ∣ p” (p ∣ q = weder p noch q) so wird der innere Zusammenhang offenbar.
 
 ### [Ms-104](/ms-104/#52.4) <span class="fac">[52\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/52.webp)</span>
 
@@ -2460,7 +2460,7 @@ Und dies ist auch der Fall, denn das Symbol „p” und „q” setzt ja selbst 
 
 ### [Ms-104](/ms-104/#70.8) <span class="fac">[70\[8\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/70.webp)</span>
 
-<span class="series-number">6˙02</span> Die allgemeine Form der ganzen Zahl ist: ❘O, α, α + 1❘.
+<span class="series-number">6˙02</span> Die allgemeine Form der ganzen Zahl ist: ∣O, α, α + 1∣.
 
 ### [Ms-104](/ms-104/#71.2) <span class="fac">[71\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/71.webp)</span>
 
@@ -2720,7 +2720,7 @@ Alle diese Bezeichnungsweisen genügen nicht, weil sie nicht die notwendige math
 
 ### [Ms-104](/ms-104/#80.6) <span class="fac">[80\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/80.webp)</span>
 
-<span class="series-number">5˙3073</span> Es ist ja klar daß es sich hier nicht um eine _Anzahl_ _von Grundbegriffen_ handelt die bezeichnet werden müssen, sondern nur um den Ausdruck einer Regel.
+<span class="series-number">5˙3073</span> Es ist ja klar daß es sich hier nicht um eine _Anzahl von Grundbegriffen_ handelt die bezeichnet werden müssen, sondern nur um den Ausdruck einer Regel.
 
 ### [Ms-104](/ms-104/#80.7) <span class="fac">[80\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/80.webp)</span>
 

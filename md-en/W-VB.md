@@ -2195,7 +2195,7 @@ Nothing is more important than the formation of fictional concepts, which teach 
 
 ### [Ms-137](/ms-137/#88a.5) <span class="fac">[88a\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/88a.webp)</span>
 
-If one cannot untangle a skein, then the wisest thing one can do is to realize it; & the most decent thing is to admit it. [Antisemitism.] What one should do to remedy the evil is _not_ clear. What one must _not_ do is clear in each case.|
+If one cannot untangle a skein, then the wisest thing one can do is to realize it; & the most decent thing is to admit it. [Antisemitism.] What one should do to remedy the evil is _not_ clear. What one must _not_ do is clear in each case.∣
 
 ### [Ms-137](/ms-137/#88b.2) <span class="fac">[88b\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/88b.webp)</span>
 
@@ -2263,7 +2263,7 @@ Moore has stirred up a philosophical wasps’ nest with his paradox; & if the wa
 
 ### [Ms-137](/ms-137/#122a.5) <span class="fac">[122a\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/122a.webp)</span>
 
-In intellectual matters, an enterprise cannot usually be continued, nor is it meant to be continued. These thoughts fertilize the soil for new thoughts.|
+In intellectual matters, an enterprise cannot usually be continued, nor is it meant to be continued. These thoughts fertilize the soil for new thoughts.∣
 
 ### [Ms-137](/ms-137/#127a.3) <span class="fac">[127a\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/127a.webp)</span>
 

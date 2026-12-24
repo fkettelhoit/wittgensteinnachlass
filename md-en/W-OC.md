@@ -202,7 +202,7 @@
 
 ### [Ms-172](/ms-172/#16.2) <span class="fac">[16\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-172/16.webp)</span>
 
-<span class="series-number">48</span> But one could still distinguish certain calculations in a set of calculations as being reliable once and for all, and others as not yet established. And is this now a _logical_ distinction?
+<span class="series-number">48</span> But one could still designate certain calculations in a set of calculations as being reliable once and for all, and others as not yet established. And is this now a _logical_ distinction?
 
 ### [Ms-172](/ms-172/#16.3) <span class="fac">[16\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-172/16.webp)</span>
 
@@ -346,7 +346,7 @@ For it is what we learn when the word is first incorporated into our language.
 
 ### [Ms-174](/ms-174/#17r.3) <span class="fac">[17r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/17r.webp)</span>
 
-<span class="series-number">81</span> That is to say: if I make certain false statements, that makes it uncertain whether I understand them.
+<span class="series-number">81</span> That is to say: if I make certain false statements, that makes it uncertain that I understand them.
 
 ### [Ms-174](/ms-174/#17r.4) <span class="fac">[17r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/17r.webp)</span>
 
@@ -2256,7 +2256,7 @@ Moore’s mistake lies in responding to the claim that one cannot know that by s
 
 ### [Ms-176](/ms-176/#51v.2+52r.1+52v.1+53r.1) <span class="fac">[51v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/51v.webp),[52r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/52r.webp),[52v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/52v.webp),[53r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/53r.webp)</span>
 
-<span class="series-number">524</span> Is it essential for our language-games (e.g., ‘commanding & obeying’) that doubt does not arise at certain points, or is it enough if there is a feeling of certainty, even if tinged with a slight doubt? Is it enough if I don't, as now, _without further ado_, without the interruption of any doubt, call something ‘black’, ‘green’, ‘red’ – but instead say “I am certain that it is red”, as one might say “I am certain that he will come today” (i.e., with the ‘feeling of certainty’)? The accompanying feeling is, of course, irrelevant to us, & we also have no need to worry about the words “I am certain that”. – What is important is whether a difference in the _practice_ of language is associated with this. One might ask whether he says it in all cases where we, for example, make a report with certainty (in an experiment, for example, we look into a tube & report the colour we observe through it), whether he says “I am certain” on this occasion. If he does, one will at first be inclined to check his report. But if it turns out that he is quite reliable, one would explain that his way of speaking is merely an idiosyncrasy that does not affect the matter. One might, for example, assume that he has read sceptical philosophers, has been convinced that one cannot know anything, & has therefore adopted this way of speaking. Once we are used to it, it makes no difference to <span class="doubt">the practice</span>.
+<span class="series-number">524</span> Is it essential for our language-games (e.g., ‘commanding & obeying’) that doubt does not arise at certain points, or is it enough if there is a feeling of certainty, even if tinged with a slight doubt? Is it enough if I don't, as now, _without further ado_, without the interruption of any doubt, call something ‘black’, ‘green’, ‘red’ – but instead say “I am certain that it is red”, as one might say “I am certain that he will come today” (i.e., with the ‘feeling of certainty’)? The accompanying feeling is, of course, irrelevant to us, & we also have no need to worry about the words “I am certain that”. – What is important is whether a difference in the _practice_ of language is associated with this. One might ask whether he says it in all cases where we, for example, utter a report with certainty (in an experiment, for example, we look into a tube & report the colour we observe through it), whether he says “I am certain” on this occasion. If he does, one will at first be inclined to check his report. But if it turns out that he is quite reliable, one would explain that his way of speaking is merely an idiosyncrasy that does not affect the matter. One might, for example, assume that he has read sceptical philosophers, has been convinced that one cannot know anything, & has therefore adopted this way of speaking. Once we are used to it, it makes no difference to <span class="doubt">the practice</span>.
 
 ### [Ms-176](/ms-176/#53r.2) <span class="fac">[53r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/53r.webp)</span>
 

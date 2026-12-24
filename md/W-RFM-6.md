@@ -872,8 +872,8 @@ Statt “Das Wort … hat … Laute – im zeitlosen Sinne” könnte man auch s
 
 ### [Ms-164](/ms-164/#113.3) <span class="fac">[113\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/113.webp)</span>
 
-<span class="series-number">37</span> p❘p ∙ ❘ ∙ q❘q = p ∙ q\
-p ❘ q ∙ ❘ ∙ p ❘ q = p⌵q
+<span class="series-number">37</span> p∣p ∙ ∣ ∙ q∣q = p ∙ q\
+p ∣ q ∙ ∣ ∙ p ∣ q = p⌵q
 
 <img class="math math-block" src="../math/ms-164-113-definition.svg" alt="x\vert y\cdot\vert\cdot z\vert u\overset{\text{Def}}{=}\Vert\,(x,y,z,u)" style="display:block;width:10.391em;height:1.481em">
 
