@@ -34,9 +34,14 @@
   {{ end }}
   {{ $c = replace $c . (printf `<span class="fac">%s</span>` (delimit $labels "<br>")) }}
 {{ end }}
-{{/* A remark Wittgenstein crossed out as a whole (`{.crossed}`, hatched by style.css) says so
-     in a tooltip. */}}
-{{ $c = replaceRE `(?s)(<h3 id="[^"]+" class="crossed">.*?)<div>` `${1}<div title="Crossed out">` $c }}
+{{/* A remark Wittgenstein crossed out as a whole (`{.crossed}`, hatched by style.css) or wrote
+     in code (`{.coded}`, tinted) says so in a tooltip. The dates in it are in clear. */}}
+{{ range $class, $title := dict "crossed" "Crossed out" "coded" "In code" "crossed coded" "Crossed out, in code" }}
+  {{ $c = replaceRE (printf `(?s)(<h3 id="[^"]+" class="%s">.*?)<div>` $class) (printf `${1}<div title="%s">` $title) $c }}
+{{ end }}
+{{ if in $c `coded">` }}
+  {{ $c = replaceRE `<p>((?:<em>)?\d\d\.\d\d\.\d{4}(?:</em>)?)</p>` `<p class="date">${1}</p>` $c }}
+{{ end }}
 {{ $c = printf "%s</div></section>" $c }}
 {{/* Each remark's copy of the title bar's line (partials/sticky-title-line.html), with a
      Reading | Genetic switch leading to the same remark in the other view

@@ -234,7 +234,7 @@ There is <span class="doubt">(such)</span> a thing as: Knowing a series of words
 
 But I now use reciting, or writing down from memory, a sequence of signs as a criterion of equality in number, equality in quantity.
 
-[I'm much too slick & all I produce is pretty slick. It doesn't have enough wrinkles on its face but is superficial & has a smooth forehead. At the same time, it falsely gives the impression of depth, because it is written by someone who would so like to know himself to be deep. The face is too wrinkle-free; but wrinkles come from _sorrow_, not from comfort. How could someone who wants to float on sorrow so as never to go under know depth. My whole life (inner & outer) is arranged so that I float in the safe boat _on_ the sea, on the surface. I don't even want to pay; how could I receive anything?]
+[I'm much [too slick & all I produce is pretty slick. It doesn't have enough wrinkles on its face but is superficial & has a smooth forehead. At the same time, it falsely gives the impression of depth, because it is written by someone who would so like to know himself to be deep. The face is too wrinkle-free; but wrinkles come from _sorrow_, not from comfort. How could someone who wants to float on sorrow so as never to go under know depth. My whole life (inner & outer) is arranged so that I float in the safe boat _on_ the sea, on the surface. I don't even want to pay;]{.coded} how [could I receive anything?]{.coded}]
 
 ### [Ms-122](/ms-122/#38r.2) <span class="fac">[38r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/38r.webp)</span>
 

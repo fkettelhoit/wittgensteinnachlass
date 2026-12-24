@@ -28,6 +28,20 @@ div.crossed img {
   opacity: 0.55;
 }
 
+/* Text Wittgenstein wrote in code (a remark, or a passage within one), in the ebooks: a light
+   tint. It is translucent, so that light text on a dark page stays readable. The site and
+   the PDFs join the tint of successive lines (style.css, tools/pdfs/src/template.rs). */
+.coded > p,
+span.coded {
+  background-color: rgba(128, 128, 128, 0.1);
+}
+
+.coded > p {
+  margin-left: -0.4em;
+  margin-right: -0.4em;
+  padding: 0.2em 0.4em;
+}
+
 /* Inline formulas use the dimensions and baseline set by the renderer. Long
    formulas can wrap between adjacent pieces. Block formulas shrink to fit. */
 img.math {

@@ -22,6 +22,49 @@ pub const PANDOC_READER: &str = concat!(
     "-strikeout-subscript-superscript-fenced_code_blocks"
 );
 
+/// What the classes of a remark's heading say about it.
+#[derive(Clone, Copy, Debug, Default, PartialEq)]
+pub struct RemarkClasses {
+    /// `{.crossed}`: Wittgenstein crossed it out as a whole.
+    pub crossed: bool,
+    /// `{.coded}`: he wrote it in code.
+    pub coded: bool,
+}
+
+/// A remark's heading without its classes, and these.
+pub fn remark_classes(heading: &str) -> (&str, RemarkClasses) {
+    let Some((rest, classes)) = heading.strip_suffix('}').and_then(|h| h.rsplit_once(" {")) else {
+        return (heading, RemarkClasses::default());
+    };
+    let has = |class| classes.split(' ').any(|c| c == class);
+    let found = RemarkClasses { crossed: has(".crossed"), coded: has(".coded") };
+    if found == RemarkClasses::default() {
+        return (heading, found);
+    }
+    (rest, found)
+}
+
+/// The text of a remark in code in `coded` divs (css/transcription.css). The dates he wrote
+/// in clear stay outside.
+pub fn wrap_coded<S: AsRef<str>>(lines: &[S]) -> Vec<String> {
+    static CLEAR: LazyLock<Regex> =
+        LazyLock::new(|| Regex::new(r"^\s*(_?\d\d\.\d\d\.\d{4}_?|-{3,}|#.*)\s*$").unwrap());
+    let mut out: Vec<String> = Vec::new();
+    let mut open = false;
+    for line in lines.iter().map(AsRef::as_ref) {
+        if !line.trim().is_empty() && open == CLEAR.is_match(line) {
+            open = !open;
+            let tag = if open { "<div class=\"coded\">" } else { "</div>" };
+            out.extend(["", tag, ""].map(String::from));
+        }
+        out.push(line.to_owned());
+    }
+    if open {
+        out.extend(["", "</div>", ""].map(String::from));
+    }
+    out
+}
+
 /// Both Pandoc and WeasyPrint can substitute alt text for a missing image
 /// and exit successfully. In this edition that would print raw LaTeX.
 pub fn check_export(tool: &str, success: bool, stderr: &[u8]) -> Result<(), String> {

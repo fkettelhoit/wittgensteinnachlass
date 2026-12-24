@@ -32,7 +32,7 @@ Frege says: every legitimately constructed proposition must have a sense, and I 
 
 03.09.1914
 
-Worked yesterday not altogether without success. Read Tolstoy with great profit. How is it compatible with the task of philosophy that logic should take care of itself? If, for example, we ask: is such & such a fact of subject-predicate form, then surely we must know what we understand by “S.P. form”. We must know _whether_ there is such a form at all. How can we know this? “From the signs!” But how? After all, we have no _signs_ at all of this form. We can indeed say: we have signs that behave like signs of S.P. form, but does that prove that there really must be facts of this form? That is, when they are completely analysed. And here the question arises again: Is there such a complete analysis. _And if not_: What then is the task of philosophy?!!?
+[Worked yesterday not altogether without success. Read Tolstoy with great profit.]{.coded} How is it compatible with the task of philosophy that logic should take care of itself? If, for example, we ask: is such & such a fact of subject-predicate form, then surely we must know what we understand by “S.P. form”. We must know _whether_ there is such a form at all. How can we know this? “From the signs!” But how? After all, we have no _signs_ at all of this form. We can indeed say: we have signs that behave like signs of S.P. form, but does that prove that there really must be facts of this form? That is, when they are completely analysed. And here the question arises again: Is there such a complete analysis. _And if not_: What then is the task of philosophy?!!?
 
 ### [Ms-101](/ms-101/#14r.2+15r.1) <span class="fac">[14r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/14r.webp),[15r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/15r.webp)</span>
 
@@ -124,7 +124,7 @@ A proposition like “this chair is brown” seems to say something enormously c
 
 20.09.1914
 
-That the proposition is a logical depiction of its meaning is evident to the unprejudiced eye.
+[That the]{.coded} proposition is a logical depiction of its meaning is evident to the unprejudiced eye.
 
 ### [Ms-101](/ms-101/#22r.2) <span class="fac">[22r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/22r.webp)</span>
 
@@ -234,7 +234,7 @@ The similarity between the signs “aRb” and “aσR ∙ Rσb” is striking.
 
 29.09.1914
 
-The general concept of the proposition also brings with it a quite general concept of the co-ordination between proposition and state of affairs: the solution to all my questions must be _extremely_ simple!
+[The general]{.coded} concept of the proposition also brings with it a quite general concept of the co-ordination between proposition and state of affairs: the solution to all my questions must be _extremely_ simple!
 
 ### [Ms-101](/ms-101/#28r.1) <span class="fac">[28r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/28r.webp)</span>
 

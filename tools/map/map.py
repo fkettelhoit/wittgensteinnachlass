@@ -22,6 +22,7 @@ from collections import defaultdict
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 sys.path.insert(0, os.path.dirname(HERE))
+import coded  # noqa: E402
 from add_versions import FAC_SPAN, load_min_score, parse_remarks  # noqa: E402
 from themes import ARITHMETIC, LATEX, LOGIC_SYMBOLS, THEMES  # noqa: E402
 
@@ -107,7 +108,7 @@ def read_remarks(md_dir):
         for r, head, body in zip(by_doc[name], heads, bodies):
             m = WORK_LINK.match(head)
             r["work"] = m.group(1).split()[0] if m else None
-            plain = TAG.sub(" ", body)
+            plain = TAG.sub(" ", coded.plain(body))
             r["notation"], r["expression"] = notation(body, plain)
             r["text"] = re.sub(r"\s+", " ", plain)
             r["ltext"] = r["text"].lower()

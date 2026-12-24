@@ -161,7 +161,7 @@ fn parse_date(line: &str, res: &Res) -> Option<(String, u64)> {
 
 /// Strip markdown/HTML to plain searchable text (adapted from `tools/covers/parse.rs`).
 fn strip_markup(text: &str, res: &Res) -> String {
-    let mut s = text.to_string();
+    let mut s = crate::coded::plain(text);
     s = res.strike.replace_all(&s, "").to_string();
     s = res.math_inline.replace_all(&s, "").to_string();
     s = res.tag.replace_all(&s, "").to_string();

@@ -277,6 +277,26 @@ p {{
   margin-bottom: 0;
 }}
 
+/* Text Wittgenstein wrote in code (css/transcription.css): the site's tint, a little larger
+   than the text, whose place stays the same. Within a remark, the tint of successive lines
+   joins up. */
+div.coded > p {{
+  margin: -3pt -4pt 8pt;
+  padding: 3pt 4pt;
+}}
+
+.crossed-run > .coded:last-child > :last-child,
+.crossed-run > .remark:last-child > .coded:last-child > :last-child {{
+  margin-bottom: -3pt;
+}}
+
+p span.coded {{
+  background: #f3f3f3; /* opaque, since successive lines overlap */
+  padding: 2.4pt 2pt 5pt;
+  margin: 0 -2pt;
+  box-decoration-break: clone;
+}}
+
 hr {{
   border: none;
   border-top: 0.5pt solid #000;

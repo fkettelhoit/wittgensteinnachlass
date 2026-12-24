@@ -122,7 +122,7 @@ fn make_paragraph(text: &str) -> Paragraph {
 }
 
 fn strip_markup(text: &str) -> String {
-    let mut s = text.to_string();
+    let mut s = crate::coded::plain(text);
     // Remove HTML tags
     let tag_re = Regex::new(r"<[^>]+>").unwrap();
     s = tag_re.replace_all(&s, "").to_string();

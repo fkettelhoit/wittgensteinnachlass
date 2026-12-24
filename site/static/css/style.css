@@ -69,6 +69,7 @@
   --color-series-number-fg: #fff;
   --color-highlight: #fbcba4;
   --color-hatch: color-mix(in srgb, var(--color-margin) 35%, var(--color-bg)); /* crossed-out remarks */
+  --color-code: color-mix(in srgb, var(--color-margin) 18%, transparent); /* text in code */
   --color-shade: #000; /* shadows and dimming */
   --line-thickness: 1px; /* lines, borders and link underlines */
   --line-thickness-hover: 2px; /* a hovered link's underline */
@@ -642,6 +643,25 @@ section:has(> h3.crossed) > div {
       content: none;
     }
   }
+}
+
+/* Text Wittgenstein wrote in code: a light tint behind the paragraphs of a remark in code
+   (`{.coded}`), apart from its dates, and behind a passage within another remark
+   (tools/coded.py). The first is translucent, so that the lines of a crossed-out remark
+   show; the tint of a passage's successive lines overlaps, so it is opaque; the
+   padding above and below fills the line height, so that no gaps remain between the lines. */
+section:has(> h3.coded) > div:not(:has(> .de)) > p:not(.date),
+section:has(> h3.coded) > div > :is(.de, .en) > p:not(.date) {
+  background: var(--color-code);
+  box-shadow: 0 0 0 0.4rem var(--color-code);
+}
+
+span.coded {
+  background: linear-gradient(var(--color-code), var(--color-code)), var(--color-bg);
+  padding: 0.42em 0.22em;
+  margin: 0 -0.22em;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
 }
 
 /* The Genetic view (layouts/_default/genetic.html): the notation of undecided alternatives

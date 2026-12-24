@@ -1,4 +1,6 @@
 mod check;
+#[path = "../../coded.rs"]
+mod coded;
 mod common;
 mod images;
 mod reviews;

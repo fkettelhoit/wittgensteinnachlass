@@ -30,7 +30,7 @@ re!(TOKEN, r"[\p{L}\p{N}]+");
 const MAX_DELETED_SHARE: f64 = 0.5;
 
 pub fn tokens(body: &str) -> Vec<String> {
-    let text: String = body
+    let text: String = crate::coded::plain(body)
         .lines()
         .filter(|l| !SKIP_LINE.is_match(l))
         .collect::<Vec<_>>()
@@ -98,6 +98,11 @@ mod tests {
             t("<span class=\"series-number\">12</span> Das **ist** _so_ ![](x.svg) <img class=\"math math-inline\" src=\"../math/a.svg\" alt=\"p\"> Satz-Zeichen"),
             "das ist so satzzeichen"
         );
+    }
+
+    #[test]
+    fn passages_in_code() {
+        assert_eq!(t("Nun [_wieder_ gearbeitet.]{.coded} Nichts."), "nun wieder gearbeitet nichts");
     }
 
     #[test]

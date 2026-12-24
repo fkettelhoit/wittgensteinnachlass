@@ -6,6 +6,8 @@
 //! shorter remark's shingles. Shingles that occur in very many remarks (stock phrases)
 //! are ignored entirely.
 
+#[path = "../../coded.rs"]
+mod coded;
 mod normalize;
 mod parse;
 

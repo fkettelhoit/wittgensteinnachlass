@@ -32,7 +32,7 @@ Frege sagt: jeder rechtmäßig gebildete Satz muß einen Sinn haben und ich sage
 
 03.09.1914
 
-Gestern nicht ganz erfolglos gearbeitet. In Tolstoi gelesen mit großem Gewinn. Wie ist es mit der Aufgabe der Philosophie vereinbar daß die Logik für sich selbst sorgen soll? Wenn wir z.B. fragen: ist die & die Tatsache von der Subjekt- Prädikat-Form dann müssen wir doch wissen was wir unter der „S.P.-Form” verstehen. Wir müssen wissen _ob_ es so eine Form überhaupt gibt. Wie können wir dies wissen? „Aus den Zeichen!” Aber wie? Wir haben ja gar keine _Zeichen_ von dieser Form. Wir können zwar sagen: wir haben Zeichen die sich so benehmen wie solche von der S.P.-Form, aber beweist das daß es wirklich Tatsachen dieser Form geben muß? Nämlich: wenn diese vollständig analysiert sind. Und hier frägt es sich wieder: Gibt es so eine vollständige Analyse. _Und wenn nicht_: Was ist denn dann die Aufgabe der Philosophie?!!?
+[Gestern nicht ganz erfolglos gearbeitet. In Tolstoi gelesen mit großem Gewinn.]{.coded} Wie ist es mit der Aufgabe der Philosophie vereinbar daß die Logik für sich selbst sorgen soll? Wenn wir z.B. fragen: ist die & die Tatsache von der Subjekt- Prädikat-Form dann müssen wir doch wissen was wir unter der „S.P.-Form” verstehen. Wir müssen wissen _ob_ es so eine Form überhaupt gibt. Wie können wir dies wissen? „Aus den Zeichen!” Aber wie? Wir haben ja gar keine _Zeichen_ von dieser Form. Wir können zwar sagen: wir haben Zeichen die sich so benehmen wie solche von der S.P.-Form, aber beweist das daß es wirklich Tatsachen dieser Form geben muß? Nämlich: wenn diese vollständig analysiert sind. Und hier frägt es sich wieder: Gibt es so eine vollständige Analyse. _Und wenn nicht_: Was ist denn dann die Aufgabe der Philosophie?!!?
 
 ### [Ms-101](/ms-101/#14r.2+15r.1) <span class="fac">[14r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/14r.webp),[15r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/15r.webp)</span>
 
@@ -124,7 +124,7 @@ Ein Satz wie „dieser Sessel ist braun” scheint etwas enorm Kompliziertes zu 
 
 20.09.1914
 
-Daß der Satz ein logisches Abbild seiner Bedeutung ist leuchtet dem unbefangenen Auge ein.
+[Daß der]{.coded} Satz ein logisches Abbild seiner Bedeutung ist leuchtet dem unbefangenen Auge ein.
 
 ### [Ms-101](/ms-101/#22r.2) <span class="fac">[22r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/22r.webp)</span>
 
@@ -234,7 +234,7 @@ Auffallend ist die Ähnlichkeit zwischen den Zeichen „aRb” und „aσR ∙ R
 
 29.09.1914
 
-Der allgemeine Begriff des Satzes führt auch einen ganz allgemeinen Begriff der Zuordnung von Satz und Sachverhalt mit sich: Die Lösung aller meiner Fragen muß _höchst_ einfach sein!
+[Der allgemeine]{.coded} Begriff des Satzes führt auch einen ganz allgemeinen Begriff der Zuordnung von Satz und Sachverhalt mit sich: Die Lösung aller meiner Fragen muß _höchst_ einfach sein!
 
 ### [Ms-101](/ms-101/#28r.1) <span class="fac">[28r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/28r.webp)</span>
 

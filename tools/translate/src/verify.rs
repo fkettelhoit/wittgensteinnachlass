@@ -149,7 +149,8 @@ fn extract_images(text: &str) -> Vec<String> {
 
 /// Strip all markup/formatting, leaving only natural language text.
 fn plain_text(text: &str) -> String {
-    let no_images = crate::images::without_images(text);
+    let text = crate::coded::plain(text);
+    let no_images = crate::images::without_images(&text);
     let no_html = HTML.replace_all(&no_images, "");
     // Keep the label of an ordinary link, excluding the URL.
     static LINK: LazyLock<Regex> =

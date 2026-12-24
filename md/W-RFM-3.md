@@ -236,7 +236,7 @@ Es gibt <span class="doubt">(so)</span> etwas wie: Eine Reihe von Wörtern auswe
 
 Aber ich verwende nun das Aufsagen, oder Anschreiben aus dem Gedächtnis, einer Zeichenfolge als Kriterium der Zahlengleichheit, Mengengleichheit.
 
-[I'm much too slick & all I produce is pretty slick. Es hat nicht genug Falten im Gesicht sondern ist oberflächlich & von glatter Stirn. Zugleich macht es fälschlich den Eindruck der Tiefe, denn es ist von Einem geschrieben der sich so gern tief wüßte. Das Gesicht ist zu faltenlos; aber Falten kommen vom _Kummer_, nicht von der Bequemlichkeit. Wer auf dem Kummer schwimmen will, um ja nie unterzutauchen, wie sollte der Tiefe kennen. Mein ganzes Leben (inneres & äußeres) ist darauf angelegt, im sicheren Boot _auf_ dem Meere, auf der Oberfläche, zu schwimmen. Ich will doch gar nicht zahlen; wie sollte ich erhalten?]
+[I'm much [too slick & all I produce is pretty slick. Es hat nicht genug Falten im Gesicht sondern ist oberflächlich & von glatter Stirn. Zugleich macht es fälschlich den Eindruck der Tiefe, denn es ist von Einem geschrieben der sich so gern tief wüßte. Das Gesicht ist zu faltenlos; aber Falten kommen vom _Kummer_, nicht von der Bequemlichkeit. Wer auf dem Kummer schwimmen will, um ja nie unterzutauchen, wie sollte der Tiefe kennen. Mein ganzes Leben (inneres & äußeres) ist darauf angelegt, im sicheren Boot _auf_ dem Meere, auf der Oberfläche, zu schwimmen. Ich will doch gar nicht zahlen;]{.coded} wie [sollte ich erhalten?]{.coded}]
 
 ### [Ms-122](/ms-122/#38r.2) <span class="fac">[38r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/38r.webp)</span>
 

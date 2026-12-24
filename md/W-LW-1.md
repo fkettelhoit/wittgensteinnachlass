@@ -3590,7 +3590,7 @@ Nur wenn Einer rechnen gelernt hat, schriftlich oder mündlich rechnen, – kann
 
 ### [Ms-138](/ms-138/#14a.4) <span class="fac">[14a\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-138/14a.webp)</span>
 
-<span class="series-number">807</span> Nützt der Fortschritt der Wissenschaft der Philosophie? Gewiß. Die entdeckten Wirklichkeiten sind für den Philosophen soviele Möglichkeiten. Bin wieder gesund, oder beinahe gesund.
+<span class="series-number">807</span> Nützt der Fortschritt der Wissenschaft der Philosophie? Gewiß. Die entdeckten Wirklichkeiten sind für den Philosophen soviele Möglichkeiten. [Bin wieder gesund, oder beinahe gesund.]{.coded}
 
 ---
 

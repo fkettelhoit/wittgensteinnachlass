@@ -3590,7 +3590,7 @@ Only if someone has learned to calculate, to calculate in writing or orally, can
 
 ### [Ms-138](/ms-138/#14a.4) <span class="fac">[14a\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-138/14a.webp)</span>
 
-<span class="series-number">807</span> Does the progress of science benefit philosophy? Certainly. The discovered realities are, for the philosopher, so many possibilities. Well again, or almost well.
+<span class="series-number">807</span> Does the progress of science benefit philosophy? Certainly. The discovered realities are, for the philosopher, so many possibilities. [Well again, or almost well.]{.coded}
 
 ---
 

@@ -79,12 +79,15 @@ pub fn slug_to_filename(slug: &str, input_dir: &Path) -> Option<String> {
 /// Prepare a single part's body (no frontmatter, no title heading).
 /// Returns the body lines as a string.
 /// A remark Wittgenstein crossed out as a whole (`### … {.crossed}`) is wrapped in a
-/// `crossed` div and shown muted (css/transcription.css).
+/// `crossed` div and shown muted, the text of one in code (`{.coded}`) in `coded` divs and
+/// shown tinted (css/transcription.css).
 pub fn prepare_body(raw: &str) -> String {
-    let mut body_lines: Vec<&str> = Vec::new();
+    let mut body_lines: Vec<String> = Vec::new();
     let mut found_title = false;
     let mut in_details = false;
-    let mut in_crossed = false;
+    // The remark being read: its classes and lines.
+    let mut classes = editions::RemarkClasses::default();
+    let mut remark: Vec<&str> = Vec::new();
 
     for line in raw.lines() {
         if !found_title && line.starts_with("# ") {
@@ -107,21 +110,15 @@ pub fn prepare_body(raw: &str) -> String {
         // A page reference can start with a work link or with the facsimile
         // span itself. Treat both alike, including pages without a scan.
         if line.starts_with("### [") || line.starts_with("### <span class=\"fac\">") {
-            if in_crossed {
-                body_lines.extend(["", "</div>", ""]);
-            }
-            in_crossed = line.ends_with(" {.crossed}");
-            if in_crossed {
-                body_lines.extend(["", "<div class=\"crossed\">", ""]);
-            }
+            body_lines.extend(wrap_remark(classes, &remark));
+            remark.clear();
+            classes = editions::remark_classes(line).1;
             continue;
         }
 
-        body_lines.push(line);
+        remark.push(line);
     }
-    if in_crossed {
-        body_lines.extend(["", "</div>"]);
-    }
+    body_lines.extend(wrap_remark(classes, &remark));
 
     // Remove leading empty lines
     while body_lines.first().map_or(false, |l| l.trim().is_empty()) {
@@ -134,6 +131,19 @@ pub fn prepare_body(raw: &str) -> String {
         content.push('\n');
     }
     close_void_tags(&content)
+}
+
+fn wrap_remark(classes: editions::RemarkClasses, lines: &[&str]) -> Vec<String> {
+    let mut out = if classes.coded {
+        editions::wrap_coded(lines)
+    } else {
+        lines.iter().map(|l| l.to_string()).collect()
+    };
+    if classes.crossed {
+        out.splice(0..0, ["", "<div class=\"crossed\">", ""].map(String::from));
+        out.extend(["", "</div>", ""].map(String::from));
+    }
+    out
 }
 
 /// EPUB content documents are XHTML, but pandoc copies the raw HTML of the sources into them
@@ -260,6 +270,16 @@ Second."#;
         assert!(crossed.contains("<div class=\"crossed\">"));
         assert!(crossed.contains("First."));
         assert!(rest.contains("Second.") && !rest.contains("crossed"));
+    }
+
+    #[test]
+    fn a_remark_in_code_is_wrapped_after_its_date() {
+        let raw = "# Notebook\n\n### <span class=\"fac\">[1\\[1\\]](1.webp)</span> {.crossed .coded}\n\n10.08.1914\n\nFirst.\n\nSecond.\n\n### <span class=\"fac\">[2\\[1\\]](2.webp)</span>\n\nThird [in code]{.coded}.";
+        let body = prepare_body(raw);
+        assert_eq!(
+            body.split_whitespace().collect::<Vec<_>>().join(" "),
+            "<div class=\"crossed\"> 10.08.1914 <div class=\"coded\"> First. Second. </div> </div> Third [in code]{.coded}."
+        );
     }
 
     #[test]

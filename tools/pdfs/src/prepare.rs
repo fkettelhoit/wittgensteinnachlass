@@ -199,14 +199,17 @@ fn print_line(line: &str) -> String {
 /// Keep the opening table or group of lines with its margin reference.
 /// A closing div inside a table leaves the remaining rows outside the group.
 /// Consecutive crossed-out remarks are wrapped together in a `crossed-run` div, so that the
-/// lines behind them (template.rs) run on from one to the next.
+/// lines behind them (template.rs) run on from one to the next. The text of a remark in code
+/// is put in `coded` divs.
 fn wrap_h3_with_next(lines: &[String]) -> Vec<String> {
     let mut out: Vec<String> = Vec::new();
     let mut in_run = false;
     let mut i = 0;
     while i < lines.len() {
         if lines[i].starts_with("<h3") {
-            let crossed = lines[i].starts_with("<h3 class=\"crossed\">");
+            let classes = lines[i].strip_prefix("<h3 class=\"").and_then(|h| h.split('"').next()).unwrap_or("");
+            let has = |class| classes.split(' ').any(|c| c == class);
+            let (crossed, coded) = (has("crossed"), has("coded"));
             if crossed != in_run {
                 let tag = if crossed { "<div class=\"crossed-run\">" } else { "</div>" };
                 out.extend([String::new(), tag.to_string(), String::new()]);
@@ -221,6 +224,7 @@ fn wrap_h3_with_next(lines: &[String]) -> Vec<String> {
                 out.push(lines[i].clone());
                 i += 1;
             }
+            let start = out.len();
             let table = lines.get(i).is_some_and(|s| s.starts_with("<table "));
             while i < lines.len() && !lines[i].starts_with("<h3") {
                 let line = &lines[i];
@@ -235,9 +239,18 @@ fn wrap_h3_with_next(lines: &[String]) -> Vec<String> {
                     break;
                 }
             }
+            if coded {
+                let opening = out.split_off(start);
+                out.extend(editions::wrap_coded(&opening));
+            }
             out.push(String::new());
             out.push("</div>".to_string());
             out.push(String::new());
+            if coded {
+                let end = lines[i..].iter().position(|l| l.starts_with("<h3")).map_or(lines.len(), |n| i + n);
+                out.extend(editions::wrap_coded(&lines[i..end]));
+                i = end;
+            }
         } else {
             out.push(lines[i].clone());
             i += 1;
@@ -295,15 +308,18 @@ fn push_fac_links(html: &mut String, fac_links: &[(String, String)]) {
     }
 }
 
-/// The heading of a remark Wittgenstein crossed out as a whole (`### … {.crossed}`) keeps
-/// the class, for `wrap_h3_with_next`.
+/// The heading of a remark Wittgenstein crossed out as a whole (`### … {.crossed}`) or wrote
+/// in code (`{.coded}`) keeps the class, for `wrap_h3_with_next`.
 fn convert_h3(link_re: &Regex, line: &str) -> Option<String> {
-    let Some(line) = line.strip_suffix(" {.crossed}") else {
-        return convert_page_h3(link_re, line);
-    };
+    let (line, classes) = editions::remark_classes(line);
     let html = convert_page_h3(link_re, line)?;
-    let inner = html.strip_prefix("<h3>")?.strip_suffix("</h3>")?;
-    Some(format!("<h3 class=\"crossed\">{inner}</h3>"))
+    let class = match (classes.crossed, classes.coded) {
+        (false, false) => return Some(html),
+        (true, false) => "crossed",
+        (false, true) => "coded",
+        (true, true) => "crossed coded",
+    };
+    Some(html.replacen("<h3>", &format!("<h3 class=\"{class}\">"), 1))
 }
 
 fn convert_page_h3(link_re: &Regex, line: &str) -> Option<String> {
@@ -412,6 +428,24 @@ mod tests {
         assert!(run.trim_end().ends_with("</div>\n\n<div class=\"remark\">"));
         assert!(rest.contains("Next.") && !rest.contains("crossed"));
         assert!(runs[2].contains("Last.") && runs[2].ends_with("</div>"));
+        assert_eq!(out.matches("<div").count(), out.matches("</div>").count());
+    }
+
+    #[test]
+    fn a_remark_in_code_is_wrapped_after_its_date() {
+        let re = link_re();
+        let h3 = convert_h3(&re, r#"### <span class="fac">[1\[1\]](1.webp)</span> {.crossed .coded}"#).unwrap();
+        let lines = [&h3, "", "10.08.1914", "", "First.", "", "Second.", "", "<h3>2</h3>", "", "Third."];
+        let out = wrap_h3_with_next(&lines.map(String::from));
+        let out = out.join(" ").split_whitespace().collect::<Vec<_>>().join(" ");
+        assert_eq!(
+            out,
+            r#"<div class="crossed-run"> <div class="remark"> <h3 class="crossed coded"><a href="1.webp">1[1]</a></h3> 10.08.1914 </div> <div class="coded"> First. Second. </div> </div> <div class="remark"> <h3>2</h3> Third. </div>"#
+        );
+        // Without a date, the text beside the page reference is in code already.
+        let lines = [&h3, "", "First.", "", "Second."];
+        let out = wrap_h3_with_next(&lines.map(String::from)).join("\n");
+        assert_eq!(out.matches("<div class=\"coded\">").count(), 2);
         assert_eq!(out.matches("<div").count(), out.matches("</div>").count());
     }
 

@@ -1,3 +1,5 @@
+#[path = "../../coded.rs"]
+mod coded;
 mod meili;
 mod orders;
 mod parse;

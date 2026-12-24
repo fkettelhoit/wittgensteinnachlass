@@ -9,6 +9,8 @@ syntax is neutralized:
   - leading > (blockquote, Wittgenstein's angle-mark)   -> backslash-escaped
   - * _ ` in math image alt text                       -> HTML entities
 
+Passages in code (`[so]{.coded}`, which Hugo doesn't read) become elements (coded.py).
+
 It also makes the relative asset paths the parser writes (../math/, ../graphics/)
 site-absolute, so they resolve on nested pages such as /en/<doc>/ as well.
 
@@ -18,6 +20,8 @@ literally, whereas an entity always renders as the bare character.
 
 import re
 import sys
+
+import coded
 
 # In a formula's alt text, these chars must never be parsed as Markdown (emphasis/code).
 MATH_ENTITIES = {"*": "&#42;", "_": "&#95;", "`": "&#96;"}
@@ -36,6 +40,7 @@ def _encode_math(match):
 def sanitize(text):
     text = re.sub(r"(?m)^( {0,3})(~{3,}|`{3,})", r"\1\\\2", text)
     text = re.sub(r"(?m)^( {0,3})>", r"\1\\>", text)
+    text = coded.html(text)
     text = MATH_ALT.sub(_encode_math, text)
     return ASSET_PATH.sub(r"\1/\2/", text)
 

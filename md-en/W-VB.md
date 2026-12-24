@@ -12,7 +12,7 @@
 
 21.08.1914
 
-The lieutenant & I have often talked about all sorts of things already; a very nice person. He can deal with the greatest scoundrels & be friendly without lowering himself. When we hear a Chinese man, we are inclined to take his speech for inarticulate gurgling. Someone who understands Chinese will recognize the _language_ in it. In the same way I often cannot recognize the _human being_ in a human being etc.. Worked a little but without success.
+[The lieutenant & I have often talked about all sorts of things already; a very nice person. He can deal with the greatest scoundrels & be friendly without lowering himself. When we hear a Chinese man, we are inclined to take his speech for inarticulate gurgling. Someone who understands Chinese will recognize the _language_ in it. In the same way I often cannot recognize the _human being_ in a human being]{.coded} etc.. [Worked a little but without success.]{.coded}
 
 ---
 
@@ -26,81 +26,81 @@ It is in the nature of the human gaze that it can make things precious, though t
 
 ### [Ms-105](/ms-105/#46.2) <span class="fac">[46\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-105/46.webp)</span>
 
-My way of philosophizing is still new to me, & new to me again and again, & that is why I must repeat myself so often. For another generation it will have become second nature & they will find the repetitions boring. For me they are necessary. – This method is essentially the transition from the question of _truth_ to the question of _sense_.
+[My way of philosophizing is still new to me, & new to me again and again, & that is why I must repeat myself so often. For another generation it will have become second nature & they will find the repetitions boring. For me they are necessary. –]{.coded} This method is essentially the transition from the question of _truth_ to the question of _sense_.
 
-### [Ms-105](/ms-105/#67.7) <span class="fac">[67\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-105/67.webp)</span>
+### [Ms-105](/ms-105/#67.7) <span class="fac">[67\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-105/67.webp)</span> {.coded}
 
 It is good that I do not let myself be influenced!
 
-### [Ms-105](/ms-105/#73.6) <span class="fac">[73\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-105/73.webp)</span>
+### [Ms-105](/ms-105/#73.6) <span class="fac">[73\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-105/73.webp)</span> {.coded}
 
 A good simile refreshes the understanding.
 
-### [Ms-105](/ms-105/#85.2) <span class="fac">[85\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-105/85.webp)</span>
+### [Ms-105](/ms-105/#85.2) <span class="fac">[85\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-105/85.webp)</span> {.coded}
 
 It is difficult to describe a route to a short-sighted person. Because one cannot say to him “look at the church tower there 10 miles away from us and go in that direction.”
 
-### [Ms-107](/ms-107/#70.4) <span class="fac">[70\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-107/70.webp)</span>
+### [Ms-107](/ms-107/#70.4) <span class="fac">[70\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-107/70.webp)</span> {.coded}
 
 Just let nature speak & acknowledge only _one_ thing higher than nature, but not what the others might think.
 
 ### [Ms-107](/ms-107/#72.2) <span class="fac">[72\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-107/72.webp)</span>
 
-The tragedy consists in the tree not bending but breaking. Tragedy is something un-Jewish. Mendelssohn is probably the least tragic composer. The tragic holding fast, the defiant holding fast to a tragic situation in love, always seems to me quite alien to my ideal. Is my ideal feeble for that reason? I cannot _& ought not to judge it_. If it is feeble, it is bad. I believe that at bottom I have a gentle & quiet ideal. But God preserve my ideal from weakness & sentimentality!
+The tragedy consists in the tree not bending but breaking. Tragedy is something un-Jewish. Mendelssohn is probably the least tragic composer. [The tragic holding fast, the defiant holding fast to a tragic situation in love, always seems to me quite alien to my ideal. Is my ideal feeble for that reason? I cannot _& ought not to judge it_. If it is feeble, it is bad. I believe that at bottom I have a gentle & quiet ideal. But God preserve my ideal from weakness & sentimentality!]{.coded}
 
 ### [Ms-107](/ms-107/#82.6) <span class="fac">[82\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-107/82.webp)</span>
 
 (A new word is like a fresh seed cast into the soil of the discussion.)
 
-### [Ms-107](/ms-107/#82.8) <span class="fac">[82\[8\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-107/82.webp)</span>
+### [Ms-107](/ms-107/#82.8) <span class="fac">[82\[8\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-107/82.webp)</span> {.coded}
 
 Every morning one has to work one’s way through the dead rubble again to get to the living, warm core.
 
-### [Ms-107](/ms-107/#97.8) <span class="fac">[97\[8\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-107/97.webp)</span>
+### [Ms-107](/ms-107/#97.8) <span class="fac">[97\[8\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-107/97.webp)</span> {.coded}
 
 With a full philosophical rucksack I can climb the mountain of mathematics only slowly.
 
-### [Ms-107](/ms-107/#98.8) <span class="fac">[98\[8\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-107/98.webp)</span>
+### [Ms-107](/ms-107/#98.8) <span class="fac">[98\[8\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-107/98.webp)</span> {.coded}
 
 Mendelssohn is not a peak but a plateau. What is English about him.
 
-### [Ms-107](/ms-107/#100.2) <span class="fac">[100\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-107/100.webp)</span>
+### [Ms-107](/ms-107/#100.2) <span class="fac">[100\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-107/100.webp)</span> {.coded}
 
 No one can think a thought for me, just as no one but I can put my hat on for me.
 
-### [Ms-107](/ms-107/#116.3) <span class="fac">[116\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-107/116.webp)</span>
+### [Ms-107](/ms-107/#116.3) <span class="fac">[116\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-107/116.webp)</span> {.coded}
 
 Whoever hears a child scream and listens with understanding will know that there are forces of the mind slumbering in the child other than those one usually supposes, dreadful ones. Deep rage & pain & a lust for destruction.
 
-### [Ms-107](/ms-107/#120.5) <span class="fac">[120\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-107/120.webp)</span>
+### [Ms-107](/ms-107/#120.5) <span class="fac">[120\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-107/120.webp)</span> {.coded}
 
 Mendelssohn is like someone who is cheerful only when everything is cheerful anyway, or good when everyone around him is good, & not really like a tree that stands firm as it stands, whatever <span class="doubt">may</span> go on around it. I am rather like that myself & tend to be so.
 
-### [Ms-107](/ms-107/#130.6) <span class="fac">[130\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-107/130.webp)</span>
+### [Ms-107](/ms-107/#130.6) <span class="fac">[130\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-107/130.webp)</span> {.coded}
 
 My ideal is a certain coolness. A temple that serves as a setting for the passions without interfering with them.
 
-### [Ms-107](/ms-107/#156.9+157.1) <span class="fac">[156\[9\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-107/156.webp),[157\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-107/157.webp)</span>
+### [Ms-107](/ms-107/#156.9+157.1) <span class="fac">[156\[9\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-107/156.webp),[157\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-107/157.webp)</span> {.coded}
 
 10.10.1929
 
 I often wonder whether my cultural ideal is a new one, i.e. one in keeping with the times, or one from Schumann’s time. At the very least it seems to me to be a continuation of that ideal, though not the continuation it actually had at the time. Thus excluding the second half of the 19th century. I must say that it came to be this way purely by instinct & not as a result of reflection.
 
-### [Ms-107](/ms-107/#176.5) <span class="fac">[176\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-107/176.webp)</span>
+### [Ms-107](/ms-107/#176.5) <span class="fac">[176\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-107/176.webp)</span> {.coded}
 
 24.10.1929
 
 When we think of the future of the world, we always mean the place where it will be if it goes on moving as we now see it move, and do not take into account that it is moving not in a straight line but in a curve <span class="doubt">&</span> that its direction is constantly changing.
 
-### [Ms-107](/ms-107/#184.4+185.1) <span class="fac">[184\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-107/184.webp),[185\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-107/185.webp)</span>
+### [Ms-107](/ms-107/#184.4+185.1) <span class="fac">[184\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-107/184.webp),[185\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-107/185.webp)</span> {.coded}
 
 I believe that what is good in things Austrian (Grillparzer, Lenau, Bruckner, Labor) is particularly difficult to understand. In a certain sense it is _subtler_ than everything else, and its truth is never on the side of probability.
 
-### [Ms-107](/ms-107/#192.5) <span class="fac">[192\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-107/192.webp)</span>
+### [Ms-107](/ms-107/#192.5) <span class="fac">[192\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-107/192.webp)</span> {.coded}
 
 If something is good, then it is also divine. Curiously, that sums up my ethics.
 
-### [Ms-107](/ms-107/#192.6) <span class="fac">[192\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-107/192.webp)</span>
+### [Ms-107](/ms-107/#192.6) <span class="fac">[192\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-107/192.webp)</span> {.coded}
 
 Only the supernatural can express the supernatural.
 
@@ -460,7 +460,7 @@ Roughly speaking, according to the old conception – say, that of the (<span cl
 
 (Structure and feeling in music. Feelings accompany the apprehension of a piece of music as they accompany the events of life.)
 
-### [Ms-110](/ms-110/#231.6) <span class="fac">[231\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-110/231.webp)</span>
+### [Ms-110](/ms-110/#231.6) <span class="fac">[231\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-110/231.webp)</span> {.coded}
 
 (Labor’s seriousness is a very late seriousness.)
 
@@ -472,11 +472,11 @@ Roughly speaking, according to the old conception – say, that of the (<span cl
 
 “What the clever man knows is hard to know.” Does Goethe’s contempt for experiment in the laboratory and his urging us to go out into nature & learn there, does this have to do with the thought that the hypothesis (wrongly understood) is already a falsification of the truth? And with the beginning I now have in mind for my book, which might consist in a description of nature?
 
-### [Ms-110](/ms-110/#260.3) <span class="fac">[260\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-110/260.webp)</span>
+### [Ms-110](/ms-110/#260.3) <span class="fac">[260\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-110/260.webp)</span> {.coded}
 
 When people find a flower or an animal ugly, they are always under the impression that <span class="doubt">it</span> is something artificial. “It looks like …”, they then say. That throws light on the meaning of the words “ugly” and “beautiful”.
 
-### [Ms-111](/ms-111/#2.2) <span class="fac">[2\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-111/2.webp)</span>
+### [Ms-111](/ms-111/#2.2) <span class="fac">[2\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-111/2.webp)</span> {.coded}
 
 (Where Labor writes good music, he is absolutely unromantic. That is a very remarkable & significant sign.)
 
@@ -726,11 +726,11 @@ There is a great difference between the effects of a script that one can read ea
 
 (The greater ‘purity’ of objects that do not affect the senses, e.g., numbers.)
 
-### [Ms-157a](/ms-157a/#66v.2) <span class="fac">[66v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-157a/66v.webp)</span>
+### [Ms-157a](/ms-157a/#66v.2) <span class="fac">[66v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-157a/66v.webp)</span> {.coded}
 
 If you make a sacrifice & then are vain about it, you will be damned along with the sacrifice.
 
-### [Ms-157a](/ms-157a/#67v.2) <span class="fac">[67v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-157a/67v.webp)</span>
+### [Ms-157a](/ms-157a/#67v.2) <span class="fac">[67v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-157a/67v.webp)</span> {.coded}
 
 The light of work is a beautiful light, but it only really shines beautifully when it is illuminated by another light.
 
@@ -754,7 +754,7 @@ But what is the relationship between an approach like Spengler’s & my own? …
 
 27.08.1937
 
-Slept a little better. Vivid dreams. Somewhat depressed; weather & how I feel. The solution to the problem that you see in life is a way of living that makes the problematic disappear. That life is problematic means that your life does not fit into the form of life. Then you have to change your life, & if it fits into the form, then the problematic disappears. But do we not have the feeling that the one who does not see a problem in it is blind to something important, indeed to the most important thing? Am I not inclined to say that he just drifts through life – blind, as it were, like a mole, & if he could only see, he would see the problem? Or should I not say: that whoever lives rightly does not experience the problem as _sadness_, and so not as problematic after all, but rather as a joy; thus, as it were, as a bright ether around his life, not as a questionable background.
+[Slept a little better. Vivid dreams. Somewhat depressed; weather & how I feel. The solution to the problem that you see in life is a way of living that makes the problematic disappear.]{.coded} That life is problematic means that your life does not fit into the form of life. Then you have to change your life, & if it fits into the form, then the problematic disappears. But do we not have the feeling that the one who does not see a problem in it is blind to something important, indeed to the most important thing? Am I not inclined to say that he just drifts through life – blind, as it were, like a mole, & if he could only see, he would see the problem? Or should I not say: that whoever lives rightly does not experience the problem as _sadness_, and so not as problematic after all, but rather as a joy; thus, as it were, as a bright ether around his life, not as a questionable background.
 
 ### [Ms-118](/ms-118/#20r.2+20v.1) <span class="fac">[20r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-118/20r.webp),[20v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-118/20v.webp)</span>
 
@@ -764,21 +764,21 @@ Almost by analogy with what one says about the physicists of earlier times, that
 
 There is much that is excellent in Macaulay’s Essays; only his _value judgements_ about people are annoying & superfluous. One would like to tell him: stop gesticulating! & just say what you have to say.
 
-### [Ms-118](/ms-118/#35r.4) <span class="fac">[35r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-118/35r.webp)</span>
+### [Ms-118](/ms-118/#35r.4) <span class="fac">[35r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-118/35r.webp)</span> {.coded}
 
 Thoughts too sometimes fall unripe from the tree.
 
 ### [Ms-118](/ms-118/#45r.4) <span class="fac">[45r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-118/45r.webp)</span>
 
-It is important for me when philosophizing to always change my position, not to stand on _one_ leg for too long, so as not to become stiff. Just as someone on a long uphill walk walks backwards for a little way to refresh himself, to exercise other muscles.
+[It is important for me when philosophizing to always change my position, not to stand on _one_ leg for too long, so as not to become stiff.]{.coded} Just as someone on a long uphill walk walks backwards for a little way to refresh himself, to exercise other muscles.
 
 ### [Ms-118](/ms-118/#56r.3+56v.1) <span class="fac">[56r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-118/56r.webp),[56v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-118/56v.webp)</span>
 
 04.09.1937
 
-Slightly under the weather with a cold & unable to think. Awful weather. – Christianity is not a doctrine, I mean, not a theory about what has happened & will happen to the human soul, but a description of an actual process in the life of a person. For ‘the knowledge of sin’ is an actual process & so is despair & so is redemption through faith. Those who talk about it (like Bunyan) simply describe what happened to them; whatever one may want to say about it!
+[Slightly under the weather with a cold & unable to think. Awful weather. – Christianity is not a doctrine,]{.coded} I mean, not a theory about what has happened & will happen to the human soul, but a description of an actual process in the life of a person. For ‘the knowledge of sin’ is an actual process & so is despair & so is redemption through faith. Those who talk about it (like Bunyan) simply describe what happened to them; whatever one may want to say about it!
 
-### [Ms-118](/ms-118/#71v.2) <span class="fac">[71v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-118/71v.webp)</span>
+### [Ms-118](/ms-118/#71v.2) <span class="fac">[71v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-118/71v.webp)</span> {.coded}
 
 09.09.1937
 
@@ -790,7 +790,7 @@ I believe that this way of hearing music internally may be very common. Of cours
 
 If, for example, one establishes certain figurative sentences as dogmas of thinking for people, so that one does not determine opinions with them, but completely controls the _expression_ of all opinions, this will have a very peculiar effect. People will live under an unconditional, palpable tyranny, without being able to say they are not free. I mean that the Catholic Church does something similar. For the dogma has the form of the expression of an assertion, & it cannot be shaken, & yet one _can_ bring every practical opinion into harmony with it; of course, some more easily than others. It is not a _wall_ to restrict movement, but a weight hung on our foot that will not let us go _far_. This makes the dogma irrefutable & immune to attack.
 
-### [Ms-118](/ms-118/#87r.3+87v.1) <span class="fac">[87r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-118/87r.webp),[87v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-118/87v.webp)</span>
+### [Ms-118](/ms-118/#87r.3+87v.1) <span class="fac">[87r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-118/87r.webp),[87v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-118/87v.webp)</span> {.coded}
 
 There is also a time for ploughing & a time for harvest in thinking. It is a satisfaction for me to write _a lot_ every day. This is childlike, but that is how it is.
 
@@ -866,17 +866,17 @@ Christianity is not based on a historical truth, but it gives us a (historical) 
 
 09.12.1937
 
-If I were to fully realize how mean & insignificant I am, I would become more modest. _No one can truthfully say of himself that he is dirt_. Because if I say it, it can be true in a sense, but I cannot myself be permeated by this truth: otherwise I would have to go mad, or change.
+[If I were to fully realize how mean & insignificant I am, I would become more modest.]{.coded} _No one can truthfully say of himself that he is dirt_. Because if I say it, it can be true in a sense, but I cannot myself be permeated by this truth: otherwise I would have to go mad, or change.
 
-Had coffee with Anna Rebni; it wasn’t like before, but it wasn’t _bad_ either. As strange as it sounds: the historical accounts of the Gospels could, in a historical sense, demonstrably be false, & faith would not lose anything as a result: but _not_ because it might be based on ‘general truths of reason’! but because historical proof (the historical proof-game) has nothing to do with faith. Man takes hold of this report (the Gospels) in faith (i.e. in love): _that_ is the certainty of this holding-to-be-true; nothing _else_. The believer relates to these reports _neither_ as to historical truth (probability), _nor_ as to a doctrine of ‘truths of reason’. There is such a thing. – (One even has completely different attitudes to the various kinds of what one calls poetry!)
+[Had coffee with Anna Rebni; it wasn’t like before, but it wasn’t _bad_ either.]{.coded} As strange as it sounds: the historical accounts of the Gospels could, in a historical sense, demonstrably be false, & faith would not lose anything as a result: but _not_ because it might be based on ‘general truths of reason’! but because historical proof (the historical proof-game) has nothing to do with faith. Man takes hold of this report (the Gospels) in faith (i.e. in love): _that_ is the certainty of this holding-to-be-true; nothing _else_. The believer relates to these reports _neither_ as to historical truth (probability), _nor_ as to a doctrine of ‘truths of reason’. There is such a thing. – (One even has completely different attitudes to the various kinds of what one calls poetry!)
 
 ---
 
-### [Ms-120](/ms-120/#51v.2) <span class="fac">[51v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-120/51v.webp)</span>
+### [Ms-120](/ms-120/#51v.2) <span class="fac">[51v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-120/51v.webp)</span> {.coded}
 
 It is impossible to write more truthfully about oneself than one _is_! That is the difference between writing about oneself & about external objects. One does not write about oneself on stilts or on a ladder, but on one’s bare feet.
 
-### [Ms-120](/ms-120/#54r.2+54v.1+55r.1+55v.1) <span class="fac">[54r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-120/54r.webp),[54v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-120/54v.webp),[55r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-120/55r.webp),[55v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-120/55v.webp)</span>
+### [Ms-120](/ms-120/#54r.2+54v.1+55r.1+55v.1) <span class="fac">[54r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-120/54r.webp),[54v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-120/54v.webp),[55r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-120/55r.webp),[55v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-120/55v.webp)</span> {.coded}
 
 A great blessing for me to be able to work _today_. But I forget all blessings so easily! I read: “& no one can call Jesus Lord except by the Holy Spirit.” – And it is true: I cannot call him _Lord_; because it doesn’t mean anything to me. I could call him ‘the model’, yes ‘God’ or actually: I can understand when he is called that; but I cannot utter the word “Lord” with sense. _Because I do not believe_ that he will come to judge me; because it means nothing to me. And that could only mean something to me if I lived _completely_ differently. What inclines even me to believe in the resurrection of Christ? I am, as it were, toying with the thought. – If he did not rise, then he has decayed in the grave, like every human being. _He is dead & decayed._ Then he is a teacher, like any other & can no longer _help_; & we are again orphaned & alone. And we can be content with wisdom & speculation. We are, as it were, in a hell where we may only dream & are shut off from heaven, as it were, by a ceiling. But if I am to be _truly_ redeemed, – then I need _certainty_ – not wisdom, dreams, speculation – and this certainty is faith. And faith is faith in what my _heart_, my _soul_ needs, not my speculative intellect. Because my soul, with its passions, as it were with its flesh & blood, must be redeemed, not my abstract mind. One might perhaps say: Only _love_ can believe the resurrection. Or: It is _love_ that believes the resurrection. One could say: Redeeming love also believes in the resurrection; also clings to the resurrection. What combats doubt is, <span class="doubt">as it were</span>, _redemption_. Clinging to _it_ must be clinging to this faith. ⋎ That is, be redeemed first & cling to your redemption (hold on to your redemption) – then you will see that you cling to this faith. This can only happen if you no longer rest on the earth, but hang from heaven. Then _everything_ is different and it is ‘no wonder’ if you can then do what you cannot do now. (To look at, of course, the one who hangs is like the one who stands, but the play of forces in him is quite different & he can therefore do quite different things from the one who stands.)
 
@@ -943,7 +943,7 @@ The Old Testament seen as the body without a head; the New Testament: the head; 
 
 Envy is something superficial – that is: the typical colour of envy does not go deep – further down, the passion has a different colour. (_This_ does not, of course, make envy any less real.)
 
-### [Ms-162b](/ms-162b/#22r.2+22v.1) <span class="fac">[22r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-162b/22r.webp),[22v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-162b/22v.webp)</span>
+### [Ms-162b](/ms-162b/#22r.2+22v.1) <span class="fac">[22r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-162b/22r.webp),[22v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-162b/22v.webp)</span> {.coded}
 
 The measure of genius is character – although character in itself does _not_ constitute genius. Genius is not ‘talent _and_ character’, but character that manifests itself in the form of a specific talent. Just as one person out of courage jumps into the water after someone, so another out of courage writes a symphony. (This is a weak example.)
 
@@ -955,15 +955,15 @@ A genius has no more light than any other upright person – but he concentrates
 
 In what way is the mind moved by vain thoughts – when they are vain after all? Well, it _is_ moved by them. (How can the wind move the tree, when it is only air? Well, it _moves_ it; & don't forget it.)
 
-### [Ms-162b](/ms-162b/#37r.2) <span class="fac">[37r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-162b/37r.webp)</span>
+### [Ms-162b](/ms-162b/#37r.2) <span class="fac">[37r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-162b/37r.webp)</span> {.coded}
 
 One _cannot_ tell the truth if one has not yet conquered oneself. One _cannot_ tell it; – but not because one is not clever enough yet.
 
-### [Ms-162b](/ms-162b/#37r.3+37v.1) <span class="fac">[37r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-162b/37r.webp),[37v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-162b/37v.webp)</span>
+### [Ms-162b](/ms-162b/#37r.3+37v.1) <span class="fac">[37r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-162b/37r.webp),[37v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-162b/37v.webp)</span> {.coded}
 
 Only someone who already _rests_ in it can tell it; not someone who still rests in untruth & only reaches out to it once from within untruth.
 
-### [Ms-162b](/ms-162b/#42v.3) <span class="fac">[42v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-162b/42v.webp)</span>
+### [Ms-162b](/ms-162b/#42v.3) <span class="fac">[42v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-162b/42v.webp)</span> {.coded}
 
 Resting on one’s laurels is as dangerous as resting on a walk through the snow. You nod off & die in your sleep.
 
@@ -1011,7 +1011,7 @@ The parables of the N.T. allow for any depth of understanding. They are without 
 
 _They_ have less style than a child's first utterances. Even in the greatest work of art, there is still something that one can call ‘style,’ yes, even what one can call ‘manner.’
 
-### [Ms-122](/ms-122/#88r.2+88v.1) <span class="fac">[88r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/88r.webp),[88v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/88v.webp)</span>
+### [Ms-122](/ms-122/#88r.2+88v.1) <span class="fac">[88r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/88r.webp),[88v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/88v.webp)</span> {.coded}
 
 10.01.1940
 
@@ -1019,7 +1019,7 @@ In all great art, there is a _wild_ animal: _tamed_. In Mendelssohn, for example
 
 In the same sense: my house for Gretl is the product of a decidedly fine ear, _good_ manners, the expression of a great _understanding_ (for a culture, etc.). But the _original_ life, the _wild_ life, which wants to break free – is missing. One could also say: that it lacks _health_ (Kierkegaard). (Hothouse plant.)
 
-### [Ms-122](/ms-122/#95v.3+96r.1) <span class="fac">[95v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/95v.webp),[96r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/96r.webp)</span>
+### [Ms-122](/ms-122/#95v.3+96r.1) <span class="fac">[95v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/95v.webp),[96r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/96r.webp)</span> {.coded}
 
 A teacher who can demonstrate good, or indeed remarkable, results during instruction is not necessarily a good teacher, because it is possible that he raises his students to a height unnatural for them while they are under his immediate influence, without actually developing them to that height, so that they immediately collapse when the teacher leaves the classroom. This may be true of me; I have thought about it. (Mahler’s teaching performances were excellent when he conducted them; the orchestra seemed to collapse immediately as soon as he did not conduct it himself.)
 
@@ -1033,15 +1033,15 @@ A teacher who can demonstrate good, or indeed remarkable, results during instruc
 
 Related to this: We may rightly say “he now makes the same face as before”—even though the measurement yielded different results in the two cases. How are the words “the same facial expression” used?—How does one know that someone is using <span class="doubt">these words</span> correctly? But how do I know that _I_ am using them correctly?
 
-### [Ms-117](/ms-117/#151.4) <span class="fac">[151\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-117/151.webp)</span>
+### [Ms-117](/ms-117/#151.4) <span class="fac">[151\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-117/151.webp)</span> {.coded}
 
 Not funk but funk conquered is what is worthy of admiration & makes life worth having been lived. Courage, not skill; not even anything like inspiration, is the mustard seed that grows into a great tree. As much courage as there is, so much connection with life & death. (I was thinking of Labor's & Mendelssohn's organ music.) But by recognizing the lack of courage in another, one does not gain courage oneself.
 
-### [Ms-117](/ms-117/#152.2) <span class="fac">[152\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-117/152.webp)</span>
+### [Ms-117](/ms-117/#152.2) <span class="fac">[152\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-117/152.webp)</span> {.coded}
 
 One might say: “Genius is _courage in talent_.”
 
-### [Ms-117](/ms-117/#153.3) <span class="fac">[153\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-117/153.webp)</span>
+### [Ms-117](/ms-117/#153.3) <span class="fac">[153\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-117/153.webp)</span> {.coded}
 
 Strive to be loved & not-admired.
 
@@ -1049,11 +1049,11 @@ Strive to be loved & not-admired.
 
 One must sometimes pull an expression out of the language, have it cleaned, & can then put it back into circulation.
 
-### [Ms-117](/ms-117/#160.4) <span class="fac">[160\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-117/160.webp)</span>
+### [Ms-117](/ms-117/#160.4) <span class="fac">[160\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-117/160.webp)</span> {.coded}
 
 How hard it is for me to see what _lies before my eyes_!
 
-### [Ms-117](/ms-117/#168.4) <span class="fac">[168\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-117/168.webp)</span>
+### [Ms-117](/ms-117/#168.4) <span class="fac">[168\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-117/168.webp)</span> {.coded}
 
 17.02.1940
 
@@ -1111,7 +1111,7 @@ It is often only very slightly more unpleasant to tell the truth than to tell a 
 
 Excuse nothing, blur nothing, see & say how it really is – but you must see what casts a new light on the facts.
 
-### [Ms-124](/ms-124/#3.3) <span class="fac">[3\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/3.webp)</span>
+### [Ms-124](/ms-124/#3.3) <span class="fac">[3\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/3.webp)</span> {.coded}
 
 Our greatest stupidities can be very wise.
 
@@ -1167,7 +1167,7 @@ He may have found a conventional relationship but may well feel that it is not _
 
 Wagner’s motifs could be called musical prose sentences. And just as there is ‘rhymed prose’, so too can these motifs be combined into melodic form, but they do not make up _one_ melody. And so, Wagner’s drama is not a drama, but a sequence of situations, strung together as if on a thread, which is itself only _cleverly_ spun, but not, like the motifs & situations, inspired.
 
-### [Ms-163](/ms-163/#39r.2) <span class="fac">[39r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-163/39r.webp)</span>
+### [Ms-163](/ms-163/#39r.2) <span class="fac">[39r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-163/39r.webp)</span> {.coded}
 
 Don’t let yourself be guided by the example of others, but by nature!
 
@@ -1175,7 +1175,7 @@ Don’t let yourself be guided by the example of others, but by nature!
 
 The language of philosophers is already one that is, as it were, deformed by shoes that are too tight.
 
-### [Ms-163](/ms-163/#64v.2+65r.1) <span class="fac">[64v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-163/64v.webp),[65r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-163/65r.webp)</span>
+### [Ms-163](/ms-163/#64v.2+65r.1) <span class="fac">[64v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-163/64v.webp),[65r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-163/65r.webp)</span> {.coded}
 
 The characters of a drama engage us emotionally, they are like acquaintances to us, often like people we love or hate: The characters in the second part of Faust do not engage us emotionally at all! We never have the feeling that we know them. They pass before us like thoughts, not like people.
 
@@ -1321,7 +1321,7 @@ The manner of representation is so complicated, so irregular, that one can _hard
 
 It will be difficult to follow my representation: for it says something new to which the eggshells of the old still cling.
 
-### [Ms-165](/ms-165/#200.2) <span class="fac">[200\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-165/200.webp)</span>
+### [Ms-165](/ms-165/#200.2) <span class="fac">[200\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-165/200.webp)</span> {.coded}
 
 Is it an unfulfilled longing that drives a person mad? (I was thinking of Schumann, but also of myself.)
 
@@ -1433,7 +1433,7 @@ The less one knows & understands oneself, the less great one is, however great o
 
 Schubert is irreligious & melancholy.
 
-### [Ms-130](/ms-130/#291.3+292.1) <span class="fac">[291\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-130/291.webp),[292\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-130/292.webp)</span>
+### [Ms-130](/ms-130/#291.3+292.1) <span class="fac">[291\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-130/291.webp),[292\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-130/292.webp)</span> {.coded}
 
 Are _all_ people great people? No. – But how can _you_ then hope to be a great person! Why should I be granted something that your neighbours are not granted? For what?! – If it is not the _wish_ to be rich that makes you believe you are rich, then it must be an observation, an experience that shows you this! And what experience do you have (other than that of vanity)? Only that of a _talent_. And my delusion that I am an extraordinary person is _much_ older than my experience of my particular talent.
 
@@ -1473,13 +1473,13 @@ What is hard is to grasp the difficulty _deeply_. For if grasped superficially, 
 
 Once the new way of thinking is established, the old problems disappear; indeed, it becomes difficult to grasp them again. For they reside in the way of expressing oneself; & if one puts on a new one, one lays aside the old problems along with the old clothes.
 
-### [Ms-131](/ms-131/#66.2+67.1) <span class="fac">[66\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-131/66.webp),[67\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-131/67.webp)</span>
+### [Ms-131](/ms-131/#66.2+67.1) <span class="fac">[66\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-131/66.webp),[67\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-131/67.webp)</span> {.coded}
 
 19.08.1946
 
 The hysterical fear that the public now has, or at least expresses, regarding the atomic bomb is almost a sign that for once a truly beneficial invention has been made. At least, the fear seems like fear of a truly effective bitter medicine. I cannot shake the thought that if there were not something good in it, the _Philistines_ would not raise such a fuss. But perhaps that is also a childish thought. For all I can mean is that the bomb holds out the prospect of the end, the destruction of a terrible evil, the disgusting, soapy science. And that is certainly not an unpleasant thought; but who says what would _follow_ such destruction? The people who are speaking out against the creation of the bomb today are, of course, the _dregs_ of the intelligentsia, but that does not necessarily prove that what they abhor is to be praised.
 
-### [Ms-131](/ms-131/#79.2) <span class="fac">[79\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-131/79.webp)</span>
+### [Ms-131](/ms-131/#79.2) <span class="fac">[79\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-131/79.webp)</span> {.coded}
 
 In earlier times people entered monasteries. Were these perhaps foolish or dull people? – Well, if such people took such measures to be able to continue living, the problem cannot be easy!
 
@@ -1537,7 +1537,7 @@ How you use the word “God” does not show _who_ you _mean_, – but what you 
 
 In bullfighting, the bull is the hero of a tragedy. First driven mad by pain, he dies a long & terrible death.
 
-### [Ms-132](/ms-132/#46.2+47.1) <span class="fac">[46\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-132/46.webp),[47\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-132/47.webp)</span>
+### [Ms-132](/ms-132/#46.2+47.1) <span class="fac">[46\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-132/46.webp),[47\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-132/47.webp)</span> {.coded}
 
 22.09.1946
 
@@ -1683,7 +1683,7 @@ Concepts _can_ make mischief easier or harder; encourage or inhibit it.
 
 12.11.1946
 
-The fundamental insecurity of life. Misery, wherever one looks. The grinning faces of fools can, however, make us believe that _they_ have no real suffering; but they do; their suffering is simply in a different place from that of the wiser person. They, so to speak, don’t have a *head*ache, but have as much other misery as anyone else. Not all misery need give rise to the _same_ facial expression. In suffering, a nobler person will have a different look from mine.
+[The fundamental insecurity of life. Misery, wherever one looks.]{.coded} The grinning faces of fools can, however, make us believe that _they_ have no real suffering; but they do; their suffering is simply in a different place from that of the wiser person. They, so to speak, don’t have a *head*ache, but have as much other misery as anyone else. Not all misery need give rise to the _same_ facial expression. In suffering, a nobler person will have a different look from mine.
 
 ### [Ms-133](/ms-133/#42r.2) <span class="fac">[42r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-133/42r.webp)</span>
 
@@ -1911,7 +1911,7 @@ Sometimes it is as if one sees a thought, an idea, as a vague point far on the h
 
 Where there is mismanagement in the state, I believe, this also encourages mismanagement in families. The worker who is always ready for a quarrel will not bring his children up to be orderly either.
 
-### [Ms-135](/ms-135/#52r.3) <span class="fac">[52r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-135/52r.webp)</span>
+### [Ms-135](/ms-135/#52r.3) <span class="fac">[52r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-135/52r.webp)</span> {.coded}
 
 May God grant the philosopher insight into what lies before everyone's eyes.
 
@@ -2307,7 +2307,7 @@ Leave to the reader whatever the reader can do too.
 
 (I almost always write soliloquies with myself, things that I say to myself just between the two of us.)
 
-### [Ms-137](/ms-137/#135a.4) <span class="fac">[135a\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/135a.webp)</span>
+### [Ms-137](/ms-137/#135a.4) <span class="fac">[135a\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/135a.webp)</span> {.coded}
 
 27.12.1948
 
