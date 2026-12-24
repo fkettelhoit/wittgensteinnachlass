@@ -5,7 +5,9 @@ Reads a document body on stdin, writes it to stdout with
   - the notation marks of undecided alternatives (⟦ ⟧, the ` // ` between readings, the
     `/` of a single-word alternative such as `Regel/Regeln`) in <span class="gm">, so
     they can be set apart from Wittgenstein's text, and
-  - doubt marks (⌞ ⌟) as <span class="doubt">, as on the Reading pages.
+  - doubt marks (⌞ ⌟) as <span class="doubt">, as on the Reading pages, and
+  - a group whose readings are all the same (English `is/is` for German `ist/sei`) as that
+    one reading (`collapse_identical`).
 
 The marks are recognised as the parser's projection recognises them
 (src/main.rs, `reading_projection`): a ` // ` has a space or bracket on both sides, and
@@ -31,7 +33,40 @@ def wordlike(c):
     return c is not None and (c.isalnum() or c in "&/")
 
 
+def collapse_identical(text):
+    """A group whose readings are all the same is shown once: in the English Genetic text
+    a German alternative English can't render (ist/sei → is/is) keeps its group in the file,
+    so that it matches the German group for group, but the reader sees just the word. The
+    German Genetic text never has such groups (the parser shows identical readings once)."""
+    inner = re.compile(r"⟦([^⟦⟧]*)⟧")
+    while True:
+        def one(m):
+            readings = [r.strip() for r in m.group(1).split("//")]
+            return readings[0] if len(readings) > 1 and readings[0] and len(set(readings)) == 1 else m.group(0)
+        collapsed = inner.sub(one, text)
+        if collapsed == text:
+            break
+        text = collapsed
+    protected = [False] * len(text)
+    for m in PROTECTED.finditer(text):
+        for i in range(m.start(), m.end()):
+            protected[i] = True
+    out, last = [], 0
+    for m in BARE.finditer(text):
+        readings = m.group(0).split("/")
+        if len(set(readings)) != 1 or any(protected[m.start():m.end()]):
+            continue
+        before = text[: m.start()].rstrip("_*⌞")
+        after = text[m.end():].lstrip("_*⌟")
+        if wordlike(before[-1] if before else None) or wordlike(after[0] if after else None):
+            continue
+        out.append(text[last:m.start()] + readings[0])
+        last = m.end()
+    return "".join(out) + text[last:]
+
+
 def display(text):
+    text = collapse_identical(text)
     protected = [False] * len(text)
     for m in PROTECTED.finditer(text):
         for i in range(m.start(), m.end()):

@@ -118,6 +118,8 @@ The files in `genetic/` and `genetic-en/` use the same format, plus a notation f
 
 Readings are trimmed: whitespace, and punctuation shared by every reading, stand outside the brackets, except that alternative sentences each keep their own final punctuation. Alternatives that differ only in punctuation or capitalisation aren't shown as alternatives. The Reading text takes the first reading of every group (`src/main.rs`, `reading_projection`).
 
+`genetic-en/` mirrors `genetic/` group for group, each English reading translating the German one. Where English can't render a German difference (mood, as in `ist/sei`; relative pronouns; spelling variants), the English readings are the same (`is/is`). The file keeps such groups so that it still matches the German, but the site shows just the word (`tools/genetic_display.py`).
+
 ## Attribution
 
 The transcriptions use the remark numbering established by the Bergen Nachlass Edition. The facsimile images linked from the remark headings are provided by the Wren Library at Trinity College Cambridge, the Austrian National Library, and other institutions.
