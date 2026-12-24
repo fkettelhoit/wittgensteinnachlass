@@ -856,7 +856,7 @@ Grey, however, does not become luminous. Now, it seems that black clouds a colou
 
 ### [Ms-173](/ms-173/#67v.3+68r.1) <span class="fac">[67v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/67v.webp),[68r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/68r.webp)</span> {.crossed}
 
-<span class="series-number">205</span> Couldn't a glass leave white, black & grey unchanged & colour the remaining colours whitish? & wouldn't this come closest to white & transparent? The effect would then be that of a photograph, which still retains a trace of the natural colours. However, the degree of darkness of each colour must be preserved, & certainly not _reduced_.
+<span class="series-number">205</span> Couldn't a glass leave white, black & grey unchanged & colour the remaining colours whitish? & wouldn't this come closest to white & transparent? The effect would then be that of a photograph, which still retains a trace of the natural colours. However, the degree of darkness of each colour would have to be preserved, & certainly not _reduced_.
 
 ### [Ms-173](/ms-173/#68r.2) <span class="fac">[68r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/68r.webp)</span> {.crossed}
 

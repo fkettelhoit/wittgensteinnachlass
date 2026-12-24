@@ -1787,7 +1787,7 @@ It is _possible_ that anyone who does significant work has a continuation, a con
 
 ### [Ms-134](/ms-134/#124.6+125.1) <span class="fac">[124\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-134/124.webp),[125\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-134/125.webp)</span>
 
-Nietzsche writes somewhere that even the best poets & thinkers wrote mediocre & bad things, but simply separated the good from the mediocre and bad. But that is not quite the case. A gardener in his garden certainly has roses as well as manure & <span class="doubt">rubbish</span> and <span class="doubt">straw</span>, but they differ not only in quality, but above all also in function in the garden. What looks like a bad sentence can be the _seed_ of a good one.
+Nietzsche writes somewhere that even the best poets & thinkers wrote mediocre & bad things, but simply separated the good from the mediocre and bad. But that is not quite the case. A gardener in his garden certainly has roses as well as manure & <span class="doubt">rubbish</span> & <span class="doubt">straw</span>, but they differ not only in quality, but above all also in function in the garden. What looks like a bad sentence can be the _seed_ of a good one.
 
 ### [Ms-134](/ms-134/#129.2) <span class="fac">[129\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-134/129.webp)</span>
 

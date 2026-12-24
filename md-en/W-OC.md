@@ -632,7 +632,7 @@ I want to say: That I have not been on the moon is _just as_ firmly established 
 
 ### [Ms-174](/ms-174/#33r.1) <span class="fac">[33r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/33r.webp)</span>
 
-<span class="series-number">151</span> I would like to say: M. does not _know_ the things that he claims to know, but they stand fast for him, just as they are for me; to regard them as standing fast is part of the _method_ of our doubting & investigating.
+<span class="series-number">151</span> I would like to say: M. does not _know_ the things that he claims to know, but they stand fast for him, just as they do for me; to regard them as standing fast is part of the _method_ of our doubting & investigating.
 
 ### [Ms-174](/ms-174/#33r.2) <span class="fac">[33r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/33r.webp)</span>
 

@@ -2510,7 +2510,7 @@ d) There can be no discussion about whether these rules, or others, are the righ
 
 ### [Ts-227a](/ts-227a/#282.2) <span class="fac">[282\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-227a/282.webp)</span>
 
-<span class="series-number">567</span> The game is supposed to be determined by the rules! If a rule of the game prescribes that the kings are to be used for drawing lots before the chess game, then this is, essentially, part of the game. What objection could one raise to that? That one does not see the point of this rule. Rather as if one did not see the point of a rule according to which each piece would have to be turned over three times before one moves it. If we found this rule in a board game, we would be surprised and make guesses about the purpose of the rule. (“Is this rule intended to prevent one from moving without thinking?”)
+<span class="series-number">567</span> The game is supposed to be determined by the rules! If a rule of the game prescribes that the kings are to be used for drawing lots before the chess game, then this is, essentially, part of the game. What objection could one raise to that? That one does not see the point of this prescription. Rather as if one did not see the point of a rule according to which each piece would have to be turned over three times before one moves it. If we found this rule in a board game, we would be surprised and make guesses about the purpose of the rule. (“Is this rule intended to prevent one from moving without thinking?”)
 
 ### [Ts-227a](/ts-227a/#282.3) <span class="fac">[282\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-227a/282.webp)</span>
 

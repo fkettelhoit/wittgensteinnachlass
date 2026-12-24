@@ -476,7 +476,7 @@ There is a difference: whether I interpret something as an illusion of my senses
 
 ### [Ms-125](/ms-125/#53v.3) <span class="fac">[53v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/53v.webp)</span>
 
-By being trained in a technique, we are also trained in a way of looking at things that is _just as firmly_ established as that technique.
+By being educated in a technique, we are also trained in a way of looking at things that is _just as firmly_ established as that technique.
 
 ### [Ms-125](/ms-125/#54r.1) <span class="fac">[54r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/54r.webp)</span>
 
