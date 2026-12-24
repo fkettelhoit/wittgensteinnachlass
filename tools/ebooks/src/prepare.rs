@@ -79,7 +79,7 @@ pub fn slug_to_filename(slug: &str, input_dir: &Path) -> Option<String> {
 /// Prepare a single part's body (no frontmatter, no title heading).
 /// Returns the body lines as a string.
 /// A remark Wittgenstein crossed out as a whole (`### … {.crossed}`) is wrapped in a
-/// `crossed` div, shown muted, and labelled, as the ebook has no page references.
+/// `crossed` div and shown muted (css/transcription.css).
 pub fn prepare_body(raw: &str) -> String {
     let mut body_lines: Vec<&str> = Vec::new();
     let mut found_title = false;
@@ -112,13 +112,7 @@ pub fn prepare_body(raw: &str) -> String {
             }
             in_crossed = line.ends_with(" {.crossed}");
             if in_crossed {
-                body_lines.extend([
-                    "",
-                    "<div class=\"crossed\">",
-                    "",
-                    "<p class=\"crossed-label\">crossed out</p>",
-                    "",
-                ]);
+                body_lines.extend(["", "<div class=\"crossed\">", ""]);
             }
             continue;
         }
@@ -259,12 +253,11 @@ Second."#;
     }
 
     #[test]
-    fn a_crossed_out_remark_is_wrapped_and_labelled() {
+    fn a_crossed_out_remark_is_wrapped() {
         let raw = "# Notebook\n\n### <span class=\"fac\">[1\\[1\\]](1.webp)</span> {.crossed}\n\nFirst.\n\n### <span class=\"fac\">[2\\[1\\]](2.webp)</span>\n\nSecond.";
         let body = prepare_body(raw);
         let (crossed, rest) = body.split_once("</div>").unwrap();
         assert!(crossed.contains("<div class=\"crossed\">"));
-        assert!(crossed.contains("crossed out"));
         assert!(crossed.contains("First."));
         assert!(rest.contains("Second.") && !rest.contains("crossed"));
     }

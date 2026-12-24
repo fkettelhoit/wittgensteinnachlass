@@ -81,7 +81,7 @@ Formulas are SVGs in `math/`. Each formula uses an `<img class="math math-inline
 - `# Heading` — document or work title (one per file)
 - `## Heading` — section titles within remarks (e.g. chapter headings in the manuscripts)
 - `### <span class="fac">[1\[1\]](url),[2\[1\]](url)</span>` — a remark heading with two pages. Links to works can precede the span. In a work, the span follows a source link such as `[Ts-227a](/ts-227a/#1.1)`.
-- `### … {.crossed}` — a remark Wittgenstein struck through as a whole, with an X or with single strokes: he rejected it, or crossed it off after copying it elsewhere. Its text is kept and shown muted. Text struck through within a remark is a deletion (the Genetic text shows it as one) and is omitted, together with the rest of its sentence where that would otherwise be left as a fragment.
+- `### … {.crossed}` — a remark Wittgenstein struck through as a whole, with an X or with single strokes: he rejected it, or crossed it off after copying it elsewhere. Its text is kept: the website and the PDFs show it with fine diagonal lines in the background, the ebooks show it muted. Text struck through within a remark is a deletion (the Genetic text shows it as one) and is omitted, together with the rest of its sentence where that would otherwise be left as a fragment.
 - `_text_` — emphasis (italic), used for Wittgenstein's underlinings
 - `*text*` — the same emphasis (italic) where it occurs inside a word, e.g. `Empfindungs*begriff*`, since Markdown ignores `_` inside words
 - `**text**` — strong emphasis (bold), used for emphasis nested inside an emphasized passage

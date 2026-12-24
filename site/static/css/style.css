@@ -68,6 +68,7 @@
   --color-series-number-bg: #444;
   --color-series-number-fg: #fff;
   --color-highlight: #fbcba4;
+  --color-hatch: color-mix(in srgb, var(--color-margin) 35%, var(--color-bg)); /* crossed-out remarks */
   --color-shade: #000; /* shadows and dimming */
   --line-thickness: 1px; /* lines, borders and link underlines */
   --line-thickness-hover: 2px; /* a hovered link's underline */
@@ -89,7 +90,8 @@
 }
 
 /* Dark mode: the system's, or the one the switch (js/theme.js) sets as data-theme. Each colour
-   is the image filter applied to its light value, except the brightened text. */
+   is the image filter applied to its light value, except the brightened text and the
+   crossed-out remarks' lines, which would be too faint. */
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
     --color-bg: #1e1e1e;
@@ -103,6 +105,7 @@
     --color-series-number-bg: #cccccc;
     --color-series-number-fg: #1e1e1e;
     --color-highlight: #a0562a;
+    --color-hatch: color-mix(in srgb, var(--color-margin) 50%, var(--color-bg));
     --color-shade: #e1e1e1;
     /* The images' white becomes --color-bg, the covers' a shade lighter, the peach --color-highlight
        (layouts/partials/dark-filters.html); the filter also recolours the covers' outline, which
@@ -127,6 +130,7 @@
   --color-series-number-bg: #cccccc;
   --color-series-number-fg: #1e1e1e;
   --color-highlight: #a0562a;
+  --color-hatch: color-mix(in srgb, var(--color-margin) 50%, var(--color-bg));
   --color-shade: #e1e1e1;
   --image-filter: url(#dark-images);
   --cover-filter: url(#dark-covers);
@@ -581,15 +585,63 @@ details.similar details[open] {
   }
 }
 
-/* A remark Wittgenstein crossed out as a whole (see css/transcription.css): its text grey,
-   its images faded, its heading labelled. */
-section:has(> h3.crossed) > div,
-section:has(> h3.crossed) > div :is(.de, .en) {
-  color: var(--color-translation);
+/* A remark Wittgenstein crossed out as a whole (`{.crossed}`): fine diagonal lines behind
+   its text, which keeps its colour (the ebooks show it muted: css/transcription.css). The
+   pattern repeats with every line of text, so that it runs on from one crossed-out remark to
+   the next, across the gap between them. Where there are margin columns, it is as high as
+   the text or, before another crossed-out remark, as the whole remark (its references can be
+   longer than its text); elsewhere it includes the references above the text.
+   The sections must not become stacking contexts (e.g. with `isolation`): that would put the
+   title bar's line of the selected remark (.remark-bar) below the bar. */
+section:has(> h3.crossed),
+section:has(> h3.crossed) > div {
+  position: relative;
+
+  &::before {
+    position: absolute;
+    z-index: -1;
+    background: repeating-linear-gradient(
+        135deg,
+        var(--color-hatch) 0 0.7px,
+        transparent 1.2px calc(100% / 6 - 0.5px),
+        var(--color-hatch) calc(100% / 6)
+      )
+      0 0 / 2rem 2rem;
+  }
 }
 
-section:has(> h3.crossed) > div img {
-  opacity: 0.55;
+@media (width < 68rem) {
+  section:has(> h3.crossed) {
+    display: flow-root; /* with the last paragraph's margin */
+
+    &::before {
+      content: "";
+      inset: 0 -0.4rem 1.6rem;
+    }
+
+    &:has(+ section > h3.crossed)::before {
+      bottom: 0;
+    }
+  }
+}
+
+@media (width >= 68rem) {
+  section:has(> h3.crossed) > div::before {
+    content: "";
+    inset: -0.4rem -0.4rem 1.6rem;
+  }
+
+  section:has(> h3.crossed):has(+ section > h3.crossed) {
+    &::before {
+      content: "";
+      grid-column: 3;
+      inset: -0.4rem -0.4rem 0.4rem;
+    }
+
+    & > div::before {
+      content: none;
+    }
+  }
 }
 
 /* The Genetic view (layouts/_default/genetic.html): the notation of undecided alternatives
@@ -602,8 +654,8 @@ section:has(> h3.crossed) > div img {
 }
 
 /* These are also struck through, which tells them apart where the text around them is grey
-   too (crossed-out remarks, the English column). The line is lighter than the letters, so
-   that they stay readable. */
+   too (the English column). The line is lighter than the letters, so that they stay
+   readable. */
 .earlier {
   text-decoration: line-through;
   -webkit-text-decoration-color: var(--color-margin);
@@ -616,10 +668,8 @@ section:has(> h3.crossed) > div img {
   opacity: 0.55;
 }
 
-/* In the English column and in crossed-out remarks, already in that grey, the notation is
-   fainter than the text. */
-.en .gm,
-section:has(> h3.crossed) .gm {
+/* In the English column, already in that grey, the notation is fainter than the text. */
+.en .gm {
   opacity: 0.55;
 }
 
@@ -627,17 +677,6 @@ section:has(> h3.crossed) .gm {
 .doubt {
   -webkit-text-decoration-color: var(--color-margin);
   text-decoration-color: var(--color-margin);
-}
-
-section > h3 > .crossed-label {
-  color: var(--color-margin-link);
-
-  /* Below the work references, if there are any. */
-  @media (width >= 68rem) {
-    :not(.fragment-link) + & {
-      display: block;
-    }
-  }
 }
 
 /* The margin columns: grey italic references, underlined on hover. */
@@ -926,6 +965,23 @@ body.bilingual {
 
     & section > h3:has(> a:not(.fragment-link), > .versions) + .fac::before {
       content: "· ";
+    }
+
+    & section:has(> h3.crossed) {
+      display: flow-root;
+
+      &::before {
+        content: "";
+        inset: 0 -0.4rem 1.6rem;
+      }
+
+      &:has(+ section > h3.crossed)::before {
+        bottom: 0;
+      }
+
+      & > div::before {
+        content: none;
+      }
     }
   }
 

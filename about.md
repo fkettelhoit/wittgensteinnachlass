@@ -65,7 +65,7 @@ The transcription is normalized, not diplomatic. Each document comes in two form
 - Section breaks (marks added by Wittgenstein to signal a change in the topic being addressed);
 - Emphasis (although the difference between “regular” and “strong” emphasis, which often corresponds in Wittgenstein’s manuscripts to the difference between a single and double straight underline, has not been retained);
 - Wavy underlines: Wittgenstein often underlined a word or phrase with a wavy line, probably because he wasn’t satisfied with the wording or wasn’t sure of keeping it. His typists rendered these as broken underlines; both are shown as a wavy underline;
-- Remarks that Wittgenstein struck through as a whole, usually after copying them into another manuscript or typescript: they are shown muted and labelled “crossed out”.
+- Remarks that Wittgenstein struck through as a whole, usually after copying them into another manuscript or typescript: they are shown with fine diagonal lines in the background (in the EPUB files, in grey).
 
 The transcription simplifies other features of the originals.
 - Variants have not been retained in the Reading text: where a choice of words is accompanied by one or more alternatives, usually marked through double slashes, only the last has been retained, passing over any that contain a wavy underline (if all of them do, the last is shown); each document’s Genetic text shows all of them;

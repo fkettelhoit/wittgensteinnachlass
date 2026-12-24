@@ -34,6 +34,9 @@
   {{ end }}
   {{ $c = replace $c . (printf `<span class="fac">%s</span>` (delimit $labels "<br>")) }}
 {{ end }}
+{{/* A remark Wittgenstein crossed out as a whole (`{.crossed}`, hatched by style.css) says so
+     in a tooltip. */}}
+{{ $c = replaceRE `(?s)(<h3 id="[^"]+" class="crossed">.*?)<div>` `${1}<div title="Crossed out">` $c }}
 {{ $c = printf "%s</div></section>" $c }}
 {{/* Each remark's copy of the title bar's line (partials/sticky-title-line.html), with a
      Reading | Genetic switch leading to the same remark in the other view

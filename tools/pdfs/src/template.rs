@@ -260,6 +260,23 @@ p {{
   text-indent: 0;
 }}
 
+/* Consecutive remarks Wittgenstein crossed out as a whole (prepare.rs): fine diagonal lines
+   behind the text, like the site's. They are an SVG because WeasyPrint rejects the site's
+   gradient. The padding lets them reach a little beyond the text, whose place and distance
+   to the next remark stay the same. */
+.crossed-run {{
+  clear: left; /* start below the page reference of the remark before */
+  margin: -3pt -4pt 8pt; /* WeasyPrint 61.x has no calc() */
+  padding: 3pt 4pt;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath d='M-1 9L9 -1M-1 17L17 -1M-1 25L25 -1M7 25L25 7M15 25L25 15' stroke='%23e0e0e0' stroke-width='0.7'/%3E%3C/svg%3E")
+    0 0 / 24pt 24pt;
+}}
+
+.crossed-run > :last-child,
+.crossed-run > .remark:last-child > :last-child {{
+  margin-bottom: 0;
+}}
+
 hr {{
   border: none;
   border-top: 0.5pt solid #000;

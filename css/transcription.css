@@ -14,22 +14,18 @@ s {
   text-decoration: line-through;
 }
 
-/* A remark Wittgenstein crossed out as a whole: he may have rejected it or transferred
-   it, so it is shown muted, never struck through. Its page reference says so, or in the
-   ebooks, which have none, a label. The text is grey rather than translucent, which every
-   reading system shows; images can only be faded. The grey is the site's translation
-   colour (--color-translation). */
-div.crossed > :not(.remark, .crossed-label),
-div.crossed > .remark > :not(h3) {
+/* A remark Wittgenstein crossed out as a whole, in the ebooks: he may have rejected it or
+   transferred it, so it is shown muted, never struck through. (The site and the PDFs put
+   fine diagonal lines behind it instead, which many reading systems wouldn't show: see
+   style.css and tools/pdfs/src/template.rs.) The text is grey rather than translucent,
+   which every reading system shows; images can only be faded. The grey is the site's
+   translation colour (--color-translation). */
+div.crossed > * {
   color: #777;
 }
 
 div.crossed img {
   opacity: 0.55;
-}
-
-.crossed-label {
-  font-style: italic;
 }
 
 /* Inline formulas use the dimensions and baseline set by the renderer. Long

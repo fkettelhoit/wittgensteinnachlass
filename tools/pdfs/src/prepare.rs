@@ -198,16 +198,19 @@ fn print_line(line: &str) -> String {
 
 /// Keep the opening table or group of lines with its margin reference.
 /// A closing div inside a table leaves the remaining rows outside the group.
-/// A crossed-out remark is wrapped as a whole in a `crossed` div.
+/// Consecutive crossed-out remarks are wrapped together in a `crossed-run` div, so that the
+/// lines behind them (template.rs) run on from one to the next.
 fn wrap_h3_with_next(lines: &[String]) -> Vec<String> {
     let mut out: Vec<String> = Vec::new();
+    let mut in_run = false;
     let mut i = 0;
     while i < lines.len() {
         if lines[i].starts_with("<h3") {
             let crossed = lines[i].starts_with("<h3 class=\"crossed\">");
-            if crossed {
-                out.push("<div class=\"crossed\">".to_string());
-                out.push(String::new());
+            if crossed != in_run {
+                let tag = if crossed { "<div class=\"crossed-run\">" } else { "</div>" };
+                out.extend([String::new(), tag.to_string(), String::new()]);
+                in_run = crossed;
             }
             out.push("<div class=\"remark\">".to_string());
             out.push(lines[i].clone());
@@ -235,19 +238,13 @@ fn wrap_h3_with_next(lines: &[String]) -> Vec<String> {
             out.push(String::new());
             out.push("</div>".to_string());
             out.push(String::new());
-            if crossed {
-                while i < lines.len() && !lines[i].starts_with("<h3") {
-                    out.push(lines[i].clone());
-                    i += 1;
-                }
-                out.push(String::new());
-                out.push("</div>".to_string());
-                out.push(String::new());
-            }
         } else {
             out.push(lines[i].clone());
             i += 1;
         }
+    }
+    if in_run {
+        out.extend([String::new(), "</div>".to_string()]);
     }
     out
 }
@@ -298,17 +295,15 @@ fn push_fac_links(html: &mut String, fac_links: &[(String, String)]) {
     }
 }
 
-/// A remark Wittgenstein crossed out as a whole (`### … {.crossed}`) keeps its text, shown
-/// muted, and its page reference says so (see `wrap_h3_with_next`).
+/// The heading of a remark Wittgenstein crossed out as a whole (`### … {.crossed}`) keeps
+/// the class, for `wrap_h3_with_next`.
 fn convert_h3(link_re: &Regex, line: &str) -> Option<String> {
     let Some(line) = line.strip_suffix(" {.crossed}") else {
         return convert_page_h3(link_re, line);
     };
     let html = convert_page_h3(link_re, line)?;
     let inner = html.strip_prefix("<h3>")?.strip_suffix("</h3>")?;
-    Some(format!(
-        "<h3 class=\"crossed\">{inner}<br><span class=\"crossed-label\">crossed out</span></h3>"
-    ))
+    Some(format!("<h3 class=\"crossed\">{inner}</h3>"))
 }
 
 fn convert_page_h3(link_re: &Regex, line: &str) -> Option<String> {
@@ -393,22 +388,31 @@ mod tests {
     use super::*;
 
     #[test]
-    fn a_crossed_out_remark_is_marked_and_wrapped() {
+    fn consecutive_crossed_out_remarks_are_wrapped_together() {
         let re = link_re();
         let h3 = convert_h3(&re, r#"### <span class="fac">[1\[1\]](https://cdn/Ms-155/1.webp)</span> {.crossed}"#).unwrap();
         assert_eq!(
             h3,
-            r#"<h3 class="crossed"><a href="https://cdn/Ms-155/1.webp">1[1]</a><br><span class="crossed-label">crossed out</span></h3>"#
+            r#"<h3 class="crossed"><a href="https://cdn/Ms-155/1.webp">1[1]</a></h3>"#
         );
-        let lines: Vec<String> = [h3.as_str(), "", "First.", "", "Second.", "<h3>2</h3>", "", "Next."]
-            .iter()
-            .map(|s| s.to_string())
-            .collect();
+        let h3 = h3.as_str();
+        let lines: Vec<String> = [
+            "<h3>1</h3>", "", "Before.", h3, "", "First.", "", "Second.", h3, "", "Third.",
+            "<h3>2</h3>", "", "Next.", h3, "", "Last.",
+        ]
+        .iter()
+        .map(|s| s.to_string())
+        .collect();
         let out = wrap_h3_with_next(&lines).join("\n");
-        let crossed = out.split("<h3>2</h3>").next().unwrap();
-        assert!(crossed.starts_with("<div class=\"crossed\">"));
-        assert!(crossed.contains("Second.\n\n</div>"));
-        assert!(!out.split("<h3>2</h3>").nth(1).unwrap().contains("crossed"));
+        let runs: Vec<&str> = out.split("<div class=\"crossed-run\">").collect();
+        assert_eq!(runs.len(), 3);
+        assert!(runs[0].contains("Before."));
+        let (run, rest) = runs[1].split_once("<h3>2</h3>").unwrap();
+        assert!(["First.", "Second.", "Third."].iter().all(|s| run.contains(s)));
+        assert!(run.trim_end().ends_with("</div>\n\n<div class=\"remark\">"));
+        assert!(rest.contains("Next.") && !rest.contains("crossed"));
+        assert!(runs[2].contains("Last.") && runs[2].ends_with("</div>"));
+        assert_eq!(out.matches("<div").count(), out.matches("</div>").count());
     }
 
     #[test]
