@@ -26,7 +26,7 @@
 
 ### [Ms-176](/ms-176/#2r.2) <span class="fac">[2r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/2r.webp)</span>
 
-<span class="series-number">5</span> Wenn ich von einem Papier sage, es sei rein weiß, & es würde Schnee neben das Papier gehalten & dieses sähe nun grau aus, so würde ich es in seiner normalen Umgebung doch mit Recht weiß, nicht hellgrau, nennen. Es könnte sein, daß ich, im Laboratorium etwa, einen verfeinerten Begriff von Weiß verwendete (wie z.B. auch einen verfeinerten Begriff der genauen Zeitbestimmung).
+<span class="series-number">5</span> Wenn ich von einem Papier sage, es sei rein weiß, & es würde Schnee neben das Papier gehalten & dieses sähe nun grau aus, so würde ich es in seiner normalen Umgebung doch mit Recht weiß, nicht hellgrau, nennen. Es könnte sein, daß ich, im Laboratorium etwa, einen verfeinerten Begriff des Weiß verwendete (wie z.B. auch einen verfeinerten Begriff der genauen Zeitbestimmung).
 
 ### [Ms-176](/ms-176/#2r.3+2v.1) <span class="fac">[2r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/2r.webp),[2v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/2v.webp)</span>
 
@@ -34,7 +34,7 @@
 
 ### [Ms-176](/ms-176/#2v.2+3r.1) <span class="fac">[2v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/2v.webp),[3r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/3r.webp)</span>
 
-<span class="series-number">7</span> [Es gibt mehr, oder weniger bläuliches (oder gelbliches) Grün &] es gibt die Aufgabe zu einem gegebenen Gelbgrün (oder Blaugrün) ein weniger gelbliches (oder bläuliches) zu mischen, oder aus einer Anzahl von Farbmustern auszuwählen. Ein weniger gelbliches ist aber kein bläuliches Grün (und umgekehrt), & es gibt auch die Aufgabe, ein Grün zu wählen, oder zu mischen, das weder gelblich noch bläulich ist. Ich sage “oder zu mischen”, weil ein Grün dadurch nicht zugleich grünlich & gelblich wird, daß es durch eine Art der Mischung von Gelb & Blau zustandekommt.
+<span class="series-number">7</span> Es gibt die Aufgabe zu einem gegebenen Gelbgrün (oder Blaugrün) ein weniger gelbliches (oder bläuliches) zu mischen – oder aus einer Anzahl von Farbmustern auszuwählen. Ein weniger gelbliches ist aber kein bläuliches Grün (und umgekehrt), & es gibt auch die Aufgabe, ein Grün zu wählen, oder zu mischen, das weder gelblich noch bläulich ist. Ich sage “oder zu mischen”, weil ein Grün dadurch nicht zugleich grünlich & gelblich wird, daß es durch eine Art der Mischung von Gelb & Blau zustandekommt.
 
 ### [Ms-176](/ms-176/#3r.2) <span class="fac">[3r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/3r.webp)</span>
 
@@ -46,7 +46,7 @@
 
 ### [Ms-176](/ms-176/#3v.2+4r.1) <span class="fac">[3v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/3v.webp),[4r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/4r.webp)</span>
 
-<span class="series-number">10</span> Wer gelernt hat zu einem gegebenen Farbton einen gelblicheren, weißlicheren, rötlicheren zu finden oder zu mischen, u.s.f., wer also den Begriff der Zwischenfarbe kennt, den fordre man (nun) auf, uns ein rötliches Grün zu zeigen. Er mag diesen Befehl nun einfach nicht verstehen & etwa so reagieren, als hätte man von ihm verlangt nach einem regelmäßigen Viereck, Fünfeck, Sechseck, ein regelmäßiges Eineck zu zeigen. Wie aber, wenn er, ohne zu zögern, auf ein Farbmuster wiese (etwa auf ein schwärzliches Braun, wie wir es beschreiben würden)?
+<span class="series-number">10</span> Wer gelernt hat zu einem gegebenen Farbton einen gelblicheren, weißlicheren, rötlicheren zu finden oder zu mischen, u.s.f., wer also den Begriff der Zwischenfarbe kennt, den fordre man (nun) auf, uns ein rötliches Grün zu zeigen. Er mag diesen Befehl nun einfach nicht verstehen & etwa so reagieren, als hätte man von ihm verlangt nach einem regelmäßigen Viereck, Fünfeck, Sechseck, ein regelmäßiges Eineck zu zeigen. Wie aber, wenn er, ohne zu zögern, auf ein Farbmuster wiese (etwa auf ein schwärzliches Braun, wie wir es nennen würden)?
 
 ### [Ms-176](/ms-176/#4r.2+4v.1) <span class="fac">[4r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/4r.webp),[4v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/4v.webp)</span>
 
@@ -62,7 +62,7 @@
 
 ### [Ms-176](/ms-176/#5r.2) <span class="fac">[5r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/5r.webp)</span>
 
-<span class="series-number">14</span> Wenn es aber auch Menschen gäbe, denen es natürlich wäre, das Wort “rötlichgrün” oder “gelblichblau” in einer konsequenten Weise zu verwenden & dabei vielleicht auch Fähigkeiten verrieten, die wir nicht haben, so wären wir dennoch nicht gezwungen anzuerkennen, sie sähen _Farben_, die wir nicht sehen. Es gibt ja kein <span class="doubt">allgemein</span> anerkanntes Kriterium dafür, was eine Farbe sei, es sei denn, daß es eine unserer Farben ist.
+<span class="series-number">14</span> Wenn es aber auch Menschen gäbe, denen es natürlich wäre, den Ausdruck “rötlichgrün” oder “gelblichblau” in konsequenter Weise zu verwenden & dabei vielleicht auch Fähigkeiten verrieten, die uns fehlen, so wären wir dennoch nicht gezwungen anzuerkennen, sie sähen _Farben_, die wir nicht sehen. Es gibt ja kein <span class="doubt">allgemein</span> anerkanntes Kriterium dafür, was eine Farbe sei, es sei denn, daß es eine unserer Farben ist.
 
 ### [Ms-176](/ms-176/#5v.1) <span class="fac">[5v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/5v.webp)</span>
 
@@ -82,7 +82,7 @@
 
 ### [Ms-176](/ms-176/#6r.3+6v.1) <span class="fac">[6r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/6r.webp),[6v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/6v.webp)</span>
 
-<span class="series-number">19</span> Wie kommt es, daß etwas Durchsichtiges grün, aber nicht weiß sein kann? Durchsichtigkeit & Spiegeln gibt es nur in der Tiefendimension eines Gesichtsbilds. Der Eindruck des durchsichtigen Mediums ist der, daß etwas _hinter_ dem Medium liegt. Vollkommene Einfärbigkeit des Gesichtsbilds kann nicht durchsichtig sein.
+<span class="series-number">19</span> Wie kommt es, daß etwas Durchsichtiges grün, aber nicht weiß sein kann? Durchsichtigkeit & Spiegeln gibt es nur in der Tiefendimension des Gesichtsbilds. Der Eindruck des durchsichtigen Mediums ist der, daß etwas _hinter_ dem Medium liegt. Vollkommene Einfärbigkeit des Gesichtsbilds kann nicht durchsichtig sein.
 
 ### [Ms-176](/ms-176/#6v.2+7r.1) <span class="fac">[6v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/6v.webp),[7r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/7r.webp)</span>
 
@@ -98,7 +98,7 @@
 
 ### [Ms-176](/ms-176/#7v.2) <span class="fac">[7v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/7v.webp)</span>
 
-<span class="series-number">23</span> “Weißes Wasser wird man sich nicht denken können etc.” Das heißt man kann nicht beschreiben (z.B. malen), wie etwas weißes Klares aussähe, & das heißt, man weiß nicht, welche Beschreibung, Darstellung diese Worte von uns fordern.
+<span class="series-number">23</span> “Weißes Wasser wird man sich nicht denken können etc.” Das heißt man kann nicht beschreiben (z.B. malen), wie etwas weißes Klares aussähe, & das heißt: man weiß nicht, welche Beschreibung, Darstellung diese Worte von uns fordern.
 
 ### [Ms-176](/ms-176/#7v.3+8r.1) <span class="fac">[7v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/7v.webp),[8r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/8r.webp)</span>
 
@@ -108,11 +108,11 @@
 
 <span class="series-number">25</span> Im Kino kann man manchmal die Vorgänge im Film so sehen, als lägen sie hinter der Leinwandfläche, diese aber sei durchsichtig, etwa eine Glastafel. Das Glas nähme den Dingen ihre Farbe & ließe nur Weiß, Grau & Schwarz durch.
 
-(Wir reden hier nicht physikalisch, sondern betrachten Weiß & Schwarz als Farben ganz wie Grün & Rot.) – Man könnte also denken, daß wir uns hier ein Glas vorstellen, das weiß & durchsichtig zu nennen wäre. Und doch sind wir nicht versucht, sie so zu nennen: Bricht also die Analogie mit einer durchsichtigen grünen Tafel, z.B., irgendwo zusammen?
+(Wir treiben hier nicht Physik, sondern betrachten Weiß & Schwarz als Farben ganz wie Grün & Rot.) – Man könnte also denken, daß wir uns hier eine Glastafel vorstellen, die weiß & durchsichtig zu nennen wäre. Und doch sind wir nicht versucht, sie so zu nennen: Bricht also die Analogie mit einer durchsichtigen grünen Tafel, z.B., irgendwo zusammen?
 
 ### [Ms-176](/ms-176/#8v.2) <span class="fac">[8v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/8v.webp)</span>
 
-<span class="series-number">26</span> Von einer grünen Tafel würden wir etwa sagen: sie gäbe den Dingen hinter ihr eine grüne Färbung; also vor allem etwas _Weißem_.
+<span class="series-number">26</span> Von einer grünen Tafel würden wir etwa sagen: sie gäbe den Dingen hinter ihr eine grüne Färbung; also vor allem dem Weißen hinter ihr.
 
 ### [Ms-176](/ms-176/#8v.3) <span class="fac">[8v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/8v.webp)</span>
 
@@ -120,19 +120,19 @@
 
 ### [Ms-176](/ms-176/#9r.1) <span class="fac">[9r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/9r.webp)</span>
 
-<span class="series-number">28</span> Würde man von meiner fiktiven Glastafel im Kino sagen, sie gäbe den Dingen hinter ihr eine weiße Färbung?
+<span class="series-number">28</span> Würde man von der fiktiven Glastafel im Kino sagen, sie gäbe den Dingen hinter ihr eine weiße Färbung?
 
 ### [Ms-176](/ms-176/#9r.2) <span class="fac">[9r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/9r.webp)</span>
 
-<span class="series-number">29</span> Konstruiere aus der Regel für den Augenschein des durchsichtigen & gefärbten, die Du vom durchsichtigen Grünen, Roten, etc., abliest, den Schein des durchsichtigen Weißen! Warum geht es nicht?
+<span class="series-number">29</span> Konstruiere aus der Regel für den Augenschein des durchsichtigen Farbigen, die Du vom durchsichtigen Grünen, Roten, etc., abliest, den Schein des durchsichtigen Weißen! Warum geht es nicht?
 
 ### [Ms-176](/ms-176/#9r.3) <span class="fac">[9r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/9r.webp)</span>
 
-<span class="series-number">30</span> Jedes gefärbte Medium verdunkelt, was dadurch gesehen wird, es schluckt Licht: Soll nun mein weißes Glas auch verdunkeln? & je dicker es ist, desto mehr? So wäre es also eigentlich ein dunkles Glas!
+<span class="series-number">30</span> Jedes gefärbte Medium verdunkelt, was dadurch gesehen wird, es schluckt Licht: Soll nun mein weißes Glas auch verdunkeln? & je dicker es ist, desto mehr? So wäre es ja ein dunkles Glas!
 
 ### [Ms-176](/ms-176/#9v.1) <span class="fac">[9v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/9v.webp)</span>
 
-<span class="series-number">31</span> _Warum_ kann man sich weiß-durchsichtiges Glas nicht vorstellen, – auch wenn es in Wirklichkeit keins gibt? Wo geht die Analogie mit dem durchsichtigen gefärbten schief?
+<span class="series-number">31</span> _Warum_ kann man sich durchsichtig-weißes Glas nicht vorstellen, – auch wenn es in Wirklichkeit keins gibt? Wo geht die Analogie mit farbigen durchsichtigen schief?
 
 ### [Ms-176](/ms-176/#9v.2) <span class="fac">[9v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/9v.webp)</span>
 
@@ -140,7 +140,7 @@
 
 ### [Ms-176](/ms-176/#10r.1) <span class="fac">[10r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/10r.webp)</span>
 
-<span class="series-number">33</span> Man redet von der ‘Farbe des Goldes’ & meint nicht Gelb. “Goldfarben” ist die Eigenschaft einer Fläche, welche glänzt, oder schimmert.
+<span class="series-number">33</span> Man redet von der ‘Farbe des Goldes’ & meint nicht Gelb. “Goldfarben” ist die Eigenschaft einer Oberfläche, welche glänzt, oder schimmert.
 
 ### [Ms-176](/ms-176/#10r.2) <span class="fac">[10r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/10r.webp)</span>
 
@@ -184,7 +184,7 @@
 
 ### [Ms-176](/ms-176/#11r.4+11v.1) <span class="fac">[11r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/11r.webp),[11v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/11v.webp)</span>
 
-<span class="series-number">44</span> Man spricht von einem ‘schwarzen’ Spiegel. Aber wenn er spiegelt, verdunkelt er zwar, aber sieht nicht schwarz aus, & was durch ihn gesehen wird, erscheint nicht ‘schmutzig’, sondern ‘tief’.
+<span class="series-number">44</span> Man spricht von einem ‘schwarzen’ Spiegel. Aber wo er spiegelt, verdunkelt er zwar, aber sieht nicht schwarz aus, & was durch ihn gesehen wird, erscheint nicht ‘schmutzig’, sondern ‘tief’.
 
 ### [Ms-176](/ms-176/#11v.2) <span class="fac">[11v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/11v.webp)</span>
 
@@ -192,7 +192,7 @@
 
 ### [Ms-176](/ms-176/#11v.3+12r.1) <span class="fac">[11v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/11v.webp),[12r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/12r.webp)</span>
 
-<span class="series-number">46</span> Und es genügt auch nicht zu sagen, das Wort “weiß” werde eben nur für die Erscheinung von Oberflächen angewandt. Es könnte sein daß wir zwei Wörter für “grün” hätten: eines nur für grüne Oberflächen, das andre für grüne durchsichtige Gegenstände. Es bliebe also die Frage, warum es kein dem Wort “weiß” entsprechendes Farbwort für etwas Durchsichtiges gibt.
+<span class="series-number">46</span> Und es genügt auch nicht zu sagen, das Wort “weiß” werde eben nur für die Erscheinung von Oberflächen angewandt. Es könnte sein daß wir zwei Wörter für “grün” hätten: eines nur für grüne Oberflächen, das andre für grün durchsichtige Gegenstände. Es bliebe also die Frage, warum es kein dem Wort “weiß” entsprechendes Farbwort für etwas Durchsichtiges gibt.
 
 ### [Ms-176](/ms-176/#12r.2) <span class="fac">[12r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/12r.webp)</span>
 
@@ -200,19 +200,19 @@
 
 ### [Ms-176](/ms-176/#12r.3) <span class="fac">[12r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/12r.webp)</span>
 
-<span class="series-number">48</span> Man könnte ein weißes Glanzlicht nicht “weiß” nennen wollen, & so nur das nennen, was dem Auge als Farbe einer Oberfläche erscheint.
+<span class="series-number">48</span> Man könnte einen weißen Glanz nicht “weiß” nennen wollen, & so nur das nennen, was man als Farbe einer Oberfläche sieht.
 
 ### [Ms-176](/ms-176/#12r.4+12v.1) <span class="fac">[12r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/12r.webp),[12v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/12v.webp)</span>
 
-<span class="series-number">49</span> Von zwei Stellen meiner Umgebung, die ich, in einem Sinne, als gleichfarbig _sehe_, kann ich, in anderem Sinne, die eine als weiß, die andre als grau sehen. In einem Zusammenhang ist diese Farbe für mich Weiß in schlechter Beleuchtung, in einem andern Grau in guter Beleuchtung. Dies sind Sätze über die Begriffe ‘weiß’ & ‘grau’.
+<span class="series-number">49</span> Von zwei Stellen meiner Umgebung, die ich, in einem Sinne, als gleichfarbig _sehe_, kann mir, in anderem Sinne, die eine als weiß, die andre als grau erscheinen. In einem Zusammenhang ist diese Farbe für mich Weiß in schlechter Beleuchtung, in einem andern Grau in guter Beleuchtung. Dies sind Sätze über die Begriffe ‘weiß’ & ‘grau’.
 
 ### [Ms-176](/ms-176/#12v.2) <span class="fac">[12v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/12v.webp)</span>
 
-<span class="series-number">50</span> Der Eimer, der hier vor mir steht, ist glänzend Weiß lackiert, es wäre absurd, ihn “grau” zu nennen, oder zu sagen “Ich sehe eigentlich ein helles Grau”. Aber er hat ein weißes Glanzlicht, das weit heller ist als eine übrige Fläche, & diese ist teils im Licht, teils im Schatten, ohne doch anders gefärbt zu erscheinen. (Zu _erscheinen_, nicht nur zu _sein_.)
+<span class="series-number">50</span> Der Eimer, der hier vor mir steht, ist glänzend Weiß lackiert, es wäre absurd, ihn “grau” zu nennen, oder zu sagen “Ich sehe eigentlich ein helles Grau”. Aber er hat ein weißes Glanzlicht, das weit heller ist als eine übrige Fläche, & diese ist teils dem Licht zu-, teils abgeneigt, ohne doch anders gefärbt zu erscheinen. (Zu _erscheinen_, nicht nur zu _sein_.)
 
 ### [Ms-176](/ms-176/#12v.3+13r.1) <span class="fac">[12v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/12v.webp),[13r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/13r.webp)</span>
 
-<span class="series-number">51</span> Es ist nicht dasselbe, zu sagen: der Eindruck des Weißen oder Grauen kommt unter _diesen_ Bedingungen zustande (kausal), &: er ist ein Eindruck in einem bestimmten Zusammenhang von Farben & Formen.
+<span class="series-number">51</span> Es ist nicht dasselbe, zu sagen: der Eindruck des Weißen oder Grauen kommt unter solchen Bedingungen zustande (kausal), &: er ist ein Eindruck in einem bestimmten Zusammenhang von Farben & Formen.
 
 ### [Ms-176](/ms-176/#13r.2) <span class="fac">[13r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/13r.webp)</span>
 
@@ -232,11 +232,11 @@
 
 ### [Ms-176](/ms-176/#13v.3) <span class="fac">[13v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/13v.webp)</span>
 
-<span class="series-number">56</span> Die Schwierigkeiten, die wir beim Nachdenken über das Wesen der Farben empfinden (mit denen Göthe in der Farbenlehre sich auseinandersetzen wollte) liegen schon in der Unbestimmtheit unseres Begriffs der Farbengleichheit beschlossen.
+<span class="series-number">56</span> Die Schwierigkeiten, die wir beim Nachdenken über das Wesen der Farben empfinden (mit denen Göthe in der Farbenlehre sich auseinandersetzen wollte) liegen schon in der Unbestimmtheit des Begriffs der Farbengleichheit beschlossen.
 
 ### [Ms-176](/ms-176/#13v.4+14r.1) <span class="fac">[13v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/13v.webp),[14r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/14r.webp)</span>
 
-<span class="series-number">57</span> _“Ich fühle x”_
+<span class="series-number">57</span> _“Ich empfinde x”_
 
 _“Ich beobachte x”_
 
@@ -252,11 +252,11 @@ x steht im ersten & zweiten Satz nicht für den gleichen Begriff, wenn auch viel
 
 ### [Ms-176](/ms-176/#15r.2+15v.1) <span class="fac">[15r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/15r.webp),[15v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/15v.webp)</span>
 
-<span class="series-number">60</span> Denken wir uns ein Gemälde in kleine, annähernd einfärbige Stücke zerschnitten & diese dann als Steine eines Zusammenlegspiels verwendet. Auch wo ein solcher Stein nicht einfärbig ist, soll er keine räumliche Form andeuten, sondern einfach als flacher Farbfleck erscheinen. Erst im Zusammenhang mit den andern sieht man ihn als ein Stück blauen Himmel, als einen Schatten, einen Glanz, als durchsichtig oder undurchsichtig, etc. – Zeigen uns, die einzelnen Steine die _eigentlichen Farben_ der Stellen des Bildes?
+<span class="series-number">60</span> Denken wir uns ein Gemälde in kleine, annähernd einfärbige Stücke zerschnitten & diese dann als Steine eines Zusammenlegspiels verwendet. Auch wo ein solcher Stein nicht einfärbig ist, soll er keine räumliche Form andeuten, sondern einfach als flacher Farbfleck erscheinen. Erst im Zusammenhang mit den andern wird er ein Stück blauen Himmels, ein Schatten, ein Glanz, durchsichtig oder undurchsichtig, etc. – Zeigen uns, die einzelnen Steine die _eigentlichen Farben_ der Stellen des Bildes?
 
 ### [Ms-176](/ms-176/#15v.2) <span class="fac">[15v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/15v.webp)</span>
 
-<span class="series-number">61</span> Man neigt dazu, zu glauben, die Analyse unsrer Farbbegriffe führe am Ende zu den _Farben von Stellen_ unsres Gesichtsbilds, welche nun von jeder räumlichen oder physikalischen Deutung unabhängig sind; denn hier gibt es weder Beleuchtung, noch Schatten, noch Glanz, etc. etc.
+<span class="series-number">61</span> Man neigt dazu, zu glauben, die Analyse unsrer Farbbegriffe führe am Ende zu den _Farben von Stellen_ des Gesichtsbilds, welche nun von jeder räumlichen oder physikalischen Deutung unabhängig sind; denn hier gibt es weder Beleuchtung, noch Schatten, noch Glanz, etc. etc.
 
 ### [Ms-176](/ms-176/#15v.3) <span class="fac">[15v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/15v.webp)</span>
 
@@ -264,11 +264,11 @@ x steht im ersten & zweiten Satz nicht für den gleichen Begriff, wenn auch viel
 
 ### [Ms-176](/ms-176/#16r.1) <span class="fac">[16r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/16r.webp)</span>
 
-<span class="series-number">63</span> Ich sehe auf einer (nicht färbigen) Photographie einen Mann mit dunklem Haar & einen Buben mit glatt zurückgekämmtem blondem Haar vor einer Art Drehbank stehen, die zum Teil aus schwarz gestrichenen Gußteilen, teils aus glatten Wellen, Zahnrädern, u.a. besteht, daneben ein Gitter aus hellem verzinkten Draht. Die bearbeiteten Eisenflächen sehe ich eisenfärbig, das Haar des Jungen blond, das Gitter zinkfarbig, obwohl alles durch hellere & dunklere Töne des photographischen Papiers dargestellt ist.
+<span class="series-number">63</span> Ich sehe auf einer (nicht färbigen) Photographie einen Mann mit dunklem Haar & einen Buben mit glatt zurückgekämmtem blondem Haar vor einer Art Drehbank stehen, die zum Teil aus schwarz gestrichenen Gußteilen, teils aus glatten Wellen, Zahnrädern, u.a. besteht, daneben ein Gitter aus hellem verzinkten Draht. Die bearbeiteten Eisenflächen sehe ich eisenfärbig, das Haar des Jungen blond, das Gitter zinkfarbig, obgleich alles durch hellere & dunklere Töne des photographischen Papiers dargestellt ist.
 
 ### [Ms-176](/ms-176/#16r.2+16v.1) <span class="fac">[16r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/16r.webp),[16v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/16v.webp)</span>
 
-<span class="series-number">64</span> Aber sehe ich wirklich die Haare auf der Photographie blond? Und was spricht dafür? Welche Reaktion des Betrachtens zeigt, daß er sie blond _sieht_, & nicht nur aus den Tönen der Photographie schließt, sie seien blond? – Würde von mir verlangt, daß ich jene Photographie beschreibe, so würde ich es am direktesten mit jenen Worten tun. Ließe man diese Art der Beschreibung nicht gelten, so müßte ich nun erst nach einer andern suchen.
+<span class="series-number">64</span> Aber sehe ich wirklich die Haare auf der Photographie blond? Und was spricht dafür? Welche Reaktion des Betrachtens soll zeigen, daß er sie blond _sieht_, & nicht nur aus den Tönen der Photographie schließt, sie seien blond? – Würde von mir verlangt, daß ich jene Photographie beschreibe, so würde ich es am direktesten mit jenen Worten tun. Ließe man diese Art der Beschreibung nicht gelten, so müßte ich nun erst nach einer andern suchen.
 
 ### [Ms-176](/ms-176/#16v.2) <span class="fac">[16v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/16v.webp)</span>
 
@@ -276,7 +276,7 @@ x steht im ersten & zweiten Satz nicht für den gleichen Begriff, wenn auch viel
 
 ### [Ms-176](/ms-176/#16v.3+17r.1) <span class="fac">[16v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/16v.webp),[17r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/17r.webp)</span>
 
-<span class="series-number">66</span> “Kann man sich nicht denken, daß (gewisse) Menschen eine andere Farbengeometrie als die unsere hätten?” Das heißt doch: Kann man sich nicht Menschen mit andern Farbbegriffen als den unsern denken? & das heißt wieder: Kann man sich nicht vorstellen, daß Menschen unsre Farbbegriffe _nicht_ haben, & daß sie Begriffe haben, die mit unsern Farbbegriffen in solcher Weise verwandt sind, daß wir sie auch “Farbbegriffe” nennen würden?
+<span class="series-number">66</span> “Kann man sich nicht denken, daß (gewisse) Menschen eine andere Farbengeometrie als die unsere hätten?” Das heißt doch: Kann man sich nicht Menschen mit andern Farbbegriffen als den unsern denken? & das heißt wieder: Kann man sich nicht vorstellen, daß Menschen unsre Farbbegriffe _nicht_ haben, & daß sie Begriffe haben, die mit unsern Farbbegriffen auf solche Art verwandt sind, daß wir sie auch “Farbbegriffe” nennen würden?
 
 ### [Ms-176](/ms-176/#17r.2) <span class="fac">[17r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/17r.webp)</span>
 
@@ -284,7 +284,7 @@ x steht im ersten & zweiten Satz nicht für den gleichen Begriff, wenn auch viel
 
 ### [Ms-176](/ms-176/#17r.3+17v.1) <span class="fac">[17r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/17r.webp),[17v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/17v.webp)</span>
 
-<span class="series-number">68</span> Auf die Frage “Was bedeuten die Wörter ‘rot’, ‘blau’, ‘schwarz’, ‘weiß’”, können wir wohl gleich auf Dinge zeigen, die so gefärbt sind, – aber weiter geht unsre Fähigkeit die Bedeutungen dieser Worte zu erklären nicht! Im übrigen machen wir uns von ihrer Verwendung keine, oder eine ganz rohe, zum Teil falsche, Vorstellung.
+<span class="series-number">68</span> Auf die Frage “Was bedeuten die Wörter ‘rot’, ‘blau’, ‘schwarz’, ‘weiß’”, können wir freilich gleich auf Dinge zeigen, die so gefärbt sind, – aber weiter geht unsre Fähigkeit die Bedeutungen dieser Worte zu erklären nicht! Im übrigen machen wir uns von ihrer Verwendung keine, oder eine ganz rohe, zum Teil falsche, Vorstellung.
 
 ### [Ms-176](/ms-176/#17v.2) <span class="fac">[17v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/17v.webp)</span>
 
@@ -336,7 +336,7 @@ x steht im ersten & zweiten Satz nicht für den gleichen Begriff, wenn auch viel
 
 ### [Ms-176](/ms-176/#20v.3) <span class="fac">[20v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/20v.webp)</span>
 
-<span class="series-number">81</span> Kann man dem Blinden beschreiben, wie das ist, wenn Einer _sieht_? – Doch. Ein Blinder lernt manches über den Unterschied des Blinden vom Sehenden. Aber die Frage ist schlecht gestellt; als wäre Sehen eine Tätigkeit & es gäbe von ihr eine Beschreibung.
+<span class="series-number">81</span> Kann man dem Blinden beschreiben, wie das ist, wenn Einer _sieht_? – Doch. Ein Blinder lernt manches über den Unterschied des Blinden vom Sehenden. Aber die Frage war schlecht gestellt; als wäre Sehen eine Tätigkeit & es gäbe von ihr eine Beschreibung.
 
 ### [Ms-176](/ms-176/#21r.1) <span class="fac">[21r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/21r.webp)</span>
 
@@ -364,4 +364,4 @@ x steht im ersten & zweiten Satz nicht für den gleichen Begriff, wenn auch viel
 
 ### [Ms-176](/ms-176/#22r.2) <span class="fac">[22r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/22r.webp)</span>
 
-<span class="series-number">88</span> Wenn der Psychologe uns lehrt “Es gibt Menschen, welche sehen”, so können wir ihn fragen: “Und was nennst Du ‘Menschen, welche sehen’?” Darauf müßte die Antwort sein: Menschen, die unter den & den Umständen sich so & so benehmen.
+<span class="series-number">88</span> Wenn der Psychologe uns lehrt “Es gibt Menschen, welche sehen”, so können wir ihn fragen: “Und was nennst Du ‘Menschen, welche sehen’?” Darauf müßte seine Antwort sein: Menschen, die unter den & den Umständen sich so & so benehmen.

@@ -30,7 +30,7 @@ Ich versuche die Gesetze oder Regeln der Evidenz für Erlebnissätze zu beschrei
 
 ### [Ms-173](/ms-173/#33r.2+33v.1) <span class="fac">[33r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/33r.webp),[33v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/33v.webp)</span>
 
-Das Kennzeichnende des Seelischen scheint zu sein, daß man es im Andern nach Äußerem erraten muß & nur von sich her _kennt_. Aber wenn durch genaueres Überlegen diese Ansicht in Rauch aufgeht, so wird damit zwar nicht das Innere das Äußere, aber “äußeres” & “inneres” gelten nun nicht mehr als Eigenschaften der Evidenz. “Innere Evidenz” heißt nichts, & darum auch “äußere Evidenz”.
+Das Kennzeichnende des Seelischen scheint zu sein, daß man es im Andern nach Äußerem raten muß & nur von sich her _kennt_. Aber wenn durch genaueres Überlegen diese Ansicht zusammenbricht, so ist nun zwar nicht das Innere zum Äußeren geworden, aber es gibt für uns nicht mehr direkte innere & indirekte äußere Evidenz des Seelischen. “Innere Evidenz” heißt nichts, & darum auch “äußere Evidenz”.
 
 ### [Ms-173](/ms-173/#33v.2) <span class="fac">[33v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/33v.webp)</span>
 
@@ -38,7 +38,7 @@ Wohl aber gibt es ‘Evidenz für Inneres’ & ‘Evidenz für Äußeres’.
 
 ### [Ms-173](/ms-173/#33v.3) <span class="fac">[33v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/33v.webp)</span>
 
-“Ich nehme doch nur immer sein _Äußeres_ wahr.” Wenn das Sinn hat, muß es einen Begriff bestimmen. Aber warum soll ich nicht sagen, ich nehme seine Zweifel wahr? (_Er_ kann sie nicht wahrnehmen.)
+“Ich nehme doch nur immer das _Äußere_ wahr.” Wenn das Sinn hat, muß es einen Begriff bestimmen. Aber warum soll ich nicht sagen, ich nehme seine Zweifel wahr? (_Er_ kann sie nicht wahrnehmen.)
 
 ### [Ms-173](/ms-173/#33v.4) <span class="fac">[33v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/33v.webp)</span>
 
@@ -46,11 +46,11 @@ Ja, ich kann oft sein Inneres beschreiben, wie ich's wahrnehme, aber nicht sein 
 
 ### [Ms-173](/ms-173/#33v.5+34r.1) <span class="fac">[33v\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/33v.webp),[34r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/34r.webp)</span>
 
-Die Verbindung von Innen & Außen gehört zu diesen Begriffen. Wir machen diese Verbindung nicht, um das Innere wegzuzaubern. Es gibt innere _Begriffe_ & äußere _Begriffe_.
+Die Verbindung von Innen & Außen gehört zu diesen Begriffen. Wir machen diese Verbindung nicht, um das Innere wegzuschaffen. Es gibt innere _Begriffe_ & äußere _Begriffe_.
 
 ### [Ms-173](/ms-173/#34r.2) <span class="fac">[34r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/34r.webp)</span>
 
-Was ich sagen will, ist doch, daß das Innere sich vom Äußern durch seine _Logik_ unterscheidet. Und daß allerdings die Logik den Ausdruck “das Innere” erklärt, ihn begreiflich macht.
+Was ich sagen will, ist doch, daß das Innere sich vom Äußern durch seine _Logik_ unterscheidet. Und daß allerdings die Logik das Bild von innen & außen erklärt, es begreiflich macht.
 
 ### [Ms-173](/ms-173/#34r.3+34v.1) <span class="fac">[34r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/34r.webp),[34v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/34v.webp)</span>
 
@@ -70,7 +70,7 @@ _Keine_ Evidenz lehrt uns die psychologische Äußerung.
 
 ### [Ms-173](/ms-173/#35r.1) <span class="fac">[35r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/35r.webp)</span>
 
-“seelisch” ist für mich kein metaphysisches, sondern ein logisches Epitheton.
+“seelisch” ist für mich kein metaphysisches, sondern ein logisches Beiwort.
 
 ### [Ms-173](/ms-173/#36r.2) <span class="fac">[36r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/36r.webp)</span>
 
@@ -102,7 +102,7 @@ Ja. Das _Wesen_ ist nicht etwas, was aufgezeigt werden kann, es kann nur in sein
 
 ### [Ms-173](/ms-173/#37r.3+37v.1) <span class="fac">[37r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/37r.webp),[37v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/37v.webp)</span>
 
-Aber spricht dagegen nicht ein Vorurteil? Wir können freilich die _Eigenschaften_ des Tintenfasses nach & nach aufzählen, aber sein _Wesen_, muß es nicht ein für allemal feststehen, ist es uns nicht eben mit diesem Gegenstand den wir vor uns haben, gegeben? Was wir da vor uns haben, ist doch nicht der ‘Gebrauch eines Wortes’! Freilich nicht; aber der Begriff ‘Tintenfaß’, <span class="doubt">der doch hier notwendig ist</span>, steht nicht greifbar vor uns, noch trägt, was vor uns steht, diesen Begriff in sich. Und um ihn darzustellen genügt es nicht Einem ein Tintenfaß in die Hand zu geben. Und das nicht, weil der Mensch zu begriffsstützig ist, den Begriff aus dem Gegenstand heraus zu lesen.
+Aber spricht dagegen nicht ein Vorurteil? Wir können freilich die _Eigenschaften_ des Tintenfasses nach & nach aufzählen, aber sein _Wesen_ – muß es nicht ein für allemal feststehen, ist es uns nicht eben mit diesem Gegenstand vor unsern Augen, gegeben? Was wir da vor uns haben, ist doch nicht der ‘Gebrauch eines Wortes’! Freilich nicht; aber der Begriff ‘Tintenfaß’, <span class="doubt">der doch hier notwendig ist</span>, steht nicht greifbar vor uns, noch trägt, was vor uns steht, diesen Begriff in sich. Und um ihn darzustellen genügt es nicht Einem ein Tintenfaß in die Hand zu geben. Und das nicht, weil der Mensch zu begriffsstützig ist, den Begriff aus dem Gegenstand heraus zu lesen.
 
 ### [Ms-173](/ms-173/#37v.2+38r.1) <span class="fac">[37v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/37v.webp),[38r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/38r.webp)</span>
 
@@ -110,7 +110,7 @@ Ich kann Einem einen Gegenstand zeigen, weil seine _Farbe_ auffallend ist & ich 
 
 ### [Ms-173](/ms-173/#38r.2) <span class="fac">[38r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/38r.webp)</span>
 
-Ja, er mag beim Anblick des Gegenstands staunen, daß er aber ‘über die Farbe staunt’, daß die Farbe der _Grund_ des Staunens, & nicht etwa bloß die _Ursache_ <span class="doubt">seines Erlebnisses</span> ist, dazu braucht er den Begriff der Farbe, nicht nur das Sehen.
+Ja, er mag beim Anblick des Gegenstands wie staunend stutzen, daß er aber ‘über die Farbe staunt’, daß die Farbe der _Grund_ des Staunens, & nicht etwa bloß die _Ursache_ <span class="doubt">seines Erlebnisses</span> ist, dazu braucht er den Begriff der Farbe, nicht nur die Augen.
 
 ### [Ms-173](/ms-173/#38r.3) <span class="fac">[38r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/38r.webp)</span>
 
@@ -118,7 +118,7 @@ Jemand sagt auf sein Ehrenwort aus, daß der Andre das & das geglaubt habe. – 
 
 ### [Ms-173](/ms-173/#38v.1) <span class="fac">[38v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/38v.webp)</span>
 
-Wenn ich sage “Ich kenne mich in ihm nicht aus”, so hat das sehr wenig Ähnlichkeit mit dem Fall: “Ich kenne mich in diesem Mechanismus nicht aus”. Ich glaube, es heißt _ungefähr_: Ich kann sein Benehmen nicht mit der Sicherheit vorhersagen, wie das von Leuten, ‘in denen ich mich auskenne’.
+Wenn ich sage “Ich kenne mich in ihm nicht aus”, so hat das sehr wenig Ähnlichkeit mit dem Fall: “Ich kenne mich in diesem Mechanismus nicht aus”. Ich glaube, es heißt _ungefähr_: Ich kann sein Benehmen nicht mit der Sicherheit vorhersehen, wie das von Leuten, ‘in denen ich mich auskenne’.
 
 ### [Ms-173](/ms-173/#38v.2+39r.1) <span class="fac">[38v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/38v.webp),[39r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/39r.webp)</span>
 
@@ -130,7 +130,7 @@ Was z.B. spricht dafür, was dagegen, daß der Hund ein Seelenleben hat? Es _ist
 
 ### [Ms-173](/ms-173/#39r.3+39v.1) <span class="fac">[39r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/39r.webp),[39v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/39v.webp)</span>
 
-Die, welche sagen, der Hund habe keine Seele, stützen sich auf das, was er tun kann, & nicht tun kann. Denn wenn Einer sagte, ein Hund könne nicht hoffen, – woraus entnimmt er das? Und wer sagt, der Hund _habe_ eine Seele, kann das nur auf das Benehmen stützen, das er am Hund beobachtet. “Schau Dir nur das Gesicht & die Bewegungen des Hundes an, & Du siehst, daß er eine Seele hat.” Aber was ist es am Gesicht? Ist es nur die Ähnlichkeit mit dem Mienenspiel des menschlichen? Ist es, wenigstens unter anderem, der Mangel an Steifheit?
+Die, welche sagen, der Hund habe keine Seele, stützen sich auf das, was er tun kann, & nicht tun kann. Denn wenn Einer sagte, ein Hund könne nicht hoffen, – woraus entnimmt er das? Und wer sagt, der Hund _habe_ eine Seele, kann das nur auf das Benehmen stützen, das er am Hund beobachtet. “Schau Dir nur das Gesicht & die Bewegungen eines Hundes an, & Du siehst, daß er eine Seele hat.” Aber was ist es am Gesicht? Ist es nur die Ähnlichkeit mit dem Mienenspiel des menschlichen? Ist es, wenigstens unter anderem, der Mangel an Steifheit?
 
 ### [Ms-173](/ms-173/#39v.2) <span class="fac">[39v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/39v.webp)</span>
 
@@ -174,7 +174,7 @@ Dürfte der Seelenlose Zeichen des Schmerzes geben? Wenn er nur schriee & sich w
 
 ### [Ms-173](/ms-173/#41v.2) <span class="fac">[41v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/41v.webp)</span>
 
-Es ist, als würde er durch einen menschlichen Ausdruck für uns _durchsichtig_.
+Es ist, als würde er durch einen menschlichen Gesichtsausdruck für uns _durchsichtig_.
 
 ### [Ms-173](/ms-173/#41v.3+42r.1) <span class="fac">[41v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/41v.webp),[42r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/42r.webp)</span>
 
@@ -186,11 +186,11 @@ Es ist nicht so, als hätte ich in mir direkte Evidenz; er für mein Seelisches 
 
 ### [Ms-173](/ms-173/#42r.3) <span class="fac">[42r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/42r.webp)</span>
 
-Sagt man nun aber, diese Evidenz mache das Seelische nur wahrscheinlich, so ist das vieldeutig & kann Wahres & Falsches bedeuten. Ist es aber wahr, so nicht, weil die Evidenz erfahrungsmäßig mit dem Seelischen zusammenhängt (wie ein Symptom mit einer Krankheit).
+Sagt man nun aber, diese Evidenz mache das Seelische nur wahrscheinlich, so ist das vieldeutig & kann Wahres & Falsches bedeuten. Und jedenfalls nicht, daß die Evidenz nur erfahrungsmäßig mit dem Seelischen zusammenhängt (wie ein Symptom mit einer Krankheit).
 
 ### [Ms-173](/ms-173/#42v.1) <span class="fac">[42v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/42v.webp)</span>
 
-Warum soll man nicht sagen: “Die Evidenz des Seelischen im Andern ist das Äußere”? Nur gibt es nicht äußere & innere Evidenz für das Innere.
+Warum soll man nicht sagen: “Die Evidenz des Seelischen im Andern ist sein Äußeres”? Aber wir sehen nun nicht (mehr) sichere unmittelbare innere Evidenz des Seelischen & unsichere mittelbare äußere.
 
 ### [Ms-173](/ms-173/#42v.2) <span class="fac">[42v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/42v.webp)</span>
 
@@ -202,19 +202,19 @@ Daß der Schauspieler den Kummer darstellen kann, zeigt die Unsicherheit der Evi
 
 ### [Ms-173](/ms-173/#43r.2) <span class="fac">[43r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/43r.webp)</span>
 
-Nicht das Verhältnis von Innerem zu Äußerem erklärt die Unsicherheit der Evidenz, sondern umgekehrt wird dies Verhältnis nur als Bild für jene Unsicherheit gebraucht.
+Nicht das Verhältnis von Innerem zu Äußerem erklärt eine Unsicherheit der Evidenz, sondern umgekehrt ist dies Verhältnis nur eine bildhafte Darstellung der Unsicherheit.
 
 ### [Ms-173](/ms-173/#43r.3+43v.1) <span class="fac">[43r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/43r.webp),[43v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/43v.webp)</span>
 
-Man kann ja nicht nur Seelisches auf der Bühne darstellen, es wird uns auch eine Wunde vorgetäuscht, oder ein Berg. Es ist also nicht das alleinige Charakteristikum des Seelischen, daß es sich schauspielern läßt.
+Man kann ja nicht nur Seelisches auf der Bühne darstellen, es wird uns auch eine Wunde vorgetäuscht, oder ein Berg. Es ist also nicht das alleinige Charakteristikum des Seelischen, daß es sich uns vortäuschen läßt.
 
 ### [Ms-173](/ms-173/#43v.2+44r.1) <span class="fac">[43v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/43v.webp),[44r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/44r.webp)</span>
 
-Warum sagen wir: “Ich wußte nicht, was hinter dieser Stirne vorging”, obwohl es uns doch ganz gleichgültig sein kann, was hinter der Stirne eines Menschen vorgeht. Unsre Unsicherheit bezieht sich gar nicht auf Vorgänge im Innern; bezieht sie sich auf Seelisches, so hat doch das Seelische seinen Ausdruck im Körperlichen. Einer Unsicherheit das Innere betreffend entspricht also eine Unsicherheit über Äußeres. Wie einer Unsicherheit über das Resultat einer Rechnung eine Unsicherheit über das Zahlzeichen entspricht, das am Ende der Rechnung stehen wird.
+Warum sagen wir: “Ich wußte nicht, was hinter seiner Stirne vorging”, obwohl es uns doch ganz gleichgültig sein kann, was hinter der Stirne eines Menschen vorgeht. Unsre Unsicherheit bezieht sich gar nicht auf Vorgänge im Innern; bezieht sie sich auf Seelisches, so hat doch das Seelische seinen Ausdruck im Körperlichen. Einer Unsicherheit das Innere betreffend entspricht also eine Unsicherheit über Äußeres. Wie einer Unsicherheit über das Produkt einer Multiplikation eine Unsicherheit über das Zahlzeichen entspricht, das am Ende der Rechnung stehen wird.
 
 ### [Ms-173](/ms-173/#44r.2) <span class="fac">[44r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/44r.webp)</span>
 
-Und das heißt _nicht_, daß sich, allgemein, die Unsicherheit über etwas Seelisches als Unsicherheit über Äußeres ausdrücken läßt. Sowie zwar der Gram wesentlich einen Ausdruck in den Mienen hat, ich aber nicht im Stande sein mag, eine Miene anders zu beschreiben als durch das Wort “gramvoll”.
+Und das heißt _nicht_, daß sich, allgemein, die Unsicherheit über etwas Inneres als Unsicherheit über Äußeres ausdrücken läßt. Sowie zwar der Gram wesentlich einen Ausdruck in den Mienen hat, ich aber nicht im Stande sein mag, einen Gesichtsausdruck anders wiederzugeben als durch die Bezeichnung “gramvoll”.
 
 ### [Ms-173](/ms-173/#44r.3+44v.1) <span class="fac">[44r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/44r.webp),[44v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/44v.webp)</span>
 
@@ -222,15 +222,15 @@ Könnte Einer vor Gericht aussagen: “Ich weiß, daß er damals an … gedacht 
 
 ### [Ms-173](/ms-173/#44v.2+45r.1) <span class="fac">[44v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/44v.webp),[45r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/45r.webp)</span>
 
-“Ich kenne mich in diesen Leuten nicht aus.” Und wozu wollte ich mich in ihnen auskennen? – Sind es nicht ihre Reaktionen, in denen ich mich nicht auskenne? Die ich z.B. nicht voraussehen kann; die mich immer wieder überraschen? “Er reagiert scheinbar unlogisch.” Und das heißt: inkonsequent.
+“Ich kenne mich in diesen Leuten nicht aus.” Und wozu wollte ich mich in ihnen auskennen? – Sind es nicht ihre Reaktionen, in denen ich mich nicht auskenne? Die ich z.B. nicht voraussehen kann; die mich immer wieder überraschen? “Er benimmt sich scheinbar unlogisch.” Und das heißt: inkonsequent.
 
 ### [Ms-173](/ms-173/#45r.2+45v.1) <span class="fac">[45r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/45r.webp),[45v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/45v.webp)</span>
 
-Kennt man sich in Manchem nicht aus, so bedeutet das, daß man sich in Andern auskennt. Und das wird manchmal so ausgedrückt, man ‘könne sich vorstellen’, was im Andern vor sich geht. Es klingt also, als ob Wissen, was im Andern vorgeht ein _Vorstellen_ dieses Vorgangs sei. Wenn ich z.B. weiß, daß mich Einer haßt, so fühle ich eine Art Abbild dieses Hasses. Hier ist alles falsch. Man gebraucht zwar die Worte “sich den Haß (etc.) eines Andern vorstellen”, ja es können dabei auch Vorstellungsbilder mitspielen, oder man macht dabei vielleicht ein dem Haßerfüllten ähnliches Gesicht.
+Kennt man sich in Manchem nicht aus, so kennt man sich also in Andern aus. Und das wird manchmal so ausgedrückt, man ‘könne sich vorstellen’, was im Andern vor sich geht. Das klingt also, als ob Wissen, was im Andern vorgeht ein _Vorstellen_ dieses Vorgangs sei. Wenn ich z.B. weiß, daß mich Einer haßt, so fühle ich eine Art Abbild dieses Hasses. Diese Meinung beruht auf einer Menge falscher Ideen. Man gebraucht zwar die Worte “sich den Haß (etc.) eines Andern vorstellen”, ja es können dabei auch Vorstellungsbilder mitspielen, oder man macht dabei vielleicht ein dem Haßerfüllten ähnliches Gesicht.
 
 ### [Ms-173](/ms-173/#45v.2+46r.1) <span class="fac">[45v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/45v.webp),[46r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/46r.webp)</span>
 
-Das Sprachspiel ist von vornherein so angelegt, daß ein Vergleich mit andern Sprachspielen einen zu dem Bild ‘außen-innen’ führen kann. Aber dazu kommt noch die tatsächliche Unsicherheit, die dem Erraten der seelischen Vorgänge des Andern anhaftet. Denn es wäre – wie gesagt – wohl möglich, daß dieses Erkennen viel sicherer wäre, als es ist. Ja daß Verstellung hauptsächlich durch ein _Verstecken_ des Gesichts (z.B.) geschieht. D.h.: Verstellung wäre auch dann möglich, wenn man sein Gesicht nicht verstellen könnte.
+Das Sprachspiel ist von vornherein so angelegt, daß ein Vergleich mit andern Sprachspielen einen zu dem Bild ‘außen-innen’ führen kann. Aber dazu kommt noch die tatsächliche Unsicherheit, die dem Erkennen der seelischen Vorgänge des Andern anhaftet. Denn es wäre – wie gesagt – wohl möglich, daß dieses Erkennen viel sicherer wäre, als es ist. Ja daß Verstellung mehr durch ein _Verstecken_ des Gesichts (z.B.) geschieht. D.h.: Verstellung wäre auch dann möglich, wenn man sein Gesicht nicht verstellen könnte.
 
 ### [Ms-173](/ms-173/#46r.2+46v.1) <span class="fac">[46r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/46r.webp),[46v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/46v.webp)</span>
 
@@ -238,7 +238,7 @@ Es ist aber _nicht_ wahr, daß die Unsicherheit im Erkennen seines Ärgers (z.B.
 
 ### [Ms-173](/ms-173/#46v.2) <span class="fac">[46v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/46v.webp)</span>
 
-Denn auch wenn er selbst ohne zu lügen sagt, er sei etwas ärgerlich gewesen, so heißt das nicht, daß er damals in sich jenes von uns ‘ärgerlich’ genanntes Gesicht gesehen habe. Wir haben wieder nur eine Wortreaktion von ihm, & es ist noch gar nicht klar, wie viel die _bedeutet_. Das _Bild_ ist klar, aber nicht seine Anwendung.
+Denn auch wenn er selbst ohne zu lügen sagt, er sei etwas ärgerlich gewesen, so heißt das nicht, daß er damals in sich jenes von uns ‘ärgerlich’ genanntes Gesicht gesehen habe. Wir haben wieder nur eine Wortreaktion von ihm, & es ist noch gar nicht klar, wie viel die _bedeutet_. Das _Bild_ ist klar; aber nicht seine Anwendung.
 
 ### [Ms-173](/ms-173/#46v.3) <span class="fac">[46v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/46v.webp)</span>
 
@@ -246,7 +246,7 @@ Denn auch, wenn ich selbst sage “Ich habe mich etwas über ihn geärgert”, �
 
 ### [Ms-173](/ms-173/#47r.1) <span class="fac">[47r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/47r.webp)</span>
 
-Aber weiß ich etwa nicht genau, was ich mit jener Äußerung meine? “Ich weiß doch genau, welchen Zustand in mir ich so nenne.” Das heißt nichts. Ich weiß, wie man das Wort anwendet & manchmal mache ich die Äußerung ohne Zögern & manchmal zögernd & sage etwa, ich hätte mich nicht ‘_geradezu_ geärgert’, oder dergleichen. Aber es ist nicht _diese_ Unbestimmtheit, von der ich sprach. Auch dort, wo ich unbedenklich sage, ich hätte mich geärgert, ist darum nicht ausgemacht wie sicher die Konsequenzen aus diesem Signal sind.
+Aber weiß ich etwa nicht genau, was ich mit jener Äußerung meine? “Ich weiß doch genau, welchen Zustand in mir ich so nenne.” Das heißt nichts. Ich weiß, wie man das Wort anwendet & manchmal mache ich die Äußerung ohne Bedenken & manchmal zögernd & sage etwa, ich hätte mich nicht ‘_geradezu_ geärgert’, oder dergleichen. Aber es ist nicht _diese_ Unbestimmtheit, von der ich sprach. Auch dort, wo ich unbedenklich sage, ich hätte mich geärgert, ist darum nicht ausgemacht wie sicher die weiteren Folgen aus diesem Signal sind.
 
 ### [Ms-173](/ms-173/#47r.2+47v.1) <span class="fac">[47r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/47r.webp),[47v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/47v.webp)</span>
 
@@ -280,7 +280,7 @@ Wenn Menschen sich so benehmen, daß wir Verstellung vermuten möchten, aber die
 
 ### [Ms-173](/ms-173/#88r.4+88v.1) <span class="fac">[88r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/88r.webp),[88v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/88v.webp)</span>
 
-Wir könnten gewisse Leute auf der Bühne darstellen & ihnen Selbstgespräche (asides) in ihren Mund legen, die sie natürlich im wirklichen Leben nicht aussprachen, die aber doch ihren Gedanken entsprächen. Fremdartige Menschen aber könnten wir so nicht darstellen. Selbst, wenn wir ihre Handlungen voraussehen könnten, könnten wir ihnen keine <span class="doubt">passenden</span> Selbstgespräche in den Mund legen. Und doch ist auch in dieser Betrachtungsweise etwas Falsches. Denn Einer könnte, während er handelt, wirklich etwas zu sich selbst sagen, & dies könnte einfach ganz konventionell sein.
+Wir könnten gewisse Leute auf der Bühne darstellen & ihnen Selbstgespräche (asides) in ihren Mund legen, die sie natürlich im wirklichen Leben nicht aussprachen, die aber doch ihren Gedanken entsprächen. Fremdartige Menschen aber könnten wir so nicht darstellen. Selbst, wenn wir ihre Handlungen voraussehen könnten, könnten wir ihnen keine <span class="doubt">passenden</span> Selbstgespräche in den Mund legen. Und doch ist auch in dieser Betrachtungsweise etwas Falsches. Denn Einer könnte, während er handelt, wirklich etwas zu sich selbst sagen, & dies könnte z.B. ganz konventionell sein.
 
 ### [Ms-173](/ms-173/#88v.2) <span class="fac">[88v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/88v.webp)</span>
 
@@ -292,7 +292,7 @@ Wäre es richtig zu sagen, in unsern Begriffen spiegle sich unser Leben? Sie ste
 
 ### [Ms-173](/ms-173/#89r.2) <span class="fac">[89r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/89r.webp)</span>
 
-Unsre Sprache durchdringt unser Leben.
+Die Regelmäßigkeit unsrer Sprache durchdringt unser Leben.
 
 ### [Ms-173](/ms-173/#89r.3+89v.1) <span class="fac">[89r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/89r.webp),[89v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/89v.webp)</span>
 
@@ -328,7 +328,7 @@ Es ist etwas gemeinsam der Sicherheit, daß er mich besuchen wird, & der Sicherh
 
 ### [Ms-173](/ms-173/#91r.1) <span class="fac">[91r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/91r.webp)</span>
 
-Ich weiß jedesmal, nur immer etwas anderes? _Freilich_, – aber die Sprachspiele sind weit verschiedener, als die Sätze, die sagen, was ich weiß.
+Ich weiß jedesmal, nur immer etwas anderes? _Freilich_, – aber die Sprachspiele sind viel weiter von einander entfernt, als (es) uns bei diesen Sätzen zu Bewußtsein kommt.
 
 ### [Ms-173](/ms-173/#91r.2) <span class="fac">[91r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/91r.webp)</span>
 
@@ -348,15 +348,15 @@ Was ist eigentlich die ‘Welt des Bewußtseins’? – Was in meinem Bewußtsei
 
 ### [Ms-173](/ms-173/#93r.2) <span class="fac">[93r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/93r.webp)</span>
 
-Ich beobachte diesen Fleck. “Jetzt ist er _so_” – dabei zeige ich etwa auf ein Bild. Ich mag ständig das gleiche _beobachten_, & mag dabei gleichbleiben, oder _sich_ verändern. Was ich beobachte & was ich sehe hat nicht die gleiche <span class="doubt">(Art der)</span> Identität. Denn die Worte “dieser Fleck” z.B. lassen die <span class="doubt">(Art der)</span> Identität, die ich meine, nicht erkennen.
+Ich beobachte diesen Fleck. “Jetzt ist er _so_” – dabei zeige ich etwa auf ein Bild. Ich mag ständig das gleiche _beobachten_, & mag dabei gleichbleiben, oder _sich_ (verändern). Was ich beobachte & was ich sehe hat nicht die gleiche <span class="doubt">(Art der)</span> Identität. Denn die Worte “dieser Fleck” z.B. lassen die <span class="doubt">(Art der)</span> Identität, die ich meine, nicht erkennen.
 
 ### [Ms-173](/ms-173/#93r.3+93v.1+94r.1) <span class="fac">[93r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/93r.webp),[93v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/93v.webp),[94r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/94r.webp)</span>
 
-“Die Psychologie beschreibt die Phänomene der Farbenblindheit & auch des normalen Sehens.” Was sind die ‘Phänomene der Farbenblindheit’? Doch die Reaktionen des Farbenblinden, durch die er sich vom Normalen unterscheidet. Doch nicht _alle_ Reaktionen des Farbenblinden, z.B. auch die, durch die er sich vom Blinden unterscheidet. – Kann ich den Blinden lehren, was Sehen ist, oder kann ich den Sehenden es lehren? Das heißt nichts. Was heißt es denn: das _Sehen_ zu beschreiben? Aber ich kann Menschen die Bedeutung der Worte “blind” & “sehend” lehren, & zwar lernt sie der Sehende, wie der Blinde. Weiß denn der Blinde, wie das ist, wenn man sieht? Aber weiß es der Sehende?! Weiß er auch, wie es ist, Bewußtsein zu haben? Aber kann nicht der Psychologe den Unterschied zwischen dem Benehmen des Sehenden & des Blinden beobachten? (Der Meteorologe den Unterschied zwischen Regen & Trockenheit?) Man könnte doch z.B. den Unterschied des Benehmens beobachten von Ratten, denen man die Barthaare genommen hat, & von unverstümmelten. Und das hieße vielleicht die Rolle dieses Tastapparates zu beschreiben. – Das Leben der Blinden ist anders als das Leben der Sehenden.
+“Die Psychologie beschreibt die Phänomene der Farbenblindheit & auch des normalen Sehens.” Was sind die ‘Phänomene der Farbenblindheit’? Doch die Reaktionen des Farbenblinden, durch die er sich vom Normalen unterscheidet. Doch nicht _alle_ Reaktionen des Farbenblinden, z.B. auch die, durch welche er sich vom Blinden unterscheidet. – Kann ich den Blinden lehren, was Sehen ist, oder kann ich den Sehenden dies lehren? Das heißt nichts. Was heißt es denn: das _Sehen_ zu beschreiben? Aber ich kann Menschen die Bedeutung der Worte “blind” & “sehend” lehren, & zwar lernt sie der Sehende, wie der Blinde. Weiß denn der Blinde, wie das ist, wenn man sieht? Aber weiß es der Sehende?! Weiß er auch, wie es ist, Bewußtsein zu haben? Aber kann nicht der Psychologe den Unterschied zwischen dem Benehmen des Sehenden & des Blinden beobachten? (Der Meteorologe den Unterschied zwischen Regen & Trockenheit?) Man könnte doch z.B. den Unterschied des Benehmens beobachten von Ratten, denen man die Barthaare genommen hat, & von unverstümmelten. Und das könnte man nennen die Rolle dieses Tastapparates zu beschreiben. – Das Leben der Blinden ist anders als das Leben der Sehenden.
 
 ### [Ms-173](/ms-173/#94r.2+94v.1+95r.1) <span class="fac">[94r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/94r.webp),[94v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/94v.webp),[95r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/95r.webp)</span>
 
-Der Normale kann z.B. erlernen, nach Diktat schreiben. Was ist das? Nun, der Eine spricht, der Andre schreibt was jener spricht. Wenn er also den Laut _a_ sagt, schreibt der Andre das Zeichen “a” etc. – Muß nun nicht, wer diese Erklärung _versteht_, das Spiel entweder schon gekannt haben, nur vielleicht nicht unter diesem Namen, – oder es durch die Beschreibung gelernt haben? Aber Karl der Große hat gewiß das Prinzip des Schreibens verstanden, & doch nicht schreiben lernen können. So kann also auch der die Beschreibung der Technik verstehen, der sie nicht erlernen kann. Aber es gibt eben zwei Fälle des Nicht-Erlernen-Könnens. Im einen erlangen wir bloß eine Fertigkeit nicht, im andern fehlt uns das Verständnis. Man kann Einem ein Spiel _erklären_: Er mag diese Erklärung verstehen, aber das Spiel nicht erlernen können, oder unfähig sein eine Erklärung des Spiels zu verstehen. Es ist aber auch das Umgekehrte denkbar.
+Der Normale kann z.B. erlernen, nach Diktat schreiben. Was ist das? Nun, der Eine spricht, der Andre schreibt was jener spricht. Sagt er also den Laut _a_, so schreibt der Andre das Zeichen “a” etc. – Muß nun nicht, wer diese Erklärung _versteht_, das Spiel entweder schon gekannt haben, nur vielleicht nicht unter diesem Namen, – oder es durch die Beschreibung lernen? Aber Karl der Große hat gewiß das Prinzip des Schreibens verstanden, & doch nicht schreiben lernen können. So kann also auch der die Beschreibung der Technik verstehen, der diese nicht erlernen kann. Aber es gibt eben zwei Fälle des Nicht-Erlernen-Könnens. Im einen erlangen wir bloß eine Fertigkeit nicht, im andern fehlt uns das Verständnis. Man kann Einem ein Spiel _erklären_: Er mag diese Erklärung verstehen, aber das Spiel nicht erlernen können, oder unfähig sein eine Erklärung des Spiels zu verstehen. Es ist aber auch das Umgekehrte denkbar.
 
 ### [Ms-173](/ms-173/#95r.2) <span class="fac">[95r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/95r.webp)</span>
 
@@ -368,7 +368,7 @@ Ist es ein Phänomen, daß ich den Baum sehe? Es ist eins, daß ich dies richtig
 
 ### [Ms-173](/ms-173/#95r.4+95v.1) <span class="fac">[95r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/95r.webp),[95v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/95v.webp)</span>
 
-“Ich sehe einen Baum” als Äußerung des visuellen Eindrucks, ist es die Beschreibung eines Phänomens? _Welches_ Phänomens? wie kann ich Einem dies erklären? Und ist es nicht doch für den Andern ein Phänomen, daß _ich_ diesen Gesichtseindruck habe? Denn es ist etwas, was er beobachtet, aber nicht etwas, was ich beobachte. Die Worte “Ich sehe einen Baum” sind nicht die Beschreibung eines Phänomens. (Ich könnte z.B. nicht sagen – “Ich sehe einen Baum! wie merkwürdig!”, aber wohl: “Ich sehe einen Baum, obwohl keiner da ist. Wie merkwürdig!”)
+“Ich sehe einen Baum” als Äußerung des visuellen Eindrucks, ist es die Beschreibung eines Phänomens? _Welches_ Phänomens? wie kann ich Einem dies erklären? Und ist es nicht doch für den Andern ein Phänomen, daß _ich_ diesen Gesichtseindruck habe? Denn es ist etwas, was er beobachtet, aber nicht etwas, was ich beobachte. Die Worte “Ich sehe einen Baum” sind nicht die Beschreibung eines Phänomens. (Ich könnte z.B. nicht sagen – “Ich sehe einen Baum! wie merkwürdig!”, wohl aber “Ich sehe einen Baum, obwohl keiner da ist. Wie merkwürdig!”)
 
 ### [Ms-173](/ms-173/#95v.2) <span class="fac">[95v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/95v.webp)</span>
 
@@ -420,7 +420,7 @@ Wie wäre es mit dieser Erklärung: “Es gibt Menschen, die sich benehmen wie D
 
 ### [Ms-173](/ms-173/#97v.4+98r.1) <span class="fac">[97v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/97v.webp),[98r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/98r.webp)</span>
 
-Damit, daß ein Satz von der Form einer Mitteilung eine Verwendung hat, ist noch nichts über die _Art_ seiner Verwendung gesagt.
+Damit, daß ein Satz von der Form der Mitteilung eine Verwendung hat, ist noch nichts über die _Art_ dieser Verwendung gesagt.
 
 ### [Ms-173](/ms-173/#98r.2) <span class="fac">[98r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/98r.webp)</span>
 
@@ -428,7 +428,7 @@ Kann der Psychologe mir mitteilen, was Sehen ist? Was _nennt_ man “mitteilen, 
 
 ### [Ms-173](/ms-173/#98r.3) <span class="fac">[98r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/98r.webp)</span> {.crossed}
 
-Wenn der Psychologe sagt: “Es gibt Menschen, welche sehen”, so können wir ihn fragen: “Und was nennst Du “Menschen, welche sehen””. Darauf wäre die Antwort von der Art “Menschen, die unter den & den Umständen so & so reagieren, sich so & so benehmen”. “sehen” wäre ein Fachwort des Psychologen, das er uns erklärt. Sehen ist dann etwas was er an den Menschen beobachtet hat.
+Wenn der Psychologe uns mitteilt: “Es gibt Menschen, welche sehen”, so können wir ihn fragen: “Und was nennst Du “Menschen, welche sehen””. Darauf wäre die Antwort von der Art “Menschen, die unter den & den Umständen so & so reagieren, sich so & so benehmen”. “sehen” wäre ein Fachwort des Psychologen, das er uns erklärt. Sehen ist dann etwas was er an den Menschen beobachtet hat.
 
 ### [Ms-173](/ms-173/#98v.1) <span class="fac">[98v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/98v.webp)</span>
 

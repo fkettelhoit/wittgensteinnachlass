@@ -14,7 +14,7 @@
 
 ### [Ms-164](/ms-164/#FCv.2) <span class="fac">[FCv\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/FCv.webp)</span>
 
-<span class="series-number">2</span> Der Begriff einer formalen Prüfung setzt den Begriff einer Regel des Umformens & also einer Technik voraus.
+<span class="series-number">2</span> Der Begriff einer formalen Prüfung setzt den Begriff einer Regel des Transformierens & also einer Technik voraus.
 
 ### [Ms-164](/ms-164/#FCv.3) <span class="fac">[FCv\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/FCv.webp)</span>
 
@@ -42,11 +42,11 @@ Mit welchem Recht sagst Du das? Mit _welchem_ Recht sagst Du das?
 
 ### [Ms-164](/ms-164/#3.3+4.1) <span class="fac">[3\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/3.webp),[4\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/4.webp)</span>
 
-Wie prüfst Du das Thema auf eine kontrapunktische Eigenschaft? Du transformierst es nach _dieser_ Regel, setzt es _so_ mit einem andern zusammen; u. dergl.. So erhältst Du ein bestimmtes Resultat. Du erhältst es, wie Du es durch ein Experiment auch erhieltest. Soweit konnte, was Du tust, auch ein Experiment sein. Das Wort “erhältst” ist hier zeitlich gebraucht; Du erhieltst das Resultat um 3 Uhr. – In dem mathematischen Satz, den ich dann <span class="doubt">forme</span> ist das Verbum (“erhält”, “ergibt” etc.) unzeitlich gebraucht. Die Tätigkeit der Prüfung brachte das & das Resultat hervor. Die Prüfung war bis jetzt also sozusagen experimentell. Nun wird sie als Beweis aufgefaßt. Und der Beweis ist das _Bild_ dieser Prüfung.
+Wie prüfst Du das Thema auf eine kontrapunktische Eigenschaft? Du transformierst es nach _dieser_ Regel, setzt es _so_ mit einem andern zusammen; u. dergl.. So erhältst Du ein bestimmtes Resultat. Du erhältst es, wie Du es durch ein Experiment auch erhieltest. Soweit konnte, was Du tust, auch ein Experiment sein. Das Wort “erhältst” ist hier zeitlich gebraucht; Du erhieltst das Resultat um 3 Uhr. – In dem mathematischen Satz, den ich dann <span class="doubt">forme</span> ist das Verbum (“erhält”, “ergibt” etc.) unzeitlich gebraucht. Die Tätigkeit der Prüfung brachte das & das Resultat hervor. Die Prüfung war bis jetzt also sozusagen experimentell. Nun wird sie als Beweis aufgefaßt. Und der Beweis ist das _Bild_ einer Prüfung.
 
 ### [Ms-164](/ms-164/#5.1) <span class="fac">[5\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/5.webp)</span>
 
-Der Beweis steht hinter dem Satz, wie die Anwendung. Er hängt auch mit der Anwendung zusammen.
+Der Beweis steht im Hintergrund des Satzes, wie die Anwendung. Er hängt auch mit der Anwendung zusammen.
 
 ### [Ms-164](/ms-164/#5.2) <span class="fac">[5\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/5.webp)</span>
 
@@ -92,7 +92,7 @@ Der Vorgang zeigt mir ein Wie des Ergebens.
 
 ### [Ms-164](/ms-164/#9.2) <span class="fac">[9\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/9.webp)</span>
 
-Insofern 8 × 9 = 72 eine Regel ist heißt es natürlich nichts zu sagen, jemand zeige mir _wie_ 8 × 9 = 72 ist; es sei denn dies heiße: jemand zeigt mir wie man zu dieser Regel gekommen ist.
+Insofern 8 × 9 = 72 eine Regel ist heißt es natürlich nichts zu sagen, jemand zeige mir _wie_ 8 × 9 = 72 ist; es sei denn dies heiße: jemand zeigt mir einen Vorgang durch dessen Anschauen man zu dieser Regel geleitet wird.
 
 ### [Ms-164](/ms-164/#9.3) <span class="fac">[9\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/9.webp)</span>
 
@@ -104,11 +104,11 @@ Hieße es etwas zu sagen: “Ich will Dir zeigen wie 8 × 9 zuerst 72 ergab”?
 
 ### [Ms-164](/ms-164/#10.2+11.1) <span class="fac">[10\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/10.webp),[11\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/11.webp)</span>
 
-<span class="series-number">5</span> Das seltsame ist ja, daß das Bild, nicht die Wirklichkeit, einen Satz soll erweisen können! Als spielte hier das Bild selbst die Rolle der Wirklichkeit. – Aber so ist es doch nicht: denn aus dem Bild leite ich nun eine Regel ab. Und die verhält sich zum Bild nicht so, wie der Erfahrungssatz zur Wirklichkeit. – Das Bild zeigt natürlich nicht, daß das & das geschieht. Es zeigt nur daß, was geschieht _so_ aufgefaßt werden kann.
+<span class="series-number">5</span> Das seltsame ist ja, daß das Bild, nicht die Wirklichkeit, einen Satz soll erweisen können! Als übernähme hier das Bild selbst die Rolle der Wirklichkeit. – Aber so ist es doch nicht: denn aus dem Bild leite ich nun eine Regel ab. Und die verhält sich zum Bild nicht so, wie der Erfahrungssatz zur Wirklichkeit. – Das Bild zeigt natürlich nicht, daß das & das geschieht. Es zeigt nur daß, was geschieht _so_ aufgefaßt werden kann.
 
 ### [Ms-164](/ms-164/#11.2) <span class="fac">[11\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/11.webp)</span>
 
-Das Bild zeigt, wie man nach einer Regel vorgeht ohne anzustoßen.
+Der Beweis zeigt, wie man nach der Regel vorgeht ohne anzustoßen.
 
 ### [Ms-164](/ms-164/#11.3) <span class="fac">[11\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/11.webp)</span>
 
@@ -120,13 +120,13 @@ Das Bild zeigt mir natürlich nicht daß etwas geschieht, aber daß was immer ge
 
 ### [Ms-164](/ms-164/#11.5+12.1) <span class="fac">[11\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/11.webp),[12\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/12.webp)</span>
 
-Wir werden dazu gebracht, diese Technik in diesem Falle zu verwenden. Ich werde dazu gebracht – & in*sofern* von etwas, überzeugt.
+Wir werden dazu gebracht: diese Technik in diesem Falle zu verwenden. Ich werde dazu gebracht – & in*sofern* von etwas, überzeugt.
 
 Sieh, so geben 3 und 2   5. Merke Dir diesen Vorgang. “Du merkst Dir dabei die Regel auch gleich.”
 
 ### [Ms-164](/ms-164/#12.2+13.1) <span class="fac">[12\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/12.webp),[13\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/13.webp)</span>
 
-<span class="series-number">6</span> Der Euklidische Beweis der Endlosigkeit der Primzahlenreihe könnte so geführt werden, daß die Untersuchung der Zahlen zwischen p und p! + 1 an einem Beispiel oder mehreren vorgeführt & uns so eine Technik der Untersuchung gelehrt würde. Die Kraft des Beweises läge dann natürlich nicht darin, daß in <span class="doubt">diesem</span> Beispiel eine Primzahl > p gefunden würde. Und das ist, auf den ersten Blick, seltsam. Man wird nun sagen daß der algebraische Beweis strenger ist als der durch Beispiele, weil er sozusagen der Extrakt des wesentlichen Prinzips dieser Beispiele ist. Aber _eine_ Einkleidung enthält ja der algebraische Beweis auch. _Verstehen_ – könnte ich sagen – muß man beide!
+<span class="series-number">6</span> Der Euklidische Beweis der Endlosigkeit der Primzahlenreihe könnte so geführt werden, daß die Untersuchung der Zahlen zwischen p und p! + 1 an einem Beispiel oder mehreren vorgeführt & uns so eine Technik der Untersuchung gelehrt würde. Die Kraft des Beweises läge dann natürlich nicht darin, daß in <span class="doubt">diesem</span> Beispiel eine Primzahl > p gefunden würde. Und das ist, auf den ersten Blick, seltsam. Man wird nun sagen daß der algebraische Beweis strenger ist als der durch Beispiele, weil er sozusagen der Extrakt des wirksamen Prinzips dieser Beispiele ist. Aber _eine_ Einkleidung enthält ja der algebraische Beweis auch. _Verstehen_ – könnte ich sagen – muß man beide!
 
 ### [Ms-164](/ms-164/#13.2+14.1) <span class="fac">[13\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/13.webp),[14\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/14.webp)</span>
 
@@ -154,7 +154,7 @@ Er erzählt:
 
 ### [Ms-164](/ms-164/#17.2) <span class="fac">[17\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/17.webp)</span>
 
-“Ich habe gesehen, daß es so sein muß” – so wird er berichten.
+“Ich habe eingesehen, daß es so sein muß” – so wird er berichten.
 
 ### [Ms-164](/ms-164/#17.3) <span class="fac">[17\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/17.webp)</span>
 
@@ -162,11 +162,11 @@ Er wird nun vielleicht im Geiste den Beweisvorgang durchlaufen.
 
 ### [Ms-164](/ms-164/#17.4+18.1) <span class="fac">[17\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/17.webp),[18\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/18.webp)</span>
 
-Aber er sagt nicht: Ich habe gesehen, daß das geschieht. Sondern: daß es so sein muß. Dieses “muß” bedeutet einen Zirkel.
+Aber er sagt nicht: Ich habe eingesehen, daß das geschieht. Sondern: daß es so sein muß. Dieses “muß” bedeutet einen Zirkel.
 
 ### [Ms-164](/ms-164/#19.1) <span class="fac">[19\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/19.webp)</span>
 
-– – – Sondern: daß es so sein muß. Das zeigt, welche Art der Lehre er aus der Szene gezogen hat. Das “muß” zeigt, daß er einen Zirkel gemacht hat.
+– – – Sondern: daß es so sein muß. Dieses “muß” zeigt, welche Art von Lehre er aus der Szene gezogen hat. Das “muß” zeigt, daß er einen Zirkel gemacht hat.
 
 ### [Ms-164](/ms-164/#18.2) <span class="fac">[18\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/18.webp)</span>
 
@@ -174,7 +174,7 @@ Ich entscheide mich dafür, die Dinge _so_ anzusehen. Also auch, so & so zu hand
 
 ### [Ms-164](/ms-164/#18.3) <span class="fac">[18\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/18.webp)</span>
 
-Ich denke mir, daß der Zuschauer selbst eine Moral aus dem Vorgang zieht.
+Ich denke mir, daß, wer den Vorgang sieht, selbst eine Moral aus ihm zieht.
 
 ### [Ms-164](/ms-164/#18.4) <span class="fac">[18\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/18.webp)</span>
 
@@ -210,7 +210,7 @@ Man könnte aber sagen: “Siehst Du, _darum_ sage ich ‘50 + 50 = 100’�
 
 ### [Ms-164](/ms-164/#21.3) <span class="fac">[21\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/21.webp)</span>
 
-Oder: “Siehst Du, _so_ erhalte ich (oder: erhält man) den Satz, daß 50 + 50 = 100 ist.”
+Oder: “Siehst Du, _so_ erhält man, daß 50 + 50 = 100 ist.”
 
 ### [Ms-164](/ms-164/#21.4+22.1+23.1) <span class="fac">[21\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/21.webp),[22\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/22.webp),[23\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/23.webp)</span>
 
@@ -230,7 +230,7 @@ Wenn man das Kind im Rechenunterricht fragte “wie ergeben 3 + 2   5?” �
 
 ### [Ms-164](/ms-164/#24.3+25.1) <span class="fac">[24\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/24.webp),[25\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/25.webp)</span>
 
-Könnte man nicht fragen: “Zeig mir wie dieses Thema einen Kanon gibt”. Und wer so gefragt wurde müßte nun beweisen, daß es einen Kanon gibt. – Man würde den “_wie_” fragen, den man zeigen lassen will, daß er überhaupt versteht wovon hier die Rede ist.
+Könnte man nicht sagen: “Zeig mir wie dieses Thema einen Kanon gibt”. Und wer so gefragt wurde müßte nun beweisen, daß es einen Kanon gibt. – Man würde den “_wie_” fragen, den man zeigen lassen will, daß er überhaupt versteht wovon hier die Rede ist.
 
 ### [Ms-164](/ms-164/#25.2) <span class="fac">[25\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/25.webp)</span>
 
@@ -290,7 +290,7 @@ Nun, nehmen wir an es würde sein Gegenteil bewiesen, ganz gegen die Erwartung d
 
 ### [Ms-164](/ms-164/#33.3+34.1) <span class="fac">[33\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/33.webp),[34\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/34.webp)</span>
 
-Aber muß ich denn nicht, um zu wissen, was ein Satz wie der Fermatsche bedeutet, wissen was das Kriterium dafür ist, daß der Satz wahr ist? Und ich kenne freilich Kriterien für die Wahrheit _ähnlicher_ Sätze aber kein Kriterium der Wahrheit dieses Satzes.
+Aber muß ich denn nicht, um zu wissen, was ein Satz wie der Fermatsche sagt, wissen was das Kriterium dafür ist, daß der Satz wahr ist? Und ich kenne freilich Kriterien für die Wahrheit _ähnlicher_ Sätze aber kein Kriterium der Wahrheit dieses Satzes.
 
 ### [Ms-164](/ms-164/#34.2) <span class="fac">[34\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/34.webp)</span>
 
@@ -306,7 +306,7 @@ Erstens, es gibt so etwas wie: einen Satz zu verstehen _glauben_. Und ist Verste
 
 ### [Ms-164](/ms-164/#35.2) <span class="fac">[35\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/35.webp)</span>
 
-<span class="series-number">14</span> Ich werde Dir zeigen, wie es unendlich viele Primzahlen gibt, setzt einen Zustand voraus, in welchem der Satz, daß es unendlich viele Primzahlen gebe für den Andern keine, oder nur die vagste Bedeutung hatte. Es mochte für ihn nur ein Scherz oder ein Paradox sein.
+<span class="series-number">14</span> Ich werde Dir zeigen, wie es unendlich viele Primzahlen gibt, setzt einen Zustand voraus, in welchem der Satz, daß es unendlich viele Primzahlen gebe für den Andern keine, oder nur die vagste Bedeutung hatte. Es mochte für ihn nur ein Scherz oder ein Paradox gewesen sein.
 
 ### [Ms-164](/ms-164/#36.1+37.1) <span class="fac">[36\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/36.webp),[37\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/37.webp)</span>
 
@@ -324,13 +324,13 @@ Ein Sprachspiel
 
 <img class="graphic graphic-inline" src="../graphics/164,37-2.svg" alt="" style="width:4.419em;height:3.962em;vertical-align:-0.230em">  <img class="graphic graphic-inline" src="../graphics/164,37-3.svg" alt="" style="width:4.928em;height:4.494em;vertical-align:-0.230em;margin-right:0.18em">.
 
-Einer sagt dem Andern das Resultat voraus. Der Andre zieht die Pfeile & ist gespannt darauf, wie sie ihn führen werden & er freut sich daran, wie sie ihn endlich zum vorausgesagten Resultat hin führen. Er reagiert _etwa_ ähnlich darauf, wie man auf einen Witz reagiert.
+A sagt dem B das Resultat voraus. Der Andre folgt den Pfeilen mit Spannung, gleichsam neugierig wie sie ihn führen werden & er freut sich daran, wie sie ihn endlich zum vorausgesagten Resultat hin führen. Er reagiert _etwa_ ähnlich darauf, wie man auf einen Witz reagiert.
 
 A mag das Resultat zuvor konstruiert, oder nur erraten haben. B weiß davon nichts & es interessiert ihn nicht.
 
 ### [Ms-164](/ms-164/#38.2+39.1) <span class="fac">[38\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/38.webp),[39\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/39.webp)</span>
 
-Wenn er die Regel auch kannte, so war er ihr doch noch nie _so_ gefolgt. Er _tut_ jetzt etwas _Neues_. Es gibt aber auch eine Neugierde & Überraschung wenn man den Weg schon gegangen ist. So kann man eine Geschichte wieder & wieder lesen, ja sie auswendig wissen & dennoch immer wieder von einer bestimmten Wendung überrascht sein.
+Wenn er die Regel auch kannte, so war er ihr doch noch nie _so_ gefolgt. Er _tut_ jetzt etwas _Neues_. Es gibt aber auch eine Neugierde & Überraschung wenn man den Weg schon gegangen ist. So kann man eine Geschichte wieder & wieder lesen, ja sie auswendig wissen & doch immer wieder von einer bestimmten Wendung überrascht sein.
 
 ### [Ms-164](/ms-164/#39.2+40.1) <span class="fac">[39\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/39.webp),[40\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/40.webp)</span>
 
@@ -346,7 +346,7 @@ weiß ich nicht, wie der Weg, oder die Resultante, ausschauen wird. Ich kenne da
 
 ### [Ms-164](/ms-164/#40.2+41.1) <span class="fac">[40\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/40.webp),[41\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/41.webp)</span>
 
-Warum war es aber dann keine echte Voraussage “wenn Du der Regel folgen wirst, wirst Du dies erzeugen”? Während das gewiß eine echte Vorhersage ist: “wenn Du nach bestem Wissen & Gewissen der Regel folgen wirst, so wirst Du …”. Die Antwort ist: das erste ist keine Voraussage weil ich auch sagen konnte: “wenn Du der Regel folgen wirst, so _mußt_ Du dies erzeugen.” Es ist dann keine Voraussage, wenn der Begriff des _Folgens_ nach der Regel so bestimmt ist, daß das Resultat das Kriterium dafür ist, ob der Regel gefolgt wurde.
+Warum war das aber dann keine echte Voraussage “wenn Du der Regel folgen wirst, wirst Du dies erzeugen”? Während das gewiß eine echte Vorhersage ist: “wenn Du nach bestem Wissen & Gewissen der Regel folgen wirst, so wirst Du …”. Die Antwort ist: das erste ist keine Voraussage weil ich auch sagen konnte: “wenn Du der Regel folgen wirst, so _mußt_ Du dies erzeugen.” Es ist dann keine Voraussage, wenn der Begriff des _Folgens_ nach der Regel so bestimmt ist, daß das Resultat das Kriterium dafür ist, ob der Regel gefolgt wurde.
 
 ### [Ms-164](/ms-164/#42.1) <span class="fac">[42\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/42.webp)</span>
 
@@ -378,7 +378,7 @@ Und dieser Satz ist kein Erfahrungssatz. Aber warum kein Erfahrungssatz? Eine Re
 
 ### [Ms-164](/ms-164/#46.2+47.1) <span class="fac">[46\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/46.webp),[47\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/47.webp)</span>
 
-Und führt <span class="doubt">sie</span> ihn einmal von 4 zu 5, so vielleicht ein andermal von 4 zu 7. Warum ist das unmöglich?
+Und führt die Regel + 1 ihn einmal von 4 zu 5, so vielleicht ein andermal von 4 zu 7. Warum ist das unmöglich?
 
 Es fragt sich, was wir zum Kriterium des Vorgehens nach der Regel nehmen. Ist es z.B. ein Gefühl der Befriedigung, das den Akt des Vorgehens nach der Regel begleitet? Oder eine Intuition (Eingebung) die mir sagt daß ich richtig gegangen bin? Oder sind es gewisse praktische Folgen des Vorgehens, die bestimmen, ob ich wirklich der Regel gefolgt bin? – Dann wäre es möglich, daß 4 + 1 manchmal 5 manchmal etwas anderes ergäbe. Es wäre _denkbar_, d.h.: eine experimentelle Untersuchung würde zeigen, ob 4 + 1 immer 5 ergibt.
 
@@ -392,11 +392,11 @@ Die Wahrheit des Satzes, daß 4 + 1 5 ergibt, ist also, sozusagen, _überbestimm
 
 ### [Ms-164](/ms-164/#48.3+49.1) <span class="fac">[48\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/48.webp),[49\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/49.webp)</span>
 
-Der Satz ruht nun auf einem Fuß mehr, als der Erfahrungssatz der ihm gleich lautet. Er wird zu einer Bestimmung. Und wir können ihn zu einem neuen Sprachspiel verwenden: Wir beurteilen ob einer der Regel richtig oder unrichtig folgt dadurch ob er dies oder ein andres Resultat erhält. Wir können nämlich jetzt in <span class="doubt">anderem</span> Sinne beurteilen, ob jemand der Regel gefolgt ist.
+Der Satz ruht nun auf einem Fuß zuviel um Erfahrungssatz zu sein. Er wird zu einer Bestimmung des Begriffs: ‘die Operation + 1 auf 4 anzuwenden’. Wir können nämlich jetzt in neuem Sinne beurteilen, ob jemand der Regel gefolgt ist.
 
 ### [Ms-164](/ms-164/#49.2+50.1) <span class="fac">[49\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/49.webp),[50\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/50.webp)</span>
 
-4 + 1 = 5 ist daher nun selbst eine Regel nach welcher wir Vorgänge beurteilen. Diese Regel ist das Ergebnis eines <span class="doubt">Vorgangs</span> den wir als <span class="doubt">maßgebend</span> zur Beurteilung anderer Vorgänge ansehen. Dieser Vorgang ist der Beweis der Regel.
+4 + 1 = 5 ist daher nun selbst eine Regel nach welcher wir Vorgänge beurteilen. Diese Regel ist das Ergebnis eines <span class="doubt">Vorgangs</span> den wir als <span class="doubt">maßgebend</span> zur Beurteilung anderer Vorgänge annehmen. Der die Regel begründende Vorgang ist der Beweis der Regel.
 
 ### [Ms-164](/ms-164/#50.2) <span class="fac">[50\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/50.webp)</span>
 
@@ -428,7 +428,7 @@ Ich sage ihm: “So ist es recht” & dieser Ausdruck ist der Träger eines Tone
 
 ### [Ms-164](/ms-164/#52.2) <span class="fac">[52\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/52.webp)</span>
 
-<span class="series-number">18</span> Heißt, was ich sage, daß ‘einer Regel folgen’ undefinierbar ist. Nein. Ich kann es doch auf unzählige Weisen definieren. Nur nützen _uns_ hier diese Definitionen nichts.
+<span class="series-number">18</span> Heißt das, daß ‘einer Regel folgen’ undefinierbar ist. Nein. Ich kann es doch auf unzählige Weisen definieren. Nur nützen mir, in diesen Betrachtungen, die Definitionen nichts.
 
 ### [Ms-164](/ms-164/#53.3+54.1) <span class="fac">[53\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/53.webp),[54\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/54.webp)</span> {.crossed}
 
@@ -456,7 +456,7 @@ zu folgen. Und wieder weiß ich selbst nicht mehr darüber was ich von ihm will,
 
 ### [Ms-164](/ms-164/#56.2) <span class="fac">[56\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/56.webp)</span>
 
-Dabei bestehen wir darauf daß der gleiche Ansatz immer das gleiche Multiplikationsbild im Gefolge hat, also auch das gleiche Resultat. Verschiedene Multiplikationsbilder mit dem gleichen Ansatz erkennen wir nicht an.
+Dabei bestehen wir darauf daß der gleiche Ansatz immer das gleiche Multiplikationsbild im Gefolge hat, also auch das gleiche Resultat. Verschiedene Multiplikationsbilder mit dem gleichen Ansatz weisen wir zurück.
 
 ### [Ms-164](/ms-164/#56.3+57.1) <span class="fac">[56\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/56.webp),[57\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/57.webp)</span>
 
@@ -468,11 +468,11 @@ Ein weiteres Sprachspiel ist dieses: Er wird gefragt “wieviel ist “365 × 42
 
 ### [Ms-164](/ms-164/#57.2) <span class="fac">[57\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/57.webp)</span> {.crossed}
 
-<span class="series-number">21</span> Der Begriff ‘einer Regel folgen’ setzt eine Gepflogenheit voraus. Daher wäre es Unsinn, zu sagen: einmal in der Geschichte der Menschheit sei jemand einer Regel gefolgt. (Habe ein Spiel gespielt, einen Satz ausgesprochen oder einen verstanden; u.s.f.)
+<span class="series-number">21</span> Die Anwendung des Begriffs ‘einer Regel folgen’ setzt eine Gepflogenheit voraus. Daher wäre es Unsinn, zu sagen: einmal in der Geschichte der Welt sei jemand einer Regel gefolgt. (Habe ein Spiel gespielt, eine Rechnung ausgeführt oder einen verstanden; u.s.f.)
 
 ### [Ms-164](/ms-164/#57.3+58.1) <span class="fac">[57\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/57.webp),[58\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/58.webp)</span> {.crossed}
 
-Hier ist nichts schwerer, als sich nicht in Pleonasmen zu verlieren & nur zu sagen, was wirklich etwas beschreibt.
+Hier ist nichts schwerer, als Pleonasmen zu vermeiden & nur zu sagen, was wirklich etwas beschreibt.
 
 ### [Ms-164](/ms-164/#58.2) <span class="fac">[58\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/58.webp)</span>
 
@@ -494,19 +494,19 @@ Es kommt darüber z.B. nicht zu Tätlichkeiten.
 
 ### [Ms-164](/ms-164/#59.5+60.1) <span class="fac">[59\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/59.webp),[60\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/60.webp)</span>
 
-Das ist das Gerüst, von dem aus unsere Sprache wirkt (z.B. eine Beschreibung gibt.)
+Das gehört zu dem Gerüst, von welchem unsere Sprache wirkt (z.B. eine Beschreibung gibt.)
 
 ### [Ms-164](/ms-164/#60.2) <span class="fac">[60\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/60.webp)</span>
 
-<span class="series-number">22</span> Es sagt nun jemand, daß in der Kardinalzahlenreihe, die der Regel “ + 1” gehorcht, welche Regel uns so & so beigebracht wurde, 450 auf 449 folgt. Das ist nun nicht der Erfahrungssatz, daß wir von 449 zu 450 kommen wenn es uns scheint wir hätten die Operation + 1 auf 449 angewandt. Vielmehr ist es die Bestimmung wir haben diese Operation nur dann angewandt wenn das Resultat 450 ist.
+<span class="series-number">22</span> Es sagt nun jemand, daß in der Kardinalzahlenreihe, die der Regel “ + 1” gehorcht, deren Technik uns so & so beigebracht wurde, 450 auf 449 folgt. Das ist nun nicht der Erfahrungssatz, daß wir von 449 zu 450 kommen wenn es uns vorkommt wir hätten die Operation + 1 auf 449 angewandt. Vielmehr ist es die Bestimmung wir haben diese Operation nur dann angewandt wenn das Resultat 450 ist.
 
 ### [Ms-164](/ms-164/#61.1) <span class="fac">[61\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/61.webp)</span>
 
-Wir haben den Erfahrungssatz (<span class="doubt">sozusagen</span>) zur Regel verhärtet. Und es ist nun keine Behauptung die wir durch die Erfahrung prüfen sondern ein Paradigma das zur Darstellung der Erfahrung dient. Mit diesem Paradigma spielen wir nun ein neues Sprachspiel.
+Es ist als hätten wir den Erfahrungssatz (<span class="doubt">sozusagen</span>) zur Regel verhärtet. Und wir haben nun nicht eine Hypothese, die durch die Erfahrung geprüft wird, sondern ein Paradigma womit die Erfahrung verglichen & beurteilt wird. Also eine neue Art von Urteil ein neues Sprachspiel.
 
 ### [Ms-164](/ms-164/#62.1) <span class="fac">[62\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/62.webp)</span>
 
-Ein Urteil nämlich ist “Er hat 25 × 25 <span class="doubt">gerechnet</span> war dabei aufmerksam & gewissenhaft & hat 615 erhalten” & ein anderes “Er hat 25 × 25 gerechnet …, sich aber verrechnet & statt 625 615 herausgebracht”. Aber kommen beide Urteile nicht auf das selbe hinaus?
+Ein Urteil nämlich ist “Er hat 25 × 25 <span class="doubt">gerechnet</span> war dabei aufmerksam & gewissenhaft & hat 615 erhalten” & ein anderes “Er hat 25 × 25 gerechnet …, sich aber verrechnet & statt 625 615 herausgebracht”. Aber kommen beide Urteile nicht zu demselben?
 
 ### [Ms-164](/ms-164/#62.2+63.1) <span class="fac">[62\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/62.webp),[63\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/63.webp)</span>
 
@@ -522,7 +522,7 @@ Ist die Hauptsache nicht die, daß beim _Rechnen_ das Hauptgewicht darauf gelegt
 
 ### [Ms-164](/ms-164/#64.2+65.1) <span class="fac">[64\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/64.webp),[65\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/65.webp)</span>
 
-Die Rechtfertigung des Satzes 25 × 25 = 625 ist natürlich, daß das Multiplizieren von 25 mit 25   625 ergibt. Aber 25 × 25 = 625 ist nicht diese Aussage, sondern die, daß 25 × 25   625 ergeben _soll_.
+Die Rechtfertigung des Satzes 25 × 25 = 625 ist natürlich, daß, wer so & so abgerichtet wurde unter normalen Umständen bei der Multiplikation 25 × 25   625 erhält. Der arithmetische Satz aber sagt nicht _dies_ aus. Er ist sozusagen ein zur Regel verhärteter Erfahrungssatz. Er bestimmt daß der Regel nur dann gefolgt wurde, wenn dies das Resultat des Multiplizierens ist. Er ist also der Kontrolle durch die Erfahrung entzogen dient aber nun als Paradigma dazu die Erfahrung zu beurteilen.
 
 ### [Ms-164](/ms-164/#66.1+67.1) <span class="fac">[66\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/66.webp),[67\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/67.webp)</span>
 
@@ -562,7 +562,7 @@ Wenn ich sage: “ich entscheide spontan”, so heißt das natürlich nicht: ich
 
 ### [Ms-164](/ms-164/#69.3+72.1) <span class="fac">[69\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/69.webp),[72\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/72.webp)</span>
 
-Wir sagen: “Zuerst muß richtig gerechnet sein, dann wird sich zeigen was die Naturbetrachtung ergibt.” Die richtige Rechnung ist, das Schema, wonach die Phänomene beurteilt werden.
+Wir sagen: “Zuerst muß richtig gerechnet sein, dann wird sich zeigen was die Naturbetrachtung ergibt.” Die richtige Rechnung ist, das Schema, mittels welches die Phänomene beurteilt werden.
 
 ### [Ms-164](/ms-164/#72.2+73.1) <span class="fac">[72\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/72.webp),[73\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/73.webp)</span>
 
@@ -588,7 +588,7 @@ Wenn ich Dir ein Stück einer Reihe hinschreibe, daß Du dann _diese_ Gesetzmä�
 
 ### [Ms-164](/ms-164/#77.1) <span class="fac">[77\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/77.webp)</span>
 
-Du sagst also: “Nach der Regel die _ich_ in dieser Folge sehe, geht es _so_ weiter.” Nicht: erfahrungsgemäß! Sondern, das ist eben der Sinn dieser Regel.
+Du sagst also: “Nach der Regel die _ich_ in dieser Folge sehe, geht es _so_ weiter.” Nicht: erfahrungsgemäß! Sondern: das ist eben der Sinn dieser Regel.
 
 ### [Ms-164](/ms-164/#77.2) <span class="fac">[77\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/77.webp)</span>
 
@@ -604,7 +604,7 @@ Nun ich kann es tun. Ich könnte ihr z.B. abwechselnd eine von zwei Interpretati
 
 ### [Ms-164](/ms-164/#78.3) <span class="fac">[78\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/78.webp)</span>
 
-<span class="series-number">27</span> Habe ich einmal eine Regel aufgefaßt, so bin ich nun in meinem Fortschreiten _gebunden_. Aber das heißt natürlich nur, ich bin in meinem _Urteilen_ gebunden darüber, was der Regel gemäß ist, & was nicht.
+<span class="series-number">27</span> Habe ich einmal eine Regel begriffen, so bin ich in dem, was ich weiter tue, gebunden. Aber das heißt natürlich nur, ich bin in meinem _Urteilen_ gebunden darüber, was der Regel gemäß ist, & was nicht.
 
 ### [Ms-164](/ms-164/#78.4+79.1) <span class="fac">[78\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/78.webp),[79\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/79.webp)</span>
 
@@ -620,7 +620,7 @@ Wann sage ich denn, ich sehe die Regel – oder eine Regel – in dieser Folge. 
 
 ### [Ms-164](/ms-164/#80.2+81.1) <span class="fac">[80\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/80.webp),[81\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/81.webp)</span>
 
-<span class="series-number">28</span> Jemand fragt mich: “was ist die Farbe dieser Blume.” Ich antworte: “rot”. – Bist Du absolut sicher? Ja, absolut sicher! Aber konnte ich mich nicht täuschen & die falsche Farbe “rot” nennen? Nein. Die Sicherheit mit der ich die Farbe “rot” benenne ist die Starrheit des Maßstabs, ist die Starrheit von der ich ausgehe. Sie ist in meiner Beschreibung nicht in Zweifel zu ziehen. Dies charakterisiert eben, was wir beschreiben nennen. (Ich kann natürlich auch hier ein Versprechen annehmen, aber nichts anderes.)
+<span class="series-number">28</span> Jemand fragt mich: “was ist die Farbe dieser Blume.” Ich antworte: “rot”. – Bist Du absolut sicher? Ja, absolut sicher! Aber konnte ich mich nicht täuschen & die falsche Farbe “rot” nennen? Nein. Die Sicherheit mit der ich die Farbe “rot” benenne ist die Starrheit meines Maßstabs, ist die Starrheit von der ich ausgehe. Sie ist bei meiner Beschreibung nicht in Zweifel zu ziehen. Dies charakterisiert eben, was wir beschreiben nennen. (Ich kann natürlich auch hier ein Versprechen annehmen, aber nichts anderes.)
 
 ### [Ms-164](/ms-164/#81.2) <span class="fac">[81\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/81.webp)</span>
 
@@ -636,7 +636,7 @@ Ist 25² = 625 eine Erfahrungstatsache? Du möchtest sagen: “Nein”. – Waru
 
 ### [Ms-164](/ms-164/#83.1) <span class="fac">[83\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/83.webp)</span>
 
-<span class="series-number">29</span> Wenn wir die Multiplikation ausführen, so legen wir ein Gesetz nieder. Was ist aber der Unterschied zwischen dem Gesetz & dem Erfahrungssatz: daß wir dieses Gesetz geben?
+<span class="series-number">29</span> Wenn wir die Multiplikation ausführen, so geben wir ein Gesetz. Was ist aber der Unterschied zwischen dem Gesetz & dem Erfahrungssatz: daß wir dieses Gesetz geben?
 
 ### [Ms-164](/ms-164/#83.2+84.1) <span class="fac">[83\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/83.webp),[84\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/84.webp)</span> {.crossed}
 
@@ -644,7 +644,7 @@ Wenn man mich die Regel gelehrt hat, das Ornament
 
 ![](../graphics/164,83.svg)
 
-zu wiederholen & man sagt mir nun “gehe so weiter!”: wie weiß ich, was ich das nächste mal zu tun habe? – Nun ich tue es mit Sicherheit, ich werde es auch zu verteidigen wissen. Nämlich bis zu einem gewissen Punkt. Wenn das keine Verteidigung sein soll, dann gibt es keine.
+zu wiederholen & man sagt mir nun “gehe so weiter!”: wie weiß ich, was ich das nächste mal zu tun habe? – Nun ich tue es mit Sicherheit, ich werde es auch zu verteidigen wissen‒ ‒ Nämlich bis zu einem gewissen Punkt. Wenn das keine Verteidigung sein soll, dann gibt es keine.
 
 ### [Ms-164](/ms-164/#84.2) <span class="fac">[84\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/84.webp)</span>
 
@@ -672,15 +672,15 @@ Könnte ich sagen: “Sieh da, wenn ich dem Befehl folge ziehe ich diese Linie�
 
 ### [Ms-164](/ms-164/#85.4+86.1) <span class="fac">[85\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/85.webp),[86\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/86.webp)</span>
 
-Kann ich sagen: “Erfahrung lehrt mich: wenn ich die Regel _so_ auffasse, daß ich dann _das_ tun muß.”? Man kann es nicht sagen wenn ich das So-Auffassen & So-Fortsetzen als Eins betrachte.
+Kann ich sagen: “Erfahrung lehrt mich: wenn ich die Regel _so_ auffasse, daß ich dann _so_ fortsetzen muß.”? Man kann es nicht sagen wenn ich das So-Auffassen & So-Fortsetzen in Eins zusammenziehe.
 
 ### [Ms-164](/ms-164/#86.2) <span class="fac">[86\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/86.webp)</span>
 
-Einer Transformationsregel folgen ist nicht problematischer als der Regel folgen: “schreibe immer wieder das Gleiche”. Denn die Transformation ist eine Art der Identität.
+Einer Transformationsregel folgen ist nicht problematischer als der Regel folgen: “schreibe immer wieder das Gleiche”. Denn die Transformation ist eine Art der Gleichheit.
 
 ### [Ms-164](/ms-164/#86.3+87.1) <span class="fac">[86\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/86.webp),[87\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/87.webp)</span>
 
-<span class="series-number">30</span> Man könnte doch fragen: Wenn alle Menschen, die so erzogen sind ohnehin _so_ rechnen, oder sich doch wenigstens auf _diese_ Rechnung als die richtige einigen; wozu braucht man das _Gesetz_?
+<span class="series-number">30</span> Man könnte doch fragen: Wenn alle Menschen, die so erzogen sind ohnehin _so_ rechnen, oder sich doch mindestens auf _diese_ Rechnung als die richtige einigen; wozu braucht man das _Gesetz_?
 
 ### [Ms-164](/ms-164/#87.2) <span class="fac">[87\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/87.webp)</span>
 
@@ -696,7 +696,7 @@ Könnte man sagen: “Beim Rechnen kommen Dir die Regeln unerbittlich vor; Du f�
 
 ### [Ms-164](/ms-164/#88.3+89.1) <span class="fac">[88\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/88.webp),[89\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/89.webp)</span>
 
-“Wie ich die Regel sehe, verlangt sie _das_.” Es hängt nicht davon ab, ob ich so, oder so gestimmt bin.
+“Wie ich die Regel sehe, ist _das_, was sie verlangt.” Es hängt nicht davon ab, ob ich so, oder so gestimmt bin.
 
 ### [Ms-164](/ms-164/#89.2) <span class="fac">[89\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/89.webp)</span>
 
@@ -712,7 +712,7 @@ Angenommen er befiehlt mir der Regel zu folgen & ich fürchte mich ihm nicht zu 
 
 ### [Ms-164](/ms-164/#90.3+91.1+92.1) <span class="fac">[90\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/90.webp),[91\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/91.webp),[92\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/92.webp)</span>
 
-<span class="series-number">31</span> Wie weit kann man die Funktion der Sprache beschreiben? Wer eine Sprache nicht beherrscht, den kann ich zu ihrer Beherrschung abrichten. Wer sie beherrscht, dem kann ich die Art & Weise der Abrichtung in die Erinnerung rufen, oder beschreiben; zu einem besonderen Zweck; indem ich also schon die Technik des Beschreibens verwende. Wie weit kann man die Funktion der Regel beschreiben? Wer noch keine beherrscht den kann ich nur abrichten. Aber wie kann ich mir selbst das Wie der Regel erklären? Das Schwere ist hier nicht bis auf den Grund zu graben, sondern den Grund, der vor uns liegt, als Grund zu erkennen.
+<span class="series-number">31</span> Wie weit kann man die Funktion der Sprache beschreiben? Wer eine Sprache nicht beherrscht, den kann ich zu ihrer Beherrschung abrichten. Wer sie beherrscht, dem kann ich die Art & Weise der Abrichtung in die Erinnerung rufen, oder beschreiben; zu einem besonderen Zweck; indem ich also schon eine Technik der Sprache verwende. Wie weit kann man die Funktion der Regel beschreiben? Wer noch keine beherrscht den kann ich nur abrichten. Aber wie kann ich mir selbst das Wie der Regel erklären? Das Schwere ist hier nicht bis auf den Grund zu graben, sondern den Grund, der vor uns liegt, als Grund zu erkennen.
 
 ### [Ms-164](/ms-164/#92.2) <span class="fac">[92\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/92.webp)</span>
 
@@ -724,7 +724,7 @@ Unsere Krankheit ist die, erklären zu wollen.
 
 ### [Ms-164](/ms-164/#92.4) <span class="fac">[92\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/92.webp)</span>
 
-“Wenn Du die Regel verstehst, ist Dir die Route vorgezeichnet.”
+“Wenn Du die Regel inne hast, ist Dir die Route vorgezeichnet.”
 
 ### [Ms-164](/ms-164/#93.1) <span class="fac">[93\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/93.webp)</span>
 
@@ -756,7 +756,7 @@ Ein Spiel, eine Sprache, eine Regel, ist eine Institution.
 
 ### [Ms-164](/ms-164/#96.2+97.1+98.1) <span class="fac">[96\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/96.webp),[97\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/97.webp),[98\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/98.webp)</span>
 
-<span class="series-number">33</span> Aber könnten wir uns nicht denken, daß jemand ohne jede Abrichtung sich beim Anblick einer Rechenaufgabe in dem Seelenzustand befindet, der normalerweise nur das Resultat von Abrichtung & Übung ist? So daß _er_ also wüßte, er könne rechnen, obwohl er nie gerechnet hat. (Man könnte also scheint es sagen: die Abrichtung wäre nur Geschichte, & nur erfahrungsgemäß zur Hervorbringung des Wissens notwendig.) – Aber wenn er nun im Zustand jener Gewißheit ist und dann falsch multipliziert. Was soll er selbst nun sagen? Und nehmen wir an er multiplizierte dann einmal richtig, einmal wieder ganz falsch. – Die Abrichtung kann freilich als bloße Geschichte vernachlässigt werden wenn er nun stets richtig multipliziert. Aber rechnen _können_ heißt für die Andern sowie auch für ihn selbst: richtig rechnen.
+<span class="series-number">33</span> Aber könnten wir uns nicht denken, daß jemand ohne jede Abrichtung sich beim Anblick einer Rechenaufgabe in dem Seelenzustand befindet, der normalerweise nur das Resultat von Abrichtung & Übung ist? So daß _er_ also wüßte, er könne rechnen, obwohl er nie gerechnet hat. (Man könnte also scheint es sagen: die Abrichtung wäre nur Geschichte, & nur erfahrungsgemäß zur Hervorbringung des Wissens notwendig.) – Aber wenn er nun im Zustand jener Gewißheit ist und dann falsch multipliziert. Was soll er selbst nun sagen? Und nehmen wir an er multiplizierte dann einmal richtig, einmal wieder ganz falsch. – Die Abrichtung kann freilich als bloße Geschichte vernachlässigt werden wenn er jetzt stets richtig multipliziert. Aber, daß er rechnen _kann_ zeigt er nicht nur den Andern, sondern auch sich selbst dadurch daß er richtig _rechnet_.
 
 ### [Ms-164](/ms-164/#98.2) <span class="fac">[98\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/98.webp)</span>
 
@@ -776,11 +776,11 @@ Das ist eine sehr schwierige Erkenntnis.
 
 ### [Ms-164](/ms-164/#99.3+100.1+101.1) <span class="fac">[99\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/99.webp),[100\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/100.webp),[101\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/101.webp)</span>
 
-Denken wir: ein Gott erschaffe eine Welt ganz wie die unsere in diesem Augenblick ist . Die Menschen gingen ihren verschiedenen Beschäftigungen nach & sprächen genau so wie wir es tun. Einige von ihnen z.B. treiben Mathematik. Fünf Minuten nachdem Gott diese Welt erschaffen hat zerstört er sie wieder. Minuten an. Einer dieser Leute tut genau das was ein Mathematiker in England tut, der gerade eine Berechnung macht. – Sollen wir sagen, dieser zwei Minuten-Mensch rechne? Könnten wir uns nicht z.B. eine Vergangenheit & eine Zukunft zu diesen zwei Minuten denken, die uns die Vorgänge ganz anders benennen ließe.
+Denken wir uns ein Gott erschaffe in einem Augenblick in der Mitte der Wüste ein Land das zwei Minuten lang existiert & das genaue Abbild eines Teiles von England ist mit alldem was in zwei Minuten da vorgeht. Die Menschen ganz wie die in England gehen ihren verschiedenen Beschäftigungen nach. Kinder sitzen in der Schule. Einige Leute treiben Mathematik. Sehen wir nun die Tätigkeit irgend eines Menschen während dieser zwei Minuten an. Einer dieser Leute tut genau das was ein Mathematiker in England tut, der gerade eine Berechnung macht. – Sollen wir sagen, dieser zwei Minuten-Mensch rechne? Könnten wir uns nicht z.B. eine Vergangenheit & eine Fortsetzung zu diesen zwei Minuten denken, die uns die Vorgänge ganz anders benennen ließe.
 
 ### [Ms-164](/ms-164/#101.2+102.1) <span class="fac">[101\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/101.webp),[102\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/102.webp)</span>
 
-Angenommen diese Wesen sprächen nicht Englisch sondern verständigten sich anscheinend in einer Sprache die es auf der Erde nicht gibt. Welchen Grund hätten wir, zu sagen, sie sprächen eine Sprache? Und doch, _könnte_ man nicht, was sie tun, auch so auffassen?
+Angenommen diese Wesen sprächen nicht Englisch sondern verständigten sich anscheinend in einer Sprache die wir nicht kennen. Welchen Grund hätten wir, zu sagen, sie sprächen eine Sprache? Und doch, _könnte_ man nicht, was sie tun, auch so auffassen?
 
 ### [Ms-164](/ms-164/#102.2) <span class="fac">[102\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/102.webp)</span>
 
@@ -800,7 +800,7 @@ nicht so
 
 ![](../graphics/164,104-2.svg)
 
-sondern anders aussieht? Nun ist es vorstellbar daß die Parallele zu a nicht wie a’ sondern anders gerichtet aussieht? D.h.: ist es möglich, daß ich nicht a’ sondern einen andern gerichteten Pfeil als Parallele mit a anschaue? Nun, ich könnte mir z.B. denken daß ich den parallelen Pfeil irgendwie perspektivisch sehe & daher
+sondern anders aussieht? Nun ist es vorstellbar daß die Parallele zu a nicht wie a’ sondern anders gerichtet aussieht? D.h.: ist es vorstellbar, daß ich nicht a’ sondern einen andern gerichteten Pfeil als Parallele mit a anschaue? Nun, ich könnte mir z.B. denken daß ich den parallelen Pfeil irgendwie perspektivisch sehe & daher
 
 ↗ ↑
 
@@ -808,7 +808,7 @@ parallele Pfeile nenne; & daß es mir nicht auffällt, daß ich eine andere Ansc
 
 ### [Ms-164](/ms-164/#106.1) <span class="fac">[106\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/106.webp)</span>
 
-<span class="series-number">36</span> Was ist das für ein Satz: “das Wort ‘OBEN’ hat vier Buchstaben”? Ist es ein Erfahrungssatz?
+<span class="series-number">36</span> Was ist das für ein Satz: “das Wort ‘OBEN’ hat vier Laute”? Ist es ein Erfahrungssatz?
 
 ### [Ms-164](/ms-164/#106.2) <span class="fac">[106\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/106.webp)</span>
 
@@ -816,7 +816,7 @@ Ehe wir die Buchstaben gezählt haben wissen wir es nicht.
 
 ### [Ms-164](/ms-164/#106.3+107.1) <span class="fac">[106\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/106.webp),[107\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/107.webp)</span>
 
-Wer die Buchstaben des Worts ‘OBEN’ zählt, um zu erfahren wieviele Buchstaben die so klingende Lautreihe hat tut ganz dasselbe wie der, welcher zählt um zu erfahren wieviele Buchstaben das dort & dort aufgeschriebene Wort hat. Der Erstere tut also etwas was auch ein Experiment sein könnte. Und das könnte der Grund sein, den Satz “‘OBEN’ habe 4 Buchstaben”, synthetisch a priori zu nennen.
+Wer die Buchstaben des Worts ‘OBEN’ zählt, um zu erfahren wieviele Laute die so klingende Lautreihe hat tut ganz dasselbe wie der, welcher zählt um zu erfahren wieviele Buchstaben das dort & dort aufgeschriebene Wort hat. Der Erstere tut also etwas was auch ein Experiment sein könnte. Und das könnte der Grund sein, den Satz “‘OBEN’ habe 4 Buchstaben”, synthetisch a priori zu nennen.
 
 ### [Ms-164](/ms-164/#107.2) <span class="fac">[107\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/107.webp)</span>
 
@@ -828,11 +828,11 @@ Ist Zählen ein Experiment? Es _kann_ eins sein.
 
 ### [Ms-164](/ms-164/#107.4+108.1+109.1) <span class="fac">[107\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/107.webp),[108\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/108.webp),[109\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/109.webp)</span>
 
-Denke Dir ein Sprachspiel in dem einer die Laute von Wörtern zu zählen hat. Es könnte nun sein, daß ein Wort scheinbar immer den gleichen Klang hätte aber wenn wir seine Laute zählen so kommen wir bei verschiedenen Anlässen zu verschiedenen Zahlen. Es könnte z.B. sein daß uns ein Wort in verschiedenen Zusammenhängen gleich zu lauten schien (gleichsam durch eine akustische Täuschung), aber beim zählen der Laute ergäbe sich eine Verschiedenheit. In einem solchen Falle werden wir etwa die Laute eines Wortes bei verschiedenen Anlässen immer wieder zählen & dies wird etwa eine Art Experiment sein. Anderseits kann es aber sein daß wir die Laute von Wörtern ein für allemal zählen eine Rechnung machen & das Resultat dieser Zählung verwenden. Der resultierende Satz wird im ersten Fall zeitlich, im zweiten unzeitlich sein.
+Denke Dir ein Sprachspiel in dem einer die Laute von Wörtern zu zählen hat. Es könnte nun sein, daß ein Wort scheinbar immer den gleichen Klang hätte aber wenn wir seine Laute zählen so kommen wir bei verschiedenen Anlässen zu verschiedenen Zahlen. Es könnte z.B. sein daß uns ein Wort in verschiedenen Zusammenhängen gleich zu lauten schien (gleichsam durch eine akustische Täuschung), aber beim zählen der Laute ergäbe sich die Verschiedenheit. In einem solchen Falle werden wir etwa die Laute eines Wortes bei verschiedenen Anlässen immer wieder zählen & dies wird etwa eine Art Experiment sein. Anderseits kann es aber sein daß wir die Laute von Wörtern ein für allemal zählen eine Rechnung machen & das Resultat dieser Zählung verwenden. Der resultierende Satz wird im ersten Fall zeitlich, im zweiten unzeitlich sein.
 
 ### [Ms-164](/ms-164/#109.2+110.1) <span class="fac">[109\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/109.webp),[110\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/110.webp)</span>
 
-Wenn ich die Laute des Wortes ‘Dädalus’ zähle so kann ich Verschiedenes als das Ergebnis betrachten:
+Wenn ich die Laute des Wortes ‘Dädalus’ zähle so kann ich Zweierlei als das Ergebnis betrachten:
 
 1\) Das Wort, welches dort steht oder so aussieht oder jetzt ausgesprochen wurde oder etc. hat 7 Laute.
 
@@ -840,7 +840,7 @@ Wenn ich die Laute des Wortes ‘Dädalus’ zähle so kann ich Verschiedenes al
 
 ### [Ms-164](/ms-164/#110.2) <span class="fac">[110\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/110.webp)</span>
 
-Das _Zählen_ ist in beiden Fällen _gleich_. Nur, was wir damit <span class="doubt">tun</span>, ist verschieden.
+Das _Zählen_ ist in beiden Fällen _das Gleiche_. Nur, was wir damit erreichen, ist verschieden.
 
 ### [Ms-164](/ms-164/#110.3+111.1) <span class="fac">[110\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/110.webp),[111\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/111.webp)</span>
 
@@ -864,7 +864,7 @@ Nun sage ich Einem: “Zähl die Laute in diesen Wörtern & schreib die Zahl zu 
 
 ### [Ms-164](/ms-164/#113.1) <span class="fac">[113\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/113.webp)</span>
 
-Zu sagen: “Das Wort … hat … Laute – & das ist zeitlos wahr” ist eine Bestimmung über die Identität des Begriffs ‘das Wort …’. Daher die Zeitlosigkeit.
+Zu sagen: “Das Wort … hat … Laute – im zeitlosen Sinne” ist eine Bestimmung über die Identität des Begriffs ‘das Wort …’. Daher die Zeitlosigkeit.
 
 ### [Ms-164](/ms-164/#113.2) <span class="fac">[113\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/113.webp)</span>
 
@@ -907,7 +907,7 @@ Wie kann mir das Wort “Platte” anzeigen, was ich zu tun habe, da ich doch je
 
 ### [Ms-164](/ms-164/#116.2) <span class="fac">[116\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/116.webp)</span>
 
-Wie kann ich einer Regel folgen, da doch, was immer ich tue, als ein Folgen ausgelegt werden kann?
+Wie kann ich einer Regel folgen, da doch, was immer ich tue, als ein Folgen gedeutet werden kann?
 
 ### [Ms-164](/ms-164/#116.3) <span class="fac">[116\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/116.webp)</span>
 
@@ -915,7 +915,7 @@ Was muß ich wissen, um dem Befehl folgen zu können? Gibt es ein _Wissen_, das 
 
 ### [Ms-164](/ms-164/#117.1+118.1) <span class="fac">[117\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/117.webp),[118\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/118.webp)</span> {.crossed}
 
-Wie konnte denn der Regel im Unterricht eine Deutung gegeben werden die zur <span class="doubt">so & so vielten</span> Stufe hinaufreicht? Und wenn diese Stufe in der Erklärung nicht genannt wurde, wie können wir denn übereinstimmen darüber was auf dieser Stufe zu geschehen hat, da doch, was immer geschieht mit der Regel & den Beispielen in Einklang gebracht werden kann. Es ist also, sagst Du, über diese Stufen nichts gesagt worden.
+Wie konnte denn der Regel im Unterricht eine Deutung gegeben werden die zu einer beliebigen Stufe hinaufreicht? Und wenn diese Stufe in der Erklärung nicht genannt wurde, wie können wir denn übereinstimmen darüber was auf dieser Stufe zu geschehen hat, da doch, was immer geschieht mit der Regel & den Beispielen in Einklang gebracht werden kann. Es ist also, sagst Du, über diese Stufen nichts bestimmt worden.
 
 ### [Ms-164](/ms-164/#118.2) <span class="fac">[118\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/118.webp)</span> {.crossed}
 
@@ -923,11 +923,11 @@ Das Deuten hat ein Ende.
 
 ### [Ms-164](/ms-164/#118.3+119.1) <span class="fac">[118\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/118.webp),[119\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/119.webp)</span> {.crossed}
 
-<span class="series-number">39</span> Es ist wahr alles ließe sich irgendwie rechtfertigen. Aber das Phänomen der Sprache beruht auf der Übereinstimmung im Handeln . Es ist von der größten Wichtigkeit daß wir alle, oder die ungeheure Mehrzahl in gewissen Dingen übereinstimmen. Ich kann z.B. ganz sicher sein, daß die Farbe dieses Gegenstandes von den aller meisten Menschen die ihn sehen ‘grün’ genannt wird.
+<span class="series-number">39</span> Es ist wahr alles ließe sich irgendwie rechtfertigen. Aber das Phänomen der Sprache beruht auf der Regelmäßigkeit, auf der Übereinstimmung im Handeln. Hier ist es von der größten Wichtigkeit daß wir alle, oder die ungeheure Mehrzahl in gewissen Dingen übereinstimmen. Ich kann z.B. ganz sicher sein, daß die Farbe dieses Gegenstandes von den aller meisten Menschen die ihn sehen ‘grün’ genannt wird.
 
 ### [Ms-164](/ms-164/#119.2+120.1) <span class="fac">[119\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/119.webp),[120\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/120.webp)</span>
 
-Es wäre denkbar daß Menschen verschiedener Stämme Sprachen besäßen, die alle den gleichen Wortschatz hätten, aber die Bedeutungen der Worte wären verschieden. Das Wort das bei einem Stamm grün bedeutet, bedeute in der andern gleich & in der dritten Tisch etc. Ja wir könnten uns auch denken, daß die gleichen Sätze, nur mit gänzlich anderem Sinn von den Stämmen gebraucht würden. Nun, ich würde in diesem Fall nicht sagen, daß sie die gleiche Sprache sprächen.
+Es wäre denkbar daß Menschen verschiedener Stämme Sprachen besäßen, die alle den gleichen Wortschatz hätten, aber die Bedeutungen der Worte wären verschieden. Das Wort das bei einem Stamm grün bedeutet, bedeute in der andern gleich & in der dritten Tisch etc. Ja wir könnten uns auch denken, daß die gleichen Sätze, nur mit gänzlich anderem Sinn von den Stämmen gebraucht würden. Nun, ich würde in diesem Fall nicht sagen, daß sie die gleiche Sprache redeten.
 
 ### [Ms-164](/ms-164/#120.2+121.1) <span class="fac">[120\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/120.webp),[121\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/121.webp)</span> {.crossed}
 
@@ -965,7 +965,7 @@ Aber wenn er nun gar Π entwickelte! (Ich meine ohne einen allgemeinen Regelausd
 
 ### [Ms-164](/ms-164/#124.3) <span class="fac">[124\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/124.webp)</span>
 
-Nur in einer Praxis kann ein Wort Bedeutung haben.
+Nur in der Praxis einer Sprache kann ein Wort Bedeutung haben.
 
 ### [Ms-164](/ms-164/#124.4+125.1) <span class="fac">[124\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/124.webp),[125\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/125.webp)</span>
 
@@ -993,11 +993,11 @@ Unter was für Umständen würden wir sagen: durch das Hinschreiben einer solche
 
 ### [Ms-164](/ms-164/#126.3+127.1+128.1) <span class="fac">[126\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/126.webp),[127\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/127.webp),[128\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/128.webp)</span>
 
-Wenn von zwei Schimpansen der eine einmal die Figur ∣– –∣ in den Lehmboden ritzte & ein anderer darauf die Reihe ∣– –∣∣– –∣ etc. so hätte der erste nicht eine Regel gegeben & der zweite ihr gefolgt, _was immer_ auch dabei im Verstand der beiden vorginge. Beobachtete man aber z.B. das Phänomen einer Art von Unterricht; eines Vormachens & Nachmachens; geglückter & mißglückter Versuche; von Belohnung & Strafe u. dergl.; & würde am Ende der so Abgerichtete Figuren, die er bis dahin nicht gesehen hatte, wie im ersten Beispiel aneinanderreihen, so würden wir wohl sagen der eine Schimpanse schreibe Regeln die der andre befolge.
+Wenn von zwei Schimpansen der eine einmal die Figur ∣– –∣ in den Lehmboden ritzte & ein anderer darauf die Reihe ∣– –∣∣– –∣ etc. so hätte der erste nicht eine Regel gegeben & der zweite ihr gefolgt, _was immer_ auch dabei in der Seele der beiden vorginge. Beobachtete man aber z.B. das Phänomen einer Art von Unterricht; eines Vormachens & Nachahmens; geglückter & mißglückter Versuche; von Belohnung & Strafe u. dergl.; & würde am Ende der so Abgerichtete Figuren, die er bis dahin nicht gesehen hatte, wie im ersten Beispiel aneinanderreihen, so würden wir wohl sagen der eine Schimpanse schreibe Regeln die der andre befolge.
 
 ### [Ms-164](/ms-164/#128.2) <span class="fac">[128\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/128.webp)</span> {.crossed}
 
-<span class="series-number">43</span> Wie aber, wenn sich schon beim ersten Male der eine Schimpanse _vorgenommen_ hätte diesen Vorgang zu wiederholen den andern zu unterrichten? Nur in einer bestehenden Technik des Handelns, Sprechens, Denkens, kann Einer sich etwas vornehmen. (Dies ist ein grammatischer Satz.)
+<span class="series-number">43</span> Wie aber, wenn sich schon beim ersten Male der eine Schimpanse _vorgenommen_ hätte diesen Vorgang zu wiederholen den andern zu unterrichten? Nur in einer bestehenden Technik des Handelns, Sprechens, Denkens, kann Einer sich etwas vornehmen. (Dieses ‘kann’ ist das grammatische.)
 
 ### [Ms-164](/ms-164/#128.3+129.1) <span class="fac">[128\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/128.webp),[129\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/129.webp)</span> {.crossed}
 
@@ -1005,7 +1005,7 @@ Es ist möglich daß ich heute ein Kartenspiel erfinde, das aber nie gespielt wi
 
 ### [Ms-164](/ms-164/#129.2+130.1) <span class="fac">[129\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/129.webp),[130\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/130.webp)</span> {.crossed}
 
-So kann man auch nicht sagen, ein einziges Mal in der Geschichte der Menschheit sei jemand einem Wegweiser gefolgt. Wohl aber: ein einziges Mal etc. sei Einer parallel mit einem Brett gegangen. Und jene erste Unmöglichkeit ist wieder keine psychologische.
+So kann man auch nicht sagen, ein einziges Mal in der Geschichte der Menschheit sei Einer einem Wegweiser gefolgt. Wohl aber: ein einziges Mal etc. sei Einer mit einer Latte parallel gegangen. Und jene erste Unmöglichkeit ist wieder keine psychologische.
 
 ### [Ms-164](/ms-164/#130.2) <span class="fac">[130\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/130.webp)</span> {.crossed}
 
@@ -1053,7 +1053,7 @@ Was sollten wir nun sagen? Wir _könnten_ sagen: “sie scheinen einer Regel zu 
 
 ### [Ms-164](/ms-164/#137.3+138.1) <span class="fac">[137\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/137.webp),[138\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/138.webp)</span>
 
-Der Unterricht im Handeln nach der Regel läßt sich beschreiben, ohne Verwendung des Wortes ‘u.s.w.’. Wohl aber wird in dieser Beschreibung eine Geste ein Tonfall ein Zeichen die der Lehrer beim Unterricht in bestimmter Weise gebraucht & die die Schüler nachahmen beschrieben werden. Es kann auch die Wirkung dieser Ausdrücke beschrieben werden, wieder ohne Zuhilfenahme des ‘u.s.w.’, also finit. Die Wirkung des ‘u.s.w.’ wird sein, Übereinstimmung zu erzeugen über den Unterricht hinaus. Es wird also so bewirkt daß wir Alle oder fast Alle gleich zählen & gleich rechnen.
+Der Unterricht im Handeln nach der Regel läßt sich beschreiben, ohne Verwendung des Wortes ‘u.s.w.’. Wohl aber kann in dieser Beschreibung eine Geste ein Tonfall ein Zeichen die der Lehrer beim Unterricht in bestimmter Weise gebraucht & die die Schüler nachahmen beschrieben werden. Es kann auch die Wirkung dieser Ausdrücke beschrieben werden, wieder ohne Zuhilfenahme des ‘u.s.w.’, also finit. Die Wirkung des ‘u.s.w.’ wird sein, Übereinstimmung zu erzeugen über den Unterricht hinaus. Es wird also so bewirkt daß wir Alle oder fast Alle gleich zählen & gleich rechnen.
 
 ### [Ms-164](/ms-164/#138.2+139.1) <span class="fac">[138\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/138.webp),[139\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/139.webp)</span>
 
@@ -1089,7 +1089,7 @@ Könnten zwei Menschen miteinander Handel treiben?
 
 ### [Ms-164](/ms-164/#141.2) <span class="fac">[141\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/141.webp)</span>
 
-Was herauskommen _muß_ ist eine Grundlage, die ich nicht antaste.
+Was herauskommen _muß_ ist eine Urteilsgrundlage, die ich nicht antaste.
 
 ### [Ms-164](/ms-164/#141.3+142.1) <span class="fac">[141\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/141.webp),[142\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/142.webp)</span>
 
@@ -1097,7 +1097,7 @@ Bei welcher Gelegenheit wird man sagen: “wenn Du der Regel folgst _muß_ das h
 
 ### [Ms-164](/ms-164/#142.2+143.1) <span class="fac">[142\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/142.webp),[143\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/143.webp)</span>
 
-<span class="series-number">47</span> “Ich weiß doch bei jedem Schritt absolut, was ich zu tun habe; was die Regel von mir fordert. Die Regel, wie ich sie auffasse. Ich denke nicht hin & her. Das Bild der Regel macht es klar, wie das Bild der Reihe fortzusetzen ist. Ich weiß doch bei jedem Schritt, was ich zu tun habe. Ich sehe es ganz klar vor mir. Es mag langweilig sein, aber es ist kein Zweifel, was ich zu tun habe.” Woher diese Sicherheit? Aber warum frage ich dies? Ist es nicht genug, daß diese Sicherheit existiert. Wozu brauche ich noch eine Quelle für sie? (Und _Ursachen_ für sie kann ich ja angeben.)
+<span class="series-number">47</span> “Ich weiß doch bei jedem Schritt absolut, was ich zu tun habe; was die Regel von mir fordert. Die Regel, wie ich sie auffasse. I don't reason. Das Bild der Regel macht es klar, wie das Bild der Reihe fortzusetzen ist. Ich weiß doch bei jedem Schritt, was ich zu tun habe. Ich sehe es ganz klar vor mir. Es mag langweilig sein, aber es ist kein Zweifel, was ich zu tun habe.” Woher diese Sicherheit? Aber warum frage ich dies? Ist es nicht genug, daß diese Sicherheit existiert. Wozu soll ich noch eine Quelle für sie suchen? (Und _Ursachen_ für sie kann ich ja angeben.)
 
 ### [Ms-164](/ms-164/#144.1) <span class="fac">[144\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/144.webp)</span> {.crossed}
 
@@ -1117,7 +1117,7 @@ Aber es ist merkwürdig, daß ich die Bedeutung der Regel dabei nicht verliere. 
 
 ### [Ms-164](/ms-164/#146.1) <span class="fac">[146\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/146.webp)</span>
 
-Die Sprache ist eben ein Phänomen des menschlichen Benehmens.
+Die Sprache ist eben ein Phänomen des menschlichen Lebens.
 
 ### [Ms-164](/ms-164/#146.2) <span class="fac">[146\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/146.webp)</span>
 
@@ -1149,4 +1149,4 @@ Aber das logische “muß” ist ein Bestandteil der Sätze der Logik & diese si
 
 ### [Ms-164](/ms-164/#151.2) <span class="fac">[151\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/151.webp)</span> {.crossed}
 
-Die Übereinstimmung der Menschen die der Logik wesentlich ist, ist nicht eine Übereinstimmung in den _Meinungen_. geschweige denn von Meinungen über die <span class="doubt">Fragen</span> der Logik.
+Die Übereinstimmung der Menschen die eine Voraussetzung des Phänomens der Logik ist, ist nicht eine Übereinstimmung in den _Meinungen_. geschweige denn von Meinungen über die <span class="doubt">Fragen</span> der Logik.

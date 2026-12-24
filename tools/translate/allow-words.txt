@@ -374,7 +374,7 @@ Ms-109.md:23.2+24.1+25.1 halt
 Ms-109.md:249.5 bccbda
 Ms-109.md:26.3 genre
 Ms-109.md:26.4 meinong
-Ms-109.md:261.2+262.1 geistiger psychischer vorgang
+Ms-109.md:261.2+262.1 geistiger psychischer vorgang seelischer
 Ms-109.md:263.2 sets
 Ms-109.md:28.2+29.1+30.1 äterni
 Ms-109.md:282.4 lalala
@@ -419,7 +419,7 @@ Ms-110.md:67.2 court
 Ms-110.md:68.2 court
 Ms-110.md:69.4 foreshadowing
 Ms-110.md:86.5+87.1 morbus
-Ms-110.md:87.6+88.1 silence
+Ms-110.md:87.6+88.1 silence silent
 Ms-110.md:94.4 ogden
 Ms-111.md:10.4+11.1 napol
 Ms-111.md:107.2 napol
@@ -828,7 +828,7 @@ Ts-211.md:685.2+686.1 nonfn
 Ts-211.md:689.2+690.1 klamank volksmärchen
 Ts-211.md:701.3 suite
 Ts-211.md:704.3+705.1 specious
-Ts-211.md:708.3+709.1+710.1 kohinoor
+Ts-211.md:708.3+709.1+710.1 kohinoor legion
 Ts-211.md:72.2+73.1 boltzmann nolens volens
 Ts-211.md:725.4 fermat
 Ts-211.md:739.2+740.1+741.1 kreis
@@ -916,7 +916,7 @@ Ts-213.md:36r.5 schwach woche
 Ts-213.md:469r.1 minima visibilia
 Ts-213.md:730r.2+731r.1 dame
 Ts-214b1.md:11.3 type
-Ts-214b1.md:5.2+6.1+7.1 kohinoor
+Ts-214b1.md:5.2+6.1+7.1 kohinoor legion
 Ts-215b.md:14.1+15.1+16.1 baron endlos unendlich
 Ts-215c.md:1.2 chasse malheurs
 Ms-115.md:142.2+143.1 pack
@@ -1249,7 +1249,7 @@ Ms-142.md:148.2+149.1 nichts
 Ts-220.md:120.2+121.1 nichts
 Ts-239.md:120.2+121.1 nichts
 # Original English surrounding “Ausdruck” in Ms-150.
-Ms-150.md:41.3 accompanied melody modulation tempted vocal
+Ms-150.md:41.3 accompanied melody modulation tempted vocal seduced
 # Original English following the German heading in the lecture notes.
 Ms-139a.md:9v.1+10r.2 ethical goodness implies judged judgements judgment judgments realm tempted valuable wondering
 # Preserve the reading of the name in the question about Julia Lestrange.
@@ -1264,7 +1264,7 @@ Ts-212.md:XVII-124-7.1+XVII-124-8.1 könig
 Ts-212.md:XIX-136-7.1 dame
 # Augustine’s Latin in the earlier drafts of §1, with each draft’s own wording.
 Ts-220.md:I.2+II.1 actu affectionem aliquam animi aperiebatur autem ceterorumque corporis faciendisve fiunt gentium habendis homines indicante majores membrorum motu naturalibus nutu oculorum omnium petendis quae rejiciendis sonitu tamquam velle verbis vocis vultu
-Ms-142.md:1.2 aliquam
+Ms-142.md:1.2 aliquam actu affectionem animi aperiebatur autem ceterorumque corporis faciendisve fiunt gentium habendis homines indicante majores membrorum motu naturalibus nutu oculorum omnium petendis quae rejiciendis sonitu tamquam velle verbis vocis vultu
 Ts-239.md:1.1+2.1 actu affectionem aliquam animi aperiebatur autem ceterorumque corporis fiunt fugiendisve gentium habendis homines indicante ipsi majores membrorum motu naturalibus nutu oculorum omnium petendis quae rejiciendis sonitu tamquam velle verbis vocis vultu
 # Preserve the German example with a gloss, as in Ts-227a:24a.1.
 Ts-228.md:145.5+146.1 bescheiden
@@ -1310,3 +1310,42 @@ Ts-227b.md:86.4+85a.1 insert
 
 # Ms-152, p. 7 gives the reverse writing “Lese nie nib hci.” as an example. Its first word is part of the reversal.
 Ms-152.md:7.2+8.1+9.1 lese
+
+# German and Latin words that the shown reading discusses or quotes.
+Ms-142.md:137.1+138.1 verbum
+Ts-220.md:109.2+110.1 verbum
+Ms-124.md:266.2+267.1 selbst
+Ms-138.md:28b.4 movens primum
+
+# English words (or words shared with English) in the shown German reading, and remarks
+# that Wittgenstein wrote in English.
+Ms-107.md:191.2 cancel
+Ms-107.md:266.6 wonder
+Ms-109.md:148.1 instances
+Ms-110.md:233.1 bead
+Ms-113.md:53v.2 confound
+Ms-154.md:85r.2 suite
+Ts-211.md:438.2 troubles
+Ts-212.md:XVII-121-4.2 troubles
+Ts-213.md:629r.1 troubles
+Ms-148.md:34r.4 flavour
+Ms-115.md:157.3 operator
+Ms-152.md:15.2 vegetation
+Ms-152.md:93.1 neat
+Ms-183.md:222.2+223.1 reluctantly
+Ms-119.md:94.2+95.1 aloofness
+Ts-222.md:137.2+138.1.2 focus
+Ts-226.md:38.5+39.1+39.2 atlas
+Ts-226.md:40.4+41.1+41.2 court
+Ts-226.md:67.4 involved treatment
+Ms-121.md:39r.2 patterns
+Ms-163.md:13r.3 prestige
+Ms-163.md:70r.1+70v.1 outcome
+Ms-166.md:24v.2+25r.1+25v.1+26r.1+26v.1 peasant
+Ms-125.md:48v.2 success
+Ms-127.md:181.2+182.1+183.1 outfit
+Ms-128.md:24.4+25.1 reenact
+Ms-135.md:48v.3 department
+Ms-137.md:16a.5+16b.1 mickey
+Ms-138.md:9a.5 bluntly
+Ms-172.md:15.6+16.1 superlative

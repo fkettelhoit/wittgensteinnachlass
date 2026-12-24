@@ -28,15 +28,15 @@ Negation und Disjunktion, möchten wir sagen, hat mit dem Wesen des Satzes zu tu
 
 ### [Ts-213](/ts-213/#113v.1) <span class="fac">[113v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/113v.webp)</span>
 
-Woher – möchte ich fragen – die allgemeine Zeitlichkeit der Sätze?
+Woher – möchte ich fragen – die Allgemeinheit der Zeitlichkeit der Erfahrungssätze?
 
 ### [Ts-213](/ts-213/#113v.2) <span class="fac">[113v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/113v.webp)</span>
 
-Konnte man auch so fragen: “Woher kommt es daß man alle Erfahrungstatsachen mit dem was eine Uhr zeigt in Verbindung bringen kann?”?
+Konnte man auch so fragen: “Wie kommt es daß man alle Erfahrungstatsachen mit dem was eine Uhr zeigt in Verbindung bringen kann?”?
 
 ### [Ts-213](/ts-213/#114r.5) <span class="fac">[114r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/114r.webp)</span>
 
-Jene zweifache Art der Allgemeinheit wäre so seltsam, wie wenn von zwei Regeln eines Spiels, die beide gleich ausnahmslos gelten, die eine als die fundamentalere angesprochen würde. Als könnte man also <span class="doubt">fragen</span>, ob der König oder das Schachbrett für das Schachspiel essentieller wäre. Welches von beiden das Wesentlichere, welches das Zufälligere wäre.
+Jene zweifache Art der Allgemeinheit wäre so seltsam, wie wenn von zwei Regeln eines Spiels, die beide gleich ausnahmslos gelten, die eine als die fundamentalere angesprochen würde. Als könnte man also <span class="doubt">darüber reden</span>, ob der König oder das Schachbrett für das Schachspiel essentieller wäre. Welches von beiden das Wesentlichere, welches das Zufälligere wäre.
 
 ### [Ts-213](/ts-213/#115r.1) <span class="fac">[115r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/115r.webp)</span> {.crossed}
 

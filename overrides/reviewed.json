@@ -440,6 +440,11 @@
     "english": "c638f7a5297ef2f5982d2d9584866ccf2cef6ff70eb08a278409fc3a07182a81"
   },
   {
+    "document": "Ms-305.md",
+    "german": "3dbada685f3674ca5512ac7a1f136388ede416db1f2128d5c27764575909405c",
+    "english": "859b0d17d0b92b6100b5982fa2c4816e9c61e1e1f6b613545de62a3b340a89fb"
+  },
+  {
     "document": "Ts-201a1.md",
     "german": "9b33797829909def9215b18cddf3db6ff7d8ce48ba592c0cb73255e7553c9a51",
     "english": "eaa8182492305a7838d6d88e1ca58a43a1d7037d1aeaad5f09b2167dd41fc62e"
@@ -708,6 +713,11 @@
     "document": "Ts-302.md",
     "german": "74948857927900d9dc8a06de466771aeac9be2b8949318603114be0365554ac9",
     "english": "0ee3dacc2a8bde7d8a62fd4818fb4483871243a3ebc69780c5f34108d42130b1"
+  },
+  {
+    "document": "Ts-303.md",
+    "german": "89b321258b3f0ef17ee6f7b260ceca7906b267a74ceac7bda804e64ac34f1ba4",
+    "english": "f64c445cd275cee63d7d869411518abf00aeb76b1157dbce741ab3be146e7d7c"
   },
   {
     "document": "Ts-304.md",

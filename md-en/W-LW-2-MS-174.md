@@ -18,13 +18,13 @@ Pretending is not such a simple concept as being in pain.
 
 ### [Ms-174](/ms-174/#1r.4) <span class="fac">[1r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/1r.webp)</span>
 
-Consider that you must _teach_ the child the _concept_. So you must teach it the game of evidence.
+Consider that you must _teach_ the child the _concept_. So you must impart the game of evidence to it.
 
 ### [Ms-174](/ms-174/#2r.3) <span class="fac">[2r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/2r.webp)</span>
 
 24.04.1950
 
-The fact that our evidence only makes the experience of another probable does not lead us very far; but the fact that this difficult-to-describe pattern of experience is an important piece of evidence for us does.
+The fact that our evidence only makes the experience of another probable does not lead us very far; but the fact that this difficult-to-describe pattern of experiences is an important piece of evidence for us does.
 
 ### [Ms-174](/ms-174/#2r.4+2v.1) <span class="fac">[2r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/2r.webp),[2v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/2v.webp)</span>
 
@@ -40,11 +40,11 @@ What do we take note of in life? – “‥‥Then he smiled.” – that can be
 
 ### [Ms-174](/ms-174/#3r.1) <span class="fac">[3r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/3r.webp)</span>
 
-But does the astronomer who calculates a lunar eclipse say that of course one cannot _know_ the future? We say it when we feel uncertain about the future. The farmer says it with regard to the weather; but the carpenter does not (say) that one cannot know whether his chairs might not collapse.
+But does the astronomer who calculates a lunar eclipse say that of course one cannot _know_ the future? We express ourselves like this when we feel uncertain about the future. The farmer says it about the weather; but the carpenter does not (say) that one cannot know whether his chairs might not collapse.
 
 ### [Ms-174](/ms-174/#3r.2+3v.1) <span class="fac">[3r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/3r.webp),[3v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/3v.webp)</span>
 
-“I know that he was pleased to see me.” _What_ do I know? What are the consequences of this fact? I feel secure in my relationship with him. But is that knowledge? What is the difference between suspecting & knowing that he was pleased? If I know it, I will assert it without any signs of doubt; & others will understand this statement. Well, it does have certain practical consequences; something can be inferred from it if need be, but that seems to be only its shadow. What is of interest about his inner state of joy?
+“I know that he was pleased to see me.” _What_ do I know? What are the consequences of this fact? I feel secure in my dealings with him. But is that knowledge? What is the difference between suspecting & knowing that he was pleased? If I know it, I will state it without any signs of doubt; & others will understand this statement. Well, it does have certain practical consequences; something can be inferred from it if need be, but that seems to be only its shadow. What is of interest about his inner state of joy?
 
 ### [Ms-174](/ms-174/#3v.2) <span class="fac">[3v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/3v.webp)</span>
 
@@ -56,7 +56,7 @@ What difference does it make if I first believe that he was pleased & then reali
 
 ### [Ms-174](/ms-174/#3v.4) <span class="fac">[3v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/3v.webp)</span>
 
-We would like to project everything into what is inner in him. _This_, we would say, is what it is all about. For in this way we avoid the difficulty of describing the _field_ of the sentence.
+We would like to project everything into what is inner in him. _This_, we would say, is what it is all about. For in this way we avoid the difficulty of giving an account of the _field_ of the statement.
 
 ### [Ms-174](/ms-174/#3v.5) <span class="fac">[3v\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/3v.webp)</span>
 
@@ -96,7 +96,7 @@ But if “I know that he was pleased” _certainly does not_ mean: I know that h
 
 ### [Ms-174](/ms-174/#5r.3) <span class="fac">[5r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/5r.webp)</span>
 
-For indeed, <span class="doubt">if necessary</span>, one could even replace the inner smile with an outer one, & the question of its _meaning_ would (still) <span class="doubt">remain</span>.
+For indeed, under special circumstances, one could even replace the inner smile with an outer one as well, & the question of its _meaning_ would (still) remain unanswered.
 
 ### [Ms-174](/ms-174/#5v.1) <span class="fac">[5v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/5v.webp)</span>
 
@@ -104,11 +104,11 @@ For indeed, <span class="doubt">if necessary</span>, one could even replace the 
 
 ### [Ms-174](/ms-174/#5v.3+6r.1) <span class="fac">[5v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/5v.webp),[6r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/6r.webp)</span>
 
-But is it because it has different consequences that it matters to me that the other person is genuinely pleased to see me? I feel good because _this_ person (with _this_ past, etc.) behaves _in this way_. And that ‘_in this way_’ is, of course, a very complicated pattern.
+But is it because it has special consequences that it matters to me that the other person is genuinely pleased to see me? I feel good because _this_ person (with _this_ past, etc.) behaves _in this way_. And that ‘_in this way_’ is, of course, a very complicated pattern.
 
 ### [Ms-174](/ms-174/#6r.2) <span class="fac">[6r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/6r.webp)</span>
 
-If one does not want to _solve_ philosophical problems, why not stop occupying oneself with them? For to solve them means to change one’s point of view, the old way of thinking. And if you do not want to do that, then you should call the problems unsolvable.
+If one does not want to _solve_ philosophical problems, why not stop occupying oneself with them? For to solve them means to change one’s point of view, the old way of thinking. And if you do not want to do that, then you should regard the problems as unsolvable.
 
 ### [Ms-174](/ms-174/#6r.3+6v.1) <span class="fac">[6r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/6r.webp),[6v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/6v.webp)</span>
 
@@ -116,7 +116,7 @@ It is always presupposed that the one who is smiling _is_ a human being, not jus
 
 ### [Ms-174](/ms-174/#6v.2) <span class="fac">[6v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/6v.webp)</span>
 
-The ‘inner’ is an illusion. That is to say: the whole complex of ideas that this suggests is like a painted curtain drawn in front of the actual application of the words.
+The ‘inner’ is an illusion. That is to say: the whole complex of ideas that is alluded to by this is like a painted curtain drawn in front of the scene of the actual use of words.
 
 ### [Ms-174](/ms-174/#6v.3+7r.1) <span class="fac">[6v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/6v.webp),[7r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/7r.webp)</span>
 
@@ -128,11 +128,11 @@ Isn't it true that what I can ‘be sure’ of, I can also ‘know’?
 
 ### [Ms-174](/ms-174/#7r.3) <span class="fac">[7r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/7r.webp)</span>
 
-Wouldn’t it be ridiculous if a lawyer in the courtroom said that the boy couldn’t _know_ that so-and-so was angry, because anger is something inner? – Then one also couldn’t know whether hanging is a punishment.
+Wouldn’t it be ridiculous if a lawyer in the courtroom said that the boy couldn’t _know_ that someone was angry, because anger is something inner? – Then one also couldn’t know whether hanging is a punishment.
 
 ### [Ms-174](/ms-174/#7r.4) <span class="fac">[7r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/7r.webp)</span>
 
-Whoever says “_that_ one cannot know” makes a distinction between language-games. He says: In _such_ language-games there is knowledge, in _such_ ones there is not. And with that he limits the concept of ‘knowledge’.
+Whoever says “_that_ one cannot know” makes a difference between language-games. He says: In _such_ language-games there is knowledge, in _such_ ones there is not. And with that he limits the concept of ‘knowledge’.
 
 ### [Ms-174](/ms-174/#7v.1) <span class="fac">[7v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/7v.webp)</span>
 
@@ -140,7 +140,7 @@ This restriction could be useful if it emphasized an important difference that o
 
 ### [Ms-174](/ms-174/#8r.2) <span class="fac">[8r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/8r.webp)</span>
 
-But isn't mathematical certainty greater than any physical certainty, & all the more so than the certainty about what the other person is feeling?
+But isn't mathematical certitude greater than any physical certainty, & all the more so than the certainty about what the other person is feeling?
 
 ### [Ms-174](/ms-174/#8v.1) <span class="fac">[8v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/8v.webp)</span>
 
@@ -152,7 +152,7 @@ In mathematics, certain evidence that can be clearly specified leaves no room fo
 
 ### [Ms-174](/ms-174/#8v.3+9r.1) <span class="fac">[8v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/8v.webp),[9r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/9r.webp)</span>
 
-If one says that one never knows whether the other person actually felt that way, then not because he may in reality have felt differently, but because, as it were, even God cannot _know_ that he felt that way.
+If one says that one never knows whether the other person actually felt that way, then not because he may in reality have felt differently, but because, as it were, even God cannot _know_ that the person felt that way.
 
 ### [Ms-174](/ms-174/#9r.2+9v.1) <span class="fac">[9r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/9r.webp),[9v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/9v.webp)</span>
 
@@ -160,19 +160,19 @@ For example, I am convinced that my friend was pleased to see me. But now, while
 
 ### [Ms-174](/ms-174/#9v.2) <span class="fac">[9v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/9v.webp)</span>
 
-There is a ‘why’ for which the answer does not allow predictions. This is the case, for example, with animistic explanations. Many of Freud’s explanations, or Goethe’s in the Theory of Colours, are of this kind. The explanation <span class="doubt">gives</span> us an analogy. And now the phenomenon is no longer isolated, but connected with others.
+There is a ‘why’ for which the answer does not allow predictions. This is the case, for example, with animistic explanations. Many of Freud’s explanations, or Goethe’s in the Theory of Colours, are of this kind. The explanation presents us with an analogy. And now the phenomenon is no longer alone, it is linked with others, & we feel reassured.
 
 ### [Ms-174](/ms-174/#9v.3+10r.1) <span class="fac">[9v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/9v.webp),[10r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/10r.webp)</span>
 
-When someone ‘feigns friendship & finally shows or confesses his true feelings’, we usually don’t think of doubting this confession & saying, here too, that we can’t know what is really going on in him. Rather, _certainty_ now seems to have been achieved.
+When someone ‘feigns friendship & finally shows or confesses his true feelings’, we usually don’t think of doubting this evidence & saying, here too, that we can’t know what is really going on in him. Rather, _certainty_ now seems to have been achieved.
 
 ### [Ms-174](/ms-174/#10r.2) <span class="fac">[10r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/10r.webp)</span>
 
-This is important: I may know, from certain signs & my knowledge of a person, that he is pleased, etc. But I cannot describe my observations to a third person &, if he trusts them, thereby convince him of the genuineness of that pleasure, etc.
+This is important: I may know, from certain signs & my knowledge of a person, that this person is pleased, etc. But I cannot describe my observations to a third person &, if he trusts them, thereby convince him of the genuineness of that pleasure, etc.
 
 ### [Ms-174](/ms-174/#10r.3) <span class="fac">[10r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/10r.webp)</span>
 
-One says of an expression of feeling, “It looks genuine.” And what sense would that have if there were not _convincing_ criteria of genuineness? One cannot say, “It seems genuine,” if one cannot also say, “It _is_ genuine.”
+One says of an expression of feeling, “It looks genuine.” And what sense would that have if there were not _convincing_ criteria of genuineness? “It seems genuine” only makes sense if there is such a thing as “It is genuine”.
 
 ### [Ms-174](/ms-174/#10v.2) <span class="fac">[10v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/10v.webp)</span>
 
@@ -228,7 +228,7 @@ Russell's example: “I know that the current Prime Minister is bald”; the one
 
 ### [Ms-174](/ms-174/#13r.3) <span class="fac">[13r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/13r.webp)</span>
 
-“I _know_ that it is so” is indeed an expression of my complete certainty, but something besides my certainty follows from it.
+“I _know_ that it is so” is indeed an expression of my complete certainty, but something other than that I am certain follows from it.
 
 ### [Ms-174](/ms-174/#13r.4) <span class="fac">[13r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/13r.webp)</span>
 
@@ -244,7 +244,7 @@ We are not focusing on the fact that one cannot _know_ what another experiences,
 
 ### [Ms-174](/ms-174/#14r.2) <span class="fac">[14r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/14r.webp)</span>
 
-It is important, for example, that one must ‘_know_’ a person in order to be able to judge what significance to attach to an expression of feeling on his part, & that one nevertheless cannot describe what it is about him that one knows. Equally important is that one cannot say in what the essential observable consequences of an inner state consist. If he was really pleased, for example, what is to be expected of him, & what is not? There are, of course, such characteristic consequences, but they cannot be described in the same way as the reactions that characterize the state of a physical object.
+It is important, for example, that one must ‘_know_’ a person in order to be able to judge what significance belongs to an expression of feeling on his part, & that one nevertheless cannot describe what it is about him that one knows. Equally important is that one cannot say in what the essential observable consequences of an inner state consist. If he was really pleased, for example, what is to be expected of him, & what is not? There are, of course, such characteristic consequences, but they cannot be described in the same way as the reactions that characterize the state of a physical object.
 
 ### [Ms-174](/ms-174/#14v.1) <span class="fac">[14v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/14v.webp)</span>
 

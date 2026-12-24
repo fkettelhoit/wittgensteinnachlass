@@ -28,7 +28,7 @@ Negation and disjunction, we want to say, have to do with the essence of the pro
 
 ### [Ts-213](/ts-213/#113v.1) <span class="fac">[113v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/113v.webp)</span>
 
-Whence – I should like to ask – the general temporality of sentences?
+Whence – I should like to ask – the generality of the temporality of empirical propositions?
 
 ### [Ts-213](/ts-213/#113v.2) <span class="fac">[113v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/113v.webp)</span>
 
@@ -36,7 +36,7 @@ Could one also ask: “How is it that one can connect all empirical facts with w
 
 ### [Ts-213](/ts-213/#114r.5) <span class="fac">[114r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/114r.webp)</span>
 
-These two kinds of generality would be as strange as if, of two rules of a game that both apply equally without exception, one were called the more fundamental. As though one could <span class="doubt">ask</span> whether the king or the chessboard was more essential to chess. Which of the two was more essential, which more accidental.
+These two kinds of generality would be as strange as if, of two rules of a game that both apply equally without exception, one were called the more fundamental. As though one could <span class="doubt">talk about</span> whether the king or the chessboard was more essential to chess. Which of the two was more essential, which more accidental.
 
 ### [Ts-213](/ts-213/#115r.1) <span class="fac">[115r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/115r.webp)</span> {.crossed}
 

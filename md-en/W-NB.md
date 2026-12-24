@@ -16,7 +16,7 @@ Logic must take care of itself.
 
 ### [Ms-101](/ms-101/#8r.5+9r.1) <span class="fac">[8r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/8r.webp),[9r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/9r.webp)</span>
 
-φ(x) If syntactic rules for functions can be laid down _at all_, then the whole theory of things, properties, etc. is superfluous. It is also exceedingly striking that there is no mention of this theory either in the “Grundgesetze” or in the “Principia Mathematica”. Once again: for logic must take care of itself. A _possible_ sign must also be able to signify. Everything that is possible at all is also legitimate. Let us recall the explanation of why “Socrates is Plato” is nonsensical. Namely, because _we_ have not made an arbitrary determination, but _not_ because the sign in itself is in any way illegitimate!
+φ(x) If syntactic rules for functions can be laid down _at all_, then the whole theory of things, properties, etc. is superfluous. It is also exceedingly striking that there is no mention of this theory either in the “Grundgesetze” or in the “Principia Mathematica”. Once again: for logic must take care of itself. A _possible_ sign must also be able to signify. Everything that is possible at all is also permissible. Let us recall the explanation of why “Socrates is Plato” is nonsensical. Namely, because _we_ have not made an arbitrary determination, but _not_ because the sign in itself is in any way illegitimate!
 
 ### [Ms-101](/ms-101/#12r.2+13r.1) <span class="fac">[12r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/12r.webp),[13r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/13r.webp)</span>
 
@@ -1699,7 +1699,7 @@ In the proposition the name represents the object.
 
 A metre rule does not say that an object to be measured is a metre long.
 
-Not even if we know that it is to be used to measure _one particular_ object.
+Not even if we know that it is to be used to measure this _particular_ object.
 
 ### [Ms-102](/ms-102/#59r.3) <span class="fac">[59r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/59r.webp)</span>
 
@@ -2413,7 +2413,7 @@ I had long been aware that I could write a book, “What Kind of World I Found.�
 
 ### [Ms-102](/ms-102/#102r.4+103r.1) <span class="fac">[102r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/102r.webp),[103r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/103r.webp)</span>
 
-Do we not have just that feeling of a simple relation which we always have in mind as the chief ground for the existence of “simple objects” – do we not have this very same feeling when we think of the relation between a name & a complex object?
+Do we not have just that feeling of a simple relation which we always have in mind as the chief ground for the assumption of “simple objects” – do we not have this very same feeling when we think of the relation between a name & a complex object?
 
 ### [Ms-102](/ms-102/#103r.2) <span class="fac">[103r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/103r.webp)</span>
 
@@ -3883,7 +3883,7 @@ Can there be ethics if there is no living being apart from me?
 
 ### [Ms-103](/ms-103/#38r.1) <span class="fac">[38r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/38r.webp)</span>
 
-If ethics is to be something fundamental, yes!
+If ethics is to be something fundamental: yes!
 
 ### [Ms-103](/ms-103/#38r.2) <span class="fac">[38r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/38r.webp)</span>
 

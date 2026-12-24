@@ -34,7 +34,7 @@
 
 ### [Ms-176](/ms-176/#2v.2+3r.1) <span class="fac">[2v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/2v.webp),[3r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/3r.webp)</span>
 
-<span class="series-number">7</span> [There is more or less bluish (or yellowish) green &] given a yellow-green (or blue-green), there is the task of mixing a less yellowish (or bluish) green, or of selecting one from a number of colour samples. However, a less yellowish one is not a bluish green (and vice versa), & there is also the task of choosing, or mixing, a green that is neither yellowish nor bluish. I say “or mixing”, because a green does not become both greenish & yellowish simply by being produced by some kind of mixture of yellow & blue.
+<span class="series-number">7</span> Given a yellow-green (or blue-green), there is the task of mixing a less yellowish (or bluish) green – or of selecting one from a number of colour samples. However, a less yellowish one is not a bluish green (and vice versa), & there is also the task of choosing, or mixing, a green that is neither yellowish nor bluish. I say “or mixing”, because a green does not become both greenish & yellowish simply by being produced by some kind of mixture of yellow & blue.
 
 ### [Ms-176](/ms-176/#3r.2) <span class="fac">[3r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/3r.webp)</span>
 
@@ -46,7 +46,7 @@
 
 ### [Ms-176](/ms-176/#3v.2+4r.1) <span class="fac">[3v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/3v.webp),[4r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/4r.webp)</span>
 
-<span class="series-number">10</span> Ask someone who has learnt, given a shade of colour, to find or mix one that is more yellowish, more whitish, more reddish, etc., someone, therefore, who knows the concept of an intermediate colour, to show us (now) a reddish green. He may simply not understand this command & react, say, as if he had been asked, after a regular quadrilateral, pentagon, hexagon, to show us a regular monogon. But what if, without hesitation, he were to point to a colour sample (say, a blackish brown, as we would describe it)?
+<span class="series-number">10</span> Ask someone who has learnt, given a shade of colour, to find or mix one that is more yellowish, more whitish, more reddish, etc., someone, therefore, who knows the concept of an intermediate colour, to show us (now) a reddish green. He may simply not understand this command & react, say, as if he had been asked, after a regular quadrilateral, pentagon, hexagon, to show us a regular monogon. But what if, without hesitation, he were to point to a colour sample (say, a blackish brown, as we would call it)?
 
 ### [Ms-176](/ms-176/#4r.2+4v.1) <span class="fac">[4r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/4r.webp),[4v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/4v.webp)</span>
 
@@ -62,7 +62,7 @@
 
 ### [Ms-176](/ms-176/#5r.2) <span class="fac">[5r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/5r.webp)</span>
 
-<span class="series-number">14</span> But even if there were people for whom it would be natural to use the word “reddish-green” or “yellowish-blue” in a consistent way, & who in doing so might also reveal abilities that we do not have, we would still not be compelled to acknowledge that they see _colours_ that we do not see. After all, there is no <span class="doubt">generally</span> accepted criterion for what a colour is, unless it is one of our colours.
+<span class="series-number">14</span> But even if there were people for whom it would be natural to use the expression “reddish-green” or “yellowish-blue” consistently, & who in doing so might also reveal abilities that we lack, we would still not be compelled to acknowledge that they see _colours_ that we do not see. After all, there is no <span class="doubt">generally</span> accepted criterion for what a colour is, unless it is one of our colours.
 
 ### [Ms-176](/ms-176/#5v.1) <span class="fac">[5v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/5v.webp)</span>
 
@@ -82,7 +82,7 @@
 
 ### [Ms-176](/ms-176/#6r.3+6v.1) <span class="fac">[6r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/6r.webp),[6v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/6v.webp)</span>
 
-<span class="series-number">19</span> How is it that something transparent can be green, but not white? Transparency & reflection only exist in the depth dimension of a visual image. The impression of the transparent medium is that something lies _behind_ the medium. Complete uniformity of colour in the visual image cannot be transparent.
+<span class="series-number">19</span> How is it that something transparent can be green, but not white? Transparency & reflection only exist in the depth dimension of the visual image. The impression of the transparent medium is that something lies _behind_ the medium. Complete uniformity of colour in the visual image cannot be transparent.
 
 ### [Ms-176](/ms-176/#6v.2+7r.1) <span class="fac">[6v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/6v.webp),[7r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/7r.webp)</span>
 
@@ -98,7 +98,7 @@
 
 ### [Ms-176](/ms-176/#7v.2) <span class="fac">[7v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/7v.webp)</span>
 
-<span class="series-number">23</span> “One cannot imagine white water, etc.” That is, one cannot describe (e.g., paint) what something white and clear would look like, & that means that one does not know what description, what representation these words demand of us.
+<span class="series-number">23</span> “One cannot imagine white water, etc.” That is, one cannot describe (e.g., paint) what something white and clear would look like, & that means: that one does not know what description, what representation these words demand of us.
 
 ### [Ms-176](/ms-176/#7v.3+8r.1) <span class="fac">[7v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/7v.webp),[8r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/8r.webp)</span>
 
@@ -108,11 +108,11 @@
 
 <span class="series-number">25</span> In the cinema, one can sometimes see the events in the film as if they were behind the surface of the screen, but the screen is transparent, like a glass panel. The glass would take away the colour of the things & only allow white, grey, & black to pass through.
 
-(Here we are not speaking in a physical sense, but rather considering white & black as colours just like green & red.) – One could therefore think that we are imagining a glass that would be called white & transparent. And yet, we are not inclined to call it that: Does the analogy with a transparent green panel, for example, break down somewhere?
+(Here we are not doing physics, but rather considering white & black as colours just like green & red.) – One could therefore think that we are imagining a glass panel that would be called white & transparent. And yet, we are not inclined to call it that: Does the analogy with a transparent green panel, for example, break down somewhere?
 
 ### [Ms-176](/ms-176/#8v.2) <span class="fac">[8v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/8v.webp)</span>
 
-<span class="series-number">26</span> We might say of a green panel that it gives the things behind it a green tint; so above all to something _white_.
+<span class="series-number">26</span> We might say of a green panel that it gives the things behind it a green tint; so above all to the white behind it.
 
 ### [Ms-176](/ms-176/#8v.3) <span class="fac">[8v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/8v.webp)</span>
 
@@ -120,19 +120,19 @@
 
 ### [Ms-176](/ms-176/#9r.1) <span class="fac">[9r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/9r.webp)</span>
 
-<span class="series-number">28</span> Would one say that my fictional glass panel in the cinema gives the things behind it a white tint?
+<span class="series-number">28</span> Would one say that the fictional glass panel in the cinema gives the things behind it a white tint?
 
 ### [Ms-176](/ms-176/#9r.2) <span class="fac">[9r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/9r.webp)</span>
 
-<span class="series-number">29</span> Construct from the rule for the appearance of the transparent & coloured, which you derive from the transparent green, red, etc., the appearance of the transparent white! Why does it not work?
+<span class="series-number">29</span> Construct from the rule for the appearance of the transparent coloured, which you derive from the transparent green, red, etc., the appearance of the transparent white! Why does it not work?
 
 ### [Ms-176](/ms-176/#9r.3) <span class="fac">[9r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/9r.webp)</span>
 
-<span class="series-number">30</span> Every coloured medium darkens what is seen through it; it absorbs light: Should my white glass also darken? And the thicker it is, the more? So it would actually be a dark glass!
+<span class="series-number">30</span> Every coloured medium darkens what is seen through it; it absorbs light: Should my white glass also darken? And the thicker it is, the more? So it would indeed be a dark glass!
 
 ### [Ms-176](/ms-176/#9v.1) <span class="fac">[9v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/9v.webp)</span>
 
-<span class="series-number">31</span> _Why_ can one not imagine white transparent glass, even if there is no such thing in reality? Where does the analogy with transparent coloured glass fail?
+<span class="series-number">31</span> _Why_ can one not imagine transparent white glass, even if there is no such thing in reality? Where does the analogy with coloured transparent glass fail?
 
 ### [Ms-176](/ms-176/#9v.2) <span class="fac">[9v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/9v.webp)</span>
 
@@ -140,7 +140,7 @@
 
 ### [Ms-176](/ms-176/#10r.1) <span class="fac">[10r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/10r.webp)</span>
 
-<span class="series-number">33</span> One speaks of the ‘colour of gold’ & does not mean yellow. “Gold-coloured” is the property of a surface that shines or shimmers.
+<span class="series-number">33</span> One speaks of the ‘colour of gold’ & does not mean yellow. “Gold-coloured” is the property of an outer surface that shines or shimmers.
 
 ### [Ms-176](/ms-176/#10r.2) <span class="fac">[10r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/10r.webp)</span>
 
@@ -184,7 +184,7 @@
 
 ### [Ms-176](/ms-176/#11r.4+11v.1) <span class="fac">[11r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/11r.webp),[11v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/11v.webp)</span>
 
-<span class="series-number">44</span> One speaks of a ‘black’ mirror. But when it reflects, it does make things look darker, though it does not itself look black, & what is seen through it does not appear ‘dirty’, but ‘deep’.
+<span class="series-number">44</span> One speaks of a ‘black’ mirror. But where it reflects, it does make things look darker, though it does not itself look black, & what is seen through it does not appear ‘dirty’, but ‘deep’.
 
 ### [Ms-176](/ms-176/#11v.2) <span class="fac">[11v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/11v.webp)</span>
 
@@ -192,7 +192,7 @@
 
 ### [Ms-176](/ms-176/#11v.3+12r.1) <span class="fac">[11v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/11v.webp),[12r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/12r.webp)</span>
 
-<span class="series-number">46</span> And it is not enough to say that the word “white” is simply used for the appearance of surfaces. It could be that we have two words for “green”: one only for green surfaces, the other for green transparent objects. So the question remains: why is there no colour word corresponding to the word “white” for something transparent?
+<span class="series-number">46</span> And it is not enough to say that the word “white” is simply used for the appearance of surfaces. It could be that we have two words for “green”: one only for green surfaces, the other for green-transparent objects. So the question remains: why is there no colour word corresponding to the word “white” for something transparent?
 
 ### [Ms-176](/ms-176/#12r.2) <span class="fac">[12r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/12r.webp)</span>
 
@@ -200,19 +200,19 @@
 
 ### [Ms-176](/ms-176/#12r.3) <span class="fac">[12r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/12r.webp)</span>
 
-<span class="series-number">48</span> One might not want to call a white highlight “white”, & call only what appears to the eye as the colour of a surface “white”.
+<span class="series-number">48</span> One might not want to call a white gleam “white”, & call only what one sees as the colour of a surface “white”.
 
 ### [Ms-176](/ms-176/#12r.4+12v.1) <span class="fac">[12r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/12r.webp),[12v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/12v.webp)</span>
 
-<span class="series-number">49</span> Of two spots in my surroundings, which I, in one sense, _see_ as having the same colour, I can, in another sense, see one as white, the other as grey. In one context, this colour is white for me in poor lighting, in another, grey in good lighting. These are sentences about the concepts ‘white’ & ‘grey’.
+<span class="series-number">49</span> Of two spots in my surroundings, which I, in one sense, _see_ as having the same colour, one can, in another sense, appear to me as white, the other as grey. In one context, this colour is white for me in poor lighting, in another, grey in good lighting. These are sentences about the concepts ‘white’ & ‘grey’.
 
 ### [Ms-176](/ms-176/#12v.2) <span class="fac">[12v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/12v.webp)</span>
 
-<span class="series-number">50</span> The bucket standing in front of me is painted a glossy white; it would be absurd to call it “grey” or to say “I am actually seeing a light grey.” But it has a white highlight that is much brighter than the rest of the surface, & this is partly in the light, partly in the shadow, without appearing to be of a different colour. (To _appear_, not just to _be_.)
+<span class="series-number">50</span> The bucket standing in front of me is painted a glossy white; it would be absurd to call it “grey” or to say “I am actually seeing a light grey.” But it has a white highlight that is much brighter than the rest of the surface, & this is partly turned towards the light, partly away from it, without appearing to be of a different colour. (To _appear_, not just to _be_.)
 
 ### [Ms-176](/ms-176/#12v.3+13r.1) <span class="fac">[12v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/12v.webp),[13r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/13r.webp)</span>
 
-<span class="series-number">51</span> It is not the same to say: the impression of white or grey arises under _these_ conditions (causally), &: it is an impression in a certain context of colours & shapes.
+<span class="series-number">51</span> It is not the same to say: the impression of white or grey arises under such conditions (causally), &: it is an impression in a certain context of colours & shapes.
 
 ### [Ms-176](/ms-176/#13r.2) <span class="fac">[13r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/13r.webp)</span>
 
@@ -232,11 +232,11 @@
 
 ### [Ms-176](/ms-176/#13v.3) <span class="fac">[13v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/13v.webp)</span>
 
-<span class="series-number">56</span> The difficulties that we experience when thinking about the nature of colours (with which Göthe wanted to grapple in his Theory of Colours) are already contained in the indeterminacy of our concept of sameness of colour.
+<span class="series-number">56</span> The difficulties that we experience when thinking about the nature of colours (with which Göthe wanted to grapple in his Theory of Colours) are already contained in the indeterminacy of the concept of sameness of colour.
 
 ### [Ms-176](/ms-176/#13v.4+14r.1) <span class="fac">[13v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/13v.webp),[14r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/14r.webp)</span>
 
-<span class="series-number">57</span> _“I feel x”_
+<span class="series-number">57</span> _“I sense x”_
 
 _“I observe x”_
 
@@ -252,11 +252,11 @@ In the first sentence x does not stand for the same concept as in the second, ev
 
 ### [Ms-176](/ms-176/#15r.2+15v.1) <span class="fac">[15r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/15r.webp),[15v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/15v.webp)</span>
 
-<span class="series-number">60</span> Let us imagine a painting cut into small, almost monochromatic pieces, & these then used as pieces of a jigsaw puzzle. Even where a piece is not monochromatic, it should not suggest any spatial form, but simply appear as a flat patch of colour. It is only in connection with the others that one sees it as a piece of blue sky, as a shadow, a gleam, as transparent or opaque, etc. – Do the individual pieces show us the _actual colours_ of the parts of the picture?
+<span class="series-number">60</span> Let us imagine a painting cut into small, almost monochromatic pieces, & these then used as pieces of a jigsaw puzzle. Even where a piece is not monochromatic, it should not suggest any spatial form, but simply appear as a flat patch of colour. It is only in connection with the others that it becomes a piece of blue sky, a shadow, a gleam, transparent or opaque, etc. – Do the individual pieces show us the _actual colours_ of the parts of the picture?
 
 ### [Ms-176](/ms-176/#15v.2) <span class="fac">[15v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/15v.webp)</span>
 
-<span class="series-number">61</span> One is inclined to believe that the analysis of our colour concepts ultimately leads to the _colours of places_ in our visual image, which are now independent of any spatial or physical interpretation; for here there is neither lighting, nor shadow, nor gleam, etc. etc.
+<span class="series-number">61</span> One is inclined to believe that the analysis of our colour concepts ultimately leads to the _colours of places_ in the visual image, which are now independent of any spatial or physical interpretation; for here there is neither lighting, nor shadow, nor gleam, etc. etc.
 
 ### [Ms-176](/ms-176/#15v.3) <span class="fac">[15v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/15v.webp)</span>
 
@@ -264,11 +264,11 @@ In the first sentence x does not stand for the same concept as in the second, ev
 
 ### [Ms-176](/ms-176/#16r.1) <span class="fac">[16r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/16r.webp)</span>
 
-<span class="series-number">63</span> In a photograph (not in colour) I see a man with dark hair & a boy with blond hair combed smoothly back standing in front of a kind of lathe, which consists partly of castings painted black, partly of smooth shafts, gears, etc., and next to it a grid of bright galvanized wire. I see the machined iron surfaces as iron-coloured, the boy’s hair as blond, the grid as zinc-coloured, although everything is represented by lighter & darker tones of the photographic paper.
+<span class="series-number">63</span> In a photograph (not in colour) I see a man with dark hair & a boy with blond hair combed smoothly back standing in front of a kind of lathe, which consists partly of castings painted black, partly of smooth shafts, gears, etc., and next to it a grid of bright galvanized wire. I see the machined iron surfaces as iron-coloured, the boy’s hair as blond, the grid as zinc-coloured, even though everything is represented by lighter & darker tones of the photographic paper.
 
 ### [Ms-176](/ms-176/#16r.2+16v.1) <span class="fac">[16r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/16r.webp),[16v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/16v.webp)</span>
 
-<span class="series-number">64</span> But do I really see the hair in the photograph as blond? And what speaks for it? What reaction on the viewer’s part shows that he _sees_ it as blond, & does not just infer from the tones of the photograph that it is blond? – If I were asked to describe that photograph, I would do so most directly with those words. If this kind of description were not accepted, then I would first have to look for another.
+<span class="series-number">64</span> But do I really see the hair in the photograph as blond? And what speaks for it? What reaction on the viewer’s part is supposed to show that he _sees_ it as blond, & does not just infer from the tones of the photograph that it is blond? – If I were asked to describe that photograph, I would do so most directly with those words. If this kind of description were not accepted, then I would first have to look for another.
 
 ### [Ms-176](/ms-176/#16v.2) <span class="fac">[16v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/16v.webp)</span>
 
@@ -276,7 +276,7 @@ In the first sentence x does not stand for the same concept as in the second, ev
 
 ### [Ms-176](/ms-176/#16v.3+17r.1) <span class="fac">[16v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/16v.webp),[17r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/17r.webp)</span>
 
-<span class="series-number">66</span> “Can one not imagine that (certain) people have a different colour geometry than ours?” This really means: Can one not imagine people with colour concepts different from ours? And this in turn means: Can one not imagine that people do _not_ have our colour concepts, & that they have concepts that are related to our colour concepts in such a way that we would also call them “colour concepts”?
+<span class="series-number">66</span> “Can one not imagine that (certain) people have a different colour geometry than ours?” This really means: Can one not imagine people with colour concepts different from ours? And this in turn means: Can one not imagine that people do _not_ have our colour concepts, & that they have concepts that are related to our colour concepts in such a manner that we would also call them “colour concepts”?
 
 ### [Ms-176](/ms-176/#17r.2) <span class="fac">[17r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/17r.webp)</span>
 
@@ -284,7 +284,7 @@ In the first sentence x does not stand for the same concept as in the second, ev
 
 ### [Ms-176](/ms-176/#17r.3+17v.1) <span class="fac">[17r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/17r.webp),[17v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/17v.webp)</span>
 
-<span class="series-number">68</span> To the question “What do the words ‘red’, ‘blue’, ‘black’, ‘white’ mean?”, we can immediately point to things that are coloured in this way – but our ability to explain the meanings of these words does not go any further! Moreover, we have either no conception of their use, or a very crude, partly incorrect conception.
+<span class="series-number">68</span> To the question “What do the words ‘red’, ‘blue’, ‘black’, ‘white’ mean?”, we can of course immediately point to things that are coloured in this way – but our ability to explain the meanings of these words does not go any further! Moreover, we have either no conception of their use, or a very crude, partly incorrect conception.
 
 ### [Ms-176](/ms-176/#17v.2) <span class="fac">[17v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/17v.webp)</span>
 
@@ -336,7 +336,7 @@ In the first sentence x does not stand for the same concept as in the second, ev
 
 ### [Ms-176](/ms-176/#20v.3) <span class="fac">[20v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/20v.webp)</span>
 
-<span class="series-number">81</span> Can one describe to a blind person what it is like when someone _sees_? – Yes, one can. A blind person learns something about the difference between a blind person & a sighted person. But the question is poorly phrased; as if seeing were an activity & there existed a description of it.
+<span class="series-number">81</span> Can one describe to a blind person what it is like when someone _sees_? – Yes, one can. A blind person learns something about the difference between a blind person & a sighted person. But the question was poorly phrased; as if seeing were an activity & there existed a description of it.
 
 ### [Ms-176](/ms-176/#21r.1) <span class="fac">[21r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/21r.webp)</span>
 
@@ -364,4 +364,4 @@ In the first sentence x does not stand for the same concept as in the second, ev
 
 ### [Ms-176](/ms-176/#22r.2) <span class="fac">[22r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/22r.webp)</span>
 
-<span class="series-number">88</span> If the psychologist teaches us “There are people who see,” then we can ask him: “And what do you call ‘people who see’?” The answer to this must be: People who behave in such & such a way under such & such circumstances.
+<span class="series-number">88</span> If the psychologist teaches us “There are people who see,” then we can ask him: “And what do you call ‘people who see’?” His answer to this must be: People who behave in such & such a way under such & such circumstances.

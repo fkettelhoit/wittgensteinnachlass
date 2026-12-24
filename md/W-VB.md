@@ -130,13 +130,13 @@ Die Lücken die der Organismus des Kunstwerks aufweist will man mit Stroh aussto
 
 ### [Ms-108](/ms-108/#207.2) <span class="fac">[207\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-108/207.webp)</span>
 
-Wenn einer die Lösung des Problems des Lebens gefunden zu haben glaubt & sich sagen wollte jetzt ist alles ganz leicht so brauchte er sich zu <span class="doubt">seiner Widerlegung</span> nur sagen daß es eine Zeit gegeben hat wo diese „Lösung” nicht gefunden war; aber auch zu _der_ Zeit mußte man leben können & <span class="doubt">im Hinblick auf sie</span> erscheint die gefundene Lösung wie ein Zufall. Und so geht es uns in der Logik. Wenn es eine „Lösung der logischen (philosophischen) Probleme” gäbe so müßten wir uns nur vorhalten daß sie ja einmal nicht gelöst waren (und auch da mußte man leben & denken können) – – –
+Wenn einer die Lösung des Problems des Lebens gefunden zu haben glaubt & sich sagen wollte jetzt ist alles ganz leicht so brauchte er sich zu <span class="doubt">seiner Widerlegung</span> nur sagen daß es eine Zeit gegeben hat wo diese „Lösung” nicht gefunden war; aber auch zu _der_ Zeit mußte man leben können & <span class="doubt">im Hinblick auf sie</span> erscheint die gefundene Lösung als ein Zufall. Und so geht es uns in der Logik. Wenn es eine „Lösung der logischen (philosophischen) Probleme” gäbe so müßten wir uns nur vorhalten daß sie ja einmal nicht gelöst waren (und auch da mußte man leben & denken können) – – –
 
 ### [Ms-109](/ms-109/#28.2+29.1+30.1) <span class="fac">[28\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-109/28.webp),[29\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-109/29.webp),[30\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-109/30.webp)</span>
 
 22.08.1930
 
-Engelmann sagte mir, wenn er zu Hause in seiner Lade voll von seinen Manuskripten krame so kämen sie ihm so wunderschön vor daß er denke sie wären es wert den anderen Menschen <span class="doubt">gegeben</span> zu werden. (Das sei auch der Fall wenn er Briefe seiner verstorbenen Verwandten durchsehe.) Wenn er sich aber eine Auswahl davon herausgegeben denkt so verliere die Sache jeden Reiz & Wert & werde unmöglich. Ich sagte wir hätten hier einen Fall ähnlich folgendem: Es könnte nichts merkwürdiger sein als einen Menschen bei irgend einer ganz einfachen alltäglichen Tätigkeit wenn er sich unbeobachtet glaubt zu sehen. Denken wir uns ein Theater, der Vorhang ginge auf & wir sähen einen Menschen allein in seinem Zimmer auf & ab gehen, sich eine Zigarette anzünden, <span class="doubt">sich</span> niedersetzen u.s.f. so daß wir plötzlich von außen einen Menschen sähen wie man sich sonst nie sehen kann; wenn wir quasi ein Kapitel einer Biographie mit eigenen Augen sähen, – das müßte unheimlich & wunderbar zugleich sein. Wunderbarer als irgend etwas was ein Dichter auf der Bühne spielen oder sprechen lassen könnte. Wir würden das Leben selbst sehen. – Aber das sehen wir ja alle Tage & es macht uns nicht den mindesten Eindruck! Ja, aber wir sehen es nicht in _der_ Perspektive. – So wenn E. seine Schriften ansieht & sie <span class="doubt">herrlich</span> findet (die er doch einzeln nicht veröffentlichen möchte) so sieht er sein Leben, als ein Kunstwerk Gottes, & als das ist es allerdings betrachtenswert, jedes Leben & Alles. Doch kann nur der Künstler das Einzelne so darstellen daß es uns als Kunstwerk erscheint; jene Manuskripte verlieren _mit Recht_ ihren Wert wenn man sie einzeln & überhaupt wenn man sie un*voreingenommen*, das heißt ohne schon vorher begeistert zu sein, betrachtet. Das Kunstwerk zwingt uns – sozusagen – zu der <span class="doubt">richtigen</span> Perspektive, ohne die Kunst aber ist der Gegenstand ein Stück Natur wie jedes andre & daß _wir_ es durch die Begeisterung erheben können das berechtigt niemand es uns vorzusetzen. (Ich muß immer an eine jener faden Naturaufnahmen denken die der, der sie aufgenommen interessant findet weil er dort selbst war, etwas erlebt hat, der dritte aber mit berechtigter Kälte betrachtet; wenn es überhaupt gerechtfertigt ist ein Ding mit Kälte zu betrachten.) Nun scheint mir aber, gibt es außer <span class="doubt">der</span> <span class="doubt">Arbeit</span> des Künstlers noch eine andere, die Welt sub specie äterni einzufangen. Es ist – glaube ich – der <span class="doubt">Weg</span> des Gedankens der gleichsam über die Welt hinfliegt & sie <span class="doubt">so</span> läßt wie sie ist, – sie von oben <span class="doubt">im</span> Fluge betrachtend.
+Engelmann sagte mir, wenn er zu Hause in seiner Lade voll von seinen Manuskripten krame so kämen sie ihm so wunderschön vor daß er denke sie wären es wert den anderen Menschen <span class="doubt">gegeben</span> zu werden. (Das sei auch der Fall wenn er Briefe seiner verstorbenen Verwandten durchsehe.) Wenn er sich aber eine Auswahl davon herausgegeben denkt so verliere die Sache jeden Reiz & Wert & werde unmöglich. Ich sagte wir hätten hier einen Fall ähnlich folgendem: Es könnte nichts merkwürdiger sein als einen Menschen bei irgend einer ganz einfachen alltäglichen Tätigkeit wenn er sich unbeobachtet glaubt zu sehen. Denken wir uns ein Theater, der Vorhang ginge auf & wir sähen einen Menschen allein in seinem Zimmer auf & ab gehen, sich eine Zigarette anzünden, <span class="doubt">sich</span> niedersetzen u.s.f. so daß wir plötzlich von außen einen Menschen sähen wie man sich sonst nie sehen kann; wenn wir quasi ein Kapitel einer Biographie mit eigenen Augen sähen, – das müßte unheimlich & wunderbar zugleich sein. Wunderbarer als irgend etwas was ein Dichter auf der Bühne spielen oder sprechen lassen könnte. Wir würden das Leben selbst sehen. – Aber das sehen wir ja alle Tage & es macht uns nicht den mindesten Eindruck! Ja, aber wir sehen es nicht in _der_ Perspektive. – So wenn E. seine Schriften ansieht & sie wunderbar findet (die er doch einzeln nicht veröffentlichen möchte) so sieht er sein Leben, als ein Kunstwerk Gottes, & als das ist es allerdings betrachtenswert, jedes Leben & Alles. Doch kann nur der Künstler das Einzelne so darstellen daß es uns als Kunstwerk erscheint; jene Manuskripte verlieren _mit Recht_ ihren Wert wenn man sie einzeln & überhaupt wenn man sie un*voreingenommen*, das heißt ohne schon vorher begeistert zu sein, betrachtet. Das Kunstwerk zwingt uns – sozusagen – zu der <span class="doubt">richtigen</span> Perspektive, ohne die Kunst aber ist der Gegenstand ein Stück Natur wie jedes andre & daß _wir_ es durch die Begeisterung erheben können das berechtigt niemand es uns vorzusetzen. (Ich muß immer an eine jener faden Naturaufnahmen denken die der, der sie aufgenommen interessant findet weil er dort selbst war, etwas erlebt hat, der dritte aber mit berechtigter Kälte betrachtet; wenn es überhaupt gerechtfertigt ist ein Ding mit Kälte zu betrachten.) Nun scheint mir aber, gibt es außer <span class="doubt">der</span> Funktion des Künstlers noch eine andere, die Welt sub specie äterni einzufangen. Es ist – glaube ich – der <span class="doubt">Weg</span> des Gedankens der gleichsam über die Welt hinfliegt & sie <span class="doubt">so</span> läßt wie sie ist, – sie von oben vom Fluge betrachtend.
 
 ### [Ms-109](/ms-109/#200.3+201.1) <span class="fac">[200\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-109/200.webp),[201\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-109/201.webp)</span>
 
@@ -146,17 +146,17 @@ Ich lese in Renan Peuple d'Israel: „La naissance, la maladie, la mort, le dél
 
 ### [Ms-109](/ms-109/#201.2+202.1) <span class="fac">[201\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-109/201.webp),[202\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-109/202.webp)</span>
 
-D.h. einfach es ist falsch zu sagen: Natürlich, diese primitiven Völker _mußten_ alle Phänomene anstaunen. Vielleicht aber richtig diese Völker, _haben_ alle Dinge ihrer Umgebung angestaunt. – Daß sie sie anstaunen mußten ist ein primitiver Aberglaube. (Wie der, daß sie sich vor allen Naturkräften fürchten _mußten_ & wir uns natürlich nicht fürchten müssen. Aber die Erfahrung mag lehren daß gewisse primitive Stämme sehr zur Furcht vor den Naturphänomenen neigen. Es ist aber nicht ausgeschlossen daß hochzivilisierte Völker wieder zu eben dieser Furcht neigen werden & ihre Zivilisation & <span class="doubt">die</span> wissenschaftliche Kenntnis wird sie nicht davor schützen. Freilich ist es wahr, daß der _Geist_ in dem die Wissenschaft heute betrieben wird mit einer solchen Furcht nicht vereinbar ist.)
+D.h. einfach es ist falsch zu sagen: Natürlich, diese primitiven Völker _mußten_ alle Phänomene anstaunen. Vielleicht aber richtig diese Völker, _haben_ alle Dinge ihrer Umgebung angestaunt. – Daß sie sie anstaunen mußten ist ein primitiver Aberglaube. (Wie der, daß sie sich vor allen Naturkräften fürchten _mußten_ & wir uns natürlich nicht fürchten brauchen. Aber die Erfahrung mag lehren daß gewisse primitive Stämme sehr zur Furcht vor den Naturphänomenen neigen. Es ist aber nicht ausgeschlossen daß hochzivilisierte Völker wieder zu eben dieser Furcht neigen werden & ihre Zivilisation & <span class="doubt">die</span> wissenschaftliche Kenntnis kann sie nicht davor schützen. Freilich ist es wahr, daß der _Geist_ in dem die Wissenschaft heute betrieben wird mit einer solchen Furcht nicht vereinbar ist.)
 
 ### [Ms-109](/ms-109/#202.2) <span class="fac">[202\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-109/202.webp)</span>
 
-Wenn Renan vom bon sens précoce der semitischen Rassen spricht (eine Idee die mir vor langer Zeit schon <span class="doubt">vorgeschwebt</span> ist) so ist das das _Undichterische_, unmittelbar auf's Konkrete Gehende. Das was meine Philosophie bezeichnet. Die Dinge liegen unmittelbar da <span class="doubt">vor</span> <span class="doubt">unsern Augen</span>, kein Schleier über ihnen. – Hier trennen sich Religion & Kunst.
+Wenn Renan vom bon sens précoce der semitischen Rassen spricht (eine Idee die mir vor langer Zeit schon <span class="doubt">vorgeschwebt</span> ist) so ist das das _Undichterische_, unmittelbar auf's Konkrete Gehende. Das was meine Philosophie bezeichnet. Die Dinge liegen unmittelbar da <span class="doubt">vor</span> uns, kein Schleier über ihnen. – Hier trennen sich Religion & Kunst.
 
 ### [Ms-109](/ms-109/#204.4+205.1+206.1) <span class="fac">[204\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-109/204.webp),[205\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-109/205.webp),[206\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-109/206.webp)</span>
 
 Zu einem Vorwort:
 
-Dieses Buch ist für diejenigen geschrieben, die dem Geist in dem es geschrieben ist freundlich gegenüberstehn. Dieser Geist ist, glaube ich, ein anderer als <span class="doubt">der</span> <span class="doubt">der</span> großen europäischen & amerikanischen Zivilisation. Der Geist <span class="doubt">dieser Zivilisation</span> dessen Ausdruck die Industrie, Architektur, Musik, der Faschismus & Sozialismus der Jetztzeit ist, ist ein dem Verfasser <span class="doubt">fremder & unsympathischer Geist</span>. Dies ist kein Werturteil. Nicht als ob ich nicht wüßte daß was sich heute als Architektur ausgibt nicht Architektur ist & nicht als ob er dem was moderne Musik heißt nicht das größte Mißtrauen entgegenbrächte ohne ihre Sprache zu verstehen, aber das Verschwinden der Künste rechtfertigt kein absprechendes Urteil über eine Menschheit. Denn echte & starke Naturen wenden sich eben in dieser Zeit von dem Gebiet der Künste ab & anderen Dingen zu & der Wert des Einzelnen kommt irgendwie zum Ausdruck. Freilich nicht wie zur Zeit einer großen Kultur. Die Kultur ist gleichsam eine große Organisation die jedem der zu ihr gehört seinen Platz anweist an dem er im Geist des Ganzen arbeiten kann und seine Kraft kann mit gewissem Recht an seinem Erfolg im Sinne des Ganzen gemessen werden.
+Dieses Buch ist für die geschrieben, die seinem Geist in dem es geschrieben ist freundlich gegenüberstehn. Dieser Geist ist, glaube ich, ein anderer als <span class="doubt">der</span> <span class="doubt">des Stromes der</span> großen europäischen & amerikanischen Zivilisation. Der Geist <span class="doubt">dieser Zivilisation</span> dessen Ausdruck die Industrie, Architektur, Musik, der Faschismus & Sozialismus unserer Zeit ist, ist dem Verfasser fremd & unsympathisch. Dies ist kein Werturteil. Nicht als ob er glaubte daß was sich heute als Architektur ausgibt Architektur wäre & nicht als ob er dem was moderne Musik heißt nicht das größte Mißtrauen entgegenbrächte ohne ihre Sprache zu verstehen, aber das Verschwinden der Künste rechtfertigt kein absprechendes Urteil über eine Menschheit. Denn echte & starke Naturen wenden sich eben in dieser Zeit von dem Gebiet der Künste ab & anderen Dingen zu & der Wert des Einzelnen kommt irgendwie zum Ausdruck. Freilich nicht wie zur Zeit einer großen Kultur. Die Kultur ist gleichsam eine große Organisation die jedem der zu ihr gehört seinen Platz anweist an dem er im Geist des Ganzen arbeiten kann und seine Kraft kann mit gewissem Recht an seinem Erfolg im Sinne des Ganzen gemessen werden.
 
 Zur Zeit der Unkultur aber zersplittern sich die Kräfte und die Kraft des Einzelnen wird durch entgegengesetzte Kräfte & Reibungswiderstände verbraucht & kommt nicht in der Länge des durchlaufenen Weges zum Ausdruck sondern vielleicht nur in der Wärme die er beim Überwinden der Reibungswiderstände erzeugt hat. Aber Energie bleibt Energie & wenn so das Schauspiel das dieses Zeitalter bietet auch nicht das des Werdens eines großen Kulturwerkes ist in dem die Besten dem gleichen großen Ziele zuarbeiten sondern das wenig imposante Schauspiel einer Menge deren Beste nur privaten Zielen nachstreben so dürfen wir nicht vergessen, daß es auf das Schauspiel nicht ankommt. Ist es mir so klar daß das Verschwinden einer Kultur nicht das Verschwinden menschlichen Wertes bedeutet sondern bloß gewisser Ausdrucksmittel dieses Werts so bleibt dennoch die Tatsache bestehen daß ich dem Strom der europäischen Zivilisation ohne Sympathie zusehe, ohne Verständnis für die Ziele wenn sie welche hat. Ich schreibe also eigentlich für Freunde welche in Winkeln der Welt verstreut <span class="doubt">sind</span>.
 
@@ -170,7 +170,7 @@ Unsere Zivilisation ist durch das Wort Fortschritt charakterisiert. Der Fortschr
 
 ### [Ms-109](/ms-109/#207.2) <span class="fac">[207\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-109/207.webp)</span>
 
-Jeder Satz den ich schreibe meint immer schon das Ganze also immer wieder dasselbe & es sind quasi nur Ansichten eines Gegenstandes unter verschiedenen Winkeln betrachtet.
+Jeder Satz den ich schreibe meint immer schon das Ganze also immer wieder dasselbe & es sind gleichsam nur Ansichten eines Gegenstandes unter verschiedenen Winkeln betrachtet.
 
 ### [Ms-109](/ms-109/#207.3+208.1) <span class="fac">[207\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-109/207.webp),[208\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-109/208.webp)</span>
 
@@ -182,13 +182,13 @@ Die eine Bewegung reiht einen Gedanken an den andern, die andere <span class="do
 
 ### [Ms-109](/ms-109/#208.3) <span class="fac">[208\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-109/208.webp)</span>
 
-Die eine Bewegung baut & nimmt Stein auf Stein (<span class="doubt">in die Hand</span>), die andere greift immer wieder nach dem Selben.
+Die eine Bewegung baut & ergreift einen Stein um den andern, die andere greift immer wieder nach dem Selben.
 
 ### [Ms-109](/ms-109/#208.4+209.1) <span class="fac">[208\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-109/208.webp),[209\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-109/209.webp)</span>
 
 07.11.1930
 
-Die Gefahr eines langen Vorworts ist die daß der Geist eines Buches sich in diesem zeigen muß & nicht beschrieben werden kann. Denn ist ein Buch nur für wenige geschrieben so wird sich das eben dadurch zeigen daß nur wenige es verstehen. Das Buch muß automatisch die Scheidung derer bewirken die es verstehen & die es nicht verstehen. Auch das Vorwort ist <span class="doubt">eben</span> für solche geschrieben, die das Buch verstehen. Es hat keinen Sinn jemandem etwas zu sagen was er nicht versteht, auch wenn man hinzusetzt daß er es nicht verstehen kann. (Das geschieht so oft mit einem Menschen den man liebt.) Willst Du nicht daß gewisse Menschen in ein Zimmer gehen so hänge ein Schloß vor wozu sie keinen Schlüssel haben. Aber es ist sinnlos darüber mit ihnen zu reden, außer Du willst doch daß sie das Zimmer von außen bewundern! Anständigerweise hänge ein Schloß vor die Türe das nur die anzieht die es öffnen können & den andern nicht auffällt. Aber es ist richtig zu sagen daß das Buch meiner Meinung nach mit der fortschreitenden europäischen & amerikanischen Zivilisation nichts zu tun hat. Daß diese Zivilisation vielleicht die notwendige Umgebung dieses Geistes ist aber daß sie verschiedene Ziele haben. Alles Rituelle (quasi Hohepriesterliche) ist <span class="doubt">streng</span> zu vermeiden weil es sofort fault. Ein Kuß ist freilich auch ein Ritus & er fault nicht; aber eben nur soviel Ritus ist erlaubt als so echt ist wie ein Kuß.
+Die Gefahr eines langen Vorworts ist die daß der Geist eines Buches sich in diesem zeigen muß & nicht beschrieben werden kann. Denn ist ein Buch nur für wenige geschrieben so wird sich das eben dadurch zeigen daß nur wenige es verstehen. Das Buch muß automatisch die Scheidung derer bewirken die es verstehen & die es nicht verstehen. Auch das Vorwort ist <span class="doubt">eben</span> für die geschrieben, die das Buch verstehen. Es hat keinen Sinn jemandem etwas zu sagen was er nicht versteht, auch wenn man hinzusetzt daß er es nicht verstehen kann. (Das geschieht so oft mit einem Menschen den man liebt.) Willst Du nicht daß gewisse Menschen in ein Zimmer gehen so hänge ein Schloß vor wozu sie keinen Schlüssel haben. Aber es ist sinnlos darüber mit ihnen zu reden, außer Du willst doch daß sie das Zimmer von außen bewundern! Anständigerweise hänge ein Schloß vor die Türe das nur denen auffällt die es öffnen können & den andern nicht auffällt. Aber es ist richtig zu sagen daß das Buch meiner Meinung nach mit der fortschreitenden europäischen & amerikanischen Zivilisation nichts zu tun hat. Daß diese Zivilisation vielleicht die notwendige Umgebung dieses Geistes ist aber daß sie verschiedene Ziele haben. Alles Rituelle (quasi Hohepriesterliche) ist <span class="doubt">streng</span> zu vermeiden weil es gleich in Fäulnis übergeht. Ein Kuß ist freilich auch ein Ritus & er fault nicht; aber eben nur soviel Ritus ist erlaubt als so echt ist wie ein Kuß.
 
 ### [Ms-109](/ms-109/#209.2) <span class="fac">[209\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-109/209.webp)</span>
 
@@ -196,7 +196,7 @@ Es ist eine große Versuchung den Geist explicit machen zu wollen.
 
 ### [Ms-109](/ms-109/#212.3) <span class="fac">[212\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-109/212.webp)</span>
 
-Wo man an die Grenze seiner eigenen Anständigkeit stößt dort entsteht quasi ein Wirbel der Gedanken (<span class="doubt">&</span>) ein endloser Regreß: man mag _sagen_ was man will, es führt einen nicht weiter.
+Wo man an die Grenze seiner eigenen Anständigkeit stößt dort entsteht quasi ein Wirbel der Gedanken, ein endloser Regreß: man mag _sagen_ was man will, es führt einen nicht weiter.
 
 ### [Ms-110](/ms-110/#5.7+6.1) <span class="fac">[5\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-110/5.webp),[6\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-110/6.webp)</span>
 
@@ -216,13 +216,13 @@ Wer seiner Zeit nur voraus ist, den holt sie einmal ein.
 
 12.01.1931
 
-Die Musik scheint manchem eine primitive Kunst zu sein mit ihren wenigen Tönen & Rhythmen. Aber einfach ist nur ihre Oberfläche während der Körper der die Deutung dieses manifesten Inhalts ermöglicht die ganze unendliche Komplexität besitzt die wir in dem Äußeren der anderen Künste angedeutet finden & die die Musik verschweigt. Sie ist in gewissem Sinne die raffinierteste aller Künste.
+Die Musik scheint manchem eine primitive Kunst zu sein mit ihren wenigen Tönen & Rhythmen. Aber einfach ist nur ihr Vordergrund während der Körper der die Deutung dieses manifesten Inhalts ermöglicht die ganze unendliche Komplexität besitzt die wir in dem Äußeren der anderen Künste angedeutet finden & die die Musik verschweigt. Sie ist in gewissem Sinne die raffinierteste aller Künste.
 
 ### [Ms-110](/ms-110/#12.5+13.1) <span class="fac">[12\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-110/12.webp),[13\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-110/13.webp)</span>
 
 16.01.1931
 
-Es gibt Probleme an die ich nie herankomme, die nicht in meiner Linie oder in meiner Welt liegen. Probleme der Abendländischen Gedankenwelt an die Beethoven (& vielleicht teilweise Goethe) herangekommen ist & mit denen er gerungen hat die aber kein Philosoph je angegangen hat (vielleicht ist Nietzsche an ihnen vorbeigekommen). Und vielleicht sind sie für die abendländische Philosophie verloren d.h. es wird niemand da sein der den Fortgang dieser Kultur als Epos empfindet also beschreiben kann. Oder richtiger sie ist eben kein Epos mehr oder doch nur für den der sie von außen betrachtet & vielleicht hat dies Beethoven vorschauend getan (wie Spengler einmal andeutet). Man könnte sagen die Zivilisation muß ihren Epiker <span class="doubt">voraushaben</span>. Wie man den eigenen Tod nur voraussehen und vorausschauend beschreiben nicht als Gleichzeitiger von ihm berichten kann. Man könnte also sagen: Wenn Du das Epos einer ganzen Kultur geschrieben sehen willst so mußt Du es unter den Werken der Größten dieser Kultur also zu einer Zeit suchen in der das Ende dieser Kultur nur hat *voraus*gesehen werden können, denn später ist niemand mehr da es zu <span class="doubt">beschreiben</span>. Und so ist es also kein Wunder wenn es nur in der dunklen Sprache der Voraussicht geschrieben ist & für die Wenigsten verständlich.
+Es gibt Probleme an die ich nie herankomme, die nicht in meiner Linie oder in meiner Welt liegen. Probleme der Abendländischen Gedankenwelt an die Beethoven (& vielleicht teilweise Goethe) herangekommen ist & mit denen er gerungen hat die aber kein Philosoph je angegangen hat (vielleicht ist Nietzsche an ihnen vorbeigekommen). Und vielleicht sind sie für die abendländische Philosophie verloren d.h. es wird niemand da sein der den Fortgang dieser Kultur als Epos empfindet also beschreiben kann. Oder richtiger sie ist eben kein Epos mehr oder doch nur für den der sie von außen betrachtet & vielleicht hat dies Beethoven vorschauend getan (wie Spengler einmal andeutet). Man könnte sagen die Zivilisation muß ihren Epiker <span class="doubt">voraushaben</span>. Wie man den eigenen Tod nur voraussehen und vorausschauend beschreiben nicht als Gleichzeitiger von ihm berichten kann. Man könnte also sagen: Wenn Du das Epos einer ganzen Kultur beschrieben sehen willst so mußt Du es unter den Werken der Größten dieser Kultur also zu einer Zeit suchen in der das Ende dieser Kultur nur hat *voraus*gesehen werden können, denn später ist niemand mehr da es zu <span class="doubt">beschreiben</span>. Und so ist es also kein Wunder wenn es nur in der dunklen Sprache der Vorausahnung geschrieben ist & für die Wenigsten verständlich.
 
 ### [Ms-110](/ms-110/#13.2+14.1) <span class="fac">[13\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-110/13.webp),[14\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-110/14.webp)</span>
 
@@ -230,19 +230,19 @@ Ich aber komme zu diesen Problemen überhaupt nicht. Wenn ich „have done with 
 
 ### [Ms-110](/ms-110/#14.2) <span class="fac">[14\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-110/14.webp)</span>
 
-Eine Tragik gibt es in dieser Welt (der meinen) nicht & damit all das Unendliche nicht was eben die Tragik (als <span class="doubt">Resultat</span>) hervorbringt. Es ist sozusagen alles in dem Äther löslich; es gibt keine Härten. Das heißt die Härte und der Konflikt wird nicht zu etwas Herrlichem sondern zu einem _Fehler_.
+Eine Tragik gibt es in dieser Welt (der meinen) nicht & damit all das Unendliche nicht was eben die Tragik (als <span class="doubt">Ergebnis</span>) hervorbringt. Es ist sozusagen alles in dem Weltäther löslich; es gibt keine Härten. Das heißt die Härte und der Konflikt wird zu nichts Herrlichem sondern zu einem _Fehler_.
 
 ### [Ms-110](/ms-110/#14.3) <span class="fac">[14\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-110/14.webp)</span>
 
-Der Konflikt löst sich etwa wie die Spannung einer Feder in einem Mechanismus, den man schmilzt (oder in Salpetersäure auflöst). In <span class="doubt">dieser</span> Lösung gibt es keine Spannungen mehr.
+Der Konflikt löst sich etwa wie die Spannung einer Feder in einem Mechanismus, den man schmilzt (oder in Salpetersäure auflöst). In <span class="doubt">einer</span> Lösung gibt es keine Spannungen mehr.
 
 ### [Ms-110](/ms-110/#18.3) <span class="fac">[18\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-110/18.webp)</span>
 
-Wenn ich sage daß mein Buch nur für einen kleinen Kreis von Menschen bestimmt ist (wenn man das einen Kreis nennen kann) so will ich damit nicht sagen daß dieser Kreis meiner Auffassung nach die Elite der Menschheit ist aber es ist der Kreis an den ich mich wende (nicht weil sie besser oder schlechter sind als die andern sondern) weil sie mein Kulturkreis sind gleichsam die Menschen meines Vaterlandes im Gegensatz zu den anderen, die mir _fremd_ sind.
+Wenn ich sage daß mein Buch nur für einen kleinen Kreis von Menschen bestimmt ist (wenn man das einen Kreis nennen kann) so will ich damit nicht sagen daß dieser Kreis meiner Auffassung nach die Elite der Menschheit ist aber es sind die Menschen an die ich mich wende (nicht weil sie besser oder schlechter sind als die andern sondern) weil sie mein Kulturkreis sind gleichsam die Menschen meines Vaterlandes im Gegensatz zu den anderen, die mir _fremd_ sind.
 
 ### [Ms-110](/ms-110/#61.2) <span class="fac">[61\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-110/61.webp)</span>
 
-Die Grenze der Sprache zeigt sich in der Unmöglichkeit die Tatsache zu beschreiben, die einem Satz entspricht (seine Übersetzung ist) ohne eben den Satz zu wiederholen.
+Die Grenze der Sprache zeigt sich in der Unmöglichkeit die Tatsache zu beschreiben, die dem Satz gemäß ist (seine Übersetzung ist) ohne eben den Satz zu wiederholen.
 
 ### [Ms-110](/ms-110/#61.3) <span class="fac">[61\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-110/61.webp)</span>
 
@@ -284,11 +284,11 @@ Die Lösung philosophischer Probleme verglichen mit dem Geschenk im Märchen das
 
 ### [Ms-153a](/ms-153a/#90v.2) <span class="fac">[90v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-153a/90v.webp)</span>
 
-Der Denker gleicht <span class="doubt">sehr</span> dem Zeichner. Der alle Zusammenhänge nachzeichnen will.
+Der Denker gleicht <span class="doubt">sehr</span> dem Zeichner. Der alle Zusammenhänge nachzeichnen möchte.
 
 ### [Ms-153a](/ms-153a/#127v.2+128r.1) <span class="fac">[127v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-153a/127v.webp),[128r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-153a/128r.webp)</span>
 
-Kompositionen die am Klavier, auf dem Klavier, komponiert sind, solche, die mit der Feder denkend & solche die mit dem inneren Ohr allein komponiert sind, müssen ganz verschiedener Art sein & einen Eindruck ganz verschiedener Art <span class="doubt">machen</span>. Ich glaube bestimmt daß Bruckner nur mit dem inneren Ohr & einer Vorstellung vom spielenden Orchester, Brahms mit der Feder komponiert hat. Das ist natürlich einfacher dargestellt als es ist. _Eine_ Charakteristik aber ist damit getroffen.
+Kompositionen die am Klavier, auf dem Klavier, komponiert sind, solche, die mit der Feder denkend & solche die mit dem inneren Ohr allein komponiert sind, müssen einen _ganz_ verschiedenen Charakter tragen & einen Eindruck ganz verschiedener Art <span class="doubt">machen</span>. Ich glaube bestimmt daß Bruckner nur mit dem inneren Ohr & einer Vorstellung vom spielenden Orchester, Brahms mit der Feder komponiert hat. Das ist natürlich einfacher dargestellt als es ist. _Eine_ Charakteristik aber ist damit getroffen.
 
 ### [Ms-153a](/ms-153a/#128v.1) <span class="fac">[128v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-153a/128v.webp)</span>
 
@@ -304,7 +304,7 @@ Aber ist das nicht eine einseitige Betrachtung der Tragödie die sie nur zeigen 
 
 ### [Ms-153a](/ms-153a/#129r.1+129v.1) <span class="fac">[129r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-153a/129r.webp),[129v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-153a/129v.webp)</span>
 
-Ich glaube daß es heute ein Theater geben könnte wo mit Masken gespielt würde. Die Figuren wären eben stilisierte Menschen. In den Schriften Kraus's ist das deutlich zu sehen. Seine Stücke könnten, oder müßten, in Masken aufgeführt werden. Dies entspricht natürlich einer gewissen Abstraktheit dieser Produkte. Und das Maskentheater ist, wie ich es meine, überhaupt der Ausdruck eines spiritualistischen Charakters. Es werden daher (<span class="doubt">auch</span>) vielleicht nur die Juden zu diesem Theater neigen.
+Ich glaube daß es heute ein Theater geben könnte wo mit Masken gespielt würde. Die Figuren wären eben stilisierte Typen. In den Schriften Kraus's ist das deutlich zu sehen. Seine Stücke könnten, oder müßten, in Masken aufgeführt werden. Dies entspricht natürlich einer gewissen Abstraktheit dieser Produkte. Und das Maskentheater ist, wie ich es meine, überhaupt der Ausdruck eines spiritualistischen Charakters. Es werden daher (<span class="doubt">auch</span>) vielleicht nur die Juden zu diesem Theater neigen.
 
 ### [Ms-153a](/ms-153a/#137r.3+137v.1) <span class="fac">[137r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-153a/137r.webp),[137v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-153a/137v.webp)</span>
 
@@ -328,11 +328,11 @@ Der Tag will nicht erwachen.
 
 ### [Ms-153a](/ms-153a/#138r.2+138v.1) <span class="fac">[138r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-153a/138r.webp),[138v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-153a/138v.webp)</span>
 
-Das Gedicht auf der vorigen Seite habe ich aus einem „Rösselsprung” entnommen wo natürlich die Interpunktion fehlte. Ich weiß daher z.B. nicht ob das Wort „Nebeltag” der Titel ist, oder ob es zur ersten Zeile gehört, wie ich es geschrieben habe. Und es ist merkwürdig wie trivial das Gedicht klingt, wenn es nicht mit dem Wort „Nebeltag” sondern mit „Der graue” beginnt. Der Rhythmus des _ganzen_ Gedichts ändert sich dadurch.
+Das Gedicht auf der vorigen Seite habe ich aus einem „Rösselsprung” entnommen wo natürlich die Interpunktion fehlte. Ich weiß daher z.B. nicht ob das Wort „Nebeltag” der Titel ist, oder ob es zur ersten Zeile gehört, wie ich es geschrieben habe. Und es ist merkwürdig wie trivial das Gedicht klingt, wenn es nicht mit dem Wort „Nebeltag” sondern mit „Der graue” beginnt. Der _ganze_ Rhythmus des Gedichts ändert sich dadurch.
 
 ### [Ms-153a](/ms-153a/#141r.2) <span class="fac">[141r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-153a/141r.webp)</span>
 
-Was Du geleistet hast kann Andern nicht mehr bedeuten als Dir selbst.
+Was Du geleistet hast kann Andern nicht mehr sein als Dir selbst.
 
 ### [Ms-153a](/ms-153a/#141r.3) <span class="fac">[141r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-153a/141r.webp)</span>
 
@@ -404,15 +404,15 @@ Rousseau hat etwas Jüdisches in seiner Natur.
 
 ### [Ms-154](/ms-154/#21v.3+22r.1) <span class="fac">[21v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-154/21v.webp),[22r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-154/22r.webp)</span>
 
-Wenn manchmal gesagt wird die Philosophie (<span class="doubt">eines Menschen</span>) sei Temperamentssache, so ist auch darin eine Wahrheit. Die Bevorzugung gewisser Gleichnisse ist das was man Temperamentssache nennt & auf ihr beruhen viel mehr Gegensätze als es vielleicht ursprünglich den Anschein hat.
+Wenn manchmal gesagt wird die Philosophie (<span class="doubt">eines Menschen</span>) sei Temperamentssache, so ist auch darin eine Wahrheit. Die Bevorzugung gewisser Gleichnisse könnte man Temperamentssache nennen & auf ihr beruht ein viel größerer Teil der Gegensätze als es scheinen möchte.
 
 ### [Ms-154](/ms-154/#22r.2) <span class="fac">[22r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-154/22r.webp)</span>
 
-„Betrachte diese Warze als ein regelrechtes Glied deines Körpers!” Kann man das, auf Befehl?
+„Betrachte diese Beule als ein regelrechtes Glied deines Körpers!” Kann man das, auf Befehl?
 
 ### [Ms-154](/ms-154/#22v.1+23r.1+23v.1) <span class="fac">[22v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-154/22v.webp),[23r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-154/23r.webp),[23v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-154/23v.webp)</span>
 
-Ist es in meiner Macht <span class="doubt">willkürlich</span> ein Ideal von meinem Körper zu haben oder nicht? Die Geschichte der Juden wird darum in der Geschichte der europäischen Völker nicht mit der Ausführlichkeit behandelt wie es ihr Eingriff in die europäischen Ereignisse eigentlich verdiente, weil sie als eine Art Krankheit, Anomalie, in dieser Geschichte empfunden werden & niemand gern eine Krankheit mit dem normalen Leben gleichsam auf eine Stufe stellt. Man kann sagen: diese Beule kann nur dann als ein Glied des Körpers betrachtet werden, wenn sich das ganze Gefühl für den Körper ändert (wenn sich das ganze Nationalgefühl für den Körper ändert). Sonst kann man sie höchstens _dulden_.
+Ist es in meiner Macht <span class="doubt">willkürlich</span> ein Ideal von meinem Körper zu haben oder nicht? Die Geschichte der Juden wird darum in der Geschichte der europäischen Völker nicht mit der Ausführlichkeit behandelt wie es ihr Eingriff in die europäischen Ereignisse eigentlich verdiente, weil sie als eine Art Krankheit, Anomalie, in dieser Geschichte empfunden werden & niemand gern von einer Krankheit als etwas Gleichberechtigtem mit den gesunden Vorgängen (auch schmerzhafte) im Körper spricht. Man kann sagen: diese Beule kann nur dann als ein Glied des Körpers betrachtet werden, wenn sich das ganze Gefühl für den Körper ändert (wenn sich das ganze Nationalgefühl für den Körper ändert). Sonst kann man sie höchstens _dulden_.
 
 Vom einzelnen Menschen kann man so eine Duldung erwarten oder auch daß er sich über diese Dinge hinwegsetzt; nicht aber von der Nation, die ja nur dadurch Nation ist daß sie sich darüber nicht hinwegsetzt. D.h. es ist ein Widerspruch zu erwarten daß einer das alte ästhetische Gefühl für seinen Körper behalten _&_ die Beule willkommen heißen wird.
 
@@ -454,7 +454,7 @@ Die alles gleich machende Gewalt der Sprache die sich am krassesten im _Wörterb
 
 ### [Ms-110](/ms-110/#200.3) <span class="fac">[200\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-110/200.webp)</span>
 
-Beiläufig gesprochen hat es in der alten Auffassung – etwa der, der (<span class="doubt">großen</span>) westlichen Philosophen – zwei Arten von Problemen im wissenschaftlichen Sinne gegeben: wesentliche, große, universelle, & unwesentliche, quasi akzidentelle Probleme. Und dagegen ist unsere Auffassung daß es kein _großes_, wesentliches Problem im Sinne der Wissenschaft gibt.
+Beiläufig gesprochen hat es nach der alten Auffassung – etwa der, der (<span class="doubt">großen</span>) westlichen Philosophen – zweierlei Arten von Problemen im wissenschaftlichen Sinne gegeben: wesentliche, große, universelle, & unwesentliche, quasi akzidentelle Probleme. Und dagegen ist unsere Auffassung daß es kein _großes_, wesentliches Problem im Sinne der Wissenschaft gibt.
 
 ### [Ms-110](/ms-110/#226.3) <span class="fac">[226\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-110/226.webp)</span>
 
@@ -466,7 +466,7 @@ Beiläufig gesprochen hat es in der alten Auffassung – etwa der, der (<span cl
 
 ### [Ms-110](/ms-110/#238.6) <span class="fac">[238\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-110/238.webp)</span>
 
-(Das Talent ist ein Quell woraus immer wieder neues Wasser fließt. Aber diese Quelle wird wertlos, wenn sie nicht in rechter Weise benutzt wird, nämlich.)
+(Das Talent ist ein Quell woraus immer wieder neues Wasser fließt. Aber diese Quelle wird wertlos, wenn sie nicht in rechter Weise gebraucht wird, nämlich.)
 
 ### [Ms-110](/ms-110/#257.5+258.1) <span class="fac">[257\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-110/257.webp),[258\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-110/258.webp)</span>
 
@@ -486,7 +486,7 @@ Wenn Menschen eine Blume oder ein Tier häßlich finden so stehen sie immer unte
 
 ### [Ms-111](/ms-111/#77.2) <span class="fac">[77\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-111/77.webp)</span>
 
-[Die Geschichte des Peter Schlemihl sollte, wie mir scheint, so gehen: Er verschreibt seine Seele um Geld dem Teufel. Dann reut es ihn & nun verlangt der Teufel den Schatten als Lösegeld. Peter Schlemihl aber bleibt die Wahl seine Seele dem Teufel zu schenken, oder mit dem Schatten auf das Gemeinschaftsleben der Menschen zu verzichten.]
+[Die Geschichte des Peter Schlemihl sollte, wie mir scheint, so lauten: Er verschreibt seine Seele um Geld dem Teufel. Dann reut es ihn & nun verlangt der Teufel den Schatten als Lösegeld. Peter Schlemihl aber bleibt die Wahl seine Seele dem Teufel zu schenken, oder mit dem Schatten auf das Gemeinschaftsleben der Menschen zu verzichten.]
 
 ### [Ms-111](/ms-111/#115.1) <span class="fac">[115\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-111/115.webp)</span>
 
@@ -494,7 +494,7 @@ Wenn Menschen eine Blume oder ein Tier häßlich finden so stehen sie immer unte
 
 ### [Ms-111](/ms-111/#119.1+120.1) <span class="fac">[119\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-111/119.webp),[120\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-111/120.webp)</span>
 
-(So könnte Spengler besser verstanden werden wenn er sagte: ich _vergleiche_ verschiedene Kulturperioden dem Leben von Familien; innerhalb der Familie gibt es eine Familienähnlichkeit, während es auch zwischen Mitgliedern verschiedener Familien eine Ähnlichkeit gibt; die Familienähnlichkeit unterscheidet sich von der andern Ähnlichkeit so & so etc.. Ich meine: das Vergleichsobjekt, der Gegenstand von welchem diese Betrachtungsweise abgezogen ist, muß uns angegeben werden, damit nicht in die Diskussion immer Ungerechtigkeiten <span class="doubt">einfließen</span>. Denn da wird dann alles, was für das Urbild <span class="doubt">der Betrachtung</span> <span class="doubt">wahr ist</span> nolens volens auch von dem Objekt worauf wir die Betrachtung anwenden behauptet; & behauptet „es _müsse_, _immer_ …”. Das kommt nun daher, daß man den Merkmalen des Urbilds einen Halt in der Betrachtung geben will. Da man aber Urbild & Objekt vermischt dem Objekt dogmatisch beilegen muß, was nur das Urbild charakterisieren muß. Anderseits glaubt man die Betrachtung ermangle ja der Allgemeinheit die man ihr geben will, wenn sie nur für den einen Fall wirklich stimmt. Aber das Urbild soll ja eben als solches hingestellt werden; daß es die ganze Betrachtung charakterisiert, ihre Form bestimmt. Es steht also an der Spitze und ist dadurch allgemein gültig, daß es die Form der Betrachtung bestimmt, nicht dadurch, daß alles was nur von ihm gilt von allen Objekten der Betrachtung ausgesagt wird. Man möchte so bei allen übertriebenen dogmatisierenden Behauptungen immer fragen: Was ist denn nun daran wirklich wahr. Oder auch: In welchem Fall stimmt denn das nun wirklich.)
+(So könnte Spengler besser verstanden werden wenn er sagte: ich _vergleiche_ verschiedene Kulturperioden dem Leben von Familien; innerhalb der Familie gibt es eine Familienähnlichkeit, während es auch zwischen Mitgliedern verschiedener Familien eine Ähnlichkeit gibt; die Familienähnlichkeit unterscheidet sich von der andern Ähnlichkeit so & so etc.. Ich meine: das Vergleichsobjekt, der Gegenstand von welchem diese Betrachtungsweise abgezogen ist, muß uns angegeben werden, damit nicht in die Diskussion immer Ungerechtigkeiten <span class="doubt">einfließen</span>. Denn da wird dann alles, was für das Urbild <span class="doubt">der Betrachtung</span> stimmt nolens volens auch von dem Objekt worauf wir die Betrachtung anwenden behauptet; & behauptet „es _müsse_, _immer_ …”. Das kommt nun daher, daß man den Merkmalen des Urbilds einen Halt in der Betrachtung geben will. Da man aber Urbild & Objekt vermischt dem Objekt dogmatisch beilegen muß, was nur das Urbild charakterisieren muß. Anderseits glaubt man die Betrachtung habe nicht die Allgemeinheit die man ihr geben will, wenn sie nur für den einen Fall wirklich stimmt. Aber das Urbild soll ja eben als solches hingestellt werden; daß es die ganze Betrachtung charakterisiert, ihre Form bestimmt. Es steht also an der Spitze und ist dadurch allgemein gültig, daß es die Form der Betrachtung bestimmt, nicht dadurch, daß alles was nur von ihm gilt von allen Objekten der Betrachtung ausgesagt wird. Man möchte so bei allen übertriebenen dogmatisierenden Behauptungen immer fragen: Was ist denn nun daran wirklich wahr. Oder auch: In welchem Fall stimmt denn das nun wirklich.)
 
 ### [Ms-111](/ms-111/#132.3) <span class="fac">[132\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-111/132.webp)</span>
 
@@ -506,15 +506,15 @@ Wenn Menschen eine Blume oder ein Tier häßlich finden so stehen sie immer unte
 
 24.08.1931
 
-Man hört immer wieder die <span class="doubt">Bemerkung</span> daß die Philosophie eigentlich keinen Fortschritt mache, daß die gleichen philosophischen Probleme die schon die Griechen beschäftigten uns noch beschäftigen. Die das aber <span class="doubt">sagen</span> verstehen nicht den Grund warum es so ist. Der ist aber, daß unsere Sprache sich gleich geblieben ist & uns immer wieder zu denselben Fragen verführt. Solange es ein Verbum ‚sein’ geben wird das zu funktionieren scheint wie ‚essen’ & ‚trinken’, solange es Adjektive ‚identisch’, ‚wahr’, ‚falsch’, ‚möglich’ geben wird, solange von einem Fluß der Zeit & von einer Ausdehnung des Raumes die Rede sein wird, u.s.w., u.s.w., solange werden die Menschen immer wieder an die gleichen <span class="doubt">rätselhaften Schwierigkeiten</span> stoßen & auf etwas starren was keine Erklärung scheint wegheben zu können. Und dies befriedigt im übrigen ein Verlangen nach dem <span class="doubt">Überirdischen</span> denn indem sie die „Grenze des menschlichen Verstandes” zu sehen glauben, glauben sie natürlich über ihn hinaussehen zu können.
+Man hört immer wieder die <span class="doubt">Bemerkung</span> daß die Philosophie eigentlich keinen Fortschritt mache, daß die gleichen philosophischen Probleme die schon die Griechen beschäftigten uns noch beschäftigen. Die das aber <span class="doubt">sagen</span> verstehen nicht den Grund warum es so sein muß. Der ist aber, daß unsere Sprache sich gleich geblieben ist & uns immer wieder zu denselben Fragen verführt. Solange es ein Verbum ‚sein’ geben wird das zu funktionieren scheint wie ‚essen’ & ‚trinken’, solange es Adjektive ‚identisch’, ‚wahr’, ‚falsch’, ‚möglich’ geben wird, solange von einem Fluß der Zeit & von einer Ausdehnung des Raumes die Rede sein wird, u.s.w., u.s.w., solange werden die Menschen immer wieder an die gleichen <span class="doubt">rätselhaften Schwierigkeiten</span> stoßen & auf etwas starren was keine Erklärung scheint wegheben zu können. Und dies befriedigt im übrigen ein Verlangen nach dem Transzendenten denn indem sie die „Grenze des menschlichen Verstandes” zu sehen glauben, glauben sie natürlich über ihn hinaussehen zu können.
 
 ### [Ms-111](/ms-111/#134.2) <span class="fac">[134\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-111/134.webp)</span>
 
-Ich lese „… philosophers are no nearer to the meaning of ‚Reality’ than Plato got; …”. Welche <span class="doubt">sonderbare</span> Sachlage. Wie sonderbar daß Plato dann überhaupt so weit hat kommen können! Oder, daß wir dann nicht weiter kommen konnten! War es, weil Plato _so_ gescheit war?
+Ich lese „… philosophers are no nearer to the meaning of ‚Reality’ than Plato got; …”. Welche seltsame Sachlage. Wie sonderbar daß Plato dann überhaupt so weit kommen konnte! Oder, daß wir dann nicht weiter kommen konnten! War es, weil Plato _so_ gescheit war?
 
 ### [Ms-111](/ms-111/#173.3) <span class="fac">[173\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-111/173.webp)</span>
 
-(Kleist schrieb einmal, es wäre dem Dichter am liebsten, er könnte die Gedanken <span class="doubt">an sich</span> ohne Worte übertragen. (Welch seltsames Eingeständnis.))
+(Kleist schrieb einmal, es wäre dem Dichter am liebsten, er könnte die Gedanken <span class="doubt">selbst</span> ohne Worte übertragen. (Welch seltsames Eingeständnis.))
 
 ### [Ms-111](/ms-111/#180.5) <span class="fac">[180\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-111/180.webp)</span>
 
@@ -522,7 +522,7 @@ Ich lese „… philosophers are no nearer to the meaning of ‚Reality’ than 
 
 ### [Ms-111](/ms-111/#194.5) <span class="fac">[194\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-111/194.webp)</span>
 
-[Die Werke der großen Meister sind Sterne, die um uns her auf- & untergehen. So wird die Zeit für jedes große Werk wiederkommen, das jetzt untergegangen ist.]
+[Die Werke der großen Meister sind Sonnen, die um uns her auf- & untergehen. So wird die Zeit für jedes große Werk wiederkommen, das jetzt untergegangen ist.]
 
 ### [Ms-111](/ms-111/#195.3) <span class="fac">[195\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-111/195.webp)</span>
 
@@ -530,9 +530,9 @@ Ich lese „… philosophers are no nearer to the meaning of ‚Reality’ than 
 
 ### [Ms-111](/ms-111/#195.4+196.1) <span class="fac">[195\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-111/195.webp),[196\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-111/196.webp)</span>
 
-Der Jude wird in der westlichen Zivilisation immer mit Maßen gemessen, die auf ihn nicht passen. Daß die griechischen Denker weder im westlichen Sinn Philosophen, noch im westlichen Sinn Wissenschaftler waren, daß die Teilnehmer der Olympischen Spiele nicht Sportler waren & in kein westliches Fach passen, ist vielen klar. Aber so geht es auch den Juden.
+Der Jude wird in der westlichen Zivilisation immer mit Maßen gemessen, die auf ihn nicht passen. Daß die griechischen Denker weder im westlichen Sinn Philosophen, noch im westlichen Sinn Wissenschaftler waren, daß die Teilnehmer der Olympischen Spiele nicht Sportler waren & in kein westliches Fach passen, ist vielen klar. Aber den Juden geht es ebenso.
 
-Und indem uns die Wörter unserer Sprache als die Maße schlechthin erscheinen, tun wir ihm immer Unrecht. Und er wird bald überschätzt bald unterschätzt. Richtig reiht daher Spengler Weininger nicht unter die westlichen Philosophen.
+Und indem uns die Wörter unserer Sprache als die Maße schlechthin erscheinen, tun wir ihnen immer Unrecht. Und sie werden bald überschätzt bald unterschätzt. Richtig reiht daher Spengler Weininger nicht unter die westlichen Denker.
 
 ### [Ms-111](/ms-111/#196.2) <span class="fac">[196\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-111/196.webp)</span>
 
@@ -546,11 +546,11 @@ Nichts was man tut läßt sich endgültig verteidigen. Sondern nur in Bezug auf 
 
 ### [Ms-112](/ms-112/#24r.1) <span class="fac">[24r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-112/24r.webp)</span>
 
-Die Arbeit an der Philosophie ist – wie vielfach die Arbeit <span class="doubt">in</span> der Architektur – eigentlich mehr die Arbeit an Einem selbst. An der eignen Auffassung. Daran, wie man die Dinge sieht. (Und was man von ihnen verlangt.)
+Die Arbeit an der Philosophie ist – wie vielfach die Arbeit <span class="doubt">in</span> der Architektur – eigentlich mehr eine Arbeit an Einem selbst. An der eignen Auffassung. Daran, wie man die Dinge sieht. (Und was man von ihnen verlangt.)
 
 ### [Ms-112](/ms-112/#31r.4) <span class="fac">[31r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-112/31r.webp)</span>
 
-Der Philosoph kommt leicht in die Lage eines ungeschickten Direktors, der, statt _seine_ Arbeit zu tun & nur darauf zu schaun daß seine Angestellten ihre Arbeit richtig machen ihnen ihre Arbeit abnimmt & sich so eines Tages mit fremder Arbeit überladen sieht, während die Angestellten zuschauen und ihn kritisieren.
+Der Philosoph kommt leicht in die Lage eines ungeschickten Direktors, der, statt _seine_ Arbeit zu tun indem er darauf schaut daß seine Angestellten ihre Arbeit richtig machen ihnen ihre Arbeit abnimmt & sich so eines Tages mit fremder Arbeit überladen sieht, während die Angestellten zuschauen und ihn kritisieren.
 
 ### [Ms-112](/ms-112/#39r.5+39v.1) <span class="fac">[39r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-112/39r.webp),[39v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-112/39v.webp)</span>
 
@@ -562,19 +562,19 @@ Der Philosoph kommt leicht in die Lage eines ungeschickten Direktors, der, statt
 
 ### [Ms-112](/ms-112/#58r.6+58v.1) <span class="fac">[58r\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-112/58r.webp),[58v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-112/58v.webp)</span>
 
-(Die Philosophen sind oft wie kleine Kinder die zuerst mit ihrem Bleistift beliebige Striche auf ein Papier kritzeln & nun den Erwachsenen fragen „was ist das?” – Das ging so zu: Der Erwachsene hatte dem Kind öfters etwas vorgezeichnet & gesagt: „das ist ein Mann”, „das ist ein Haus” u.s.w.. Und nun macht das Kind auch Striche & fragt: was ist nun _das_?)
+(Die Philosophen sind oft wie kleine Kinder die zuerst mit ihrem Bleistift beliebige Striche auf ein Papier kritzeln & dann den Erwachsenen fragen „was ist das?” – Das ging so zu: Der Erwachsene hatte dem Kind öfters etwas vorgezeichnet & gesagt: „das ist ein Mann”, „das ist ein Haus” u.s.w.. Und nun macht das Kind auch Striche & fragt: was ist nun _das_?)
 
 ### [Ms-112](/ms-112/#70v.5+71r.1) <span class="fac">[70v\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-112/70v.webp),[71r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-112/71r.webp)</span>
 
 01.11.1931
 
-(Ramsey war ein bürgerlicher Denker. D.h. seine Gedanken hatten den Zweck die Dinge in einer gegebenen Gemeinde zu ordnen. Er dachte nicht über das Wesen des Staates nach – oder doch nicht gerne – sondern darüber wie man _diesen_ Staat vernünftig einrichten könne. Der Gedanke daß dieser Staat nicht der einzig mögliche sei beunruhigte ihn teils, teils langweilte er ihn. Er wollte so geschwind als möglich dahin kommen über die Grundlagen – _dieses_ Staates nachzudenken. Hier lag seine Fähigkeit & sein eigentliches Interesse; während die eigentliche philosophische Überlegung ihn beunruhigte bis er ihr Resultat (wenn sie eins hatte) als trivial zur Seite schob.)
+(Ramsey war ein bürgerlicher Denker. D.h. seine Gedanken hatten den Zweck die Dinge in einer gegebenen Gemeinde zu ordnen. Er dachte nicht über das Wesen des Staates nach – oder doch nicht gerne – sondern darüber wie man _diesen_ Staat vernünftig einrichten könne. Der Gedanke daß dieser Staat nicht der einzig mögliche sei beunruhigte ihn teils, teils langweilte er ihn. Er wollte so geschwind als möglich dahin kommen über die Grundlagen – _dieses_ Staates nachzudenken. Hier lag seine Fähigkeit & sein eigentliches Interesse; während die eigentlich philosophische Überlegung ihn beunruhigte bis er ihr Resultat (wenn sie eins hatte) als trivial zur Seite schob.)
 
 ### [Ms-112](/ms-112/#77v.4+78r.1) <span class="fac">[77v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-112/77v.webp),[78r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-112/78r.webp)</span>
 
 11.11.1931
 
-(Es könnte sich eine seltsame Analogie daraus ergeben, daß das Okular auch des riesigsten Fernrohrs nicht größer sein darf, als unser Auge.)
+(Es könnte sich eine seltsame Analogie daraus ergeben, daß das Okular auch des riesigsten Fernrohrs nicht größer ist, als unser Auge.)
 
 ### [Ms-112](/ms-112/#111v.2+112r.1) <span class="fac">[111v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-112/111v.webp),[112r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-112/112r.webp)</span>
 
@@ -582,7 +582,7 @@ Der Philosoph kommt leicht in die Lage eines ungeschickten Direktors, der, statt
 
 ### [Ms-112](/ms-112/#112v.2) <span class="fac">[112v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-112/112v.webp)</span>
 
-(Wer heute Philosophie lehrt, gibt dem Andern Speisen, nicht, weil sie ihm schmecken, sondern, um seinen Geschmack zu ändern.)
+(Wer heute Philosophie lehrt, ist wie Einer, der dem Andern nicht Speisen gibt, weil sie ihm schmecken, sondern, um seinen Geschmack zu ändern.)
 
 ### [Ms-112](/ms-112/#113v.4) <span class="fac">[113v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-112/113v.webp)</span>
 
@@ -590,7 +590,7 @@ Der Philosoph kommt leicht in die Lage eines ungeschickten Direktors, der, statt
 
 ### [Ms-112](/ms-112/#116v.2) <span class="fac">[116v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-112/116v.webp)</span>
 
-Die Sprache hat für Alle die gleichen Fallen bereit; das ungeheure Netz gut erhaltener Irrwege. Und so sehen wir also Einen nach dem Andern die gleichen Wege gehn & wissen schon, wo er jetzt abbiegen wird, wo er geradaus fortgehen wird, ohne die Abzweigung zu bemerken, etc., etc.. Ich sollte also an allen den Stellen wo falsche Wege abzweigen Tafeln aufstellen, die über die gefährlichen Punkte hinweghelfen.
+Die Sprache hat für Alle die gleichen Fallen bereit; das ungeheure Netz gangbarer Irrwege. Und so sehen wir also Einen nach dem Andern die gleichen Wege gehn & wissen schon, wo er jetzt abbiegen wird, wo er geradaus fortgehen wird, ohne die Abzweigung zu bemerken, etc., etc.. Ich sollte also an allen den Stellen wo falsche Wege abzweigen Tafeln aufstellen, die über die gefährlichen Punkte hinweghelfen.
 
 ### [Ms-112](/ms-112/#116v.3) <span class="fac">[116v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-112/116v.webp)</span>
 
@@ -598,7 +598,7 @@ Was Eddington über ‚die Richtung der Zeit’ & den Entropiesatz sagt, läuft 
 
 ### [Ms-112](/ms-112/#117r.2) <span class="fac">[117r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-112/117r.webp)</span>
 
-Einer teilt die Menschen ein in Käufer & Verkäufer, & vergißt, daß Käufer auch Verkäufer sind. Wenn ich ihn daran erinnere, wird seine Grammatik geändert??
+Einer teilt die Menschen ein in Käufer & Verkäufer, & vergißt, daß Käufer auch Verkäufer sind. Wenn ich ihn darauf aufmerksam mache, wird seine Grammatik geändert??
 
 ### [Ms-112](/ms-112/#117v.3) <span class="fac">[117v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-112/117v.webp)</span>
 
@@ -626,7 +626,7 @@ Das Gesicht ist die Seele des Körpers.
 
 ### [Ms-156a](/ms-156a/#49v.2) <span class="fac">[49v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-156a/49v.webp)</span>
 
-Man kann den eigenen Charakter sowenig von Außen betrachten wie die _eigene Schrift_. Ich habe zu meiner Schrift eine einseitige Stellung die mich verhindert, sie auf gleichem Fuß mit anderen Schriften zu sehen & zu vergleichen.
+Man kann den eigenen Charakter sowenig von Außen erkennen wie die _eigene Schrift_. Ich habe zu meiner Schrift eine einseitige Stellung die mich verhindert, sie auf gleichem Fuß mit anderen Schriften zu sehen & zu vergleichen.
 
 ### [Ms-156a](/ms-156a/#57r.2) <span class="fac">[57r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-156a/57r.webp)</span>
 
@@ -634,7 +634,7 @@ In der Kunst ist es schwer etwas zu sagen, was so gut ist wie: nichts zu sagen.
 
 ### [Ms-156a](/ms-156a/#58v.2) <span class="fac">[58v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-156a/58v.webp)</span>
 
-An meinem Denken, wie an dem jedes Menschen hängen die verdorrten Hüllen meiner früheren (abgestorbenen) Gedanken.
+An meinem Denken, wie an dem jedes Menschen hängen die verdorrten Reste meiner früheren (abgestorbenen) Gedanken.
 
 ### [Ms-156b](/ms-156b/#14v.3) <span class="fac">[14v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-156b/14v.webp)</span>
 
@@ -650,11 +650,11 @@ Wenn man das Wesen der Mendelssohnschen Musik charakterisieren wollte, so könnt
 
 ### [Ms-156b](/ms-156b/#32r.2+32v.1) <span class="fac">[32r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-156b/32r.webp),[32v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-156b/32v.webp)</span>
 
-[Jeder Künstler ist von Andern beeinflußt worden & zeigt (<span class="doubt">die</span>) Spuren dieser Beeinflussung in seinen Werken; aber was wir an ihm haben ist doch nur seine eigene Persönlichkeit. Was vom Andern stammt können nur Eierschalen sein. Daß sie da sind mögen wir mit Nachsicht behandeln aber unsere geistige Nahrung werden sie nicht sein.]
+[Jeder Künstler ist von Andern beeinflußt worden & zeigt (<span class="doubt">die</span>) Spuren dieser Beeinflussung in seinen Werken; aber was er uns bedeutet ist doch nur _seine_ Persönlichkeit. Was vom Andern stammt können nur Eierschalen sein. Daß sie da sind mögen wir mit Nachsicht behandeln aber unsere geistige Nahrung werden sie nicht sein.]
 
 ### [Ms-156b](/ms-156b/#32v.2) <span class="fac">[32v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-156b/32v.webp)</span>
 
-[Es kommt mir (<span class="doubt">manchmal</span>) vor als philosophierte ich schon mit einem zahnlosen Mund & als schiene mir das Sprechen mit einem zahnlosen Mund als das eigentliche, wertvollere. Bei Kraus sehe ich etwas Ähnliches. Statt daß ich es als Verfall erkennte.]
+[Es kommt mir (<span class="doubt">manchmal</span>) vor als philosophierte ich bereits mit einem zahnlosen Mund & als schiene mir das Sprechen mit einem zahnlosen Mund als das eigentliche, wertvollere. Bei Kraus sehe ich etwas Ähnliches. Statt daß ich es als Verfall erkennte.]
 
 ### [Ms-145](/ms-145/#27.3) <span class="fac">[27\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-145/27.webp)</span>
 
@@ -666,7 +666,7 @@ Man könnte sagen: wie würde ich dann in dem besonderen Fall das Wort “Regel�
 
 ### [Ms-145](/ms-145/#34.3) <span class="fac">[34\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-145/34.webp)</span>
 
-Wenn ich sage A. habe schöne Augen, so kann man mich fragen: was findest Du an seinen Augen schön & ich werde etwa antworten: die Mandelform, die langen Wimpern, die zarten Lider. Was ist das Gemeinsame dieser Augen mit einer gothischen Kirche die ich auch schön finde? Soll ich sagen sie machen mir einen ähnlichen Eindruck? Wie, wenn ich sagte: das Gemeinsame ist daß meine Hand versucht ist sie beide nachzuzeichnen? Das wäre jedenfalls eine _enge Definition_ des Schönen.
+Wenn ich sage A. habe schöne Augen, so kann man mich fragen: was findest Du an seinen Augen schön & ich werde etwa antworten: die Mandelform, die langen Wimpern, die zarten Lider. Was ist das Gemeinsame dieser Augen mit einer gothischen Kirche die ich auch schön finde? Soll ich sagen sie machen mir einen ähnlichen Eindruck? Wie, wenn ich sagte: das Gemeinsame ist daß meine Hand versucht ist sie beide nachzuzeichnen? Das wäre jedenfalls eine von den engen Definitionen des Schönen.
 
 ### [Ms-145](/ms-145/#35.1) <span class="fac">[35\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-145/35.webp)</span>
 
@@ -720,7 +720,7 @@ In einem Tag kann man die Schrecken der Hölle erleben; es ist reichlich genug Z
 
 ### [Ms-157a](/ms-157a/#58r.2+58v.1) <span class="fac">[58r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-157a/58r.webp),[58v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-157a/58v.webp)</span>
 
-Es ist ein großer Unterschied zwischen den Wirkungen einer Schrift die man leicht & fließend lesen kann & einer die man schreiben aber nicht _leicht_ entziffern kann. Man schließt in ihr die Gedanken ein, wie in einer Schatulle.
+Es ist ein großer Unterschied zwischen den Wirkungen einer Schrift die man leicht & fließend lesen kann & einer die man schreiben aber nicht _leicht_ lesen kann. Man schließt in ihr die Gedanken ein, wie in einer Schatulle.
 
 ### [Ms-157a](/ms-157a/#62v.2) <span class="fac">[62v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-157a/62v.webp)</span>
 
@@ -728,7 +728,7 @@ Es ist ein großer Unterschied zwischen den Wirkungen einer Schrift die man leic
 
 ### [Ms-157a](/ms-157a/#66v.2) <span class="fac">[66v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-157a/66v.webp)</span>
 
-Wenn Du ein Opfer bringst & dann darauf eitel bist, so wirst du mit samt deinem Opfer verdammt.
+Wenn Du ein Opfer bringst & dann darauf eitel bist, so wirst du mit samt dem Opfer verdammt.
 
 ### [Ms-157a](/ms-157a/#67v.2) <span class="fac">[67v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-157a/67v.webp)</span>
 
@@ -744,11 +744,11 @@ Das Licht der Arbeit ist ein schönes Licht, das aber nur dann wirklich schön l
 
 ### [Ms-157b](/ms-157b/#15v.3+16r.1) <span class="fac">[15v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-157b/15v.webp),[16r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-157b/16r.webp)</span>
 
-Nur so nämlich können wir der Ungerechtigkeit – oder Leere unserer Behauptungen entgehen, indem wir das Ideal als das was es _ist_, <span class="doubt">nämlich</span> als Vergleichsobjekt – sozusagen als Maßstab – in <span class="doubt">unsrer Betrachtung</span> <span class="doubt">hinstellen</span>, & nicht als das Vorurteil, dem Alles konformieren _muß_. Dies nämlich ist der Dogmatismus.
+Nur so nämlich können unsere Behauptungen der Ungerechtigkeit – oder Leere entgehen, indem wir das Ideal als das was es _ist_, <span class="doubt">nämlich</span> als Vergleichsobjekt – sozusagen als Maßstab – in <span class="doubt">unsrer Betrachtung</span> ansehen, statt als das Vorurteil, dem Alles konformieren müsse. Hierin nämlich liegt der Dogmatismus.
 
 ### [Ms-157b](/ms-157b/#16r.2+16v.1) <span class="fac">[16r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-157b/16r.webp),[16v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-157b/16v.webp)</span>
 
-Was ist denn aber das Verhältnis einer Betrachtung wie der Spenglers & der meinen? … in dem die Philosophie so leicht verfallen kann. Die Ungerechtigkeit bei Spengler: Das Ideal verliert nichts von seiner Würde, wenn es als Prinzip der Betrachtungsform hingestellt wird. Eine gute Maßeinheit. –
+Was ist denn aber das Verhältnis einer Betrachtung wie der Spenglers & der meinen? … in dem unsre Philosophie so leicht verfallen kann. Die Ungerechtigkeit bei Spengler: Das Ideal verliert nichts von seiner Würde, wenn es als Prinzip der Betrachtungsform hingestellt wird. Eine gute Maßeinheit. –
 
 ### [Ms-118](/ms-118/#17r.2+17v.1) <span class="fac">[17r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-118/17r.webp),[17v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-118/17v.webp)</span>
 
@@ -758,7 +758,7 @@ Etwas besser geschlafen. Lebendige Träume. Etwas niedergedrückt; Wetter & Befi
 
 ### [Ms-118](/ms-118/#20r.2+20v.1) <span class="fac">[20r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-118/20r.webp),[20v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-118/20v.webp)</span>
 
-Beinahe ähnlich, wie man sagt, daß die alten Physiker plötzlich gefunden haben, daß sie zu wenig Mathematik verstehen, um die Physik bewältigen zu können, kann man sagen, daß die jungen Menschen heutzutage plötzlich in der Lage sind, daß der normale, gute Verstand für die seltsamen Ansprüche des Lebens nicht mehr ausreicht. Es ist alles so verzwickt geworden, daß zu seiner Bewältigung ein ausnahmsweiser Verstand gehörte. Denn es genügt nicht mehr, das Spiel gut spielen zu können, sondern die Frage ist immer wieder: was für ein Spiel ist jetzt überhaupt zu spielen?
+Beinahe ähnlich, wie man sagt, daß die alten Physiker plötzlich gefunden haben, daß sie zu wenig Mathematik verstehen, um die Physik bewältigen zu können, kann man sagen, daß die jungen Menschen heutzutage plötzlich in der Lage sind, daß der normale, gute Verstand für die seltsamen Ansprüche des Lebens nicht mehr ausreicht. Es ist alles so verzwickt geworden, daß, es zu bewältigen, ein ausnahmsweiser Verstand gehörte. Denn es genügt nicht mehr, das Spiel gut spielen zu können, sondern immer wieder ist die Frage: ist dieses Spiel jetzt überhaupt zu spielen & welches ist das rechte Spiel?
 
 ### [Ms-118](/ms-118/#21v.2) <span class="fac">[21v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-118/21v.webp)</span>
 
@@ -788,7 +788,7 @@ Ich glaube, daß diese Art, im Innern Musik zu hören, vielleicht sehr allgemein
 
 ### [Ms-118](/ms-118/#86v.2+87r.1) <span class="fac">[86v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-118/86v.webp),[87r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-118/87r.webp)</span>
 
-Wenn man z.B. gewisse bildhafte Sätze als Dogmen des Denkens für die Menschen festlegt, so zwar, daß man damit nicht Meinungen bestimmt, aber den _Ausdruck_ der Meinungen völlig beherrscht, so wird dies eine sehr eigentümliche Wirkung haben. Die Menschen werden unter einer unbedingten, fühlbaren Tyrannei leben, ohne doch sagen zu können, daß sie nicht frei sind. Ich meine, daß die Katholische Kirche es irgendwie ähnlich macht. Denn das Dogma hat die Form des Ausdrucks einer Behauptung, & es ist an ihm nicht zu rütteln, & dabei _kann_ man jede praktische Meinung mit ihm in Einklang bringen; freilich manche leichter, manche schwerer. Es ist keine _Wand_ die Meinung zu beschränken, sondern wie eine _Bremse_, die aber praktisch den gleichen Dienst tut; etwa als hängte man, um Deine Bewegungsfreiheit zu beschränken, ein Gewicht an Deinen Fuß. Dadurch nämlich wird das Dogma unwiderlegbar & dem Angriff entzogen.
+Wenn man z.B. gewisse bildhafte Sätze als Dogmen des Denkens für die Menschen festlegt, so zwar, daß man damit nicht Meinungen bestimmt, aber den _Ausdruck_ aller Meinungen völlig beherrscht, so wird dies eine sehr eigentümliche Wirkung haben. Die Menschen werden unter einer unbedingten, fühlbaren Tyrannei leben, ohne doch sagen zu können, sie seien nicht frei. Ich meine, daß die Katholische Kirche es irgendwie ähnlich macht. Denn das Dogma hat die Form des Ausdrucks einer Behauptung, & es ist an ihm nicht zu rütteln, & dabei _kann_ man jede praktische Meinung mit ihm in Einklang bringen; freilich manche leichter, manche schwerer. Es ist keine _Wand_ die Bewegung zu beschränken, aber ein Gewicht, uns an den Fuß gehängt, das uns nicht _weit_ gehen lassen wird. Dadurch nämlich wird das Dogma unwiderlegbar & dem Angriff entzogen.
 
 ### [Ms-118](/ms-118/#87r.3+87v.1) <span class="fac">[87r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-118/87r.webp),[87v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-118/87v.webp)</span>
 
@@ -802,11 +802,11 @@ Wenn ich für mich denke ohne ein Buch schreiben zu wollen, so springe ich um da
 
 ### [Ms-118](/ms-118/#113r.2+113v.1+114r.1) <span class="fac">[113r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-118/113r.webp),[113v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-118/113v.webp),[114r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-118/114r.webp)</span>
 
-Leute haben mir manchmal gesagt, sie könnten das & das nicht beurteilen, sie hätten nicht Philosophie gelernt. Dies ist ein irritierender Unsinn, es wird vorgegeben, die Philosophie sei irgend eine Wissenschaft. Und man redet von ihr etwa wie von der Medizin. – – Das aber kann man sagen, daß Leute, die nie eine Untersuchung philosophischer Art angestellt haben, wie die meisten Mathematiker z.B., nicht mit den richtigen Sehwerkzeugen für so eine Untersuchung oder Prüfung ausgerüstet sind. Beinahe, wie Einer der nicht gewohnt ist im Wald nach Beeren zu suchen, keine findet, weil sein Auge für sie nicht geschärft ist & er nicht weiß, wo insbesondere man nach ihnen ausschauen muß. So geht der in der Philosophie Ungeübte an allen Stellen vorbei, wo Schwierigkeiten unter dem Gras verborgen liegen, während der Geübte dort stehenbleibt & fühlt, hier sei eine Schwierigkeit, obwohl er sie noch nicht sieht. – Und, kein Wunder, wenn man weiß wie lange auch der Geübte, der wohl merkt, hier liege eine Schwierigkeit, suchen muß, um sie zu finden. Wenn etwas gut versteckt ist, ist es schwer zu finden.
+Leute sagen gelegentlich, sie könnten das & das nicht beurteilen, sie hätten nicht Philosophie gelernt. Dies ist ein irritierender Unsinn: denn es wird vorgegeben, die Philosophie sei irgend eine Wissenschaft. Und man redet von ihr etwa wie von der Medizin. – – Das aber kann man sagen, daß Leute, die nie eine Untersuchung philosophischer Art angestellt haben, wie die meisten Mathematiker z.B., nicht mit den richtigen Sehwerkzeugen für derlei Untersuchung oder Prüfung ausgerüstet sind. So, wie Einer der nicht gewohnt ist im Wald nach Blumen, Beeren oder Kräutern zu suchen, keine findet, weil sein Auge für sie nicht geschärft ist & er nicht weiß, wo insbesondere man nach ihnen ausschauen muß. So geht der in der Philosophie Ungeübte an allen Stellen vorbei, wo Schwierigkeiten unter dem Gras verborgen liegen, während der Geübte dort stehenbleibt & fühlt, hier sei eine Schwierigkeit, obgleich er sie noch nicht sieht. – Und, kein Wunder, wenn man weiß wie lange auch der Geübte, der wohl merkt, hier liege eine Schwierigkeit, suchen muß, um sie zu finden. Wenn etwas gut versteckt ist, ist es schwer zu finden.
 
 ### [Ms-118](/ms-118/#117v.3+118r.1+118v.1+BCr.1) <span class="fac">[117v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-118/117v.webp),[118r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-118/118r.webp),[118v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-118/118v.webp),[BCr\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-118/BCr.webp)</span>
 
-Man kann von religiösen Gleichnissen sagen, sie bewegen sich am Rande des Abgrundes. Z.B. von der Allegorie Bunyans. Denn wie, wenn wir bloß dazusetzen: “und alle diese Fallen, Sümpfe, Abwege, sind vom Herrn des Weges angelegt, die Ungeheuer, Diebe, Räuber von ihm geschaffen worden”? Gewiß, das ist nicht der Sinn des Gleichnisses! aber diese Fortsetzung liegt zu nahe! Sie nimmt dem Gleichnis, für Viele & für mich, seine Kraft. Dann aber besonders, wenn dies – sozusagen – verschwiegen wird. Anders wäre es, wenn auf Schritt & Tritt offen gesagt würde: ‘Ich brauche dies als Gleichnis, aber schau: hier stimmt es nicht’. Dann hätte man nicht das Gefühl, daß man hintergangen wird, daß jemand versucht auch auf Schleichwegen zu überzeugen. Man kann Einem z.B. sagen: “Danke Gott für das Gute, was Du empfängst, aber beklage Dich nicht über das Übel, wie Du es natürlich tätest, wenn ein Mensch Dir abwechselnd Gutes & Übles widerfahren ließe”. Es werden Lebensregeln in Bilder gekleidet. Und diese Bilder können mir dienen, zu _beschreiben_, was wir tun sollen, aber nicht dazu, es zu _begründen_. Denn um begründen zu können, dazu müßten sie auch weiter stimmen. Ich kann sagen: “Danke diesen Bienen für ihren Honig, als wären es gute Menschen, die ihn für Dich bereitet haben”; das ist _verständlich_ & beschreibt, wie ich wünsche, Du sollest Dich benehmen. Aber nicht: “Danke ihnen, denn sieh', wie gut sie sind!” – denn sie können Dich im nächsten Augenblick stechen. Die Religion sagt: _Tu dies_! – _Denk so_! – aber sie kann es nicht begründen, & versucht sie es auch nur, so stößt sie ab; denn zu jedem Grund, den sie gibt, gibt es einen stichhältigen Gegengrund. Überzeugender ist es, zu sagen: “Denke so! – so seltsam dies scheinen mag. –” Oder: “Möchtest Du das nicht tun? – so abstoßend es ist. –”
+Man kann von religiösen Gleichnissen sagen, sie bewegen sich am Rande des Abgrundes. Z.B. von der Allegorie Bunyans. Denn wie, wenn wir bloß dazusetzen: “und alle diese Fallen, Sümpfe, Abwege, sind vom Herrn des Weges angelegt, die Ungeheuer, Diebe, Räuber von ihm geschaffen worden”? Gewiß, das ist nicht der Sinn des Gleichnisses! aber diese Fortsetzung liegt zu nahe! Sie nimmt dem Gleichnis, für Viele & für mich, seine Kraft. Dann aber besonders, wenn dies – sozusagen – verschwiegen wird. Anders wäre es, wenn auf Schritt & Tritt offen gesagt würde: ‘Ich brauche dies als Gleichnis, aber schau: hier stimmt es nicht’. Dann hätte man nicht das Gefühl, daß man hintergangen wird, daß jemand versucht auch auf Schleichwegen zu überzeugen. Man kann Einem z.B. sagen: “Danke Gott für das Gute, was Du empfängst, aber beklage Dich nicht über das Übel: wie Du es natürlich tätest, wenn ein Mensch Dir abwechselnd Gutes & Übles widerfahren ließe”. Es werden Lebensregeln in Bilder gekleidet. Und diese Bilder können mir dienen, zu _beschreiben_, was wir tun sollen, aber nicht dazu, es zu _begründen_. Denn um begründen zu können, dazu müßten sie auch weiter stimmen. Ich kann sagen: “Danke diesen Bienen für ihren Honig, als wären sie gute Menschen, die ihn für Dich bereitet haben”; das ist _verständlich_ & beschreibt, wie ich wünsche, Du sollest Dich benehmen. Aber nicht: “Danke ihnen, denn sieh', wie gut sie sind!” – denn sie können Dich im nächsten Augenblick stechen. Die Religion sagt: _Tu dies_! – _Denk so_! – aber sie kann es nicht begründen, & versucht sie es auch nur, so stößt sie ab; denn zu jedem Grund, den sie gibt, gibt es einen stichhältigen Gegengrund. Überzeugender ist es, zu sagen: “Denke so! – so seltsam dies scheinen mag. –” Oder: “Möchtest Du das nicht tun? – so abstoßend es ist. –”
 
 ### [Ms-118](/ms-118/#BCr.2) <span class="fac">[BCr\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-118/BCr.webp)</span>
 
@@ -818,15 +818,15 @@ Gnadenwahl: So darf man nur schreiben unter den fürchterlichsten Leiden – & d
 
 01.10.1937
 
-Russell tat im Laufe unserer Gespräche oft den Ausspruch: “Logic 's hell!” – Und dies drückt _ganz_ aus, was wir beim Nachdenken über die logischen Probleme empfanden; nämlich ihre ungeheure Schwierigkeit. Ihre Härte – <span class="doubt">ihre</span> Härte & _Glätte_.
+Russell tat im Laufe unserer Gespräche oft den Ausspruch: “Logic 's hell!” – Und dies drückt _ganz_ aus, was sowohl er wie ich im Nachdenken über die logischen Probleme empfanden; nämlich ihre ungeheure Schwierigkeit. Ihre Härte – <span class="doubt">ihre</span> Härte & _Glätte_.
 
-Der Hauptgrund dieser <span class="doubt">Empfindung</span> war, glaube ich, das Faktum: daß jede neue Erscheinung der Sprache, an die man nachträglich denken mochte die frühere Erklärung als unbrauchbar erweisen konnte.
+Die Empfindung war, daß die Sprache immer neue, & unmöglichere, Forderungen heranbringen konnte – jeden Erklärungsversuch vereitelnd. –
 
-Das aber ist die Schwierigkeit in die Sokrates verwickelt wird, wenn er versucht, Begriffe zu definieren. Immer wieder taucht eine Anwendung des Wortes auf, die mit dem Begriff nicht vereinbar erscheint, zu dem uns andere Anwendungen geleitet haben. Man sagt: es _ist_ doch nicht so! – aber es _ist_ doch so! – & kann nichts tun als sich diese Gegensätze beständig zu wiederholen.
+Das aber ist die Schwierigkeit in die Sokrates verwickelt wird, wenn er die Definition eines Begriffs zu geben versucht. Immer wieder taucht eine Anwendung des Wortes auf, die mit dem Begriff nicht vereinbar erscheint, zu dem uns andere Anwendungen geleitet haben. Man sagt: es _ist_ doch nicht so! – aber es _ist_ doch so! – & kann nichts tun als sich diese Gegensätze beständig zu wiederholen.
 
 ### [Ms-119](/ms-119/#71.2+72.1) <span class="fac">[71\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-119/71.webp),[72\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-119/72.webp)</span>
 
-Die Quelle, die in den Evangelien ruhig & klar fließt, scheint in den Briefen des Paulus zu _schäumen_. Oder, so scheint es _mir_. Vielleicht ist es eben bloß meine eigene Unreinheit, die hier die Trübung hineinsieht; denn warum sollte diese Unreinheit nicht das klare verunreinigen können? Aber _mir_ ist es, als sähe ich hier menschliche Leidenschaft, etwas wie Stolz oder Zorn, was sich nicht mit der Demut der _Evangelien_ reimt. Als wäre hier _doch_ ein Betonen der eigenen Person, _& zwar als religiöser Akt_, was dem Evangelium fremd ist. Ich möchte fragen – & möge dies keine Blasphemie sein – : “Was hätte wohl Christus zu Paulus gesagt?” Aber man könnte mit Recht darauf antworten: Was geht Dich das an? Schau, daß _Du_ anständiger wirst! Wie Du bist, kannst Du überhaupt nicht verstehen, was hier die Wahrheit sein mag.
+Die Quelle, die in den Evangelien ruhig & durchsichtig fließt, scheint in den Briefen des Paulus zu _schäumen_. Oder, so scheint es _mir_. Vielleicht ist es eben bloß meine eigene Unreinheit, die hier die Trübung hineinsieht; denn warum sollte diese Unreinheit nicht das klare verunreinigen können? Aber _mir_ ist es, als sähe ich hier menschliche Leidenschaft, etwas wie Stolz oder Zorn, was sich nicht mit der Demut der _Evangelien_ reimt. Als wäre hier _doch_ ein Betonen der eigenen Person, _& zwar als religiöser Akt_, was dem Evangelium fremd ist. Ich möchte fragen – & möge dies keine Blasphemie sein – : “Was hätte wohl Christus zu Paulus gesagt?” Aber man könnte mit Recht darauf antworten: Was geht Dich das an? Schau, daß _Du_ anständiger wirst! Wie Du bist, kannst Du überhaupt nicht verstehen, was hier die Wahrheit sein mag.
 
 ### [Ms-119](/ms-119/#72.2+73.1) <span class="fac">[72\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-119/72.webp),[73\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-119/73.webp)</span>
 
@@ -838,11 +838,11 @@ Laß uns menschlich sein. –
 
 ### [Ms-119](/ms-119/#83.3+84.1) <span class="fac">[83\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-119/83.webp),[84\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-119/84.webp)</span>
 
-Nahm soeben Äpfel aus einem Papiersack, wo sie lang gelegen hatten; viele mußte ich zur Hälfte wegschneiden & wegwerfen. Als ich dann einen Satz von mir abschrieb, dessen letzte Hälfte schlecht war, sah ich ihn gleich als zur Hälfte faulen Apfel. Und so geht es mir überhaupt. Alles was mir in den Weg kommt wird mir zum Bild dessen, worüber ich nachdenke. (Ist dies eine gewisse Weiblichkeit der Einstellung?)
+Nahm soeben Äpfel aus einem Papiersack, wo sie lang gelegen hatten; viele mußte ich zur Hälfte wegschneiden & wegwerfen. Als ich dann einen Satz von mir abschrieb, dessen letzte Hälfte schlecht war, sah ich ihn gleich als zur Hälfte faulen Apfel. Und so geht es mir überhaupt. Alles was mir in den Weg kommt wird in mir zum Bild dessen, worüber ich nachdenke. (Ist dies eine gewisse Weiblichkeit der Einstellung?)
 
 ### [Ms-119](/ms-119/#108.1) <span class="fac">[108\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-119/108.webp)</span>
 
-Mir geht es bei dieser Arbeit so, wie vielen geht, wenn sie sich vergebens anstrengen (<span class="doubt">sich</span>) einen Namen in die Erinnerung zu rufen; man sagt da: “denk an etwas anderes, dann wird es Dir einfallen” – & so mußte ich immer wieder an anderes denken, damit mir das einfallen konnte, wonach ich lange _gesucht_ hatte.
+Mir ging es bei dieser Arbeit so, wie es einem geht, wenn man sich vergebens anstrengt (<span class="doubt">sich</span>) einen Namen in die Erinnerung zu rufen; man sagt da: “denk an etwas anderes, dann wird es Dir einfallen” – & so mußte ich immer wieder an Anderes denken, damit mir das einfiel, wonach ich lange _gesucht_ hatte.
 
 ### [Ms-119](/ms-119/#146.4+147.1) <span class="fac">[146\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-119/146.webp),[147\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-119/147.webp)</span>
 
@@ -878,7 +878,7 @@ Es ist unmöglich wahrer über sich selbst zu schreiben, als man _ist_! Das ist 
 
 ### [Ms-120](/ms-120/#54r.2+54v.1+55r.1+55v.1) <span class="fac">[54r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-120/54r.webp),[54v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-120/54v.webp),[55r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-120/55r.webp),[55v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-120/55v.webp)</span>
 
-Große Wohltat für mich _heute_ arbeiten zu können. Aber ich vergesse alle Wohltaten so leicht! Ich lese: “Niemand kann Jesum einen Herrn heißen, außer durch den Heiligen Geist.” – Und es ist wahr: ich kann ihn keinen _Herrn_ heißen; weil mir das gar nichts sagt. Ich könnte ihn ‘das Vorbild’, ja ‘Gott’ nennen oder eigentlich: ich kann verstehen wenn er so genannt wird; aber das Wort “Herr” kann ich nicht mit Sinn aussprechen. _Weil ich nicht glaube_, daß er kommen wird mich zu richten; weil mir das nichts sagt. Und das könnte mir nur etwas sagen, wenn ich _ganz_ anders lebte. Was neigt auch mich zu dem Glauben an die Auferstehung Christi hin? Ich spiele gleichsam mit dem Gedanken. – Ist er nicht auferstanden, so ist er im Grab verwest, wie jeder Mensch. _Er ist tot & verwest._ Dann ist er ein Lehrer, wie jeder andere & kann nicht mehr _helfen_; & wir sind wieder verwaist & allein. Und können uns mit der Weisheit & Spekulation begnügen. Wir sind gleichsam in einer Hölle, wo wir nur träumen können & vom Himmel, durch eine Decke gleichsam, abgeschlossen. Wenn ich aber _wirklich_ erlöst werden soll, – so brauche ich _Gewißheit_ – nicht Weisheit, Träumen, Spekulation – und diese Gewißheit ist der Glaube. Und der Glaube ist Glaube an das, was mein _Herz_, meine _Seele_ braucht, nicht mein spekulierender Verstand. Denn meine Seele, mit ihren Leidenschaften, gleichsam mit ihrem Fleisch & Blut muß erlöst werden, nicht mein abstrakter Geist. Man kann vielleicht sagen: Nur die _Liebe_ kann die Auferstehung glauben. Oder: Es ist die _Liebe_, was die Auferstehung glaubt. Man könnte sagen: Die erlösende Liebe glaube auch an die Auferstehung; hält auch an der Auferstehung fest. Was den Zweifel bekämpft, ist <span class="doubt">gleichsam</span> die _Erlösung_. Das Festhalten an _ihr_ muß das Festhalten an diesem Glauben sein. ⋎ Das heißt also: sei erst erlöst & halte an Deiner Erlösung (halte Deine Erlösung) fest – dann wirst Du sehen daß Du an diesem Glauben festhältst. Das kann also nur geschehen, wenn Du dich nicht mehr auf diese Erde stützst, sondern am Himmel hängst. Dann ist _alles_ anders und es ist ‘kein Wunder’, wenn Du dann kannst, was du jetzt nicht kannst. (Anzusehen ist freilich der Hängende wie der Stehende aber das Kräftespiel in ihm ist ja ein ganz anderes & er kann daher ganz Anderes tun als der Stehende.)
+Große Wohltat für mich _heute_ arbeiten zu können. Aber ich vergesse alle Wohltaten so leicht! Ich lese: “& niemand kann Jesum einen Herrn heißen, außer durch den Heiligen Geist.” – Und es ist wahr: ich kann ihn keinen _Herrn_ heißen; weil mir das gar nichts sagt. Ich könnte ihn ‘das Vorbild’, ja ‘Gott’ nennen oder eigentlich: ich kann verstehen wenn er so genannt wird; aber das Wort “Herr” kann ich nicht mit Sinn aussprechen. _Weil ich nicht glaube_, daß er kommen wird mich zu richten; weil mir das nichts sagt. Und das könnte mir nur etwas sagen, wenn ich _ganz_ anders lebte. Was neigt auch mich zu dem Glauben an die Auferstehung Christi hin? Ich spiele gleichsam mit dem Gedanken. – Ist er nicht auferstanden, so ist er im Grab verwest, wie jeder Mensch. _Er ist tot & verwest._ Dann ist er ein Lehrer, wie jeder andere & kann nicht mehr _helfen_; & wir sind wieder verwaist & allein. Und können uns mit der Weisheit & Spekulation begnügen. Wir sind gleichsam in einer Hölle, wo wir nur träumen dürfen & vom Himmel, durch eine Decke gleichsam, abgeschlossen. Wenn ich aber _wirklich_ erlöst werden soll, – so brauche ich _Gewißheit_ – nicht Weisheit, Träumen, Spekulation – und diese Gewißheit ist der Glaube. Und der Glaube ist Glaube an das, was mein _Herz_, meine _Seele_ braucht, nicht mein spekulierender Verstand. Denn meine Seele, mit ihren Leidenschaften, gleichsam mit ihrem Fleisch & Blut muß erlöst werden, nicht mein abstrakter Geist. Man kann vielleicht sagen: Nur die _Liebe_ kann die Auferstehung glauben. Oder: Es ist die _Liebe_, was die Auferstehung glaubt. Man könnte sagen: Die erlösende Liebe glaube auch an die Auferstehung; hält auch an der Auferstehung fest. Was den Zweifel bekämpft, ist <span class="doubt">gleichsam</span> die _Erlösung_. Das Festhalten an _ihr_ muß das Festhalten an diesem Glauben sein. ⋎ Das heißt also: sei erst erlöst & halte an Deiner Erlösung (halte Deine Erlösung) fest – dann wirst Du sehen daß Du an diesem Glauben festhältst. Das kann also nur geschehen, wenn Du dich nicht mehr auf die Erde stützst, sondern am Himmel hängst. Dann ist _alles_ anders und es ist ‘kein Wunder’, wenn Du dann kannst, was du jetzt nicht kannst. (Anzusehen ist freilich der Hängende wie der Stehende aber das Kräftespiel in ihm ist ja ein ganz anderes & er kann daher ganz Anderes tun als der Stehende.)
 
 ### [Ms-120](/ms-120/#56v.2) <span class="fac">[56v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-120/56v.webp)</span>
 
@@ -888,11 +888,11 @@ Freud's Idee: Das Schloß ist im Wahnsinn nicht zerstört nur verändert; der al
 
 ### [Ms-120](/ms-120/#71r.5) <span class="fac">[71r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-120/71r.webp)</span>
 
-Von einer Brucknerschen Symphonie kann man sagen, sie habe _zwei_ Anfänge: den Anfang des ersten & den Anfang des zweiten Gedankens. Diese beiden Gedanken verhalten sich nicht wie Blutsverwandte zu einander sondern wie Mann und Weib.
+Von einer Brucknerschen Symphonie kann man sagen, sie habe _zwei_ Anfänge: den Anfang des ersten & den Anfang des zweiten Gedankens. Diese beiden Gedanken sind miteinander nicht blutsverwandt sondern verhalten sich zu einander wie Mann und Weib.
 
 ### [Ms-120](/ms-120/#71v.1) <span class="fac">[71v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-120/71v.webp)</span>
 
-Die Brucknersche Neunte ist gleichsam ein _Protest_ gegen die Beethovensche & dadurch wird sie erträglich, was sie, als eine Art Nachahmung, nicht wäre. Sie verhält sich zur Beethovenschen sehr ähnlich, wie der Lenausche Faust zum Goetheschen, nämlich der katholische Faust zum aufgeklärten etc. etc.
+Die Brucknersche Neunte ist gleichsam _gegen_ die Beethovensche geschrieben & dadurch wird sie erträglich, was sie, als eine Art Nachahmung, nicht wäre. Sie verhält sich zur Beethovenschen sehr ähnlich, wie der Lenausche Faust zum Goetheschen, nämlich der katholische Faust zum aufgeklärten etc. etc.
 
 ### [Ms-120](/ms-120/#141v.3) <span class="fac">[141v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-120/141v.webp)</span>
 
@@ -921,13 +921,13 @@ Erscheinungen mit sprachähnlichem Charakter in der Musik oder Architektur. Die 
 
 11.06.1938
 
-Im Rennen der Philosophie gewinnt, wer am langsamsten laufen kann. Oder: der, der das Ziel zuletzt erreicht.
+Im Rennen der Philosophie gewinnt, wer am langsamsten laufen kann. Oder: der, der als letzter ankommt.
 
 ### [Ms-122](/ms-122/#65r.3+65v.1) <span class="fac">[65r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/65r.webp),[65v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/65v.webp)</span>
 
 30.12.1939
 
-Sich psychoanalysieren lassen ist irgendwie ähnlich vom Baum der Erkenntnis essen. Die Erkenntnis, die man dabei erhält, stellt uns (neue) ethische Probleme; trägt aber nichts zu ihrer Lösung bei.
+Sich psychoanalysieren lassen kann ähnlich dem Essen vom Baum der Erkenntnis sein. Die Erkenntnis, die man dabei erhält, stellt uns (neue) ethische Probleme; trägt aber nichts zu ihrer Lösung bei.
 
 ### [Ms-162a](/ms-162a/#18.2) <span class="fac">[18\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-162a/18.webp)</span>
 
@@ -953,7 +953,7 @@ Das Genie hat nicht mehr Licht als ein andrer, rechtschaffener Mensch – aber e
 
 ### [Ms-162b](/ms-162b/#24r.4+24v.1) <span class="fac">[24r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-162b/24r.webp),[24v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-162b/24v.webp)</span>
 
-Worin wird die Seele von eiteln Gedanken bewegt, – wenn sie doch eitel sind? Nun sie _wird_ von ihnen bewegt. (Wie kann der Wind den Baum bewegen, wo er doch nur Wind ist? Nun er _bewegt_ ihn; & vergiß es nicht.)
+Worin wird die Seele von eiteln Gedanken bewegt, – wenn sie doch eitel sind? Nun sie _wird_ von ihnen bewegt. (Wie kann der Wind den Baum bewegen, wo er doch nur Luft ist? Nun er _bewegt_ ihn; & vergiß es nicht.)
 
 ### [Ms-162b](/ms-162b/#37r.2) <span class="fac">[37r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-162b/37r.webp)</span>
 
@@ -1005,7 +1005,7 @@ Shakespeare, könnte man sagen, zeigt den Tanz der menschlichen Leidenschaften. 
 
 ### [Ms-162b](/ms-162b/#63r.1) <span class="fac">[63r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-162b/63r.webp)</span>
 
-Die Gleichnisse des N.T. lassen jede beliebige Tiefe der Interpretation zu. Sie sind ohne Boden.
+Die Gleichnisse des N.T. lassen jede beliebige Tiefe des Verstandes zu. Sie sind ohne einen Boden.
 
 ### [Ms-162b](/ms-162b/#63r.2) <span class="fac">[63r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-162b/63r.webp)</span>
 
@@ -1015,13 +1015,13 @@ _Sie_ haben weniger Stil, als das erste Sprechen eines Kindes. Auch im höchsten
 
 10.01.1940
 
-In aller großen Kunst ist ein _wildes_ Tier: _gezähmt_. Bei Mendelssohn, z.B., nicht. Alle große Kunst hat als ihren Grundbaß die primitiven Triebe des Menschen. Sie sind nicht die _Melodie_ (wie, vielleicht, bei Wagner), aber das was der Melodie die _Tiefe_ & Gewalt gibt. In _diesem_ Sinne kann man Mendelssohn einen “_reproduktiven_” Künstler nennen. –
+In aller großen Kunst ist ein _wildes_ Tier: _gezähmt_. Bei Mendelssohn, z.B., nicht. Alle große Kunst hat als ihren Grundbaß die primitiven Triebe des Menschen. Sie sind nicht die _Melodie_ (wie, vielleicht, bei Wagner), aber das was der Melodie ihre _Tiefe_ & Gewalt gibt. In _diesem_ Sinne kann man Mendelssohn einen “_reproduktiven_” Künstler nennen. –
 
-Im gleichen Sinn: mein Haus für Gretl ist das Resultat entschiedener Feinhörigkeit, _guter_ Manieren, der Ausdruck eines großen _Verständnisses_ (für eine Kultur, etc.). Aber das _ursprüngliche_ Leben, das _wilde_ Leben, welches sich austoben möchte – fehlt. Man könnte also auch sagen, es fehlt ihm die _Gesundheit_ (Kierkegaard). (Treibhauspflanze.)
+Im gleichen Sinn: mein Haus für Gretl ist das Produkt entschiedener Feinhörigkeit, _guter_ Manieren, der Ausdruck eines großen _Verständnisses_ (für eine Kultur, etc.). Aber das _ursprüngliche_ Leben, das _wilde_ Leben, welches sich austoben möchte – fehlt. Man könnte also auch sagen: es fehlt ihm die _Gesundheit_ (Kierkegaard). (Treibhauspflanze.)
 
 ### [Ms-122](/ms-122/#95v.3+96r.1) <span class="fac">[95v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/95v.webp),[96r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/96r.webp)</span>
 
-Ein Lehrer, der während des Unterrichts gute, oder sogar erstaunliche Resultate aufweisen kann, ist darum kein guter Lehrer, denn es ist möglich, daß er seine Schüler, während sie unter seinem unmittelbaren Einfluß stehen, zu einer ihnen unnatürlichen Höhe emporzieht, ohne sie doch zu dieser Höhe zu entwickeln, so daß sie sofort zusammensinken, wenn der Lehrer die Schulstube verläßt. Dies gilt vielleicht von mir; ich habe daran gedacht. (Mahlers Lehraufführungen waren ausgezeichnet, wenn er sie leitete; das Orchester schien sofort zusammenzusinken, wenn er es nicht selbst leitete.)
+Ein Lehrer, der während des Unterrichts gute, oder selbst erstaunliche Resultate aufweisen kann, ist darum kein guter Lehrer, denn es ist möglich, daß er seine Schüler, während sie unter seinem unmittelbaren Einfluß stehen, zu einer ihnen unnatürlichen Höhe emporzieht, ohne sie doch zu dieser Höhe zu entwickeln, so daß sie sofort zusammensinken, wenn der Lehrer die Schulstube verläßt. Dies gilt vielleicht von mir; ich habe daran gedacht. (Mahlers Lehraufführungen waren ausgezeichnet, wenn er sie leitete; das Orchester schien sofort zusammenzusinken, wie er es nicht selbst leitete.)
 
 ### [Ms-122](/ms-122/#118r.4+118v.1) <span class="fac">[118r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/118r.webp),[118v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/118v.webp)</span>
 
@@ -1031,7 +1031,7 @@ Ein Lehrer, der während des Unterrichts gute, oder sogar erstaunliche Resultate
 
 ### [Ms-122](/ms-122/#118v.3) <span class="fac">[118v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/118v.webp)</span>
 
-Damit verbunden: Wir mögen mit Recht sagen “er hat jetzt das gleiche Gesicht wie früher” – obwohl die Messung in beiden Fällen Verschiedenes ergab. Wie werden die Worte “der gleiche Gesichtsausdruck” gebraucht? – Wie weiß man, daß Einer <span class="doubt">diese Worte</span> richtig gebraucht? Aber wie weiß ich, daß _ich_ sie richtig gebrauche?
+Damit verbunden: Wir mögen mit Recht sagen “er macht jetzt das gleiche Gesicht wie früher” – obwohl die Messung in beiden Fällen Verschiedenes ergab. Wie werden die Worte “der gleiche Gesichtsausdruck” gebraucht? – Wie weiß man, daß Einer <span class="doubt">diese Worte</span> richtig gebraucht? Aber wie weiß ich, daß _ich_ sie richtig gebrauche?
 
 ### [Ms-117](/ms-117/#151.4) <span class="fac">[151\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-117/151.webp)</span>
 
@@ -1047,7 +1047,7 @@ Trachte geliebt & nicht-bewundert zu werden.
 
 ### [Ms-117](/ms-117/#156.2) <span class="fac">[156\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-117/156.webp)</span>
 
-Man muß manchmal einen Ausdruck aus der Sprache herausnehmen, ihn zum Reinigen geben, – & kann ihn dann wieder in den Verkehr einführen.
+Man muß manchmal einen Ausdruck aus der Sprache herausziehen, ihn zum Reinigen geben, – & kann ihn dann wieder in den Verkehr einführen.
 
 ### [Ms-117](/ms-117/#160.4) <span class="fac">[160\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-117/160.webp)</span>
 
@@ -1061,7 +1061,7 @@ Du kannst nicht die Lüge nicht aufgeben wollen & die Wahrheit sagen.
 
 ### [Ms-117](/ms-117/#225.2) <span class="fac">[225\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-117/225.webp)</span>
 
-Den richtigen Stil schreiben heißt, den Wagen genau auf's Geleise setzen.
+Den richtigen Stil schreiben heißt, den Wagen _gerade_ auf's Geleise setzen.
 
 ### [Ms-117](/ms-117/#237.2) <span class="fac">[237\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-117/237.webp)</span>
 
@@ -1071,7 +1071,7 @@ Wenn dieser Stein sich jetzt nicht bewegen will, wenn er eingekeilt ist, beweg' 
 
 ### [Ms-117](/ms-117/#237.3) <span class="fac">[237\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-117/237.webp)</span>
 
-Wir wollen Dich nur richtig auf die Bahn setzen, wenn Dein Wagen schief auf den Schienen steht; fahren lassen wir Dich dann allein.
+Wir wollen Dich nur richtig auf die Bahn setzen, wenn Dein Wagen nämlich schief auf den Schienen stand. Fahren kannst Du dann allein.
 
 ### [Ms-117](/ms-117/#253.2) <span class="fac">[253\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-117/253.webp)</span>
 
@@ -1081,7 +1081,7 @@ Wir wollen Dich nur richtig auf die Bahn setzen, wenn Dein Wagen schief auf den 
 
 02.07.1940
 
-Das Verführerische der kausalen Betrachtungsweise ist, daß sie einen dazu führt zu sagen: “Natürlich, so muß es geschehen.” Während man denken sollte: _so_, & auf viele andere Weisen kann es geschehen sein.
+Das Verführerische der kausalen Betrachtungsweise ist, daß sie einen dazu führt zu sagen: “Natürlich – so mußte es geschehen.” Während man denken sollte: _so_, & auf viele andere Arten kann es geschehen sein.
 
 ### [Ms-162b](/ms-162b/#67v.2) <span class="fac">[67v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-162b/67v.webp)</span>
 
@@ -1089,7 +1089,7 @@ Wenn wir die ethnologische Betrachtungsweise verwenden, heißt das, daß wir die
 
 ### [Ms-162b](/ms-162b/#68v.2) <span class="fac">[68v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-162b/68v.webp)</span>
 
-Eine meiner wichtigsten Methoden ist es mir den historischen Gang der Entwicklung unsrer Gedanken anders vorzustellen als er in Wirklichkeit verlaufen ist. Tut man das so zeigt uns das Problem eine ganz neue Seite.
+Eine meiner wichtigsten Methoden ist es mir den historischen Gang der Entwicklung unsrer Gedanken anders vorzustellen als er in Wirklichkeit war. Tut man das so zeigt uns das Problem eine ganz neue Seite.
 
 ### [Ms-162b](/ms-162b/#69v.2) <span class="fac">[69v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-162b/69v.webp)</span>
 
@@ -1141,11 +1141,11 @@ Du mußt freilich Altes herbeitragen. Aber zu einem _Bau_. – (W.)
 
 ### [Ms-124](/ms-124/#31.4+32.1) <span class="fac">[31\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/31.webp),[32\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/32.webp)</span>
 
-(Im Alter _entschlüpfen_ uns wieder die Probleme, so wie in der Jugend. Wir können sie nicht nur nicht aufknacken, wir können sie auch nicht halten.)
+(Im Alter _entschlüpfen_ uns wieder die Probleme, so wie in der Jugend. Wir können sie nicht nur nicht aufbrechen, wir können sie auch nicht halten.)
 
 ### [Ms-124](/ms-124/#49.2) <span class="fac">[49\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/49.webp)</span>
 
-Welche seltsame Stellungnahme der Wissenschaftler –: “Das wissen wir noch nicht; aber es läßt sich wissen, & es ist nur eine Frage der Zeit, so wird man es wissen”! Als ob es sich von selbst verstünde. <span class="doubt">–</span>
+Welche seltsame Stellungnahme der Wissenschaftler –: “Das wissen wir noch nicht, aber es läßt sich wissen, & es ist nur eine Frage der Zeit, so wird man es wissen”! Als ob es sich von selbst verstünde. <span class="doubt">–</span>
 
 ### [Ms-124](/ms-124/#56.2) <span class="fac">[56\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/56.webp)</span>
 
@@ -1181,7 +1181,7 @@ Die Personen eines Dramas erregen unsere Teilnahme, sie sind uns wie Bekannte, o
 
 ### [Ms-125](/ms-125/#3v.1) <span class="fac">[3v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/3v.webp)</span>
 
-Der Mathematiker (Pascal) der die Schönheit eines Theorems der Zahlentheorie bewundert; er bewundert gleichsam eine Naturschönheit. Es ist wunderbar, sagt er, welch herrliche Eigenschaften die Zahlen haben. Es ist als bewunderte er die Gesetzmäßigkeiten eines Kristalls.
+Der Mathematiker (Pascal) der die Schönheit eines Theorems von den Zahlen bewundert; er bewundert gleichsam eine Naturschönheit. Es ist wunderbar, sagt er, welch herrliche Eigenschaften die Zahlen haben. Es ist als bewunderte er die Regelmäßigkeiten einer Art von _Kristall_.
 
 ### [Ms-125](/ms-125/#3v.2) <span class="fac">[3v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/3v.webp)</span>
 
@@ -1197,11 +1197,11 @@ Ehe man ein Flugzeug hatte hat man Flugzeuge erträumt & wie die Welt mit ihnen 
 
 ### [Ms-125](/ms-125/#23r.2) <span class="fac">[23r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/23r.webp)</span>
 
-Die populär-wissenschaftlichen Schriften unserer Wissenschaftler drücken nicht (harte) Arbeit aus, sondern das Ruhn auf den Lorbeeren.
+Die populär-wissenschaftlichen Schriften unserer Wissenschaftler drücken nicht harte Arbeit aus, sondern sind der Ausdruck des Ruhens auf den Lorbeeren.
 
 ### [Ms-125](/ms-125/#23r.3+23v.1) <span class="fac">[23r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/23r.webp),[23v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/23v.webp)</span>
 
-Wenn Du die Liebe eines Menschen _hast_, so kannst Du sie mit keinem Opfer überzahlen aber jedes Opfer ist zu groß, um Dir sie zu _erkaufen_.
+Wenn Du die Liebe eines Menschen _hast_, so kannst Du sie mit keinem Opfer überzahlen aber jedes Opfer ist zu viel, um Dir sie zu _erkaufen_.
 
 ### [Ms-125](/ms-125/#43r.3+43v.1) <span class="fac">[43r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/43r.webp),[43v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/43v.webp)</span>
 
@@ -1209,7 +1209,7 @@ Förmlich wie es einen _tiefen_ & einen seichten Schlaf gibt, so gibt es Gedanke
 
 ### [Ms-125](/ms-125/#45r.1) <span class="fac">[45r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/45r.webp)</span>
 
-Du kannst den Keim nicht aus dem Boden ziehen. Du kannst ihm nur Wärme, Feuchtigkeit & Licht geben & dann muß er wachsen. (Nur mit Vorsicht darfst Du ihn selbst _berühren_.)
+Du kannst den Keim nicht aus dem Boden ziehen. Du gibst ihm Wärme, Feuchtigkeit & Licht & dann muß er wachsen. (Nur mit Vorsicht darfst Du ihn selbst _angreifen_.)
 
 ### [Ms-125](/ms-125/#57r.3) <span class="fac">[57r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/57r.webp)</span>
 
@@ -1219,7 +1219,7 @@ Du kannst den Keim nicht aus dem Boden ziehen. Du kannst ihm nur Wärme, Feuchti
 
 18.05.1942
 
-Ein Mensch ist in einem Zimmer _gefangen_, wenn die Türe unversperrt ist, sich nach innen öffnet; er aber nicht auf die Idee kommt zu _ziehen_, statt gegen sie zu drücken.
+Ein Mensch ist in einem Zimmer _gefangen_, wenn die Tür unversperrt ist, sich nach innen öffnet; er aber nicht auf die Idee kommt zu _ziehen_, statt gegen sie zu drücken.
 
 ### [Ms-125](/ms-125/#58r.2) <span class="fac">[58r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/58r.webp)</span>
 
@@ -1227,7 +1227,7 @@ Bring den Menschen in die unrichtige Atmosphäre & nichts wird funktionieren wie
 
 ### [Ms-125](/ms-125/#58r.3+58v.1) <span class="fac">[58r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/58r.webp),[58v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/58v.webp)</span>
 
-Wenn Weiß zu Schwarz wird, sagen manche Menschen “Es ist im wesentlichen noch immer dasselbe”. Und andere, wenn die Farbe um einen Grad dunkler wird, sagen “Es hat sich _ganz_ verändert”.
+Wenn Weiß zu Schwarz wird, sagen manche Menschen “Es ist im wesentlichen noch immer dasselbe”. Und andere, wenn die Farbe um einen Grad dunkler wurde, sagen “Es hat sich _ganz_ verändert”.
 
 ### [Ms-126](/ms-126/#33.3) <span class="fac">[33\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/33.webp)</span>
 
@@ -1253,7 +1253,7 @@ Denk' Dir jemand hätte vor 2000 Jahren die _Form_
 
 ![](../graphics/127,27.svg)
 
-erfunden & gesagt, sie werde einmal die Form eines Instruments der Fortbewegung sein. Oder vielleicht: es hätte jemand den vollständigen _Mechanismus_ der Dampfmaschine konstruiert, ohne die geringste Ahnung, wie er als Motor benützt werden könnte.
+erfunden & gesagt, sie werde einmal die Form eines Instruments der Fortbewegung sein. Oder vielleicht: es hätte jemand den vollständigen _Mechanismus_ der Dampfmaschine konstruiert, ohne irgend welche Ahnung, wie er als Motor benützt werden könnte.
 
 ### [Ms-127](/ms-127/#70.3) <span class="fac">[70\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/70.webp)</span>
 
@@ -1267,11 +1267,11 @@ Genie ist das, was uns das Talent des Meisters vergessen macht.
 
 ### [Ms-127](/ms-127/#70.5+71.1) <span class="fac">[70\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/70.webp),[71\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/71.webp)</span>
 
-Genie ist das, was uns das Talent vergessen macht.
+Genie ist das, was uns das Geschick vergessen macht.
 
 ### [Ms-127](/ms-127/#71.2) <span class="fac">[71\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/71.webp)</span>
 
-Wo das Genie dünn ist kann das Geschick durchschauen. (Meistersinger Vorspiel.)
+Wo das Genie dünn ist kann das Geschick durchblicken. (Meistersinger Vorspiel.)
 
 ### [Ms-127](/ms-127/#71.3) <span class="fac">[71\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/71.webp)</span>
 
@@ -1285,13 +1285,13 @@ Nur wo das Genie dünn ist, kann man das Talent sehen.
 
 27.02.1944
 
-Warum soll ich nicht Ausdrücke entgegen ihrem ursprünglichen Gebrauch verwenden? Tut das z.B. nicht Freud, wenn er auch einen Angsttraum einen Wunschtraum nennt? Wo ist der Unterschied? In der wissenschaftlichen Betrachtung ist der neue Gebrauch durch eine _Theorie_ gerechtfertigt. Und ist diese Theorie falsch, dann ist auch der neue, ausgedehnte Gebrauch aufzugeben. In der Philosophie aber sind es nicht wahre oder falsche Meinungen über Naturvorgänge, auf die sich der ausgedehnte Gebrauch stützt. Keine Tatsache rechtfertigt ihn (&) keine kann ihn stützen.
+Warum soll ich nicht Ausdrücke entgegen ihrem ursprünglichen Gebrauch verwenden? Tut das z.B. nicht der Wissenschaftler, wenn er auch einen Angsttraum einen Wunschtraum nennt? Wo ist der Unterschied? In der wissenschaftlichen Betrachtung ist der neue Gebrauch durch eine _Theorie_ gerechtfertigt. Und ist diese Theorie falsch, dann ist auch der neue, ausgedehnte Gebrauch aufzugeben. In der Philosophie aber sind es nicht wahre oder falsche Meinungen über Naturvorgänge, auf die sich der ausgedehnte Gebrauch stützt. Keine Erfahrung rechtfertigt ihn, keine kann ihn stützen.
 
 ### [Ms-127](/ms-127/#73.2+74.1) <span class="fac">[73\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/73.webp),[74\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/74.webp)</span>
 
-Wir sagen: “Du verstehst doch diesen Ausdruck? Nun, so wie Du ihn immer verstehst, so gebrauche auch ich ihn.” [Nicht: “… in _der_ Bedeutung …”]
+Man sagt uns: “Du verstehst doch diesen Ausdruck? Nun also, in der Bedeutung, die Du kennst, gebrauche auch ich ihn.” [Nicht: “… in _der_ Bedeutung …”]
 
-Als wäre die Bedeutung eine Aura, die das Wort in jederlei Verwendung herübernimmt.
+Als wäre die Bedeutung eine Aura, die das Wort mitbringt & in jede Art der Verwendung herübernimmt.
 
 ### [Ms-127](/ms-127/#82.1) <span class="fac">[82\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/82.webp)</span>
 
@@ -1303,7 +1303,7 @@ Der Philosoph ist der, der in sich viele Krankheiten des Verstandes heilen muß,
 
 ### [Ms-127](/ms-127/#222.2+223.1) <span class="fac">[222\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/222.webp),[223\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/223.webp)</span>
 
-Wenn wir im Leben vom Tod umgeben sind, so auch in der Gesundheit des Verstands vom Wahnsinn.
+Wenn wir im Leben vom Tod umgeben sind, so auch im alltäglichen Verstand vom Wahnsinn.
 
 ### [Ms-127](/ms-127/#224.3+225.1) <span class="fac">[224\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/224.webp),[225\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/225.webp)</span>
 
@@ -1311,7 +1311,7 @@ Denken _wollen_ ist eins; Talent zum Denken haben, ein Anderes.
 
 ### [Ms-127](/ms-127/#235.3) <span class="fac">[235\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/235.webp)</span>
 
-Wenn etwas an der Freudschen Lehre von der Traumdeutung ist; so zeigt sie, in wie _komplizierter_ Weise der menschliche Geist Bilder der Tatsachen macht.
+Wenn etwas an der Freudschen Lehre von der Traumdeutung ist; so zeigt sie, in wie _komplizierter_ Weise der menschliche Geist Bilder der Tatsachen malt.
 
 ### [Ms-127](/ms-127/#235.4+236.1) <span class="fac">[235\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/235.webp),[236\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/236.webp)</span>
 
@@ -1391,7 +1391,7 @@ Wem so in dieser Not gegeben ist sein Herz zu öffnen statt es zusammenzuziehen,
 
 ### [Ms-128](/ms-128/#51.2) <span class="fac">[51\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-128/51.webp)</span>
 
-Wer das Herz so öffnet im reuigen Bekenntnis zu Gott, öffnet es auch für die Anderen. Er verliert damit seine Würde als besonderer Mensch & wird daher wie ein Kind. Nämlich ohne Amt, Würde, & Abstand vor den Andern. Sich vor den Andern öffnen kann man nur aus einer besonderen Art von Liebe. Die gleichsam anerkennt, daß wir alle böse Kinder sind.
+Wer das Herz so öffnet im reuigen Bekenntnis zu Gott, öffnet es auch für die Anderen. Er verliert damit seine Würde als ausgezeichneter Mensch & wird daher wie ein Kind. Nämlich ohne Amt, Würde, & Abstand vor den Andern. Sich vor den Andern öffnen kann man nur aus einer besonderen Art von Liebe. Die gleichsam anerkennt, daß wir alle böse Kinder sind.
 
 ### [Ms-128](/ms-128/#51.3) <span class="fac">[51\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-128/51.webp)</span>
 
@@ -1419,7 +1419,7 @@ Man kann vernünftigerweise nicht einmal auf Hitler eine Wut haben; wieviel weni
 
 ### [Ms-180a](/ms-180a/#14v.1) <span class="fac">[14v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-180a/14v.webp)</span>
 
-Wenn Leute gestorben sind, so sehen wir ihr Leben in einem versöhnlichen Licht. Sein Leben scheint uns durch einen Dunst abgerundet. Aber für _ihn_ war's nicht abgerundet, sondern zackig & unvollständig. Für ihn gibt es keine Versöhnung; sein Leben ist nackt & elend.
+Wenn Leute gestorben sind, so sehen wir ihr Leben in einem versöhnlichen Licht. Sein Leben scheint uns durch einen Dunst abgerundet. Aber für _ihn_ war's nicht abgerundet, sondern zackig & unvollständig. Für ihn gab es keine Versöhnung; sein Leben ist nackt & elend.
 
 ### [Ms-180a](/ms-180a/#33r.4+33v.1) <span class="fac">[33r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-180a/33r.webp),[33v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-180a/33v.webp)</span>
 
@@ -1459,7 +1459,7 @@ Es ist schwer sich recht zu verstehen, denn dasselbe, was man aus Größe & Güt
 
 ### [Ms-131](/ms-131/#43.2+44.1) <span class="fac">[43\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-131/43.webp),[44\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-131/44.webp)</span>
 
-Ich will also sagen: Wer – z.B. – das Wort “pas” in “je ne sais pas” nicht als “Schritt” _empfinden_ kann, dem kann man nicht einen Ausdruck der Stimme beibringen, indem man ihm sagt “sprich es in dieser Bedeutung aus”. Wenn man vorliest & _gut_ vorlesen will, begleitet man die Worte mit stärkeren Vorstellungen. Wenigstens ist es _oft_ so. Manchmal aber [“Nach Korinthus von Athen …”] ist es die Interpunktion, d.h., die genaue Intonation & die Länge der Pausen, auf die uns alles ankommt.
+Ich will also sagen: Wer – z.B. – das Wort “pas” in “je ne sais pas” nicht als “Schritt” _empfinden_ kann, dem kann man nicht eine Feinheit der Betonung beibringen, indem man ihm sagt “sprich es in dieser Bedeutung aus”. Wenn man vorliest & _gut_ vorlesen will, begleitet man die Worte mit stärkeren Vorstellungen. Wenigstens ist es _oft_ so. Manchmal aber [“Nach Korinthus von Athen …”] ist es die Interpunktion, d.h., die genaue Intonation & die Länge der Pausen, auf die uns alles ankommt.
 
 ### [Ms-131](/ms-131/#46.1) <span class="fac">[46\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-131/46.webp)</span>
 
@@ -1471,7 +1471,7 @@ Die Schwierigkeit _tief_ fassen, ist das Schwere. Denn seicht gefaßt, bleibt si
 
 ### [Ms-131](/ms-131/#49.2) <span class="fac">[49\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-131/49.webp)</span>
 
-Ist sie festgelegt, so verschwinden die alten Probleme; ja es wird schwer, sie wieder zu erfassen. Denn sie sitzen in der Ausdrucksweise; & wird eine neue angezogen, so streift man die alten Probleme mit dem alten Gewand ab.
+Ist die neue Denkweise festgelegt, so verschwinden die alten Probleme; ja es wird schwer, sie wieder zu erfassen. Denn sie sitzen in der Ausdrucksweise; & wird eine neue angezogen, so legt man die alten Probleme mit dem alten Gewand beiseite.
 
 ### [Ms-131](/ms-131/#66.2+67.1) <span class="fac">[66\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-131/66.webp),[67\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-131/67.webp)</span>
 
@@ -1489,7 +1489,7 @@ Der Mensch ist das beste Bild der menschlichen Seele.
 
 ### [Ms-131](/ms-131/#163.3+164.1) <span class="fac">[163\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-131/163.webp),[164\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-131/164.webp)</span>
 
-Die Gleichnisse Shakespeare's sind, _im gewöhnlichen Sinne_, schlecht. Sind sie also dennoch gut – & ob sie es sind, weiß ich nicht – so müssen sie ihr eigenes Gesetz sein. Ihr Klang könnte sie z.B. wahrscheinlich, & zur Wahrheit, machen. Es könnte sein, daß bei Shakespeare die Leichtigkeit, die Selbstherrlichkeit das Wesentliche ist, daß man ihn also hinnehmen müßte, um ihn wirklich bewundern zu können, wie man die Natur, eine Landschaft z.B., hinnimmt. Wenn ich darin Recht habe, so würde das heißen, daß der Stil des ganzen Werkes, ich meine, seiner gesamten Werke, hier das Wesentliche, & Rechtfertigende, ist.
+Die Gleichnisse Shakespeare's sind, _im gewöhnlichen Sinne_, schlecht. Sind sie also dennoch gut – & ob sie es sind, weiß ich nicht – so müssen sie ihr eigenes Gesetz sein. Ihr Klang könnte sie z.B. wahrscheinlich, & zur Wahrheit, machen. Es könnte sein, daß bei Shakespeare die Leichtigkeit, die Selbstherrlichkeit das Wesentliche ist, daß man ihn also hinnehmen müßte, um ihn wirklich bewundern zu können, wie man die Natur, eine Landschaft z.B., hinnimmt. Wenn ich darin Recht habe, so würde das heißen, daß der Stil des ganzen Werkes, ich meine, seiner gesamten Arbeit, hier das Wesentliche, & Rechtfertigende, ist.
 
 ### [Ms-131](/ms-131/#164.2) <span class="fac">[164\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-131/164.webp)</span>
 
@@ -1505,21 +1505,21 @@ Welch ein kleiner Gedanke doch ein ganzes Leben füllen kann!
 
 ### [Ms-131](/ms-131/#181.1) <span class="fac">[181\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-131/181.webp)</span>
 
-Wie man doch sein ganzes Leben lang dasselbe kleine Ländchen bereisen kann, & meinen, es gäbe nichts außer ihm! Man sieht alles in einer merkwürdigen Perspektive (oder Projektion): das Land, was man unaufhörlich bereist, kommt einem ungeheuer groß vor; alle umgebenden Länder sieht man wie schmale Randgebiete.
+Wie man doch sein ganzes Leben lang dasselbe kleine Ländchen bereisen kann, & meinen, es gäbe nichts außer ihm! Man sieht alles in einer merkwürdigen Perspektive (oder Projektion): das Land, was man unaufhörlich bereist, kommt einem ungeheuer groß vor; alle umgebenden Länder sieht man nur wie schmale Ränder.
 
 ### [Ms-131](/ms-131/#182.2) <span class="fac">[182\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-131/182.webp)</span>
 
-Um in die Tiefe zu steigen, braucht man nicht weit reisen; you can do it in your own back-garden.
+Um in die Tiefe zu steigen, braucht man nicht weit reisen, ja Du brauchst dazu nicht Deine nächste & gewöhnliche Umgebung verlassen.
 
 ### [Ms-131](/ms-131/#186.2+187.1) <span class="fac">[186\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-131/186.webp),[187\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-131/187.webp)</span>
 
 03.09.1946
 
-Es ist sehr _merkwürdig_, daß man zu meinen geneigt ist, die Zivilisation – die Häuser, Straßen, Wagen, etc. – entfernten den Menschen von seinem Ursprung, vom Hohen, Unendlichen, u.s.f.. Es scheint dann, als wäre die zivilisierte Umgebung, auch die Bäume & Pflanzen in ihr, billig, eingewickelt in Zellophan, & isoliert von allem Großen & sozusagen von Gott. Es ist ein merkwürdiges Bild, was sich einem da aufdrängt.
+Es ist sehr _merkwürdig_, daß man zu meinen geneigt ist, die Zivilisation – die Häuser, Straßen, Wagen, etc. – entfernten den Menschen von seinem Ursprung, vom Hohen, Unendlichen, u.s.f.. Es scheint dann, als wäre die zivilisierte Umgebung, auch die Bäume & Pflanzen in ihr, billig, eingeschlagen in Zellophan, & isoliert von allem Großen & sozusagen von Gott. Es ist ein merkwürdiges Bild, was sich einem da aufdrängt.
 
 ### [Ms-131](/ms-131/#218.2) <span class="fac">[218\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-131/218.webp)</span>
 
-Meine ‘Errungenschaft’ ist sehr ähnlich der eines Mathematikers, der einen Kalkül erfindet.
+Meine ‘Errungenschaft’ ist sehr ähnlich der eines Mathematikers.
 
 ### [Ms-131](/ms-131/#219.4) <span class="fac">[219\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-131/219.webp)</span>
 
@@ -1527,11 +1527,11 @@ Wenn die Menschen nicht manchmal Dummheiten machten, geschähe überhaupt nichts
 
 ### [Ms-131](/ms-131/#221.2) <span class="fac">[221\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-131/221.webp)</span>
 
-Das rein Körperliche kann unheimlich sein. Vergleiche die Art & Weise, wie man Engel & Teufel darstellt. Was man “Wunder” nennt, muß damit zusammenhängen. Es muß sozusagen eine _heilige Gebärde_ sein.
+Das rein Körperliche kann unheimlich sein. Vergleiche die Gestalten, in denen man Engel & Teufel darstellt. Was man “Wunder” nennt, muß damit zusammenhängen. Es muß sozusagen eine _heilige Gebärde_ sein.
 
 ### [Ms-132](/ms-132/#8.2) <span class="fac">[8\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-132/8.webp)</span>
 
-Wie Du das Wort “Gott” verwendest, zeigt nicht, _wen_ Du _meinst_, sondern was Du meinst.
+Wie Du das Wort “Gott” verwendest, zeigt nicht, _wen_ Du _meinst_, – sondern was Du meinst.
 
 ### [Ms-132](/ms-132/#12.2) <span class="fac">[12\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-132/12.webp)</span>
 
@@ -1545,15 +1545,15 @@ Ein Held sieht dem Tod ins Angesicht, dem wirklichen Tod, nicht bloß dem Bild d
 
 ### [Ms-132](/ms-132/#51.3) <span class="fac">[51\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-132/51.webp)</span>
 
-Worin besteht es: einer musikalischen Phrase mit Verständnis folgen? Ein Gesicht mit einem Gefühl für seinen Ausdruck betrachten? Den Ausdruck des Gesichts eintrinken?
+Worin besteht es: einer musikalischen Phrase mit Verständnis folgen? Ein Gesicht mit dem Gefühl für seinen Ausdruck betrachten? Den Ausdruck des Gesichts eintrinken?
 
 ### [Ms-132](/ms-132/#52.1) <span class="fac">[52\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-132/52.webp)</span>
 
-Denk an das Benehmen Eines, der das Gesicht mit Verständnis für seinen Ausdruck zeichnet. An das Gesicht an die Bewegungen des Zeichnenden; – wie drückt es sich aus, daß jeder Strich, den er macht, von dem Gesicht diktiert ist, daß nichts an seiner Zeichnung willkürlich ist, daß es ein _feines_ Instrument ist? Ist denn das wirklich ein _Erlebnis_? Ich meine: kann man sagen, daß dies ein Erlebnis ausdrückt?
+Denk an das Benehmen Eines, der das Gesicht mit Verständnis für seinen Ausdruck zeichnet. An das Gesicht an die Bewegungen des Zeichnenden; – wie drückt es sich aus, daß jeder Strich, den er macht, von dem Gesicht diktiert wird, daß nichts an seiner Zeichnung willkürlich ist, daß es ein _feines_ Instrument ist? Ist denn das wirklich ein _Erlebnis_? Ich meine: kann man sagen, daß dies ein Erlebnis ausdrückt?
 
 ### [Ms-132](/ms-132/#52.2+53.1) <span class="fac">[52\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-132/52.webp),[53\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-132/53.webp)</span>
 
-Noch einmal: Worin besteht es, einer musikalischen Phrase mit Verständnis folgen, oder, sie mit Verständnis spielen? Sieh nicht in Dich selbst. Frag Dich lieber, was Dich sagen macht, _der Andre_ tue dies. Und _was_ veranlaßt Dich, zu sagen, _er_ habe ein bestimmtes Erlebnis? Ja, sagt man das überhaupt? Würde ich nicht eher vom Andern sagen, er habe eine Menge Erlebnisse? Ich würde wohl sagen “Er erlebt das Thema intensiv”; aber bedenke, was hiervon der Ausdruck ist?
+Noch einmal: Worin besteht es, einer musikalischen Phrase mit Verständnis folgen, oder, sie mit Verständnis spielen? Sieh nicht in Dich selbst. Frag Dich lieber, was Dich sagen macht, _der Andre_ tue dies. Und _was_ veranlaßt Dich, zu sagen, _er_ habe ein bestimmtes Erlebnis? Ja, sagt man das überhaupt? Würde ich nicht eher vom Andern sagen, er habe eine Menge von Erlebnissen? Ich würde wohl sagen “Er erlebt das Thema intensiv”; aber bedenke, was davon der Ausdruck ist.
 
 ### [Ms-132](/ms-132/#53.2+54.1) <span class="fac">[53\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-132/53.webp),[54\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-132/54.webp)</span>
 
@@ -1567,7 +1567,7 @@ Fragst Du: wie ich das Thema empfunden habe, – so werde ich vielleicht sagen: 
 
 25.09.1946
 
-“Er erlebt das Thema intensiv. Es geht etwas in ihm vor, wenn er es hört.” Und _was_?
+“Er erlebt das Thema intensiv. Es geht etwas in ihm vor, während er es hört.” Und _was_?
 
 ### [Ms-132](/ms-132/#59.3+60.1) <span class="fac">[59\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-132/59.webp),[60\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-132/60.webp)</span>
 
@@ -1595,7 +1595,7 @@ Die beiden letzten Takte des “Tod & Mädchen” Themas, das <img class="math m
 
 ### [Ms-132](/ms-132/#62.2+63.1) <span class="fac">[62\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-132/62.webp),[63\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-132/63.webp)</span>
 
-“Lebt wohl!” “Eine ganze Welt des Schmerzes liegt in diesen Worten”. Wie _kann_ sie in ihnen leben? – Sie hängt mit ihnen zusammen. Die Worte sind wie die Eichel aus der ein _Eichenbaum_ wachsen kann. Aber wo ist das Gesetz niedergelegt, wonach aus der Eichel der Baum wächst? Nun, das Bild ist durch die Erfahrung unserem Denken einverleibt.
+“Lebt wohl!” “Eine ganze Welt des Schmerzes liegt in diesen Worten”. Wie _kann_ sie in ihnen liegen? – Sie hängt mit ihnen zusammen. Die Worte sind wie die Eichel aus der ein _Eichenbaum_ wachsen kann. Aber wo ist das Gesetz niedergelegt, wonach aus der Eichel der Baum wächst? Die Erfahrung hat das Bild unserem Denken einverleibt.
 
 ### [Ms-132](/ms-132/#69.2) <span class="fac">[69\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-132/69.webp)</span>
 
@@ -1607,11 +1607,11 @@ Man könnte Gedanken Preise anheften. Manche kosten viel manche wenig. [Broad's 
 
 ### [Ms-132](/ms-132/#136.2+137.1) <span class="fac">[136\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-132/136.webp),[137\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-132/137.webp)</span>
 
-Wenn das Leben schwer erträglich wird, denkt man an Verbesserungen. Aber die wichtigste & wirksamste Verbesserung, die des eigenen Verhaltens, kommt uns kaum in den Sinn, & zu ihr können wir uns am aller schwersten entschließen.
+Wenn das Leben schwer erträglich wird, denkt man an eine Verbesserung der Lage. Aber die wichtigste & wirksamste Veränderung, die des eigenen Verhaltens, kommt uns kaum in den Sinn, & zu ihr können wir uns schwer entschließen.
 
 ### [Ms-132](/ms-132/#145.2) <span class="fac">[145\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-132/145.webp)</span>
 
-Man kann einen Stil schreiben, der in der Form unoriginell ist – wie der meine – aber mit gut gewählten Wörtern; oder aber einen, dessen _Form_ originell, aus dem Innern <span class="doubt">neu</span> gewachsen, ist. (Und natürlich auch einen, der nur irgendwie aus alten <span class="doubt">Möbeln</span> zusammengestopplt ist.)
+Man kann einen Stil schreiben, der in der Form unoriginell ist – wie der meine – aber mit gut gewählten Wörtern; oder aber einen, dessen _Form_ originell, aus dem Innern <span class="doubt">neu</span> gewachsen, ist. (Und natürlich auch einen, der nur irgendwie aus alten Stücken zusammengestopplt ist.)
 
 ### [Ms-132](/ms-132/#167.2+168.1) <span class="fac">[167\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-132/167.webp),[168\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-132/168.webp)</span>
 
@@ -1641,7 +1641,7 @@ Lenaus Faust ist in sofern merkwürdig, als es der Mensch hier nun mit dem Teufe
 
 ### [Ms-132](/ms-132/#205.2+206.1+207.1) <span class="fac">[205\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-132/205.webp),[206\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-132/206.webp),[207\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-132/207.webp)</span>
 
-Ich glaube, Bacon war kein _scharfer Denker_. Er hatte große, sozusagen breite, Visionen. Aber wer nur diese hat, der muß im Versprechen großartig, im Erfüllen ungenügend sein. Man kann eine Flugmaschine _erdichten_, ohne es mit ihren Einzelheiten genau zu nehmen. Ihr Äußeres mag man sich sehr ähnlich dem eines richtigen Aeroplans vorstellen, & ihre Wirkungen malerisch beschreiben. Es ist auch nicht klar, daß so eine Erfindung wertlos sein muß. Vielleicht spornt sie Andere zu einer anderen Art von Arbeit an. – Ja, während diese, sozusagen von fern her, die Vorbereitungen treffen, zum Bauen eines Aeroplans, der wirklich fliegt, beschäftigt <span class="doubt">Jener</span> sich damit, zu träumen, wie dieses Aeroplan aussehen muß, & was er leisten wird. Über den Wert dieser Tätigkeiten ist damit noch _nichts_ gesagt. Die des Träumers _mag_ wertlos sein – & auch die andere.
+Ich glaube, Bacon war kein _scharfer Denker_. Er hatte große, sozusagen breite, Visionen. Aber wer nur diese hat, der muß im Versprechen großartig, im Erfüllen ungenügend sein. Jemand könnte eine Flugmaschine _erdichten_, ohne es mit ihren Einzelheiten genau zu nehmen. Ihr Äußeres mag er sich sehr ähnlich dem eines richtigen Aeroplans vorstellen, & ihre Wirkungen malerisch beschreiben. Es ist auch nicht klar, daß so eine Erdichtung wertlos sein muß. Vielleicht spornt sie Andere zu einer anderen Art von Arbeit an. – Ja, während diese, sozusagen von fern her, die Vorbereitungen treffen, zum Bauen eines Aeroplans, der wirklich fliegt, beschäftigt <span class="doubt">Jener</span> sich damit, zu träumen, wie dieses Aeroplan aussehen muß, & was er leisten wird. Über den Wert dieser Tätigkeiten ist damit noch _nichts_ gesagt. Die des Träumers _mag_ wertlos sein – & auch die andere.
 
 ### [Ms-133](/ms-133/#2r.2+2v.1) <span class="fac">[2r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-133/2r.webp),[2v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-133/2v.webp)</span>
 
@@ -1655,15 +1655,15 @@ Eine Pointe im Gedicht ist _überspitzt_, wenn die Verstandesspitzen nackt zu Ta
 
 ### [Ms-133](/ms-133/#7r.2) <span class="fac">[7r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-133/7r.webp)</span>
 
-Oh es kann ein Schlüssel für ewig da liegen, wohin ihn der Meister gelegt hat, & nie verwendet werden, das Schloß aufzuschließen, dafür der Meister ihn geschmiedet hat.
+Oh es kann ein Schlüssel für ewig da liegen, wohin ihn der Meister gelegt hat, & nie verwendet werden, das Schloß aufzusperren, dafür der Meister ihn geschmiedet hat.
 
 ### [Ms-133](/ms-133/#10r.3) <span class="fac">[10r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-133/10r.webp)</span>
 
-“Es ist höchste Zeit, daß wir diese Erscheinung mit etwas _anderem_ vergleichen” – kann man sagen. – Ich denke da, z.B., an Geisteskrankheiten.
+“Es ist höchste Zeit, daß wir diese Erscheinungen mit etwas _anderem_ vergleichen” – kann man sagen. – Ich denke da, z.B., an Geisteskrankheiten.
 
 ### [Ms-133](/ms-133/#11v.3) <span class="fac">[11v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-133/11v.webp)</span>
 
-Freud hat durch seine phantastischen Pseudo-Erklärungen (gerade weil sie geistreich sind) einen schlimmen Dienst erwiesen. (Jeder Esel hat sie nun zur Hand, mit ihrer Hilfe Krankheitserscheinungen zu ‘erklären’.)
+Freud hat durch seine phantastischen Pseudo-Erklärungen (gerade weil sie geistreich sind) einen schlimmen Dienst erwiesen. (Jeder Esel hat diese Bilder nun zur Hand, mit ihrer Hilfe Krankheitserscheinungen zu ‘erklären’.)
 
 ### [Ms-133](/ms-133/#16r.1) <span class="fac">[16r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-133/16r.webp)</span>
 
@@ -1673,7 +1673,7 @@ Die Ironie in der Musik. Bei Wagner z.B. in den Meistersingern. Unvergleichlich 
 
 02.11.1946
 
-Ich hätte auch sagen können: das Verzerrte in der Musik. In dem Sinne in dem man von gramverzerrten Zügen spricht. Wenn Grillparzer sagt, Mozart habe in der Musik nur das “Schöne” zugelassen, so heißt das, glaube ich, daß er nicht das Verzerrte, Gräßliche zugelassen habe, daß in seiner Musik sich nichts findet, was _diesem_ entspricht. Ob das ganz wahr ist, will ich nicht sagen, aber angenommen, es ist so, so ist es ein Vorurteil Grillparzer, daß es von Rechts wegen nicht anders sein dürfe. Daß die Musik nach Mozart (besonders natürlich durch Beethoven) ihr Sprachgebiet erweitert hat ist weder zu preisen, noch zu beklagen, sondern: _so_ verhält es sich. In Grillparzers <span class="doubt">Verhalten</span> ist eine Art von Undankbarkeit. Wollte er _noch_ einen Mozart haben? Könnte er sich etwas vorstellen, was so einer nun komponieren würde? Hätte er sich Mozart vorstellen können, wenn er ihn nicht gekannt hätte? Hier hat auch der Begriff “das Schöne” manchen Unfug angestellt.
+Ich hätte auch sagen können: das Verzerrte in der Musik. In dem Sinne in dem man von gramverzerrten Zügen spricht. Wenn Grillparzer sagt, Mozart habe in der Musik nur das “Schöne” zugelassen, so heißt das, glaube ich, daß er nicht das Verzerrte, Gräßliche zugelassen habe, daß in seiner Musik sich nichts findet, was _diesem_ entspricht. Ob das ganz wahr ist, will ich nicht sagen, aber angenommen, es ist so, so ist es ein Vorurteil Grillparzer, daß es von Rechts wegen nicht anders sein dürfe. Daß die Musik nach Mozart (besonders natürlich durch Beethoven) ihr Sprachgebiet erweitert hat ist weder zu preisen, noch zu beklagen, sondern: _so hat sie sich gewandelt._ In Grillparzers <span class="doubt">Verhalten</span> ist eine Art von Undankbarkeit. Wollte er _noch_ einen Mozart haben? Könnte er sich etwas vorstellen, was so einer nun komponieren würde? Hätte er sich Mozart vorstellen können, wenn er ihn nicht gekannt hätte? Hier hat auch der Begriff “das Schöne” manchen Unfug angestellt.
 
 ### [Ms-133](/ms-133/#16v.2) <span class="fac">[16v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-133/16v.webp)</span>
 
@@ -1707,7 +1707,7 @@ Was ein Mann träumt, das erfüllt sich so gut wie nie.
 
 27.02.1947
 
-Sokrates, der den Sophisten immer zum Schweigen bringt – bringt er ihn _mit Recht_ zum Schweigen? – Ja, der Sophist weiß nicht, was er zu wissen glaubte; aber das ist kein Triumph für Sokrates. Weder kann es heißen “Sieh da! Du weißt es nicht!” – noch, triumphierend, “Also wissen wir Alle nichts!” Denn ich will nicht denken, _bloß_ um mich selbst, oder gar den Andern, der Unklarheit zu überführen. Ich trachte nicht, etwas zu verstehen, _nur_ um zu sehen, daß ich's noch nicht verstehe.
+Sokrates, der den Sophisten immer zum Schweigen bringt – bringt er ihn _mit Recht_ zum Schweigen? – Ja, der Sophist weiß nicht, was er zu wissen glaubte; aber das ist kein Triumph für Sokrates. Weder kann es heißen “Sieh da! Du weißt es nicht!” – noch, triumphierend, “Also wissen wir Alle nichts!” Denn ich will nicht denken, _bloß_ um mich selbst, oder gar den Andern, der Unklarheit zu überführen. Ich trachte nicht, etwas zu verstehen: _nur_ um zu sehen, daß ich's noch nicht verstehe.
 
 ### [Ms-134](/ms-134/#9.3) <span class="fac">[9\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-134/9.webp)</span>
 
@@ -1731,7 +1731,7 @@ Durch einen Zufall nur könnten die Träume eines Menschen von der Zukunft der P
 
 ### [Ms-134](/ms-134/#28.2) <span class="fac">[28\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-134/28.webp)</span>
 
-Auch der Mathematiker kann natürlich die Wunder (das Kristall) der Natur anstaunen; aber kann er es, wenn es einmal problematisch geworden ist, _was_ er sieht? Ist es wirklich möglich, solange eine philosophische Trübe das <span class="doubt">verschleiert</span>, was das Staunenswerte oder Angestaunte ist? Ich könnte mir denken, daß Einer Bäume bewundert, & auch die Schatten, oder Spiegelungen von Bäumen, die er für Bäume hält. Sagt er sich aber einmal, daß dies doch keine Bäume sind & wird es für ihn problematisch, was sie sind, oder was ihre Beziehung zu Bäumen ist, dann hat die Bewunderung einen Riß, der erst zu heilen ist.
+Auch der Mathematiker kann natürlich die Wunder (das Kristall) der Natur anstaunen; aber kann er es, wenn es einmal problematisch geworden ist, _was_ er denn anschaut? Ist es wirklich möglich, solange eine philosophische Trübe das <span class="doubt">verschleiert</span>, was das Staunenswerte oder Angestaunte ist? Ich könnte mir denken, daß Einer Bäume bewundert, & auch die Schatten, oder Spiegelungen von Bäumen, die er für Bäume hält. Sagt er sich aber einmal, daß es doch keine Bäume sind & wird es für ihn problematisch, was sie sind, oder was ihre Beziehung zu Bäumen ist, dann hat die Bewunderung einen Riß, der erst zu heilen ist.
 
 ### [Ms-134](/ms-134/#76.4+77.1) <span class="fac">[76\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-134/76.webp),[77\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-134/77.webp)</span>
 
@@ -1749,7 +1749,7 @@ Die Falten meines Herzens wollen immer zusammenkleben, & um es zu öffnen müßt
 
 ### [Ms-134](/ms-134/#89.2) <span class="fac">[89\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-134/89.webp)</span>
 
-Der amerikanische dumme & naive Film kann in aller seiner Dummheit & _durch_ sie belehren. Der trottelhafte, nicht-naive englische Film kann nicht belehren. Ich habe oft aus einem dummen amerikanischen Film eine Lehre gezogen.
+Der amerikanische dumme & naive Film kann in aller seiner Dummheit & _durch_ sie belehren. Der trottelhafte, affektierte englische Film kann nicht belehren. Ich habe oft aus einem dummen amerikanischen Film eine Lehre gezogen.
 
 ### [Ms-134](/ms-134/#95.2) <span class="fac">[95\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-134/95.webp)</span>
 
@@ -1757,7 +1757,7 @@ Ist, was ich tue überhaupt der Mühe wert? Doch nur, wenn es von oben her ein L
 
 ### [Ms-134](/ms-134/#100.2+101.1) <span class="fac">[100\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-134/100.webp),[101\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-134/101.webp)</span>
 
-Ich verstehe es vollkommen, wie Einer es _hassen_ kann, wenn ihm die Priorität seiner Erfindung, oder Entdeckung streitig gemacht wird, wie er diese Priorität with tooth & claw zu verteidigen willens sein kann. _Und doch_ ist sie nur eine Chimäre. Es scheint mir freilich zu billig, all zu leicht, wenn _Claudius_ über die Prioritätsstreitigkeiten zwischen Newton & Leibniz spottet; aber es ist, glaube ich, doch wahr, daß dieser Streit nur üblen Schwächen entspringt & von _üblen_ Menschen genährt wird. _Was_ hätte Newton verloren, wenn er die Originalität Leibnizens anerkannt hätte? Gar nichts! Er hätte viel gewonnen. Und doch, wie schwer ist dieses Anerkennen, das Einem, der es versucht, wie ein Eingeständnis des eigenen Unvermögens vorkommt. Nur Menschen, die einen schätzen & zugleich _lieben_, können einem dieses <span class="doubt">Benehmen</span> _leicht_ machen. Es handelt sich natürlich um _Neid_. Und wer ihn fühlt, müßte sich immer sagen: “Es ist ein Irrtum! Es ist ein Irrtum! –”
+Ich verstehe es vollkommen, wie Einer es _hassen_ kann, wenn ihm die Priorität seiner Erfindung, oder Entdeckung streitig gemacht wird, daß er diese Priorität with tooth & claw verteidigen möchte. _Und doch_ ist sie nur eine Chimäre. Es scheint mir freilich zu billig, all zu leicht, wenn _Claudius_ über die Prioritätsstreitigkeiten zwischen Newton & Leibniz spottet; aber es ist, glaube ich, doch wahr, daß dieser Streit nur üblen Schwächen entspringt & von _üblen_ Menschen genährt wird. _Was_ hätte Newton verloren, wenn er die Originalität Leibnizens anerkannt hätte? Gar nichts! Er hätte viel gewonnen. Und doch, wie schwer ist dieses Anerkennen, das Einem, der es versucht, wie ein Eingeständnis des eigenen Unvermögens erscheint. Nur Menschen, die Dich schätzen & zugleich _lieben_, können Dir dieses Verhalten _leicht_ machen. Es handelt sich natürlich um _Neid_. Und wer ihn fühlt, müßte sich immer sagen: “Es ist ein Irrtum! Es ist ein Irrtum! –”
 
 ### [Ms-134](/ms-134/#105.3) <span class="fac">[105\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-134/105.webp)</span>
 
@@ -1771,11 +1771,11 @@ Manchmal sieht man Ideen, wie der Astronom von uns aus weit entlegene Sternenwel
 
 ### [Ms-134](/ms-134/#106.2) <span class="fac">[106\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-134/106.webp)</span>
 
-Wenn ich einen _guten_ Satz geschrieben hätte, & durch Zufall wären es zwei reimende Zeilen, so wäre dies ein _Fehler_.
+Wenn ich einen _guten_ Satz geschrieben hätte, & durch Zufall läse er sich nun als zwei reimende Zeilen, so wäre dies ein _Fehler_.
 
 ### [Ms-134](/ms-134/#106.3+107.1) <span class="fac">[106\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-134/106.webp),[107\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-134/107.webp)</span>
 
-Aus Tolstois falschem Theorisieren, das Kunstwerk übertrage ‘ein Gefühl’, könnte man _viel_ lernen. – Und doch könnte man es, wenn nicht den Ausdruck eines Gefühls, einen Gefühlsausdruck nennen, oder einen gefühlten Ausdruck. Und man könnte auch sagen, daß die Menschen, die ihn verstehen, gleichermaßen zu ihm ‘schwingen’, auf ihn <span class="doubt">antworten</span>. Man könnte sagen: Das Kunstwerk will nicht _etwas anderes_ übertragen, sondern sich selbst. Wie, wenn ich Einen besuche, ich nicht bloß die & die Gefühle in ihm zu erzeugen wünsche, sondern vor allem ihn besuchen, & freilich auch gut aufgenommen werden will. Und schon erst recht unsinnig ist es, zu sagen, der Künstler wünsche, das, was er beim Schreiben, der Andre beim Lesen fühlen solle. Ich kann wohl glauben, ein Gedicht (z.B.) zu verstehen, es so zu verstehen, wie sein Erzeuger es sich wünschen würde, – aber was _er_ beim Schreiben gefühlt haben mag, das kümmert mich _gar_ nicht.
+Aus Tolstois schlechtem Theorisieren, das Kunstwerk übertrage ‘ein Gefühl’, könnte man _viel_ lernen. – Und doch könnte man es, wenn nicht den Ausdruck eines Gefühls, einen Gefühlsausdruck nennen, oder einen gefühlten Ausdruck. Und man könnte auch sagen, daß die Menschen, die ihn verstehen, gleichermaßen zu ihm ‘schwingen’, auf ihn <span class="doubt">antworten</span>. Man könnte sagen: Das Kunstwerk will nicht _etwas anderes_ übertragen, sondern sich selbst. Wie, wenn ich Einen besuche, ich nicht bloß die & die Gefühle in ihm zu erzeugen wünsche, sondern vor allem ihn besuchen, & freilich auch gut aufgenommen werden will. Und schon erst recht unsinnig ist es, zu sagen, der Künstler wünsche, das, was er beim Schreiben, der Andre beim Lesen fühlen solle. Ich kann wohl glauben, ein Gedicht (z.B.) zu verstehen, es so zu verstehen, wie sein Erzeuger es sich wünschen würde, – aber was _er_ beim Schreiben gefühlt haben mag, das kümmert mich _gar_ nicht.
 
 ### [Ms-134](/ms-134/#108.4+109.1) <span class="fac">[108\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-134/108.webp),[109\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-134/109.webp)</span>
 
@@ -1783,11 +1783,11 @@ So, wie ich keine Verse schreiben kann, so kann ich auch Prosa nur _soweit_, & n
 
 ### [Ms-134](/ms-134/#120.3+121.1) <span class="fac">[120\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-134/120.webp),[121\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-134/121.webp)</span>
 
-Es ist _möglich_, daß Jeder, der eine bedeutende Arbeit leistet, eine Fortsetzung, eine Folge, seiner Arbeit im Geiste vor sich sieht, träumt; aber es wäre doch merkwürdig, wenn es nun wirklich so käme, wie er es geträumt hat. Heute nicht an die eigenen Träume zu glauben, ist freilich leicht.
+Es ist nicht unmöglich, daß Jeder, der eine bedeutende Arbeit leistet, eine Fortsetzung, eine Folge, seiner Arbeit im Geiste vor sich sieht, träumt; aber es wäre doch merkwürdig, wenn es nun wirklich so käme, wie er es geträumt hat. Heute nicht an die eigenen Träume zu glauben, ist freilich leicht.
 
 ### [Ms-134](/ms-134/#124.6+125.1) <span class="fac">[124\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-134/124.webp),[125\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-134/125.webp)</span>
 
-Nietzsche schreibt einmal, daß auch die besten Dichter & Denker Mittelmäßiges & Schlechtes geschrieben, nur eben das Gute davon geschieden haben. Aber ganz so ist es nicht. Ein Gärtner hat in seinem Garten freilich neben den Rosen auch den Dünger & <span class="doubt">Kehricht</span> & <span class="doubt">Stroh</span>, aber sie unterscheiden sich nicht nur in der Güte, sondern vor allem auch in der Funktion im Garten. Was wie ein schlechter Satz ausschaut, kann der _Kern_ zu einem guten sein.
+Nietzsche schreibt einmal, daß auch die besten Dichter & Denker Mittelmäßiges & Schlechtes geschrieben, nur eben das Gute davon geschieden haben. Aber ganz so ist es nicht. Ein Gärtner hat in seinem Garten freilich neben den Rosen auch den Dünger & <span class="doubt">Kehricht</span> & <span class="doubt">Stroh</span>, aber sie unterscheiden sich nicht einfach in der Güte, sondern vor allem auch in ihrer Funktion im Garten. Was wie ein schlechter Satz ausschaut, kann der _Kern_ zu einem guten sein.
 
 ### [Ms-134](/ms-134/#129.2) <span class="fac">[129\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-134/129.webp)</span>
 
@@ -1795,7 +1795,7 @@ Die Fähigkeit des ‘Geschmacks’ kann keinen Organismus schaffen, nur einen s
 
 ### [Ms-134](/ms-134/#129.3) <span class="fac">[129\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-134/129.webp)</span>
 
-Der Geschmack reguliert, gebiert nicht.
+Der Geschmack reguliert. Das Gebären ist nicht seine Sache.
 
 ### [Ms-134](/ms-134/#129.4) <span class="fac">[129\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-134/129.webp)</span>
 
@@ -1803,11 +1803,11 @@ Der Geschmack macht _annehmbar_.
 
 ### [Ms-134](/ms-134/#129.5) <span class="fac">[129\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-134/129.webp)</span>
 
-(Darum braucht, glaube ich, der große Schöpfer keinen Geschmack; das Kind kommt wohlgeschaffen zur Welt.) Feilen ist _manchmal_ Tätigkeit des Geschmacks, manchmal nicht. _Ich_ habe Geschmack.
+(Darum braucht, glaube ich, der große Schöpfer nicht Geschmack; das Kind kommt wohlgeschaffen zur Welt.) Feilen ist _manchmal_ Tätigkeit des Geschmacks, manchmal nicht. _Ich_ habe Geschmack.
 
 ### [Ms-134](/ms-134/#130.1) <span class="fac">[130\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-134/130.webp)</span>
 
-Der _feinste_ Geschmack hat mit Schöpferkraft _nichts_ zu tun.
+Auch der _feinste_ Geschmack hat mit Schöpferkraft _nichts_ zu tun.
 
 ### [Ms-134](/ms-134/#130.2) <span class="fac">[130\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-134/130.webp)</span>
 
@@ -1815,7 +1815,7 @@ Geschmack ist Feinheit der Empfindung; Empfindung aber _tut_ nicht, sie nimmt nu
 
 ### [Ms-134](/ms-134/#130.3) <span class="fac">[130\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-134/130.webp)</span>
 
-Ich kann _nicht_ beurteilen, ob ich nur Geschmack, oder auch Originalität habe. Jenen sehe ich klar, diese nicht, oder ganz undeutlich. Und vielleicht muß es so sein, & man sieht nur, was man _hat_, nicht was man ist. Wenn Einer nicht lügt, ist er originell genug. Denn die Originalität, die wünschenswert wäre, kann doch nicht eine Art Kunststück sein, oder eine Eigenheit, wie immer ausgeprägt. Ja schon das ist ein Anfang guter Originalität, nicht sein zu wollen, was man nicht ist. Und alles das ist von Andern schon _viel_ besser gesagt worden.
+Ich vermag _nicht_ zu beurteilen, ob ich nur Geschmack, oder auch Originalität habe. Jenen sehe ich klar, diese nicht, oder ganz undeutlich. Und vielleicht muß es so sein, & man sieht nur, was man _hat_, nicht was man ist. Wenn Einer nicht lügt, ist er originell genug. Denn die Originalität, die wünschenswert wäre, kann doch nicht eine Art Kunststück sein, oder eine Eigenheit, wie immer ausgeprägt. Ja schon das ist ein Anfang guter Originalität, nicht sein zu wollen, was man nicht ist. Und alles das ist von Andern schon _viel_ besser gesagt worden.
 
 ### [Ms-134](/ms-134/#131.1) <span class="fac">[131\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-134/131.webp)</span>
 
@@ -1823,7 +1823,7 @@ Geschmack kann entzücken, aber nicht ergreifen.
 
 ### [Ms-134](/ms-134/#133.3+134.1) <span class="fac">[133\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-134/133.webp),[134\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-134/134.webp)</span>
 
-Man kann einen alten Stil gleichsam in einer neuen Sprache wiedergeben, ihn sozusagen neuaufführen in einer <span class="doubt">Weise</span>, die unsrer Zeit gemäß ist. Man ist dann eigentlich nur reproduktiv. Das habe ich beim Bauen getan. Was ich meine, ist aber _nicht_ ein neues Zurechtstutzen eines alten Stils. Man nimmt nicht die alten Formen & richtet sie dem neuen Geschmack entsprechend her. Sondern man spricht, vielleicht unbewußt, wirklich die alte Sprache, spricht sie aber in einer Art & Weise, die der neuern Welt, darum aber nicht notwendigerweise ihrem Geschmacke, angehört.
+Man kann einen alten Stil gleichsam in einer neueren Sprache wiedergeben, ihn sozusagen neuaufführen in einem Tempo, das unsrer Zeit gemäß ist. Man ist dann in Wirklichkeit nur reproduktiv. Das habe ich beim Bauen getan. Was ich meine, ist aber _nicht_ ein neues Zurechtstutzen eines alten Stils. Man nimmt nicht die alten Formen & richtet sie dem neuen Geschmack entsprechend her. Sondern man spricht, vielleicht unbewußt, in Wirklichkeit die alte Sprache, spricht sie aber in einer Art & Weise, die der neuern Welt, darum aber nicht notwendigerweise ihrem Geschmacke, angehört.
 
 ### [Ms-134](/ms-134/#141.2+142.1) <span class="fac">[141\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-134/141.webp),[142\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-134/142.webp)</span>
 
@@ -1841,7 +1841,7 @@ Kann _ich_ nur keine Schule gründen, oder kann es ein Philosoph nie? Ich kann k
 
 14.04.1947
 
-Der Gebrauch des Wortes “Schicksal”. Unser Verhalten zur Zukunft & Vergangenheit. Wieweit halten wir uns für die Zukunft verantwortlich. Wieviel spekulieren wir über die Zukunft. Wie denken wir über Vergangenheit & Zukunft. Wenn etwas Unangenehmes geschieht: – fragen wir “Wer ist schuld?”, sagen wir “Jemand muß dran schuld sein”, – oder sagen wir “Es war Gottes Wille”, “Es war Schicksal”? Wie, eine Frage stellen, auf ihre Antwort dringen, oder sie nicht stellen, ein anderes Verhalten, eine andere Art des Lebens ausdrückt, _so_, in diesem Sinne, auch ein Ausspruch wie “Es ist Gottes Wille” oder “Wir sind nicht Herren über unser Schicksal”. Was dieser Satz tut, oder doch Ähnliches, könnte auch ein Gebot tun. Auch eins, was man sich selbst gibt. Und umgekehrt kann ein Gebot, z.B. “Murre nicht!” als Feststellung einer Wahrheit ausgesprochen werden. Warum nun bin ich so ängstlich, die Verwendungsarten der ‘Behauptungssätze’ auseinander zu halten? Ist es denn nötig? Haben die Menschen wirklich früher nicht recht verstanden, was sie mit einem Satze wollten? Ist es Pedanterie? – Es ist nur ein Versuch, jeder Art zu ihrem Recht zu verhelfen. Also wohl eine Reaktion gegen die Überschätzung der Wissenschaft. Die Verwendung des Wortes “Wissenschaft” für “alles, was sich ohne Unsinn sagen läßt”, drückt schon diese Überschätzung aus. Denn dies heißt in Wirklichkeit, Aussagen in zwei Klassen zu teilen: gute & schlechte; & schon darin liegt die Gefahr. Es ist ähnlich, als teilte man alle Tiere, Pflanzen & Gesteine ein in nützliche & schädliche. Aber natürlich drücken die Worte “zu ihrem Recht verhelfen” & “Überschätzung” meine Stellungnahme aus. Ich hätte ja auch sagen können: “Ich will dem & dem wieder zu Ansehn verhelfen.”; nur seh ich's nicht so.
+Der Gebrauch des Wortes “Schicksal”. Unser Verhalten zur Zukunft & Vergangenheit. Wieweit halten wir uns für die Zukunft verantwortlich. Wieviel spekulieren wir über die Zukunft. Wie denken wir über Vergangenheit & Zukunft. Wenn etwas Unangenehmes geschieht: – fragen wir “Wer ist schuld?”, sagen wir “Jemand muß dran schuld sein”, – oder sagen wir “Es war Gottes Wille”, “Es war Schicksal”? Wie, eine Frage stellen, auf ihre Antwort dringen, oder sie nicht stellen, ein anderes Verhalten, eine andere Art des Lebens ausdrückt, _so_, in diesem Sinne, auch ein Ausspruch wie “Es ist Gottes Wille” oder “Wir sind nicht Herren über unser Schicksal”. Was dieser Satz tut, oder doch Ähnliches, könnte auch ein Gebot tun. Auch eins, was man sich selbst gibt. Und umgekehrt kann ein Gebot, z.B. “Murre nicht!” als Feststellung einer Wahrheit ausgesprochen werden. Warum nun bin ich so ängstlich, diese Verwendungsarten der ‘Behauptungssätze’ auseinander zu halten? Ist es denn nötig? Haben die Menschen wirklich früher nicht recht verstanden, was sie mit einem Satze wollten? Ist es Pedanterie? – Es ist nur ein Versuch, jeder Art zu ihrem Recht zu verhelfen. Also wohl eine Reaktion gegen die Überschätzung der Wissenschaft. Die Verwendung des Wortes “Wissenschaft” für “alles, was sich ohne Unsinn sagen läßt”, drückt schon diese Überschätzung aus. Denn dies heißt in Wirklichkeit, Aussagen in zwei Klassen zu teilen: gute & schlechte; & schon darin liegt die Gefahr. Es ist ähnlich, als teilte man alle Tiere, Pflanzen & Gesteine ein in nützliche & schädliche. Aber natürlich drücken die Worte “zu ihrem Recht verhelfen” & “Überschätzung” meine Stellungnahme aus. Ich hätte ja auch sagen können: “Ich will dem & dem wieder zu Ansehn verhelfen.”; nur seh ich's nicht so.
 
 ### [Ms-134](/ms-134/#146.2) <span class="fac">[146\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-134/146.webp)</span>
 
@@ -1857,19 +1857,19 @@ Der Philosoph sagt “Sieh' die Dinge _so_ an!” – aber damit ist erstens nic
 
 ### [Ms-134](/ms-134/#147.2+148.1) <span class="fac">[147\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-134/147.webp),[148\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-134/148.webp)</span>
 
-Nichts kommt mir weniger wahrscheinlich vor, als daß ein Wissenschaftler, oder Mathematiker, der mich liest, dadurch in seiner Arbeitsweise ernstlich beeinflußt werden sollte. (In sofern sind meine Warnungen wie die Plakate an den Kartenschaltern der englischen Bahnhöfe “Is your journey really necessary?” Als ob Einer, der das liest sich sagen würde “On second thoughts, _no_”.) Hier muß man mit ganz anderen Geschützen kommen, als ich im Stande bin in's Feld zu führen. Am ehesten könnte ich noch dadurch eine Wirkung erzielen, daß vor allem, auf meine Anregung hin eine _große_ Menge Dreck geschrieben wird, & daß _vielleicht_ dieser die Anregung zu etwas Gutem gibt. Ich dürfte immer nur auf die aller indirekteste Wirkung hoffen.
+Nichts kommt mir weniger wahrscheinlich vor, als daß ein Wissenschaftler, oder Mathematiker, der mich liest, dadurch in seiner Arbeitsweise ernstlich beeinflußt werden sollte. (In sofern sind meine Betrachtungen wie die Plakate an den Kartenschaltern der englischen Bahnhöfe “Is your journey really necessary?” Als ob Einer, der das liest sich sagen würde “Wenn ich's recht bedenke nein”.) Hier muß man mit ganz anderen Geschützen kommen, als ich im Stande bin in's Feld zu führen. Am ehesten könnte ich noch dadurch eine Wirkung erzielen, daß vor allem, durch meine Anregung eine _große_ Menge Dreck geschrieben wird, & daß _vielleicht_ dieser die Anregung zu etwas Gutem wird. Ich dürfte immer nur auf die aller indirekteste Wirkung hoffen.
 
 ### [Ms-134](/ms-134/#148.2) <span class="fac">[148\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-134/148.webp)</span>
 
 Z.B. nichts dümmer, als das Geschwätz über Ursache & Wirkung in Büchern über Geschichte; nichts verkehrter, weniger durchdacht. – Aber wer könnte dem Einhalt tun, dadurch daß er das _sagte_?
 
-(Es ist, als wollte ich durch Reden die Männer- & Frauenmode ändern.)
+(Es wäre, als wollte ich durch Reden die Kleidung der Frauen & der Männer ändern.)
 
 ### [Ms-134](/ms-134/#156.5+157.1) <span class="fac">[156\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-134/156.webp),[157\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-134/157.webp)</span>
 
 11.05.1947
 
-Denke dran, wie man von Labor's Spiel gesagt hat “Er _spricht_”. Wie eigentümlich! Was war es, was einen in diesem Spiel so an ein Sprechen gemahnt hat? Und wie merkwürdig, daß diese Ähnlichkeit mit dem Sprechen nicht etwas uns Nebensächliches, sondern etwas Wichtiges & Großes ist! – Die Musik, & gewiß _manche_ Musik, möchten wir eine Sprache nennen, _manche_ Musik gewiß nicht. (Nicht, daß damit ein Werturteil gefällt sein muß!)
+Denke dran, wie man von Labor's Spiel gesagt hat “Er _spricht_”. Wie eigentümlich! Was war es, was einen in diesem Spiel so an ein Sprechen gemahnt hat? Und wie merkwürdig, daß die Ähnlichkeit mit dem Sprechen nicht etwas uns Nebensächliches, sondern etwas Wichtiges & Großes ist! – Die Musik möchten wir eine ‘Sprache’ nennen; & gewiß gilt das von _mancher_ Musik – & von mancher gewiß nicht.
 
 ### [Ms-134](/ms-134/#157.3) <span class="fac">[157\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-134/157.webp)</span>
 
@@ -1889,7 +1889,7 @@ Die Wehen bei der Geburt neuer Begriffe.
 
 ### [Ms-135](/ms-135/#7v.3+8r.1) <span class="fac">[7v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-135/7v.webp),[8r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-135/8r.webp)</span>
 
-Es könnte sein, daß die Wissenschaft & Industrie, & ihr Fortschritt, das Bleibendste der heutigen Welt ist. Daß jede Mutmaßung eines Zusammenbruchs der Wissenschaft & Industrie einstweilen, & auf _lange_ Zeit, ein bloßer Traum sei & daß Wissenschaft & Industrie noch & mit unendlichem Jammer die Welt einigen werden, ich meine, sie zu _einem_ Reich zusammenfassen werden, in dem dann freilich alles eher als der Friede wohnen wird. Denn die Wissenschaft & die Industrie entscheiden doch die Kriege, oder so scheint es.
+Es könnte sein, daß die Wissenschaft & Industrie, & ihr Fortschritt, das Bleibendste der heutigen Welt ist. Daß jede Mutmaßung eines Zusammenbruchs der Wissenschaft & Industrie einstweilen, & auf _lange_ Zeit, ein bloßer Traum ist & daß Wissenschaft & Industrie noch & mit unendlichem Jammer die Welt einigen werden, ich meine, sie zu _einem_ Reich zusammenfassen werden, in welchem dann freilich alles eher als der Friede wohnen wird. Denn die Wissenschaft & die Industrie entscheiden doch die Kriege, oder so scheint es.
 
 ### [Ms-135](/ms-135/#12r.1) <span class="fac">[12r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-135/12r.webp)</span>
 
@@ -1905,7 +1905,7 @@ Die Gedanken steigen, langsam, wie Blasen an die Oberfläche.
 
 ### [Ms-135](/ms-135/#51v.1) <span class="fac">[51v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-135/51v.webp)</span>
 
-Manchmal ist es, als sähe man einen Gedanken, eine Idee, als undeutlichen Punkt fern am Horizont; & dann kommt er oft mit überraschender Geschwindigkeit näher.
+Manchmal ist es, als sähe man einen Gedanken, eine Idee, als undeutlichen Punkt fern am Horizont; & dann kommt er oft mit überraschender Geschwindigkeit ganz nahe heran.
 
 ### [Ms-135](/ms-135/#51v.4+52r.1) <span class="fac">[51v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-135/51v.webp),[52r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-135/52r.webp)</span>
 
@@ -1917,7 +1917,7 @@ Möge Gott dem Philosophen Einsicht geben in das, was vor aller Augen liegt.
 
 ### [Ms-135](/ms-135/#55v.3) <span class="fac">[55v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-135/55v.webp)</span>
 
-Das Leben ist wie ein Weg auf einer Bergschneide; rechts & links glatte Abhänge, auf denen Du in dieser, oder jener Richtung unaufhaltsam hinunterrutscht. Immer wieder sehe ich Menschen so rutschen & sage “Wie könnte sich ein Mensch da helfen!”. Und _das_ heißt: “den freien Willen leugnen”. Das ist die Stellungnahme, die sich in diesem ‘Glauben’ ausdrückt. Es ist aber kein _wissenschaftlicher_ Glaube, hat nichts mit wissenschaftlichen Überzeugungen zu tun.
+Das Leben ist wie ein Weg auf einer Bergschneide; rechts & links glitschige Abhänge, auf denen Du in der einen oder andern Richtung unaufhaltsam hinunterrutscht. Immer wieder sehe ich Menschen so rutschen & sage “Wie könnte sich ein Mensch da helfen!”. Und _das_ heißt: “den freien Willen leugnen”. Das ist die Stellungnahme, die sich in diesem ‘Glauben’ ausdrückt. Es ist aber kein _wissenschaftlicher_ Glaube, hat nichts mit wissenschaftlichen Überzeugungen zu tun.
 
 ### [Ms-135](/ms-135/#56r.1) <span class="fac">[56r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-135/56r.webp)</span>
 
@@ -1937,7 +1937,7 @@ Wer zu viel weiß, für den ist es schwer nicht zu lügen.
 
 ### [Ms-136](/ms-136/#16b.3+17a.1) <span class="fac">[16b\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-136/16b.webp),[17a\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-136/17a.webp)</span>
 
-Es kommt mir vor als könne ein religiöser Glaube nur (etwas wie) das leidenschaftliche sich entscheiden zu einem Koordinatensystem sein. Also obgleich es _Glaube_ ist, doch eine Art des Lebens, oder eine Art das Leben zu beurteilen. Ein leidenschaftliches Ergreifen _dieser_ Auffassung. Und die Instruktion in einem religiösen Glauben müßte also die Darstellung, Beschreibung jenes Bezugssystems sein & zugleich ein in's-Gewissen-reden. Und diese beiden müßten am Schluß bewirken, daß der Instruierte selber, aus eigenem, jenes Bezugssystem leidenschaftlich erfaßt. Es wäre als ließe mich jemand auf der einen Seite meine hoffnungslose Lage sehen, auf der andern stellte er mir <span class="doubt">das Rettungs</span>werkzeug dar, bis ich, aus eigenem, oder doch jedenfalls nicht von dem _Instrukteur_ an der Hand geführt, auf den zustürzte & ihn ergriffe.
+Es kommt mir vor als könne ein religiöser Glaube nur (etwas wie) das leidenschaftliche sich entscheiden für ein Bezugssystem sein. Also obgleich es _Glaube_ ist, doch eine Art des Lebens, oder eine Art das Leben zu beurteilen. Ein leidenschaftliches Ergreifen _dieser_ Auffassung. Und die Instruktion in einem religiösen Glauben müßte also die Darstellung, Beschreibung jenes Bezugssystems sein & zugleich ein in's-Gewissen-reden. Und diese beiden müßten am Schluß bewirken, daß der Instruierte selber, aus eigenem, jenes Bezugssystem leidenschaftlich erfaßt. Es wäre als ließe mich jemand auf der einen Seite meine hoffnungslose Lage sehen, auf der andern stellte er mir <span class="doubt">das Rettungs</span>werkzeug dar, bis ich, aus eigenem, gewiß aber nicht von dem _Instrukteur_ an der Hand geführt, auf den zustürzte & ihn ergriffe.
 
 ### [Ms-136](/ms-136/#18b.2) <span class="fac">[18b\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-136/18b.webp)</span>
 
@@ -1945,7 +1945,7 @@ Einmal wird vielleicht aus dieser Zivilisation eine Kultur entspringen. Dann wir
 
 ### [Ms-136](/ms-136/#31a.5) <span class="fac">[31a\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-136/31a.webp)</span>
 
-Wir sagen in einer wissenschaftlichen Untersuchung alles Mögliche; machen viele Aussagen, deren Rolle in der Untersuchung wir nicht verstehen. Denn wir sagen ja nicht etwa alles mit einem bewußten Zweck, sondern unser Mund geht eben. Wir gehen durch herkömmliche Gedankenbewegungen, machen, automatisch, Übergänge gemäß den <span class="doubt">Techniken</span>, die wir gelernt haben. Und nun müssen wir erst was wir gesagt haben sichten. Wir haben eine ganze Menge unnütze, ja zweckwidrige Bewegungen gemacht, müssen nun unsre Gedankenbewegungen philosophisch klären.
+Wir sagen in einer wissenschaftlichen Untersuchung alles Mögliche; machen viele Aussagen, deren Rolle in der Untersuchung wir nicht verstehen. Denn wir sagen ja nicht etwa alles mit einem bewußten Zweck, sondern unser Mund geht eben. Wir gehen durch herkömmliche Gedankenbewegungen, machen, automatisch, Gedankenübergänge gemäß den Formen, die wir gelernt haben. Und nun müssen wir erst was wir gesagt haben sichten. Wir haben eine ganze Menge unnütze, ja zweckwidrige Bewegungen gemacht, müssen nun unsre Gedankenbewegungen philosophisch klären.
 
 ### [Ms-136](/ms-136/#37a.5+37b.1) <span class="fac">[37a\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-136/37a.webp),[37b\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-136/37b.webp)</span>
 
@@ -1953,7 +1953,7 @@ Mir scheint, ich bin noch weit von dem Verständnis dieser Dinge, nämlich von d
 
 ### [Ms-167](/ms-167/#10v.2) <span class="fac">[10v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-167/10v.webp)</span>
 
-Architektur verherrlicht etwas (denn sie dauert). Sie verherrlicht ihren Zweck.
+Architektur verherrlicht etwas denn sie ist eine Geste die dauert. Sie verherrlicht ihren Zweck.
 
 ### [Ms-167](/ms-167/#10v.4) <span class="fac">[10v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-167/10v.webp)</span>
 
@@ -1993,7 +1993,7 @@ Wo Andre weitergehn, dort bleib ich stehn.
 
 ### [Ms-136](/ms-136/#81a.3) <span class="fac">[81a\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-136/81a.webp)</span>
 
-[→ Zum Vorwort.] Nicht ohne Widerstreben übergebe ich das Buch der Öffentlichkeit. Die Hände, in die es geraten wird, sind zumeist nicht diejenigen, in denen ich es mir gerne vorstelle. Möge es – das wünsche ich ihm – bald gänzlich von den philosophischen Journalisten vergessen werden, & so vielleicht einer <span class="doubt">edleren</span> Art von Lesern aufbewahrt bleiben.
+[→ Zum Vorwort.] Mit Widerstreben übergebe ich das Buch der Öffentlichkeit. Die Hände, in die es geraten wird, sind zumeist nicht diejenigen, in denen ich es mir gerne vorstelle. Möge es – das wünsche ich ihm – bald gänzlich von den philosophischen Journalisten vergessen werden, & so vielleicht einer bessern Art von Lesern aufbewahrt bleiben.
 
 ### [Ms-136](/ms-136/#81b.2) <span class="fac">[81b\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-136/81b.webp)</span>
 
@@ -2001,7 +2001,7 @@ Von den Sätzen, die ich hier niederschreibe macht immer nur jeder so & so vielt
 
 ### [Ms-136](/ms-136/#89a.2) <span class="fac">[89a\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-136/89a.webp)</span>
 
-Sowie ich auf entlegeneren Gebieten fortwährend Fragen antreffe, die ich nicht beantworten kann, wird es klar, warum ich mich in weniger entlegenen auch nicht auskenne. Denn wie weiß ich, daß, was hier die Antwort aufhält, nicht eben das ist, was dort mich hindert, den Nebel zu zerstreuen?
+Sowie ich auf entlegeneren Gebieten fortwährend Fragen antreffe, die ich nicht beantworten kann, wird es verständlich, warum ich mich in weniger entlegenen auch nicht auskenne. Denn wie weiß ich, daß, was hier die Antwort aufhält, nicht eben das ist, was dort mich hindert, den Nebel zu zerstreuen?
 
 ### [Ms-136](/ms-136/#91b.5+92a.1) <span class="fac">[91b\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-136/91b.webp),[92a\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-136/92a.webp)</span>
 
@@ -2033,11 +2033,11 @@ Ich frage unzählige irrelevante Fragen. Möge ich durch diesen Wald mich durchs
 
 ### [Ms-136](/ms-136/#128b.4) <span class="fac">[128b\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-136/128b.webp)</span>
 
-Ich möchte eigentlich durch fortwährende Interpunktionszeichen das Tempo des Lesens verzögern. Denn ich möchte langsam gelesen werden. (Wie ich selbst lese.)
+Ich möchte eigentlich durch meine häufigen Interpunktionszeichen das Tempo des Lesens verzögern. Denn ich möchte langsam gelesen werden. (Wie ich selbst lese.)
 
 ### [Ms-136](/ms-136/#129b.3+130a.1) <span class="fac">[129b\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-136/129b.webp),[130a\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-136/130a.webp)</span>
 
-Ich glaube, Bacon ist in seiner Philosophie stecken geblieben, & diese Gefahr droht auch mir. Er hatte eine lebhafte Vorstellung eines riesigen Gebäudes, sie entschwand ihm aber doch, wenn er wirklich in's Einzelne gehen wollte. Es war, als hätten Menschen seiner Zeit begonnen, ein großes Gebäude von den Fundamenten aufzuführen; & als hätte _er_ in der Phantasie so etwas Ähnliches, die Erscheinung so eines Gebäudes, gesehen; sie noch stolzer gesehen, als die vielleicht, die am Bau arbeiteten. Dazu war eine _Ahnung_ der Methode nötig, aber durchaus nicht Talent zum Bauen. Das Schlimme aber war, daß er polemisch gegen die eigentlichen Bauleute vorging & _seine_ Grenzen entweder nicht kannte, oder nicht erkennen wollte. Anderseits ist es aber ungeheuer schwierig diese Grenzen zu sehen, & d.h., klar darzustellen. Also, sozusagen, eine Malweise zu finden, dieses Unklare darzustellen. Denn ich möchte mir immer sagen: “Mal wirklich nur, was Du siehst!”
+Ich glaube, Bacon ist in seiner Philosophie stecken geblieben, & diese Gefahr droht auch mir. Er hatte eine lebhafte Vorstellung eines riesigen Gebäudes, sie entschwand ihm aber doch, wenn er wirklich in's Einzelne gehen wollte. Es war, als hätten Menschen seiner Zeit begonnen, ein großes Gebäude von den Fundamenten aufzuführen; & als hätte _er_ in der Phantasie so etwas Ähnliches, die Erscheinung so eines Gebäudes, gesehen; sie noch stolzer gesehen, als die vielleicht, die am Bau arbeiteten. Dazu war eine _Ahnung_ der Methode nötig, aber durchaus nicht Talent zum Bauen. Das Schlimme aber war, daß er polemisch gegen die eigentlichen Bauleute vorging & _seine_ Grenzen entweder nicht kannte, oder nicht erkennen wollte. Anderseits ist es aber ungeheuer schwierig diese Grenzen zu sehen, & d.h., klar darzustellen. Also, sozusagen, eine Malweise aufzufinden, dieses Unklare darzustellen. Denn ich möchte mir immer sagen: “Mal wirklich nur, was Du siehst!”
 
 ### [Ms-136](/ms-136/#137a.2+137b.1) <span class="fac">[137a\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-136/137a.webp),[137b\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-136/137b.webp)</span>
 
@@ -2047,7 +2047,7 @@ Der Traum wird bei der Freudschen Analyse sozusagen zersetzt. Er verliert seinen
 
 ### [Ms-136](/ms-136/#137b.2+138a.1) <span class="fac">[137b\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-136/137b.webp),[138a\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-136/138a.webp)</span>
 
-Was am Traum intriguiert, ist nicht sein _kausaler_ Zusammenhang mit Geschehnissen meines Lebens, etc., sondern eher dies, daß er wie ein Teil einer Geschichte wirkt, & zwar ein sehr _lebendiger_ wovon der Rest im Dunkeln liegt. (Man möchte sagen: “Woher kam diese Gestalt nur, & was ist aus ihr geworden?”) Ja; auch wenn mir Einer nun zeigt, daß diese Geschichte gar keine richtige Geschichte war; daß in Wirklichkeit eine ganz andere ihr zugrunde lag, so daß ich enttäuscht ausrufen möchte “Ach, _so_ war es?”, so ist mir doch <span class="doubt">scheinbar</span> etwas gestohlen worden. Freilich, die erste Geschichte zerfällt nun, wie sich das Papier auseinanderfaltet; der Mann, den ich sah, war von _da_ genommen, seine Worte von _dort_, die Umgebung im Traume wieder von woanders; aber die Traumgeschichte hat dennoch ihren eigenen Reiz, wie ein Gemälde, das uns anzieht & inspiriert. Man kann nun freilich sagen, daß wir das Traumbild inspiriert _betrachten_, daß wir eben inspiriert _sind_. Denn, wenn wir einem Andern unsern Traum erzählen, so inspiriert ihn das Bild meistens nicht. Der Traum ist wie eine ausführungsschwangere Idee.
+Was am Traum intriguiert, ist nicht sein _kausaler_ Zusammenhang mit Geschehnissen meines Lebens, etc., sondern eher dies, daß er wie ein Teil einer Erzählung wirkt, & zwar ein sehr _lebendiger_ wovon der Rest im Dunkeln liegt. (Man möchte fragen: “Woher kam diese Gestalt nur, & was ist aus ihr geworden?”) Ja; auch wenn mir Einer nun zeigt, daß diese Geschichte gar keine richtige Geschichte war; daß in Wirklichkeit eine ganz andere ihr zugrunde lag, so daß ich enttäuscht ausrufen möchte “Ach, _so_ war es?”, so ist mir doch <span class="doubt">scheinbar</span> etwas gestohlen worden. Freilich, die erste Geschichte zerfällt nun, wie sich das Papier auseinanderfaltet; der Mann, den ich sah, war von _da_ genommen, seine Worte von _dort_, die Umgebung im Traume wieder von woanders; aber die Traumgeschichte hat dennoch ihren eigenen Reiz, wie ein Gemälde, das uns anzieht & inspiriert. Man kann nun freilich sagen, daß wir das Traumbild inspiriert _betrachten_, daß wir eben inspiriert _sind_. Denn, wenn wir einem Andern unsern Traum erzählen, so inspiriert ihn das Bild meistens nicht. Der Traum berührt uns wie eine entwicklungsschwangere Idee.
 
 ### [Ms-137](/ms-137/#17a.3) <span class="fac">[17a\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/17a.webp)</span>
 
@@ -2063,19 +2063,19 @@ Das Verstehen & die Erklärung einer musikalischen Phrase. – Die einfachste Er
 
 ### [Ms-137](/ms-137/#21a.2+21b.1) <span class="fac">[21a\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/21a.webp),[21b\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/21b.webp)</span>
 
-Wenn ich nun frage “Was erlebe ich denn eigentlich, wenn ich dies Thema höre & mit Verständnis höre?” – so kommen mir nichts als Dummheiten in den Kopf zur Antwort. So etwas wie Vorstellungen, Bewegungsempfindungen, Gedanken u. dergl.. Ich sage freilich “Ich gehe mit” – aber was heißt das? Es _könnte_ so etwas heißen wie ich begleite die Musik mit Gebärden. Und wenn man darauf hinweist, daß das doch meistens nur in sehr rudimentärem Maße vor sich geht, erhält man etwa die Antwort, die rudimentären Bewegungen werden durch Vorstellungen ergänzt. Aber nehmen wir doch an, es begleite Einer die Musik in vollem Maße durch Bewegungen, – inwiefern ist _das_ ihr Verständnis? Und will ich sagen, die Bewegungen seien das Verstehen; oder seine Bewegungsempfindungen? (Was weiß ich von denen?) – Wahr ist, daß ich seine Bewegungen, unter Umständen, als Zeichen seines Verständnisses ansehen werde.
+Wenn ich nun frage “Was erlebe ich denn eigentlich, wenn ich dies Thema höre & mit Verständnis höre?” – so kommen mir nichts als Plattheiten in den Kopf zur Antwort. So etwas wie Vorstellungen, Bewegungsempfindungen, Erinnerungen u. dergl.. Ich sage freilich “Ich gehe mit” – aber was heißt das? Es _könnte_ so etwas heißen wie ich begleite die Musik mit Gebärden. Und wenn man darauf hinweist, daß das doch meistens nur in sehr rudimentärem Maße vor sich geht, erhält man etwa die Antwort, die rudimentären Bewegungen werden durch Vorstellungen ergänzt. Aber nehmen wir doch an, es begleite Einer die Musik in vollem Maße durch Bewegungen, – inwiefern ist _das_ ihr Verständnis? Und will ich sagen, die Bewegungen seien das Verstehen; oder seine Bewegungsempfindungen? (Was weiß ich von denen?) – Wahr ist, daß ich seine Bewegungen, unter Umständen, als Zeichen seines Verständnisses ansehen werde.
 
 ### [Ms-137](/ms-137/#21b.2) <span class="fac">[21b\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/21b.webp)</span>
 
-Soll ich aber (wenn ich Vorstellungen, Bewegungsempfindungen, etc. als Erklärungen, zurückweise) sagen, es sei eben das Verstehen ein spezifisches nicht weiter analysierbares Erlebnis? Nun, das ginge an, wenn es nicht heißen soll: es sei ein spezifischer _Erlebnisinhalt_. Denn bei _diesen_ Worten denkt man eigentlich an Unterschiede wie die zwischen Sehen, Hören & Riechen.
+Soll ich aber (wenn ich Vorstellungen, Bewegungsempfindungen, etc. als Erklärungen, zurückweise) sagen, es sei eben das Verstehen ein spezifisches nicht weiter analysierbares Erlebnis? Nun, das ginge an, wenn es nicht heißen soll: es sei ein spezifischer _Erlebnisinhalt_. Denn bei _diesen_ Worten denkt man eigentlich an einen Unterschied wie den zwischen Sehen, Hören & Riechen.
 
 ### [Ms-137](/ms-137/#21b.3+22a.1) <span class="fac">[21b\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/21b.webp),[22a\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/22a.webp)</span>
 
-Wie erklärt man denn Einem, was es heißt “Musik verstehen”? Indem man ihm die Vorstellungen, Bewegungsempfindungen, etc. nennt, die der Verstehende hat? _Eher noch_, indem man ihm die Ausdrucksbewegungen des Verstehenden zeigt. – Ja, die Frage ist auch, welche Funktion hat das Erklären hier? & was heißt es: verstehen, was es heißt Musik zu verstehen? Mancher würde ja sagen: das zu verstehen heiße: selbst Musik zu verstehen. Und die Frage wäre also “Kann man Einem denn lehren, Musik zu verstehen”, denn nur so ein Unterricht wäre eine Erklärung der Musik zu nennen. Das Verständnis der Musik hat einen gewissen _Ausdruck_, sowohl während des Hörens & Spielens, als auch zu andern Zeiten. Zu diesem Ausdruck gehören manchmal Bewegungen, manchmal aber nur, wie der Verstehende das Stück spielt, oder summt, auch hie & da Vergleiche, die er zieht & Vorstellungen, die die Musik gleichsam illustrieren. Wer Musik versteht, wird anders (mit andrem Gesichtsausdruck, z.B.) zuhören, anders spielen, anders summen, anders über das Stück reden, als der es nicht versteht. Sein Verständnis eines Themas wird sich <span class="doubt">aber</span> nicht nur in Phänomenen zeigen die das Hören oder Spielen dieses Themas begleiten, sondern in einem Verständnis für Musik im allgemeinen.
+Wie erklärt man denn Einem, was es heißt “Musik verstehen”? Indem man ihm die Vorstellungen, Bewegungsempfindungen, etc. nennt, die der Verstehende hat? _Eher noch_, indem man ihm die Ausdrucksbewegungen des Verstehenden zeigt. – Ja, die Frage ist auch, welche Funktion hat das Erklären hier? & was heißt es: verstehen, was es heißt Musik zu verstehen? Mancher würde ja sagen: das zu verstehen heiße: selbst Musik zu verstehen. Und die Frage wäre also “Kann man Einem denn lehren, Musik zu verstehen”, denn nur so ein Unterricht wäre eine Erklärung der Musik zu nennen. Das Verstehen der Musik hat einen gewissen _Ausdruck_, sowohl während des Hörens & Spielens, als auch zu anderer Zeit. Zu diesem Ausdruck gehören manchmal Bewegungen, manchmal aber nur, wie der Verstehende das Stück spielt, oder summt, auch hie & da Vergleiche, die er zieht & Vorstellungen, die die Musik gleichsam illustrieren. Wer Musik versteht, wird anders (mit andrem Gesichtsausdruck, z.B.) zuhören, anders spielen, anders summen, anders über das Stück reden, als der es nicht versteht. Sein Verständnis eines Themas wird sich <span class="doubt">aber</span> nicht nur in Phänomenen zeigen die das Hören oder Spielen dieses Themas begleiten, sondern in einem Verständnis für Musik im allgemeinen.
 
 ### [Ms-137](/ms-137/#22a.2) <span class="fac">[22a\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/22a.webp)</span>
 
-Das Verständnis der Musik ist eine Lebensäußerung der Menschen. Wie wäre sie Einem zu beschreiben? Nun, vor allen müßte man wohl die _Musik_ beschreiben. Dann könnte man beschreiben, wie sich Menschen zu ihr verhalten. Aber ist das alles, was dazu nötig ist, oder gehört dazu, daß wir ihm selbst Verständnis beibringen? Nun, ihm Verständnis beibringen wird ihm in _anderem_ Sinne lehren, was Verständnis ist, als eine Lehre, die dies nicht tut. Ja auch, ihm Verständnis für Gedichte oder Malerei beibringen, kann zur Erklärung dessen gehören, was Verständnis für Musik sei.
+Das Verständnis der Musik ist eine Lebensäußerung der Menschen. Wie wäre sie Einem zu beschreiben? Nun, vor allen müßte man wohl die _Musik_ beschreiben. Dann könnte man beschreiben, wie sich Menschen zu ihr verhalten. Aber ist das alles, was dazu nötig ist, oder gehört dazu, daß wir ihm selbst Verständnis beibringen? Nun, ihm Verständnis beibringen wird ihm in _anderem_ Sinne lehren, was Verständnis ist, als eine Erklärung, die dies nicht tut. Ja auch, ihm Verständnis für Gedichte oder Malerei beibringen, kann zur Erklärung dessen gehören, was Verständnis für Musik sei.
 
 ### [Ms-137](/ms-137/#30b.6+31a.1) <span class="fac">[30b\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/30b.webp),[31a\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/31a.webp)</span>
 
@@ -2095,11 +2095,11 @@ Ich glaube, daß die Erziehung der Menschen heute dahingeht, die Leidensfähigke
 
 ### [Ms-137](/ms-137/#42b.2) <span class="fac">[42b\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/42b.webp)</span>
 
-“Die Tücke des Objekts” – Ein unnötiger Anthropomorphismus. Man könnte von einer Tücke der _Welt_ reden; sich leicht vorstellen, der Teufel habe die Welt geschaffen, oder einen Teil von ihr. Und es ist _nicht_ nötig ein Eingreifen des Dämons von Fall zu Fall sich vorzustellen; es kann alles ‘den Naturgesetzen entsprechend’ vor sich gehen; es ist dann eben der ganze Plan von vornherein auf's Schlimme angelegt. Der Mensch aber befindet sich in dieser Welt in der die Dinge zerbrechen, rutschen, alles mögliche Unheil anstiften. Und er ist natürlich eins von den Dingen. – Die ‘Tücke’ des Objekts ist ein dummer Anthropomorphismus. Denn die Wahrheit ist viel ernster als diese Fiktion.
+“Die Tücke des Objekts” – Ein unnötiger Anthropomorphismus. Man könnte von einer Tücke der _Welt_ reden; sich leicht vorstellen, der Teufel habe die Welt geschaffen, oder einen Teil von ihr. Und es ist _nicht_ nötig ein Eingreifen des Dämons von Fall zu Fall sich vorzustellen; es kann alles ‘den Naturgesetzen entsprechend’ vor sich gehen; es ist dann eben der ganze Plan von vornherein auf's Schlimme angelegt. Der Mensch aber befindet sich in dieser Welt in der die Dinge zerbrechen, rutschen, alles mögliche Unheil anstiften. Und sein Körper ist natürlich eins von den Dingen. – Die ‘Tücke’ des Objekts ist ein dummer Anthropomorphismus. Denn die Wahrheit ist viel ernster als diese Fiktion.
 
 ### [Ms-137](/ms-137/#43a.1) <span class="fac">[43a\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/43a.webp)</span>
 
-Ein stilistischer Behelf mag praktisch sein, & mir doch verboten. Das Schopenhauer'sche “als welcher” z.B.. Es würde den Ausdruck manchmal bequemer, deutlicher, machen, kann aber nicht von dem gebraucht werden, der es als altväterisch empfindet; & er darf sich nicht über diese Empfindung hinwegsetzen.
+Ein stilistischer Behelf mag praktisch sein, & mir doch verboten. Das Schopenhauer'sche “als welcher” z.B.. Es würde den Ausdruck manchmal bequemer, deutlicher, machen, kann aber nicht von dem gebraucht werden, der es als altväterisch empfindet; & er hat nicht das Recht sich über diese Empfindung hinwegzusetzen.
 
 ### [Ms-137](/ms-137/#48b.3) <span class="fac">[48b\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/48b.webp)</span>
 
@@ -2111,11 +2111,11 @@ Religiöser Glaube & Aberglaube sind ganz verschieden. Der eine entspringt aus _
 
 ### [Ms-137](/ms-137/#49b.3) <span class="fac">[49b\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/49b.webp)</span>
 
-Als ein Grundgesetz der Naturgeschichte könnte man es, glaube ich, betrachten, daß, wo immer etwas in der Natur ‘eine Funktion hat’, ‘einen Zweck erfüllt’, dieses selbe auch vorkommt, wo es keinen erfüllt, ja ‘unzweckdienlich’ ist. Erhalten die Träume manchmal den Schlaf, so kannst Du darauf rechnen, daß sie ihn manchmal stören ; erfüllt die Traumhalluzination manchmal einen _plausiblen_ Zweck (der eingebildeten Wunscherfüllung), so rechne darauf, daß sie auch das Gegenteil tut. Eine ‘dynamische Theorie der Träume’ gibt es nicht.
+Als ein Grundgesetz der Naturgeschichte könnte man es, glaube ich, betrachten, daß, wo immer etwas in der Natur ‘eine Funktion hat’, ‘einen Zweck erfüllt’, dieses selbe auch vorkommt, wo es keinen erfüllt, ja ‘unzweckdienlich’ ist. Erhalten die Träume manchmal den Schlaf, so kannst Du darauf rechnen, daß sie ihn manchmal stören; erfüllt die Traumhalluzination manchmal einen _plausiblen_ Zweck (der vorgespiegelten Wunscherfüllung), so rechne darauf, daß sie auch das Gegenteil tut. Eine ‘dynamische Theorie der Träume’ gibt es nicht.
 
 ### [Ms-137](/ms-137/#51a.3+51b.1) <span class="fac">[51a\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/51a.webp),[51b\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/51b.webp)</span>
 
-Worin liegt die Wichtigkeit des genauen Ausmalens von Anomalien? Kann man es nicht, so zeigt das, daß man sich in den Begriffen nicht auskennt.
+Worin liegt die Wichtigkeit des genauen Ausmalens von Anomalien? Kann man es nicht, so zeigt es, daß man sich in den Begriffen nicht auskennt.
 
 ### [Ms-137](/ms-137/#54b.3) <span class="fac">[54b\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/54b.webp)</span>
 
@@ -2125,7 +2125,7 @@ Worin liegt die Wichtigkeit des genauen Ausmalens von Anomalien? Kann man es nic
 
 ### [Ms-137](/ms-137/#57a.2) <span class="fac">[57a\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/57a.webp)</span>
 
-Wenn Gott wirklich die zu errettenden Menschen _wählt_, dann ist kein Grund, warum er sie nicht nach Nationen, Rassen, oder Temperamenten wählen soll. Warum die Wahl nicht in den Naturgesetzen ihren Ausdruck haben soll. (Er _konnte_ ja auch so wählen, daß die Wahl einem Gesetz folgt.) Ich habe in Auszügen aus den Schriften von St. John of the Cross gelesen, Leute seien zu Grunde gegangen weil sie nicht das Glück hatten im richtigen Moment einen weisen geistlichen Führer zu finden. Und wie kann man dann sagen, Gott versuche den Menschen nicht über seine Kräfte? Ich bin hier zwar geneigt zu sagen, daß schiefe Begriffe viel Unheil angerichtet haben, aber die Wahrheit ist, daß ich gar _nicht weiß_, was Heil & was Unheil anstiftet.
+Wenn Gott wirklich die zu errettenden Menschen _wählt_, dann ist kein Grund, warum er sie nicht nach Nationen, Rassen, oder Temperamenten wählen soll. Warum die Wahl nicht in den Naturgesetzen ihren Ausdruck haben soll. (Er _konnte_ ja auch so wählen, daß die Wahl einem Gesetz folgt.) Ich habe in Auszügen aus den Schriften von St. John of the Cross gelesen, Leute seien zu Grunde gegangen weil sie nicht das Glück hatten im richtigen Moment einen weisen geistlichen Führer zu finden. Und wie darf man dann sagen, Gott versuche den Menschen nicht über seine Kräfte? Ich bin hier zwar geneigt zu sagen, daß schiefe Begriffe viel Unheil angerichtet haben, aber die Wahrheit ist, daß ich gar _nicht weiß_, was Heil & was Unheil anstiftet.
 
 ### [Ms-137](/ms-137/#57b.3) <span class="fac">[57b\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/57b.webp)</span>
 
@@ -2147,13 +2147,13 @@ Diese musikalische Phrase ist für mich eine Gebärde. Sie schleicht sich in mei
 
 ### [Ms-137](/ms-137/#67a.7+67b.1) <span class="fac">[67a\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/67a.webp),[67b\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/67b.webp)</span>
 
-Die menschlichen Variationen des Lebens sind unserm <span class="doubt">Leben</span> wesentlich. Und also eben der Gepflogenheit des Lebens. Ausdruck _besteht_ für uns in Unberechenbarkeit. Wüßte ich genau wie er sein Gesicht verziehen sich bewegen wird, so wäre kein Gesichtsausdruck, keine Gebärde vorhanden. – Stimmt das aber? – Ich kann mir doch ein Musikstück das ich (ganz) auswendig weiß immer wieder anhören; & es könnte auch auf einer Spieluhr gespielt werden. Seine Gebärden blieben für mich immer Gebärden obgleich ich immer weiß, was kommen wird. Ja, ich kann sogar immer wieder überrascht sein. (In einem bestimmten Sinne.)
+Die menschlichen Variationen des Lebens sind unserm <span class="doubt">Leben</span> wesentlich. Und also eben der Gepflogenheit des Lebens. Ausdruck _besteht_ für uns in Unberechenbarkeit. Wüßte ich genau wie er sein Gesicht verziehen sich bewegen wird, so wäre kein Gesichtsausdruck, keine Gebärde vorhanden. – Stimmt das aber? – Ich kann mir doch ein Musikstück das ich (ganz) auswendig weiß immer wieder anhören; & es könnte auch von einer Spieluhr gespielt werden. Seine Gebärden blieben für mich immer Gebärden obgleich ich immer weiß, was kommen wird. Ja, ich kann sogar immer wieder überrascht sein. (In einem bestimmten Sinne.)
 
 ### [Ms-137](/ms-137/#67b.4) <span class="fac">[67b\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/67b.webp)</span>
 
 05.07.1948
 
-Der ehrliche religiöse Denker ist wie ein Seiltänzer. Er geht, dem Anscheine nach, beinahe nur auf der Luft. Sein Grund ist der schmalste, der sich denken läßt. Und doch läßt sich auf ihm wirklich gehen.
+Der ehrliche religiöse Denker ist wie ein Seiltänzer. Er geht, dem Anscheine nach, beinahe nur auf der Luft. Sein Boden ist der schmalste, der sich denken läßt. Und doch läßt sich auf ihm wirklich gehen.
 
 ### [Ms-137](/ms-137/#70b.2) <span class="fac">[70b\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/70b.webp)</span>
 
@@ -2183,19 +2183,19 @@ In einer Konversation: Einer wirft einen Ball; der Andre weiß nicht: soll er ih
 
 19.10.1948
 
-Der große Architekt in einer schlechten Periode (Van der Nüll) hat eine ganz andere Aufgabe als der große Architekt in einer guten Periode. Man darf sich wieder nicht durch das allgemeine Begriffswort täuschen lassen. Nimm nicht die Vergleichbarkeit, sondern die Unvergleichbarkeit als selbstverständlich hin.
+Der große Architekt in einer schlechten Periode (Van der Nüll) hat eine ganz andere Aufgabe als der große Architekt in einer guten Periode. Man darf sich wieder nicht durch das allgemeine Begriffswort verführen lassen. Nimm nicht die Vergleichbarkeit, sondern die Unvergleichbarkeit als selbstverständlich hin.
 
 ### [Ms-137](/ms-137/#78b.2) <span class="fac">[78b\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/78b.webp)</span>
 
-Nichts ist doch wichtiger, als die Bildung von fiktiven Begriffen, die uns die unseren erst verstehen lehren.
+Nichts ist doch wichtiger, als die fiktiven Begriffe, die uns die unseren erst verstehen lehren.
 
 ### [Ms-137](/ms-137/#81b.6+82a.1) <span class="fac">[81b\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/81b.webp),[82a\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/82a.webp)</span>
 
-“Denken ist schwer.” (Ward) Was heißt das eigentlich? Warum ist es schwer? – Es ist beinahe ähnlich, als sagte man “Schauen ist schwer”. Denn angestrengtes Schauen ist schwer. Und man kann angestrengt schauen & doch nichts sehen, oder immer wieder etwas zu sehen glauben, & doch nicht klar sehen können. Man kann müde werden vom Schauen, auch wenn man nichts sieht.
+“Denken ist schwer.” (Ward) Was heißt das eigentlich? Warum ist es schwer? – Es ist beinahe ähnlich, als sagte man “Schauen ist schwer”. Denn angestrengtes Schauen ist schwer. Und man kann angestrengt schauen & doch nichts sehen, oder immer wieder etwas zu sehen glauben, & doch nicht deutlich sehen können. Man kann müde werden vom Schauen, auch wenn man nichts sieht.
 
 ### [Ms-137](/ms-137/#88a.5) <span class="fac">[88a\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/88a.webp)</span>
 
-Wenn man einen Knäuel nicht entwirren kann, so ist das Gescheiteste, was man tun kann, das einzusehen; & das Anständigste, es zuzugestehen. [Antisemitismus.] Was man tun soll, das Übel zu heilen, ist _nicht_ klar. Was man _nicht_ tun darf, ist von Fall zu Fall klar.∣
+Wenn Du einen Knäuel nicht entwirren kannst, so ist das Gescheiteste, was Du tun kannst, das einzusehen; & das Anständigste, es zuzugestehen. [Antisemitismus.] Was man tun soll, das Übel zu heilen, ist _nicht_ klar. Was man _nicht_ tun darf, ist von Fall zu Fall klar.∣
 
 ### [Ms-137](/ms-137/#88b.2) <span class="fac">[88b\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/88b.webp)</span>
 
@@ -2223,7 +2223,7 @@ Nur wenn man noch viel verrückter denkt, als die Philosophen, kann man ihre Pro
 
 ### [Ms-137](/ms-137/#104a.2) <span class="fac">[104a\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/104a.webp)</span>
 
-Denk jemand sähe ein Pendel an & dächte dabei: So läßt Gott es gehen. Hat denn Gott nicht das Recht, auch einmal in Übereinstimmung mit einer Rechnung zu handeln?
+Denk jemand sähe ein Pendel an & dächte dabei: So läßt Gott es gehen. Hat denn Gott nicht die Freiheit, auch einmal in Übereinstimmung mit einer Rechnung zu handeln?
 
 ### [Ms-137](/ms-137/#104a.3) <span class="fac">[104a\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/104a.webp)</span>
 
@@ -2249,7 +2249,7 @@ Ich habe eines von diesen Talenten, das immer wieder aus der Not eine Tugend mac
 
 ### [Ms-137](/ms-137/#113a.2) <span class="fac">[113a\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/113a.webp)</span>
 
-Tradition ist nichts, was Jeder aufnehmen kann, ist nicht ein Faden, den Einer aufnehmen kann, wenn es ihm gefällt; sowenig, wie es möglich ist, sich die eigenen Ahnen auszusuchen. Wer eine Tradition nicht hat & sie haben möchte, der ist wie ein unglücklich Verliebter.
+Tradition ist nichts, was Einer lernen kann, ist nicht ein Faden, den Einer aufnehmen kann, wenn es ihm gefällt; sowenig, wie es möglich ist, sich die Ahnen auszusuchen, von denen man abstammen möchte. Wer eine Tradition nicht hat & sie haben möchte, der ist wie ein unglücklich Verliebter.
 
 ### [Ms-137](/ms-137/#113a.3) <span class="fac">[113a\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/113a.webp)</span>
 
@@ -2263,7 +2263,7 @@ Moore hat mit seinem Paradox in ein philosophisches Wespennest gestochen; & wenn
 
 ### [Ms-137](/ms-137/#122a.5) <span class="fac">[122a\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/122a.webp)</span>
 
-Im Geistigen läßt sich ein Unternehmen meistens nicht fortsetzen, soll auch gar nicht fortgesetzt werden. Diese Gedanken düngen den Boden für neue Gedanken.∣
+Im Geistigen läßt sich ein Unternehmen meistens nicht fortsetzen, soll auch gar nicht fortgesetzt werden. Diese Gedanken düngen den Boden für eine neue Saat.
 
 ### [Ms-137](/ms-137/#127a.3) <span class="fac">[127a\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/127a.webp)</span>
 
@@ -2293,11 +2293,11 @@ Wovon sagt man denn “es ist in meiner Macht”? – Man sagt es wo man einen U
 
 ### [Ms-137](/ms-137/#130a.8+130b.1) <span class="fac">[130a\[8\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/130a.webp),[130b\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/130b.webp)</span>
 
-Das heißt aber nicht, daß es richtig ist zu sagen: “Er straft, obgleich man nicht anders _kann_.” – Wohl aber könnte man sagen: Hier wird gestraft, wo der Mensch nicht strafen dürfte. Und der Begriff der ‘Strafe’ überhaupt ändert sich hier. Denn die alten Illustrationen lassen sich hier nicht mehr anwenden, oder müssen nun ganz anders angewendet werden. Sieh Dir nur eine Allegorie an wie “The Pilgrim's Progress” & wie hier alles – im menschlichen Sinne – nicht stimmt. – Aber stimmt sie nicht doch? d.h.: läßt sie nicht anwenden? Sie ist ja angewendet worden. (Auf den Bahnhöfen gibt es Zifferblätter mit zwei Zeigern, sie zeigen an, wann der nächste Zug abfährt. Sie schauen aus wie Uhren & sind keine; haben aber eine Verwendung.) (Es gäbe hier ein besseres Gleichnis.)
+Das heißt aber nicht, daß es richtig ist zu sagen: “Er straft, obgleich man nicht anders _kann_.” – Wohl aber könnte man sagen: Hier wird gestraft, wo der Mensch nicht strafen dürfte. Und der Begriff der ‘Strafe’ überhaupt ändert sich hier. Denn die alten Illustrationen lassen sich hier nicht mehr anwenden, oder müssen nun ganz anders angewendet werden. Sieh Dir nur eine Allegorie an wie “The Pilgrim's Progress” & wie hier alles – im menschlichen Sinne – nicht stimmt. – Aber stimmt sie nicht doch? d.h.: läßt sie nicht anwenden? Sie ist ja angewendet worden. (Auf den Bahnhöfen gibt es Zifferblätter mit zwei Zeigern, sie zeigen an, wann der nächste Zug abfährt. Sie schauen aus wie Uhren & sind keine; haben aber ihre Verwendung.) (Es gäbe hier ein besseres Gleichnis.)
 
 ### [Ms-137](/ms-137/#130b.2) <span class="fac">[130b\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/130b.webp)</span>
 
-Dem Menschen, der bei dieser Allegorie unwillig wird, könnte man sagen: Verwende sie anders oder kümmere Dich nicht um sie! (Aber _Manchen_ wird sie weit mehr verwirren, als sie ihm helfen kann.)
+Dem Menschen, der bei jener Allegorie unwillig wird, könnte man sagen: Verwende sie anders oder kümmere Dich nicht um sie! (Aber _Manchen_ wird sie weit mehr verwirren, als sie ihm helfen kann.)
 
 ### [Ms-137](/ms-137/#134b.4) <span class="fac">[134b\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/134b.webp)</span>
 
@@ -2323,7 +2323,7 @@ Humor ist keine Stimmung; sondern eine Weltanschauung. Und darum, wenn es richti
 
 31.12.1948
 
-Zwei Menschen die zusammen, über einen Witz etwa, lachen. Einer hat gewisse etwas ungewöhnliche Worte gesagt & nun brechen sie beide in eine Art von Meckern aus. Das könnte Einem, der aus anderer Umgebung zu uns kommt _sehr_ sonderbar vorkommen. Während wir es ganz _vernünftig_ finden. (Ich beobachtete diese Szene neulich in einem Omnibus & konnte mich in Einen hineindenken, der das nicht gewohnt ist. Es kam mir dann ganz irrational vor & wie die Reaktionen eines uns fremden _Tiers_.)
+Zwei Menschen die zusammen, über einen Witz etwa, lachen. Einer hat gewisse etwas ungewöhnliche Worte gebraucht & nun brechen sie beide in eine Art von Meckern aus. Das könnte Einem, der aus anderer Umgebung zu uns kommt _sehr_ sonderbar vorkommen. Während wir es ganz _vernünftig_ finden. (Ich beobachtete diese Szene neulich in einem Omnibus & konnte mich in Einen hineindenken, der das nicht gewohnt ist. Es kam mir dann ganz irrational vor & wie die Reaktionen eines uns fremden _Tiers_.)
 
 ### [Ms-168](/ms-168/#1r.1) <span class="fac">[1r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-168/1r.webp)</span>
 
@@ -2347,7 +2347,7 @@ Kultur ist eine Ordensregel. Oder setzt doch eine Ordensregel voraus.
 
 ### [Ms-137](/ms-137/#137a.4) <span class="fac">[137a\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/137a.webp)</span>
 
-Der Begriff des ‘Festes’. Für uns mit Lustbarkeit verbunden; zu einer andern Zeit möglicherweise nur mit Furcht & Grauen. Was wir “Witz” & was wir “Humor” nennen, hat es gewiß in andern Zeiten nicht gegeben. Und diese beiden ändern sich stätig.
+Der Begriff des ‘Festes’. Für uns mit Lustbarkeit verbunden; zu einer andern Zeit möglicherweise nur mit Furcht & Grauen. Was wir “Witz” & was wir “Humor” nennen, hat es gewiß in andern Zeiten nicht gegeben. Und diese beiden sind in stätiger Veränderung begriffen.
 
 ### [Ms-137](/ms-137/#140a.8+140b.1) <span class="fac">[140a\[8\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/140a.webp),[140b\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/140b.webp)</span>
 
@@ -2359,7 +2359,7 @@ Es gibt Bemerkungen, die säen, & Bemerkungen, die ernten.
 
 ### [Ms-137](/ms-137/#141a.4) <span class="fac">[141a\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/141a.webp)</span>
 
-Die Landschaft dieser Begriffsverhältnisse aus ihren einzelnen Stücken zusammenzustellen ist _zu schwer_ für mich. Ich kann es nur sehr unvollkommen tun.
+Die Landschaft dieser Begriffsverhältnisse aus ihren unzähligen Stücken, wie sie die Sprache uns zeigt, zusammenstellen ist _zu schwer_ für mich. Ich kann es nur sehr unvollkommen tun.
 
 ### [Ms-137](/ms-137/#143a.4) <span class="fac">[143a\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/143a.webp)</span>
 
@@ -2375,7 +2375,7 @@ Es ist _schwer_ etwas zu wissen, & zu handeln als wüßte man's nicht.
 
 17.01.1949
 
-Es gibt wirklich die Fälle, in denen einem der Sinn dessen, was man sagen will, viel klarer vorschwebt, als er ihn in Worten auszudrücken vermag. (Mir geschieht dies sehr oft.) Es ist dann, als erinnerte man sich deutlich eines Traumes, könnte ihn aber nicht gut erzählen. Ja, das Bild steht für den Schreiber (mich) oft bleibend hinter den Worten, so daß sie es _für mich_ zu beschreiben _scheinen_.
+Es gibt wirklich die Fälle, in denen Einem der Sinn dessen, was er sagen will, viel klarer vorschwebt, als man ihn in Worten auszudrücken vermag. (Mir geschieht dies sehr oft.) Es ist dann, als sähe man deutlich ein Traumbild vor sich, könnte es aber nicht so beschreiben, daß der Andre es auch sieht. Ja, das Bild steht für den Schreiber (mich) oft bleibend hinter den Worten, so daß sie es _für mich_ zu beschreiben _scheinen_.
 
 ### [Ms-138](/ms-138/#2a.4+2b.1) <span class="fac">[2a\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-138/2a.webp),[2b\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-138/2b.webp)</span>
 
@@ -2401,11 +2401,11 @@ Sorgen sind wie Krankheiten; man muß sie hinnehmen: das Schlimmste, was man tun
 
 ### [Ms-138](/ms-138/#5b.3) <span class="fac">[5b\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-138/5b.webp)</span>
 
-Wissenschaftliche Fragen können mich interessieren, aber nie wirklich fesseln. Das tun für mich nur _begriffliche_ & _ästhetische_ Fragen. Die Lösung wissenschaftlicher Probleme ist mir, im Grunde, gleichgültig; jener andern Fragen aber nicht.
+Wissenschaftliche Fragen können mich interessieren, aber nie wirklich intriguieren. Das tun für mich nur _begriffliche_ & _ästhetische_ Fragen. Die Lösung wissenschaftlicher Probleme ist mir, im Grunde, gleichgültig; jener andern Fragen aber nicht.
 
 ### [Ms-138](/ms-138/#8a.2) <span class="fac">[8a\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-138/8a.webp)</span>
 
-Auch wenn man nicht in Kreisen denkt, so geht man doch, manchmal geradenwegs durch's Walddickicht der Fragen in's Freie hinaus, manchmal auf verschlungenen, oder Zickzackwegen, die uns nicht in's Freie führen.
+Auch wenn man nicht in Kreisen denkt, so geht man doch, manchmal geradenwegs durch's Walddickicht der Fragen hindurch in's Freie, manchmal auf verschlungenen, oder Zickzackwegen, die uns nicht ins Freie führen.
 
 ### [Ms-138](/ms-138/#8b.3) <span class="fac">[8b\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-138/8b.webp)</span>
 
@@ -2443,7 +2443,7 @@ Denke, es würde Einem gelehrt: Es gibt ein Wesen, welches Dich, wenn Du das & d
 
 ### [Ms-138](/ms-138/#13b.4) <span class="fac">[13b\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-138/13b.webp)</span>
 
-Es ist hier also von Strafe keine Rede, sondern eher von einer Art Naturgesetzlichkeit. Und, wem man es in diesem Lichte darstellt, der könnte nur Verzweiflung oder Unglauben daraus ziehen.
+Es ist hier also von Strafe keine Rede, sondern eher von einer Art Naturgesetzlichkeit. Und, wem man es in diesem Lichte darstellt, der könnte nur Verzweiflung oder Unglauben aus dieser Lehre ziehen.
 
 ### [Ms-138](/ms-138/#13b.5) <span class="fac">[13b\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-138/13b.webp)</span>
 
@@ -2457,11 +2457,11 @@ Diese Lehre könnte keine ethische Erziehung sein. Und wen man ethisch erziehen 
 
 ### [Ms-138](/ms-138/#25a.6) <span class="fac">[25a\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-138/25a.webp)</span>
 
-Der Reim von ‘Rast’ mit ‘Hast’ ist ein Zufall. Aber ein glücklicher Zufall, & Du kannst diesen glücklichen Zufall _entdecken_.
+Der Reim von ‘Rast’ mit ‘Hast’ ist ein Zufall. Aber ein glücklicher Zufall, & Du kannst diesen glücklichen Zufall _finden_.
 
 ### [Ms-138](/ms-138/#28a.4) <span class="fac">[28a\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-138/28a.webp)</span>
 
-In Beethovens Musik findet sich zum ersten Mal, was man den Ausdruck der Ironie nennen kann. Z.B. im ersten Satz der Neunten und zwar ist er bei ihm eine fürchterliche Ironie, etwa die des Schicksals. – Bei Wagner kommt die Ironie wieder, aber in's Bürgerliche gewendet. Man könnte wohl sagen, daß Wagner & Brahms, jeder in andrer Art, Beethoven nachgeahmt haben; aber was bei ihm kosmisch war, ist bei ihnen irdisch. Es kommen bei ihm die gleichen Ausdrücke vor, aber sie folgen andern Gesetzen.
+In Beethovens Musik findet sich zum ersten Mal, was man den Ausdruck der Ironie nennen kann. Z.B. im ersten Satz der Neunten und zwar ist er bei ihm eine fürchterliche Ironie, etwa die des Schicksals. – Bei Wagner kommt die Ironie wieder, aber in's Bürgerliche gewendet. Man könnte wohl sagen, daß Wagner & Brahms, jeder in andrer Art, Beethoven nachgeahmt haben; aber was bei ihm kosmisch war, wird bei ihnen irdisch. Es kommen bei ihm die gleichen Ausdrücke vor, aber sie folgen andern Gesetzen.
 
 ### [Ms-138](/ms-138/#28a.5+28b.1) <span class="fac">[28a\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-138/28a.webp),[28b\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-138/28b.webp)</span>
 
@@ -2491,7 +2491,7 @@ Und man könnte nun sagen: Es läßt sich beschreiben, wie es wäre, wenn es Gö
 
 ### [Ms-138](/ms-138/#30b.6) <span class="fac">[30b\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-138/30b.webp)</span>
 
-Wie wird uns das Wort “Gott” beigebracht (d.h. sein Gebrauch)? Ich kann davon keine ausführliche systematische Beschreibung geben. Aber ich kann sozusagen Beiträge zu der Beschreibung machen; ich kann darüber manches sagen & etwa mit der Zeit eine Art Beispielsammlung anlegen.
+Wie wird uns das Wort “Gott” beigebracht (d.h. sein Gebrauch)? Ich kann davon keine ausführliche systematische Beschreibung geben. Aber ich kann sozusagen Beiträge zu der Beschreibung machen; ich kann darüber manches sagen & vielleicht mit der Zeit eine Art Beispielsammlung anlegen.
 
 ### [Ms-138](/ms-138/#30b.7+31a.1) <span class="fac">[30b\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-138/30b.webp),[31a\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-138/31a.webp)</span>
 
@@ -2523,7 +2523,7 @@ Ein in uns festes Bild kann man freilich dem Aberglauben vergleichen, aber doch 
 
 30.03.1950
 
-Es ist nicht unerhört, daß der Charakter des Menschen von der Außenwelt beeinflußt werden kann (Weininger). Denn das heißt ja nur, daß erfahrungsgemäß die Menschen sich mit den Umständen ändern. Fragt man: Wie _könnte_ die Umgebung den Menschen, das Ethische in ihm _zwingen_? – so ist die Antwort, daß er zwar sagen mag “Kein Mensch muß müssen”, aber doch unter solchen Umständen so & so handeln _wird_. ‘Du _mußt_ nicht, ich kann Dir einen (andern) Ausweg sagen, – aber Du wirst ihn nicht ergreifen.’
+Es ist nichts Unerhörtes darin, daß der Charakter des Menschen von der Außenwelt beeinflußt werden kann (Weininger). Denn das heißt ja nur, daß erfahrungsgemäß die Menschen sich mit den Umständen ändern. Fragt man: Wie _könnte_ die Umgebung den Menschen, das Ethische in ihm _zwingen_? – so ist die Antwort, daß er zwar sagen mag “Kein Mensch muß müssen”, aber doch unter so gearteten Umständen so & so handeln _wird_. ‘Du _mußt_ nicht, ich kann Dir einen (andern) Ausweg sagen, – aber Du wirst ihn nicht ergreifen.’
 
 ### [Ms-173](/ms-173/#35r.2) <span class="fac">[35r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/35r.webp)</span>
 
@@ -2551,7 +2551,7 @@ Der Dichter kann eigentlich nicht von sich sagen “Ich singe wie der Vogel sing
 
 ### [Ms-173](/ms-173/#69r.3+69v.1) <span class="fac">[69r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/69r.webp),[69v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/69v.webp)</span> {.crossed}
 
-Ein & dasselbe Thema hat in Moll einen andern Charakter als in Dur, aber von einem Charakter des Moll im Allgemeinen zu sprechen ist ganz falsch. (Bei Schubert klingt das Dur oft trauriger als das Moll). Und so ist es, glaube ich, müßig & ohne Nutzen für das Verständnis der Malerei von den Charakteren der einzelnen Farben zu reden. Man denkt eigentlich dabei nur an spezielle Verwendungen. Daß Grün als Farbe einer Tischdecke die, Rot jene Wirkung hat, läßt auf ihre Wirkung in einem Bild keinen Schluß zu.
+Ein & dasselbe Thema hat in Moll einen andern Charakter als in Dur, aber von einem Charakter des Moll im Allgemeinen zu sprechen ist ganz falsch. (Dur & Moll bei Schubert). Und so ist es, glaube ich, müßig & ohne Nutzen für das Verständnis der Malerei von den Charakteren der einzelnen Farben zu reden. Man denkt eigentlich dabei nur an spezielle Verwendungen. Daß Grün als Farbe einer Tischdecke die, Rot jene Wirkung hat, läßt auf ihre Wirkung in einem Bild keinen Schluß zu.
 
 ### [Ms-173](/ms-173/#75v.2) <span class="fac">[75v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/75v.webp)</span>
 
@@ -2563,11 +2563,11 @@ Er konnte sich auch nicht selbst als Prophet oder Lehrer der Menschheit betracht
 
 ### [Ms-173](/ms-173/#76r.1) <span class="fac">[76r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/76r.webp)</span>
 
-Ich glaube, um einen Dichter zu genießen, dazu muß man auch die Kultur, zu der er gehört, _gern haben_. Ist die einem gleichgültig oder zuwider, so erkaltet die Bewunderung.
+Ich glaube, um einen Dichter zu genießen, dazu muß man auch die Kultur, zu der er gehört, _gern haben_. Ist die einem gleichgültig oder zuwider, so ist nur eine kalte Bewunderung möglich. ∣
 
 ### [Ms-173](/ms-173/#92r.1+92v.1+93r.1) <span class="fac">[92r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/92r.webp),[92v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/92v.webp),[93r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/93r.webp)</span>
 
-Wenn der an Gott glaubende um sich sieht & fragt “Woher ist alles, was ich sehe?” “Woher das alles?”, verlangt er _keine_ (kausale) Erklärung; und der Witz seiner Frage ist, daß sie der Ausdruck dieses Verlangens ist. Er drückt also eine Stellungnahme zu allen Erklärungen aus. – Aber wie zeigt sich die in seinem Leben? Es ist die Einstellung, die eine bestimmte Sache ernst nimmt, sie aber dann <span class="doubt">an einem bestimmten Punkte</span> doch nicht ernst nimmt, & erklärt, etwas anderes sei noch ernster. So kann Einer sagen, es ist sehr ernst, daß der & der gestorben ist, ehe er ein bestimmtes Werk vollenden konnte; & in anderem Sinne kommt's darauf gar nicht an. Hier gebraucht man die Worte “in einem tiefern Sinne.” Eigentlich möchte ich sagen, daß es auch hier nicht auf die _Worte_ ankommt, die man ausspricht oder auf das was man dabei denkt, sondern auf den Unterschied, den sie an verschiedenen Stellen im Leben machen. Wie weiß ich, daß zwei Menschen das gleiche meinen, wenn jeder sagt, er glaube an Gott? Und ganz dasselbe kann man bezüglich der 3 Personen sagen. Die Theologie, die auf den Gebrauch _gewisser_ Worte & Phrasen dringt & andere verbannt, macht nichts klarer. (Karl Barth) Sie fuchtelt sozusagen mit Worten herum weil sie etwas sagen will & es nicht auszudrücken weiß. _Die Praxis_ gibt den Worten ihren Sinn.
+Wenn der an Gott glaubende um sich sieht & fragt “Woher ist alles, was ich sehe?” “Woher das alles?”, verlangt er _keine_ (kausale) Erklärung; und der Witz seiner Frage ist, daß sie der Ausdruck dieses Verlangens ist. Er drückt also eine Einstellung zu allen Erklärungen aus. – Aber wie zeigt sich die in seinem Leben? Es ist die Einstellung, die eine bestimmte Sache ernst nimmt, sie aber dann <span class="doubt">an einem bestimmten Punkte</span> doch nicht ernst nimmt, & erklärt, etwas anderes sei noch ernster. So kann Einer sagen, es ist sehr ernst, daß der & der gestorben ist, ehe er ein bestimmtes Werk vollenden konnte; & in anderem Sinne kommt's darauf gar nicht an. Hier gebraucht man die Worte “in einem tiefern Sinne.” Eigentlich möchte ich sagen, daß es auch hier nicht auf die _Worte_ ankommt, die man ausspricht oder auf das was man dabei denkt, sondern auf den Unterschied, den sie an verschiedenen Stellen im Leben machen. Wie weiß ich, daß zwei Menschen das gleiche meinen, wenn jeder sagt, er glaube an Gott? Und ganz dasselbe kann man bezüglich der 3 Personen sagen. Die Theologie, die auf den Gebrauch bestimmter Worte & Phrasen dringt & andere verbannt, macht nichts klarer. (Karl Barth) Sie fuchtelt sozusagen mit Worten herum weil sie etwas sagen will & nicht weiß, wie man es ausdrücken kann. _Die Praxis_ gibt den Worten ihren Sinn.
 
 ### [Ms-174](/ms-174/#1v.2+2r.1) <span class="fac">[1v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/1v.webp),[2r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/2r.webp)</span>
 
@@ -2599,7 +2599,7 @@ Sieh Dir die Menschen an: Der eine ist Gift für den andern. Die Mutter für den
 
 ### [Ms-174](/ms-174/#10r.4+10v.1) <span class="fac">[10r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/10r.webp),[10v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/10v.webp)</span>
 
-Die Philosophie hat keinen Fortschritt gemacht? – Wenn Einer kratzt wo es ihn juckt, muß ein Fortschritt zu sehen sein? ist es sonst kein echtes Kratzen, oder kein echtes Jucken? Und kann nicht diese Reaktion auf die Reizung lange Zeit so weitergehen, ehe ein Mittel gegen das Jucken gefunden wird?
+Die Philosophie hat keinen Fortschritt gemacht? – Wenn Einer kratzt wo es ihn juckt, muß ein Fortschritt zu sehen sein? ist es sonst kein echtes Kratzen, oder kein echtes Jucken? Und kann nicht diese Antwort auf den Reiz lange Zeit so fortfahren, ehe ein Mittel gegen das Jucken gefunden wird?
 
 ### [Ms-175](/ms-175/#56r.2) <span class="fac">[56r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/56r.webp)</span>
 
@@ -2607,7 +2607,7 @@ Gott kann mir sagen: “Ich richte Dich aus Deinem eigenen Munde. Du hast Dich v
 
 ### [Ms-175](/ms-175/#63v.2) <span class="fac">[63v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/63v.webp)</span>
 
-Ist der Sinn des Glaubens an den Teufel der, daß nicht alles, was als eine Eingebung zu uns kommt, gut ist?
+Ist der Sinn des Glaubens an den Teufel der, daß nicht alles, was als eine Eingebung zu uns kommt, von gutem ist?
 
 ### [Ms-176](/ms-176/#55v.2) <span class="fac">[55v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/55v.webp)</span>
 

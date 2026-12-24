@@ -10,7 +10,7 @@
 
 ### [Ms-169](/ms-169/#2r.1) <span class="fac">[2r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/2r.webp)</span> {.crossed}
 
-– – – Es hat denselben Zweck, dieselbe Verwendung – bis auf _eine_ Bestimmung.
+non & ne Es hat denselben Zweck, dieselbe Verwendung – bis auf _eine_ Bestimmung.
 
 ### [Ms-169](/ms-169/#2r.3) <span class="fac">[2r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/2r.webp)</span> {.crossed}
 
@@ -20,7 +20,7 @@ So gibt es also zwischen Verwendungen wesentliche & unwesentliche Unterschiede? 
 
 – – – Es würde uns vielleicht befremden. “Er spielt gar nicht unser Spiel” möchte man sagen.
 
-Es ist ein anderer Typus.
+Oder auch das ist ein anderer Typus.
 
 ### [Ms-169](/ms-169/#2v.1) <span class="fac">[2v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/2v.webp)</span> {.crossed}
 
@@ -32,7 +32,7 @@ Der Psychologe berichtet die Äußerungen des Subjekts. Aber diese Äußerungen 
 
 ### [Ms-169](/ms-169/#2v.3) <span class="fac">[2v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/2v.webp)</span> {.crossed}
 
-← Aber wir würden so auch sehen daß es für das Verstehen & Gebrauchen der Worte unwesentlich wäre.
+← Aber wir würden so auch sehen daß dies für das Verstehen & Gebrauchen der Worte unwesentlich wäre.
 
 ### [Ms-169](/ms-169/#2v.4+3r.1) <span class="fac">[2v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/2v.webp),[3r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/3r.webp)</span> {.crossed}
 
@@ -108,13 +108,13 @@ Der Name “S.”, wenigstens, wenn wir vom Komponisten reden, ist _so_ umgeben.
 
 ### [Ms-169](/ms-169/#5r.5) <span class="fac">[5r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/5r.webp)</span>
 
-_– – –ganz hirnverrückt_
+_gänzlich lächerlich_
 
-_& lächerlich wäre._
+_& widerwärtig wäre._
 
 ### [Ms-169](/ms-169/#5v.1) <span class="fac">[5v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/5v.webp)</span> {.crossed}
 
-Meine kinästhetischen Empfindungen belehren mich über die Bewegungen & Lagen meiner Glieder. Ich bewege jetzt meinen Finger. Ich spüre es kaum oder gar nicht. Vielleicht ein wenig in der Fingerspitze & manchmal an einer Stelle der Haut (gar nicht im Gelenk) Und diese Empfindung belehrt mich daß & wie ich den Finger bewege? Denn er kann es genau beschreiben.
+Meine kinästhetischen Empfindungen belehren mich über die Bewegungen & Lagen meiner Glieder. Ich bewege jetzt meinen Zeigefinger rhythmisch hin & her. Ich spüre es kaum oder gar nicht. Vielleicht ein wenig in der Fingerspitze & manchmal an einer Stelle der Haut (gar nicht im Gelenk) Und diese Empfindung belehrt mich daß & wie ich den Finger bewege? Denn er kann es genau beschreiben.
 
 ### [Ms-169](/ms-169/#5v.2+6r.1) <span class="fac">[5v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/5v.webp),[6r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/6r.webp)</span> {.crossed}
 
@@ -126,7 +126,7 @@ Ganz so ist es mit der Idee ein Merkmal der Schmerzempfindung müsse uns … ode
 
 ### [Ms-169](/ms-169/#6v.1) <span class="fac">[6v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/6v.webp)</span> {.crossed}
 
-Eine Empfindung _kann_ uns über die Bewegung oder Lage eines Gliedes, belehren. Es _kann_ auch der Charakter des Schmerzes uns über den Sitz einer Ursache belehren.
+Eine Empfindung _kann_ uns über die Bewegung oder Lage eines Gliedes, belehren. Es _kann_ auch der Charakter des Schmerzes uns über den Sitz der Krankheit belehren.
 
 ### [Ms-169](/ms-169/#6v.2) <span class="fac">[6v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/6v.webp)</span> {.crossed}
 
@@ -146,9 +146,9 @@ Was ist das Kriterium dafür, daß mich ein Sinneseindruck über die Form & Farb
 
 ### [Ms-169](/ms-169/#7r.4+7v.1) <span class="fac">[7r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/7r.webp),[7v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/7v.webp)</span> {.crossed}
 
-_Welcher_ Sinneseindruck? Nun _dieser_. Ich kann ihn beschreiben “Er ist derselbe wie der …” oder ihn an einem Muster zeigen. Und nun: was fühlst Du, wenn deine Finger in dieser Lage sind?
+_Welcher_ Sinneseindruck? Nun _dieser_. Ich kann ihn beschreiben “Er ist derselbe wie der …” oder ihn an einem Bild zeigen. Und nun: was fühlst Du, wenn deine Finger in dieser Lage sind?
 
-“Wie soll man ein Gefühl erklären? Jeder kann es nur in sich selbst kennen.” Aber den Gebrauch der Worte muß man doch lehren können!
+“Wie soll man ein Gefühl erklären? Man kann es nur in sich selbst kennen.” Aber den Gebrauch der Worte muß man doch lehren können!
 
 ### [Ms-169](/ms-169/#7v.2) <span class="fac">[7v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/7v.webp)</span> {.crossed}
 
@@ -188,7 +188,7 @@ Was nennt man “beobachten”? Ungefähr dies: sich in die günstigste Lage ver
 
 ### [Ms-169](/ms-169/#9r.2) <span class="fac">[9r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/9r.webp)</span> {.crossed}
 
-Wann sagt man jemand beobachte? Beiläufig: Wenn er sich in eine günstige Lage versetzt gewisse Eindrücke zu erhalten, z.B. mit der Absicht was sie ihn lehren zu beschreiben.
+Wann sagt man jemand beobachte? Ungefähr: Wenn er sich in eine günstige Lage versetzt gewisse Eindrücke zu erhalten, z.B. mit der Absicht was sie ihn lehren zu beschreiben.
 
 ### [Ms-169](/ms-169/#9r.3+9v.1) <span class="fac">[9r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/9r.webp),[9v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/9v.webp)</span> {.crossed}
 
@@ -196,11 +196,11 @@ Ich fürchte mich im Grunde noch immer. – Ich fürchte mich, ich halte diese F
 
 ### [Ms-169](/ms-169/#9v.2+10r.1) <span class="fac">[9v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/9v.webp),[10r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/10r.webp)</span> {.crossed}
 
-(Aber) es könnte verschiedene Erklärungen geben: Ich fürchte mich! Geh weg! Ich halte diese Furcht nicht aus! Ich fürchte mich vor seinem Kommen deshalb bin ich so unruhig. Ich fürchte mich noch immer etwas, aber viel weniger als früher. Ich fürchte mich im Grunde noch immer, obwohl ich mir's nicht gestehen will. Ich fürchte mich, jetzt, wo ich furchtlos sein sollte! Ich fürchte mich; ich muß es leider gestehn. Ich glaube, ich fürchte mich noch immer.
+Es könnte verschiedene Erklärungen geben: Ich fürchte mich! Geh weg! Ich halte diese Furcht nicht aus! Ich fürchte mich vor seinem Kommen deshalb bin ich so unruhig. Ich fürchte mich noch immer etwas, obwohl schon weniger als früher. Ich fürchte mich im Grunde noch immer, obwohl ich mir's nicht gestehen will. Ich fürchte mich, jetzt, wo ich furchtlos sein sollte! Ich fürchte mich; ich muß es leider gestehn. Ich glaube, ich fürchte mich noch immer.
 
 ### [Ms-169](/ms-169/#10r.2) <span class="fac">[10r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/10r.webp)</span> {.crossed}
 
-Die Zusammenhänge in denen ein Wort steht sind am besten in einem Drama dargestellt zu finden daher das beste Beispiel für einen Satz in einer bestimmten Bedeutung ein Zitat aus einem Drama ist.
+Die Zusammenhänge in denen ein Wort steht sind am besten in einem Drama dargestellt zu finden daher das beste Beispiel für einen Satz in einer bestimmten Bedeutung in einem Drama zu finden ist.
 
 Und wer fragt die Person im Drama, was sie während des Sprechens erlebt?
 
@@ -250,7 +250,7 @@ Sie hat keinen realen Punkt für … Auch wenn man anders anstückeln will, muß
 
 ### [Ms-169](/ms-169/#11v.2) <span class="fac">[11v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/11v.webp)</span> {.crossed}
 
-Man kann ja fragen Ist ein Zustand den ich an seinen Äußerungen erkenne wirklich derselbe wie der den er nicht auf diese Weise erkennt. Und die Antwort ist eine Entscheidung.
+Man kann ja fragen Ist ein Zustand den ich an seinen Äußerungen erkenne wirklich derselbe wie der den er auf diese Weise nicht erkennt. Und die Antwort ist eine Entscheidung.
 
 ### [Ms-169](/ms-169/#11v.3) <span class="fac">[11v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/11v.webp)</span> {.crossed}
 
@@ -262,7 +262,7 @@ Die Kurve “im Irrtum sein”.
 
 ### [Ms-169](/ms-169/#12r.2+12v.1) <span class="fac">[12r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/12r.webp),[12v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/12v.webp)</span> {.crossed}
 
-Oder: Wenn Glaube ein Zustand des Geistes ist so hat er Dauer. Er dauert nicht nur während ich sage, ich glaube. Also ist er eine Disposition. Warum kann ich nicht von mir sagen ich hätte sie? Wie erkennen die Andern meinen Zustand? Sie beobachten mich, sie fragen mich: Meine Antwort ist nicht unbedingt “Ich glaube …” sondern vielleicht “Es ist so” daraus erkennen sie meine Disposition. Und wie erkenne ich sie? Durch Stichproben? – Meine Disposition ist etwa “Es läßt sich das & das von mir erwarten”. _Interessiert sie mich nicht?_
+Oder: Wenn Glaube ein Zustand des Geistes ist so hat er Dauer. Er dauert nicht nur während ich sage, ich glaube. Also ist er eine Disposition. Warum kann ich nicht von mir sagen ich hätte sie? Wie erkennen die Andern meine Disposition? Sie beobachten mich, sie fragen mich: Meine Antwort ist nicht unbedingt “Ich glaube …” sondern vielleicht “Es ist so” daraus erkennen sie meine Disposition. Und wie erkenne ich sie? Durch Stichproben? – Meine Disposition ist etwa “Es läßt sich das & das von mir erwarten”. _Interessiert sie mich nicht?_
 
 ### [Ms-169](/ms-169/#12v.2) <span class="fac">[12v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/12v.webp)</span> {.crossed}
 
@@ -312,7 +312,7 @@ Daher _kann_ das Verb “Er glaubt”, “Ich glaubte” nicht die Fortsetzung i
 
 “Ich glaube _das_.” – “Da schein ich also _das_ zu glauben.”
 
-“Nach meinen Äußerungen glaube ich _das_; aber es ist nicht so.” “Mir scheint ich glaube das, aber es ist nicht so.”
+“Nach meinen Äußerungen glaube ich _das_; aber es ist nicht so.” “Mir scheint mein Ego glaubt das, aber es ist nicht so.”
 
 ### [Ms-169](/ms-169/#14v.2) <span class="fac">[14v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/14v.webp)</span> {.crossed}
 
@@ -344,11 +344,11 @@ Und es könnte Einer auch sagen “Es wird regnen, aber ich glaube es nicht” w
 
 ### [Ms-169](/ms-169/#15v.2) <span class="fac">[15v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/15v.webp)</span> {.crossed}
 
-Und dann könnte Einer auch sagen “Es regnet, aber ich glaube es nicht”. Man müßte sich dazu Anzeichen ausmalen daß zwei Persönlichkeiten aus seinem Munde sprechen.
+Und dann könnte Einer auch sagen “Es regnet, aber ich glaube es nicht”. Man müßte sich dazu ein Benehmen ausmalen welches darauf deutet daß zwei Persönlichkeiten aus seinem Munde sprechen.
 
 ### [Ms-169](/ms-169/#16r.1) <span class="fac">[16r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/16r.webp)</span> {.crossed}
 
-Da scheint es ja als wäre die Behauptung “Ich glaube” nicht die Behauptung dessen, wer die Annahme “ich glaube” annimmt! Ich bin also versucht nach einer anderen Fortsetzung des Verbums in der 1. Person Indikativ zu suchen.
+Da scheint es ja als wäre die Behauptung “Ich glaube” nicht die Behauptung dessen, wer die Annahme “ich glaube” annimmt! Ich bin also versucht nach einer anderen Fortsetzung des Verbums in der 1. Person Indikativ zu fahnden.
 
 ### [Ms-169](/ms-169/#16r.2+16v.1) <span class="fac">[16r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/16r.webp),[16v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/16v.webp)</span> {.crossed}
 
@@ -356,7 +356,7 @@ Ich denke so: Glauben ist ein Zustand der Seele. Er existiert während einer Zei
 
 ### [Ms-169](/ms-169/#16v.2) <span class="fac">[16v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/16v.webp)</span> {.crossed}
 
-Jene Fortsetzung fände sich leicht wenn ich nur sagen könnte “Ich scheine zu glauben.”
+Jene Fortsetzung könnte ich finden wenn ich nur sagen könnte “Ich scheine zu glauben.”
 
 ### [Ms-169](/ms-169/#16v.3+17r.1) <span class="fac">[16v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/16v.webp),[17r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/17r.webp)</span> {.crossed}
 
@@ -372,7 +372,7 @@ Unter dem Fleck könnte auch das Doppelkreuz & der Hase-Entenkopf sein & sie kö
 
 ### [Ms-169](/ms-169/#17v.2) <span class="fac">[17v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/17v.webp)</span> {.crossed}
 
-Das Aufleuchten von Aspekten ist dem Aufleuchten von Vorstellungsbildern verwandt.
+Das Aufleuchten von Aspekten ist dem Aufleuchten von Vorstellungsbildern ähnlich.
 
 ### [Ms-169](/ms-169/#17v.3) <span class="fac">[17v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/17v.webp)</span> {.crossed}
 
@@ -424,7 +424,7 @@ Ich kann die Aspekte des F wechseln & mir _keiner_ andern Willenshandlung dabei 
 
 ### [Ms-169](/ms-169/#19v.2) <span class="fac">[19v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/19v.webp)</span> {.crossed}
 
-– – – Denn der Ausdruck der Verwandlung des Aspekts ist auch der Ausdruck der
+– – – Denn Der Ausdruck der Verwandlung des Aspekts ist auch der Ausdruck der
 
 _Kongruenz & Unähnlichkeit._
 
@@ -438,7 +438,7 @@ Ich schaue auf ein Tier. Man fragt mich “Was siehst Du dort?” Ich antworte �
 
 ### [Ms-169](/ms-169/#20r.2+20v.1) <span class="fac">[20r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/20r.webp),[20v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/20v.webp)</span> {.crossed}
 
-Aber da er die Beschreibung einer Wahrnehmung ist, kann man ihn auch den Ausdruck eines Gedankens nennen. Und man kann also sagen, daß wer das Tier anschaute nicht an das Tier denken mußte; wer aber das Seherlebnis hat dessen Ausdruck der Ausruf ist, der denkt auch an das was er sieht.
+Aber da er die Beschreibung einer Wahrnehmung ist, kann man ihn auch den Ausdruck eines Gedankens nennen. Und man kann also sagen, daß wer den Gegenstand anschaute nicht an ihn denken muß; wer aber das Seherlebnis hat dessen Ausdruck der Ausruf ist, der denkt auch an das was er sieht.
 
 ### [Ms-169](/ms-169/#20v.2) <span class="fac">[20v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/20v.webp)</span> {.crossed}
 
@@ -446,11 +446,11 @@ Und darum scheint das Erlebnis des Aspektwechsels halb Seh- halb Gedankenerlebni
 
 ### [Ms-169](/ms-169/#20v.3+21r.1) <span class="fac">[20v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/20v.webp),[21r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/21r.webp)</span> {.crossed}
 
-Beim Sehen des Aspektwechsels _beschäftige_ ich mich mit dem Objekt.
+Beim Sehen des Aspektwechsels muß ich mich mit dem Objekt beschäftigen.
 
 ### [Ms-169](/ms-169/#21r.2) <span class="fac">[21r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/21r.webp)</span> {.crossed}
 
-Mit dem, was ich jetzt bemerke, was mir auffällt, beschäftige ich mich. Darum ist das Erleben des Aspektwechsels wie ein <span class="doubt">Tun</span>.
+Mit dem, was ich jetzt bemerke, was mir auffällt, beschäftige ich mich. Insofern ist das Erleben des Aspektwechsels gleich einem <span class="doubt">Tun</span>.
 
 ### [Ms-169](/ms-169/#21r.3) <span class="fac">[21r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/21r.webp)</span> {.crossed}
 
@@ -476,9 +476,9 @@ Wie ist es hier mit dem Doppelkreuz? Es ist wieder Sehen einer Deutung gemäß. 
 
 ### [Ms-169](/ms-169/#21v.3+22r.1+22v.1) <span class="fac">[21v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/21v.webp),[22r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/22r.webp),[22v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/22v.webp)</span> {.crossed}
 
-Wenn ich nun diesen Menschen in der Menge erkenne, nachdem ich vielleicht schon längere Zeit in seiner Richtung geschaut habe, – ist es ein Sehen? ein <span class="doubt">Denken</span>? Der Ausdruck des Erlebnisses ist “Schau, da ist der …!” – aber es könnte natürlich auch eine Skizze sein. Auch in der Skizze & im Skizzieren mag es sich ausdrücken daß ich diesen erkenne. (Aber das plötzliche Erkennen drückt sich darin nicht aus.)
+Wenn ich nun diesen Menschen in der Menge erkenne, nachdem ich vielleicht schon längere Zeit in seiner Richtung geschaut habe, – ist das ein besonderes Sehen? ist es ein Sehen & Denken? eine Verschmelzung der beiden – wie man beinahe sagen möchte?
 
-Die Frage ist: _warum_ will man das sagen? Nun, wenn man _so_ fragt, ist es nicht <span class="doubt">sehr</span> schwer zu beantworten. Nimm an, das Kind erkennt plötzlich einen Menschen. Es sei das erste mal, das es jemand plötzlich erkennt. – Es ist als wären ihm plötzlich die Augen aufgegangen. Man kann z.B. fragen: Wenn es das so & so plötzlich erkennt, – könnte es dasselbe plötzliche Seherlebnis haben, aber ohne das Erkennen? Nun, es könnte ihn z.B. _falsch_ erkennen.
+Die Frage ist: _warum_ will man das sagen? Nun, wenn man _so_ fragt, ist es nicht so schwer zu beantworten. Nimm an, das Kind erkennt plötzlich einen Menschen. Es sei das erste mal, das es jemand plötzlich erkennt. – Es ist als wären ihm plötzlich die Augen aufgegangen. Man kann z.B. fragen: Wenn es das so & so plötzlich erkennt, – könnte es dasselbe plötzliche Seherlebnis haben, aber ohne den Menschen zu erkennen? Nun, es könnte ihn z.B. _falsch_ erkennen.
 
 ### [Ms-169](/ms-169/#22v.2+23r.1) <span class="fac">[22v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/22v.webp),[23r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/23r.webp)</span> {.crossed}
 
@@ -494,7 +494,7 @@ Derselbe Ausdruck der früher Meldung des Gesehenen war, ist _jetzt_ Ausruf.
 
 ### [Ms-169](/ms-169/#23r.4+23v.1) <span class="fac">[23r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/23r.webp),[23v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/23v.webp)</span> {.crossed}
 
-Es läuft ein Hase über den Weg. Er kennt ihn nicht & sagt: “Etwas Seltsames ist vorbeigefahren” & beschreibt nun die Erscheinung. Der Andre sagt “Ein Hase!” & er kann ihn nicht so genau beschreiben . Und warum will ich nun demnach sagen daß der, der ihn erkennt, ihn anders sieht, als der ihn nicht erkennt?
+Es läuft ein Hase über den Weg. Er kennt ihn nicht & sagt: “Etwas Seltsames ist vorbeigefahren” & beschreibt nun die Erscheinung. Der Andre sagt “Ein Hase!” & er kann ihn nicht so genau beschreiben. Und warum will ich nun demnach sagen daß der, der ihn erkennt, ihn anders sieht, als der ihn nicht erkennt?
 
 ### [Ms-169](/ms-169/#23v.2) <span class="fac">[23v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/23v.webp)</span> {.crossed}
 
@@ -510,7 +510,7 @@ _Was ist dafür zu sagen_, daß er es anders sieht? “Wenn man weiß, was es is
 
 ### [Ms-169](/ms-169/#24r.2) <span class="fac">[24r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/24r.webp)</span> {.crossed}
 
-Wie wäre es, wenn Einer es zwar nicht kennte, sich aber gleich darin auskennt? Sieht er's dann wie der, der es kennt? Was soll ich sagen?
+Wie wäre es, wenn Einer es zwar nicht kennte, sich aber gleich darin auskennt? Sieht er's dann wie der, der es kannte? Was soll ich sagen?
 
 ### [Ms-169](/ms-169/#24r.3) <span class="fac">[24r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/24r.webp)</span> {.crossed}
 
@@ -580,11 +580,11 @@ Wie weiß der Chemiker daß ein Na Atom an _dieser_ Stelle der Struktur sitzt. F
 
 ### [Ms-169](/ms-169/#27v.3) <span class="fac">[27v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/27v.webp)</span>
 
-Das Kind lernt eine bestimmte Schreibweise der Buchstaben aber es weiß nicht daß es Schreibweisen gibt, kennt den Begriff der Schreibweise nicht.
+Das Kind lernt Buchstaben schreiben & zwar in der einen oder andern Schreibweise.
 
 ### [Ms-169](/ms-169/#28r.1) <span class="fac">[28r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/28r.webp)</span>
 
-– – – Wenn nicht, so wird man das nicht wohl eine Blindheit nennen können.
+– – – Wenn nicht, so würde man das nicht wohl eine Blindheit nennen können.
 
 ### [Ms-169](/ms-169/#28r.2) <span class="fac">[28r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/28r.webp)</span>
 
@@ -602,7 +602,7 @@ Wenn mir der Satz wie ein Wortgemälde vorkommen kann (Aus grünem Ort erschalle
 
 ### [Ms-169](/ms-169/#28v.1) <span class="fac">[28v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/28v.webp)</span> {.crossed}
 
-Wenn mir aber der Satz wie ein Wortgemälde vorkommen kann, ja das einzelne Wort darin wie ein Bild, dann ist es nicht mehr ganz so verwunderlich, daß ein Wort außer jedem Zusammenhang & ohne Zweck ausgesprochen eine bestimmte Bedeutung in sich zu tragen scheint.
+Wenn mir aber der Satz wie ein Wortgemälde vorkommen kann, ja das einzelne Wort im Satz wie ein Bild, dann ist es nicht mehr ganz so verwunderlich, daß ein Wort isoliert & ohne Zweck ausgesprochen eine bestimmte Bedeutung in sich zu tragen scheint.
 
 ### [Ms-169](/ms-169/#28v.2) <span class="fac">[28v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/28v.webp)</span> {.crossed}
 
@@ -610,7 +610,7 @@ _Erlebnis der Richtung._
 
 ### [Ms-169](/ms-169/#28v.3+29r.1) <span class="fac">[28v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/28v.webp),[29r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/29r.webp)</span> {.crossed}
 
-Denke hier an eine besondere Art der Täuschung, die auf diese Dinge ein Licht wirft. Inwiefern _ist_ eine Vorstellung, ein Wort, etc., ein Keim? Sie ist der Anfang einer Ausdeutung. Ich könnte ein Stück von einer Linie sehen & dann sagen, es war die Schulter des N. & dann es sei der N. welcher …, etc. Ich habe es aber nicht der Linie entnommen, daß sie die Schulter ist etc.
+Denke hier an eine besondere Art der Täuschung, die darauf ein Licht wirft. Inwiefern _ist_ eine Vorstellung, ein Wort, etc., ein Keim? Sie ist der Anfang einer Ausdeutung. Ich könnte ein Stück von einer Linie sehen & dann sagen, es war die Schulter des N. & dann es sei der N. welcher …, etc. Ich habe es aber nicht der Linie entnommen, daß sie die Schulter ist etc.
 
 ### [Ms-169](/ms-169/#29r.2+29v.1) <span class="fac">[29r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/29r.webp),[29v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/29v.webp)</span> {.crossed}
 
@@ -630,7 +630,7 @@ Geschieht nicht doch etwas Besonderes, wenn Einem ein Wort einfällt? Horch gena
 
 ### [Ms-169](/ms-169/#30v.2) <span class="fac">[30v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/30v.webp)</span> {.crossed}
 
-Und wie kann ich gar beim Philosophieren _darauf_ hinhorchen. Und doch kann ich mir's einbilden wie kommt das? Worauf gebe ich eigentlich acht?
+Und wie kann ich gar beim Philosophieren _darauf_ hinhorchen. Und doch kann ich mir's einbilden woher kommt das? Worauf gebe ich eigentlich acht?
 
 ### [Ms-169](/ms-169/#30v.3+31r.1) <span class="fac">[30v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/30v.webp),[31r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/31r.webp)</span>
 
@@ -652,7 +652,7 @@ Der Glaube, die Sicherheit eine Art Gefühl beim Äußern des Satzes. Nun es gib
 
 ### [Ms-169](/ms-169/#32r.2) <span class="fac">[32r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/32r.webp)</span> {.crossed}
 
-Wenn Du daran denkst, man könne sicher sein, daß der Andre Schmerzen hat, so sollst Du nicht fragen “Was geht da in mir vor?” sondern: “Wie äußert sich das?”.
+Wenn Du daran denkst, man könne sicher sein, daß der Andre Schmerzen hat, so sollst Du nicht fragen “Was geht da im Geiste vor?” sondern: “Wie äußert sich das?”.
 
 ### [Ms-169](/ms-169/#32r.3+32v.1) <span class="fac">[32r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/32r.webp),[32v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/32v.webp)</span> {.crossed}
 
@@ -660,7 +660,7 @@ Frag nicht „was geht da in uns vor, wenn wir sicher sind …?” sondern “Wi
 
 ### [Ms-169](/ms-169/#32v.2) <span class="fac">[32v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/32v.webp)</span> {.crossed}
 
-Das Denken der Menschen geht im Innern des Bewußtseins in einer Abgeschlossenheit vor sich, gegen die jede physische Abgeschlossenheit Offenheit wäre.
+Das Denken der Menschen geht im Innern des Bewußtseins in einer Abgeschlossenheit vor sich, gegen die jede physische Abgeschlossenheit ein offenes Daliegen ist.
 
 ### [Ms-169](/ms-169/#32v.3) <span class="fac">[32v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/32v.webp)</span> {.crossed}
 
@@ -674,7 +674,7 @@ Das Innere ist verborgen. – Die Zukunft ist verborgen.
 
 ### [Ms-169](/ms-169/#32v.5+33r.1) <span class="fac">[32v\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/32v.webp),[33r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/33r.webp)</span> {.crossed}
 
-Aber entspricht dem Wort im primitiven Ausruf & in der Mitteilung nicht _dasselbe_ – nämlich dasselbe Gefühl? Hat das Kind das noch nicht sprechen kann nicht dasselbe Gefühl wie das <span class="doubt">andre</span>? _Wie_ vergleicht man sie? Nun, _so_ verglichen, ist es das gleiche.
+Aber entspricht dem Wort im primitiven Ausruf & im Satz nicht _dasselbe_ – nämlich dasselbe Gefühl? Hat das Kind das noch nicht sprechen kann nicht dasselbe Gefühl wie das <span class="doubt">andre</span>? _Wie_ vergleicht man sie? Nun, _so_ verglichen, ist es das gleiche.
 
 ### [Ms-169](/ms-169/#33r.2) <span class="fac">[33r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/33r.webp)</span> {.crossed}
 
@@ -692,7 +692,7 @@ Wen ich, mit offenbarer Ursache, sich in Schmerzen winden sehe, von dem denke ic
 
 “Es verhält sich so & so”.
 
-Einerseits hat es den Satzklang, anderseits das Schreitende des Satzes. Es ist eine _Bewegung_ die anfängt & zu einem Ende kommt. Eben nicht _ein_ Zeichen das etwas bedeutet, sondern etwas, was _Sinn_ hat, was einen Sinn hinstellt, der <span class="doubt">unabhängig</span> von Wahr- oder Falschheit besteht. Es ist der Pfeil & nicht der Punkt.
+Einerseits hat es den Satzklang, anderseits das Schreitende des Satzes. Es ist eine _Bewegung_ die anfängt & zu einem Ende kommt. Eben nicht _ein_ Zeichen das etwas bezeichnet, sondern etwas, was _Sinn_ hat, was einen Sinn hinstellt, der besteht, ob er wahr oder falsch ist. Es ist der Pfeil & nicht der Punkt.
 
 (Wo aber ist der Fehler?)
 
@@ -704,21 +704,21 @@ Einerseits hat es den Satzklang, anderseits das Schreitende des Satzes. Es ist e
 
 ### [Ms-169](/ms-169/#34r.3+34v.1) <span class="fac">[34r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/34r.webp),[34v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/34v.webp)</span>
 
-Solcher Art ist unser Begriff. – Aber könnten wir also einen andern haben? Einen der Benehmen, Anlaß & <span class="doubt">Erlebnis</span> in zwangsläufige Verbindung bringt?
+Solcher Art ist unser Begriff. – Aber könnten wir also einen andern haben? Einen der Benehmen, Anlaß & inneren Vorgang in zwangsläufige Verbindung bringt?
 
-Warum nicht? Wir müßten dann doch so beschaffen sein, daß wir tatsächlich Alle, oder so ziemlich Alle, unter gleichen Umständen gleich reagieren. Denn wenn wir glauben sein Gefühlsausdruck sei echt so benehmen wir uns ja – im allgemeinen – anders als wenn wir das Gegenteil glauben.
+Warum nicht? Aber wir müßten dann doch so beschaffen sein, daß wir tatsächlich Alle, oder so ziemlich Alle, unter gleichen Umständen übereinstimmend, oder nahezu übereinstimmend, reagieren. Denn wenn wir glauben sein Gefühlsausdruck sei echt so benehmen wir uns ja – im allgemeinen – anders als wenn wir das Gegenteil glauben.
 
 ### [Ms-169](/ms-169/#34v.2) <span class="fac">[34v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/34v.webp)</span>
 
-Aber diese Übereinstimmung besteht _nicht_ & darum wüßten wir nicht, was wir mit einem zwangsläufigen Begriff anzufangen hätten. – (Sandhaufen.)
+Aber diese Übereinstimmung besteht _nicht_ & darum wüßten wir nicht, was wir mit einem zwangsläufigen Begriff anzufangen hätten. – (Schotterhaufen.)
 
 ### [Ms-169](/ms-169/#34v.3+35r.1) <span class="fac">[34v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/34v.webp),[35r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/35r.webp)</span> {.crossed}
 
-– – – – – – weil anderes für die Wahrheit seiner Aussage spricht & die Aussage andre Folgen hat.
+– – – darum weil anderes für die Wahrheit seiner Aussage spricht & die Aussage andre Folgen hat.
 
 ### [Ms-169](/ms-169/#35r.2) <span class="fac">[35r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/35r.webp)</span> {.crossed}
 
-… Ist er aufrichtig so kann er sie uns sagen, aber meine Aufrichtigkeit genügt nicht dazu seine Motive zu erraten. Hier ist die Ähnlichkeit mit dem Wissen.
+… Ist er aufrichtig so wird er sie uns sagen, aber meine Aufrichtigkeit genügt nicht dazu seine Motive zu erraten. Hier ist die Ähnlichkeit mit dem Wissen.
 
 ### [Ms-169](/ms-169/#35r.3) <span class="fac">[35r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/35r.webp)</span> {.crossed}
 
@@ -730,9 +730,9 @@ Warum will ich sagen, “2 × 2 = 4” ist objektiv sicher “Dieser Mensch hat 
 
 ### [Ms-169](/ms-169/#35v.2+36r.1) <span class="fac">[35v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/35v.webp),[36r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/36r.webp)</span> {.crossed}
 
-Es kann ein Streit über das richtige Resultat einer Rechnung ausbrechen. Aber so ein Streit ist selten & dann bald entschieden
+Es kann zum Streit darüber kommen, was das richtige Resultat einer Rechnung, etwa einer längeren Addition, ist. Aber so ein Streit ist selten &, wenn er entsteht, bald entschieden.
 
-Das ist ein Faktum, das für <span class="doubt">den Zweck</span> der Mathematik wesentlich ist. [Physiker, Papier & Tinte, Zuverlässigkeit]. Es kommt zwischen Mathematikern im allgemeinen nicht zum Streit über das Resultat einer Rechnung.
+Das ist ein Faktum, das für <span class="doubt">die Funktion</span> der Mathematik wesentlich ist. [Physiker, Papier & Tinte, Zuverlässigkeit]. Es kommt zwischen Mathematikern im allgemeinen nicht zum Streit über das Resultat einer Rechnung.
 
 ### [Ms-169](/ms-169/#36r.2) <span class="fac">[36r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/36r.webp)</span> {.crossed}
 
@@ -750,7 +750,7 @@ _Warum_ nicht? – Was willst Du wissen? Angenommen Du sagst: “_Dieser_ mißtr
 
 ### [Ms-169](/ms-169/#36v.2) <span class="fac">[36v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/36v.webp)</span>
 
-Ich will die Betrachtung über Mathematik die diesen Philosophischen Untersuchungen angehören “Anfänge der Mathematik” nennen.
+Ich will die Betrachtung über Mathematik die meinen Philosophischen Untersuchungen angehören “Anfänge der Mathematik” nennen.
 
 ---
 
@@ -776,11 +776,11 @@ Brächen unter den Mathematikern fortwährend Streitigkeiten über die Richtigke
 
 ### [Ms-169](/ms-169/#38r.2) <span class="fac">[38r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/38r.webp)</span> {.crossed}
 
-Es hieße dann etwa: “Wir können zwar nie sicher sein was das Resultat einer Rechnung ist, aber sie hat immer ein ganz bestimmtes Resultat, das Gott weiß”. Sie ist von der höchsten Sicherheit, wenn wir auch nur ein rohes Abbild von ihr haben.
+Es hieße dann etwa: “Wir können zwar nie wissen was das Resultat einer Rechnung ist, aber sie hat immer ein ganz bestimmtes Resultat, das Gott weiß”. Sie ist von der höchsten Sicherheit, wenn wir auch nur ein rohes Abbild von ihr haben.
 
 ### [Ms-169](/ms-169/#38r.3+38v.1) <span class="fac">[38r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/38r.webp),[38v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/38v.webp)</span> {.crossed}
 
-Wenn ich also sage “In allen Schulen der Welt wird das gleiche Einmaleins gelehrt” – was ist das für ein Satz? Es ist eine über den Begriff des Einmaleins.
+Wenn ich also sage “In allen Schulen der Welt wird das gleiche Einmaleins gelehrt” – was ist das für eine Feststellung? Es ist eine über den Begriff des Einmaleins.
 
 ### [Ms-169](/ms-169/#38v.2) <span class="fac">[38v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/38v.webp)</span> {.crossed}
 
@@ -808,7 +808,7 @@ In einem Theaterstück kann man beides dargestellt sehen. Aber nun der Unterschi
 
 ### [Ms-169](/ms-169/#39r.4) <span class="fac">[39r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/39r.webp)</span> {.crossed}
 
-…Wie würden sie lernen, jene Wörter zu gebrauchen? Und ist das Sprachspiel, welches sie lernen das welches wir den Gebrauch der Farbwörter nennen?
+…Wie würden sie lernen, die Wörter zu gebrauchen? Und ist das Sprachspiel, welches sie lernen noch das gleiche welches wir den Gebrauch der Farbwörter nennen?
 
 ### [Ms-169](/ms-169/#39r.5+39v.1) <span class="fac">[39r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/39r.webp),[39v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/39v.webp)</span> {.crossed}
 
@@ -816,7 +816,7 @@ In einem Theaterstück kann man beides dargestellt sehen. Aber nun der Unterschi
 
 ### [Ms-169](/ms-169/#39v.2) <span class="fac">[39v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/39v.webp)</span> {.crossed}
 
-Es gibt Farbenblindheit & Mittel sie festzustellen. Unter den nicht Farbenblinden kommt es, im allgemeinen, über (ihre) Farburteile nicht zum Streit. Dies ist eine Bemerkung über den Begriff der Farburteile.
+Es gibt Farbenblindheit & Mittel sie festzustellen. Unter den normal Befundenen kommt es, im allgemeinen, über (ihre) Farburteile nicht zum Streit. Dies ist eine Bemerkung über den Begriff der Farburteile.
 
 ### [Ms-169](/ms-169/#39v.3+40r.1) <span class="fac">[39v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/39v.webp),[40r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/40r.webp)</span> {.crossed}
 
@@ -824,7 +824,7 @@ Und doch bin ich über diesen Ausdruck nicht glücklich. Warum? Ist es nur weil 
 
 ### [Ms-169](/ms-169/#40r.2+40v.1) <span class="fac">[40r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/40r.webp),[40v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/40v.webp)</span>
 
-… dieses besondere & durchaus nicht einfache Muster in der Zeichnung unsres Lebens.
+Dieses sehr spezielle Muster in der verwickelten Zeichnung des menschlichen Lebens.
 
 ### [Ms-169](/ms-169/#40v.2) <span class="fac">[40v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/40v.webp)</span> {.crossed}
 
@@ -834,7 +834,7 @@ Man würde unfehlbar erkennen, wenn Einer z.B. traurig wäre. Aber was ist nun d
 
 ### [Ms-169](/ms-169/#40v.4+41r.1) <span class="fac">[40v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/40v.webp),[41r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/41r.webp)</span>
 
-Ein Stamm in dem sich niemand je verstellt, oder doch so selten wie bei uns Einer auf der Straße auf allen Vieren geht.
+Verstellung spielt bei ihnen die gleiche Rolle wie bei uns das Gehen auf allen Vieren.
 
 Ja wenn man einem von ihnen Verstellung anriete benähme er sich etwa so wie einer von uns dem man empfiehlt auf allen Vieren zu gehen? Aber was folgt? Es gibt dort also auch kein Mißtraun. Und das ganze Leben sieht nun ganz anders aus, aber darum im Ganzen nicht notwendigerweise schöner.
 
@@ -844,7 +844,7 @@ Aus dem Fehlen der Verstellung folgt noch nicht daß Jeder weiß, wie's dem Ande
 
 ### [Ms-169](/ms-169/#41v.2+42r.1) <span class="fac">[41v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/41v.webp),[42r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/42r.webp)</span>
 
-Das kann man sagen, daß unser Leben sehr anders wäre, wenn die Menschen alles das laut sprächen, was sie jetzt im Stillen zu sich selber sagen, oder wenn dies von außen abzulesen wäre.
+Das kann man sagen, daß unser Leben sehr anders wäre, wenn die Menschen alles das laut sprächen, was sie jetzt im Stillen zu sich selber sagen, oder wenn es von außen abzulesen wäre.
 
 ### [Ms-169](/ms-169/#42r.2) <span class="fac">[42r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/42r.webp)</span>
 
@@ -872,7 +872,7 @@ Die Unsicherheit dessen was im Andern vorsichgeht, ist nicht der Gegensatz seine
 
 ### [Ms-169](/ms-169/#43v.2) <span class="fac">[43v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/43v.webp)</span> {.crossed}
 
-Wenn ich sage “Ich weiß nicht mit Sicherheit, was er wünscht” so heißt das nicht: im Gegensatz zu ihm selbst. Denn, was er wünscht, kann mir ganz klar sein, & ich bin deswegen doch nicht er.
+Wenn ich sage “Ich weiß nicht mit Sicherheit, was er wünscht” so heißt das nicht: im Gegensatz zu ihm selbst. Denn, was er wünscht, kann mir ganz klar sein, & es ist deswegen doch nicht _mein_ Wunsch.
 
 ### [Ms-169](/ms-169/#43v.3+44r.1) <span class="fac">[43v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/43v.webp),[44r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/44r.webp)</span>
 
@@ -884,7 +884,7 @@ Was weiß ich, wenn ich weiß, daß Einer traurig ist? Oder: Was kann ich mit di
 
 ### [Ms-169](/ms-169/#44v.2) <span class="fac">[44v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/44v.webp)</span>
 
-Auch wenn ich jetzt alles hörte was er zu sich sagt, wüßte ich so wenig worauf sich seine Worte beziehen wie wenn ich _einen_ Satz aus der Mitte einer Geschichte läse. Auch wenn ich alles sähe was in ihm jetzt vorgeht, so wüßte ich doch nicht auf wen sich z.B. die Namen & Bilder in seinen Gedanken beziehen.
+Auch wenn ich jetzt alles hörte was er zu sich sagt, wüßte ich so wenig worauf sich seine Worte beziehen wie wenn ich _einen_ Satz aus der Mitte einer Geschichte läse. Auch wenn ich alles wüßte was in ihm jetzt vorgeht, so wüßte ich doch nicht auf wen sich z.B. die Namen & Bilder in seinen Gedanken beziehen.
 
 ### [Ms-169](/ms-169/#44v.3+45r.1) <span class="fac">[44v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/44v.webp),[45r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/45r.webp)</span>
 
@@ -916,7 +916,7 @@ Oder, was müßte ich dazu beobachten?
 
 ### [Ms-169](/ms-169/#46v.3+47r.1) <span class="fac">[46v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/46v.webp),[47r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/47r.webp)</span> {.crossed}
 
-Und ebensowenig kann ich die Umstände beschreiben, – in denen man sagt, Jemand verstelle sich, heuchle Schmerz. Ist so eine Beschreibung von Interesse? Manches an ihr ist manchmal von Interesse.
+Und ebensowenig kann ich die Umstände beschreiben, – in denen man sagt, Jemand verstelle sich, heuchle Schmerz. Ist so eine Beschreibung von Interesse? Manches an ihr ist unter gewissen Umständen von Interesse.
 
 ### [Ms-169](/ms-169/#47r.2+47v.1) <span class="fac">[47r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/47r.webp),[47v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/47v.webp)</span>
 
@@ -932,7 +932,7 @@ Auch was im Inneren vorgeht hat nur im Fluß des Lebens Bedeutung.
 
 ### [Ms-169](/ms-169/#47v.4+48r.1) <span class="fac">[47v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/47v.webp),[48r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/48r.webp)</span>
 
-Wie wäre es damit: Weder ich noch er kann wissen, ob er sich verstellt. Er mag es gestehen & dabei gibt es freilich keinen Irrtum. Ich mag es mit voller Sicherheit & mit guten Gründen annehmen & die Folge mag mir recht geben.
+Wie wäre es damit: Weder ich noch er kann wissen, daß er sich verstellt. Er mag es gestehen & dabei gibt es freilich keinen Irrtum. Ich mag es mit voller Sicherheit & mit guten Gründen annehmen & die Folge mag mir recht geben.
 
 ### [Ms-169](/ms-169/#48r.2) <span class="fac">[48r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/48r.webp)</span>
 
@@ -1060,7 +1060,7 @@ Meine Gedanken sind ihm nicht verborgen sondern nur auf eine andre _Weise_ offen
 
 ### [Ms-169](/ms-169/#54v.4) <span class="fac">[54v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/54v.webp)</span>
 
-Das Sprachspiel ist eben was es ist.
+Das Sprachspiel ist eben wie es ist.
 
 ### [Ms-169](/ms-169/#55r.1) <span class="fac">[55r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/55r.webp)</span>
 
@@ -1094,7 +1094,7 @@ Denn Verstellen muß doch heißen den Andern dazu bringen, daß er mein Gefühl 
 
 ### [Ms-169](/ms-169/#56v.2+57r.1) <span class="fac">[56v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/56v.webp),[57r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/57r.webp)</span>
 
-Das Innere ist uns verborgen, heißt, es ist uns verborgen in einem Sinne, in dem es _ihm_ nicht verborgen ist. Und dem Besitzer ist es nicht verborgen in dem Sinne, daß _er es äußert &_ wir der Äußerung unter gewissen Bedingungen Glauben schenken & es da den Irrtum nicht gibt. Und diese Asymmetrie des Spiels bringt man mit dem Satz, das Innere sei uns verborgen, zum Ausdruck.
+Das Innere ist uns verborgen, heißt, es ist uns verborgen in einem Sinne, in dem es _ihm_ nicht verborgen ist. Und dem Besitzer ist es nicht verborgen in dem Sinne, daß _er es äußert &_ wir der Äußerung unter gewissen Bedingungen Glauben schenken & es da den Irrtum nicht gibt. Und diese Asymmetrie des Spiels bringt man mit dem Satz, das Innere sei dem Andern verborgen, zum Ausdruck.
 
 ### [Ms-169](/ms-169/#57r.2) <span class="fac">[57r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/57r.webp)</span>
 
@@ -1168,7 +1168,7 @@ Frage: ist das wenn-Gefühl das gleiche, wie das if-Gefühl?
 
 ### [Ms-169](/ms-169/#60r.3) <span class="fac">[60r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/60r.webp)</span>
 
-Die Verwendung (des Worts) scheint zum Wort zu passen. Wenn man sie entscheiden will spricht man sich die Wörter mit charakteristischer Intonation aus.
+Die Verwendung (des Worts) scheint zum Wort zu passen. Wenn man die Frage entscheiden will spricht man sich die Wörter mit charakteristischer Intonation aus.
 
 ---
 
@@ -1196,23 +1196,23 @@ Eine Meinung kann sich irren. Aber wie sähe hier ein Irrtum aus?
 
 ### [Ms-169](/ms-169/#61r.4) <span class="fac">[61r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/61r.webp)</span>
 
-Ist das wenn-Gefühl das Korrelat eines Ausdrucks? – Nicht _allein_. Es ist das Korrelat der Bedeutung & des Ausdrucks.
+Ist das wenn-Gefühl das Korrelat eines Ausdrucks? – Nicht _allein_. Es ist das Korrelat einer Verwendung & eines Ausdrucks.
 
 ### [Ms-169](/ms-169/#61v.1) <span class="fac">[61v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/61v.webp)</span>
 
-Die Atmosphäre des Wortes ist die Verwendung. Oder: Wir stellen uns seine Verwendung als Atmosphäre vor.
+Die Atmosphäre des Wortes ist seine Verwendung. Oder: Wir stellen uns seine Verwendung als Atmosphäre vor.
 
 ### [Ms-169](/ms-169/#61v.2) <span class="fac">[61v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/61v.webp)</span>
 
-Die ‘Atmosphäre’ des Wortes ist ein Bild seiner Verwendung.
+Die ‘Atmosphäre’ des Wortes ist ein Bild für seine Verwendung.
 
 ### [Ms-169](/ms-169/#61v.3) <span class="fac">[61v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/61v.webp)</span>
 
-Wir betrachten das Wort in einer bestimmten Umgebung, mit bestimmtem Tonfall gesprochen, als Gefühlsausdruck.
+Wir betrachten das Wort in einer bestimmten Umgebung, in bestimmtem Tonfall gesprochen, als Gefühlsausdruck.
 
 ### [Ms-169](/ms-169/#61v.4+62r.1) <span class="fac">[61v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/61v.webp),[62r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/62r.webp)</span>
 
-Die Stelle hat einen _starken_ Ausdruck. Sie ist ungeheuer ausdrucksvoll. Ich wiederhole sie mir immer wieder & wieder, mache eine besondre Gebärde, paraphrasiere sie. – Aber ein Gefühl?? Wo ist es? Beinahe möchte ich sagen: im Magen. Und doch ist sofort klar, daß kein (solches) Gefühl die Stelle ausschöpft. Die Stelle ist eine Gebärde. Oder sie ist mit unsrer Sprache verwandt. Man könnte sich auch ein Gemälde denken, die in gleicher Weise eindrucksvoll wäre.
+Die Stelle hat einen _starken_ Ausdruck. Sie ist ungeheuer ausdrucksvoll. Ich wiederhole sie mir immer wieder & wieder, mache eine besondre Gebärde, paraphrasiere sie. – Aber ein Gefühl?? Wo ist es? Beinahe möchte ich sagen: im Magen. Und doch ist sofort klar, daß kein (solches) Gefühl die Stelle ausschöpft. Die Stelle ist eine Gebärde. Oder sie ist mit unsrer Sprache verwandt. Man könnte sich auch eine Zeichnung denken, die in gleicher Weise eindrucksvoll wäre.
 
 ### [Ms-169](/ms-169/#62r.2+62v.1) <span class="fac">[62r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/62r.webp),[62v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/62v.webp)</span>
 
@@ -1256,7 +1256,7 @@ Man könnte doch fragen: “Wie schaut eine Schlacht (z.B.) aus?” Welches Bild
 
 ### [Ms-169](/ms-169/#64v.2) <span class="fac">[64v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/64v.webp)</span>
 
-Zu sagen “Er weiß, was er denkt” ist Unsinn. “Ich weiß was er denkt” mag wahr sein.
+Zu sagen “Er weiß, was er denkt” ist Unsinn. “Ich weiß was er denkt” kann wahr sein.
 
 ### [Ms-169](/ms-169/#64v.3+65r.1) <span class="fac">[64v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/64v.webp),[65r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/65r.webp)</span>
 
@@ -1274,7 +1274,7 @@ Ich sage nicht, die Evidenz mache das Innere _nur_ wahrscheinlich. Denn mir geht
 
 ### [Ms-169](/ms-169/#65v.2) <span class="fac">[65v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/65v.webp)</span>
 
-Daß die Evidenz _dies_ nur wahrscheinlich macht, besteht darin, daß
+Daß die Evidenz das Innere nur wahrscheinlich macht, besteht darin, daß
 
 ### [Ms-169](/ms-169/#66r.1) <span class="fac">[66r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/66r.webp)</span>
 
@@ -1282,7 +1282,7 @@ Daß die Evidenz _dies_ nur wahrscheinlich macht, besteht darin, daß
 
 ### [Ms-169](/ms-169/#66r.2+66v.1) <span class="fac">[66r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/66r.webp),[66v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/66v.webp)</span>
 
-Aber ich kann mir doch auf jeden Fall _denken_ daß ich Recht, oder Unrecht, habe, – ob nun die Evidenz zureichend ist oder nicht! Was nützt es mir, daß ich's denken kann? – Mehr, als daß ich's _sagen_ kann? – Mir mag freilich ein Bild vorschweben, aber wie weiß ich, daß, & wie, es sich brauchen läßt?
+Aber ich kann mir doch in jedem Fall _denken_ daß ich Recht, oder Unrecht, habe, – ob nun die Evidenz zureichend ist oder nicht! Was nützt es mir, daß ich's denken kann? – Mehr, als daß ich's _sagen_ kann? – Mir mag freilich ein Bild vorschweben, aber wie weiß ich, daß, & wie, es sich brauchen läßt?
 
 ### [Ms-169](/ms-169/#66v.2) <span class="fac">[66v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/66v.webp)</span>
 
@@ -1314,7 +1314,7 @@ Es muß eine große Mannigfaltigkeit von Reaktionen vorhanden sein.
 
 ### [Ms-169](/ms-169/#67v.5+68r.1) <span class="fac">[67v\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/67v.webp),[68r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/68r.webp)</span>
 
-Ein Kind muß sich weit entwickelt haben, ehe es sich verstellen kann, viel gelernt haben, ehe es heucheln kann.
+Ein Kind muß sich weit entwickeln, ehe es sich verstellen kann, viel gelernt haben, ehe es heucheln kann.
 
 ### [Ms-169](/ms-169/#68r.2) <span class="fac">[68r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/68r.webp)</span>
 
@@ -1322,7 +1322,7 @@ D.h.: Heucheln ist nicht eine Erfahrung.
 
 ### [Ms-169](/ms-169/#68r.3) <span class="fac">[68r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/68r.webp)</span>
 
-Die Möglichkeit der Verstellung scheint eine Schwierigkeit zu erzeugen. Denn sie scheint die äußere Evidenz wertlos zu machen, d.h. die Evidenz zu annullieren.
+Die Möglichkeit der Verstellung scheint eine Schwierigkeit zu erzeugen & zwar dadurch: sie scheint die äußere Evidenz wertlos zu machen, d.h. die Evidenz zu annullieren.
 
 ### [Ms-169](/ms-169/#68r.4) <span class="fac">[68r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/68r.webp)</span>
 
@@ -1354,7 +1354,7 @@ Warum bilden wir keinen einfachern Begriff? – Weil er uns nicht interessieren 
 
 ### [Ms-169](/ms-169/#70v.2) <span class="fac">[70v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/70v.webp)</span>
 
-Soll ich sagen: Unsre Begriffe werden von unserm Interesse, also von unsrer Lebensweise, bestimmt?
+Soll ich sagen: Unsre Begriffe werden von unserm Interesse, also von unserm Willen, bestimmt?
 
 ### [Ms-169](/ms-169/#70v.3+71r.1) <span class="fac">[70v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/70v.webp),[71r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/71r.webp)</span>
 
@@ -1366,7 +1366,7 @@ Könnte ein Gesetzgeber den Schmerzbegriff abschaffen?
 
 ### [Ms-169](/ms-169/#71r.3) <span class="fac">[71r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/71r.webp)</span>
 
-<span class="doubt">Gewisse</span> Begriffe sind so eng mit dem Fundamentalsten in unsrer Lebensweise verflochten, daß sie darum unangreifbar sind.
+Die Grundbegriffe sind so eng mit dem Fundamentalsten in unsrer Lebensweise verflochten, daß sie darum unangreifbar sind.
 
 ---
 
@@ -1384,7 +1384,7 @@ Ist es richtig zu sagen daß der Befehl
 
 ### [Ms-169](/ms-169/#71v.3+72r.1) <span class="fac">[71v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/71v.webp),[72r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/72r.webp)</span>
 
-Wer sagen würde “Geh in dieses Haus” wenn kein Haus dort ist, von dem würden wir sagen: “Er glaubt, daß dort ein Haus ist”. Aber ist dies weniger richtig wenn wirklich eins dort ist?
+Wer sagen würde “Geh in dieses Haus” wenn kein Haus dort ist, von dem würden wir sagen: “Er glaubt, daß das ein Haus ist”. Aber ist dies weniger richtig wenn wirklich eins dort ist?
 
 ### [Ms-169](/ms-169/#72r.2) <span class="fac">[72r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/72r.webp)</span>
 
@@ -1540,7 +1540,7 @@ Was ist die ideale <span class="doubt">Repräsentation</span> der Farbe? Ist es 
 
 ### [Ms-169](/ms-169/#80v.2+BCr.1) <span class="fac">[80v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/80v.webp),[BCr\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/BCr.webp)</span> {.crossed}
 
-‘Es hat keinen _Sinn_: er _wisse_ meine Gedanken.’ So ist das Forschen nach den Gedanken des Andern nicht das Spiel, wo “wissen” angewendet werden soll. – So bezieht sich der Satz auf's ganze Sprachspiel. Sagt aber der Astronom wenn er eine Mondesfinsternis berechnet, die Zukunft könne man nie wissen? Man sagt es, wo man sich über sie unsicher fühlt. – Sagt der Fabrikant, man könne natürlich nicht wissen, ob seine Automobile funktionieren werden?
+‘Es hat keinen _Sinn_: er _wisse_ meine Gedanken.’ So ist das Forschen nach den Gedanken des Andern nicht das Spiel, wo “wissen” angewendet werden soll. – So bezieht sich der Satz auf's ganze Sprachspiel. Sagt aber der Astronom wenn er eine Mondesfinsternis berechnet, die Zukunft könne man nie wissen? Man sagt es, wo man sich über sie unsicher fühlt. – Sagt der Fabrikant, man sei natürlich nie sicher, ob seine Automobile funktionieren werden?
 
 ### [Ms-169](/ms-169/#BCr.2) <span class="fac">[BCr\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/BCr.webp)</span> {.crossed}
 
@@ -1552,7 +1552,7 @@ Man kann dann fragen: Was ist denn das Charakteristikum dessen, was wir wirklich
 
 ### [Ms-169](/ms-169/#FCv.2-relocated) <span class="fac">[FCv\[2\]-relocated](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/FCv.webp)</span>
 
-“Ich weiß, daß er mich gern gesehen hat.” – Was folgt daraus? Was von Wichtigkeit? Vergiß, daß Du die richtige Vorstellung seines Seelenzustandes hast! Kann ich wirklich sagen, daß die Wichtigkeit dieser Wahrheit darin liegt, daß sie gewisse Folgen hat? – Es ist angenehm mit jemand zu sein, der sich freut einen zu sehen, der sich so & so benimmt (wenn man von früher her mancherlei über dies Benehmen weiß).
+“Ich weiß, daß er mich gern gesehen hat.” – Was folgt daraus? Was von Wichtigkeit? Vergiß, daß Du die richtige Vorstellung seines Seelenzustandes hast! Kann ich wirklich sagen, daß die Wichtigkeit dieser Wahrheit darin liegt, daß sie gewisse Folgen hat? – Es ist angenehm mit jemand zu sein, der sich freut uns zu sehen, der sich so & so benimmt (wenn man von früher her mancherlei über dies Benehmen weiß).
 
 Wenn ich also _weiß_, daß er sich freut, so fühle ich mich sicher, nicht unsicher in meinem <span class="doubt">Vergnügen</span>. Und das, könnte man sagen, sei kein Wissen. – Anders ist es aber doch, wenn ich weiß, daß er sieht, was er zu sehen vorgibt.
 

@@ -86,7 +86,7 @@
 
 ### [Ts-232](/ts-232/#605.4) <span class="fac">[605\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/605.webp)</span>
 
-<span class="series-number">20</span> Woher nehmen wir den Begriff ‘denken’, den wir hier betrachten wollen? Aus der Alltagssprache. Was unsrer Aufmerksamkeit zuerst ihre Richtung gibt, ist das Wort “denken”. Aber der Gebrauch dieses Worts ist verworren. Und wir können es nicht anders erwarten. Und das läßt sich natürlich von allen psychologischen Verben sagen. Ihre Verwendung ist nicht so klar, und so leicht zu übersehen, wie die der Wörter der Mechanik z.B.
+<span class="series-number">20</span> Woher nehmen wir den Begriff ‘denken’, den wir nun betrachten wollen? Aus der Alltagssprache. Was unsrer Aufmerksamkeit zuerst ihre Richtung gibt, ist das Wort “denken”. Aber der Gebrauch dieses Worts ist verworren. Und wir können es nicht anders erwarten. Und das läßt sich natürlich von allen psychologischen Verben sagen. Ihre Verwendung ist nicht so klar, und so leicht zu übersehen, wie die der Wörter der Mechanik z.B.
 
 ### [Ts-232](/ts-232/#605.5) <span class="fac">[605\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/605.webp)</span>
 
@@ -154,7 +154,7 @@
 
 ### [Ts-232](/ts-232/#609.5) <span class="fac">[609\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/609.webp)</span>
 
-<span class="series-number">37</span> Und nun ist das Merkwürdige, daß man so zu sagen nicht weiß, was man tut, wenn man die Figur einmal als _das_, einmal als _das_ ansieht, oder sieht. Das heißt, man ist geneigt, zu fragen “Wie mache ich das?”, “Was sehe ich eigentlich anderes?” – Und darauf erhält man keine relevante Erklärung zur Antwort.
+<span class="series-number">37</span> Und nun ist das Merkwürdige, daß man so zu sagen nicht weiß, was man tut, wenn man die Figur einmal als _das_, einmal als _das_ ansieht, oder sieht. Das heißt, man ist versucht, zu fragen “Wie mache ich das?”, “Was sehe ich eigentlich anderes?” – Und darauf erhält man keine relevante Erklärung zur Antwort.
 
 ### [Ts-232](/ts-232/#609.6+610.1) <span class="fac">[609\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/609.webp),[610\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/610.webp)</span>
 
@@ -246,7 +246,7 @@ aufzusuchen? (Dies könnte eine Aufgabe im ersten Unterricht der Kinder sein.) K
 
 ### [Ts-232](/ts-232/#614.6) <span class="fac">[614\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/614.webp)</span>
 
-<span class="series-number">59</span> Sinneswahrnehmungen nennen wir Sehen, Hören, … Zwischen diesen Begriffen bestehen Analogien und Zusammenhänge, sie sind unsere Rechtfertigung für diese Zusammenfassung.
+<span class="series-number">59</span> Sinneswahrnehmungen nennen wir Sehen, Hören, … Zwischen diesen Begriffen bestehen Analogien und Zusammenhänge, diese rechtfertigen die Zusammenfassung.
 
 ### [Ts-232](/ts-232/#615.1) <span class="fac">[615\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/615.webp)</span>
 
@@ -330,11 +330,11 @@ Ort der Empfindung am Leib: unterscheidet Sehen und Hören von Druck-, Temperatu
 
 ### [Ts-232](/ts-232/#620.2) <span class="fac">[620\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/620.webp)</span>
 
-<span class="series-number">79</span> Aber wäre es nicht denkbar, daß bei einem Menschen das gewöhnliche Sehen dem Willen unterworfen wäre – Würde ihn das Sehen dann über die Außenwelt belehren? Hätten denn die Dinge Farben, wenn wir sie sehen könnten, wie wir wollen?
+<span class="series-number">79</span> Aber wäre es nicht denkbar, daß bei einem Menschen das gewöhnliche Sehen dem Willen unterstünde? – Würde ihn das Sehen dann über die Außenwelt belehren? Haben die Dinge Farben, wenn wir sie sehen könnten, wie wir wollen?
 
 ### [Ts-232](/ts-232/#620.3) <span class="fac">[620\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/620.webp)</span>
 
-<span class="series-number">80</span> Weil die Vorstellung dem Willen untertan ist unterrichtet sie uns eben nicht über die Außenwelt. Insofern – aber nicht in anderer Weise – ist sie einer Tätigkeit wie dem Zeichnen verwandt. Und doch ist es nicht leicht, das Vorstellen eine Tätigkeit zu nennen.
+<span class="series-number">80</span> Weil die Vorstellung dem Willen untertan ist unterrichtet sie uns eben nicht über die Welt. Insofern – aber nicht in anderer Weise – ist sie einer Tätigkeit wie dem Zeichnen verwandt. Und doch ist es nicht leicht, das Vorstellen eine Tätigkeit zu nennen.
 
 ### [Ts-232](/ts-232/#620.4) <span class="fac">[620\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/620.webp)</span>
 
@@ -354,7 +354,7 @@ Ort der Empfindung am Leib: unterscheidet Sehen und Hören von Druck-, Temperatu
 
 ### [Ts-232](/ts-232/#621.3) <span class="fac">[621\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/621.webp)</span>
 
-<span class="series-number">85</span> Der Dolch, den Macbeth vor sich sieht, ist kein vorgestellter Dolch. Eine Vorstellung kann man nicht für Wirklichkeit halten, noch Gesehenes für Vorgestelltes; aber nicht, weil sie einander so unähnlich sind.
+<span class="series-number">85</span> Der Dolch, den Macbeth vor sich sieht, ist keine Vorstellung. Eine Vorstellung kann man nicht für Wirklichkeit halten, noch Gesehenes für Vorgestelltes; aber nicht, weil sie einander so unähnlich sind.
 
 ### [Ts-232](/ts-232/#621.4) <span class="fac">[621\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/621.webp)</span>
 
@@ -376,7 +376,7 @@ Doch aber kann der Wille gegen sie ankämpfen. Ist aber, sie willkürlich zu nen
 
 ### [Ts-232](/ts-232/#622.4) <span class="fac">[622\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/622.webp)</span>
 
-<span class="series-number">90</span> Könnten wir die Eindrücke verscheuchen und vor unsere Seele rufen, sie könnten uns nicht über die Wirklichkeit informieren. – So unterscheiden sich Eindrücke von Vorstellungen nur dadurch, daß wir diese bewegen können und jene nicht? So ist also der Unterschied empirisch! So ist es eben nicht.
+<span class="series-number">90</span> Könnten wir die Eindrücke verscheuchen und vor unsere Seele rufen, sie könnten uns nicht über die Wirklichkeit informieren. – So unterscheiden sich Eindrücke von Vorstellungen nur dadurch, daß wir diese bewegen können und jene nicht? Da scheint ja der Unterschied empirisch zu sein!
 
 ### [Ts-232](/ts-232/#623.1) <span class="fac">[623\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/623.webp)</span>
 
@@ -400,7 +400,7 @@ Doch aber kann der Wille gegen sie ankämpfen. Ist aber, sie willkürlich zu nen
 
 ### [Ts-232](/ts-232/#624.4+625.1) <span class="fac">[624\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/624.webp),[625\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/625.webp)</span>
 
-<span class="series-number">96</span> Aber denk dir dies: Wir lassen jemand durch ein Loch in eine Art Guckkasten schauen, und in diesem bewegen wir nun verschiedene Gegenstände, Figuren, und zwar, durch Zufall oder mit Absicht so, daß die Bewegung gerade die ist, die der Beobachter wollte; so daß er sich einbildet, was er sieht, gehorche seinem Willen. – Konnte der sich nun täuschen; glauben, seine Gesichtseindrücke seien Vorstellungen? Das klingt ganz absurd. Ich brauche ja den Guckkasten gar nicht, sondern muß nur, wie oben, meine Hand betrachten und sie bewegen. Könnte ich aber auch den Vorhang dort drüben willkürlich bewegen, oder zum Verschwinden bringen, so würde ich das doch nicht als einen Vorgang in meiner Fantasie deuten.
+<span class="series-number">96</span> Aber denk dir dies: Wir lassen jemand durch ein Loch in eine Art Guckkasten schauen, und in diesem bewegen wir nun verschiedene Gegenstände, Figuren, und zwar, durch Zufall oder mit Absicht so, daß die Bewegung gerade die ist, die unser Beobachter wollte; so daß er sich einbildet, was er sieht, gehorche seinem Willen. – Konnte der sich nun täuschen; glauben, seine Gesichtseindrücke seien Vorstellungen? Das klingt ganz absurd. Ich brauche ja den Guckkasten gar nicht, sondern muß nur, wie oben, meine Hand betrachten und sie bewegen. Gehorchte aber auch der Vorhang dort drüben meinem Willen, so daß er sich bewegte oder verschwände, so würde ich das doch nicht als einen Vorgang in meiner Fantasie deuten.
 
 ### [Ts-232](/ts-232/#625.2) <span class="fac">[625\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/625.webp)</span>
 
@@ -412,7 +412,7 @@ Doch aber kann der Wille gegen sie ankämpfen. Ist aber, sie willkürlich zu nen
 
 ### [Ts-232](/ts-232/#625.4+626.1) <span class="fac">[625\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/625.webp),[626\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/626.webp)</span>
 
-<span class="series-number">99</span> Denk dir aber nun dennoch einen Menschen, der sagte “Meine Vorstellungen sind heute so lebhaft, wie wirkliche Gesichtseindrücke”, – müßte der lügen, oder Unsinn reden? Nein, gewiß nicht. Ich müßte freilich erst von ihm erfahren, wie sich denn dies zeigt. Sagte er mir aber “Ich weiß oft nicht, ob ich etwas sehe, oder es mir nur vorstelle”, so würde ich das nicht einen Fall überlebhafter Vorstellung nennen.
+<span class="series-number">99</span> Denk dir aber nun dennoch einen Menschen, der sagte “Meine Vorstellungen sind heute so lebhaft, wie wirkliche Gesichtseindrücke”, – müßte der lügen, oder Unsinn reden? Nein, gewiß nicht. Ich müßte freilich erst von ihm erfahren, wie sich denn dies zeigt. Sagte er mir aber “Ich weiß oft nicht, ob ich etwas sehe, oder es mir nur vorstelle”, so wäre _das_ nicht die Folge überlebhafter Vorstellung.
 
 ### [Ts-232](/ts-232/#626.2) <span class="fac">[626\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/626.webp)</span>
 
@@ -440,7 +440,7 @@ Doch aber kann der Wille gegen sie ankämpfen. Ist aber, sie willkürlich zu nen
 
 ### [Ts-232](/ts-232/#627.3+628.1) <span class="fac">[627\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/627.webp),[628\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/628.webp)</span>
 
-<span class="series-number">106</span> Es ist z.B. ganz gewöhnlich auf die Wahrheit einer Vorhersage zu _wetten_. Wetten wir nun auf die Behauptung “Wenn p eintrifft, so wird q eintreffen”, so wird man zwar auch sagen “Wenn du Recht hast, zahle ich dir …, wenn nicht …”; aber beim Nicht–eintreffen von p wird die Wette nicht gelten. Es handelt sich doch hier um zwei verschiedene Arten der Verwendung der Verneinung eines Satzes. Und so, wie “nicht nicht p” nicht p ist, wenn die Verdopplung der Verneinung eine Verstärkung der Verneinung bedeutet, so ist auch “p ⌵ nicht p”, wie _wir_ die Verneinung gebrauchen, nicht <span class="doubt">unbedingt</span> eine Tautologie. In dem obigen Fall sollte die Behauptung, der Bedingungssatz sei wahr oder aber falsch, eigentlich das unbedingte Eintreffen des Ereignisses behaupten. Denn jene Behauptung ist ja, der Bedingungssatz werde nicht unentschieden bleiben.
+<span class="series-number">106</span> Es ist z.B. ganz gewöhnlich auf die Wahrheit einer Vorhersage zu _wetten_. Wetten wir nun auf die Behauptung “Wenn p eintrifft, so wird q eintreffen”, so wird man zwar auch sagen “Wenn du Recht hast, zahle ich dir …, wenn nicht …”; aber beim Nicht–eintreffen von p wird die Wette nicht gelten. Es handelt sich doch hier um zwei verschiedene Arten der Verwendung der Verneinung eines Satzes. Und so, wie “nicht nicht p” nicht p ist, wenn die Verdopplung der Verneinung eine Verstärkung der Verneinung bedeutet, so ist auch “p ⌵ nicht p”, wie _wir_ die Verneinung gebrauchen, nicht <span class="doubt">unbedingt</span> eine Tautologie. In dem obigen Falle sollte die Behauptung, jener Bedingungssatz sei wahr, oder falsch, der Behauptung gleich kommen, p werde eintreffen. Denn jene Behauptung ist ja, der Bedingungssatz werde nicht unentschieden bleiben.
 
 ### [Ts-232](/ts-232/#628.2) <span class="fac">[628\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/628.webp)</span>
 
@@ -452,7 +452,7 @@ Doch aber kann der Wille gegen sie ankämpfen. Ist aber, sie willkürlich zu nen
 
 ### [Ts-232](/ts-232/#628.4) <span class="fac">[628\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/628.webp)</span>
 
-<span class="series-number">109</span> Wenn man sagt “der Erlebnisinhalt des Sehens und des Vorstellens sei wesentlich der Selbe”, so ist _das_ wahr daran, daß ein gemaltes Bild wiedergeben kann, was man sieht und wiedergeben kann, was man sich vorstellt. Nur darf man sich nicht vom Mythus des _inneren Bildes_ täuschen lassen.
+<span class="series-number">109</span> Wenn man sagt “der Erlebnisinhalt des Sehens und des Vorstellens ist wesentlich der Selbe”, so ist _das_ wahr daran, daß ein gemaltes Bild wiedergeben kann, was man sieht und wiedergeben kann, was man sich vorstellt. Nur darf man sich nicht vom Mythus des _inneren Bildes_ täuschen lassen.
 
 ### [Ts-232](/ts-232/#628.5) <span class="fac">[628\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/628.webp)</span>
 
@@ -464,7 +464,7 @@ Doch aber kann der Wille gegen sie ankämpfen. Ist aber, sie willkürlich zu nen
 
 ### [Ts-232](/ts-232/#628.7+629.1) <span class="fac">[628\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/628.webp),[629\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/629.webp)</span>
 
-<span class="series-number">112</span> “Ja, aber die Vorstellung selbst, so wie der Gesichtseindruck, ist doch das innere Bild und _du_ redest nur von den Verschiedenheiten der Erzeugung, Entstehung, Behandlung des Bildes.” Die Vorstellung ist nicht ein Bild, noch ist der Gesichtseindruck eines. Weder ‘Vorstellung’ noch ‘Eindruck’ ist ein Bildbegriff, obwohl in beiden Fällen ein Zusammenhang mit einem Bild statt hat, und jedes Mal ein Anderer.
+<span class="series-number">112</span> “Ja, aber die Vorstellung selbst, so wie der Gesichtseindruck, ist doch das Bild vor dem inneren Auge und _du_ redest nur von den Verschiedenheiten der Erzeugung, Entstehung, Behandlung des Bildes.” Die Vorstellung ist nicht ein Bild, noch ist der Gesichtseindruck eines. Weder ‘Vorstellung’ noch ‘Eindruck’ ist ein Bildbegriff, obwohl in beiden Fällen ein Zusammenhang mit einem Bild statt hat, und jedes Mal ein Anderer.
 
 ### [Ts-232](/ts-232/#629.2) <span class="fac">[629\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/629.webp)</span>
 
@@ -484,7 +484,7 @@ Doch aber kann der Wille gegen sie ankämpfen. Ist aber, sie willkürlich zu nen
 
 ### [Ts-232](/ts-232/#630.4) <span class="fac">[630\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/630.webp)</span>
 
-<span class="series-number">117</span> “Wenn ich die Augen schließe, steht er vor mir”. – Man könnte sich denken, daß solche Ausdrücke nicht gelernt, sondern poetisch spontan gebildet sind. Daß sie uns also ‘treffend scheinen’
+<span class="series-number">117</span> “Wenn ich die Augen schließe, steht er vor mir”. – Man könnte sich denken, daß solche Ausdrücke nicht gelernt, sondern poetisch spontan gebildet sind. Daß sie dem Einen ‘treffend scheinen’ und dann dem Andern auch.
 
 ### [Ts-232](/ts-232/#630.5) <span class="fac">[630\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/630.webp)</span>
 
@@ -496,7 +496,7 @@ Doch aber kann der Wille gegen sie ankämpfen. Ist aber, sie willkürlich zu nen
 
 ### [Ts-232](/ts-232/#631.2+632.1) <span class="fac">[631\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/631.webp),[632\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/632.webp)</span>
 
-<span class="series-number">120</span> Wenn nicht, so will man das etwa so erklären, daß das Vorstellungsbild masselos ist. und dem Willen keinen Trägheits- oder andern Widerstand entgegensetzt. Nein; “ich sehe auf dem Schirm …” kann nicht meinem Vorstellen entsprechen. Auch nicht “ich produziere auf dem Schirm …” – denn dann könnte es gelingen und mißlingen. Eher noch das: “Für mich ist, was auf diesem Schirm ist, jetzt ein Bild von …”
+<span class="series-number">120</span> Wenn nicht, so will man das etwa so erklären, daß das Vorstellungsbild masselos ist. und dem Willen keinen Trägheits- oder andern Widerstand entgegensetzt. Nein; “ich sehe auf dem Schirm …” kann nicht meinem Vorstellen entsprechen. Auch nicht “ich produziere auf dem Schirm …” – denn dann könnte es gelingen und mißlingen. Eher noch das: “Für mich stellt, was auf diesem Schirm ist, jetzt das dar.”
 
 ### [Ts-232](/ts-232/#632.2) <span class="fac">[632\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/632.webp)</span>
 
@@ -512,7 +512,7 @@ Doch aber kann der Wille gegen sie ankämpfen. Ist aber, sie willkürlich zu nen
 
 ### [Ts-232](/ts-232/#632.5+633.1) <span class="fac">[632\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/632.webp),[633\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/633.webp)</span>
 
-<span class="series-number">124</span> Sagte man also: “Vorstellungen sind innere Bilder, ähnlich, oder ganz so, wie meine Gesichtsempfindungen, nur meinem Willen untertan” – so hätte das bis auf Weiteres noch keinen Sinn. Denn wenn Einer zu berichten gelernt hat, was er dort sieht oder was ihm dort zu sein _scheint_, so ist es doch nicht klar, was der Befehl bedeute, er solle jetzt _das_ dort sehen, oder es solle ihm jetzt _das_ dort zu sein scheinen.
+<span class="series-number">124</span> Sagte man also: “Vorstellungen sind innere Bilder, ähnlich, oder ganz so, wie meine Gesichtseindrücke, nur meinem Willen untertan” – so wäre das bis auf Weiteres noch ohne Sinn. Denn wenn Einer zu berichten gelernt hat, was er dort sieht oder was ihm dort zu sein _scheint_, so ist es doch nicht klar, was der Befehl bedeute, er solle jetzt _das_ dort sehen, oder es solle ihm jetzt _das_ dort zu sein scheinen.
 
 ### [Ts-232](/ts-232/#633.2) <span class="fac">[633\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/633.webp)</span>
 
@@ -536,7 +536,7 @@ Doch aber kann der Wille gegen sie ankämpfen. Ist aber, sie willkürlich zu nen
 
 ### [Ts-232](/ts-232/#633.7+634.1) <span class="fac">[633\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/633.webp),[634\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/634.webp)</span>
 
-<span class="series-number">130</span> Es gibt, was man Erscheinungen des Sehens und Erscheinungen des Vorstellens nennen kann; und den Begriff des Sehens und den Begriff der Vorstellung. Man kann von _‘Unterschieden’_ innerhalb dieser Paare reden.
+<span class="series-number">130</span> Es gibt, was man Erscheinungen des Sehens und Erscheinungen des Vorstellens nennen kann; und den Begriff des Sehens und den Begriff der Vorstellung. Man kann von _‘Unterschieden’_ innerhalb beider Paare reden.
 
 ### [Ts-232](/ts-232/#634.2) <span class="fac">[634\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/634.webp)</span>
 
@@ -584,7 +584,7 @@ Doch aber kann der Wille gegen sie ankämpfen. Ist aber, sie willkürlich zu nen
 
 ### [Ts-232](/ts-232/#636.4+637.1) <span class="fac">[636\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/636.webp),[637\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/637.webp)</span>
 
-<span class="series-number">142</span> Nun scheint es aber doch, als wären Vorstellungen matte Spiegelungen der Sinneseindrücke. Wann scheint es so, und wem? Es gibt natürlich ein klar und unklar in den Vorstellungen. Und wenn ich sage “Mein Vorstellungsbild von ihm ist viel unbestimmter als mein Gesichtseindruck, wenn ich ihn sehe,”, so ist das wahr, denn ich kann ihn aus der Vorstellung auch nicht annähernd so genau beschreiben, als wenn ich ihn vor mir habe. Es kann aber doch geschehen, daß eines Menschen Gesicht sich so trübt, daß er einen Andern viel unschärfer sieht, als er sich ihn vorstellen kann.
+<span class="series-number">142</span> Nun scheint es aber doch, als wären Vorstellungen matte Spiegelungen der Sinneseindrücke. Wann scheint es so, und wem? Es gibt natürlich ein klar und unklar in den Vorstellungen. Und wenn ich sage “Mein Vorstellungsbild von ihm ist viel unbestimmter als mein Gesichtseindruck, wenn ich ihn sehe,”, so ist das wahr, denn ich kann ihn aus der Vorstellung auch nicht annähernd so genau beschreiben, als nach der Natur. Es kann aber doch geschehen, daß eines Menschen Gesicht sich so trübt, daß er einen Andern viel unschärfer sieht, als er sich ihn vorstellen kann.
 
 ### [Ts-232](/ts-232/#637.2) <span class="fac">[637\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/637.webp)</span>
 
@@ -616,7 +616,7 @@ Doch aber kann der Wille gegen sie ankämpfen. Ist aber, sie willkürlich zu nen
 
 ### [Ts-232](/ts-232/#640.3) <span class="fac">[640\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/640.webp)</span>
 
-<span class="series-number">150</span> Der Schmerzbegriff ist eben auf eine bestimmte Weise in unserm Leben eingebettet. Ist es charakterisiert durch ganz bestimmte Zusammenhänge. Wie es einen Zug mit dem Schachkönig nur in einem bestimmten Zusammenhang gibt. Er läßt sich aus diesem Zusammenhang nicht lösen. – Denn dem Begriff entspricht eine Technik. (Das Auge lächelt nur in einem Gesicht.)
+<span class="series-number">150</span> Der Schmerzbegriff ist eben auf eine bestimmte Weise in unserm Leben eingebettet. Ist es charakterisiert durch ganz bestimmte Zusammenhänge. Wie es einen Zug mit dem Schachkönig nur in einem bestimmten Zusammenhang gibt. Er läßt sich aus diesem Zusammenhang nicht lösen. – Denn dem Begriff entspricht eine Technik. (Der Mund lächelt nur in einem Gesicht.)
 
 ### [Ts-232](/ts-232/#640.4) <span class="fac">[640\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/640.webp)</span>
 
@@ -628,7 +628,7 @@ Doch aber kann der Wille gegen sie ankämpfen. Ist aber, sie willkürlich zu nen
 
 ### [Ts-232](/ts-232/#640.6+641.1) <span class="fac">[640\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/640.webp),[641\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/641.webp)</span>
 
-<span class="series-number">153</span> Ich möchte sagen: Gemütsbewegungen können die Gedanken _färben_; der Schmerz nicht. Und darum rede man von traurigen Gedanken, nicht aber in analoger Weise vom zahnschmerzlichen. Es ist, als könnte man sagen; Furcht, oder gar Hoffnung, könne geradezu aus Gedanken bestehen, aber doch nicht Schmerz. Nun, Schmerz hat vor allem die Merkmale der Empfindung und Furcht nicht. Furcht hängt mit Befürchtungen zusammen, und Befürchtungen sind Gedanken.
+<span class="series-number">153</span> Ich möchte sagen: Gemütsbewegungen können die Gedanken _färben_; der Körperschmerz nicht. Und darum rede man von traurigen Gedanken, nicht aber in analoger Weise vom zahnschmerzlichen. Es ist, als könnte man sagen; Furcht, oder gar Hoffnung, könne geradezu aus Gedanken bestehen, aber doch nicht Schmerz. Nun, Schmerz hat vor allem die Merkmale der Empfindung und Furcht nicht. Furcht hängt mit Befürchtungen zusammen, und Befürchtungen sind Gedanken.
 
 ### [Ts-232](/ts-232/#641.2) <span class="fac">[641\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/641.webp)</span>
 
@@ -664,7 +664,7 @@ Doch aber kann der Wille gegen sie ankämpfen. Ist aber, sie willkürlich zu nen
 
 ### [Ts-232](/ts-232/#644.2) <span class="fac">[644\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/644.webp)</span>
 
-<span class="series-number">162</span> Ja, du mußt dich immer fragen: Was wird durch diese Sätze dem Andern mitgeteilt? und das heißt: welche Verwendung kann er nun davon machen?
+<span class="series-number">162</span> Ja, du mußt dich immer fragen: Was wird durch diese Konstatierung dem Andern mitgeteilt? und das heißt: welche Verwendung kann er nun davon machen?
 
 ### [Ts-232](/ts-232/#644.3) <span class="fac">[644\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/644.webp)</span>
 
@@ -698,7 +698,7 @@ Doch aber kann der Wille gegen sie ankämpfen. Ist aber, sie willkürlich zu nen
 
 <span class="series-number">170</span> Das “Ich glaube, er fühlt, was ich unter solchen Umständen fühle” gibt es hier noch nicht: Die Interpretation, daß ich in mir etwas sehe, was ich in ihm vermute.
 
-Denn in Wahrheit ist das eine rohe Interpretation. Ich vermute – im Allgemeinen – die Furcht nicht in ihm, – ich _sehe_ sie. Es ist mir nicht, als schlösse ich aus einem Äußeren auf die wahrscheinliche Existenz eines inneren; sondern als sei das menschliche Gesicht quasi durchscheinend, und ich sähe an ihm nicht reflektiertes, sondern eigenes Licht.
+Denn in Wahrheit ist das eine rohe Interpretation. Ich vermute – im Allgemeinen – die Furcht nicht in ihm, – ich _sehe_ sie. Es ist mir nicht, als schlösse ich aus einem Äußeren auf die wahrscheinliche Existenz eines inneren; sondern als sei das menschliche Gesicht quasi durchscheinend, und ich sähe es nicht im reflektierten, sondern im eigenen Licht.
 
 ### [Ts-232](/ts-232/#646.3+647.1) <span class="fac">[646\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/646.webp),[647\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/647.webp)</span>
 
@@ -722,7 +722,7 @@ Denn in Wahrheit ist das eine rohe Interpretation. Ich vermute – im Allgemeine
 
 ### [Ts-232](/ts-232/#648.2) <span class="fac">[648\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/648.webp)</span>
 
-<span class="series-number">176</span> Wenn ich sage, ich verwende die Worte “Ich habe Schmerzen”, “Ich sehne mich nach ihm”, etc. etc. als Mitteilung, nicht als Naturlaut, so charakterisiert dies meine Intention. Ich will z.B., daß der Andere darauf in bestimmter Weise reagiere. Hier bin ich aber noch die Erklärung des Begriffs der Intention schuldig, und die Intention ist nun nicht etwa eine Art Empfindung, auf die ich Alles reduzieren will; der ich so zu sagen, alles in die Schuhe schiebe. (Denn die Intention ist _keine_ Empfindung.)
+<span class="series-number">176</span> Wenn ich sage, ich verwende die Worte “Ich habe Schmerzen”, “Ich sehne mich nach ihm”, etc. etc. als Mitteilung, nicht als Naturlaut, sondern zur Mitteilung, zum Bericht, so charakterisiert dies meine Intention. Ich will z.B., daß der Andere darauf in bestimmter Weise reagiere. Hier bin ich aber noch die Erklärung des Begriffs der Intention schuldig, und die Intention ist nun nicht etwa eine Art Empfindung, auf die ich Alles reduzieren will; der ich so zu sagen, alles in die Schuhe schiebe. (Denn die Intention ist _keine_ Empfindung.)
 
 ### [Ts-232](/ts-232/#648.3) <span class="fac">[648\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/648.webp)</span>
 
@@ -746,7 +746,7 @@ Denn in Wahrheit ist das eine rohe Interpretation. Ich vermute – im Allgemeine
 
 ### [Ts-232](/ts-232/#649.4) <span class="fac">[649\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/649.webp)</span>
 
-<span class="series-number">182</span> Absichtlich – unabsichtlich. Willkürlich – unwillkürlich. Was ist der Unterschied zwischen einer Handbewegung ohne besondere Absicht und der gleichen Handbewegung, die ich als ein Zeichen meine?
+<span class="series-number">182</span> Absichtlich – unabsichtlich. Willkürlich – unwillkürlich. Was ist der Unterschied zwischen einer Handbewegung ohne besondere Absicht und der gleichen Handbewegung, die als Zeichen gemeint ist?
 
 ### [Ts-232](/ts-232/#649.5+650.1) <span class="fac">[649\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/649.webp),[650\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/650.webp)</span>
 
@@ -762,7 +762,7 @@ Denn in Wahrheit ist das eine rohe Interpretation. Ich vermute – im Allgemeine
 
 ### [Ts-232](/ts-232/#650.4+651.1) <span class="fac">[650\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/650.webp),[651\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/651.webp)</span>
 
-<span class="series-number">186</span> Nun, wenn wir Wesen bei der Arbeit sähen, deren Arbeits*rhythmus*, deren Mienenspiel, etc. dem unsern ähnlich wäre, nur daß diese Leute nicht _sprächen_, dann würden wir vielleicht sagen, sie dächten, überlegten, machten Entscheidungen. Das heißt: es wäre eben in so einem Falle _viel_ dem der gewöhnlichen Menschen ähnlich. Und es ist nicht klar, _wieviel_ ähnlich sein muß, damit wir den Begriff ‘denken’, der in _unserm_ Leben zu Hause ist, auch bei ihnen anzuwenden ein Recht hätten.
+<span class="series-number">186</span> Nun, wenn wir Wesen bei der Arbeit sähen, deren Arbeits*rhythmus*, deren Mienenspiel, etc. dem unsern ähnlich wäre, nur daß diese Leute nicht _sprächen_, dann würden wir vielleicht sagen, sie dächten, überlegten, machten Entscheidungen. Das heißt: es wäre eben in so einem Falle _viel_ dem der gewöhnlichen Menschen ähnlich. Und wie soll man entscheiden, wie genau die Analogie sein muß, damit wir ein Recht haben, für diese Leute den Begriff ‘denken’ zu verwenden, der in _unserm_ Leben seine Heimat hat?
 
 ### [Ts-232](/ts-232/#651.2) <span class="fac">[651\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/651.webp)</span>
 
@@ -778,11 +778,11 @@ Denn in Wahrheit ist das eine rohe Interpretation. Ich vermute – im Allgemeine
 
 ### [Ts-232](/ts-232/#651.5+652.1) <span class="fac">[651\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/651.webp),[652\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/652.webp)</span>
 
-<span class="series-number">190</span> Es ist also, als wären unsere Begriffe, als wäre die Verwendung unserer Worte, bedingt durch ein Gerüst von Tatsächlichem. Aber wie _kann_ das sein?! Wie könnten wir denn das Gerüst beschreiben, wenn wir nicht die Möglichkeit von etwas Anderem zuließen? – Du machst ja, möchte man sagen, Unsinn aus jeder Logik!
+<span class="series-number">190</span> Es ist also, als wären unsere Begriffe, als wäre die Verwendung unserer Worte, bedingt durch ein Gerüst von Tatsächlichem. Aber wie _kann_ das sein?! Wie könnten wir denn das Gerüst beschreiben, wenn wir nicht die Möglichkeit von etwas Anderem zuließen? – Dadurch würde ja – möchte man sagen – Unsinn aus jeder Logik!
 
 ### [Ts-232](/ts-232/#652.2) <span class="fac">[652\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/652.webp)</span>
 
-<span class="series-number">191</span> Das Problem, das uns hier beunruhigt, ist das Gleiche wie das in der Betrachtung: “Du kannst Menschen zählen lehren, wenn die Dinge in ihrer Umgebung nicht in fortwährendem schnellen Entstehen und Vergehen begriffen sind.”
+<span class="series-number">191</span> Das Problem, das uns hier beunruhigt, ist das Gleiche wie das in der Betrachtung: “Menschen könnten nicht zählen lernen, wenn alle Gegenstände um sie im Schnellen Entstehen und Vergehen begriffen wären.”
 
 ### [Ts-232](/ts-232/#652.3) <span class="fac">[652\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/652.webp)</span>
 
@@ -808,7 +808,7 @@ Man sagt vom Tisch und Stuhl nicht, daß sie denken, auch von der Pflanze nicht,
 
 ### [Ts-232](/ts-232/#654.2) <span class="fac">[654\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/654.webp)</span>
 
-<span class="series-number">197</span> Wir sagen: Gras ist grün, Kreide weiß, Kohle schwarz, Blut rot, etc. – Wie wäre es in einer Welt, in der dies unmöglich wäre, in der also die übrigen Eigenschaften eines Dings mit seiner Farbe nicht zusammenhingen? Dies ist, ob richtig oder falsch gestellt, eine wichtige Frage, und nur ein Exempel unzähliger ähnlicher Fragen.
+<span class="series-number">197</span> Wir sagen: Gras ist grün, Kreide weiß, Kohle schwarz, Blut rot, etc. – Wie wäre es in einer Welt, in der dies unmöglich wäre, in der also die übrigen Eigenschaften eines Dings aus seiner Farbe nicht erschlossen werden könnten? Dies ist, ob richtig oder falsch gestellt, eine wichtige Frage, und nur ein Exempel unzähliger ähnlicher Fragen.
 
 ### [Ts-232](/ts-232/#654.3) <span class="fac">[654\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/654.webp)</span>
 
@@ -840,7 +840,7 @@ Man sagt vom Tisch und Stuhl nicht, daß sie denken, auch von der Pflanze nicht,
 
 ### [Ts-232](/ts-232/#655.7+656.1) <span class="fac">[655\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/655.webp),[656\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/656.webp)</span>
 
-<span class="series-number">205</span> Gefährlich wäre es mir nur, wenn Einer sagte: “Du setzt eben stillschweigend schon voraus, daß diese Menschen _denken_; daß sie in _dieser_ Beziehung den uns bekannten Menschen gleichen; daß sie jenes Sprachspiel nicht rein mechanisch betreiben. Denn stelltest du dir vor, sie täten's so würdest du's selbst nicht ein Sprechen nennen.” Was soll ich nun dem antworten? Es ist natürlich wahr, daß das Leben jener Menschen dem unsern in vieler Beziehung gleichen muß und daß ich über diese Ähnlichkeiten nichts gesagt habe. Das wichtige aber ist eben, daß ich mir ihre Sprache, wie auch ihr Denken primitiv vorstellen kann; daß es ein ‘primitives Denken’ gibt, welches durch ein primitives _Verhalten_ zu beschreiben ist.
+<span class="series-number">205</span> Gefährlich wäre es mir nur, wenn Einer sagte: “Du setzt eben stillschweigend schon voraus, daß diese Menschen _denken_; daß sie in _dieser_ Beziehung den uns bekannten Menschen gleichen; daß sie jenes Sprachspiel nicht rein mechanisch betreiben. Denn stelltest du dir vor, sie täten's so würdest du's selbst nicht ein Sprechen nennen.” Was soll ich nun dem antworten? Es ist natürlich wahr, daß das Leben jener Menschen dem unsern in vieler Beziehung gleichen muß und daß ich über diese Ähnlichkeiten nichts gesagt habe. Das wichtige aber ist eben, daß ich mir ihre Sprache, wie auch ihr Denken rudimentär vorstellen kann; daß es ein ‘primitives Denken’ gibt, welches durch ein primitives _Verhalten_ zu beschreiben ist.
 
 ### [Ts-232](/ts-232/#656.2) <span class="fac">[656\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/656.webp)</span>
 
@@ -848,11 +848,11 @@ Man sagt vom Tisch und Stuhl nicht, daß sie denken, auch von der Pflanze nicht,
 
 ### [Ts-232](/ts-232/#656.3) <span class="fac">[656\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/656.webp)</span>
 
-<span class="series-number">207</span> Ich lehre ihn eben das Wort _unter bestimmten Umständen_.
+<span class="series-number">207</span> Den Gebrauch des Worts lernt er eben _unter bestimmten Umständen_.
 
 ### [Ts-232](/ts-232/#656.4+657.1) <span class="fac">[656\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/656.webp),[657\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/657.webp)</span>
 
-<span class="series-number">208</span> Manchmal ist es wirklich, als ob ein Denken neben dem Reden (Lesen z.B.) einherliefe. Nicht aber, daß man's dann von dem Lesen isolieren könnte. Viel mehr ist, was die Worte begleitet, wie eine Reihe kleiner Nebenbewegungen. Es ist, als werde man eine Straße entlang geführt, würfe aber Blicke rechts und links in alle Nebengäßchen.
+<span class="series-number">208</span> Manchmal ist es wirklich, als ob ein Denken neben dem Reden (Lesen z.B.) einherliefe. Nicht aber, daß man's dann von dem Lesen ablösen könnte. Viel mehr ist, was die Worte begleitet, wie eine Reihe kleiner Nebenbewegungen. Es ist, als werde man eine Straße entlang geführt, würfe aber Blicke rechts und links in alle Nebengäßchen.
 
 ### [Ts-232](/ts-232/#657.2) <span class="fac">[657\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/657.webp)</span>
 
@@ -904,11 +904,11 @@ ein Gesicht zu sehen, obwohl doch die Unähnlichkeit des einen Winkels mit einer
 
 ### [Ts-232](/ts-232/#660.3) <span class="fac">[660\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/660.webp)</span>
 
-<span class="series-number">220</span> ‘Denken’, ein weitverzweigter Begriff. Ein Begriff, der viele Lebensäußerungen in sich begreift. Die Denk*phänomene* liegen weit auseinander.
+<span class="series-number">220</span> ‘Denken’, ein weitverzweigter Begriff. Ein Begriff, der viele Lebensäußerungen in sich verbindet. Die Denk*phänomene* liegen weit auseinander.
 
 ### [Ts-232](/ts-232/#660.4) <span class="fac">[660\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/660.webp)</span>
 
-<span class="series-number">221</span> Und willst du nicht sagen, du sähest doch _ein_ Gesicht in allen diesen Wortverwendungen, _einen_ echten Begriff? – Aber was will das sagen? Kann nicht Gewohnheit all das zusammenschweißen?
+<span class="series-number">221</span> Und willst du nicht sagen, du sähest doch _ein_ Gesicht in allen diesen Wortverwendungen, einen einheitlichen, echten Begriff? – Aber was will das sagen? Kann nicht Gewohnheit all das zusammenschweißen?
 
 ### [Ts-232](/ts-232/#660.5+661.1) <span class="fac">[660\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/660.webp),[661\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/661.webp)</span>
 
@@ -932,7 +932,7 @@ ein Gesicht zu sehen, obwohl doch die Unähnlichkeit des einen Winkels mit einer
 
 ### [Ts-232](/ts-232/#662.4) <span class="fac">[662\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/662.webp)</span>
 
-<span class="series-number">227</span> Diese Hilfstätigkeiten sind nicht das Denken; aber man stellt sich das Denken vor, als das jenige, was unter der Oberfläche dieser Hilfsmittel strömen muß, wenn sie nicht doch nur mechanische Handlungen sein sollen.
+<span class="series-number">227</span> Diese Hilfstätigkeiten sind nicht das Denken; aber man stellt sich das Denken vor, als den Strom der unter der Oberfläche dieser Hilfsmittel fließen muß, wenn sie nicht doch nur mechanische Handlungen sein sollen.
 
 ### [Ts-232](/ts-232/#662.5+663.1) <span class="fac">[662\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/662.webp),[663\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/663.webp)</span>
 
@@ -956,11 +956,11 @@ ein Gesicht zu sehen, obwohl doch die Unähnlichkeit des einen Winkels mit einer
 
 ### [Ts-232](/ts-232/#663.6) <span class="fac">[663\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/663.webp)</span>
 
-<span class="series-number">233</span> Nur unter ganz speziellen Umständen tritt die Frage auf, ob _denkend_ geredet wurde, oder nicht.
+<span class="series-number">233</span> Nur unter ganz speziellen Umständen hat die Frage einen Sinn, ob _denkend_ geredet wurde, oder nicht.
 
 ### [Ts-232](/ts-232/#663.7+664.1) <span class="fac">[663\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/663.webp),[664\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/664.webp)</span>
 
-<span class="series-number">234</span> Die Verwendung so eines Wortes wie “denkend” ist eben viel erratischer als es zuerst den Anschein hat. Man kann das auch so sagen: der Ausdruck dient einem viel spezielleren Zweck als man's seiner Form ansieht. Denn diese ist eine einfache, regelmäßige Bildung: Wenn das Denken oft, oder zumeist, mit dem Reden zusammengeht, so ist natürlich die Möglichkeit vorhanden, daß es einmal nicht mit ihm geht.
+<span class="series-number">234</span> Die Verwendung so eines Wortes wie “denkend” ist eben viel erratischer als es zuerst den Anschein hat. Man kann das auch so sagen: der Ausdruck dient einem viel spezielleren Zweck als man's seiner Form ansieht. Denn diese ist eine einfache, regelmäßige Bildung: Wenn das Denken oft, oder zumeist, mit dem Reden zusammengeht, so ist natürlich die Möglichkeit vorhanden, daß es einmal nicht die Begleitung bildet.
 
 ### [Ts-232](/ts-232/#664.2+665.1) <span class="fac">[664\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/664.webp),[665\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/665.webp)</span>
 
@@ -988,7 +988,7 @@ ein Gesicht zu sehen, obwohl doch die Unähnlichkeit des einen Winkels mit einer
 
 ### [Ts-232](/ts-232/#666.4) <span class="fac">[666\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/666.webp)</span>
 
-<span class="series-number">241</span> Das Kind _muß_ nicht zuerst einen primitiven Ausdruck gebrauchen, den wir dann durch den gebräuchlichen ersetzen. Warum soll es nicht sogleich den Ausdruck der Erwachsenen gebrauchen, den es öfters gehört hat. Wie es “errät”, daß dies der richtige Ausdruck ist, oder wie es darauf kommt, ihn zu gebrauchen, ist ja gleichgiltig. Hauptsache ist: es gebraucht ihn – nach welchen Präliminarien immer – so, wie die Erwachsenen ihn gebrauchen: d.h., bei den selben Anlässen, in der gleichen Umgebung. Er sagt auch: der Andere habe gedacht …
+<span class="series-number">241</span> Das Kind _muß_ nicht zuerst einen primitiven Ausdruck gebrauchen, den wir dann durch den gebräuchlichen ersetzen. Warum soll es nicht sogleich den Ausdruck der Erwachsenen gebrauchen, den es öfters gehört hat. Wie es “errät”, daß dies der richtige Ausdruck ist, oder wie es darauf kommt, ihn zu gebrauchen, ist ja gleichgiltig. Hauptsache ist: es gebraucht ihn – nach welchen Präliminarien immer – so, wie die Erwachsenen ihn gebrauchen: d.h., bei den selben Anlässen, in der gleichen Umgebung. Er errät auch: der Andere habe gedacht …
 
 ### [Ts-232](/ts-232/#666.5) <span class="fac">[666\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/666.webp)</span>
 
@@ -996,7 +996,7 @@ ein Gesicht zu sehen, obwohl doch die Unähnlichkeit des einen Winkels mit einer
 
 ### [Ts-232](/ts-232/#666.6+667.1) <span class="fac">[666\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/666.webp),[667\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/667.webp)</span>
 
-<span class="series-number">243</span> Was unterscheidet sie aber vom Erlebnis? – Sie hat kein … Nun, sie hat keinen Erlebnisinhalt. Denn die Inhalte, (Vorstellungen z.B.), die mit ihr oft Hand in Hand gehen, sind nicht die Intention selbst. – Und doch ist sie auch nicht eine Disposition, wie das Wissen. Denn die Intention war vorhanden, als ich es sagte; sie ist jetzt nicht mehr vorhanden; aber ich habe sie nicht vergessen.
+<span class="series-number">243</span> Was unterscheidet sie aber vom Erlebnis? – Sie hat kein … Nun, sie hat keinen Erlebnisinhalt. Denn die Inhalte, (Vorstellungen z.B.), die sie oft, gleichsam illustrieren, sind nicht die Intention selbst. – Und doch ist sie auch nicht eine Disposition, wie das Wissen. Denn die Intention war vorhanden, als ich es sagte; sie ist jetzt nicht mehr vorhanden; aber ich habe sie nicht vergessen.
 
 ### [Ts-232](/ts-232/#667.2) <span class="fac">[667\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/667.webp)</span>
 
@@ -1024,7 +1024,7 @@ ein Gesicht zu sehen, obwohl doch die Unähnlichkeit des einen Winkels mit einer
 
 ### [Ts-232](/ts-232/#668.5) <span class="fac">[668\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/668.webp)</span>
 
-<span class="series-number">250</span> “Ich habe diese Worte gesagt, aber mir _gar nichts_ bei ihnen gedacht”, das ist eine interessante Äußerung, weil die Folgen interessant sind. Du kannst dir aber immer denken, daß, wer dies sagte, sich bei der Introspektion geirrt hat; aber das würde nichts machen.
+<span class="series-number">250</span> “Ich habe diese Worte gesagt, aber mir _gar nichts_ bei ihnen gedacht”, das ist eine interessante Äußerung, weil die Folgen interessant sind. Du kannst dir aber immer denken, daß, wer dies sagte, sich bei der Introspektion geirrt hat; aber es würde uns gar nichts machen.
 
 ### [Ts-232](/ts-232/#668.6+669.1) <span class="fac">[668\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/668.webp),[669\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/669.webp)</span>
 
@@ -1184,7 +1184,7 @@ Das Schreiben ist gewiß eine willkürliche Bewegung, und doch eine automatische
 
 ### [Ts-232](/ts-232/#679.3) <span class="fac">[679\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/679.webp)</span>
 
-<span class="series-number">289</span> Mancher wird sagen, daß mein Reden über den Begriff des Wissens irrelevant sei, da zwar dieser Begriff, wie die Philosophen ihn auffassen allerdings nicht mit dem der alltäglichen Rede übereinstimmt, aber eben ein wichtiger, interessanter Begriff sei, der durch eine Art Sublimierung aus dem Landläufigen und nicht sehr interessanten gebildet ist. Aber jener philosophische Begriff ist durch allerlei Mißverständnisse entstanden und befestigt Mißverständnisse. Er ist durchaus nicht interessant, außer als Exempel, um daran Mißverständnisse zu demonstrieren.
+<span class="series-number">289</span> Mancher wird sagen, daß mein Reden über den Begriff des Wissens irrelevant sei, da zwar dieser Begriff, wie die Philosophen ihn auffassen allerdings nicht mit dem der alltäglichen Rede übereinstimmt, aber eben ein wichtiger, interessanter Begriff sei, der durch eine Art Sublimierung aus dem Landläufigen und nicht sehr interessanten gebildet ist. Aber der philosophische Begriff ist aus dem landläufigen durch allerlei Mißverständnisse gewonnen worden und er befestigt diese Mißverständnisse; Er ist durchaus nicht interessant; es sei denn als Warnung.
 
 ### [Ts-232](/ts-232/#679.4) <span class="fac">[679\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/679.webp)</span>
 
@@ -1212,7 +1212,7 @@ Das Schreiben ist gewiß eine willkürliche Bewegung, und doch eine automatische
 
 ### [Ts-232](/ts-232/#681.2) <span class="fac">[681\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/681.webp)</span>
 
-<span class="series-number">296</span> Man kann sagen: Wem ein Wort durch Hinweisen auf einen färbigen Fleck erklärt wird, der weiß nur insofern, _was_ gemeint ist, als er weiß _wie_ das Wort anzuwenden ist. Das heißt: Es gibt hier kein Erfassen, Auffassen des Gegenstandes, außer durch ein Erfassen einer Technik. Anderseits könnte man doch sagen, ein Erfassen, Ergreifen des Gegenstandes _vor_ jedem Erfassen einer Technik sei möglich, denn wir können Einem einfach den Befehl geben “Kopiere _dies!_” und er kann nun z.B. die Farbe kopieren, oder die Gestalt und Größe, oder nur die Gestalt, oder die Farbe, aber nicht den genauen Ton, etc. Und hier tut das Kopieren, was bei einem Körper etwa ein in die Hand nehmen tut. – Es ist uns da, als könnten wir, was gemeint ist, die Farbe etwa, mit einer eigenen feinen geistigen Zange auffassen, ohne irgendetwas anderes mitzunehmen.
+<span class="series-number">296</span> Man kann sagen: Wem ein Wort durch Hinweisen auf einen färbigen Fleck erklärt wird, der weiß nur insofern, _was_ gemeint ist, als er weiß _wie_ das Wort anzuwenden ist. Das heißt: Es gibt hier kein Erfassen, Auffassen des Gegenstandes, außer durch ein Erfassen einer Technik. Anderseits könnte man doch sagen, ein Erfassen, Ergreifen des Gegenstandes _vor_ jedem Erfassen einer Technik sei möglich, denn wir können Einem einfach den Befehl geben “Kopiere _dies!_” und er kann nun z.B. die Farbe kopieren, oder die Gestalt und Größe, oder nur die Gestalt, oder die Farbe, aber nicht den genauen Ton, etc. Und hier tut das Kopieren, was bei einem Körper etwa ein in die Hand nehmen tut. – Es ist uns da, als könnten wir, was gemeint ist, die Farbe etwa, mit einer eigenen feinen geistigen Zange auffassen, ohne irgendetwas anderes zu ergreifen.
 
 ### [Ts-232](/ts-232/#681.3) <span class="fac">[681\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/681.webp)</span>
 
@@ -1240,7 +1240,7 @@ Das Schreiben ist gewiß eine willkürliche Bewegung, und doch eine automatische
 
 ### [Ts-232](/ts-232/#683.4) <span class="fac">[683\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/683.webp)</span>
 
-<span class="series-number">303</span> Aber gibt es nicht ein Phänomen des Wissens, so zu sagen, ganz abgesehen vom Sinn der Worte “Ich weiß”? Ist es nicht merkwürdig, daß ein Mensch etwas _wissen_ kann, die Tatsache gleichsam in sich selbst haben kann? Aber das ist eben ein falsches Bild. Denn, sagt man, wissen ist es nur, wenn es sich wirklich verhält, wie er sagt. Aber das ist nicht genug. Es darf sich nicht nur zufällig so verhalten. Er muß nämlich wissen, daß er weiß; das Wissen ist ja sein eigener Seelenzustand; er kann darüber, außer durch eine besondere Verblendung nicht im Zweifel oder Unrecht sein. Wenn also das Wissen, daß es so ist, nur ein Wissen ist, wenn es wirklich so ist; und wenn das Wissen in ihm ist, so daß er darüber, daß es ein Wissen ist unfehlbar ist; dann ist er also auch darüber unfehlbar, daß es ist, wie es das Wissen weiß; und also muß die Tatsache, die er weiß, so wie das Wissen, in ihm sein. Also: wenn ich, ohne zu lügen, sage, “Ich weiß, daß es so ist”, so kann ich nur durch eine besondere Verblendung im Unrecht sein.
+<span class="series-number">303</span> Aber gibt es nicht ein Phänomen des Wissens, so zu sagen, ganz abgesehen vom Sinn der Worte “Ich weiß”? Ist es nicht merkwürdig, daß ein Mensch etwas _wissen_ kann, die Tatsache gleichsam in sich selbst haben kann? Aber das ist eben ein falsches Bild. Denn, sagt man: wissen ist es nur, wenn es sich wirklich verhält, wie er sagt. Aber das ist nicht genug. Es darf sich nicht nur zufällig so verhalten. Er muß nämlich wissen, daß er weiß; das Wissen ist ja sein eigener Seelenzustand; er kann darüber, außer durch eine besondere Verblendung nicht im Zweifel oder Unrecht sein. Wenn also das Wissen, daß es so ist, nur ein Wissen ist, wenn es wirklich so ist; und wenn das Wissen in ihm ist, so daß er darüber, daß es ein Wissen ist unfehlbar ist; dann ist er also auch darüber unfehlbar, daß es ist, wie es das Wissen weiß; und also muß die Tatsache, die er weiß, so wie das Wissen, in ihm sein. Also: wenn ich, ohne zu lügen, sage, “Ich weiß, daß es so ist”, so kann ich nur durch eine besondere Verblendung im Unrecht sein.
 
 ### [Ts-232](/ts-232/#683.5) <span class="fac">[683\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/683.webp)</span>
 
@@ -1638,7 +1638,7 @@ wo ich die Winkel einander gleich, obwohl äußerlich ungleich nennen kann; die 
 
 ### [Ts-232](/ts-232/#708.1) <span class="fac">[708\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/708.webp)</span>
 
-<span class="series-number">400</span> Bei allem Dem habe ich aber doch eine Verwirrung angerichtet. Das Wichtige an der Sache war doch, zu zeigen, daß man in einer Reihe so fortfahren kann, daß man, nach _unsern_ Begriffen, sie, nach der alten Regel, abbricht und nach einer neuen fortsetzt; daß aber nach einer andern Auffassung sich ihr Gesetz _nicht_ ändert, die scheinbare Änderung aber durch eine Änderung der Umstände begründet wird.
+<span class="series-number">400</span> Bei allem Dem habe ich aber doch eine Verwirrung angerichtet. Das Wichtige an der Sache war doch, zu zeigen, daß man in einer Folge (von Ziffern etwa) so fortschreiten kann, daß man, für _unsere_ Begriffe sie nach dem einen Reihengesetz abbricht und nach einem neuen fortsetzt; daß aber nach einer andern Auffassung sich ihr Gesetz _nicht_ ändert, die scheinbare Änderung aber durch eine Änderung der Umstände begründet wird.
 
 ### [Ts-232](/ts-232/#708.2) <span class="fac">[708\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/708.webp)</span>
 
@@ -1646,11 +1646,11 @@ wo ich die Winkel einander gleich, obwohl äußerlich ungleich nennen kann; die 
 
 ### [Ts-232](/ts-232/#708.3) <span class="fac">[708\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/708.webp)</span>
 
-<span class="series-number">402</span> Und hier ist man immer wieder in der Versuchung, weiterzureden, wo man Halt machen sollte; mehr zu reden, als Sinn hat.
+<span class="series-number">402</span> Und hier ist man immer wieder in der Versuchung, mehr zu reden als noch Sinn hat. Weiter zu reden, wo man Halten machen sollte.
 
 ### [Ts-232](/ts-232/#708.4) <span class="fac">[708\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/708.webp)</span>
 
-<span class="series-number">403</span> Ich kann Einem sagen: “_diese_ Zahl ist die folgerechte Fortsetzung dieser Folge;” dadurch kann ich ihn dazu bringen, daß er in Zukunft das “folgerechte Fortsetzung” nennt, was ich so nenne. D.h., ich kann ihn eine Reihe (Grundreihe) fortsetzen lehren, ohne einen Ausdruck des ‘Gesetzes der Reihe’ zu verwenden; ja vielmehr, um ein Substrat zu haben für die Bedeutung algebraischer Regeln, oder was ihnen ähnlich ist.
+<span class="series-number">403</span> Ich kann Einem sagen: “_diese_ Zahl ist die folgerechte Fortsetzung dieser Folge;” dadurch kann ich ihn dazu bringen, daß er in Zukunft das “folgerechte Fortsetzung” nennt, was ich so nenne. D.h., ich kann ihn eine Reihe (Grundreihe) fortsetzen lehren, ohne einen Ausdruck des ‘Gesetzes der Reihe’ zu verwenden; ja vielmehr, um ein Substrat zu erhalten für die Bedeutung algebraischer Regeln, oder was ihnen ähnlich ist.
 
 ### [Ts-232](/ts-232/#708.5+709.1) <span class="fac">[708\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/708.webp),[709\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/709.webp)</span>
 
@@ -1834,7 +1834,7 @@ d) daß ich jetzt gerade die Zeichnung in diesem Aspekt sehe. Jede dieser Mittei
 
 ### [Ts-232](/ts-232/#718.1) <span class="fac">[718\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/718.webp)</span>
 
-<span class="series-number">447</span> Ich könnte Einem eine wichtige Botschaft übermitteln, indem ich ihm das Bild einer Landschaft übersende. Liest er dieses, wie eine Werkzeichnung; ich meine: _entziffert_ er es? Er sieht es an und richtet sich danach. Er sieht darauf Felsen, Bäume, ein Haus, etc.
+<span class="series-number">447</span> Ich könnte Einem eine wichtige Botschaft zukommen lassen, indem ich ihm das Bild einer Landschaft übersende. Liest er dieses, wie eine Werkzeichnung; ich meine: _entziffert_ er es? Er sieht es an und richtet sich danach. Er sieht darauf Felsen, Bäume, ein Haus, etc.
 
 ### [Ts-232](/ts-232/#718.2) <span class="fac">[718\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/718.webp)</span>
 
@@ -1924,7 +1924,7 @@ _Wir_ sagen “Zuerst war etwas da wie eine Vorstellung”.
 
 ### [Ts-232](/ts-232/#723.2) <span class="fac">[723\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/723.webp)</span>
 
-<span class="series-number">469</span> Das Verstehen <span class="doubt">eines Themas</span> ist weder eine Empfindung, noch eine Summe von Empfindungen. Es ein Erlebnis zu nennen, ist aber dennoch insofern richtig, als _dieser_ Begriff des Verstehens manche Verwandtschaften mit andern Erlebnisbegriffen hat. Man sagt “Ich habe diese Stelle diesmal ganz anders erlebt”. Aber doch ‘beschreibt’ dieser Ausdruck ‘was geschah’ nur für den, der mit einem besondern Begriff System vertraut ist. (Analogie: “Ich habe die Partie gewonnen”.)
+<span class="series-number">469</span> Das Verstehen <span class="doubt">eines Themas</span> ist weder eine Empfindung, noch eine Summe von Empfindungen. Es ein Erlebnis zu nennen, ist aber dennoch insofern richtig, als _dieser_ Begriff des Verstehens manche Verwandtschaften mit andern Erlebnisbegriffen hat. Man sagt “Ich habe diese Stelle diesmal ganz anders erlebt”. Aber doch sagt dieser Ausdruck _‘was geschah’_ nur für den (also auch für den Sprecher) der in einer besondern, diesen Situationen angehörigen Begriffswelt zu Hause ist.
 
 ### [Ts-232](/ts-232/#723.3) <span class="fac">[723\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/723.webp)</span>
 
@@ -2164,7 +2164,7 @@ Man wird sagen, es sei dazu Fantasie erforderlich. Nicht aber dazu, das naturget
 
 ### [Ts-232](/ts-232/#734.6) <span class="fac">[734\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/734.webp)</span>
 
-<span class="series-number">528</span> Was ist denn die Äußerung des Staunens? Kann es eine stationäre Haltung sein? Kann also das Staunen ein Zustand der Ruhe sein?
+<span class="series-number">528</span> Was ist denn die Äußerung des Staunens? Kann es eine stationäre Haltung sein? Kann also das Staunen ein stationärer Zustand sein?
 
 ### [Ts-232](/ts-232/#734.7) <span class="fac">[734\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/734.webp)</span>
 
@@ -2250,7 +2250,7 @@ Mancher aber würde vielleicht diese Frage nicht verstehen. Wie Mancher auch die
 
 ### [Ts-232](/ts-232/#738.2) <span class="fac">[738\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/738.webp)</span>
 
-<span class="series-number">549</span> Denk, nicht die Frage wäre gestellt worden “In welcher Richtung schaut der Buchstabe …?” – Sondern die: “Wenn du Einem F oder J ein Aug und eine Nase malen solltest, wohin würde es schauen?” Dies wäre doch auch eine psychologische Frage. Und in ihr ist von einem ‘so, oder anders _sehen_’ nicht die Rede. Statt dessen aber von einer _Neigung_, das eine oder andere zu tun. (Es ist aber zu bedenken wie er zu der Antwort auf diese Frage gelangt.) – Also ist es jenes Sehen mit einer Neigung verwandt. Die Neigung kann sie ändern, oder ganz fehlen.
+<span class="series-number">549</span> Denk, nicht die Frage wäre gestellt worden “In welcher Richtung schaut der Buchstabe …?” – Sondern die: “Wenn du Einem F oder J ein Aug und eine Nase malen solltest, wohin würde es schauen?” Dies wäre doch auch eine psychologische Frage. Und in ihr ist von einem ‘so, oder anders _sehen_’ nicht die Rede. Statt dessen aber von einer _Neigung_, das eine oder andere zu tun. (Es ist aber zu bedenken wie er zu seiner Antwort auf diese Frage gelangt.) – Also ist es jenes Sehen mit einer Neigung verwandt. Die Neigung kann sie ändern, oder ganz fehlen.
 
 ### [Ts-232](/ts-232/#738.3+739.1) <span class="fac">[738\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/738.webp),[739\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/739.webp)</span>
 
@@ -2330,7 +2330,7 @@ Mancher aber würde vielleicht diese Frage nicht verstehen. Wie Mancher auch die
 
 ### [Ts-232](/ts-232/#742.4) <span class="fac">[742\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/742.webp)</span>
 
-<span class="series-number">569</span> “Ich kann nicht wissen, was in ihm vorgeht” ist vor allem ein _Bild_. Es ist der überzeugende Ausdruck der Überzeugung. Es gibt nicht die Gründe der Überzeugung an. Diese sind nicht etwas, was man unmittelbar _sieht_.
+<span class="series-number">569</span> “Ich kann nicht wissen, was in ihm vorgeht” ist vor allem ein _Bild_. Es ist der überzeugende Ausdruck einer Überzeugung. Es gibt nicht die Gründe der Überzeugung an. Diese sind nicht etwas, was man unmittelbar _sieht_.
 
 ### [Ts-232](/ts-232/#743.1) <span class="fac">[743\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/743.webp)</span>
 
@@ -2338,7 +2338,7 @@ Mancher aber würde vielleicht diese Frage nicht verstehen. Wie Mancher auch die
 
 ### [Ts-232](/ts-232/#743.2) <span class="fac">[743\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/743.webp)</span>
 
-<span class="series-number">571</span> Der, den ich bedeutungsblind nenne, wird wohl den Auftrag verstehen: “Sag ihm, er solle zur Bank gehen, und ich meine die Gartenbank”, aber nicht: “Sag das Wort Bank und meine damit Gartenbank”. Er wird auch nicht melden können: es sei ihm beinahe gelungen, das Wort sei aber in die falsche Bedeutung ausgerutscht. Es kommt ihm auch nicht vor, als habe das Wort etwas in sich, was förmlich wie eine Schreibweise die Bedeutung fixiert; und auch nicht, daß die Schreibweise gleichsam ein Bild der Bedeutung sei. – Man ist z.B. stark versucht, zu meinen, daß der andern Schreibweise doch ein geringer Unterschied der Aussprache entspricht, auch wo es gewiß nicht so ist. Es ist hier der für viele andere als Beispiel dienende Fall: daß man sich die beiden Wörter (z.B. “Für” und “führ”) vorspricht und sie wirklich etwas verschieden ausspricht, obwohl man es natürlich im Fluß der Rede, wenn man nichts solches denkt, nicht tut; schon darum, weil man dann jedes der beiden Wörter bei verschiedenen Anlässen ungleich ausspricht.
+<span class="series-number">571</span> Der, den ich bedeutungsblind nenne, wird wohl den Auftrag verstehen: “Sag ihm, er solle zur Bank gehen, und ich meine die Gartenbank”, aber nicht: “Sag das Wort Bank und meine damit Gartenbank”. Er wird auch nicht melden können: es sei ihm beinahe gelungen, das Wort sei aber in die falsche Bedeutung ausgerutscht. Es kommt ihm auch nicht vor, als habe das Wort etwas in sich, was förmlich wie eine Schreibweise die Bedeutung fixiert; und auch nicht, daß die Schreibweise gleichsam ein Bild der Bedeutung sei. – Man ist z.B. stark versucht, zu meinen, daß der andern Schreibweise wenigstens ein geringer Unterschied der Aussprache entspricht, auch wo es gewiß nicht so ist. Es ist hier der für viele andere als Beispiel dienende Fall: daß man sich die beiden Wörter (z.B. “Für” und “führ”) vorspricht und sie wirklich etwas verschieden ausspricht, obwohl man es natürlich im Fluß der Rede, wenn man nichts solches denkt, nicht tut; schon darum, weil man dann jedes der beiden Wörter bei verschiedenen Anlässen verschieden ausspricht.
 
 ### [Ts-232](/ts-232/#744.1) <span class="fac">[744\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/744.webp)</span>
 
@@ -2422,7 +2422,7 @@ Mancher aber würde vielleicht diese Frage nicht verstehen. Wie Mancher auch die
 
 ### [Ts-232](/ts-232/#747.6) <span class="fac">[747\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/747.webp)</span>
 
-<span class="series-number">592</span> Erinnern: ein Sehen in die Vergangenheit. _Träumen_ könnte man so nennen, wenn es uns Vergangenes vorführt. Nicht aber Erinnern.; denn auch wenn es uns Szenen mit halluzinatorischer Klarheit zeigte, so lehrt es uns doch erst, daß dies das Vergangene sei.
+<span class="series-number">592</span> Erinnern: ein Sehen in die Vergangenheit. _Träumen_ könnte man so nennen, wenn es uns Vergangenes vorführt. Nicht aber Erinnern; denn auch wenn es uns Szenen mit halluzinatorischer Klarheit zeigte, so lehrt es uns nun erst, daß dies das Vergangene sei.
 
 ### [Ts-232](/ts-232/#747.7+748.1) <span class="fac">[747\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/747.webp),[748\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/748.webp)</span>
 
@@ -2446,7 +2446,7 @@ Mancher aber würde vielleicht diese Frage nicht verstehen. Wie Mancher auch die
 
 ### [Ts-232](/ts-232/#748.6) <span class="fac">[748\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/748.webp)</span>
 
-<span class="series-number">598</span> “Sich etwas vornehmen ist ein besonderer innerer Vorgang.” – Aber was für ein Vorgang – auch wenn du ihn erdichten dürftest – könnte denn das leisten, was wir vom Vorsatz fordern.
+<span class="series-number">598</span> “Sich etwas vornehmen ist ein besonderer innerer Vorgang.” – Aber was für ein Vorgang – auch wenn du ihn erdichten dürftest – könnte denn das leisten, was wir vom Vorsatz verlangen?
 
 ### [Ts-232](/ts-232/#748.7) <span class="fac">[748\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/748.webp)</span>
 
@@ -2474,7 +2474,7 @@ Mancher aber würde vielleicht diese Frage nicht verstehen. Wie Mancher auch die
 
 ### [Ts-232](/ts-232/#750.2) <span class="fac">[750\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/750.webp)</span>
 
-<span class="series-number">605</span> Man kann sich leicht Ereignisse vorstellen und in alle Einzelheiten ausmalen, die wenn wir sie eintreten sähen, uns an allem Urteilen irre werden ließen. Sähe ich vor meinen Fenstern statt der altgewohnten eine ganz neue Umgebung, benähmen sich die Dinge darin, wie sie sich nie benommen haben, so würde ich etwa die Worte äußern “ich bin wahnsinnig geworden”; aber das wäre nur ein Ausdruck dafür, daß ich es aufgebe, mich auszukennen. Und das Gleiche könnte mir auch in der Mathematik zustoßen. Es könnte mir _z.B. scheinen_, als machte ich immer wieder Rechenfehler, so daß keine Lösung mir verläßlich erschiene. Das Wichtige aber für mich daran ist, daß es zwischen einem solchen Zustand und dem normalen keine scharfe Grenze gibt.
+<span class="series-number">605</span> Man kann sich leicht Ereignisse vorstellen und in alle Einzelheiten ausmalen, die wenn wir sie eintreten sähen, uns an allem Urteilen irre werden ließen. Sähe ich vor meinen Fenstern statt der altgewohnten eine ganz neue Umgebung, benähmen sich die Dinge darin, wie sie sich nie benommen haben, so würde ich etwa die Worte äußern “ich bin wahnsinnig geworden”; aber das wäre nur ein Ausdruck dafür, daß ich es aufgebe, mich auszukennen. Und das Gleiche könnte mir auch in der Mathematik zustoßen. Es könnte mir _z.B. scheinen_, als machte ich immer wieder Rechenfehler, so daß keine Lösung mir verläßlich erschiene. Das Wichtige aber für mich daran ist, daß es zwischen einem solchen Zustand und dem normalen keine klare Grenze gibt.
 
 ### [Ts-232](/ts-232/#750.3) <span class="fac">[750\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/750.webp)</span>
 
@@ -2490,7 +2490,7 @@ Mancher aber würde vielleicht diese Frage nicht verstehen. Wie Mancher auch die
 
 ### [Ts-232](/ts-232/#751.2) <span class="fac">[751\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/751.webp)</span>
 
-<span class="series-number">609</span> “So _kann_ man sich nicht verstellen.” – Und das kann eine Erfahrung sein, – daß nämlich niemand, der sich _so_ benimmt, sich später so und so benehmen werde; aber auch eine begriffliche Feststellung; und die beiden können zusammen hängen. (Denn man hätte nicht gesagt, die Planeten _müssen_ sich in Kreisen bewegen, wenn es nie geschienen hätte, _daß_ sie sich in Kreisen bewegen.)
+<span class="series-number">609</span> “So _kann_ man sich nicht verstellen.” – Und das kann eine Erfahrung sein, – daß nämlich niemand, der sich _so_ benimmt, sich später so und so benehmen werde; aber auch eine begriffliche Feststellung; und die beiden können zusammen hängen. (Denn man hätte nicht gesagt, die Planeten _müssen_ sich in Kreisen bewegen, wenn es nicht geschienen hätte, _daß_ sie sich in Kreisen bewegen.)
 
 ### [Ts-232](/ts-232/#751.3) <span class="fac">[751\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/751.webp)</span>
 
@@ -2510,7 +2510,7 @@ Mancher aber würde vielleicht diese Frage nicht verstehen. Wie Mancher auch die
 
 ### [Ts-232](/ts-232/#752.2) <span class="fac">[752\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/752.webp)</span>
 
-<span class="series-number">614</span> Die zureichende Evidenz geht ohne eine Grenze in die unzureichende über. Eine natürliche Grundlage dieser Begriffsbildung ist das komplizierte Wesen und die Mannigfaltigkeit der menschlichen Fälle. So müßte also bei einer geringeren Mannigfaltigkeit eine scharf begrenzte Begriffsbildung natürlich erscheinen. Warum aber scheint es so schwer, sich den vereinfachten Fall vorzustellen? Ist es so, als wollte man sich einen Gesichtsausdruck vorstellen, der nicht allmählicher zarter Veränderungen fähig wäre, sondern, sagen wir, nur fünf Stellungen hätte; bei einer Veränderung ginge die eine mit einem Ruck in die andere über. Wäre nun dies starre Lächeln wirklich ein Lächeln? Und warum nicht? – Ich könnte mich vielleicht nicht so dazu verhalten wie zu einem Lächeln, Es würde mich etwa nicht selber zum Lächeln bringen.
+<span class="series-number">614</span> Die zureichende Evidenz geht ohne eine Grenze in die unzureichende über. Eine natürliche Grundlage dieses besondern Begriffs ist das komplizierte Wesen und die Mannigfaltigkeit der menschlichen Fälle. So müßte also bei einer geringeren Mannigfaltigkeit eine scharf begrenzte Begriffsbildung natürlich erscheinen. Warum aber scheint es so schwer, sich den vereinfachten Fall vorzustellen? Ist es so, als wollte man sich einen Gesichtsausdruck vorstellen, der nicht allmählicher zarter Veränderungen fähig wäre, sondern, sagen wir, nur fünf Stellungen hätte; bei einer Veränderung ginge die eine mit einem Ruck in die andere über. Wäre nun dies starre Lächeln wirklich ein Lächeln? Und warum nicht? – Ich könnte mich vielleicht nicht so dazu verhalten wie zu einem Lächeln, Es würde mich vielleicht nicht selber zum Lächeln bringen.
 
 ### [Ts-232](/ts-232/#752.3) <span class="fac">[752\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/752.webp)</span>
 
@@ -2562,7 +2562,7 @@ Mancher aber würde vielleicht diese Frage nicht verstehen. Wie Mancher auch die
 
 ### [Ts-232](/ts-232/#754.4) <span class="fac">[754\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/754.webp)</span>
 
-<span class="series-number">627</span> Die Variabilität selbst ist ein Charakter des Benehmens, der ihm nicht fehlen kann, ohne es für uns zu etwas ganz anderem zu machen. (Die charakteristischen Gesichtszüge der Trauer, z.B. sind nicht bedeutsamer als es ihre Beweglichkeit ist.)
+<span class="series-number">627</span> Die Variabilität selbst ist ein Charakter des Benehmens, der ihm nicht fehlen kann, ohne es für uns zu etwas ganz anderem zu machen. (Die charakteristischen Gesichtszüge der Trauer, z.B. sind für unsere Reaktion nicht wichtiger als es ihre Beweglichkeit ist.)
 
 ### [Ts-232](/ts-232/#754.5) <span class="fac">[754\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/754.webp)</span>
 
@@ -2582,7 +2582,7 @@ Mancher aber würde vielleicht diese Frage nicht verstehen. Wie Mancher auch die
 
 ### [Ts-232](/ts-232/#755.3) <span class="fac">[755\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/755.webp)</span>
 
-<span class="series-number">632</span> Ich will eigentlich sagen, daß die gedanklichen Skrupel im Instinkt anfangen (ihre Wurzeln haben). Oder auch so: das Sprachspiel hat seinen Ursprung nicht in der _Überlegung_. Überlegung ist ein Teil des Sprachspiels. Und der Begriff ist daher im Sprachspiel zu Hause.
+<span class="series-number">632</span> Ich will eigentlich sagen, daß die gedanklichen Skrupel im Instinkt anfangen (ihre Wurzeln haben). Oder auch so: das Sprachspiel hat seinen Ursprung nicht in der _Überlegung_. Die Überlegung ist ein Teil des Sprachspiels. Und der Begriff ist daher im Sprachspiel zu Hause.
 
 ### [Ts-232](/ts-232/#755.4) <span class="fac">[755\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/755.webp)</span>
 
@@ -2650,11 +2650,11 @@ Mancher aber würde vielleicht diese Frage nicht verstehen. Wie Mancher auch die
 
 ### [Ts-232](/ts-232/#759.3) <span class="fac">[759\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/759.webp)</span>
 
-<span class="series-number">649</span> ‘Denk dir Menschen, die nur laut denken.’ Es ist ja doch nicht selbstverständlich, daß Wesen von der körperlichen Natur des Menschen denken; so sollen sie also bloß redend denken, d.h., nichts anderes, was wir auch denken nennen würden, tun. (Ihre geheimen Gedanken sind Monologe.)
+<span class="series-number">649</span> ‘Denk dir Menschen, die nur laut denken.’ Es ist ja doch nicht selbstverständlich, daß Wesen von der körperlichen Natur des Menschen denken; so mögen sie also bloß redend denken, d.h., nichts anderes, was wir auch denken nennen würden, tun. (Ihre geheimen Gedanken sind Monologe.)
 
 ### [Ts-232](/ts-232/#759.4) <span class="fac">[759\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/759.webp)</span>
 
-<span class="series-number">650</span> Die Stufen zwischen instinktiver Schlauheit und durchdachter. Ein Idiot könnte schlau handeln, so würden wir's bezeichnen, und wir würden nicht glauben, daß er fähig sei, etwas zu _planen_. Gefragt “Was wohl in ihm vorgeht?” sagen wir “Es geht gewiß sehr wenig in ihm vor.” Aber was wissen wir davon?! Wir machen uns nach seinem Benehmen, seinen Äußerungen, seiner Denkfähigkeit, ein Bild.
+<span class="series-number">650</span> Die Stufen zwischen instinktiver Schlauheit und durchdachter. Ein Idiot könnte schlau handeln, so würden wir's bezeichnen, und wir würden nicht glauben, daß er fähig sei, etwas zu _planen_. Gefragt “Was wohl in ihm vorgeht?” sagen wir “Es geht gewiß sehr wenig in ihm vor.” Aber was wissen wir davon?! Wir machen uns nach seinem Benehmen, seinen Äußerungen, seiner Denkfähigkeit, ein Bild davon.
 
 ### [Ts-232](/ts-232/#759.5) <span class="fac">[759\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/759.webp)</span>
 
@@ -2732,7 +2732,7 @@ Wenn unser Zahlensystem mit der Zahl unserer Finger zusammenhängt, warum denn n
 
 ### [Ts-232](/ts-232/#762.3) <span class="fac">[762\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/762.webp)</span>
 
-<span class="series-number">665</span> “Ich weiß nicht, was in ihm vorgeht?” das könnte man von einem komplizierten Uhrwerk sagen; etwa einer Kunstuhr, die nach sehr komplizierten Gesetzen verschiedene äußere Bewegungen auslöst. Man denkt sich dann bei ihrer Betrachtung vielleicht: Wenn ich wüßte, wie es in ihr ausschaut, was jetzt vorgeht, wüßte ich, was zu erwarten ist.
+<span class="series-number">665</span> “Ich weiß nicht, was in ihm vorgeht?” das könnte man von einem komplizierten Mechanismus sagen; etwa einer Kunstuhr, die nach sehr komplizierten Gesetzen verschiedene äußere Bewegungen auslöst. Man denkt sich dann bei ihrer Betrachtung vielleicht: Wenn ich wüßte, wie es in ihr ausschaut, was jetzt vorgeht, wüßte ich, was zu erwarten ist.
 
 ### [Ts-232](/ts-232/#762.4) <span class="fac">[762\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/762.webp)</span>
 
@@ -2768,7 +2768,7 @@ Wenn unser Zahlensystem mit der Zahl unserer Finger zusammenhängt, warum denn n
 
 ### [Ts-232](/ts-232/#763.4) <span class="fac">[763\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/763.webp)</span>
 
-<span class="series-number">674</span> Ich _sage_ z.B. “Er könnte sich ja doch verstellen” – was _denke_ ich mir dabei? – d.h. welche Erklärung gäbe ich von dem Wort “verstellen”; was für Exempel fielen mir ein?
+<span class="series-number">674</span> Ich _sage_ z.B. “Er könnte sich ja doch verstellen” – was _denke_ ich mir dabei? – d.h. welche Erklärung gäbe ich von dem Wort “verstellen”; was für Exempel kämen mir in den Sinn?
 
 ### [Ts-232](/ts-232/#763.5) <span class="fac">[763\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/763.webp)</span>
 
@@ -2868,7 +2868,7 @@ Wenn unser Zahlensystem mit der Zahl unserer Finger zusammenhängt, warum denn n
 
 ### [Ts-232](/ts-232/#766.6) <span class="fac">[766\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/766.webp)</span>
 
-<span class="series-number">699</span> Was für uns wesentlich ist, ist doch die spontane Zustimmung, die spontane Sympathie.
+<span class="series-number">699</span> Was für uns wesentlich ist, ist doch die spontane Zustimmung, das spontane Mitgehen.
 
 ### [Ts-232](/ts-232/#766.7) <span class="fac">[766\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/766.webp)</span>
 
@@ -2904,7 +2904,7 @@ Wenn unser Zahlensystem mit der Zahl unserer Finger zusammenhängt, warum denn n
 
 ### [Ts-232](/ts-232/#768.4) <span class="fac">[768\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/768.webp)</span>
 
-<span class="series-number">708</span> Denn es würde hier das Leben anders verlaufen. – Was uns interessiert, würde _sie_ nicht interessieren. Andere Begriffe wären da nicht mehr unvorstellbar. Ja, wesentlich andere Begriffe sind nur so vorstellbar.
+<span class="series-number">708</span> Denn es würde hier das Leben anders verlaufen. – Was uns interessiert, würde _sie_ nicht interessieren. Andere Begriffe wären da nicht mehr unvorstellbar. Ja, wesentlich andere Begriffe sind nur da vorstellbar.
 
 ### [Ts-232](/ts-232/#768.5) <span class="fac">[768\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/768.webp)</span>
 
@@ -2932,7 +2932,7 @@ Wenn unser Zahlensystem mit der Zahl unserer Finger zusammenhängt, warum denn n
 
 ### [Ts-232](/ts-232/#769.5) <span class="fac">[769\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/769.webp)</span>
 
-<span class="series-number">715</span> Wir sind gewiß _geneigt_, zu sagen, die Klage sei nur ein Zeichen, ein Symptom des wichtigen Phänomens welches nur erfahrungsmäßig mit jenem verbunden sei. Und wenn wir hier auch einen Fehler machen: so muß diese starke Versuchung doch ihre Begründung haben und zwar im Gesetz der Evidenz, welche wir zulassen.
+<span class="series-number">715</span> Wir sind gewiß _geneigt_, zu sagen, die Klage sei nur ein Zeichen, ein Symptom eines andern Phänomens, des Wichtigen, welches nur erfahrungsmäßig mit jenem verbunden sei. Und wenn wir hier auch einen Fehler machen, so muß eben doch der Fehler begründet sein, und zwar durch die Natur der Evidenz, welche wir zulassen.
 
 ### [Ts-232](/ts-232/#769.6) <span class="fac">[769\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/769.webp)</span>
 
@@ -2960,7 +2960,7 @@ Wenn unser Zahlensystem mit der Zahl unserer Finger zusammenhängt, warum denn n
 
 ### [Ts-232](/ts-232/#770.6+771.1) <span class="fac">[770\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/770.webp),[771\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/771.webp)</span>
 
-<span class="series-number">722</span> Ist “Ich hoffe …” eine Beschreibung eines Seelenzustandes? Ein Seelenzustand hat eine Dauer. Sage ich also “Ich habe den ganzen Tag gehofft …”, so ist das eine solche Beschreibung. Sage ich aber Einem “Ich hoffe, du kommst” – wie, wenn er mich fragte “Wie lange hoffst du es”? Ist die Antwort: “Ich hoffe, während ich's sage”? Angenommen ich hätte auf diese Frage irgendeine Antwort, wäre sie nicht für den Zweck der Worte “Ich hoffe, du wirst kommen” ganz irrelevant?
+<span class="series-number">722</span> Ist “Ich hoffe …” eine Beschreibung eines Seelenzustandes? Ein Seelenzustand hat eine Dauer. “Ich habe den ganzen Tag gehofft …” ist also eine Beschreibung. Sage ich aber Einem “Ich hoffe, du kommst” – wie, wenn er mich fragte “Wie lange hoffst du es”? Ist die Antwort: “Ich hoffe, während ich's sage”? Angenommen ich hätte auf diese Frage irgendeine Antwort, wäre sie nicht für den Zweck der Worte “Ich hoffe, du wirst kommen” ganz irrelevant?
 
 ### [Ts-232](/ts-232/#771.2) <span class="fac">[771\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/771.webp)</span>
 
@@ -2988,7 +2988,7 @@ Wenn unser Zahlensystem mit der Zahl unserer Finger zusammenhängt, warum denn n
 
 ### [Ts-232](/ts-232/#771.8) <span class="fac">[771\[8\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/771.webp)</span>
 
-<span class="series-number">729</span> Was ist die Vergangenheitsform von “Nicht wahr, du kommst!”?
+<span class="series-number">729</span> Was ist die Vergangenheitsform von “Nicht wahr, du wirst kommen!”?
 
 ### [Ts-232](/ts-232/#772.1) <span class="fac">[772\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/772.webp)</span>
 

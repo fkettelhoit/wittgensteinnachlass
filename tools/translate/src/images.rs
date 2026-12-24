@@ -318,6 +318,18 @@ impl Images {
                 }
             }
         }
+        // The Genetic text also shows drawings that only an earlier reading has.
+        for entry in fs::read_dir(root.join("genetic")).into_iter().flatten() {
+            let path = entry.expect("Cannot list Markdown file").path();
+            if path.extension().is_some_and(|ext| ext == "md") {
+                let text = fs::read_to_string(&path).expect("Cannot read Markdown file");
+                used.extend(
+                    IMAGE
+                        .captures_iter(&text)
+                        .filter_map(|c| Some(source(&c).strip_prefix("../")?.to_owned())),
+                );
+            }
+        }
         for source in self.english.keys() {
             if !used.contains(source) {
                 problems.push(format!("no German reference to {source}"));
@@ -476,6 +488,20 @@ mod tests {
                 "{problems:?}"
             );
         }
+        // A drawing that only the Genetic text shows is in use.
+        fs::create_dir(root.join("genetic")).unwrap();
+        fs::write(
+            root.join("genetic/Ms-1.md"),
+            "⟦![](../graphics/1,2.svg) // b⟧",
+        )
+        .unwrap();
+        let problems = images.check_files(&de, &en);
+        assert!(
+            !problems
+                .iter()
+                .any(|e| e.contains("no German reference to graphics/1,2.svg")),
+            "{problems:?}"
+        );
         fs::remove_dir_all(&root).unwrap();
     }
 }

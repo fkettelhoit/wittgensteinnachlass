@@ -10,7 +10,7 @@
 
 ### [Ms-172](/ms-172/#21.1) <span class="fac">[21\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-172/21.webp)</span>
 
-<span class="series-number">1</span> One could talk about the colour impression of a surface, by which one would mean not the colour but the shades of colour & their distribution if, for example, the impression of a brown surface is to result.
+<span class="series-number">1</span> One could talk about the colour impression of a surface, by which one would mean not the colour but the combination of the shades of colour that results in the impression of a brown surface (for example).
 
 ### [Ms-172](/ms-172/#21.2) <span class="fac">[21\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-172/21.webp)</span> {.crossed}
 
@@ -38,7 +38,7 @@
 
 ### [Ms-172](/ms-172/#22.4) <span class="fac">[22\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-172/22.webp)</span>
 
-<span class="series-number">8</span> To see clearly one sometimes uses tinted lenses, but never cloudy ones.
+<span class="series-number">8</span> To see clearly one often uses tinted lenses, but never cloudy ones.
 
 ### [Ms-172](/ms-172/#22.5) <span class="fac">[22\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-172/22.webp)</span> {.crossed}
 
@@ -56,11 +56,11 @@
 
 ### [Ms-172](/ms-172/#23.2) <span class="fac">[23\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-172/23.webp)</span> {.crossed}
 
-<span class="series-number">12</span> For here (when I consider the colours, for example), at first there is only an inability to create any kind of order. We stand there, like the ox in front of the newly painted stable door.
+<span class="series-number">12</span> For here (when I consider the colours, for example), at first there is only an inability to create order in the concepts. We stand there, like the ox in front of the newly painted stable door.
 
 ### [Ms-172](/ms-172/#23.3) <span class="fac">[23\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-172/23.webp)</span> {.crossed}
 
-<span class="series-number">13</span> Think about how a painter would depict the view through a reddish-coloured glass. It is, after all, a _complicated_ two-dimensional picture that results. That is to say, the picture will contain a variety of gradations of red & other colours side by side. And analogously, if one were to look through a blue glass. But what if one were to paint a picture in which, where previously something became bluish or reddish, it becomes whitish?
+<span class="series-number">13</span> Think about how a painter would depict the view through a red-coloured glass. It is, after all, a _complicated_ two-dimensional picture that results. That is to say, the picture will contain a variety of gradations of red & other colours side by side. And analogously, if one were to look through a blue glass. But what if one were to paint a picture in which, where previously something became bluish or reddish, it becomes whitish?
 
 ### [Ms-172](/ms-172/#23.4) <span class="fac">[23\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-172/23.webp)</span> {.crossed}
 

@@ -30,7 +30,7 @@ I am trying to describe the laws or rules of evidence for sentences about experi
 
 ### [Ms-173](/ms-173/#33r.2+33v.1) <span class="fac">[33r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/33r.webp),[33v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/33v.webp)</span>
 
-The characteristic of the mental seems to be that one must guess it in the other from external signs & only _know_ it from oneself. But if, through closer consideration, this view dissolves, it does not mean that the inner becomes the outer, but rather that “outer” & “inner” are no longer regarded as properties of evidence. “Inner evidence” means nothing, & therefore neither does “outer evidence.”
+The characteristic of the mental seems to be that one must guess at it in the other from external signs & only _know_ it from oneself. But if, through closer consideration, this view collapses, the inner has not, it is true, become the outer, but there is no longer for us any direct inner & indirect outer evidence of the mental. “Inner evidence” means nothing, & therefore neither does “outer evidence.”
 
 ### [Ms-173](/ms-173/#33v.2) <span class="fac">[33v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/33v.webp)</span>
 
@@ -38,7 +38,7 @@ However, there is ‘evidence for the inner’ & ‘evidence for the outer.’
 
 ### [Ms-173](/ms-173/#33v.3) <span class="fac">[33v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/33v.webp)</span>
 
-“I only ever perceive what is _outer_ in him.” If that makes sense, it must define a concept. But why shouldn’t I say that I perceive his doubts? (_He_ cannot perceive them.)
+“I only ever perceive what is _outer_.” If that makes sense, it must define a concept. But why shouldn’t I say that I perceive his doubts? (_He_ cannot perceive them.)
 
 ### [Ms-173](/ms-173/#33v.4) <span class="fac">[33v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/33v.webp)</span>
 
@@ -46,11 +46,11 @@ Yes, I can often describe what is inner in him as I perceive it, but not what is
 
 ### [Ms-173](/ms-173/#33v.5+34r.1) <span class="fac">[33v\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/33v.webp),[34r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/34r.webp)</span>
 
-The connection between inner & outer belongs to these concepts. We do not make this connection in order to conjure away the inner. There are inner _concepts_ & outer _concepts_.
+The connection between inner & outer belongs to these concepts. We do not make this connection in order to get rid of the inner. There are inner _concepts_ & outer _concepts_.
 
 ### [Ms-173](/ms-173/#34r.2) <span class="fac">[34r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/34r.webp)</span>
 
-What I want to say is that the inner differs from the outer through its _logic_. And that, indeed, logic explains the expression “the inner,” making it comprehensible.
+What I want to say is that the inner differs from the outer through its _logic_. And that, indeed, logic explains the picture of inner & outer, making it comprehensible.
 
 ### [Ms-173](/ms-173/#34r.3+34v.1) <span class="fac">[34r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/34r.webp),[34v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/34v.webp)</span>
 
@@ -70,7 +70,7 @@ _No_ evidence teaches us the psychological utterance.
 
 ### [Ms-173](/ms-173/#35r.1) <span class="fac">[35r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/35r.webp)</span>
 
-“mental” is not a metaphysical, but a logical epithet for me.
+“mental” is not a metaphysical, but a logical adjective for me.
 
 ### [Ms-173](/ms-173/#36r.2) <span class="fac">[36r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/36r.webp)</span>
 
@@ -102,7 +102,7 @@ Yes. The _essence_ is not something that can be pointed out; it can only be desc
 
 ### [Ms-173](/ms-173/#37r.3+37v.1) <span class="fac">[37r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/37r.webp),[37v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/37v.webp)</span>
 
-But doesn’t a prejudice speak against this? Of course, we can enumerate the _properties_ of the inkwell one by one, but must not its _essence_ be fixed once & for all? Is it not given to us with this very object that we have before us? What we have before us is not, after all, the ‘use of a word’! Certainly not; but the concept ‘inkwell’, <span class="doubt">which is nevertheless necessary here</span>, does not stand tangibly before us, nor does what is before us contain this concept within itself. And to represent it, it is not enough to put an inkwell into someone’s hand. And that is not because people are too slow on the uptake to read the concept off the object.
+But doesn’t a prejudice speak against this? Of course, we can enumerate the _properties_ of the inkwell one by one, but must not its _essence_ be fixed once & for all? Is it not given to us with this very object before our eyes? What we have before us is not, after all, the ‘use of a word’! Certainly not; but the concept ‘inkwell’, <span class="doubt">which is nevertheless necessary here</span>, does not stand tangibly before us, nor does what is before us contain this concept within itself. And to represent it, it is not enough to put an inkwell into someone’s hand. And that is not because people are too slow on the uptake to read the concept off the object.
 
 ### [Ms-173](/ms-173/#37v.2+38r.1) <span class="fac">[37v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/37v.webp),[38r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/38r.webp)</span>
 
@@ -110,7 +110,7 @@ I can show someone an object because its _colour_ is striking & it is _that_ I w
 
 ### [Ms-173](/ms-173/#38r.2) <span class="fac">[38r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/38r.webp)</span>
 
-Yes, he may be amazed at the sight of the object. But for him to be ‘amazed at the colour’, for the colour to be the _reason_ for his amazement & not, say, merely the _cause_ of <span class="doubt">his experience</span>, he needs the concept of colour, not just sight.
+Yes, he may stop short as if amazed at the sight of the object. But for him to be ‘amazed at the colour’, for the colour to be the _reason_ for his amazement & not, say, merely the _cause_ of <span class="doubt">his experience</span>, he needs the concept of colour, not just the eyes.
 
 ### [Ms-173](/ms-173/#38r.3) <span class="fac">[38r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/38r.webp)</span>
 
@@ -118,7 +118,7 @@ Someone states on his word of honour that the other person believed this & that.
 
 ### [Ms-173](/ms-173/#38v.1) <span class="fac">[38v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/38v.webp)</span>
 
-If I say “I can’t make sense of him”, that bears very little resemblance to the case: “I can’t make sense of this mechanism”. I think it means _roughly_: I cannot predict his behaviour with the same certainty as that of people ‘I can make sense of’.
+If I say “I can’t make sense of him”, that bears very little resemblance to the case: “I can’t make sense of this mechanism”. I think it means _roughly_: I cannot foresee his behaviour with the same certainty as that of people ‘I can make sense of’.
 
 ### [Ms-173](/ms-173/#38v.2+39r.1) <span class="fac">[38v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/38v.webp),[39r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/39r.webp)</span>
 
@@ -130,7 +130,7 @@ What, for example, speaks in favour of, and what speaks against, the idea that a
 
 ### [Ms-173](/ms-173/#39r.3+39v.1) <span class="fac">[39r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/39r.webp),[39v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/39v.webp)</span>
 
-Those who say that a dog has no mind base their assertion on what it can do, & what it cannot do. For if one were to say that a dog cannot hope, from what would one infer this? And whoever says that a dog _has_ a mind can only base this on the behaviour that one observes in the dog. “Just look at the dog’s face & its movements, & you will see that it has a mind.” But what is it about the face? Is it merely the similarity to the facial expressions of a human? Is it, at least among other things, the lack of stiffness?
+Those who say that a dog has no mind base their assertion on what it can do, & what it cannot do. For if one were to say that a dog cannot hope, from what would one infer this? And whoever says that a dog _has_ a mind can only base this on the behaviour that one observes in the dog. “Just look at a dog’s face & its movements, & you will see that it has a mind.” But what is it about the face? Is it merely the similarity to the facial expressions of a human? Is it, at least among other things, the lack of stiffness?
 
 ### [Ms-173](/ms-173/#39v.2) <span class="fac">[39v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/39v.webp)</span>
 
@@ -174,7 +174,7 @@ Could a being without a mind exhibit signs of pain? If he merely screamed & writ
 
 ### [Ms-173](/ms-173/#41v.2) <span class="fac">[41v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/41v.webp)</span>
 
-It is as if he became _transparent_ to us through a human expression.
+It is as if he became _transparent_ to us through a human facial expression.
 
 ### [Ms-173](/ms-173/#41v.3+42r.1) <span class="fac">[41v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/41v.webp),[42r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/42r.webp)</span>
 
@@ -186,11 +186,11 @@ It is not as if I had direct evidence within me, while he had only indirect evid
 
 ### [Ms-173](/ms-173/#42r.3) <span class="fac">[42r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/42r.webp)</span>
 
-If one says that this evidence only makes the mental probable, then that is ambiguous & can mean both true & false things. But if it is true, then not because the evidence is empirically related to the mental (like a symptom to a disease).
+If one says that this evidence only makes the mental probable, then that is ambiguous & can mean both true & false things. And in any case not that the evidence is only empirically related to the mental (like a symptom to a disease).
 
 ### [Ms-173](/ms-173/#42v.1) <span class="fac">[42v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/42v.webp)</span>
 
-Why shouldn’t one say, “The evidence of the mental in the other person is what is outer”? Only there isn’t both outer & inner evidence for what is inner.
+Why shouldn’t one say, “The evidence of the mental in the other person is what is outer in him”? But we now do not (any longer) see certain immediate inner evidence of the mental & uncertain mediate outer evidence.
 
 ### [Ms-173](/ms-173/#42v.2) <span class="fac">[42v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/42v.webp)</span>
 
@@ -202,19 +202,19 @@ That an actor can portray sorrow shows the uncertainty of the evidence, but that
 
 ### [Ms-173](/ms-173/#43r.2) <span class="fac">[43r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/43r.webp)</span>
 
-It is not the relationship of inner to outer that explains the uncertainty of the evidence; conversely, this relationship is used only as a picture of that uncertainty.
+It is not the relationship of inner to outer that explains an uncertainty of the evidence; conversely, this relationship is only a pictorial representation of the uncertainty.
 
 ### [Ms-173](/ms-173/#43r.3+43v.1) <span class="fac">[43r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/43r.webp),[43v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/43v.webp)</span>
 
-One can portray more than just the mental on stage; a wound or a mountain is also simulated for us. So it is not peculiar to the mental that it can be simulated on stage.
+One can portray more than just the mental on stage; a wound or a mountain is also simulated for us. So it is not peculiar to the mental that it can be simulated for us.
 
 ### [Ms-173](/ms-173/#43v.2+44r.1) <span class="fac">[43v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/43v.webp),[44r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/44r.webp)</span>
 
-Why do we say, “I didn’t know what was going on behind that forehead,” even though it may be quite irrelevant to us what is going on behind a person’s forehead. Our uncertainty does not relate at all to processes within; if it does relate to the mental, then the mental has its expression in the physical. An uncertainty about what is outer thus corresponds to an uncertainty concerning what is inner. As an uncertainty about the result of a calculation corresponds to an uncertainty about the numeral that will stand at the end of the calculation.
+Why do we say, “I didn’t know what was going on behind his forehead,” even though it may be quite irrelevant to us what is going on behind a person’s forehead. Our uncertainty does not relate at all to processes within; if it does relate to the mental, then the mental has its expression in the physical. An uncertainty about what is outer thus corresponds to an uncertainty concerning what is inner. As an uncertainty about the product of a multiplication corresponds to an uncertainty about the numeral that will stand at the end of the calculation.
 
 ### [Ms-173](/ms-173/#44r.2) <span class="fac">[44r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/44r.webp)</span>
 
-And that does _not_ mean that, in general, uncertainty about something mental can be expressed as uncertainty about something external. Just as grief does essentially find expression in facial expressions, yet I may be unable to describe a facial expression except by using the word “grief-stricken”.
+And that does _not_ mean that, in general, uncertainty about something inner can be expressed as uncertainty about something external. Just as grief does essentially find expression in facial expressions, yet I may be unable to render an expression of the face except by using the designation “grief-stricken”.
 
 ### [Ms-173](/ms-173/#44r.3+44v.1) <span class="fac">[44r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/44r.webp),[44v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/44v.webp)</span>
 
@@ -222,15 +222,15 @@ Could one testify in court: “I know that at the time he was thinking about …
 
 ### [Ms-173](/ms-173/#44v.2+45r.1) <span class="fac">[44v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/44v.webp),[45r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/45r.webp)</span>
 
-“I can’t make sense of these people.” And what would I want to make sense of them for? – Isn’t it their reactions that I can’t make sense of? That I cannot, for example, foresee; that keep surprising me? “He seems to be reacting illogically.” And that means: inconsistently.
+“I can’t make sense of these people.” And what would I want to make sense of them for? – Isn’t it their reactions that I can’t make sense of? That I cannot, for example, foresee; that keep surprising me? “He seems to be behaving illogically.” And that means: inconsistently.
 
 ### [Ms-173](/ms-173/#45r.2+45v.1) <span class="fac">[45r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/45r.webp),[45v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/45v.webp)</span>
 
-If one cannot make sense of some people, that means that one can make sense of others. And this is sometimes expressed by saying that one ‘can imagine’ what is going on in the other person. So it sounds as if knowing what is going on in the other person is an _imagining_ of this process. If, for example, I know that someone hates me, I feel a kind of copy of this hatred. Here, everything is wrong. One uses the words “to imagine the hatred (etc.) of another,” yes, and mental images may also play a role in this, or one may perhaps make a face that is similar to that of the person filled with hatred.
+If one cannot make sense of some people, then one can therefore make sense of others. And this is sometimes expressed by saying that one ‘can imagine’ what is going on in the other person. So that sounds as if knowing what is going on in the other person is an _imagining_ of this process. If, for example, I know that someone hates me, I feel a kind of copy of this hatred. This opinion rests on a host of false ideas. One uses the words “to imagine the hatred (etc.) of another,” yes, and mental images may also play a role in this, or one may perhaps make a face that is similar to that of the person filled with hatred.
 
 ### [Ms-173](/ms-173/#45v.2+46r.1) <span class="fac">[45v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/45v.webp),[46r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/46r.webp)</span>
 
-The language-game is designed from the outset in such a way that a comparison with other language-games can lead to the picture of ‘outside-inside’. But in addition to this, there is also the actual uncertainty that attaches to guessing the other person’s mental processes. For it would – as I said – probably be possible for this recognition to be much more certain than it is. Indeed, for pretending to take place chiefly by _hiding_ the face (for example). That is to say: pretending would be possible even if one could not disguise one’s facial expression.
+The language-game is designed from the outset in such a way that a comparison with other language-games can lead to the picture of ‘outside-inside’. But in addition to this, there is also the actual uncertainty that attaches to recognizing the other person’s mental processes. For it would – as I said – probably be possible for this recognition to be much more certain than it is. Indeed, for pretending to take place more by _hiding_ the face (for example). That is to say: pretending would be possible even if one could not disguise one’s facial expression.
 
 ### [Ms-173](/ms-173/#46r.2+46v.1) <span class="fac">[46r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/46r.webp),[46v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/46v.webp)</span>
 
@@ -238,7 +238,7 @@ However, it is _not_ true that the uncertainty in recognizing his annoyance (e.g
 
 ### [Ms-173](/ms-173/#46v.2) <span class="fac">[46v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/46v.webp)</span>
 
-For even if he himself says, without lying, that he was somewhat annoyed, that does not mean that at that time he saw within himself that face which we call ‘annoyed’. We again have only a verbal reaction from him, & it is not at all clear yet how much this _means_. The _picture_ is clear, but not its application.
+For even if he himself says, without lying, that he was somewhat annoyed, that does not mean that at that time he saw within himself that face which we call ‘annoyed’. We again have only a verbal reaction from him, & it is not at all clear yet how much this _means_. The _picture_ is clear; but not its application.
 
 ### [Ms-173](/ms-173/#46v.3) <span class="fac">[46v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/46v.webp)</span>
 
@@ -246,7 +246,7 @@ Because even if I myself say, “I was somewhat annoyed with him”, – how do 
 
 ### [Ms-173](/ms-173/#47r.1) <span class="fac">[47r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/47r.webp)</span>
 
-But surely I know exactly what I mean by that utterance? “I do know exactly what state within me I call that.” That means nothing. I know how to apply the word, & sometimes I make the utterance without hesitation & sometimes hesitantly, saying, for example, that I hadn’t been ‘_exactly_ annoyed’, or something like that. But it is not _this_ indeterminacy that I was talking about. Even where I say without hesitation that I was annoyed, that alone does not settle how certain the consequences of that signal are.
+But surely I know exactly what I mean by that utterance? “I do know exactly what state within me I call that.” That means nothing. I know how to apply the word, & sometimes I make the utterance without misgivings & sometimes hesitantly, saying, for example, that I hadn’t been ‘_exactly_ annoyed’, or something like that. But it is not _this_ indeterminacy that I was talking about. Even where I say without hesitation that I was annoyed, that alone does not settle how certain the further consequences of that signal are.
 
 ### [Ms-173](/ms-173/#47r.2+47v.1) <span class="fac">[47r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/47r.webp),[47v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/47v.webp)</span>
 
@@ -280,7 +280,7 @@ If people behave in such a way that we might suspect them of pretending, but the
 
 ### [Ms-173](/ms-173/#88r.4+88v.1) <span class="fac">[88r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/88r.webp),[88v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/88v.webp)</span>
 
-We could depict certain people on stage & put soliloquies (asides) into their mouths that they would not, of course, utter in real life, but which would nevertheless correspond to their thoughts. But we could not depict people alien to us in this way. Even if we could foresee their actions, we could not put <span class="doubt">suitable</span> soliloquies into their mouths. And yet there is something wrong with this way of thinking. For someone could actually say something to himself in the course of his actions, & this could simply be quite conventional.
+We could depict certain people on stage & put soliloquies (asides) into their mouths that they would not, of course, utter in real life, but which would nevertheless correspond to their thoughts. But we could not depict people alien to us in this way. Even if we could foresee their actions, we could not put <span class="doubt">suitable</span> soliloquies into their mouths. And yet there is something wrong with this way of thinking. For someone could actually say something to himself in the course of his actions, & this could for example be quite conventional.
 
 ### [Ms-173](/ms-173/#88v.2) <span class="fac">[88v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/88v.webp)</span>
 
@@ -292,7 +292,7 @@ Would it be correct to say that our concepts reflect our life? They stand in the
 
 ### [Ms-173](/ms-173/#89r.2) <span class="fac">[89r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/89r.webp)</span>
 
-Our language permeates our lives.
+The regularity of our language permeates our lives.
 
 ### [Ms-173](/ms-173/#89r.3+89v.1) <span class="fac">[89r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/89r.webp),[89v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/89v.webp)</span>
 
@@ -328,7 +328,7 @@ There is something in common between the certainty that he will visit me & the c
 
 ### [Ms-173](/ms-173/#91r.1) <span class="fac">[91r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/91r.webp)</span>
 
-In each case I know, only each time something different? _Indeed_, – but the language-games differ far more than do the sentences that say what I know.
+In each case I know, only each time something different? _Indeed_, – but the language-games are much further apart from one another than (it) dawns on us with these sentences.
 
 ### [Ms-173](/ms-173/#91r.2) <span class="fac">[91r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/91r.webp)</span>
 
@@ -348,15 +348,15 @@ What exactly is the ‘world of consciousness’? – What is in my consciousnes
 
 ### [Ms-173](/ms-173/#93r.2) <span class="fac">[93r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/93r.webp)</span>
 
-I am observing this spot. “Now it is _like this_” – and I might, for example, point to a picture. I might be _observing_ the same thing all along, & it might stay the same or _itself_ change. What I observe & what I see do not have the same <span class="doubt">(kind of)</span> identity. For the words “this spot”, for example, do not reveal the <span class="doubt">(kind of)</span> identity that I have in mind.
+I am observing this spot. “Now it is _like this_” – and I might, for example, point to a picture. I might be _observing_ the same thing all along, & it might stay the same or _itself_ (change). What I observe & what I see do not have the same <span class="doubt">(kind of)</span> identity. For the words “this spot”, for example, do not reveal the <span class="doubt">(kind of)</span> identity that I have in mind.
 
 ### [Ms-173](/ms-173/#93r.3+93v.1+94r.1) <span class="fac">[93r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/93r.webp),[93v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/93v.webp),[94r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/94r.webp)</span>
 
-“Psychology describes the phenomena of colour blindness & also of normal vision.” What are the ‘phenomena of colour blindness’? Surely the reactions of the colour-blind person through which he differs from a person with normal vision. But not _all_ the reactions of the colour-blind person – not, for example, those through which he differs from the blind person. – Can I teach the blind person what seeing is, or can I teach the sighted person what it is? That means nothing. What does it mean to describe _seeing_? But I can teach people the meaning of the words “blind” & “sighted”, & in fact, the sighted person learns it, just like the blind person. Does the blind person know what it is like to see? But does the sighted person know it?! Does he also know what it is like to have consciousness? But can’t the psychologist observe the difference between the behaviour of the sighted person & the blind person? (The meteorologist the difference between rain & dry weather?) One could, for example, observe the difference in behaviour between rats whose whiskers have been removed & unmutilated rats. And that might mean describing the role of this tactile apparatus. – The life of the blind is different from the life of the sighted.
+“Psychology describes the phenomena of colour blindness & also of normal vision.” What are the ‘phenomena of colour blindness’? Surely the reactions of the colour-blind person through which he differs from a person with normal vision. But not _all_ the reactions of the colour-blind person – not, for example, those through which he differs from the blind person. – Can I teach the blind person what seeing is, or can I teach the sighted person this? That means nothing. What does it mean to describe _seeing_? But I can teach people the meaning of the words “blind” & “sighted”, & in fact, the sighted person learns it, just like the blind person. Does the blind person know what it is like to see? But does the sighted person know it?! Does he also know what it is like to have consciousness? But can’t the psychologist observe the difference between the behaviour of the sighted person & the blind person? (The meteorologist the difference between rain & dry weather?) One could, for example, observe the difference in behaviour between rats whose whiskers have been removed & unmutilated rats. And that could be called describing the role of this tactile apparatus. – The life of the blind is different from the life of the sighted.
 
 ### [Ms-173](/ms-173/#94r.2+94v.1+95r.1) <span class="fac">[94r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/94r.webp),[94v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/94v.webp),[95r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/95r.webp)</span>
 
-A normal person can, for example, learn to write from dictation. What is this? Well, one person speaks, & the other writes down what the first person says. If the first person says the sound _a_, the other writes the sign “a”, etc. – Must one who _understands_ this explanation not already have known the game, perhaps just not under that name, – or have learned it through the description? But Charlemagne certainly understood the principle of writing, & yet could not learn to write. Thus, one can also understand the description of the technique, even if one cannot learn it. But there are indeed two cases of not being able to learn. In one, we simply do not acquire a skill; in the other, we lack the understanding. One can _explain_ a game to someone: he may understand this explanation, but not be able to learn the game, or be unable to understand an explanation of the game. But the reverse is also conceivable.
+A normal person can, for example, learn to write from dictation. What is this? Well, one person speaks, & the other writes down what the first person says. So if the first person says the sound _a_, then the other writes the sign “a”, etc. – Must one who _understands_ this explanation not already have known the game, perhaps just not under that name, – or learn it through the description? But Charlemagne certainly understood the principle of writing, & yet could not learn to write. Thus, one can also understand the description of the technique, even if one cannot learn this. But there are indeed two cases of not being able to learn. In one, we simply do not acquire a skill; in the other, we lack the understanding. One can _explain_ a game to someone: he may understand this explanation, but not be able to learn the game, or be unable to understand an explanation of the game. But the reverse is also conceivable.
 
 ### [Ms-173](/ms-173/#95r.2) <span class="fac">[95r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/95r.webp)</span>
 
@@ -368,7 +368,7 @@ Is it a phenomenon that I see the tree? It is one that I correctly recognize thi
 
 ### [Ms-173](/ms-173/#95r.4+95v.1) <span class="fac">[95r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/95r.webp),[95v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/95v.webp)</span>
 
-“I see a tree” as an expression of the visual impression – is it the description of a phenomenon? _Which_ phenomenon? How can I explain this to someone? And isn’t it, after all, a phenomenon for the other person that _I_ have this visual impression? Because it is something that he observes, but not something that I observe. The words “I see a tree” are not the description of a phenomenon. (I could not, for example, say – “I see a tree! how remarkable!”, but I could say: “I see a tree, even though there isn’t one. How remarkable!”)
+“I see a tree” as an expression of the visual impression – is it the description of a phenomenon? _Which_ phenomenon? How can I explain this to someone? And isn’t it, after all, a phenomenon for the other person that _I_ have this visual impression? Because it is something that he observes, but not something that I observe. The words “I see a tree” are not the description of a phenomenon. (I could not, for example, say – “I see a tree! how remarkable!”, but I could say “I see a tree, even though there isn’t one. How remarkable!”)
 
 ### [Ms-173](/ms-173/#95v.2) <span class="fac">[95v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/95v.webp)</span>
 
@@ -420,7 +420,7 @@ How about this explanation: “There are people who behave like you & me, & not 
 
 ### [Ms-173](/ms-173/#97v.4+98r.1) <span class="fac">[97v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/97v.webp),[98r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/98r.webp)</span>
 
-The fact that a sentence of the form of a communication has a use does not yet say anything about the _kind_ of use it has.
+The fact that a sentence of the form of the communication has a use does not yet say anything about the _kind_ of this use.
 
 ### [Ms-173](/ms-173/#98r.2) <span class="fac">[98r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/98r.webp)</span>
 
@@ -428,7 +428,7 @@ Can the psychologist communicate to me what seeing is? What does one _call_ “c
 
 ### [Ms-173](/ms-173/#98r.3) <span class="fac">[98r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/98r.webp)</span> {.crossed}
 
-If the psychologist says: “There are people who see,” then we can ask him: “And what do you call ‘people who see’?” The answer to this would be of the kind: “People who, under such & such circumstances, react in such & such a way, behave in such & such a way.” “to see” would be a technical term of the psychologist that he explains to us. Seeing is then something that he has observed in people.
+If the psychologist informs us: “There are people who see,” then we can ask him: “And what do you call ‘people who see’?” The answer to this would be of the kind: “People who, under such & such circumstances, react in such & such a way, behave in such & such a way.” “to see” would be a technical term of the psychologist that he explains to us. Seeing is then something that he has observed in people.
 
 ### [Ms-173](/ms-173/#98v.1) <span class="fac">[98v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/98v.webp)</span>
 

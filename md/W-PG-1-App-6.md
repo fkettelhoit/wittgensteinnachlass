@@ -42,7 +42,7 @@ Was heißt es, sicher zu sein, daß man Zahnschmerzen haben wird. (_Kann_ man ni
 
 ### [Ts-213](/ts-213/#119r.1) <span class="fac">[119r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/119r.webp)</span>
 
-Man sagt: “Wenn ich sage, daß ich einen Sessel dort sehe, so sage ich mehr, als ich sicher weiß”. Und nun heißt es meistens: “Aber _eines_ weiß ich doch sicher”. Wenn man aber nun sagen will, was das ist, so kommt man in eine gewisse Verlegenheit. “Ich sehe etwas _Braunes_, – das ist sicher”; damit will man <span class="doubt">eigentlich</span> sagen, daß die braune Farbe gesehen, und nicht vielleicht auch nur vermutet ist (wie etwa in dem Fall, wo ich es aus gewissen anderen Anzeichen vermute). Und man sagt ja auch einfach: “Etwas Braunes _sehe_ ich”.
+Man sagt: “Wenn ich sage, daß ich einen Sessel dort sehe, so sage ich mehr, als ich sicher weiß”. Und nun heißt es meistens: “Aber _eines_ weiß ich doch sicher”. Wenn man aber nun sagen will, was das ist, so kommt man in eine gewisse Verlegenheit. “Ich sehe etwas _Braunes_, – das ist sicher”; damit will man <span class="doubt">eigentlich</span> sagen, daß die braune Farbe gesehen, und nicht vielleicht auch bloß aus anderen Anzeichen vermutet ist. Und man sagt ja auch einfach: “Etwas Braunes _sehe_ ich”.
 
 ### [Ts-213](/ts-213/#119r.2) <span class="fac">[119r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/119r.webp)</span>
 
@@ -58,7 +58,7 @@ Das beste Gleichnis für jede Hypothese, und selbst ein Beispiel, ist ein Körpe
 
 ### [Ts-213](/ts-213/#119r.5+120r.1) <span class="fac">[119r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/119r.webp),[120r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/120r.webp)</span>
 
-Der Vorgang einer Erkenntnis in einer wissenschaftlichen Untersuchung (in der Experimentalphysik etwa) ist freilich nicht der einer Erkenntnis im Leben außerhalb des Laboratoriums; aber er ist ein _ähnlicher_ und kann, neben den andern gestellt, diesen beleuchten.
+Der Vorgang einer Erkenntnis in einer wissenschaftlichen Untersuchung (in der Experimentalphysik etwa) ist freilich nicht der einer Erkenntnis im Leben außerhalb des Laboratoriums; aber er ist ein _ähnlicher_ und kann, neben den andern gehalten, diesen beleuchten.
 
 ### [Ts-213](/ts-213/#120r.2) <span class="fac">[120r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/120r.webp)</span>
 

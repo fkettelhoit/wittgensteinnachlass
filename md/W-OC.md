@@ -22,15 +22,15 @@
 
 ### [Ms-172](/ms-172/#1.4+2.1) <span class="fac">[1\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-172/1.webp),[2\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-172/2.webp)</span>
 
-<span class="series-number">4</span> “Ich weiß, daß ich ein Mensch bin.” Um zu sehen, wie unklar der Sinn des Satzes ist, betrachte seine Negation. Am ehesten noch könnte man ihn so auffassen: “Ich weiß, daß ich die menschlichen Organe habe.” (Z.B. ein Gehirn, welches doch noch niemand gesehen hat.) Aber wie ist es mit einem Satze wie “Ich weiß, daß ich ein Gehirn habe”? Kann ich ihn bezweifeln. Zum _Zweifeln_ fehlen mir die Gründe<span class="doubt">!</span> ‘Es spricht alles dafür’, daß ich … Dennoch läßt sich vorstellen, daß bei einer Operation mein Schädel sich als leer erweist.
+<span class="series-number">4</span> “Ich weiß, daß ich ein Mensch bin.” Um zu sehen, wie unklar der Sinn des Satzes ist, betrachte seine Negation. Am ehesten noch könnte man ihn so auffassen: “Ich weiß, daß ich die menschlichen Organe habe.” (Z.B. ein Gehirn, welches doch noch niemand gesehen hat.) Aber wie ist es mit einem Satze wie “Ich weiß, daß ich ein Gehirn habe”? Kann ich ihn bezweifeln. Zum _Zweifeln_ fehlen mir die Gründe<span class="doubt">!</span> ‘Es spricht alles dafür, & nichts dagegen.’ Dennoch läßt sich vorstellen, daß bei einer Operation mein Schädel sich als leer erwiese.
 
 ### [Ms-172](/ms-172/#2.2) <span class="fac">[2\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-172/2.webp)</span>
 
-<span class="series-number">5</span> Ob sich ein Satz im Nachhinein als falsch erweisen kann, das kommt auf die Bestimmungen an, die ich für diesen Satz anerkenne.
+<span class="series-number">5</span> Ob sich ein Satz im Nachhinein als falsch erweisen kann, das kommt auf die Bestimmungen an, die ich für den Satz gelten lasse.
 
 ### [Ms-172](/ms-172/#2.3) <span class="fac">[2\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-172/2.webp)</span>
 
-<span class="series-number">6</span> Kann man nun (wie Moore) aufzählen, was man weiß? So ohne weiteres, glaube ich, nicht. – Es wird nämlich sonst das Wort “Ich weiß” gemißbraucht. Und durch diesen Mißbrauch scheint sich ein <span class="doubt">seltsamer</span> & höchst wichtiger Geisteszustand zu zeigen.
+<span class="series-number">6</span> Kann man nun (wie Moore) aufzählen, was man weiß? So ohne weiteres, glaube ich, nicht. – Es wird nämlich sonst das Wort “Ich weiß” gemißbraucht. Und durch diesen Mißbrauch scheint sich ein <span class="doubt">seltsamer</span> & höchst wichtiger Seelenzustand zu zeigen.
 
 ### [Ms-172](/ms-172/#2.4) <span class="fac">[2\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-172/2.webp)</span>
 
@@ -38,7 +38,7 @@
 
 ### [Ms-172](/ms-172/#2.5+3.1) <span class="fac">[2\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-172/2.webp),[3\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-172/3.webp)</span>
 
-<span class="series-number">8</span> Der Unterschied des Begriffs “wissen” vom Begriff ‘sicher sein’ ist gar nicht von großer Wichtigkeit, außer da wo “Ich weiß …” heißen soll: Ich _kann_ mich nicht irren. Im Gerichtssaal z.B. könnte in jeder Zeugenaussage statt “Ich weiß” “Ich bin sicher” gesagt werden. Ja, man könnte es sich denken, daß das “Ich weiß” dort verboten wäre. [Eine Stelle im Wilhelm Meister, wo “Du weißt” oder “Du wußtest” im Sinne “Du warst sicher” gebraucht wird, da es sich anders verhielt, als er wußte.]
+<span class="series-number">8</span> Der Unterschied des Begriffs “wissen” vom Begriff ‘überzeugt sein’ ist gar nicht von großer Wichtigkeit, außer da wo “Ich weiß …” heißen soll: Ich _kann_ mich nicht irren. Im Gerichtssaal z.B. könnte in jeder Zeugenaussage statt “Ich weiß” “Ich bin sicher” gesagt werden. Ja, man könnte es sich denken, daß das “Ich weiß” dort verboten wäre. [Eine Stelle im Wilhelm Meister, wo “Du weißt” oder “Du wußtest” im Sinne “Du warst sicher” gebraucht wird, da es sich anders verhielt, als er wußte.]
 
 ### [Ms-172](/ms-172/#3.2) <span class="fac">[3\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-172/3.webp)</span>
 
@@ -46,7 +46,7 @@
 
 ### [Ms-172](/ms-172/#3.3+4.1) <span class="fac">[3\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-172/3.webp),[4\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-172/4.webp)</span>
 
-<span class="series-number">10</span> Ich weiß, daß hier ein kranker Mensch liegt? Unsinn! Ich sitze an seinem Bett, schaue aufmerksam auf seine Züge. – So weiß ich also nicht, daß da ein Kranker liegt? – Es hat weder die Frage, noch die Aussage Sinn. So wenig wie die: “Ich bin hier”, die ich doch jeden Moment gebrauchen könnte, wenn sich die passende Gelegenheit dazu ergäbe. – So ist also auch “2 × 2 = 4” Unsinn & kein wahrer arithmetischer Satz, außer bei bestimmten Gelegenheiten? “2 × 2 = 4” ist ein wahrer Satz der Arithmetik – nicht “bei bestimmten Gelegenheiten”, noch “immer” , – aber die Laut- oder Schriftzeichen “2 × 2 = 4” könnten im Chinesischen eine andere oder keine Bedeutung haben & daraus sieht man, daß nur im Sprachspiel der Satz Sinn hat. Und “Ich weiß, daß hier ein Kranker liegt”, in der _unpassenden_ Situation gebraucht, erscheint nur darum nicht als Unsinn, vielmehr als Selbstverständlichkeit, weil man sich <span class="doubt">verhältnismäßig</span> leicht eine für ihn passende Situation vorstellen kann & weil man meint die Worte “Ich weiß, daß …” könne man überall dort sagen, wo es keinen Zweifel gibt (also auch dort, wo der Ausdruck des Zweifels unverständlich wäre).
+<span class="series-number">10</span> Ich weiß, daß hier ein kranker Mensch liegt? Unsinn! Ich sitze an seinem Bett, schaue aufmerksam in seine Züge. – So weiß ich also nicht, daß da ein Kranker liegt? – Es hat weder die Frage, noch die Aussage Sinn. So wenig wie die: “Ich bin hier”, die ich doch jeden Moment gebrauchen könnte, wenn sich die passende Gelegenheit dazu ergäbe. – So ist also auch “2 × 2 = 4” Unsinn & kein wahrer arithmetischer Satz, außer bei bestimmten Gelegenheiten? “2 × 2 = 4” ist ein wahrer arithmetischer Satz – nicht “bei bestimmten Gelegenheiten”, noch “bei jeder Gelegenheit”, – – aber die Laut- oder Schriftzeichen “2 × 2 = 4” könnten im Chinesischen eine andere Bedeutung haben oder aufgelegter Unsinn sein woraus man sieht: nur im Gebrauch hat der Satz Sinn. Und “Ich weiß, daß hier ein Kranker liegt”, in der _unpassenden_ Situation gebraucht, erscheint nur darum nicht als Unsinn, vielmehr als Selbstverständlichkeit, weil man sich <span class="doubt">verhältnismäßig</span> leicht eine für ihn passende Situation vorstellen kann & weil man meint die Worte “Ich weiß, daß …” seien überall am Platz, wo es keinen Zweifel gibt (also auch dort, wo der Ausdruck des Zweifels unverständlich wäre).
 
 ### [Ms-172](/ms-172/#4.2) <span class="fac">[4\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-172/4.webp)</span>
 
@@ -54,11 +54,11 @@
 
 ### [Ms-172](/ms-172/#4.3) <span class="fac">[4\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-172/4.webp)</span>
 
-<span class="series-number">12</span> – Denn “Ich weiß …” scheint einen Tatbestand zu beschreiben, der das Gewußte als Tatsache verbürgt. Man vergißt eben immer den Ausdruck “Ich glaubte, ich wüßte es”.
+<span class="series-number">12</span> – Denn “Ich weiß …” scheint einen Tatbestand zu beschreiben, der das Gewußte als Tatsache verbürgt. Man vergißt eben immer den Ausdruck “Ich dachte, ich wüßte es”.
 
 ### [Ms-172](/ms-172/#4.4+5.1) <span class="fac">[4\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-172/4.webp),[5\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-172/5.webp)</span>
 
-<span class="series-number">13</span> Es ist nämlich nicht so, daß man aus dem Satz “Ich weiß, daß es so ist” den Satz “Es ist so” schließen könnte. Auch nicht aus der Äußerung & daraus, daß sie keine Lüge ist. – Aber kann ich nicht aus meiner Äußerung “Ich weiß etc.” schließen “Es ist so”? Doch, & aus dem Satz “Er weiß, daß dort eine Hand ist” folgt auch “Dort ist eine Hand”. Aber aus seiner Äußerung “Ich weiß …” folgt nicht, er wisse …
+<span class="series-number">13</span> Es ist nämlich nicht so, daß man aus der Äußerung des Andern “Ich weiß, daß es so ist” den Satz “Es ist so” schließen könnte. Auch nicht aus der Äußerung & daraus, daß sie keine Lüge ist. – Aber kann ich nicht aus meiner Äußerung “Ich weiß etc.” schließen “Es ist so”? Doch, & aus dem Satz “Er weiß, daß dort eine Hand ist” folgt auch “Dort ist eine Hand”. Aber aus seiner Äußerung “Ich weiß …” folgt nicht, er wisse es.
 
 ### [Ms-172](/ms-172/#5.2) <span class="fac">[5\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-172/5.webp)</span>
 
@@ -66,7 +66,7 @@
 
 ### [Ms-172](/ms-172/#5.3) <span class="fac">[5\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-172/5.webp)</span>
 
-<span class="series-number">15</span> Daß kein Irrtum möglich war, muß _erwiesen_ werden. Die Versicherung “Ich weiß es” genügt nicht. Denn sie ist doch nur die Versicherung, daß ich mich (da) nicht irren kann, & daß ich mich _darin_ nicht irre, muß _objektiv_ feststellbar sein.
+<span class="series-number">15</span> Daß kein Irrtum möglich ist, muß _erwiesen_ werden. Die Versicherung “Ich weiß es” genügt nicht. Denn sie ist doch nur die Versicherung, daß ich mich (da) nicht irren kann, & daß ich mich _darin_ nicht irre, muß _objektiv_ feststellbar sein.
 
 ### [Ms-172](/ms-172/#5.4) <span class="fac">[5\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-172/5.webp)</span>
 
@@ -86,11 +86,11 @@
 
 ### [Ms-172](/ms-172/#6.3+7.1) <span class="fac">[6\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-172/6.webp),[7\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-172/7.webp)</span>
 
-<span class="series-number">20</span> “Die Existenz der äußeren Welt bezweifeln” heißt ja nicht, z.B., die Existenz eines Himmelkörpers (zu) bezweifeln, welche später durch Beobachtung bewiesen wird. – Oder will Moore sagen, das Wissen, hier sei seine Hand, ist von andrer _Art_ als das, es gebe den Planet Saturn? Sonst könnte man den Zweifelnden auf die Entdeckung des Planeten Saturn hinweisen & sagen, seine Existenz sei nachgewiesen worden, also auch die Existenz der äußeren Welt.
+<span class="series-number">20</span> “Die Existenz der äußeren Welt bezweifeln” heißt nicht – zum Exempel die Existenz eines Planeten bezweifeln, die sich aber später durch Beobachtung als einwandfrei erwiesen herausstellt. – Oder will Moore sagen, das Wissen, hier sei seine Hand, ist von andrer _Art_ als das, es gebe den Planet Saturn? Sonst könnte man den Zweifelnden auf die Entdeckung des Planeten Saturn hinweisen & sagen, seine Existenz sei nachgewiesen worden, also auch die Existenz der äußeren Welt.
 
 ### [Ms-172](/ms-172/#7.2) <span class="fac">[7\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-172/7.webp)</span>
 
-<span class="series-number">21</span> Moore's Ansicht läuft eigentlich darauf hinaus, der Begriff ‘wissen’ sei den Begriffen ‘glauben’, ‘vermuten’, ‘zweifeln’, ‘überzeugt sein’ darin analog, daß die Aussage “Ich weiß …” kein Irrtum sein könne. Und _ist_ es so, dann kann aus einer Äußerung auf die Wahrheit einer Behauptung geschlossen werden. Und hier wird die Form “Ich glaubte zu wissen” übersehen. – Soll aber diese nicht zugelassen werden, dann muß ein Irrtum auch in der _Behauptung_ logisch unmöglich sein. Und dies muß einsehen, wer das Sprachspiel kennt<span class="doubt">;</span> und der Glaube an die Versicherung eines Glaubwürdigen “Ich _weiß_ es”, kann ihm dabei nicht helfen.
+<span class="series-number">21</span> Moore's Ansicht läuft eigentlich darauf hinaus, der Begriff ‘wissen’ sei den Begriffen ‘glauben’, ‘vermuten’, ‘zweifeln’, ‘überzeugt sein’ darin analog, daß die Aussage “Ich weiß …” kein Irrtum sein könne. Und _ist_ es so, dann kann aus einer Äußerung auf die Wahrheit einer Behauptung geschlossen werden. Und hier wird die Form “Ich glaubte zu wissen” übersehen. – Soll aber diese nicht zugelassen werden, dann muß ein Irrtum auch in der _Behauptung_ logisch unmöglich sein. Und dies muß einsehen, wer das Sprachspiel kennt, die Versicherung des Glaubwürdigen, er _wisse_ …, kann ihm dabei nicht helfen.
 
 ### [Ms-172](/ms-172/#7.3) <span class="fac">[7\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-172/7.webp)</span>
 
@@ -98,11 +98,11 @@
 
 ### [Ms-172](/ms-172/#7.4+8.1) <span class="fac">[7\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-172/7.webp),[8\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-172/8.webp)</span>
 
-<span class="series-number">23</span> Wenn ich nicht weiß, ob Einer zwei Hände hat (z.B., ob sie ihm amputiert worden sind, oder nicht) werde ich ihm die Versicherung, er habe zwei Hände, glauben, wenn er glaubwürdig ist. Und sagt er, er _wisse_ es, so kann mir das nur sagen, er habe seine Hände bereits gesehen, seine Arme seien also z.B. nicht noch von Decken & Verbänden verhüllt, etc. etc. Daß ich dem Glaubwürdigen hier glaube, kommt daher, daß ich ihm die Möglichkeit sich zu überzeugen zugestehe. Wer aber sagt, es gäbe (vielleicht) keine physikalischen Gegenstände, tut das nicht.
+<span class="series-number">23</span> Wenn ich nicht weiß, ob Einer zwei Hände hat (etwa, ob sie ihm amputiert worden sind, oder nicht) werde ich ihm die Versicherung, er habe sie, glauben, wenn er glaubwürdig ist. Und sagt er, er _wisse_ es, so kann mir das nur bedeuten, er habe sich davon überzeugen können, seine Arme seien also z.B. nicht noch von Decken & Verbänden verhüllt, etc. etc. Daß ich dem Glaubwürdigen hier glaube, kommt daher, daß ich ihm die Möglichkeit sich zu überzeugen zugestehe. Wer aber sagt, es gäbe (vielleicht) keine physikalischen Gegenstände, tut das nicht.
 
 ### [Ms-172](/ms-172/#8.2) <span class="fac">[8\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-172/8.webp)</span>
 
-<span class="series-number">24</span> Die Frage des Idealisten wäre etwa so: “Mit welchem _Recht_ zweifle ich nicht an der Existenz meiner Hände?” (Und darauf kann die Antwort nicht sein: “Ich _weiß_, daß sie existieren”.) Wer aber so fragt, der übersieht, daß der Zweifel an einer Existenz nur in einem Sprachspiel wirkt. Daß man also erst fragen müsse: Wie sähe so ein Zweifel aus? & es nicht so ohne weiteres versteht.
+<span class="series-number">24</span> Die Frage des Idealisten wäre etwa so: “Mit welchem _Recht_ zweifle ich nicht an der Existenz meiner Hände?” (Und darauf kann die Antwort nicht sein: “Ich _weiß_, daß sie existieren”.) Wer aber so fragt, der übersieht, daß der Zweifel an einer Existenz (nur) in einem _Sprachspiel_ seinen Platz hat. Daß man also erst fragen müsse: Wie sähe so ein Zweifel aus? & es nicht so ohne weiteres versteht.
 
 ### [Ms-172](/ms-172/#8.3) <span class="fac">[8\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-172/8.webp)</span>
 
@@ -110,11 +110,11 @@
 
 ### [Ms-172](/ms-172/#9.1) <span class="fac">[9\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-172/9.webp)</span>
 
-<span class="series-number">26</span> Aber kann man aus einer _Regel_ ersehen, unter welchen Umständen ein Irrtum in der Verwendung der Rechenregeln logisch ausgeschlossen ist? Was nützt uns hier eine Regel? könnten wir uns bei ihrer Anwendung nicht (wieder) irren?
+<span class="series-number">26</span> Aber kann man aus einer _Regel_ ersehen, unter welchen Umständen ein Irrtum in der Verwendung der Rechenregeln logisch ausgeschlossen sein soll? Was nützt uns so eine Regel? könnten wir uns bei ihrer Anwendung nicht (wieder) irren?
 
 ### [Ms-172](/ms-172/#9.2) <span class="fac">[9\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-172/9.webp)</span>
 
-<span class="series-number">27</span> Wollte man aber so etwas Regelartiges angeben, so würde darin der Ausdruck “unter normalen Umständen” vorkommen. Und die normalen Umstände erkennt man, aber man kann sie nicht genau beschreiben. Eher noch eine Reihe von abnormalen.
+<span class="series-number">27</span> Wollte man aber hier doch Regelartiges angeben, so würde darin der Ausdruck “unter normalen Umständen” vorkommen. Und die normalen Umstände erkennt man, aber man kann sie nicht genau beschreiben. Eher noch eine Reihe von abnormalen.
 
 ### [Ms-172](/ms-172/#9.3) <span class="fac">[9\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-172/9.webp)</span>
 
@@ -126,15 +126,15 @@
 
 ### [Ms-172](/ms-172/#9.5+10.1) <span class="fac">[9\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-172/9.webp),[10\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-172/10.webp)</span>
 
-<span class="series-number">30</span> Wenn Einer sich von etwas überzeugt so sagt er dann, das ist gewiß. Aber er hat es nicht aus dem Zustand seiner Gewißheit gefolgert. Man schließt nicht auf den Tatbestand aus der eigenen Gewißheit: Die Gewißheit ist _gleichsam_ ein Ton, in dem man den Tatbestand feststellt, aber man schließt nicht aus dem Ton darauf, daß er berechtigt ist.
+<span class="series-number">30</span> Wenn Einer sich überzeugt hat, so sagt er dann: Ja, die Rechnung stimmt, aber er hat das nicht aus dem Zustand seiner Gewißheit gefolgert. Man schließt nicht auf den Tatbestand aus der eigenen Gewißheit: Die Gewißheit ist _gleichsam_ ein Ton, in dem man den Tatbestand feststellt, aber man schließt nicht aus dem Ton darauf, daß er berechtigt ist.
 
 ### [Ms-172](/ms-172/#10.2) <span class="fac">[10\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-172/10.webp)</span>
 
-<span class="series-number">31</span> Die Sätze, die man, wie gebannt, wieder & wieder <span class="doubt">wiedersieht</span> ohne doch weiterzukommen möchte ich aus der philosophischen Sprache ausmerzen.
+<span class="series-number">31</span> Die Sätze, zu denen man, wie gebannt, wieder & wieder zurückgelangt, möchte ich aus der philosophischen Sprache ausmerzen.
 
 ### [Ms-172](/ms-172/#10.3) <span class="fac">[10\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-172/10.webp)</span>
 
-<span class="series-number">32</span> Es handelt sich nicht darum, daß _Moore_ wisse, es sei dort eine Hand, sondern darum daß wir ihn nicht verstünden, wenn er sagte “Ich mag mich natürlich darin irren”. Wir würden fragen: “Wie sähe denn so ein Irrtum aus?” – z.B. die Entdeckung, daß es ein Irrtum war?
+<span class="series-number">32</span> Es handelt sich nicht darum, daß _Moore_ weiß, es sei da eine Hand, sondern darum daß wir ihn nicht verstünden, wenn er sagte “Ich mag mich natürlich darin irren”. Wir würden fragen: “Wie sähe denn so ein Irrtum aus?” – z.B. die Entdeckung, daß es ein Irrtum war?
 
 ### [Ms-172](/ms-172/#10.4) <span class="fac">[10\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-172/10.webp)</span>
 
@@ -142,7 +142,7 @@
 
 ### [Ms-172](/ms-172/#11.1) <span class="fac">[11\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-172/11.webp)</span>
 
-<span class="series-number">34</span> Wem man das Rechnen beibringt, wird dem auch beigebracht, er könne sich auf eine Rechnung unter den & den Umständen verlassen? Aber einmal müssen doch diese Erklärungen ein Ende haben. Wird ihm auch beigebracht, er könne sich auf seine Sinne verlassen – weil man ihm allerdings in manchen Fällen sagt man könne sich in dem & dem besonderen Fall _nicht_ auf sie verlassen? – Regel & Ausnahme.
+<span class="series-number">34</span> Wem man das Rechnen beibringt, wird dem auch beigebracht, er könne sich auf eine Rechnung des Lehrers verlassen? Aber einmal müssen doch diese Erklärungen ein Ende haben. Wird ihm auch beigebracht, er könne sich auf seine Sinne verlassen – weil man ihm allerdings in manchen Fällen sagt man könne sich in dem & dem speziellen Fall _nicht_ auf sie verlassen? – Regel & Ausnahme.
 
 ### [Ms-172](/ms-172/#11.2) <span class="fac">[11\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-172/11.webp)</span>
 
@@ -150,15 +150,15 @@
 
 ### [Ms-172](/ms-172/#11.3+12.1) <span class="fac">[11\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-172/11.webp),[12\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-172/12.webp)</span>
 
-<span class="series-number">36</span> Die Belehrung “A ist ein physikalischer Gegenstand” geben wir nur dem, der entweder noch nicht versteht was “A” bedeutet, oder was “physikalischer Gegenstand” bedeutet. Es ist also eine Belehrung über den Gebrauch von Worten & “physikalischer Gegenstand” ein logischer Begriff. (Wie Farbe, Maß …) Und darum läßt sich ein Satz “Es gibt physikalische Gegenstände” nicht bilden.
+<span class="series-number">36</span> Die Belehrung “A ist ein physikalischer Gegenstand” geben wir nur dem, der entweder noch nicht versteht was “A” bedeutet, oder was “physikalischer Gegenstand” bedeutet. Es ist also eine Belehrung über den Gebrauch von Worten & “physikalischer Gegenstand” ein logischer Begriff. (Wie Farbe, Maß …) Und darum läßt sich dieser Satz nicht bilden: “Es gibt physikalische Gegenstände”.
 
 ### [Ms-172](/ms-172/#12.3+13.1) <span class="fac">[12\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-172/12.webp),[13\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-172/13.webp)</span>
 
-<span class="series-number">37</span> Ist es aber eine genügende Antwort auf die Reden der Idealisten, oder der Realisten: “Es gibt physikalische Gegenstände” ist Unsinn? Für sie ist es doch nicht Unsinn. Es wäre zu sagen: diese Behauptung, oder ihr Gegenteil, sei ein fehlgegangener Versuch, (das) auszudrücken, was so nicht auszudrücken ist. Und daß er fehlgeht läßt sich zeigen; damit ist aber ihre Sache noch nicht erledigt. Man muß eben zur Einsicht kommen, daß das was sich uns als erster Ausdruck einer Schwierigkeit oder ihrer Beantwortung anbietet noch ein ganz falscher Ausdruck sein mag. So wie der welcher ein Bild mit Recht tadelt tadeln wird wo nicht zu tadeln ist & eine _Untersuchung_ <span class="doubt">nötig</span> ist den richtigen Ausdruck des Tadels zu finden. Solchen verunglückten Versuchen begegnen wir aber auf Schritt & Tritt.
+<span class="series-number">37</span> Ist es aber eine genügende Antwort auf das was uns die Idealisten(, oder Realisten) sagen: “Es gibt physikalische Gegenstände” ist Unsinn? Für sie ist es doch nicht Unsinn. Eine Antwort wäre aber: diese Behauptung, oder ihr Gegenteil, sei ein fehlgegangener Versuch, (etwas) auszudrücken, was so nicht auszudrücken ist. Und daß er fehlgeht läßt sich zeigen; damit ist aber ihre Sache noch nicht erledigt. Man muß eben zur Einsicht kommen, daß das was sich uns als erster Ausdruck einer Schwierigkeit oder ihrer Beantwortung anbietet noch gar nicht ihr richtiger Ausdruck sein mag. So wie der welcher ein Bild mit Recht tadelt, zuerst oft da den Tadel anbringen wird, wo er nicht hingehört, & es eine _Untersuchung_ braucht um den richtigen Angriffspunkt des Tadels zu finden. Solchen verunglückten Versuchen begegnen wir aber auf Schritt & Tritt.
 
 ### [Ms-172](/ms-172/#13.2) <span class="fac">[13\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-172/13.webp)</span>
 
-<span class="series-number">38</span> Das Wissen in der Mathematik. Man muß sich hier immer wieder an die Unwichtigkeit des ‘inneren Vorgang's’, oder Zustands, erinnern, & fragen “Warum soll er wichtig sein? Was geht er mich an?”. Interessant ist es, wie wir die mathem. Sätze _gebrauchen_.
+<span class="series-number">38</span> Das Wissen in der Mathematik. Man muß sich hier immer wieder an die Unwichtigkeit eines ‘inneren Vorgang's’, oder Zustands, erinnern, & fragen “Warum soll er wichtig sein? Was geht er mich an?”. Interessant ist es, wie wir die mathem. Sätze _gebrauchen_.
 
 ### [Ms-172](/ms-172/#13.3) <span class="fac">[13\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-172/13.webp)</span>
 
@@ -182,11 +182,11 @@
 
 ### [Ms-172](/ms-172/#15.2) <span class="fac">[15\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-172/15.webp)</span>
 
-<span class="series-number">43</span> Was für ein Satz ist dies: “Wir _können_ uns in 12 × 12 = 144 nicht verrechnet haben”? Es muß doch ein Satz der Logik sein. – Aber ist er nun nicht derselbe, oder kommt auf das gleiche hinaus, wie die Feststellung 12 × 12 = 144?
+<span class="series-number">43</span> Was für ein Satz ist dies: “Wir _können_ uns in 12 × 12 = 144 nicht verrechnet haben”? Es muß doch ein Satz der Logik sein. – Aber ist er nun nicht derselbe, oder kommt auf das gleiche hinaus, wie _der_: 12 × 12 = 144?
 
 ### [Ms-172](/ms-172/#15.3) <span class="fac">[15\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-172/15.webp)</span>
 
-<span class="series-number">44</span> Forderst Du eine Regel, aus der hervorgeht, daß man sich hier nicht könne verrechnet haben, so ist die <span class="doubt">Antwort</span>, daß wir dies nicht durch eine Regel gelernt haben, sondern dadurch, daß wir rechnen lernten.
+<span class="series-number">44</span> Forderst Du eine Regel, die uns lehrt, daß man sich hier nicht kann verrechnet haben, so ist die <span class="doubt">Antwort</span>, daß wir dies nicht durch eine Regel gelernt haben, sondern dadurch, daß wir rechnen lernten.
 
 ### [Ms-172](/ms-172/#15.4) <span class="fac">[15\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-172/15.webp)</span>
 
@@ -194,19 +194,19 @@
 
 ### [Ms-172](/ms-172/#15.5) <span class="fac">[15\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-172/15.webp)</span>
 
-<span class="series-number">46</span> Aber läßt sich denn nicht beschreiben, wie wir uns von der Verläßlichkeit einer Rechnung überzeugen? O doch! aber eine Regel kommt dabei eben nicht heraus. – Das Wichtigste aber (ist): Es braucht die Regel nicht. Es geht uns nicht ab. Wir rechnen nach einer Regel, das ist genug.
+<span class="series-number">46</span> Aber läßt sich denn nicht beschreiben, wie wir uns von der Verläßlichkeit einer Rechnung überzeugen? O doch! aber eine Regel kommt dabei eben nicht zum Vorschein. – Das Wichtigste aber (ist): Es braucht die Regel nicht. Es geht uns nicht ab. Wir rechnen nach einer Regel, das ist genug.
 
 ### [Ms-172](/ms-172/#15.6+16.1) <span class="fac">[15\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-172/15.webp),[16\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-172/16.webp)</span>
 
-<span class="series-number">47</span> _So_ rechnet man. Und Rechnen ist _dies_. Das, was wir z.B. in der Schule lernen. Vergiß (auf) diese transzendente Sicherheit, die mit dem Begriff des Geistes zusammenhängt.
+<span class="series-number">47</span> _So_ rechnet man. Und Rechnen ist _dies_. Das, was wir z.B. in der Schule lernen. Vergiß (auf) diese superlative Sicherheit, die mit Deinem Begriff des Geistes zusammenhängt.
 
 ### [Ms-172](/ms-172/#16.2) <span class="fac">[16\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-172/16.webp)</span>
 
-<span class="series-number">48</span> Man könnte aber doch aus einer Menge von Rechnungen gewisse als ein für allemal zuverlässig, andre als noch nicht feststehend bezeichnen. Und ist das nun eine _logische_ Unterscheidung?
+<span class="series-number">48</span> Man könnte aber doch aus einer Menge von Rechnungen gewisse als ein für allemal zuverlässig, andre als noch nicht feststehend unterscheiden. Und ist das nun eine _logische_ Unterscheidung?
 
 ### [Ms-172](/ms-172/#16.3) <span class="fac">[16\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-172/16.webp)</span>
 
-<span class="series-number">49</span> Aber bedenk: auch wenn mir die Rechnung feststeht, ist es nur eine praktische Entscheidung.
+<span class="series-number">49</span> Aber bedenk: auch wenn mir die Rechnung feststeht, ist es nur eine Entscheidung zu einem praktischen Zweck.
 
 ### [Ms-172](/ms-172/#16.4) <span class="fac">[16\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-172/16.webp)</span>
 
@@ -226,7 +226,7 @@
 
 ### [Ms-172](/ms-172/#17.3) <span class="fac">[17\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-172/17.webp)</span>
 
-<span class="series-number">54</span> Es ist nämlich unrichtig, daß der Irrtum vom Planeten zu meiner eigenen Hand nur immer unwahrscheinlicher werde. Sondern er ist an einer Stelle auch nicht mehr denkbar. Das sieht man schon daran, daß sonst auch denkbar wäre, daß wir uns in _jeder_ Aussage über physikalische Gegenstände irrten, daß alle die wir je machen falsch sind.
+<span class="series-number">54</span> Es ist nämlich nicht wahr, daß der Irrtum vom Planeten zu meiner eigenen Hand nur immer unwahrscheinlicher werde. Sondern er ist an einer Stelle auch nicht mehr denkbar. Und darauf weist schon, daß ja auch nicht denkbar ist daß wir uns in _jeder_ Aussage über physikalische Gegenstände irrten, daß alle die wir je machen falsch sind.
 
 ### [Ms-172](/ms-172/#17.4) <span class="fac">[17\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-172/17.webp)</span>
 
@@ -234,7 +234,7 @@
 
 ### [Ms-172](/ms-172/#17.5+18.1) <span class="fac">[17\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-172/17.webp),[18\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-172/18.webp)</span>
 
-<span class="series-number">56</span> Wenn man sagt “Vielleicht gibt es diesen Planeten nicht & die Lichterscheinung kommt anders zustande”, so hat man doch ein Beispiel eines Gegenstandes _den_ es gibt. Es gibt ihn nicht, – wie _z.B._ … Oder soll man sagen, daß die _Sicherheit_ nur ein konstruierter Punkt ist, dem sich manches mehr, manches weniger nähert?? Nein. Der Zweifel verliert nach & nach seinen Sinn. So _ist_ eben dieses Sprachspiel. Und zur Logik gehört alles was ein Sprachspiel beschreibt.
+<span class="series-number">56</span> Wenn man sagt “Vielleicht gibt es diesen Planeten nicht & die Lichterscheinung kommt anders zustande”, so braucht man doch ein Beispiel eines Gegenstandes _den_ es gibt. Es gibt ihn nicht, – wie _z.B._ … Oder soll man sagen, daß die _Sicherheit_ nur ein konstruierter Punkt ist, dem sich manches mehr, manches weniger nähert?? Nein. Der Zweifel verliert nach & nach seinen Sinn. So _ist_ eben dieses Sprachspiel. Und zur Logik gehört alles was ein Sprachspiel beschreibt.
 
 ### [Ms-172](/ms-172/#18.2) <span class="fac">[18\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-172/18.webp)</span>
 
@@ -270,7 +270,7 @@ Denn sie ist das, was wir erlernen, wenn das Wort zuerst in unsrer Sprache einve
 
 ### [Ms-172](/ms-172/#19.5) <span class="fac">[19\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-172/19.webp)</span>
 
-<span class="series-number">63</span> Stellen wir uns die Tatsachen anders vor als sie sind, so verlieren gewisse Sprachspiele an Wichtigkeit, andere erhalten eine neue Wichtigkeit. Und so ändert sich & zwar allmählich der Gebrauch des Vokabulars der Sprache.
+<span class="series-number">63</span> Stellen wir uns die Tatsachen anders vor als sie sind, so verlieren gewisse Sprachspiele ihre Wichtigkeit, andere werden wichtig. Und so ändert sich & zwar allmählich der Gebrauch des Vokabulars der Sprache.
 
 ---
 
@@ -346,7 +346,7 @@ Denn sie ist das, was wir erlernen, wenn das Wort zuerst in unsrer Sprache einve
 
 ### [Ms-174](/ms-174/#17r.3) <span class="fac">[17r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/17r.webp)</span>
 
-<span class="series-number">81</span> D.h.: wenn ich gewisse falsche Aussagen mache, wird es dadurch unsicher, daß ich sie verstehe.
+<span class="series-number">81</span> D.h.: wenn ich gewisse falsche Aussagen mache, wird es dadurch unsicher, ob ich sie verstehe.
 
 ### [Ms-174](/ms-174/#17r.4) <span class="fac">[17r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/17r.webp)</span>
 
@@ -358,11 +358,11 @@ Denn sie ist das, was wir erlernen, wenn das Wort zuerst in unsrer Sprache einve
 
 ### [Ms-174](/ms-174/#17v.2+18r.1) <span class="fac">[17v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/17v.webp),[18r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/18r.webp)</span>
 
-<span class="series-number">84</span> Moore sagt, er _wisse_, daß die Erde lange vor seiner Geburt existiert habe. Und so ausgedrückt scheint es eine Aussage über seine Person zu sein, wenn es auch außerdem eine Aussage über die physikalische Welt ist. Es ist nun philosophisch uninteressant, ob M. dies oder jenes weiß, aber interessant, daß er es wissen kann, & wie er es wissen kann. Hätte M. uns mitgeteilt, er wisse die Entfernung gewisser Sterne von einander, so könnten wir daraus schließen, daß er besondere Untersuchungen angestellt habe, & wir werden nun erfahren wollen, welche Untersuchungen. Aber M. wählt gerade einen Fall, in dem wir Alle zu wissen scheinen, was er weiß, & ohne sagen zu können, wie. Ich glaube z.B. ebensoviel von dieser Sache (der Existenz der Erde) zu wissen, wie M., & wenn er weiß daß es sich so verhält, wie er sagt, so weiß _ich's_ auch. Denn es ist auch nicht so als hätte er seinen Satz auf einem Gedankenweg erreicht, der mir zwar zugänglich, aber von mir nicht begangen worden ist.
+<span class="series-number">84</span> Moore sagt, er _wisse_, daß die Erde lange vor seiner Geburt existiert habe. Und so ausgedrückt scheint es eine Aussage über seine Person zu sein, wenn es auch außerdem eine Aussage über die physikalische Welt ist. Es ist nun philosophisch uninteressant, ob M. dies oder jenes weiß, aber interessant, daß, & wie es gewußt werden kann. Hätte M. uns mitgeteilt, er wisse die Entfernung gewisser Sterne von einander, so könnten wir daraus schließen, daß er besondere Untersuchungen angestellt habe, & wir werden nun erfahren wollen, welche Untersuchungen. Aber M. wählt gerade einen Fall, in dem wir Alle zu wissen scheinen, was er weiß, & ohne sagen zu können, wie. Ich glaube z.B. ebensoviel von dieser Sache (der Existenz der Erde) zu wissen, wie M., & wenn er weiß daß es sich so verhält, wie er sagt, so weiß _ich's_ auch. Denn es ist auch nicht so als hätte er seinen Satz auf einem Gedankenweg erreicht, der mir zwar zugänglich, aber von mir nicht begangen worden ist.
 
 ### [Ms-174](/ms-174/#18r.2+18v.1) <span class="fac">[18r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/18r.webp),[18v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/18v.webp)</span>
 
-<span class="series-number">85</span> Und was gehört nun dazu, daß Einer dies wisse? Kenntnis der Geschichte etwa? Er muß wissen, was es heißt: die Erde habe schon so & so lange existiert. Denn das muß nicht jeder Erwachsene & Gescheite wissen. Wir sehen Menschen Häuser bauen & zerstören, & werden zu der Frage geleitet “Wie lange steht dieses Haus schon?” Aber wie kommt man darauf dies von einem Berg, z.B., zu fragen? Und haben denn alle Menschen den Begriff ‘die Erde’, als einen _Körper_, der entstehen & vergehen kann? Warum soll ich mir nicht die Erde als flach, aber in jeder Richtung (auch der Tiefe) unendlich denken? Aber dann könnte man immerhin sagen “Ich weiß, daß dieser Berg lange vor meiner Geburt existiert hat.” – Wie aber, wenn ich einen Menschen träfe, der dies nicht glaubt?
+<span class="series-number">85</span> Und was gehört nun dazu, daß Einer dies wisse? Kenntnis der Geschichte etwa? Er muß wissen, was es heißt: die Erde habe schon so & so lange existiert. Denn das muß nicht jeder Erwachsene & Gescheite wissen. Wir sehen Menschen Häuser bauen & zerstören, & werden zu der Frage geleitet “Wie lange steht dieses Haus schon?” Aber wie kommt man darauf dies von einem Berg, z.B., zu fragen? Und haben denn alle Menschen den Begriff ‘die Erde’, als einen _Körper_, der entstehen & vergehen kann? Warum soll ich mir nicht die Erde als flach, aber in jeder Richtung (auch der Tiefe) ohne Ende denken? Aber dann könnte man immerhin sagen “Ich weiß, daß dieser Berg lange vor meiner Geburt existiert hat.” – Wie aber, wenn ich einen Menschen träfe, der dies nicht glaubt?
 
 ### [Ms-174](/ms-174/#18v.2) <span class="fac">[18v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/18v.webp)</span>
 
@@ -370,11 +370,11 @@ Denn sie ist das, was wir erlernen, wenn das Wort zuerst in unsrer Sprache einve
 
 ### [Ms-174](/ms-174/#18v.3+19r.1) <span class="fac">[18v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/18v.webp),[19r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/19r.webp)</span>
 
-<span class="series-number">87</span> Kann ein Behauptungssatz, der als Hypothese funktionieren könnte, nicht auch als ein Grundsatz des Forschens & Handelns gebraucht werden? D.h., kann er nicht einfach dem Zweifel entzogen sein, wenn auch nicht einer ausgesprochenen Regel gemäß? Er wird einfach als eine Selbstverständlichkeit hingenommen, nie in Frage gezogen, ja vielleicht nie ausgesprochen.
+<span class="series-number">87</span> Kann ein Behauptungssatz, der als Hypothese funktionieren könnte, nicht auch als ein Grundsatz des Forschens & Handelns gebraucht werden? D.h., kann er nicht einfach dem Zweifel entzogen sein, wenn auch nicht einer ausgesprochenen Regel gemäß? Er wird einfach als eine Selbstverständlichkeit vorausgesetzt, nie in Frage gezogen, ja vielleicht nie ausgesprochen.
 
 ### [Ms-174](/ms-174/#19r.2) <span class="fac">[19r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/19r.webp)</span>
 
-<span class="series-number">88</span> Es kann z.B. sein, daß _unser ganzes Forschen_ so eingestellt ist, daß dadurch gewisse Sätze, wenn sie je ausgesprochen werden, abseits allen Zweifels stehen. Sie liegen abseits von der Straße auf der sich das Forschen bewegt.
+<span class="series-number">88</span> Es kann z.B. sein, daß _unser ganzes Forschen_ so eingestellt ist, daß dadurch gewisse Sätze, wenn sie je ausgesprochen werden, abseits allen Zweifels stehen. Sie liegen abseits vom Strom der Forschung.
 
 ### [Ms-174](/ms-174/#19r.3+19v.1) <span class="fac">[19r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/19r.webp),[19v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/19v.webp)</span>
 
@@ -384,7 +384,7 @@ Aber könnte ich nicht doch das Gegenteil glauben? Aber die Frage ist: wie würd
 
 ### [Ms-174](/ms-174/#19v.2+20r.1) <span class="fac">[19v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/19v.webp),[20r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/20r.webp)</span>
 
-<span class="series-number">90</span> “Ich weiß” hat eine primitive Bedeutung ähnlich & verwandt der von “Ich sehe”. (“wissen”, “videre”.) Und “ich wußte, daß er im Zimmer war, aber er war nicht im Zimmer” ist ähnlich wie “Ich sah ihn im Zimmer, aber er war nicht da”. “Ich weiß” soll eine Beziehung ausdrücken, nicht zwischen mir & einem Satzsinn (wie “Ich glaube”), sondern zwischen mir & einer Tatsache. So daß die _Tatsache_ in mein Bewußtsein aufgenommen wird. (Hier ist auch der Grund, warum man sagen will, man _wisse_ eigentlich nicht, was in der Außenwelt, sondern nur was im Reich der sogenannten Sinnesdaten geschieht.) Ein Bild des Wissens wäre dann das Wahrnehmen eines äußern Vorgangs durch Sehstrahlen, die ihn, wie er ist, in's Auge & Bewußtsein projizieren. Nur ist sofort die Frage, ob man denn dieser Projektion auch sicher sein könne. Und dieses Bild zeigt zwar die _Vorstellung_, die wir uns vom Wissen machen, aber nicht eigentlich, was ihr zu Grunde liegt.
+<span class="series-number">90</span> “Ich weiß” hat eine primitive Bedeutung ähnlich & verwandt der von “Ich sehe”. (“wissen”, “videre”.) Und “ich wußte, daß er im Zimmer war, aber er war nicht im Zimmer” ist ähnlich wie “Ich sah ihn im Zimmer, aber er war nicht da”. “Ich weiß” soll eine Beziehung ausdrücken, nicht zwischen mir & einem Satzsinn (wie “Ich glaube”), sondern zwischen mir & einer Tatsache. So daß die _Tatsache_ in mein Bewußtsein aufgenommen wird. (Hier ist auch der Grund, warum man sagen will, man _wisse_ eigentlich nicht, was in der Außenwelt, sondern nur was im Reich der sogenannten Sinnesdaten geschieht.) Ein Bild des Wissens wäre dann das Wahrnehmen eines äußern Vorgangs durch Sehstrahlen, die ihn, wie er ist, in's Auge & Bewußtsein projizieren. Nur ist sofort die Frage, ob man denn dieser Projektion auch sicher sein könne. Und dieses Bild zeigt zwar die _Vorstellung_, die wir uns vom Wissen machen, aber nicht eigentlich, was dieser Vorstellung zu Grunde liegt.
 
 ### [Ms-174](/ms-174/#20r.2) <span class="fac">[20r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/20r.webp)</span>
 
@@ -392,7 +392,7 @@ Aber könnte ich nicht doch das Gegenteil glauben? Aber die Frage ist: wie würd
 
 ### [Ms-174](/ms-174/#20r.3+20v.1) <span class="fac">[20r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/20r.webp),[20v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/20v.webp)</span>
 
-<span class="series-number">92</span> Man kann aber fragen: “Kann Einer einen triftigen Grund haben, zu glauben, die Erde existiere erst seit kurzem, etwa erst seit seiner Geburt?” – Angenommen, es wäre ihm immer so gesagt worden, – hätte er einen guten Grund es zu bezweifeln? Menschen haben geglaubt, sie könnten Regen machen; warum sollte ein König nicht in dem Glauben aufwachsen, mit ihm habe die Welt begonnen? Und wenn nun M. & dieser König zusammen kämen & diskutierten, könnte M. wirklich seinen Glauben als den richtigen erweisen? Ich sage nicht, daß M. den König nicht zu seiner Anschauung bekehren könnte, aber es wäre eine Bekehrung besonderer Art: der König würde dazu gebracht, die Welt anders zu betrachten. Bedenke, daß man von der _Richtigkeit_ einer Anschauung manchmal durch ihre _Einfachheit_, oder _Symmetrie_ überzeugt wird, d.h.: dazu gebracht wird, zu dieser Anschauung überzugehen. Man sagt dann etwa einfach: “_So_ muß es sein”.
+<span class="series-number">92</span> Man kann aber fragen: “Kann Einer einen triftigen Grund haben, zu glauben, die Erde existiere erst seit kurzem, etwa erst seit seiner Geburt?” – Angenommen, es wäre ihm immer so gesagt worden, – hätte er einen guten Grund es zu bezweifeln? Menschen haben geglaubt, sie könnten Regen machen; warum sollte ein König nicht in dem Glauben erzogen werden, mit ihm habe die Welt begonnen? Und wenn nun M. & dieser König zusammen kämen & diskutierten, könnte M. wirklich seinen Glauben als den richtigen erweisen? Ich sage nicht, daß M. den König nicht zu seiner Anschauung bekehren könnte, aber es wäre eine Bekehrung besonderer Art: der König würde dazu gebracht, die Welt anders zu betrachten. Bedenke, daß man von der _Richtigkeit_ einer Anschauung manchmal durch ihre _Einfachheit_, oder _Symmetrie_ überzeugt wird, d.h.: dazu gebracht wird, zu dieser Anschauung überzugehen. Man sagt dann etwa einfach: “_So_ muß es sein”.
 
 ### [Ms-174](/ms-174/#21r.1) <span class="fac">[21r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/21r.webp)</span>
 
@@ -402,19 +402,19 @@ Z.B. der Satz, daß M. sein ganzes Leben in geringer Entfernung von der Erde ver
 
 ### [Ms-174](/ms-174/#21r.2+21v.1) <span class="fac">[21r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/21r.webp),[21v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/21v.webp)</span>
 
-<span class="series-number">94</span> Aber mein Weltbild habe ich nicht, weil ich mich von seiner Richtigkeit überzeugt habe; auch nicht weil ich von seiner Richtigkeit überzeugt bin. Sondern es ist der überkommene Hintergrund, auf dem ich zwischen wahr & falsch unterscheide.
+<span class="series-number">94</span> Aber mein Weltbild habe ich nicht, weil ich mich von seiner Richtigkeit überzeugt habe; auch nicht weil ich von seiner Richtigkeit überzeugt bin. Sondern es ist der überkommene Hintergrund, auf welchem ich zwischen wahr & falsch unterscheide.
 
 ### [Ms-174](/ms-174/#21v.2) <span class="fac">[21v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/21v.webp)</span>
 
-<span class="series-number">95</span> Die Sätze, die dies Weltbild beschreiben, könnten zu einer Art Mythologie gehören. Und ihre Rolle ist ähnlich der von Spielregeln, & das Spiel kann man auch rein praktisch, ohne ausgesprochene Regeln lernen.
+<span class="series-number">95</span> Die Sätze, die dies Weltbild beschreiben, könnte man mythologische nennen. Und ihre Rolle ist ähnlich der von Spielregeln, & das Spiel kann man auch rein praktisch, ohne ausgesprochene Regeln lernen.
 
 ### [Ms-174](/ms-174/#21v.3) <span class="fac">[21v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/21v.webp)</span>
 
-<span class="series-number">96</span> Man könnte sich vorstellen, daß gewisse Sätze von der Form der Erfahrungssätze _gefroren_ wären & als Leitung für die nicht gefrorenen, flüssigen Erfahrungssätze funktionierten; & daß sich dies Verhältnis mit der Zeit änderte, indem flüssige Sätze erstarrten & feste flüssig würden.
+<span class="series-number">96</span> Man könnte sich vorstellen, daß gewisse Sätze von der Form der Erfahrungssätze erstarrt wären & als Leitung für die nicht erstarrten, flüssigen Erfahrungssätze funktionierten; & daß sich dies Verhältnis mit der Zeit änderte, indem flüssige Sätze erstarrten & gefrorene flüssig würden.
 
 ### [Ms-174](/ms-174/#21v.4+22r.1) <span class="fac">[21v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/21v.webp),[22r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/22r.webp)</span>
 
-<span class="series-number">97</span> Die Mythologie kann wieder in Fluß geraten, das Flußbett der Gedanken sich verschieben. Aber ich unterscheide zwischen der Bewegung des Wassers im Flußbett & der Verschiebung dieses; obwohl es eine scharfe Trennung der beiden nicht gibt.
+<span class="series-number">97</span> Die Mythologie kann wieder in Fluß geraten, das Flußbett der Gedanken sich verschieben. Aber ich unterscheide zwischen dem Strömen des Wassers im Flußbett & der Verschiebung dieses; obwohl es eine scharfe Trennung der beiden nicht gibt.
 
 ### [Ms-174](/ms-174/#22r.2) <span class="fac">[22r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/22r.webp)</span>
 
@@ -426,7 +426,7 @@ Z.B. der Satz, daß M. sein ganzes Leben in geringer Entfernung von der Erde ver
 
 ### [Ms-174](/ms-174/#22v.1) <span class="fac">[22v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/22v.webp)</span>
 
-<span class="series-number">100</span> Die Sätze, von denen M. sagt, er wisse sie, sind solche, die, beiläufig gesprochen, wir Alle wissen, wenn er sie weiß.
+<span class="series-number">100</span> Die Wahrheiten, von denen M. sagt, er wisse sie, sind solche, die, beiläufig gesprochen, wir Alle wissen, wenn er sie weiß.
 
 ### [Ms-174](/ms-174/#22v.2) <span class="fac">[22v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/22v.webp)</span>
 
@@ -434,11 +434,11 @@ Z.B. der Satz, daß M. sein ganzes Leben in geringer Entfernung von der Erde ver
 
 ### [Ms-174](/ms-174/#22v.3) <span class="fac">[22v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/22v.webp)</span>
 
-<span class="series-number">102</span> Könnte ich nicht glauben, daß ich einmal, ohne es zu wissen, etwa im bewußtlosen Zustand, weit von der Erde entfernt war, ja, daß Andre dies wissen, es mir aber nicht sagen? Aber dies würde gar nicht zu meinen übrigen Überzeugungen passen. Nicht, als ob ich das System dieser Überzeugungen beschreiben könnte. Aber meine Überzeugungen bilden ein System, <span class="doubt">ein Gebäude</span>.
+<span class="series-number">102</span> Könnte ich nicht glauben, daß ich einmal, ohne es zu wissen, etwa im bewußtlosen Zustand, weit von der Erde entfernt war, ja, daß Andre dies wissen, es mir aber nicht sagen? Aber dies würde gar nicht in meine übrigen Überzeugungen passen. Nicht, als ob ich das System dieser Überzeugungen beschreiben könnte. Aber meine Überzeugungen bilden ein System, <span class="doubt">ein Gebäude</span>.
 
 ### [Ms-174](/ms-174/#22v.4+23r.1) <span class="fac">[22v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/22v.webp),[23r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/23r.webp)</span>
 
-<span class="series-number">103</span> Und wenn ich nun sage “Es ist meine unerschütterliche Überzeugung, daß etc.”, so heißt das in unserm Falle auch, daß ich nicht bewußt durch bestimmte Gedankengänge zu der Überzeugung gelangt bin, sondern, daß sie solchermaßen in allen meinen _Fragen & Antworten_ verankert ist, daß ich nicht an sie rühren kann.
+<span class="series-number">103</span> Und wenn ich nun sage “Es ist meine unerschütterliche Überzeugung, daß etc.”, so heißt das in unserm Falle auch, daß ich nicht bewußt durch bestimmte Evidenz zu der Überzeugung gelangt bin, sondern, daß sie solchermaßen in allen meinen _Fragen & Antworten_ verankert ist, daß ich nicht an sie rühren kann.
 
 ### [Ms-174](/ms-174/#23r.2) <span class="fac">[23r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/23r.webp)</span>
 
@@ -446,11 +446,11 @@ Z.B. der Satz, daß M. sein ganzes Leben in geringer Entfernung von der Erde ver
 
 ### [Ms-174](/ms-174/#23r.3+23v.1) <span class="fac">[23r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/23r.webp),[23v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/23v.webp)</span>
 
-<span class="series-number">105</span> Alle _Prüfung_ geschieht schon innerhalb eines Systems. Und zwar ist dies System nicht ein mehr oder weniger willkürlicher & zweifelhafter Ausgangspunkt aller unsrer Argumente, sondern er gehört zum Wesen dessen, was wir ein Argument nennen. Das System ist nicht sosehr der Ausgangspunkt, als das Lebenselement der Argumente
+<span class="series-number">105</span> Alle Prüfung, alles Bekräften & Entkräften einer Annahme geschieht schon innerhalb eines Systems. Und zwar ist dies System nicht arbiträr, sondern er gehört zum Wesen dessen, was wir ein Argument nennen. Das System ist nicht sosehr der Ausgangspunkt, als das Lebenselement der Argumente
 
 ### [Ms-174](/ms-174/#23v.2+24r.1) <span class="fac">[23v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/23v.webp),[24r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/24r.webp)</span>
 
-<span class="series-number">106</span> Ein Erwachsener hätte einem Kind erzählt, er wäre auf dem Mond gewesen. Das Kind erzählt mir das & ich sage, es sei nur ein Scherz gewesen, jener sei nicht auf dem Mond gewesen; niemand sei auf dem Mond gewesen; der Mond sei weit, weit von uns entfernt & man könne nicht hinaufsteigen oder hinfliegen. – Wenn nun das Kind darauf beharrte: es gebe vielleicht doch eine Art wie man hinkommen könne & sie sei mir nur nicht bekannt, etc. – was könnte ich erwidern? Was könnte ich Erwachsenen eines Volksstamms erwidern, die glauben Leute kämen manchmal auf den Mond (vielleicht deuten sie ihre Träume so) & die allerdings zugeben, man könnte nicht mit gewöhnlichen Mitteln hinaufsteigen oder hinfliegen? – Ein Kind wird aber für gewöhnlich nicht an so einem Glauben festhalten & bald von dem überzeugt werden, was wir ihm im Ernst sagen.
+<span class="series-number">106</span> Ein Erwachsener hätte einem Kind erzählt, er wäre auf dem Mond gewesen. Das Kind erzählt mir das & ich sage, es sei nur ein Scherz gewesen, so & so sei nicht auf dem Mond gewesen; niemand sei auf dem Mond gewesen; der Mond sei weit, weit von uns entfernt & man könne nicht hinaufsteigen oder hinfliegen. – Wenn nun das Kind darauf beharrte: es gebe vielleicht doch eine Art wie man hinkommen kann & sie sei mir nur nicht bekannt, etc. – was könnte ich erwidern? Was könnte ich Erwachsenen eines Volksstamms erwidern, die glauben Leute kämen manchmal auf den Mond (vielleicht deuten sie ihre Träume so) & die allerdings zugeben, man könnte nicht mit gewöhnlichen Mitteln hinaufsteigen oder hinfliegen? – Ein Kind wird aber für gewöhnlich nicht an so einem Glauben festhalten & bald von dem überzeugt werden, was wir es lehren.
 
 ### [Ms-174](/ms-174/#24r.2) <span class="fac">[24r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/24r.webp)</span>
 
@@ -458,7 +458,7 @@ Z.B. der Satz, daß M. sein ganzes Leben in geringer Entfernung von der Erde ver
 
 ### [Ms-174](/ms-174/#24r.3+24v.1) <span class="fac">[24r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/24r.webp),[24v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/24v.webp)</span>
 
-<span class="series-number">108</span> “Aber gibt es denn da keine objektive Wahrheit? Ist es nicht wahr, oder aber falsch, daß Einer auf dem Mond war?” Wenn wir in unserm System denken, so ist es gewiß, daß kein Mensch je auf dem Mond war. Nicht nur ist uns soetwas nie im Ernst von vernünftigen Leuten berichtet worden, sondern unser ganzes System der Physik verbietet uns es zu glauben. Denn diese verlangt Antworten auf die Fragen: “Wie hat er die Schwerkraft überwunden?”, “Wie konnte er ohne Atmosphäre leben?” & tausend andere, die nicht zu beantworten wären. Wie aber wenn uns statt allen diesen Antworten entgegnet würde: Wir wissen nicht, _wie_ man auf den Mond kommt, aber die dorthin kommen, erkennen sofort, daß sie dort sind; & auch Du kannst ja nicht alles erklären. Von Einem, der dies sagte, würden wir uns geistig sehr entfernt fühlen.
+<span class="series-number">108</span> “Aber gibt es denn da keine objektive Wahrheit? Ist es nicht wahr, oder aber falsch, daß jemand auf dem Mond war?” Wenn wir in unserm System denken, so ist es gewiß, daß kein Mensch je auf dem Mond war. Nicht nur ist uns soetwas nie im Ernst von vernünftigen Leuten berichtet worden, sondern unser ganzes System der Physik verbietet uns dies zu glauben. Denn diese verlangt Antworten auf die Fragen: “Wie hat er die Schwerkraft überwunden?”, “Wie konnte er ohne Atmosphäre leben?” & tausend andere, die nicht zu beantworten wären. Wie aber wenn uns statt allen diesen Antworten entgegnet würde: Wir wissen nicht, _wie_ man auf den Mond kommt, aber die dorthin kommen, erkennen sofort, daß sie dort sind; & auch Du kannst ja nicht alles erklären. Von Einem, der dies sagte, würden wir uns geistig sehr entfernt fühlen.
 
 ### [Ms-174](/ms-174/#24v.2) <span class="fac">[24v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/24v.webp)</span>
 
@@ -472,15 +472,15 @@ Z.B. der Satz, daß M. sein ganzes Leben in geringer Entfernung von der Erde ver
 
 <span class="series-number">111</span> “Ich _weiß_, daß ich nie auf dem Mond war.” – das klingt ganz anders unter den tatsächlichen Umständen, als es klänge, wenn manche Menschen auf dem Mond gewesen wären & vielleicht mancher, ohne es selbst zu wissen. In _diesem_ Fall könnte man Gründe für dies Wissen angeben. Ist hier nicht ein ähnliches Verhältnis, wie zwischen der allgemeinen Regel des Multiplizierens & gewissen ausgeführten Multiplikationen?
 
-Ich will sagen: Daß ich nicht auf dem Mond gewesen bin, steht für mich _ebenso_ fest wie irgend welche Gründe dafür feststehen können.
+Ich will sagen: Daß ich nicht auf dem Mond gewesen bin, steht für mich _ebenso_ fest wie irgend eine Begründung dafür feststehen kann.
 
 ### [Ms-174](/ms-174/#25v.2) <span class="fac">[25v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/25v.webp)</span>
 
-<span class="series-number">112</span> Und ist es nicht das, was M. sagen will, wenn er sagt er _wisse_ alle jene Dinge? – Aber handelt sich's wirklich darum, daß er's weiß, & nicht darum, daß gewisse dieser Sätze für uns feststehen müssen?
+<span class="series-number">112</span> Und ist es nicht das, was M. sagen will, wenn er sagt er _wisse_ alle jene Dinge? – Aber handelt sich's wirklich darum, daß er's weiß & nicht darum, daß gewisse dieser Sätze für uns feststehen müssen?
 
 ### [Ms-174](/ms-174/#25v.3) <span class="fac">[25v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/25v.webp)</span>
 
-<span class="series-number">113</span> Wenn Einer uns Mathematik lehren will, wird er nicht damit anfangen, uns zu versichern, er _wisse_, daß a + b = b + a ist.
+<span class="series-number">113</span> Wenn Einer uns Mathematik lehren will, wäre es merkwürdig, wenn er damit anfinge zu versichern, er _wisse_, daß a + b = b + a ist.
 
 ### [Ms-174](/ms-174/#25v.4) <span class="fac">[25v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/25v.webp)</span>
 
@@ -496,7 +496,7 @@ Ich will sagen: Daß ich nicht auf dem Mond gewesen bin, steht für mich _ebenso
 
 ### [Ms-174](/ms-174/#26r.2) <span class="fac">[26r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/26r.webp)</span>
 
-<span class="series-number">117</span> Warum ist es mir nicht möglich, daran zu zweifeln, daß ich nicht auf dem Mond war? Und wie könnte ich versuchen es zu tun? Vor allem schiene mir die Annahme, vielleicht sei ich doch dort gewesen, _müßig_. Nichts würde daraus folgen, dadurch erklärt werden. Sie hinge mit nichts in meinem Leben zusammen. Wenn ich sage “Nichts spricht dafür & alles dagegen” so setzt dies schon ein Prinzip des Dafür- & Dagegen-sprechens voraus. D.h. ich muß sagen können was dafür _spräche_.
+<span class="series-number">117</span> Warum ist es mir nicht möglich, daran zu zweifeln, daß ich nie auf dem Mond war? Und wie könnte ich versuchen es zu tun? Vor allem schiene mir die Annahme, vielleicht sei ich doch dort gewesen, _müßig_. Nichts würde daraus folgen, dadurch erklärt werden. Sie hinge mit nichts in meinem Leben zusammen. Wenn ich sage “Nichts spricht dafür & alles dagegen” so setzt dies schon ein Prinzip des Dafür- & Dagegen-sprechens voraus. D.h. ich muß sagen können was dafür _spräche_.
 
 ### [Ms-174](/ms-174/#26r.3+26v.1) <span class="fac">[26r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/26r.webp),[26v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/26v.webp)</span>
 
@@ -528,7 +528,7 @@ Ich will sagen: Daß ich nicht auf dem Mond gewesen bin, steht für mich _ebenso
 
 ### [Ms-174](/ms-174/#27r.3) <span class="fac">[27r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/27r.webp)</span>
 
-<span class="series-number">125</span> Wenn mich ein Blinder fragte “Hast Du zwei Hände?”, so würde ich mich nicht durch Hinschauen <span class="doubt">davon</span> vergewissern. Ja ich weiß nicht, warum ich meinen Augen trauen sollte, wenn ich überhaupt dran zweifelte. Ja warum soll ich nicht meine _Augen_ damit prüfen, daß ich schaue ob ich beide Hände sehe? _Was_ ist _wodurch_ zu prüfen?! (Wer entscheidet darüber _was_ feststeht?) Und was bedeutet die Aussage, etwas stehe fest?
+<span class="series-number">125</span> Wenn mich ein Blinder fragte “Hast Du zwei Hände?”, so würde ich mich nicht durch Hinschauen <span class="doubt">davon</span> vergewissern. Ja ich weiß nicht, warum ich meinen Augen trauen sollte, wenn ich überhaupt dran zweifelte. Ja warum soll ich nicht meine _Augen_ damit prüfen, daß ich schaue ob ich beide Hände sehe? _Was_ ist _wodurch_ zu prüfen?! (Wer entscheidet darüber _was_ feststeht?) Und was bedeutet die Aussage, das & das stehe fest?
 
 ### [Ms-174](/ms-174/#27r.4+27v.1) <span class="fac">[27r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/27r.webp),[27v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/27v.webp)</span>
 
@@ -536,7 +536,7 @@ Ich will sagen: Daß ich nicht auf dem Mond gewesen bin, steht für mich _ebenso
 
 ### [Ms-174](/ms-174/#27v.2) <span class="fac">[27v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/27v.webp)</span>
 
-<span class="series-number">127</span> Denn wie weiß ich, daß Einer zweifelt? Wie weiß ich, daß er die Worte “Ich zweifle daran” so gebraucht wie ich?
+<span class="series-number">127</span> Denn wie weiß ich, daß Einer zweifelt? Wie weiß ich, daß er die Worte “Ich zweifle daran” in der Bedeutung gebraucht wie ich?
 
 ### [Ms-174](/ms-174/#27v.3) <span class="fac">[27v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/27v.webp)</span>
 
@@ -548,7 +548,7 @@ Ich will sagen: Daß ich nicht auf dem Mond gewesen bin, steht für mich _ebenso
 
 ### [Ms-174](/ms-174/#27v.5+28r.1) <span class="fac">[27v\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/27v.webp),[28r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/28r.webp)</span>
 
-<span class="series-number">130</span> Aber ist es nicht die Erfahrung, die uns lehrt _so_ zu urteilen, d.h., daß es richtig ist so zu urteilen? Aber wie _lehrt's_ uns die Erfahrung? _Wir_ mögen es aus ihr entnehmen, aber die Erfahrung zwingt uns dazu nicht. Ist sie der _Grund_, daß wir so urteilen (& nicht bloß die Ursache) so haben wir nicht wieder einen Grund dafür, dies als Grund anzusehen.
+<span class="series-number">130</span> Aber ist es nicht die Erfahrung, die uns lehrt _so_ zu urteilen, nämlich, daß es richtig ist so zu urteilen? Aber wie _lehrt's_ uns die Erfahrung? _Wir_ mögen es aus ihr entnehmen, aber die Erfahrung rät uns nicht, etwas aus ihr zu entnehmen. Ist sie der _Grund_, daß wir so urteilen (& nicht bloß die Ursache) so haben wir nicht wieder einen Grund dafür, dies als Grund zu betrachten.
 
 ### [Ms-174](/ms-174/#28r.2) <span class="fac">[28r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/28r.webp)</span>
 
@@ -564,11 +564,11 @@ Ich will sagen: Daß ich nicht auf dem Mond gewesen bin, steht für mich _ebenso
 
 ### [Ms-174](/ms-174/#28v.2+29r.1) <span class="fac">[28v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/28v.webp),[29r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/29r.webp)</span>
 
-<span class="series-number">134</span> Wenn ich ein Buch in eine Lade lege, so nehme ich nun an, es sei darin; es sei denn ‥‥․ “Die Erfahrung gibt mir immer recht. Es ist noch kein gut beglaubigter Fall vorgekommen, daß ein Buch (einfach) verschwunden wäre.” Es ist _oft_ vorgekommen, daß sich ein Buch nie mehr gefunden hat, obwohl wir sicher zu wissen glaubten, wo es war. – Aber die Erfahrung lehrt doch wirklich, daß ein Buch, z.B., nicht verschwindet. (Z.B. nicht nach & nach verdunstet.) – Aber ist es diese Erfahrung mit Büchern, etc., die uns <span class="doubt">annehmen</span> läßt, das Buch sei nicht verschwunden? Nun, angenommen, wir fänden, daß unter bestimmten neuen Umständen Bücher verschwänden – würden wir nicht unsre <span class="doubt">Annahme</span> ändern? Kann man die Wirkung der Erfahrung auf unser System von <span class="doubt">Annahmen</span> leugnen?
+<span class="series-number">134</span> Wenn ich ein Buch in eine Lade lege, so nehme ich nun an, es sei darin – – es sei denn ‥‥․ “Die Erfahrung gibt mir immer recht. Es ist noch kein gut beglaubigter Fall vorgekommen, daß ein Buch (einfach) verschwunden wäre.” Es ist _oft_ vorgekommen, daß sich ein Buch nie mehr gefunden hat, & wir sicher zu wissen glaubten, wo es war. – Aber die Erfahrung lehrt doch wirklich, daß ein Buch, z.B., nicht verschwindet. (Z.B. nicht nach & nach verdunstet.) – Aber ist es diese Erfahrung mit Büchern, etc., die uns <span class="doubt">annehmen</span> läßt, das Buch sei nicht verschwunden? Nun, angenommen, wir fänden, daß unter bestimmten neuen Umständen Bücher verschwänden – würden wir nicht unsre <span class="doubt">Annahme</span> ändern? Kann man die Wirkung der Erfahrung auf unser System von <span class="doubt">Annahmen</span> leugnen?
 
 ### [Ms-174](/ms-174/#29r.2) <span class="fac">[29r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/29r.webp)</span>
 
-<span class="series-number">135</span> Aber folgen wir nicht einfach dem Prinzip, daß, was _immer_ geschehen ist, auch wieder geschehen wird (oder etwas ähnlichem)? – Was heißt es, diesem Prinzip folgen? Bringen wir es wirklich in unser Raisonnement? oder ist es nur das _Naturgesetz_, dem scheinbar unser Schließen folgt? Das letztere mag es sein. Das erste ist es nicht.
+<span class="series-number">135</span> Aber folgen wir nicht einfach dem Prinzip, daß, was _immer_ geschehen ist, auch wieder geschehen wird (oder etwas ähnlichem)? – Was heißt es, diesem Prinzip folgen? Ist es ein Teil unserer Überlegung? oder ist es nur das _Naturgesetz_, dem scheinbar unser Schließen folgt? Das letztere mag es sein. Ein Glied in unsrer Überlegung ist es nicht.
 
 ### [Ms-174](/ms-174/#29r.3+29v.1) <span class="fac">[29r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/29r.webp),[29v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/29v.webp)</span>
 
@@ -576,11 +576,11 @@ Ich will sagen: Daß ich nicht auf dem Mond gewesen bin, steht für mich _ebenso
 
 ### [Ms-174](/ms-174/#29v.2) <span class="fac">[29v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/29v.webp)</span>
 
-<span class="series-number">137</span> Auch wenn der Glaubwürdigste mich versichert, er _wisse_, es sei so & so, so kann dies allein mich nicht davon überzeugen, daß er es weiß. Nur, daß er es zu wissen glaubt. Darum kann Moores Versicherung, er wisse ‥‥․, uns nicht interessieren. Die Sätze aber, welche Moore als Beispiele solcher gewisser Wahrheiten aufzählt sind allerdings interessant. Nicht weil jemand ihre Wahrheit weiß, oder sie zu wissen glaubt, sondern weil sie alle im System unsrer empirischen Urteile eine _ähnliche_ Rolle spielen.
+<span class="series-number">137</span> Auch wenn der Glaubwürdigste mich versichert, er _wisse_, es sei so & so, so kann dies allein mich nicht davon überzeugen, daß er es weiß. Nur, daß er es zu wissen glaubt. Darum kann Moores Versicherung, er wisse ‥‥․, uns nicht interessieren. Die Sätze jedoch, welche Moore als Beispiele solcher gewisser Wahrheiten aufzählt sind allerdings interessant. Nicht weil jemand ihre Wahrheit weiß, oder sie zu wissen glaubt, sondern weil sie alle im System unsrer empirischen Urteile eine _ähnliche_ Rolle spielen.
 
 ### [Ms-174](/ms-174/#29v.3+30r.1) <span class="fac">[29v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/29v.webp),[30r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/30r.webp)</span>
 
-<span class="series-number">138</span> Z.B. gelangen wir zu keinem von ihnen durch eine Untersuchung. Es gibt z.B. historische Untersuchungen, & Untersuchungen über die Gestalt, & auch (über) das Alter der Erde, aber nicht darüber, ob die Erde in den letzten 100 Jahren existiert habe. Freilich, viele von uns hören Berichte über diesen Zeitraum von ihren Eltern & Großeltern; aber können sich die nicht irren? – “Unsinn” wird man sagen, “Wie sollen sich denn alle diese Menschen irren!”. Aber ist das ein Argument? Ist es nicht einfach die Zurückweisung einer Idee? & etwa eine Begriffsbestimmung? denn rede ich hier von einem möglichen Irrtum, so ändert das die Rolle die “Irrtum” & “Wahrheit” in unserm Leben spielen.
+<span class="series-number">138</span> Z.B. gelangen wir zu keinem von ihnen durch eine Untersuchung. Es gibt z.B. historische Untersuchungen, & Untersuchungen über die Gestalt, & auch (über) das Alter der Erde, aber nicht darüber, ob die Erde in den letzten 100 Jahren existiert habe. Freilich, viele von uns haben Nachricht über diesen Zeitraum von ihren Eltern & Großeltern; aber können sich die nicht irren? – “Unsinn” wird man sagen, “Wie sollen sich denn alle diese Menschen irren!”. Aber ist das ein Argument? Ist es nicht einfach die Zurückweisung einer Idee? & etwa eine Begriffsbestimmung? denn rede ich hier von einem möglichen Irrtum, so ändert das die Rolle die “Irrtum” & “Wahrheit” in unserm Leben spielen.
 
 ### [Ms-174](/ms-174/#30r.2+30v.1) <span class="fac">[30r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/30r.webp),[30v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/30v.webp)</span>
 
@@ -628,15 +628,15 @@ Ich will sagen: Daß ich nicht auf dem Mond gewesen bin, steht für mich _ebenso
 
 ### [Ms-174](/ms-174/#32v.3) <span class="fac">[32v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/32v.webp)</span>
 
-<span class="series-number">150</span> Wie beurteilt Einer, welches seine rechte & welches seine linke Hand ist? Wie weiß ich, daß mein Urteil mit dem der Andern übereinstimmen wird? (Wie weiß ich daß diese Farbe Blau ist?) Wenn ich hier _mir_ nicht traue, warum soll ich dem Urteil der Andern trauen? Gibt es ein Warum? Muß ich nicht irgendwo anfangen zu trauen? D.h. ich muß irgendwo mit dem Nicht-Zweifeln anfangen; & das ist nicht, sozusagen, vorschnell aber verzeihlich; sondern es gehört zum Urteilen.
+<span class="series-number">150</span> Wie beurteilt Einer, welches seine rechte & welches seine linke Hand ist? Wie weiß ich, daß mein Urteil mit dem der Andern übereinstimmen wird? (Wie weiß ich daß diese Farbe “Blau” heißt?) Wenn ich hier _mir_ nicht traue, warum soll ich dem Urteil der Andern trauen? Gibt es ein Warum? Muß ich nicht irgendwo anfangen zu trauen? D.h. ich muß irgendwo mit dem Nicht-Zweifeln anfangen; & das ist nicht, sozusagen, vorschnell aber verzeihlich; sondern es gehört zum Urteilen.
 
 ### [Ms-174](/ms-174/#33r.1) <span class="fac">[33r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/33r.webp)</span>
 
-<span class="series-number">151</span> Ich möchte sagen: M. _weiß_ die Dinge nicht, die er zu wissen behauptet, aber sie stehen für ihn fest, so wie auch für mich; sie als feststehend zu betrachten gehört zur _Methode_ unseres Zweifelns, & Untersuchens.
+<span class="series-number">151</span> Ich möchte sagen: M. _weiß_ nicht, was er zu wissen behauptet, aber es steht für ihn fest, so wie auch für mich; es als feststehend zu betrachten gehört zur _Methode_ unseres Zweifelns, & Untersuchens.
 
 ### [Ms-174](/ms-174/#33r.2) <span class="fac">[33r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/33r.webp)</span>
 
-<span class="series-number">152</span> Die Sätze, die für mich feststehen, lerne ich nicht ausdrücklich. Ich kann sie nachträglich _finden_ wie die Rotationsachse eines sich drehenden Körpers. Diese Achse steht nicht fest in dem Sinne, daß sie festgehalten wird, aber die Bewegung um sie herum bestimmt sie als unbewegt.
+<span class="series-number">152</span> Die Sätze, die für mich feststehen, lerne ich nicht ausdrücklich. Ich kann sie nachträglich _finden_ wie die Rotationsachse eines sich drehenden Körpers. Diese Achse steht nicht fest in dem Sinne, daß sie festgehalten wird, aber die Bewegung um sie herum bestimmt sie zur Unbeweglichkeit.
 
 ### [Ms-174](/ms-174/#33r.3+33v.1) <span class="fac">[33r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/33r.webp),[33v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/33v.webp)</span>
 
@@ -672,7 +672,7 @@ Ich will sagen: Daß ich nicht auf dem Mond gewesen bin, steht für mich _ebenso
 
 ### [Ms-174](/ms-174/#34v.3) <span class="fac">[34v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/34v.webp)</span>
 
-<span class="series-number">161</span> Ich habe eine Unmenge gelernt & es auf die Autorität von Menschen angenommen, & dann vieles durch eigene Erfahrung bestätigt, oder entkräftet gefunden.
+<span class="series-number">161</span> Ich habe eine Unmenge gelernt & es auf die Autorität von Menschen angenommen, & dann manches durch eigene Erfahrung bestätigt, oder entkräftet gefunden.
 
 ### [Ms-174](/ms-174/#35r.1) <span class="fac">[35r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/35r.webp)</span>
 
@@ -696,7 +696,7 @@ Ich will sagen: Daß ich nicht auf dem Mond gewesen bin, steht für mich _ebenso
 
 ### [Ms-174](/ms-174/#35v.5+36r.1) <span class="fac">[35v\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/35v.webp),[36r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/36r.webp)</span>
 
-<span class="series-number">167</span> Daß unsre Erfahrungsaussagen nicht alle gleichen Status haben, ist klar, da man so einen Satz festlegen & ihn vom Erfahrungssatz zu einer Regel der Beschreibung machen kann. Denk an chemische Untersuchungen. Lavoisier macht Experimente mit Stoffen in seinem Laboratorium & schließt nun, daß bei der Verbrennung dies & jenes geschehe. Er sagt nicht, daß es ja ein andermal anders zugehen könne. Er ergreift ein bestimmtes Weltbild, ja er hat es natürlich nicht erfunden, sondern als Kind gelernt. Ich sage Weltbild & nicht Hypothese, weil es die selbstverständliche Grundlage seiner Forschung ist & als solche auch nicht ausgesprochen wird.
+<span class="series-number">167</span> Daß unsre Erfahrungsaussagen nicht alle gleichen Status haben, ist klar, da man so einen Satz festlegen & ihn vom Erfahrungssatz zu einer Norm der Beschreibung machen kann. Denk an chemische Untersuchungen. Lavoisier macht Experimente mit Stoffen in seinem Laboratorium & schließt nun, daß bei der Verbrennung dies & jenes geschehe. Er sagt nicht, daß es ja ein andermal anders zugehen könne. Er ergreift ein bestimmtes Weltbild, ja er hat es natürlich nicht erfunden, sondern als Kind gelernt. Ich sage Weltbild & nicht Hypothese, weil es die selbstverständliche Grundlage seiner Forschung ist & als solche auch nicht ausgesprochen wird.
 
 ### [Ms-174](/ms-174/#36r.2) <span class="fac">[36r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/36r.webp)</span>
 
@@ -704,7 +704,7 @@ Ich will sagen: Daß ich nicht auf dem Mond gewesen bin, steht für mich _ebenso
 
 ### [Ms-174](/ms-174/#36v.1) <span class="fac">[36v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/36v.webp)</span>
 
-<span class="series-number">169</span> Man könnte meinen es gäbe Sätze welche aussprechen, daß die Chemie _möglich_ ist. Und das wären Sätze einer Naturwissenschaft. Denn worauf sollen sie sich stützen, wenn nicht auf Erfahrung?
+<span class="series-number">169</span> Man könnte meinen es gäbe Sätze welche aussprechen, daß eine Chemie _möglich_ ist. Und das wären Sätze einer Naturwissenschaft. Denn worauf sollen sie sich stützen, wenn nicht auf Erfahrung?
 
 ### [Ms-174](/ms-174/#36v.2) <span class="fac">[36v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/36v.webp)</span>
 
@@ -740,7 +740,7 @@ Ich will sagen: Daß ich nicht auf dem Mond gewesen bin, steht für mich _ebenso
 
 ### [Ms-174](/ms-174/#37v.6+38r.1) <span class="fac">[37v\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/37v.webp),[38r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/38r.webp)</span>
 
-<span class="series-number">178</span> Der falsche Gebrauch, den M. von dem Satz “Ich weiß‥‥” macht, liegt darin, daß er ihn als eine Äußerung betrachtet, die so wenig anzuzweifeln ist wie etwa “Ich habe Schmerzen”. Und da aus “Ich weiß, daß es so ist” folgt “Es ist so”, so kann also auch dies nicht angezweifelt werden.
+<span class="series-number">178</span> Der falsche Gebrauch, den M. von dem Satz “Ich weiß‥‥” macht, liegt darin, daß er ihn als eine Äußerung betrachtet, die so wenig anzuzweifeln ist wie etwa “Ich glaube, daß …”. Und da aus “Ich weiß, daß es so ist” folgt “Es ist so”, so kann also auch dies nicht angezweifelt werden.
 
 ### [Ms-174](/ms-174/#38r.2) <span class="fac">[38r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/38r.webp)</span>
 
@@ -756,7 +756,7 @@ Ich will sagen: Daß ich nicht auf dem Mond gewesen bin, steht für mich _ebenso
 
 ### [Ms-174](/ms-174/#38r.5+38v.1) <span class="fac">[38r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/38r.webp),[38v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/38v.webp)</span>
 
-<span class="series-number">182</span> Die primitivere Vorstellung ist, daß die Erde _nie_ einen Anfang genommen hat. Kein Kind hat Grund sich zu fragen wie lange es die _Erde_ schon gegeben hat, weil aller Wandel _auf_ ihr vorsichgeht. Wenn das was man die Erde nennt, wirklich einmal entstanden ist, was schwer genug vorzustellen ist, so nimmt man den Anfang natürlich in unvordenklicher Zeit an.
+<span class="series-number">182</span> Die primitivere Vorstellung ist, daß die Erde _nie_ einen Anfang genommen hat. Kein Kind hat Grund sich zu fragen wie lange es die _Erde_ schon gegeben hat, weil aller Wandel _auf_ ihr vorsichgeht. Wenn das was man die Erde nennt, wirklich einmal geworden ist, was schwer genug vorzustellen ist, so nimmt man den Anfang natürlich in unvordenklicher Zeit an.
 
 ### [Ms-174](/ms-174/#38v.2) <span class="fac">[38v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/38v.webp)</span>
 
@@ -772,7 +772,7 @@ Ich will sagen: Daß ich nicht auf dem Mond gewesen bin, steht für mich _ebenso
 
 ### [Ms-174](/ms-174/#39r.2) <span class="fac">[39r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/39r.webp)</span>
 
-<span class="series-number">186</span> “Ich könnte annehmen, daß Napoleon nie existiert hat & eine Fabel ist, aber nicht, daß die _Erde_ vor 180 Jahren nicht existiert hat.”
+<span class="series-number">186</span> “Ich könnte annehmen, daß Napoleon nie existiert hat & eine Erfindung ist, aber nicht, daß die _Erde_ vor 180 Jahren nicht existiert hat.”
 
 ### [Ms-174](/ms-174/#39r.3) <span class="fac">[39r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/39r.webp)</span>
 
@@ -800,11 +800,11 @@ Ich will sagen: Daß ich nicht auf dem Mond gewesen bin, steht für mich _ebenso
 
 ### [Ms-175](/ms-175/#1r.1) <span class="fac">[1r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/1r.webp)</span>
 
-<span class="series-number">193</span> Was heißt es, die Wahrheit eines Satzes sei _gewiß_?
+<span class="series-number">193</span> Was heißt es: die Wahrheit eines Satzes sei _gewiß_?
 
 ### [Ms-175](/ms-175/#1r.2+1r.3+1v.1) <span class="fac">[1r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/1r.webp),[1r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/1r.webp),[1v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/1v.webp)</span>
 
-<span class="series-number">194</span> Mit dem Wort “gewiß” drücken wir die vollkommene Überzeugung, die Abwesenheit jedes Zweifels aus, & wir suchen damit den Andern zu überzeugen. Das ist _subjektive_ Gewißheit. Wann aber ist etwas objektiv gewiß? – Wenn ein Irrtum nicht möglich ist. Aber was für eine Möglichkeit ist das. Muß der Irrtum nicht _logisch_ ausgeschlossen sein?
+<span class="series-number">194</span> Mit dem Wort “gewiß” drücken wir die völlige Überzeugung, die Abwesenheit jedes Zweifels aus, & wir suchen damit den Andern zu überreden. Das ist _subjektive_ Gewißheit. Wann aber ist etwas objektiv gewiß? – Wenn ein Irrtum nicht möglich ist. Aber was für eine Möglichkeit ist das. Muß der Irrtum nicht _logisch_ ausgeschlossen sein?
 
 ### [Ms-175](/ms-175/#1r.2+1r.3+1v.1.2) <span class="fac">[1r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/1r.webp),[1r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/1r.webp),[1v\[1\].2](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/1v.webp)</span>
 
@@ -812,11 +812,11 @@ Ich will sagen: Daß ich nicht auf dem Mond gewesen bin, steht für mich _ebenso
 
 ### [Ms-175](/ms-175/#1v.3+2r.1) <span class="fac">[1v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/1v.webp),[2r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/2r.webp)</span>
 
-<span class="series-number">196</span> Sichere Evidenz ist die, die wir als unbedingt sicher _annehmen_, nach der wir mit Sicherheit ohne Zweifel _handeln_. Was wir “Irrtum” nennen, spielt eine ganz bestimmte Rolle in unsern Sprachspielen, & was wir als sichere Evidenz betrachten, auch.
+<span class="series-number">196</span> Sichere Evidenz ist die, die wir als unbedingt sicher _annehmen_, nach der wir mit Sicherheit ohne Zweifel _handeln_. Was wir “Irrtum” nennen, spielt eine ganz spezielle Rolle in unsern Sprachspielen, & was wir als sichere Evidenz betrachten, auch.
 
 ### [Ms-175](/ms-175/#2r.2) <span class="fac">[2r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/2r.webp)</span>
 
-<span class="series-number">197</span> Falsch aber wäre es, zu sagen, wir betrachten etwas als sichere Evidenz, weil es gewiß wahr ist.
+<span class="series-number">197</span> Unsinn aber wäre es, zu sagen, wir betrachten etwas als sichere Evidenz, weil es gewiß wahr ist.
 
 ### [Ms-175](/ms-175/#2r.3+2v.1) <span class="fac">[2r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/2r.webp),[2v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/2v.webp)</span>
 
@@ -828,11 +828,11 @@ Ich will sagen: Daß ich nicht auf dem Mond gewesen bin, steht für mich _ebenso
 
 ### [Ms-175](/ms-175/#2v.3+3r.1) <span class="fac">[2v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/2v.webp),[3r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/3r.webp)</span>
 
-<span class="series-number">200</span> “Der Satz ist wahr oder falsch” heißt eigentlich nur, es müsse eine Entscheidung für oder gegen ihn möglich sein. Aber das sagt nicht, aus welchem Grunde man sich für oder gegen ihn entscheidet.
+<span class="series-number">200</span> “Der Satz ist wahr oder falsch” heißt eigentlich nur, es müsse eine Entscheidung für & gegen ihn möglich sein. Aber das sagt nicht, wie der Grund zu so einer Entscheidung ausschaut.
 
 ### [Ms-175](/ms-175/#3r.2) <span class="fac">[3r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/3r.webp)</span>
 
-<span class="series-number">201</span> Denk, jemand fragte: “Ist es wirklich richtig daß wir uns auf die Evidenz unsres Gedächtnisses (oder unsrer Sinne) verlassen wie wir es tun?”
+<span class="series-number">201</span> Denk, jemand fragte: “Haben wir recht, uns auf unsre Sinne & unser Gedächtnis zu verlassen, wie wir's tun?”
 
 ### [Ms-175](/ms-175/#3v.1) <span class="fac">[3v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/3v.webp)</span>
 
@@ -840,11 +840,11 @@ Ich will sagen: Daß ich nicht auf dem Mond gewesen bin, steht für mich _ebenso
 
 ### [Ms-175](/ms-175/#3v.2) <span class="fac">[3v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/3v.webp)</span> {.crossed}
 
-<span class="series-number">203</span> Was wir historische Evidenz nennen, deutet drauf hin, die Erde habe schon lange vor meiner Geburt existiert. Die entgegengesetzte Hypothese hat _keinerlei_ <span class="doubt">Bekräftigung</span>.
+<span class="series-number">203</span> Alles was wir als Evidenz betrachten, deutet drauf hin, die Erde habe schon lange vor meiner Geburt existiert. Die entgegengesetzte Hypothese hat _nichts_ für sich.
 
 ### [Ms-175](/ms-175/#3v.3+4r.1) <span class="fac">[3v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/3v.webp),[4r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/4r.webp)</span> {.crossed}
 
-Eine Hypothese, für welche alles, gegen welche nichts spricht, – ist sie dann objektiv wahr? Man kann sie so _nennen_. Aber stimmt sie _unbedingt_ mit den Tatsachen überein? Sie zeigt uns bestenfalls, was “übereinstimmen” heißt. Wir finden es schwierig, sie uns falsch vorzustellen aber auch schwierig, eine Anwendung von ihr zu machen. – – – Mit dieser Frage bewegst Du Dich schon im Kreise.
+Wenn nun alles _für_ eine Hypothese, nichts gegen sie spricht, – ist sie dann _gewiß_ wahr? Man kann sie so _nennen_. Aber stimmt sie gewiß mit der ‘Welt der Tatsachen’ überein? Sie zeigt uns bestenfalls, was “übereinstimmen” heißt. Wir finden es schwierig, sie uns falsch vorzustellen aber auch schwierig, eine Anwendung von ihr zu machen. – – – Mit dieser Frage bewegst Du Dich schon im Kreise.
 
 ### [Ms-175](/ms-175/#4v.1) <span class="fac">[4v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/4v.webp)</span>
 
@@ -852,7 +852,7 @@ Worin besteht denn diese Übereinstimmung, wenn nicht darin, daß, was in diesem
 
 ### [Ms-175](/ms-175/#4v.2+5r.1) <span class="fac">[4v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/4v.webp),[5r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/5r.webp)</span>
 
-<span class="series-number">204</span> Die Begründung aber, die Rechtfertigung der Evidenz kommt zu einem Ende; – das Ende aber ist nicht daß uns gewisse Sätze unmittelbar als wahr einleuchten, also eine Art _Sehen_ unsrerseits, sondern unser _Handeln_, welches am Grunde des Sprachspiels liegt.
+<span class="series-number">204</span> Die Begründung aber, die Rechtfertigung des Sprachspiels kommt zu einem Ende; – das Ende aber ist nicht daß uns gewisse Sätze unmittelbar als wahr einleuchten, also eine Art _Sehen_ unsrerseits, sondern unser _Handeln_, welches am Grunde des Sprachspiels liegt.
 
 ### [Ms-175](/ms-175/#5r.2) <span class="fac">[5r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/5r.webp)</span> {.crossed}
 
@@ -864,7 +864,7 @@ Worin besteht denn diese Übereinstimmung, wenn nicht darin, daß, was in diesem
 
 ### [Ms-175](/ms-175/#5v.2) <span class="fac">[5v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/5v.webp)</span>
 
-<span class="series-number">207</span> “Seltsamer Zufall, daß alle die Menschen in deren Kopf man geschaut hat, ein Gehirn hatten!”
+<span class="series-number">207</span> “Seltsamer Zufall, daß alle die Menschen deren Schädel man geöffnet hat, ein Gehirn hatten!”
 
 ### [Ms-175](/ms-175/#5v.3+6r.1) <span class="fac">[5v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/5v.webp),[6r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/6r.webp)</span>
 
@@ -872,7 +872,7 @@ Worin besteht denn diese Übereinstimmung, wenn nicht darin, daß, was in diesem
 
 ### [Ms-175](/ms-175/#6r.2) <span class="fac">[6r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/6r.webp)</span>
 
-<span class="series-number">209</span> Daß die Erde existiert, ist vielmehr ein Teil des ganzen _Bildes_, das die _Basis_ meines Glaubens bildet.
+<span class="series-number">209</span> Daß die Erde existiert, ist vielmehr ein Teil des ganzen _Bildes_, das den Ausgangspunkt meines Glaubens bildet.
 
 ### [Ms-175](/ms-175/#6r.3) <span class="fac">[6r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/6r.webp)</span>
 
@@ -880,15 +880,15 @@ Worin besteht denn diese Übereinstimmung, wenn nicht darin, daß, was in diesem
 
 ### [Ms-175](/ms-175/#6r.4+6v.1) <span class="fac">[6r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/6r.webp),[6v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/6v.webp)</span>
 
-Manches scheint uns festzustehen & es scheidet aus dem Verkehr aus. Es wird sozusagen auf ein totes Geleise geschoben.
+Manches scheint uns festzustehen & es scheidet aus dem Verkehr aus. Es wird sozusagen auf ein totes Geleise verschoben.
 
 ### [Ms-175](/ms-175/#6v.2+7r.1) <span class="fac">[6v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/6v.webp),[7r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/7r.webp)</span>
 
-<span class="series-number">211</span> Es ist nun die Form unsrer Betrachtungsweise & charakterisiert alle unsre Fragen & Forschungen. Es war vielleicht einmal umstritten. Vielleicht aber hat es seit unvordenklichen Zeiten zum _Gerüst_ aller unsrer Betrachtungen gehört. (Jeder Mensch hat Eltern.)
+<span class="series-number">211</span> Es gibt nun unsern Betrachtungen, unsern Forschungen ihre Form. Es war vielleicht einmal umstritten. Vielleicht aber hat es seit unvordenklichen Zeiten zum _Gerüst_ aller unsrer Betrachtungen gehört. (Jeder Mensch hat Eltern.)
 
 ### [Ms-175](/ms-175/#7r.2) <span class="fac">[7r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/7r.webp)</span>
 
-<span class="series-number">212</span> Wir betrachten z.B. eine Rechnung unter gewissen Umständen als genügend kontrolliert. Was gibt uns dazu ein Recht? Die Erfahrung? Könnte sie uns nicht täuschen? Wir müssen irgendwo mit dem Rechtfertigen enden & dann bleibt der Satz: daß wir _so_ rechnen.
+<span class="series-number">212</span> Wir betrachten z.B. eine Rechnung unter gewissen Umständen als hinlänglich kontrolliert. Was gibt uns dazu ein Recht? Die Erfahrung? Könnte sie uns nicht täuschen? Wir müssen irgendwo mit dem Rechtfertigen Schluß machen & dann bleibt der Satz: daß wir _so_ rechnen.
 
 ### [Ms-175](/ms-175/#7r.3+7v.1) <span class="fac">[7r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/7r.webp),[7v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/7v.webp)</span>
 
@@ -896,11 +896,11 @@ Manches scheint uns festzustehen & es scheidet aus dem Verkehr aus. Es wird sozu
 
 ### [Ms-175](/ms-175/#7v.2) <span class="fac">[7v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/7v.webp)</span>
 
-<span class="series-number">214</span> Was spricht dagegen daß dieser Tisch, wenn ihn niemand betrachtet, entweder verschwindet, oder seine Form & Farbe verändert, & nur wieder jemand wenn ihn ansieht, in seinen alten Zustand zurückkehrt? – “Wer wird aber auch so etwas annehmen!” – möchte man sagen.
+<span class="series-number">214</span> Was hindert mich anzunehmen daß dieser Tisch, wenn ihn niemand betrachtet, entweder verschwindet, oder seine Form & Farbe verändert, & nur wieder jemand wenn ihn ansieht, in seinen alten Zustand zurückkehrt? – “Wer wird aber auch so etwas annehmen!” – möchte man sagen.
 
 ### [Ms-175](/ms-175/#7v.3+8r.1) <span class="fac">[7v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/7v.webp),[8r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/8r.webp)</span>
 
-<span class="series-number">215</span> Hier zeigt sich, daß der Begriff der ‘Übereinstimmung mit der Wirklichkeit’ nicht recht klar ist.
+<span class="series-number">215</span> Hier sehen wir, daß die Idee von der ‘Übereinstimmung mit der Wirklichkeit’ keine klare Anwendung hat.
 
 ### [Ms-175](/ms-175/#8r.2) <span class="fac">[8r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/8r.webp)</span>
 
@@ -912,7 +912,7 @@ Manches scheint uns festzustehen & es scheidet aus dem Verkehr aus. Es wird sozu
 
 ### [Ms-175](/ms-175/#8v.2) <span class="fac">[8v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/8v.webp)</span>
 
-<span class="series-number">218</span> Kann ich für einen Augenblick glauben, ich sei je in der Stratosphäre gewesen? Nein. So _weiß_ ich das Gegenteil, – wie Moore?
+<span class="series-number">218</span> Kann ich für einen Augenblick glauben, ich sei einmal in der Stratosphäre gewesen? Nein. So _weiß_ ich das Gegenteil, – wie Moore?
 
 ### [Ms-175](/ms-175/#8v.3+9r.1) <span class="fac">[8v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/8v.webp),[9r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/9r.webp)</span>
 
@@ -944,7 +944,7 @@ Manches scheint uns festzustehen & es scheidet aus dem Verkehr aus. Es wird sozu
 
 ### [Ms-175](/ms-175/#10r.3) <span class="fac">[10r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/10r.webp)</span>
 
-<span class="series-number">226</span> Kann ich die Annahme, ich sei einmal auf dem Mond gewesen, überhaupt einer ernsten Betrachtung würdigen?
+<span class="series-number">226</span> Kann ich die Annahme, ich sei einmal auf dem Nordpol gewesen, überhaupt einer ernsten Betrachtung würdigen?
 
 ### [Ms-175](/ms-175/#10r.4) <span class="fac">[10r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/10r.webp)</span>
 
@@ -960,7 +960,7 @@ Manches scheint uns festzustehen & es scheidet aus dem Verkehr aus. Es wird sozu
 
 ### [Ms-175](/ms-175/#10v.3+11r.1) <span class="fac">[10v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/10v.webp),[11r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/11r.webp)</span>
 
-<span class="series-number">230</span> Wir fragen uns: Was machen wir mit einer Aussage “Ich _weiß_ …”? Denn uns handelt sich's nicht um Vorgänge oder Zustände des Geistes. Und _so_ muß man entscheiden, ob etwas ein Wissen ist, oder keines.
+<span class="series-number">230</span> Wir fragen uns: Was machen wir mit einer Aussage “Ich _weiß_ …”? Denn uns handelt sich's nicht um Vorgänge & Zustände im Geiste. Und _so_ muß man entscheiden, ob etwas ein Wissen ist, oder keines.
 
 ### [Ms-175](/ms-175/#11r.2) <span class="fac">[11r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/11r.webp)</span>
 
@@ -996,7 +996,7 @@ Müßte es ein sozusagen wissenschaftlicher Glaube sein? Könnte es kein mystisc
 
 ### [Ms-175](/ms-175/#14v.2+15r.1) <span class="fac">[14v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/14v.webp),[15r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/15r.webp)</span>
 
-<span class="series-number">238</span> Ich könnte also den der sagt die Erde habe vor seiner Geburt noch nicht existiert, weiter fragen um herauszufinden mit welchen meiner Meinungen er im Widerspruch ist. Und da _könnte_ es sein daß er meinen Grundanschauungen widerspricht. Und wäre es so, so müßte ich's dabei bewenden lassen. Ähnlich geht es wenn er sagt er sei einmal auf dem Mond gewesen.
+<span class="series-number">238</span> Ich könnte also den der sagt die Erde habe vor seiner Geburt noch nicht existiert, weiter fragen um herauszufinden mit welchen meiner Überzeugungen er im Widerspruch ist. Und da _könnte_ es sein daß er meinen Grundanschauungen widerspricht. Und wäre es so, so müßte ich's dabei bewenden lassen. Ähnlich geht es wenn er sagt er sei einmal auf dem Mond gewesen.
 
 ### [Ms-175](/ms-175/#15r.2+15v.1+16r.1) <span class="fac">[15r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/15r.webp),[15v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/15v.webp),[16r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/16r.webp)</span>
 
@@ -1018,7 +1018,7 @@ Müßte es ein sozusagen wissenschaftlicher Glaube sein? Könnte es kein mystisc
 
 ### [Ms-175](/ms-175/#17r.1) <span class="fac">[17r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/17r.webp)</span>
 
-<span class="series-number">243</span> “Ich weiß …” sagt man, wenn man bereit ist, zwingende Gründe zu geben. “Ich weiß” bezieht sich auf eine Möglichkeit des Deutens der Wahrheit. Ob Einer etwas weiß, läßt sich zeigen, angenommen, daß er davon überzeugt ist. Ist aber was er glaubt von solcher Art, daß, die Gründe, die er geben kann, nicht sicherer sind, als seine Behauptung, so kann er nicht sagen, er wisse, was er glaubt.
+<span class="series-number">243</span> “Ich weiß …” sagt man, wenn man bereit ist, zwingende Gründe zu geben. “Ich weiß” bezieht sich auf eine Methode des Deutens der Wahrheit. Ob Einer etwas weiß, läßt sich zeigen, angenommen, daß er davon überzeugt ist. Ist aber was er glaubt von solcher Art, daß, die Gründe, die er geben kann, nicht sicherer sind, als seine Behauptung, so kann er nicht sagen, er wisse, was er glaubt.
 
 ### [Ms-175](/ms-175/#17v.1) <span class="fac">[17v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/17v.webp)</span>
 
@@ -1026,13 +1026,13 @@ Müßte es ein sozusagen wissenschaftlicher Glaube sein? Könnte es kein mystisc
 
 ### [Ms-175](/ms-175/#17v.2+18r.1+18v.1) <span class="fac">[17v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/17v.webp),[18r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/18r.webp),[18v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/18v.webp)</span>
 
-<span class="series-number">245</span> Zu wem sagt Einer, er wisse etwas? Zu sich selbst, oder zu einem Andern. Wenn er's zu sich selbst sagt, wie unterscheidet es sich von der Feststellung er sei _gewiß_, es verhalte sich so? Es gibt keine subjektive Sicherheit, daß ich etwas weiß. Subjektiv ist die Gewißheit, aber nicht das Wissen. Wenn ich mir also sage “Ich weiß, daß ich zwei Hände habe” & das soll nicht nur meine subjektive Gewißheit zum Ausdruck bringen, so muß ich mir beweisen können, daß ich recht habe. Aber das kann ich nicht; denn daß ich zwei Hände habe ist nicht weniger gewiß, ehe ich sie angeschaut habe als nachher.
+<span class="series-number">245</span> Zu wem sagt Einer, er wisse etwas? Zu sich selbst, oder zu einem Andern. Wenn er's zu sich selbst sagt, wie unterscheidet es sich von der Feststellung er sei sicher, es verhalte sich so? Es gibt keine subjektive Sicherheit, daß ich etwas weiß. Subjektiv ist die Gewißheit, aber nicht das Wissen. Wenn ich mir also sage “Ich weiß, daß ich zwei Hände habe” & das soll nicht nur meine subjektive Gewißheit zum Ausdruck bringen, so muß ich mich davon überzeugen können, daß ich recht habe. Aber das kann ich nicht; denn daß ich zwei Hände habe ist nicht weniger gewiß, ehe ich sie angeschaut habe als nachher.
 
 Ich könnte aber sagen: “Daß ich zwei Hände habe ist ein unumstößlicher Glaube.” Das würde ausdrücken, ich sei nicht bereit, irgend etwas als Gegenbeweis dieses Satzes gelten zu lassen.
 
 ### [Ms-175](/ms-175/#18v.2) <span class="fac">[18v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/18v.webp)</span>
 
-<span class="series-number">246</span> “Hier bin ich auf einer Grundlage alles meines Wissens angelangt.” “Diese Stellung werde ich _halten_<span class="doubt">!</span>” Aber ist das nicht eben nur, weil ich davon vollkommen _überzeugt_ bin? – Wie ist das: ‘Vollkommen überzeugt sein’?
+<span class="series-number">246</span> “Hier bin ich auf einer Grundlage alles meines Glaubens angelangt.” “Diese Stellung werde ich _halten_<span class="doubt">!</span>” Aber ist das nicht eben nur, weil ich davon vollkommen _überzeugt_ bin? – Wie ist das: ‘Vollkommen überzeugt sein’?
 
 ### [Ms-175](/ms-175/#18v.3+19r.1) <span class="fac">[18v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/18v.webp),[19r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/19r.webp)</span>
 
@@ -1074,7 +1074,7 @@ Und von dieser Grundmauer könnte man beinahe sagen, sie werde vom ganzen Haus g
 
 ### [Ms-175](/ms-175/#20v.2+21r.1) <span class="fac">[20v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/20v.webp),[21r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/21r.webp)</span>
 
-<span class="series-number">255</span> Das Zweifeln hat gewisse charakteristische Äußerungen, aber sie sind für ihn nur unter gewissen Umständen charakteristisch. Wenn Einer sagte, er zweifle an der Existenz seiner Hände, sie immer wieder von allen Seiten betrachtete, sich zu überzeugen suchte, daß keine Spiegelung oder dergleichen vorläge, so wären wir nicht sicher, ob wir das ein Zweifeln nennen sollten. Wir könnten seine Handlungsweise als eine der zweifelnden ähnlichen beschreiben, aber sein Spiel wäre nicht das unsre.
+<span class="series-number">255</span> Der Zweifel hat gewisse charakteristische Äußerungen, aber sie sind für ihn nur unter gewissen Umständen charakteristisch. Wenn Einer sagte, er zweifle an der Existenz seiner Hände, sie immer wieder von allen Seiten betrachtete, sich zu überzeugen suchte, daß keine Spiegelung oder dergleichen vorläge, so wären wir nicht sicher, ob wir das ein Zweifeln nennen sollten. Wir könnten seine Handlungsweise als eine der zweifelnden ähnlichen beschreiben, aber sein Spiel wäre nicht das unsre.
 
 ### [Ms-175](/ms-175/#21r.2) <span class="fac">[21r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/21r.webp)</span>
 
@@ -1122,7 +1122,7 @@ Und von dieser Grundmauer könnte man beinahe sagen, sie werde vom ganzen Haus g
 
 ### [Ms-175](/ms-175/#24r.3) <span class="fac">[24r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/24r.webp)</span>
 
-<span class="series-number">267</span> “Ich habe nicht nur den visuellen Eindruck eines Baumes, sondern ich _weiß_, daß es ein Baum ist.”
+<span class="series-number">267</span> “Ich habe nicht nur den visuellen Eindruck eines Baumes, sondern ich _weiß_, daß das ein Baum ist.”
 
 ### [Ms-175](/ms-175/#24r.4+24v.1) <span class="fac">[24r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/24r.webp),[24v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/24v.webp)</span>
 
@@ -1130,7 +1130,7 @@ Und von dieser Grundmauer könnte man beinahe sagen, sie werde vom ganzen Haus g
 
 ### [Ms-175](/ms-175/#24v.2) <span class="fac">[24v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/24v.webp)</span>
 
-<span class="series-number">269</span> Bin ich gewisser, daß ich nie auf dem Mond, als daß ich nie in Bulgarien war? Warum bin ich so sicher? Nun, ich weiß, daß ich auch nirgends in der Nähe, z.B. nie auf dem Balkan, war.
+<span class="series-number">269</span> Ist es gewisser, daß ich nie auf dem Mond, als daß ich nie in Bulgarien war? Warum bin ich so sicher? Nun, ich weiß, daß ich auch nirgends in der Nähe, z.B. nie auf dem Balkan, war.
 
 ### [Ms-175](/ms-175/#24v.3) <span class="fac">[24v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/24v.webp)</span>
 
@@ -1150,7 +1150,7 @@ Und von dieser Grundmauer könnte man beinahe sagen, sie werde vom ganzen Haus g
 
 ### [Ms-175](/ms-175/#25r.4+25v.1) <span class="fac">[25r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/25r.webp),[25v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/25v.webp)</span>
 
-Es gibt eine Unzahl allgemeiner Erfahrungssätze, die uns als gewiß gelten.
+Es gibt unzählbare allgemeine Erfahrungssätze, die uns als gewiß gelten.
 
 ### [Ms-175](/ms-175/#25v.2+26r.1) <span class="fac">[25v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/25v.webp),[26r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/26r.webp)</span>
 
@@ -1204,13 +1204,13 @@ Soll er von Anfang an nie geglaubt haben, er habe Eltern gehabt? Aber ist denn d
 
 ### [Ms-175](/ms-175/#30v.1+31r.1) <span class="fac">[30v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/30v.webp),[31r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/31r.webp)</span>
 
-<span class="series-number">286</span> Woran wir glauben, hängt von dem ab, was wir lernen. Wir alle glauben, es sei unmöglich auf den Mond zu kommen; aber es könnte Leute geben, die glauben, es sei möglich & geschehe manchmal. Wir sagen: diese wissen Vieles nicht, was wir wissen. Und sie mögen ihrer Sache noch so sicher sein, – sie sind im Irrtum, & wir wissen es. Wenn wir unser System des Wissens mit ihrem vergleichen, so zeigt sich ihres als das weit ärmere.
+<span class="series-number">286</span> Woran wir glauben, hängt von dem ab, was wir lernen. Wir alle glauben, es sei unmöglich auf den Mond zu kommen; aber es könnte Leute geben, die glauben, es sei möglich & geschehe manchmal. Wir sagen: diese wissen Manches nicht, was wir wissen. Und sie mögen ihrer Sache noch so sicher sein, – sie sind im Irrtum, & wir wissen es. Wenn wir unser System des Wissens mit ihrem vergleichen, so zeigt sich ihres als das weit ärmere.
 
 ### [Ms-175](/ms-175/#31r.2) <span class="fac">[31r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/31r.webp)</span>
 
 <span class="series-number">287</span> 23.09.1950
 
-Das Eichhörnchen schließt nicht durch Induktion, daß es auch im nächsten Winter Vorräte brauchen wird. Und ebensowenig brauchen wir ein Gesetz der Induktion, um unsre Handlungen oder Vorhersagen zu rechtfertigen.
+Das Eichhörnchen schließt nicht durch Induktion, daß es auch im nächsten Winter Vorräte brauchen wird. Und ebensowenig benutzen wir ein Gesetz der Induktion, um unsre Handlungen oder Vorhersagen zu rechtfertigen.
 
 ### [Ms-175](/ms-175/#31r.3+31v.1+32r.1) <span class="fac">[31r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/31r.webp),[31v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/31v.webp),[32r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/32r.webp)</span>
 
@@ -1264,7 +1264,7 @@ Sagt man nicht eben dies? Aber nicht nur ich weiß, oder glaube alles das, sonde
 
 ### [Ms-175](/ms-175/#35r.2) <span class="fac">[35r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/35r.webp)</span>
 
-<span class="series-number">300</span> Nicht alle Korrekturen unsrer Ansichten stehen auf gleicher Stufe.
+<span class="series-number">300</span> Nicht alle Korrekturen unsrer Meinungen stehen auf gleicher Stufe.
 
 ### [Ms-175](/ms-175/#35r.3+35v.1) <span class="fac">[35r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/35r.webp),[35v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/35v.webp)</span>
 
@@ -1324,11 +1324,11 @@ Und ist das nicht eine Erfahrungstatsache, daß _dies_ Wort _so_ gebraucht wird?
 
 ### [Ms-175](/ms-175/#38v.3+39r.1) <span class="fac">[38v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/38v.webp),[39r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/39r.webp)</span>
 
-<span class="series-number">314</span> Denk Dir, der Schüler fragte wirklich: “Und ist ein Tisch auch da, wenn ich mich umdrehe; & auch wenn ihn _niemand_ sieht?” Soll da der Lehrer ihn beruhigen? & sagen “Freilich ist er da!” – Vielleicht wird der Lehrer ein bißchen ungeduldig werden, sich denken der Schüler werde sich solche Fragen schon abgewöhnen.
+<span class="series-number">314</span> Denk Dir, der Schüler fragte wirklich: “Und ist ein Tisch auch da, wenn ich mich umdrehe; & auch wenn ihn _niemand_ sieht?” Soll da der Lehrer ihn beruhigen? & sagen “Freilich ist er da!” – Vielleicht wird der Lehrer ein bißchen ungeduldig werden, sich aber denken der Schüler werde sich solche Fragen schon abgewöhnen.
 
 ### [Ms-175](/ms-175/#39r.2+39v.1+40r.1) <span class="fac">[39r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/39r.webp),[39v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/39v.webp),[40r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/40r.webp)</span>
 
-<span class="series-number">315</span> D.h., der Lehrer wird empfinden, dies sei eigentlich keine berechtigte Frage. Und gleichermaßen wenn der Schüler die Gesetzlichkeit der Natur also die Berechtigung zur Induktion anzweifelte. – Der Lehrer würde empfinden, daß das ihn & den Schüler nur aufhält, daß er dadurch im Lernen nur steckenbliebe & nicht weiterkäme. – Und er hätte recht. Es wäre, als sollte jemand nach einem Gegenstand im Zimmer suchen; er öffnet eine Lade & sieht ihn nicht darin; da schließt er sie wieder, wartet, & öffnet sie wieder um zu sehen, ob er jetzt nicht etwa darin sei, & so fährt er fort. Er hat noch nicht suchen gelernt. Und so hat jener Schüler noch nicht fragen gelernt. Nicht _das_ Spiel gelernt, das wir ihn lehren wollen.
+<span class="series-number">315</span> D.h., der Lehrer wird empfinden, dies sei eigentlich keine berechtigte Frage. Und gleichermaßen wenn der Schüler die Gesetzlichkeit der Natur also die Berechtigung zu Induktionsschlüssen anzweifelte. – Der Lehrer würde empfinden, daß das ihn & den Schüler nur aufhält, daß er dadurch im Lernen nur steckenbliebe & nicht weiterkäme. – Und er hätte recht. Es wäre, als sollte jemand nach einem Gegenstand im Zimmer suchen; er öffnet eine Lade & sieht ihn nicht darin; da schließt er sie wieder, wartet, & öffnet sie wieder um zu sehen, ob er jetzt nicht etwa darin sei, & so fährt er fort. Er hat noch nicht suchen gelernt. Und so hat jener Schüler noch nicht fragen gelernt. Nicht _das_ Spiel gelernt, das wir ihn lehren wollen.
 
 ### [Ms-175](/ms-175/#40r.2) <span class="fac">[40r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/40r.webp)</span>
 
@@ -1336,7 +1336,7 @@ Und ist das nicht eine Erfahrungstatsache, daß _dies_ Wort _so_ gebraucht wird?
 
 ### [Ms-175](/ms-175/#40r.3+40v.1) <span class="fac">[40r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/40r.webp),[40v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/40v.webp)</span>
 
-<span class="series-number">317</span> Dieser Zweifel gehört nicht zu den Zweifeln unseres Spiels. (Nicht aber, als ob wir uns dieses Spiel aussuchen!)
+<span class="series-number">317</span> Dieser Zweifel gehört nicht zu den Zweifeln unseres Spiels. (Nicht aber, als ob wir uns dieses Spiel aussuchten!)
 
 ### [Ms-175](/ms-175/#40v.2) <span class="fac">[40v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/40v.webp)</span>
 
@@ -1346,7 +1346,7 @@ Und ist das nicht eine Erfahrungstatsache, daß _dies_ Wort _so_ gebraucht wird?
 
 ### [Ms-175](/ms-175/#40v.3+41r.1) <span class="fac">[40v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/40v.webp),[41r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/41r.webp)</span>
 
-<span class="series-number">319</span> Aber könnte man dann nicht sagen, daß es keine scharfe Grenze gibt zwischen Sätzen der Logik & Erfahrungssätzen? Die Unschärfe ist eben die der Grenze zwischen _Regel_ & Erfahrungssatz.
+<span class="series-number">319</span> Aber müßte man dann nicht sagen, daß es keine scharfe Grenze gibt zwischen Sätzen der Logik & Erfahrungssätzen? Die Unschärfe ist eben die der Grenze zwischen _Regel_ & Erfahrungssatz.
 
 ### [Ms-175](/ms-175/#41r.2) <span class="fac">[41r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/41r.webp)</span>
 
@@ -1360,7 +1360,7 @@ Man mochte fast sagen “Jeder Erfahrungssatz kann, theoretisch, umgewandelt wer
 
 ### [Ms-175](/ms-175/#41v.2) <span class="fac">[41v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/41v.webp)</span>
 
-<span class="series-number">322</span> Wie, wenn der Schüler nicht glauben wollte, daß dieser Berg seit Menschengedenken immer dagestanden ist? Wir würden sagen, er habe ja gar keinen _Grund_ zu diesem Mißtraun.
+<span class="series-number">322</span> Wie, wenn der Schüler nicht glauben wollte, daß dieser Berg seit Menschengedenken immer dagestanden sei? Wir würden sagen, er habe ja gar keinen _Grund_ zu diesem Mißtraun.
 
 ### [Ms-175](/ms-175/#41v.3+42r.1) <span class="fac">[41v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/41v.webp),[42r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/42r.webp)</span>
 
@@ -1414,7 +1414,7 @@ Wenn wir überhaupt auf den Glauben hinauf mit Sicherheit handeln, sollen wir un
 
 ### [Ms-175](/ms-175/#44v.3+45r.1) <span class="fac">[44v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/44v.webp),[45r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/45r.webp)</span>
 
-<span class="series-number">335</span> Das Verfahren in einem Gerichtssaal beruht darauf, daß Umstände Aussagen eine gewisse Wahrscheinlichkeit geben. Die Aussage z.B., jemand sei ohne Eltern auf die Welt gekommen, würde dort nie in Erwägung gezogen werden.
+<span class="series-number">335</span> Das Verfahren in einem Gerichtssaal beruht darauf, daß Umstände Aussagen einen gewissen Wahrscheinlichkeitswert geben. Die Aussage z.B., jemand sei ohne Eltern auf die Welt gekommen, würde dort nie in Erwägung gezogen werden.
 
 ### [Ms-175](/ms-175/#45r.2+45v.1) <span class="fac">[45r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/45r.webp),[45v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/45v.webp)</span>
 
@@ -1422,11 +1422,11 @@ Wenn wir überhaupt auf den Glauben hinauf mit Sicherheit handeln, sollen wir un
 
 ### [Ms-175](/ms-175/#45v.2+46r.1) <span class="fac">[45v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/45v.webp),[46r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/46r.webp)</span>
 
-<span class="series-number">337</span> Man kann nicht experimentieren wenn man nicht manches nicht bezweifelt. Das heißt aber nicht, daß man dann gewisse Voraussetzungen auf guten Glauben hinnimmt. Wenn ich einen Brief schreibe & aufgebe, so nehme ich an daß er ankommen wird, das erwarte ich. Wenn ich experimentiere so zweifle ich nicht an der Existenz des Apparates den ich vor den Augen habe. Ich habe eine Menge Zweifel, aber nicht _den_. Wenn ich eine Rechnung mache, so glaube ich, ohne Zweifel, daß sich die Ziffern auf dem Papier nicht von selbst vertauschen, auch vertraue ich fortwährend meinem Gedächtnis & vertraue ihm unbedingt. Es ist hier dieselbe Sicherheit wie, daß ich nicht auf dem Mond war.
+<span class="series-number">337</span> Man kann nicht experimentieren wenn man nicht manches nicht bezweifelt. Das heißt aber nicht, daß man dann gewisse Voraussetzungen auf guten Glauben hinnimmt. Wenn ich einen Brief schreibe & aufgebe, so nehme ich an daß er ankommen wird, das erwarte ich. Wenn ich experimentiere so zweifle ich nicht an der Existenz des Apparates den ich vor den Augen habe. Ich habe eine Menge Zweifel, aber nicht _den_. Wenn ich eine Rechnung mache, so glaube ich, ohne Zweifel, daß sich die Ziffern auf dem Papier nicht von selbst vertauschen, auch vertraue ich fortwährend meinem Gedächtnis & vertraue ihm unbedingt. Es ist hier dieselbe Sicherheit wie, daß ich nie auf dem Mond war.
 
 ### [Ms-175](/ms-175/#46r.2+46v.1+47r.1) <span class="fac">[46r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/46r.webp),[46v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/46v.webp),[47r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/47r.webp)</span>
 
-<span class="series-number">338</span> Denken wir uns aber Leute die dieser Sachen nie ganz sicher wären, aber wohl sagten, es sei _sehr_ wahrscheinlich so & es lohne sich nicht daran zu zweifeln. So einer würde also, wenn er in meiner Lage wäre sagen: “Es ist höchst unwahrscheinlich, daß ich je auf dem Mond war”, etc., etc.. _Wie_ würde sich das Leben dieser Leute von unserem unterscheiden? Es gibt ja Leute, die sagen, es sei nur höchst unwahrscheinlich, daß das Wasser im Kessel, der über'm Feuer steht, kochen & nicht gefrieren wird, es sei (also) strenggenommen was wir als unmöglich ansehen nur unwahrscheinlich. Welchen Unterschied macht dies in ihrem Leben? Ist es nicht nur, daß sie über gewisse Dinge etwas mehr reden, als die Andern?
+<span class="series-number">338</span> Denken wir uns aber Leute die dieser Sachen nie ganz sicher wären, aber wohl sagten, es sei _sehr_ wahrscheinlich so & es lohne sich nicht daran zu zweifeln. So einer würde also, wenn er in meiner Lage wäre sagen: “Es ist höchst unwahrscheinlich, daß ich je auf dem Mond war”, etc., etc.. _Wie_ würde sich das Leben dieser Leute von unserem unterscheiden? Es gibt ja Leute, die sagen, es sei nur höchst unwahrscheinlich, daß das Wasser im Kessel, der über'm Feuer steht, kochen & nicht gefrieren wird, es sei (also) strenggenommen was wir unmöglich nennen nur unwahrscheinlich. Welchen Unterschied macht dies in ihrem Leben? Ist es nicht nur, daß sie über gewisse Dinge etwas mehr reden, als die Andern?
 
 ### [Ms-175](/ms-175/#47r.2+47v.1) <span class="fac">[47r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/47r.webp),[47v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/47v.webp)</span>
 
@@ -1438,7 +1438,7 @@ Wenn wir überhaupt auf den Glauben hinauf mit Sicherheit handeln, sollen wir un
 
 ### [Ms-175](/ms-175/#48r.2) <span class="fac">[48r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/48r.webp)</span>
 
-<span class="series-number">341</span> D.h., die _Fragen_, die wir stellen & unsre _Zweifel_ beruhen auf der Zweifelsfreiheit derjenigen Annahmen, die gleichsam die Angeln sind, in denen jene sich drehen.
+<span class="series-number">341</span> D.h., die _Fragen_, die wir stellen & unsre _Zweifel_ beruhen darauf, daß gewisse Sätze vom Zweifel ausgenommen sind, gleichsam die Angeln, in welchen jene sich bewegen.
 
 ### [Ms-175](/ms-175/#48v.1) <span class="fac">[48v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/48v.webp)</span>
 
@@ -1458,21 +1458,21 @@ Wenn wir überhaupt auf den Glauben hinauf mit Sicherheit handeln, sollen wir un
 
 ### [Ms-175](/ms-175/#49r.2+49v.1) <span class="fac">[49r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/49r.webp),[49v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/49v.webp)</span>
 
-<span class="series-number">346</span> Wenn ich Einen im Schach matt zu setzen suche, kann ich nicht zweifeln, ob die Figuren nicht vielleicht von selbst ihre Stellungen wechseln & zugleich mein Gedächtnis mir einen Streich spielt, daß ich's nicht merke.
+<span class="series-number">346</span> Wenn ich Einen im Schach matt zu setzen suche, kann ich nicht zweifeln, ob die Figuren nicht etwa von selbst ihre Stellungen wechseln & zugleich mein Gedächtnis mir einen Streich spielt, daß ich's nicht merke.
 
 ### [Ms-175](/ms-175/#49v.2+50r.1) <span class="fac">[49v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/49v.webp),[50r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/50r.webp)</span>
 
 <span class="series-number">347</span> 15.03.1951
 
-“I know that that's a tree.” Warum kommt mir vor, ich verstünde den Satz nicht? obwohl er doch ein höchst einfacher Satz, von der gewöhnlichsten Art ist? Es ist als könnte ich meinen Geist nicht auf irgend eine Bedeutung einstellen. Weil ich nämlich die Einstellung nicht in dem Bereiche suche, wo sie ist. Sowie ich aus der philosophischen an eine alltägliche Anwendung des Satzes denke, wird sein Sinn klar & gewöhnlich.
+“I know that that's a tree.” Warum kommt mir vor, ich verstünde den Satz nicht? wo es doch ein so einfacher Satz, von der gewöhnlichsten Art ist? Es ist als könnte ich ihn nicht auf irgend eine Bedeutung einstellen. Weil ich nämlich die Einstellung nicht in dem Bereiche suche, wo sie ist. Sowie ich aus der philosophischen an eine alltägliche Anwendung des Satzes denke, wird sein Sinn klar & gewöhnlich.
 
 ### [Ms-175](/ms-175/#50r.2+50v.1) <span class="fac">[50r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/50r.webp),[50v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/50v.webp)</span>
 
-<span class="series-number">348</span> So wie die Worte “Ich bin hier” nur in gewissen Zusammenhängen Sinn haben, nicht aber, wenn ich sie Einem sage, der mir gegenüber sitzt & mich klar sieht, – & zwar nicht darum, weil sie dann überflüssig sind, sondern, weil ihr Sinn durch die Situation nicht _bestimmt_ ist, aber so eine Bestimmung braucht.
+<span class="series-number">348</span> So wie die Worte “Ich bin hier” nur in gewissen Situationen Sinn haben, nicht aber, wenn ich sie Einem sage, der mir gegenüber sitzt & mich klar sieht, – & zwar nicht darum, weil sie dann überflüssig sind, sondern, weil ihr Sinn durch die Situation nicht _bestimmt_ ist, aber so eine Bestimmung braucht.
 
 ### [Ms-175](/ms-175/#50v.2+51r.1+51v.1) <span class="fac">[50v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/50v.webp),[51r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/51r.webp),[51v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/51v.webp)</span>
 
-<span class="series-number">349</span> “Ich weiß, daß das ein Baum ist” – dies kann alles mögliche bedeuten: Ich schaue auf eine Pflanze, die ich für eine junge Buche, der Andre für eine Ribiselpflanze halte. Er sagt “Das ist ein Strauch”, ich, es sei ein Baum. – Wir sehen im Nebel etwas, was einer von uns für einen Menschen hält, der Andre sagt “Ich weiß, daß das ein Baum ist”. Jemand will meine Augen prüfen etc. etc. – etc. etc. Jedesmal ist das “das”, was ich für einen Baum erkläre, von andrer Art. Wie aber wenn wir uns bestimmter ausdrückten? also z.B.: “Ich weiß, daß das dort ein Baum ist, ich sehe es klar genug.” – Nehmen wir sogar an, ich hätte im Zusammenhang eines Gesprächs diese Bemerkung gemacht (die also damals relevant war); & nun, außer allem Zusammenhang, wiederhole ich sie, indem ich den Baum ansehe, & ich setze hinzu “Ich meine diese Worte so wie vor 5 Minuten.” – Wenn ich z.B. dazu sagte, ich hätte wieder an meine schlechten Augen gedacht & es sei eine Art Seufzen gewesen, so wäre nichts Rätselhaftes an der Äußerung. Wie der Satz _gemeint_ ist, kann ja durch eine Ergänzung des Satzes ausgedrückt werden & läßt sich also mit ihm vereinigen.
+<span class="series-number">349</span> “Ich weiß, daß das ein Baum ist” – dies kann alles mögliche bedeuten: Ich schaue auf eine Pflanze, die ich für eine junge Buche, der Andre für eine Ribiselpflanze halte. Er sagt “Das ist ein Strauch”, ich, es sei ein Baum. – Wir sehen im Nebel etwas, was einer von uns für einen Menschen hält, der Andre sagt “Ich weiß, daß das ein Baum ist”. Jemand will meine Augen prüfen etc. etc. – etc. etc. Jedesmal ist das “das”, was ich für einen Baum erkläre, von andrer Art. Wie aber wenn wir uns bestimmter ausdrückten? also z.B.: “Ich weiß, daß das dort ein Baum ist, ich sehe es klar genug.” – Nehmen wir sogar an, ich hätte im Zusammenhang eines Gesprächs diese Bemerkung gemacht (die also damals relevant war); & nun, außer allem Zusammenhang, wiederhole ich sie, indem ich den Baum ansehe, & ich setze hinzu “Ich meine diese Worte so wie vor 5 Minuten.” – Wenn ich z.B. dazu sagte, ich hätte wieder an meine schlechten Augen gedacht & es sei eine Art Seufzen gewesen, so wäre nichts Rätselhaftes an der Äußerung. Wie der Satz _gemeint_ war, kann ja durch eine Ergänzung des Satzes ausgedrückt werden & läßt sich also mit ihm vereinigen.
 
 ### [Ms-175](/ms-175/#51v.2+52r.1+52v.1+53r.1) <span class="fac">[51v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/51v.webp),[52r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/52r.webp),[52v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/52v.webp),[53r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/53r.webp)</span>
 
@@ -1484,7 +1484,7 @@ Wenn wir überhaupt auf den Glauben hinauf mit Sicherheit handeln, sollen wir un
 
 ### [Ms-175](/ms-175/#53v.2+54r.1) <span class="fac">[53v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/53v.webp),[54r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/54r.webp)</span>
 
-<span class="series-number">352</span> Sagt nun jemand “Ich weiß, daß das ein Baum ist”, so kann ich <span class="doubt">antworten</span>: “Ja, das ist ein Satz. Ein deutscher Satz. Und was soll's damit.” Wenn er nun antwortet: “Ich wollte mich nur daran erinnern, daß ich soetwas _weiß_”? – – –
+<span class="series-number">352</span> Sagt nun jemand “Ich weiß, daß das ein Baum ist”, so kann ich <span class="doubt">antworten</span>: “Ja, das ist ein Satz. Ein deutscher Satz. Und was soll's damit.” Wie, wenn er nun antwortet: “Ich wollte mich nur daran erinnern, daß ich soetwas _weiß_”? – – –
 
 ### [Ms-175](/ms-175/#54r.2) <span class="fac">[54r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/54r.webp)</span>
 
@@ -1496,7 +1496,7 @@ Wenn wir überhaupt auf den Glauben hinauf mit Sicherheit handeln, sollen wir un
 
 ### [Ms-175](/ms-175/#54v.2+55r.1) <span class="fac">[54v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/54v.webp),[55r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/55r.webp)</span>
 
-<span class="series-number">355</span> Der Irrenarzt etwa könnte mich fragen “Weißt Du, was das ist”, & ich antworten: “ich weiß, daß das ein Sessel ist; ich kenne ihn, er ist immer schon in meinem Zimmer gestanden.” Er prüft da vielleicht nicht meine Augen, sondern mein Vermögen, Dinge wiederzuerkennen, ihren Namen & ihre Funktion zu wissen. Es handelt sich da um ein Sich-auskennen. Es wäre nun für mich falsch zu sagen “Ich glaube, daß das ein Sessel ist”, weil dadurch die Bereitschaft zur Prüfung der Aussage ausgesprochen wäre. Während “Ich weiß, daß das …” impliziert, daß _Verblüffung_ einträte, wenn die Bestätigung nicht einträte.
+<span class="series-number">355</span> Der Irrenarzt etwa könnte mich fragen “Weißt Du, was das ist”, & ich antworten: “ich weiß, daß das ein Sessel ist; ich kenne ihn, er ist immer schon in meinem Zimmer gestanden.” Er prüft da vielleicht nicht meine Augen, sondern mein Vermögen, Dinge wiederzuerkennen, ihren Namen & ihre Funktion zu kennen. Es handelt sich da um ein Sich-auskennen. Es wäre nun für mich falsch zu sagen “Ich glaube, daß das ein Sessel ist”, weil dadurch die Bereitschaft zur Prüfung der Aussage ausgedrückt wäre. Während “Ich weiß, daß das …” impliziert, daß _Verblüffung_ einträte, wenn die Bestätigung nicht einträte.
 
 ### [Ms-175](/ms-175/#55r.2+55v.1) <span class="fac">[55r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/55r.webp),[55v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/55v.webp)</span>
 
@@ -1508,19 +1508,19 @@ Wenn wir überhaupt auf den Glauben hinauf mit Sicherheit handeln, sollen wir un
 
 ### [Ms-175](/ms-175/#55v.3) <span class="fac">[55v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/55v.webp)</span>
 
-<span class="series-number">358</span> Ich möchte nun diese Sicherheit nicht als etwas der Vorschnellheit oder Oberflächlichkeit Verwandtes ansehen, sondern als (eine) Lebensform. (Das ist sehr schlecht ausgedrückt & vielleicht schlecht gedacht.)
+<span class="series-number">358</span> Ich möchte nun diese Sicherheit nicht als etwas der Vorschnellheit oder Oberflächlichkeit Verwandtes ansehen, sondern als (eine) Lebensform. (Das ist sehr schlecht ausgedrückt & wohl auch schlecht gedacht.)
 
 ### [Ms-175](/ms-175/#56r.1) <span class="fac">[56r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/56r.webp)</span>
 
-<span class="series-number">359</span> Das heißt doch, ich will sie als etwas auffassen, was jenseits von berechtigt & unberechtigt liegt; also gleichsam als etwas Animalisches.
+<span class="series-number">359</span> Das heißt doch, ich will sie als etwas auffassen, was jenseits von berechtigt & unberechtigt liegt; also gleichsam als etwas Tierisches.
 
 ### [Ms-175](/ms-175/#56r.3+56v.1) <span class="fac">[56r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/56r.webp),[56v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/56v.webp)</span>
 
-<span class="series-number">360</span> Ich _weiß_, daß dies mein Fuß ist. Ich könnte keine Erfahrung als Beweis des Gegenteils anerkennen. – Das kann ein Ausruf sein; aber was _folgt_ daraus? Jedenfalls, daß ich mit unbedingter Sicherheit dem Gewußten gemäß handeln werde.
+<span class="series-number">360</span> Ich _weiß_, daß dies mein Fuß ist. Ich könnte keine Erfahrung als Beweis des Gegenteils anerkennen. – Das kann ein Ausruf sein; aber was _folgt_ daraus? Jedenfalls, daß ich mit einer Sicherheit, die den Zweifel nicht kennt, meinem Glauben gemäß handeln werde.
 
 ### [Ms-175](/ms-175/#56v.2+57r.1) <span class="fac">[56v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/56v.webp),[57r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/57r.webp)</span>
 
-<span class="series-number">361</span> Ich könnte aber auch sagen, es ist mir von Gott geoffenbart, daß das so ist. Gott hat mich gelehrt, daß das mein Fuß ist. Und geschähe also etwas, was dieser Erkenntnis zu widerstreiten scheint, so müßte ich _das_ als Trug ansehen.
+<span class="series-number">361</span> Ich könnte aber auch sagen: Es ist mir von Gott geoffenbart, daß das so ist. Gott hat mich gelehrt, daß das mein Fuß ist. Und geschähe also etwas, was dieser Erkenntnis zu widerstreiten schiene, so müßte ich _das_ als Trug ansehen.
 
 ### [Ms-175](/ms-175/#57r.2) <span class="fac">[57r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/57r.webp)</span>
 
@@ -1528,7 +1528,7 @@ Wenn wir überhaupt auf den Glauben hinauf mit Sicherheit handeln, sollen wir un
 
 ### [Ms-175](/ms-175/#57r.3) <span class="fac">[57r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/57r.webp)</span>
 
-<span class="series-number">363</span> Und es ist hier schwer den Übergang von dem, was man ausrufen möchte, zu den praktischen Folgen zu finden.
+<span class="series-number">363</span> Und es ist hier schwer den Übergang von dem, was man ausrufen möchte, zu den Folgen in der Handlungsweise zu finden.
 
 ### [Ms-175](/ms-175/#57v.1) <span class="fac">[57v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/57v.webp)</span>
 
@@ -1544,7 +1544,7 @@ Wenn wir überhaupt auf den Glauben hinauf mit Sicherheit handeln, sollen wir un
 
 ### [Ms-175](/ms-175/#58r.3+58v.1) <span class="fac">[58r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/58r.webp),[58v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/58v.webp)</span>
 
-<span class="series-number">367</span> Ist nicht der Zweck, ein Wort wie “wissen” analog mit “glauben” zu konstruieren, daß dann der Aussage “Ich weiß” ein Opprobrium anhaftet, wenn, wer es sagt, sich geirrt hat. Ein Irrtum wird dadurch zu etwas Unerlaubtem.
+<span class="series-number">367</span> Ist nicht der Zweck, ein Wort wie “wissen” parallel mit “glauben” zu führen, daß dann der Aussage “Ich weiß” ein Opprobrium anhaftet, wenn, der das sagt, sich geirrt hat. Ein Irrtum wird dadurch zu etwas Unerlaubtem.
 
 ### [Ms-175](/ms-175/#58v.2) <span class="fac">[58v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/58v.webp)</span>
 
@@ -1554,7 +1554,7 @@ Wenn wir überhaupt auf den Glauben hinauf mit Sicherheit handeln, sollen wir un
 
 <span class="series-number">369</span> 16.03.1951
 
-Wenn ich zweifeln wollte, daß dies meine Hand ist, wie könnte ich da nicht zweifeln, daß das Wort “Hand” irgend eine Bedeutung hat? Das scheine ich also doch zu _wissen_.
+Wenn ich zweifeln wollte, daß dies meine Hand ist, wie könnte ich da umhin zu zweifeln, daß das Wort “Hand” irgend eine Bedeutung hat? Das scheine ich also doch zu _wissen_.
 
 ### [Ms-175](/ms-175/#59r.2) <span class="fac">[59r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/59r.webp)</span>
 
@@ -1562,7 +1562,7 @@ Wenn ich zweifeln wollte, daß dies meine Hand ist, wie könnte ich da nicht zwe
 
 ### [Ms-175](/ms-175/#59v.1) <span class="fac">[59v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/59v.webp)</span>
 
-<span class="series-number">371</span> Heißt nicht “Ich weiß, daß das eine Hand ist” in Moores Sinn das Gleiche oder etwas ähnliches wie: ich könne Aussagen gebrauchen wie “Ich habe Schmerzen in dieser Hand”, oder “Diese Hand ist schwächer als die andre”, oder “Ich habe mir einmal diese Hand gebrochen”, etc., – – –
+<span class="series-number">371</span> Heißt nicht “Ich weiß, daß das eine Hand ist” in Moores Sinn das Gleiche oder etwas ähnliches wie: ich könne Aussagen gebrauchen wie “Ich habe Schmerzen in dieser Hand”, oder “Diese Hand ist schwächer als die andre”, oder “Ich habe mir einmal diese Hand gebrochen”, & unzählige andere, – – –
 
 ### [Ms-175](/ms-175/#60r.2) <span class="fac">[60r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/60r.webp)</span>
 
@@ -1570,7 +1570,7 @@ ich könne Aussagen wie: … in Sprachspielen gebrauchen, in welche ein Zweifel 
 
 ### [Ms-175](/ms-175/#60r.3+60v.1) <span class="fac">[60r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/60r.webp),[60v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/60v.webp)</span>
 
-<span class="series-number">372</span> Nur in gewissen Fällen ist eine Untersuchung “Ist das wirklich eine Hand?” (oder “meine Hand”) möglich. Denn der Satz “Ich zweifle daran, ob das wirklich meine (oder eine) Hand ist” hat ohne nähere Bestimmung noch keinen Sinn. Es ist aus diesen Worten allein noch <span class="doubt">nicht</span> zu ersehen was für ein Zweifel gemeint ist.
+<span class="series-number">372</span> Nur in gewissen Fällen ist eine Untersuchung “Ist das wirklich eine Hand?” (oder “meine Hand”) möglich. Denn der Satz “Ich zweifle daran, ob das wirklich meine (oder eine) Hand ist” hat ohne nähere Bestimmung noch keinen Sinn. Es ist aus diesen Worten allein noch <span class="doubt">nicht</span> zu ersehen ob überhaupt & was für ein Zweifel gemeint ist.
 
 ### [Ms-175](/ms-175/#60v.2) <span class="fac">[60v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/60v.webp)</span>
 
@@ -1578,7 +1578,7 @@ ich könne Aussagen wie: … in Sprachspielen gebrauchen, in welche ein Zweifel 
 
 ### [Ms-175](/ms-175/#60v.3+61r.1) <span class="fac">[60v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/60v.webp),[61r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/61r.webp)</span>
 
-<span class="series-number">374</span> Wir lehren das Kind “Das ist Deine Hand”, nicht “Das ist vielleicht [oder “wahrscheinlich”] Deine Hand”. So lernt das Kind die unzähligen Sprachspiele, die sich mit seiner Hand beschäftigen. Eine Untersuchung oder Frage, ‘ob dies wirklich eine Hand ist’ kommt ihm gar nicht unter. Anderseits lernt es auch nicht: es _wisse_, daß dies seine Hand sei.
+<span class="series-number">374</span> Wir lehren das Kind “Das ist Deine Hand”, nicht “Das ist vielleicht [oder “wahrscheinlich”] Deine Hand”. So lernt das Kind die unzähligen Sprachspiele, die sich mit seiner Hand beschäftigen. Eine Untersuchung oder Frage, ‘ob dies wirklich eine Hand sei’ kommt ihm gar nicht unter. Anderseits lernt es auch nicht: es _wisse_, daß dies eine Hand sei.
 
 ### [Ms-175](/ms-175/#61r.2+61v.1) <span class="fac">[61r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/61r.webp),[61v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/61v.webp)</span>
 
@@ -1608,11 +1608,11 @@ Ich kann mich mit Leidenschaft dafür erklären, daß ich weiß, daß das(z.B.) 
 
 ### [Ms-175](/ms-175/#62v.2) <span class="fac">[62v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/62v.webp)</span>
 
-<span class="series-number">381</span> Dieses “Nichts auf der Welt …” ist offenbar eine Einstellung, die man nicht gegenüber alledem hat, was man glaubt, oder dessen man ‘sicher ist’.
+<span class="series-number">381</span> Dieses “Nichts auf der Welt …” ist offenbar eine Einstellung, die man nicht alledem gegenüber hat, was man glaubt, oder dessen man sicher ist.
 
 ### [Ms-175](/ms-175/#62v.3+63r.1) <span class="fac">[62v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/62v.webp),[63r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/63r.webp)</span>
 
-<span class="series-number">382</span> Es ist damit nicht gesagt, daß wirklich nichts auf der Welt im Stande sein wird, mich eines andern zu überzeugen.
+<span class="series-number">382</span> Es ist damit nicht gesagt, daß wirklich nichts auf der Welt im Stande sein wird, meine Einstellung zu ändern.
 
 ### [Ms-175](/ms-175/#63r.2) <span class="fac">[63r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/63r.webp)</span>
 
@@ -1624,11 +1624,11 @@ Ich kann mich mit Leidenschaft dafür erklären, daß ich weiß, daß das(z.B.) 
 
 ### [Ms-175](/ms-175/#63r.4+63v.1) <span class="fac">[63r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/63r.webp),[63v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/63v.webp)</span>
 
-<span class="series-number">385</span> Er hat die Form einer Vorhersage, ist aber (natürlich) nicht eine, die auf Erfahrung beruht.
+<span class="series-number">385</span> Er hat die Form einer Vorhersage, ist aber natürlich nicht gegründet auf Erfahrung.
 
 ### [Ms-175](/ms-175/#63v.3+64r.1) <span class="fac">[63v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/63v.webp),[64r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/64r.webp)</span>
 
-<span class="series-number">386</span> Wer, wie Moore, sagt, er _wisse_, daß … – gibt den Grad der Gewißheit an, den etwas für ihn hat. Und es ist wichtig, daß es für diesen Grad <span class="doubt">ein Maximum</span> gibt.
+<span class="series-number">386</span> Wer, wie Moore, sagt, er _wisse_, daß … – gibt den Grad der Gewißheit an, den etwas für ihn hat. Und es ist wichtig, daß es für ihn einen höchsten Wert gibt.
 
 ### [Ms-175](/ms-175/#64r.2+64v.1) <span class="fac">[64r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/64r.webp),[64v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/64v.webp)</span>
 
@@ -1662,7 +1662,7 @@ M. wollte ein Beispiel dafür geben, daß man Sätze über physikalische Gegenst
 
 ### [Ms-175](/ms-175/#67r.2) <span class="fac">[67r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/67r.webp)</span>
 
-<span class="series-number">393</span> Der Satz “Ich weiß, daß das ein Baum ist” könnte, wenn er außer<span class="doubt">halb</span> seines Sprachspiels gesagt wird, auch ein Zitat (aus einer deutschen Sprachlehre etwa) sein. – “Aber wenn ich ihn nun _meine_, während ich ihn spreche?” Das alte Mißverständnis das Wort “meinen” betreffend.
+<span class="series-number">393</span> Der Satz “Ich weiß, daß das ein Baum ist” könnte, wenn er außer<span class="doubt">halb</span> seines Sprachspiels gesagt wird, auch ein Zitat (aus einer deutschen Sprachlehre etwa) sein. – “Aber wenn ich ihn nun _meine_, während ich ihn spreche?” Das alte Mißverständnis den Begriff “meinen” betreffend.
 
 ### [Ms-175](/ms-175/#67r.3+67v.1) <span class="fac">[67r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/67r.webp),[67v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/67v.webp)</span>
 
@@ -1700,7 +1700,7 @@ Ich bin hier geneigt, gegen Windmühlen zu kämpfen, weil ich das noch nicht sag
 
 ### [Ms-175](/ms-175/#69r.2) <span class="fac">[69r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/69r.webp)</span>
 
-<span class="series-number">402</span> In dieser Bemerkung ist schon der Ausdruck “Sätze von der Form der Erfahrungssätze” ganz schlecht; es handelt sich um Aussagen über physikalische Gegenstände. Und sie dienen nicht als Fundamente wie Hypothesen, die, wenn sie sich als falsch erweisen, durch andere ersetzt werden.
+<span class="series-number">402</span> In dieser Bemerkung ist schon der Ausdruck “Sätze von der Form der Erfahrungssätze” ganz schlecht; es handelt sich um Aussagen über materielle Gegenstände. Und sie dienen nicht als Fundamente wie Hypothesen, die, wenn sie sich als falsch erweisen, durch andere ersetzt werden.
 
 ### [Ms-175](/ms-175/#69v.1) <span class="fac">[69v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/69v.webp)</span>
 
@@ -1712,7 +1712,7 @@ Ich bin hier geneigt, gegen Windmühlen zu kämpfen, weil ich das noch nicht sag
 
 ### [Ms-175](/ms-175/#69v.3+70r.1) <span class="fac">[69v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/69v.webp),[70r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/70r.webp)</span>
 
-<span class="series-number">404</span> Ich will sagen: Es ist nicht so, daß der Mensch in gewissen Punkten mit vollkommener Sicherheit die Wahrheit weiß. Sondern die vollkommene Sicherheit bezieht sich nur auf seine <span class="doubt">Einstellung</span>.
+<span class="series-number">404</span> Ich will sagen: Es ist nicht so, daß der Mensch in gewissen Punkten mit vollkommener Sicherheit die Wahrheit weiß. Die vollkommene Sicherheit bezieht sich nur auf seine <span class="doubt">Einstellung</span>.
 
 ### [Ms-175](/ms-175/#70r.2) <span class="fac">[70r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/70r.webp)</span>
 
@@ -1724,7 +1724,7 @@ Ich bin hier geneigt, gegen Windmühlen zu kämpfen, weil ich das noch nicht sag
 
 ### [Ms-175](/ms-175/#70v.2) <span class="fac">[70v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/70v.webp)</span>
 
-<span class="series-number">407</span> Denn wenn M. sagt “Ich weiß, daß das … ist”, möchte ich antworten: “Du _weißt_ gar nichts!” – Und doch würde ich das nicht dem alltäglichen Gebrauch dieser Worte antworten. Ich fühle also (ob mit Recht?), daß diese zwei Verschiedenes sagen wollen.
+<span class="series-number">407</span> Denn wenn M. sagt “Ich weiß, daß das … ist”, möchte ich antworten: “Du _weißt_ gar nichts!” – Und doch würde ich das dem nicht antworten, der ohne philosophische Absicht so spricht.
 
 ### [Ms-175](/ms-175/#71r.1) <span class="fac">[71r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/71r.webp)</span>
 
@@ -1782,7 +1782,7 @@ Unser Wissen bildet ein großes System. Und nur in diesem System hat das Einzeln
 
 ### [Ms-175](/ms-175/#75v.2+76r.1+76v.1) <span class="fac">[75v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/75v.webp),[76r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/76r.webp),[76v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/76v.webp)</span>
 
-<span class="series-number">420</span> Auch ein Satz wie der, daß ich jetzt in England lebe, hat diese zwei Seiten: Ein _Irrtum_ ist er nicht – aber anderseits: was weiß ich von England? kann ich nicht ganz in meinen Urteilen fehl gehen? Wäre es nicht möglich, daß Menschen zu mir in's Zimmer kämen die Alle das Gegenteil aussagten, ja, mir ‘Beweise’ dafür gäben, so daß ich plötzlich wie ein Wahnsinniger unter lauter Normalen, oder ein Normaler unter Verrückten allein dastünde. Könnten mir da nicht Zweifel an dem <span class="doubt">Einfachsten</span> kommen.
+<span class="series-number">420</span> Auch ein Satz wie der, daß ich jetzt in England lebe, hat diese zwei Seiten: Ein _Irrtum_ ist er nicht – aber anderseits: was weiß ich von England? kann ich nicht ganz in meinen Urteilen fehl gehen? Wäre es nicht möglich, daß Menschen zu mir in's Zimmer kämen die Alle das Gegenteil aussagten, ja, mir ‘Beweise’ dafür gäben, so daß ich plötzlich wie ein Wahnsinniger unter lauter Normalen, oder ein Normaler unter Verrückten allein dastünde. Könnten mir da nicht Zweifel an dem kommen was mir jetzt das Unzweifelhafteste ist?
 
 ### [Ms-175](/ms-175/#76v.2) <span class="fac">[76v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/76v.webp)</span>
 
@@ -1794,7 +1794,7 @@ Unser Wissen bildet ein großes System. Und nur in diesem System hat das Einzeln
 
 ### [Ms-175](/ms-175/#77r.2+77v.1) <span class="fac">[77r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/77r.webp),[77v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/77v.webp)</span>
 
-<span class="series-number">423</span> Warum sag ich also mit M. nicht einfach “Ich _weiß_, daß ich in England bin”? Dies zu sagen, hat _unter bestimmten Umständen_, die ich mir vorstellen kann, Sinn. Wenn ich aber, nicht in diesen Umständen, den Satz ausspreche um zu zeigen, daß Wahrheiten dieser Art von mir mit Gewißheit zu erkennen sind, dann wird er mir sofort verdächtig. – Ob mit Recht??
+<span class="series-number">423</span> Warum sag ich also mit M. nicht einfach “Ich _weiß_, daß ich in England bin”? Dies zu sagen, hat _unter bestimmten Umständen_, die ich mir vorstellen kann, Sinn. Wenn ich aber, nicht in diesen Umständen, den Satz ausspreche als Beispiel dafür, daß Wahrheiten dieser Art von mir mit Gewißheit zu erkennen sind, dann wird er mir sofort verdächtig. – Ob mit Recht??
 
 ### [Ms-175](/ms-175/#77v.2+78r.1) <span class="fac">[77v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/77v.webp),[78r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/78r.webp)</span>
 
@@ -1808,7 +1808,7 @@ Unser Wissen bildet ein großes System. Und nur in diesem System hat das Einzeln
 
 <span class="series-number">426</span> 21.03.1951
 
-Wie aber ist es Einem zu _zeigen_, daß wir nicht nur Wahrheiten über Sinnesdaten sondern auch solche über Dinge _wissen_? Denn es ist doch nicht genug, daß jemand uns versichert, _er_ wisse dies. Wovon muß man denn ausgehen um das zu zeigen?
+Wie aber ist es Einem zu _zeigen_, daß wir nicht nur Wahrheiten über Sinnesdaten sondern auch solche über Dinge _wissen_? Denn es kann doch nicht genug sein, daß jemand uns versichert, _er_ wisse dies. Wovon muß man denn ausgehen um das zu zeigen?
 
 ### [Ms-176](/ms-176/#22v.2) <span class="fac">[22v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/22v.webp)</span>
 
@@ -1834,7 +1834,7 @@ Welchen Grund habe ich jetzt, da ich meine Zehen nicht sehe, anzunehmen, daß ic
 
 <span class="series-number">431</span> 26.03.1951
 
-“Ich weiß, daß mein Zimmer auf dem zweiten Stock ist, daß hinter der Tür ein kurzer Gang zur Treppe führt, etc.” Es ließen sich Fälle denken, wo ich diese Äußerung machen würde, aber es wären recht seltene Fälle. Anderseits aber zeige ich dieses Wissen tagtäglich durch meine Handlungen & auch in meinen Reden. Was entnimmt nun der Andre aus diesen meinen Handlungen & Reden? Nicht nur, daß ich meiner Sache _sicher_ bin? – Daraus, daß ich hier seit vielen Wochen gewohnt habe & täglich treppauf & ab gegangen bin, wird er entnehmen, daß ich _weiß_ wo mein Zimmer gelegen ist. – Die Versicherung “Ich weiß …” werde ich gebrauchen, wenn er das noch _nicht_ weiß, woraus er mein Wissen unbedingt schließen würde.
+“Ich weiß, daß dieses Zimmer auf dem zweiten Stock ist, daß hinter der Tür ein kurzer Gang zur Treppe führt, etc.” Es ließen sich Fälle denken, wo ich diese Äußerung machen würde, aber es wären recht seltene Fälle. Anderseits aber zeige ich dieses Wissen tagtäglich durch meine Handlungen & auch in meinen Reden. Was entnimmt nun der Andre aus diesen meinen Handlungen & Reden? Nicht nur, daß ich meiner Sache _sicher_ bin? – Daraus, daß ich hier seit vielen Wochen gewohnt habe & täglich treppauf & ab gegangen bin, wird er entnehmen, daß ich _weiß_ wo mein Zimmer gelegen ist. – Die Versicherung “Ich weiß …” werde ich gebrauchen, wenn er das noch _nicht_ weiß, woraus er mein Wissen unbedingt schließen müßte.
 
 ### [Ms-176](/ms-176/#24r.2) <span class="fac">[24r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/24r.webp)</span>
 
@@ -1842,7 +1842,7 @@ Welchen Grund habe ich jetzt, da ich meine Zehen nicht sehe, anzunehmen, daß ic
 
 ### [Ms-176](/ms-176/#24r.3+24v.1) <span class="fac">[24r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/24r.webp),[24v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/24v.webp)</span>
 
-<span class="series-number">433</span> Wenn ich also jemandem sage “Ich _weiß_, daß das ein Baum ist”, so ist es, wie wenn ich ihm sagte: “Das ist ein Baum; Du kannst Dich absolut drauf verlassen, es ist kein Zweifel.” Und das könnte der Philosoph nur dazu gebrauchen, um zu zeigen, daß man diese Form der Rede wirklich gebraucht. Wenn das aber nicht bloß eine Bemerkung der deutschen Grammatik sein soll, so muß er die Umstände angeben, in denen dieser Ausdruck funktioniert.
+<span class="series-number">433</span> Wenn ich also jemandem sage “Ich _weiß_, daß das ein Baum ist”, so ist es, wie wenn ich ihm sagte: “Das ist ein Baum & Du kannst Dich absolut drauf verlassen, es ist kein Zweifel.” Und das könnte der Philosoph nur dazu gebrauchen, um zu zeigen, daß man diese Form der Rede wirklich gebraucht. Wenn das aber nicht bloß eine Bemerkung der deutschen Grammatik sein soll, so muß er die Umstände angeben, in denen dieser Ausdruck funktioniert.
 
 ### [Ms-176](/ms-176/#24v.2+25r.1) <span class="fac">[24v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/24v.webp),[25r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/25r.webp)</span>
 
@@ -1870,7 +1870,7 @@ Man wird oft von einem Wort behext. Z.B. vom Wort “wissen”.
 
 ### [Ms-176](/ms-176/#25v.3) <span class="fac">[25v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/25v.webp)</span>
 
-<span class="series-number">439</span> Auch die Aussage “Ich weiß, daß hinter dieser Tür ein Gang & die Stiege in's Erdgeschoß ist” klingt nur so überzeugend, weil Jeder weiß, daß ich's weiß.
+<span class="series-number">439</span> Auch die Aussage “Ich weiß, daß hinter dieser Tür ein Gang & die Stiege in's Erdgeschoß ist” klingt nur so überzeugend, weil Jeder annimmt, daß ich's weiß.
 
 ### [Ms-176](/ms-176/#25v.4) <span class="fac">[25v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/25v.webp)</span>
 
@@ -1878,15 +1878,15 @@ Man wird oft von einem Wort behext. Z.B. vom Wort “wissen”.
 
 ### [Ms-176](/ms-176/#26r.1) <span class="fac">[26r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/26r.webp)</span>
 
-<span class="series-number">441</span> Im Gerichtssaal würde die bloße Versicherung des Zeugen “Ich weiß …” niemand überzeugen. Es muß gezeigt werden daß der Zeuge in der Lage war zu wissen. Auch die Versicherung “Ich weiß, daß das eine Hand ist”, wobei man die eigene Hand ansieht, wäre nicht glaubhaft, wenn wir nicht wüßten, daß er seine eigene Hand ansieht. Und kennen wir sie, so scheint sie zu versichern, daß der Sprechende in dieser Beziehung normal ist.
+<span class="series-number">441</span> Im Gerichtssaal würde die bloße Versicherung des Zeugen “Ich weiß …” niemand überzeugen. Es muß gezeigt werden daß der Zeuge in der Lage war zu wissen. Auch die Versicherung “Ich weiß, daß das eine Hand ist”, wobei man die eigene Hand ansieht, wäre nicht glaubhaft, wenn wir die Umstände der Aussage nicht kennten. Und kennen wir sie, so scheint sie zu versichern, daß der Sprechende in dieser Beziehung normal ist.
 
 ### [Ms-176](/ms-176/#26r.2+26v.1) <span class="fac">[26r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/26r.webp),[26v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/26v.webp)</span>
 
-<span class="series-number">442</span> Könnte es denn nicht sein, daß ich mir _einbildete_, etwas zu _wissen_?
+<span class="series-number">442</span> Kann es denn nicht sein, daß ich mir _einbilde_, etwas zu _wissen_?
 
 ### [Ms-176](/ms-176/#26v.2+27r.1) <span class="fac">[26v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/26v.webp),[27r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/27r.webp)</span>
 
-<span class="series-number">443</span> Denke, es gäbe in einer Sprache kein Wort, das unserm “wissen” entspricht. – Sie sprechen einfach die Behauptung aus. “Das ist ein Baum” etc. Es kann natürlich vorkommen, daß sie sich irren. Und da fügen sie nun dem Satz ein Zeichen hinzu, das anzeigt für wie wahrscheinlich sie einen Irrtum halten – oder soll ich sagen: wie wahrscheinlich ein Irrtum in diesem Falle ist? Dies letztere kann man auch durch die Angabe gewisser Umstände anzeigen. Z.B. “A sagte dem B … Ich stand ganz nahe bei ihnen & meine Ohren sind gut.” oder “A war gestern dort & dort. Ich habe ihn von weitem gesehen. Meine Augen sind nicht sehr gut.” oder “Dort steht ein Baum. Ich sehe ihn deutlich & habe ihn unzählige male gesehen.”
+<span class="series-number">443</span> Denke, es gäbe in einer Sprache kein Wort, das unserm “wissen” entspricht. – Sie sprechen einfach die Behauptung aus. “Das ist ein Baum” etc. Es kann natürlich vorkommen, daß sie sich irren. Und da fügen sie nun dem Satz ein Zeichen hinzu, das anzeigt für wie sicher sie einen Irrtum halten – oder soll ich sagen: wie sicher ein Irrtum in diesem Falle ist? Dies letztere kann man auch durch die Angabe gewisser Umstände anzeigen. Z.B. “A sagte dem B … Ich stand ganz nahe bei ihnen & meine Ohren sind gut.” oder “A war gestern dort & dort. Ich habe ihn von weitem gesehen. Meine Augen sind nicht sehr gut.” oder “Dort steht ein Baum. Ich sehe ihn deutlich & habe ihn unzählige male gesehen.”
 
 ### [Ms-176](/ms-176/#27r.2) <span class="fac">[27r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/27r.webp)</span>
 
@@ -1898,17 +1898,17 @@ Man wird oft von einem Wort behext. Z.B. vom Wort “wissen”.
 
 ### [Ms-176](/ms-176/#27v.2) <span class="fac">[27v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/27v.webp)</span>
 
-<span class="series-number">446</span> Warum bin ich denn so sicher, daß das meine Hand ist? Beruht nicht auf dieser Art Sicherheit das ganze Sprachspiel? Oder: Ist in dem Sprachspiel diese ‘Sicherheit’ nicht (schon) vorausgesetzt? Dadurch nämlich, daß _der_ es nicht spielt, oder falsch spielt, der Gegenstände nicht erkennt.
+<span class="series-number">446</span> Warum bin ich denn so sicher, daß das meine Hand ist? Beruht nicht auf dieser Art Sicherheit das ganze Sprachspiel? Oder: Ist in dem Sprachspiel diese ‘Sicherheit’ nicht (schon) vorausgesetzt? Dadurch nämlich, daß _der_ es nicht spielt, oder falsch spielt, der Gegenstände nicht mit Sicherheit erkennt.
 
 ### [Ms-176](/ms-176/#27v.3+28r.1) <span class="fac">[27v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/27v.webp),[28r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/28r.webp)</span>
 
 <span class="series-number">447</span> 28.03.1951
 
-Vergleiche damit 12 × 12 = 144. Auch hier sagen wir nicht “vielleicht”. Denn sofern dieser Satz darauf beruht, daß wir uns nicht verzählen oder verrechnen, daß uns unsre Sinne <span class="doubt">beim</span> Rechnen nicht trügen, sind die beiden, der arithmetische & der <span class="doubt">physische</span> Satz, auf der gleichen Stufe. Ich will sagen: Das arithmetische Spiel ist eben so wenig unsicher wie das <span class="doubt">physische</span>. Aber das kann mißverstanden werden. Meine Bemerkung ist eine logische, nicht eine psychologische.
+Vergleiche damit 12 × 12 = 144. Auch hier sagen wir nicht “vielleicht”. Denn sofern dieser Satz darauf beruht, daß wir uns nicht verzählen oder verrechnen, daß uns unsre Sinne <span class="doubt">beim</span> Rechnen nicht trügen, sind die beiden, der arithmetische & der <span class="doubt">physische</span> Satz, auf der gleichen Stufe. Ich will sagen: Das <span class="doubt">physische</span> Spiel ist ebenso sicher wie das arithmetische. Aber das kann mißverstanden werden. Meine Bemerkung ist eine logische, nicht eine psychologische.
 
 ### [Ms-176](/ms-176/#28r.2+28v.1) <span class="fac">[28r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/28r.webp),[28v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/28v.webp)</span>
 
-<span class="series-number">448</span> Ich will sagen: Wenn man sich nicht darüber wundert, daß die arithmetischen Sätze (z.B. das Einmaleins) ‘absolut gewiß’ sind, warum soll man darüber erstaunt sein, daß der Satz “Dies ist meine Hand” es ebenso ist.
+<span class="series-number">448</span> Ich will sagen: Wenn man sich nicht darüber wundert, daß die arithmetischen Sätze (z.B. das Einmaleins) ‘absolut gewiß’ sind, warum sollte man darüber erstaunt sein, daß der Satz “Dies ist meine Hand” es ebenso ist.
 
 ### [Ms-176](/ms-176/#28v.2) <span class="fac">[28v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/28v.webp)</span>
 
@@ -1920,7 +1920,7 @@ Vergleiche damit 12 × 12 = 144. Auch hier sagen wir nicht “vielleicht”. Den
 
 ### [Ms-176](/ms-176/#29r.2) <span class="fac">[29r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/29r.webp)</span>
 
-<span class="series-number">451</span> Mein Einwurf gegen Moore, daß der Sinn des isolierten Satzes “Das ist ein Baum” unbestimmt sei, da nicht bestimmt ist, was das ‘_Das_’ ist, wovon man aussagt, es sei ein Baum, – gilt nicht; denn man kann den Sinn bestimmter machen, indem man z.B. sagt: “Der Gegenstand dort, der ausschaut wie ein Baum, ist nicht die künstliche Imitation eines Baumes, sondern ein wirklicher Baum.”
+<span class="series-number">451</span> Mein Einwurf gegen Moore, daß der Sinn des isolierten Satzes “Das ist ein Baum” unbestimmt sei, da nicht bestimmt ist, was das ‘_Das_’ ist, wovon ausgesagt wird, es sei ein Baum, – gilt nicht; denn man kann den Sinn bestimmter machen, indem man z.B. sagt: “Der Gegenstand dort, der ausschaut wie ein Baum, ist nicht die künstliche Imitation eines Baumes, sondern ein wirklicher Baum.”
 
 ### [Ms-176](/ms-176/#29r.3+29v.1) <span class="fac">[29r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/29r.webp),[29v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/29v.webp)</span>
 
@@ -1928,7 +1928,7 @@ Vergleiche damit 12 × 12 = 144. Auch hier sagen wir nicht “vielleicht”. Den
 
 ### [Ms-176](/ms-176/#29v.2) <span class="fac">[29v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/29v.webp)</span>
 
-<span class="series-number">453</span> Ich sage allerdings: “Hier würde kein vernünftiger Mensch zweifeln.” – Könnte man sich denken, daß gelehrte Richter befragt würden, ob ein Zweifel vernünftig, oder unvernünftig sei?
+<span class="series-number">453</span> Ich sage allerdings: “Hier wird kein vernünftiger Mensch zweifeln.” – Könnte man sich denken, daß gelehrte Richter zu entscheiden hätten, ob ein Zweifel vernünftig, oder unvernünftig sei?
 
 ### [Ms-176](/ms-176/#29v.3+30r.1) <span class="fac">[29v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/29v.webp),[30r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/30r.webp)</span>
 
@@ -1938,11 +1938,11 @@ Vergleiche damit 12 × 12 = 144. Auch hier sagen wir nicht “vielleicht”. Den
 
 <span class="series-number">455</span> 29.03.1951
 
-Das Sprachspiel beruht darauf, daß Wörter & Gegenstände wiedererkannt werden. Wir lernen mit der <span class="doubt">gleichen</span> <span class="doubt">Bestimmtheit</span>, daß dies ein Sessel ist, wie daß 2 × 2 = 4 ist.
+Alles Sprachspiel beruht darauf, daß Wörter & Gegenstände wiedererkannt werden. Wir lernen mit der <span class="doubt">gleichen</span> Unerbittlichkeit, daß dies ein Sessel ist, wie daß 2 × 2 = 4 ist.
 
 ### [Ms-176](/ms-176/#30r.3) <span class="fac">[30r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/30r.webp)</span>
 
-<span class="series-number">456</span> Wenn ich also zweifle, oder unsicher bin darüber, daß das meine Hand ist (in welchem Sinne immer), warum dann nicht auch an der Bedeutung dieser Worte?
+<span class="series-number">456</span> Wenn ich also zweifle, oder unsicher bin darüber, daß das meine Hand ist (in welchem Sinne immer), warum dann nicht auch über die Bedeutung dieser Worte?
 
 ### [Ms-176](/ms-176/#30r.4+30v.1) <span class="fac">[30r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/30r.webp),[30v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/30v.webp)</span>
 
@@ -1954,11 +1954,11 @@ Das Sprachspiel beruht darauf, daß Wörter & Gegenstände wiedererkannt werden.
 
 ### [Ms-176](/ms-176/#30v.3) <span class="fac">[30v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/30v.webp)</span>
 
-<span class="series-number">459</span> Wenn der Kaufmann jeden seiner Äpfel ohne Grund untersuchen wollte, um ja recht sicher zu gehen, warum muß er (dann) nicht die Untersuchung untersuchen? Und kann man nun hier von Glauben reden (ich meine, im Sinne von religiösem Glauben, nicht von Vermutung)? Alle psychologischen Wörter führen hier nur von der Hauptsache ab.
+<span class="series-number">459</span> Wenn der Kaufmann jeden seiner Äpfel ohne Grund untersuchen wollte, um ja recht sicher zu gehen, warum muß er (dann) nicht die Untersuchung untersuchen? Und kann man nun hier von Glauben reden (ich meine, im Sinne von religiösem Glauben, nicht von Vermutung)? Alle psychologischen Termini führen hier nur von der Hauptsache ab.
 
 ### [Ms-176](/ms-176/#31r.1+31v.1) <span class="fac">[31r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/31r.webp),[31v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/31v.webp)</span>
 
-<span class="series-number">460</span> Ich gehe zum Arzt, zeige ihm meine Hand & sage “Das ist eine Hand, nicht …; ich habe sie mir verletzt etc. etc.” Mache ich da nur eine überflüssige Mitteilung? Könnte man z.B. nicht sagen: Angenommen die Worte “Das ist meine Hand’ seien eine Mitteilung – wie konntest Du dann darauf rechnen, daß er die Mitteilung versteht? Ja, wenn es einem Zweifel unterliegt, ‘daß das eine Hand ist’, warum unterliegt da nicht auch einem Zweifel, daß ich ein Mensch bin, der dem Arzt dies mitteilt? – Anderseits kann man sich aber – wenn auch sehr seltsame – Fälle vorstellen wo so eine Erklärung nicht überflüssig ist, oder nur überflüssig aber nicht absurd ist.
+<span class="series-number">460</span> Ich gehe zum Arzt, zeige ihm meine Hand & sage “Das ist eine Hand, nicht …; ich habe sie mir verletzt etc. etc.” Mache ich da nur eine überflüssige Mitteilung? Könnte man z.B. nicht sagen: Angenommen die Worte “Das ist meine Hand’ seien eine Mitteilung – wie konntest Du dann darauf rechnen, daß er die Mitteilung versteht? Ja, wenn es einem Zweifel unterliegt, ‘daß das eine Hand ist’, warum unterliegt da nicht auch einem Zweifel, daß ich ein Mensch bin, der dem Arzt dies mitteilt? – Anderseits kann man sich aber – wenn auch sehr seltsame – Fälle vorstellen wo diese Erklärung nicht überflüssig ist, oder nur überflüssig aber nicht absurd ist.
 
 ### [Ms-176](/ms-176/#31v.2+32r.1) <span class="fac">[31v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/31v.webp),[32r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/32r.webp)</span>
 
@@ -1992,7 +1992,7 @@ Meine Schwierigkeit läßt sich auch so <span class="doubt">demonstrieren</span>
 
 ### [Ms-176](/ms-176/#33r.3+33v.1) <span class="fac">[33r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/33r.webp),[33v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/33v.webp)</span>
 
-<span class="series-number">467</span> Ich sitze mit einem Philosophen im Garten; er sagt zu wiederholten Malen “Ich weiß, daß das ein Baum ist”, wobei er auf einen Baum in unsrer Nähe zeigt. Ein Dritter kommt daher & hört das, & ich sage ihm: “Dieser Mensch ist nicht verrückt. Wir philosophieren nur.”
+<span class="series-number">467</span> Ich sitze mit einem Philosophen im Garten; er sagt zu wiederholten Malen “Ich weiß, daß das ein Baum ist”, wobei er auf einen Baum in unsrer Nähe zeigt. Ein Dritter kommt daher & hört das, & ich sage ihm: “Dieser Mensch ist nicht verrückt: Wir philosophieren bloß.”
 
 ### [Ms-176](/ms-176/#33v.2+34r.1) <span class="fac">[33v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/33v.webp),[34r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/34r.webp)</span>
 
@@ -2016,7 +2016,7 @@ Jemand sagt irrelevant “Das ist ein Baum”. Er könnte den Satz sagen, weil e
 
 ### [Ms-176](/ms-176/#34v.2) <span class="fac">[34v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/34v.webp)</span>
 
-<span class="series-number">471</span> Es ist so schwer den _Anfang_ zu finden. Oder besser: Es ist schwer beim Anfang anzufangen. Und nicht zu versuchen weiter zurück zu gehen.
+<span class="series-number">471</span> Es ist so schwer den _Anfang_ zu finden. Oder besser: Es ist schwer am Anfang anzufangen. Und nicht zu versuchen weiter zurück zu gehen.
 
 ### [Ms-176](/ms-176/#34v.3) <span class="fac">[34v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/34v.webp)</span>
 
@@ -2032,17 +2032,17 @@ Jemand sagt irrelevant “Das ist ein Baum”. Er könnte den Satz sagen, weil e
 
 ### [Ms-176](/ms-176/#35r.3) <span class="fac">[35r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/35r.webp)</span>
 
-<span class="series-number">475</span> Ich will den Menschen hier als ein Tier betrachten. Als ein Wesen in einem primitiven Zustande. Denn welche Logik für ein primitives Verständigungsmittel genügt, deren brauchen wir uns auch nicht schämen. Die Sprache ist nicht aus einem Raisonnement entstanden.
+<span class="series-number">475</span> Ich will den Menschen hier als Tier betrachten; als ein primitives Wesen, dem man zwar Instinkt aber nicht Raisonnement zutraut. Denn welche Logik für ein primitives Verständigungsmittel genügt, deren brauchen wir uns auch nicht schämen. Die Sprache ist nicht aus einem Raisonnement hervorgegangen.
 
 ### [Ms-176](/ms-176/#35v.1) <span class="fac">[35v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/35v.webp)</span>
 
 <span class="series-number">476</span> 06.04.1951
 
-Das Kind lernt nicht, daß es Bücher gibt, daß es Sessel gibt, etc. etc., sondern es lernt Bücher holen, sich auf Sessel (zu) setzen, etc. Es kommen freilich später auch Fragen nach der Existenz auf: “Gibt es ein Einhorn?” u.s.w. Aber so eine Frage ist nur möglich, weil in der Regel keine ihm entsprechende auftritt. Denn wie weiß man, wie man sich von der Existenz des Einhorns zu überzeugen hat? Wie hat man die Methode gelernt, zu bestimmen, ob etwas existiere oder nicht?
+Das Kind lernt nicht, daß es Bücher gibt, daß es Sessel gibt, etc. etc., sondern es lernt Bücher holen, sich auf Sessel (zu) setzen, etc. Es kommen freilich später auch Fragen nach der Existenz auf: “Gibt es ein Einhorn?” u.s.w. Aber diese Frage ist nur möglich, weil in der Regel keine ihm entsprechende auftritt. Denn wie weiß man, wie man sich von der Existenz des Einhorns zu überzeugen hat? Wie hat man die Methode gelernt, zu bestimmen, ob etwas existiere oder nicht?
 
 ### [Ms-176](/ms-176/#35v.2+36r.1) <span class="fac">[35v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/35v.webp),[36r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/36r.webp)</span>
 
-<span class="series-number">477</span> “So muß man also wissen, daß die Gegenstände existieren, deren Namen man durch eine hinweisende Erklärung einem Kind beibringt.” – Warum muß man's wissen? Ist es nicht genug, daß Erfahrung später nicht das Gegenteil erweise? Warum soll denn das Sprachspiel auf einem Wissen ruhen?
+<span class="series-number">477</span> “So muß man also wissen, daß die Gegenstände existieren, deren Namen man durch eine hinweisende Erklärung einem Kind beibringt.” – Warum muß man's wissen? Ist es nicht genug, daß Erfahrung später nicht das Gegenteil erweise? Warum soll denn das Sprachspiel auf einem Wissen beruhen?
 
 ### [Ms-176](/ms-176/#36r.2) <span class="fac">[36r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/36r.webp)</span>
 
@@ -2052,7 +2052,7 @@ Glaubt das Kind, daß es Milch gibt? Oder weiß es, daß es Milch gibt? Weiß di
 
 ### [Ms-176](/ms-176/#36r.3) <span class="fac">[36r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/36r.webp)</span>
 
-<span class="series-number">479</span> Sollen wir sagen, daß die Erkenntnis, es gebe physikalische Gegenstände, eine sehr frühe, oder eine sehr späte ist?
+<span class="series-number">479</span> Sollen wir sagen, daß die Erkenntnis, es gebe physikalische Gegenstände, eine sehr frühe, oder eine sehr späte sei?
 
 ### [Ms-176](/ms-176/#36r.4+36v.1) <span class="fac">[36r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/36r.webp),[36v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/36v.webp)</span>
 
@@ -2062,7 +2062,7 @@ Das Kind, das das Wort “Baum” gebrauchen lernt. Man steht mit ihm vor einem 
 
 ### [Ms-176](/ms-176/#36v.2+37r.1) <span class="fac">[36v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/36v.webp),[37r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/37r.webp)</span>
 
-<span class="series-number">481</span> Wenn man M. sagen hört “Ich _weiß_, daß das ein Baum ist”, so versteht man plötzlich die, welche finden, das sei gar nicht ausgemacht. Die Sache kommt einem auf einmal unklar & verschwommen vor. Es ist als hätte M. das falsche Licht drauf fallen lassen. Es ist, als sähe ich ein Gemälde (vielleicht eine Bühnenmalerei) & erkenne von Weitem sofort & ohne den geringsten Zweifel, was es darstellt. Nun trete ich aber näher, & da sehe ich eine Menge Flecke verschiedener Farben, die alle höchst vieldeutig sind & durchaus keine Gewißheit geben.
+<span class="series-number">481</span> Wenn man M. sagen hört “Ich _weiß_, daß das ein Baum ist”, so versteht man plötzlich die, welche finden, das sei gar nicht ausgemacht. Die Sache kommt einem auf einmal unklar & verschwommen vor. Es ist als hätte M. das falsche Licht drauf fallen lassen. Es ist, als sähe ich ein Gemälde (vielleicht eine Bühnenmalerei) & erkenne von Weitem sofort & ohne den geringsten Zweifel, was es darstellt. Nun trete ich aber näher: & da sehe ich eine Menge Flecke verschiedener Farben, die alle höchst vieldeutig sind & durchaus keine Gewißheit geben.
 
 ### [Ms-176](/ms-176/#37r.2) <span class="fac">[37r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/37r.webp)</span>
 
@@ -2076,7 +2076,7 @@ A: “Weißt Du, oder glaubst Du nur, daß dieser Teil des Hauses neu dazugebaut
 
 ### [Ms-176](/ms-176/#37v.2) <span class="fac">[37v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/37v.webp)</span>
 
-<span class="series-number">484</span> Hier sagt man also “Ich weiß” & gibt den <span class="doubt">Grund</span> des Wissens an, oder man kann ihn doch angeben.
+<span class="series-number">484</span> Hier sagt man also “Ich weiß” & gibt das <span class="doubt">Wie</span> des Wissens an, oder man kann es doch angeben.
 
 ### [Ms-176](/ms-176/#37v.3+38r.1) <span class="fac">[37v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/37v.webp),[38r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/38r.webp)</span>
 
@@ -2108,11 +2108,11 @@ A: “Weißt Du, oder glaubst Du nur, daß dieser Teil des Hauses neu dazugebaut
 
 <span class="series-number">491</span> 10.04.1951
 
-“Weiß ich, oder glaub ich nur, daß ich L.W. heiße?” – Wenn die Frage hieße “Bin ich sicher, oder vermute ich nur, daß ich …?”, so könnte ich mich auf meine Antwort verlassen. –
+“Weiß ich, oder glaub ich nur, daß ich L.W. heiße?” – Ja, wenn die Frage hieße “Bin ich sicher, oder vermute ich nur, daß ich …?”, da könnte man sich auf meine Antwort verlassen. –
 
 ### [Ms-176](/ms-176/#39r.3+39v.1) <span class="fac">[39r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/39r.webp),[39v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/39v.webp)</span>
 
-<span class="series-number">492</span> “Weiß ich, oder glaube ich nur, …?” könnte man auch so ausdrücken: Wie, wenn es sich herauszustellen _schiene_, daß, was mir bisher dem Zweifel nicht zugänglich schien, <span class="doubt">falsch ist</span>? Würde ich da reagieren, wie wenn ein Glauben sich als falsch erwiesen hat; oder würde das den Boden meines Urteilens auszuschlagen scheinen? – Aber ich will hier natürlich nicht eine _Prophezeiung_. Würde ich einfach sagen “Das hätte ich nie gedacht!” – oder aber mich weigern (<span class="doubt">müssen</span>) mein Urteil zu revidieren, weil nämlich eine solche ‘revision’ einer Vernichtung aller Maßstäbe gleichkäme?
+<span class="series-number">492</span> “Weiß ich, oder glaube ich nur, …?” könnte man auch so ausdrücken: Wie, wenn es sich herauszustellen _schiene_, daß, was mir bisher dem Zweifel nicht zugänglich schien, nicht so sei, wie ich immer angenommen habe? Würde ich da reagieren, wie wenn ein Glauben sich als falsch erwiesen hat; oder würde das den Boden meines Urteilens auszuschlagen scheinen? – Aber ich will hier natürlich nicht eine _Prophezeiung_. Würde ich einfach sagen “Das hätte ich nie gedacht!” – oder aber mich weigern (<span class="doubt">müssen</span>) mein Urteil zu revidieren, weil nämlich eine solche ‘revision’ einer Vernichtung aller Maßstäbe gleichkäme?
 
 ### [Ms-176](/ms-176/#39v.2) <span class="fac">[39v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/39v.webp)</span>
 
@@ -2120,7 +2120,7 @@ A: “Weißt Du, oder glaubst Du nur, daß dieser Teil des Hauses neu dazugebaut
 
 ### [Ms-176](/ms-176/#39v.3) <span class="fac">[39v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/39v.webp)</span>
 
-<span class="series-number">494</span> “An diesem Satz kann ich nicht zweifeln, ohne alles Urteilen aufzugeben.”
+<span class="series-number">494</span> “Daran kann ich nicht zweifeln, ohne alles Urteilen aufzugeben.”
 
 ### [Ms-176](/ms-176/#40r.1) <span class="fac">[40r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/40r.webp)</span>
 
@@ -2130,7 +2130,7 @@ Aber was für ein Satz ist das?
 
 ### [Ms-176](/ms-176/#40r.2) <span class="fac">[40r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/40r.webp)</span>
 
-<span class="series-number">495</span> Man könnte Einem, der gegen die _gewissen_ Sätze Einwände machen wollte, einfach sagen “Ach Unsinn!”. Also nicht ihm antworten, sondern ihn zurechtweisen.
+<span class="series-number">495</span> Man könnte Einem, der gegen die zweifellosen Sätze Einwände machen wollte, einfach sagen “Ach Unsinn!”. Also nicht ihm antworten, sondern ihn zurechtweisen.
 
 ### [Ms-176](/ms-176/#40r.3) <span class="fac">[40r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/40r.webp)</span>
 
@@ -2138,7 +2138,7 @@ Aber was für ein Satz ist das?
 
 ### [Ms-176](/ms-176/#40r.4+40v.1) <span class="fac">[40r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/40r.webp),[40v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/40v.webp)</span>
 
-<span class="series-number">497</span> Wenn Einer Zweifel in mir aufrufen wollte & spräche: da täuscht Dich Dein Gedächtnis, dort bist Du betrogen worden, dort wieder hast Du Dich nicht gründlich genug überzeugt, etc., & ich ließe mich nicht erschüttern & bliebe bei meiner Gewißheit, – dann kann das schon darum nicht falsch sein, weil es (<span class="doubt">erst</span>) ein Spiel definiert.
+<span class="series-number">497</span> Wenn Einer Zweifel in mir erzeugen wollte & spräche: da täuscht Dich Dein Gedächtnis, dort bist Du betrogen worden, dort wieder hast Du Dich nicht gründlich genug überzeugt, etc., & ich ließe mich nicht erschüttern & bliebe bei meiner Gewißheit, – dann kann das schon darum nicht falsch sein, weil es (<span class="doubt">erst</span>) ein Spiel definiert.
 
 ### [Ms-176](/ms-176/#40v.2) <span class="fac">[40v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/40v.webp)</span>
 
@@ -2180,7 +2180,7 @@ Das Seltsame ist, daß, wenn schon ich es ganz richtig finde, daß Einer den Ver
 
 ### [Ms-176](/ms-176/#42v.2) <span class="fac">[42v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/42v.webp)</span>
 
-<span class="series-number">507</span> “Wenn mich dies täuscht, was bedeutet “täuschen” dann noch?”
+<span class="series-number">507</span> “Wenn mich dies täuscht, was heißt “täuschen” dann noch?”
 
 ### [Ms-176](/ms-176/#42v.3) <span class="fac">[42v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/42v.webp)</span>
 
@@ -2192,7 +2192,7 @@ Das Seltsame ist, daß, wenn schon ich es ganz richtig finde, daß Einer den Ver
 
 ### [Ms-176](/ms-176/#42v.5+43r.1) <span class="fac">[42v\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/42v.webp),[43r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/43r.webp)</span>
 
-<span class="series-number">510</span> Wenn ich sage “Ich _weiß_, daß das ein Handtuch ist”, so mache ich eine _Äußerung_. Ich denke nicht an eine Verifikation. Es ist für mich eine unmittelbare Äußerung. Ich denke nicht an Vergangenheit oder Zukunft. (Und so geht es natürlich auch Moore.) Ganz so, wie ein unmittelbares Zugreifen; wie ich ohne zu zweifeln nach dem Handtuch greife.
+<span class="series-number">510</span> Wenn ich sage “Natürlich weiß ich, daß das ein Handtuch ist”, so mache ich eine _Äußerung_. Ich denke nicht an eine Verifikation. Es ist für mich eine unmittelbare Äußerung. Ich denke nicht an Vergangenheit oder Zukunft. (Und so geht es natürlich auch Moore.) Ganz so, wie ein unmittelbares Zugreifen; wie ich ohne zu zweifeln nach dem Handtuch greife.
 
 ### [Ms-176](/ms-176/#43r.2) <span class="fac">[43r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/43r.webp)</span>
 
@@ -2202,7 +2202,7 @@ Das Seltsame ist, daß, wenn schon ich es ganz richtig finde, daß Einer den Ver
 
 <span class="series-number">512</span> 12.04.1951
 
-Die Frage ist doch die: “Wie, wenn Du auch in diesen fundamentalsten Dingen Deine Anschauung ändern müßtest?” Und darauf scheint mir die Antwort zu sein: “Du _mußt_ sie nicht ändern. Gerade darin liegt es, daß sie ‘fundamental’ sind.”
+Die Frage ist doch die: “Wie, wenn Du auch in diesen fundamentalsten Dingen Deine Meinung ändern müßtest?” Und darauf scheint mir die Antwort zu sein: “Du _mußt_ sie nicht ändern. Gerade darin liegt es, daß sie ‘fundamental’ sind.”
 
 ### [Ms-176](/ms-176/#43v.2) <span class="fac">[43v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/43v.webp)</span>
 
@@ -2230,19 +2230,19 @@ Die Frage ist doch die: “Wie, wenn Du auch in diesen fundamentalsten Dingen De
 
 ### [Ms-176](/ms-176/#44v.3+45r.1+45v.1) <span class="fac">[44v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/44v.webp),[45r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/45r.webp),[45v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/45v.webp)</span>
 
-<span class="series-number">519</span> Wenn Du einen Befehl befolgst “Bring mir ein Buch”, so ist es allerdings möglich, daß Du untersuchen mußt ob, was Du dort siehst, wirklich ein Buch ist, aber Du weißt dann doch, was man unter “Buch” versteht; & weißt Du das nicht, so kannst Du etwa nachschlagen, – aber dann mußt Du doch wissen, was ein anderes Wort bedeutet. Und, daß ein Wort das & das bedeutet, so & so gebraucht wird, ist eine Tatsache von eben der Art wie, daß, was Du dort siehst, ein Buch ist. Um also einen Befehl befolgen zu können, mußt Du über eine Erfahrungstatsache außer Zweifel sein. Ja der Zweifel beruht nur auf dem, was außer Zweifel ist. Da aber ein Sprachspiel etwas ist, was in wiederholten Spielhandlungen in der Zeit besteht, so scheint es, man könne in keinem _einzelnen_ Falle sagen, das & das müsse außer Zweifel stehen, wenn es ein Sprachspiel geben solle, wohl aber, daß, _in der Regel_, irgendwelche Erfahrungsurteile außer Zweifel stehen müssen.
+<span class="series-number">519</span> Wenn Du einen Befehl befolgst “Bring mir ein Buch”, so ist es allerdings möglich, daß Du untersuchen mußt ob, was Du dort siehst, wirklich ein Buch ist, aber Du weißt dann doch, was man unter “Buch” versteht; & weißt Du das nicht, so kannst Du etwa nachschlagen, – aber dann mußt Du doch wissen, was ein anderes Wort bedeutet. Und, daß ein Wort das & das bedeutet, so & so gebraucht wird, ist wieder eine Erfahrungstatsache wie die, daß jener Gegenstand ein Buch ist. Um also einen Befehl befolgen zu können, mußt Du über eine Erfahrungstatsache außer Zweifel sein. Ja der Zweifel beruht nur auf dem, was außer Zweifel ist. Da aber ein Sprachspiel etwas ist, was in wiederholten Spielhandlungen in der Zeit besteht, so scheint es, man könne in keinem _einzelnen_ Falle sagen, das & das müsse außer Zweifel stehen, wenn es ein Sprachspiel geben solle, wohl aber, daß, _in der Regel_, irgendwelche Erfahrungsurteile außer Zweifel stehen müssen.
 
 ### [Ms-176](/ms-176/#45v.2+46r.1) <span class="fac">[45v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/45v.webp),[46r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/46r.webp)</span>
 
 <span class="series-number">520</span> 13.04.1951
 
-Moore hat ein gutes Recht zu sagen, er wisse, daß vor ihm ein Baum steht. Natürlich kann er sich darin irren. (Denn es ist ja hier nicht wie mit der Äußerung “Ich glaube, dort steht ein Baum”.) Aber, ob er in diesem Fall recht hat, oder sich irrt, ist philosophisch nicht von Belang. Wenn M. die bekämpft, die sagen, so etwas könne man nicht eigentlich wissen, so kann er es nicht tun, indem er versichert: _er_ wisse das & das. Denn das braucht man ihm nicht zu glauben. Hätten seine Gegner behauptet, man könne das & das nicht _glauben_, dann hätte er ihnen antworten können “_Ich_ glaube es”.
+Moore hat ein gutes Recht zu sagen, er wisse, daß vor ihm ein Baum steht. Natürlich kann er sich darin irren. (Denn es ist ja hier nicht wie mit der Äußerung “Ich glaube, dort steht ein Baum”.) Aber, ob er in diesem Fall recht hat, oder sich irrt, ist philosophisch nicht von Belang. Wenn M. die bekämpft, die sagen, so etwas könne man nicht eigentlich wissen, so kann er es nicht tun, indem er versichert: _er_ wisse das & das. Denn das braucht man ihm nicht zu glauben. Hätten seine Gegner behauptet, man könne das & das nicht _glauben_, so hätte er ihnen antworten können “_Ich_ glaube es”.
 
 ### [Ms-176](/ms-176/#46r.2) <span class="fac">[46r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/46r.webp)</span>
 
 <span class="series-number">521</span> 14.04.1951
 
-Moores Fehler liegt darin, auf die Behauptung, man könne das nicht wissen, zu antworten “Ich weiß es”.
+Moores Fehler liegt darin, auf die Behauptung, man könne das nicht wissen, zu entgegnen “Ich weiß es”.
 
 ### [Ms-176](/ms-176/#46r.3+46v.1) <span class="fac">[46r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/46r.webp),[46v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/46v.webp)</span>
 
@@ -2256,11 +2256,11 @@ Moores Fehler liegt darin, auf die Behauptung, man könne das nicht wissen, zu a
 
 ### [Ms-176](/ms-176/#51v.2+52r.1+52v.1+53r.1) <span class="fac">[51v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/51v.webp),[52r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/52r.webp),[52v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/52v.webp),[53r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/53r.webp)</span>
 
-<span class="series-number">524</span> Ist es für unsre Sprachspiele (‘Befehlen & Gehorchen’, z.B.) wesentlich, daß ein Zweifel an gewissen Stellen nicht eintritt, oder genügt es wenn das Gefühl der Sicherheit besteht, wenn auch mit einem leichten Anhauch des Zweifels? Genügt es also, wenn ich zwar nicht wie jetzt, _ohne weiteres_, ohne die Dazwischenkunft irgend eines Zweifels, etwas ‘schwarz’, ‘grün’, ‘rot’ nenne, – aber statt dessen doch sage “Ich bin sicher, daß das rot ist”, wie man etwa sagt “Ich bin sicher, daß er heute kommen wird” (also mit dem ‘Gefühl der Sicherheit’)? Das begleitende Gefühl ist uns natürlich gleichgültig, & ebensowenig brauchen wir uns um die Worte “Ich bin sicher, daß” bekümmern. – Wichtig ist, ob ein Unterschied in der _Praxis_ der Sprache damit zusammengeht. Man könnte fragen, ob er überall dort, wo wir, z.B., mit Sicherheit einen Bericht aussprechen, (bei einem Versuch z.B. schauen wir in eine Röhre & melden die Farbe, die wir durch sie beobachten), ob er bei dieser Gelegenheit sagt “Ich bin sicher”. Tut er dies, so wird man zuerst geneigt sein seine Angabe zu überprüfen. Zeigt sich aber, daß er ganz zuverlässig ist, so wird man erklären, seine Redeweise sei nur eine Verschrobenheit, die die Sache nicht berührt. Man könnte z.B. annehmen, daß er skeptische Philosophen gelesen habe, überzeugt worden sei, man könne nichts wissen, & darum diese Redeweise angenommen habe. Wenn wir erst einmal an sie gewöhnt sind, so tut sie <span class="doubt">der Praxis</span> keinen Eintrag.
+<span class="series-number">524</span> Ist es für unsre Sprachspiele (‘Befehlen & Gehorchen’, z.B.) wesentlich, daß ein Zweifel an gewissen Stellen nicht eintritt, oder genügt es wenn das Gefühl der Sicherheit besteht, wenn auch mit einem leichten Anhauch des Zweifels? Genügt es also, wenn ich zwar nicht wie jetzt, _ohne weiteres_, ohne die Dazwischenkunft des Zweifels, etwas ‘schwarz’, ‘grün’, ‘rot’ nenne, – aber statt dessen doch sage “Ich bin sicher, daß das rot ist”, wie man etwa sagt “Ich bin sicher, daß er heute kommen wird” (also mit dem ‘Gefühl der Sicherheit’)? Das begleitende Gefühl ist uns natürlich gleichgültig, & ebensowenig brauchen wir uns um die Worte “Ich bin sicher, daß” bekümmern. – Wichtig ist, ob ein Unterschied in der _Praxis_ der Sprache damit zusammengeht. Man könnte fragen, ob er überall dort, wo wir, z.B., mit Sicherheit eine Meldung machen, (bei einem Versuch z.B. schauen wir in eine Röhre & melden die Farbe, die wir durch sie beobachten), ob er bei dieser Gelegenheit sagt “Ich bin sicher”. Tut er dies, so wird man zuerst geneigt sein seine Angabe zu überprüfen. Zeigt sich aber, daß er ganz zuverlässig ist, so wird man erklären, seine Redeweise sei nur eine Verschrobenheit, die die Sache nicht berührt. Man könnte z.B. annehmen, daß er skeptische Philosophen gelesen habe, überzeugt worden sei, man könne nichts wissen, & darum diese Redeweise angenommen habe. Wenn wir erst einmal an sie gewöhnt sind, so tut sie <span class="doubt">der Praxis</span> keinen Eintrag.
 
 ### [Ms-176](/ms-176/#53r.2) <span class="fac">[53r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/53r.webp)</span>
 
-<span class="series-number">525</span> Wie sieht also der Fall aus, wo Einer wirklich zu den Farbnamen, z.B., eine andere Beziehung hat als wir? Wo nämlich ein leiser Zweifel, oder die Möglichkeit eines Zweifels, in ihrem Gebrauch besteht.
+<span class="series-number">525</span> Wie sieht also der Fall aus, wo Einer wirklich zu den Farbnamen, z.B., eine andere Beziehung hat als wir? Wo nämlich ein leiser Zweifel, oder die Möglichkeit eines Zweifels, in ihrem Gebrauch bestehen bleibt.
 
 ### [Ms-176](/ms-176/#53r.3+53v.1) <span class="fac">[53r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/53r.webp),[53v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/53v.webp)</span>
 
@@ -2286,7 +2286,7 @@ Wer beim Anblick eines englischen Postkastens sagte: “Ich bin sicher, er ist r
 
 ### [Ms-176](/ms-176/#54v.1) <span class="fac">[54v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/54v.webp)</span>
 
-<span class="series-number">531</span> Ist es nun aber nicht richtig, meinen gegenwärtigen Zustand _so_ zu beschreiben: ich _wisse_, wie diese Farbe auf Deutsch heiß<span class="doubt">t</span>? Und wenn das richtig ist, warum soll ich dann nicht meinen Zustand mit den entsprechenden Worten “Ich weiß etc.” beschreiben.
+<span class="series-number">531</span> Ist es nun aber nicht richtig, meinen gegenwärtigen Zustand _so_ zu beschreiben: ich _wisse_, wie diese Farbe auf Deutsch heiße? Und wenn das richtig ist, warum soll ich dann nicht meinen Zustand mit den entsprechenden Worten “Ich weiß etc.” beschreiben.
 
 ### [Ms-176](/ms-176/#54v.2) <span class="fac">[54v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/54v.webp)</span>
 
@@ -2298,7 +2298,7 @@ Wer beim Anblick eines englischen Postkastens sagte: “Ich bin sicher, er ist r
 
 ### [Ms-176](/ms-176/#55r.2) <span class="fac">[55r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/55r.webp)</span>
 
-<span class="series-number">533</span> Nun, wenn es richtig war, außer <span class="doubt">dem Zusammenhange</span> seinen Zustand zu beschreiben, dann war es auch richtig außer <span class="doubt">dem Zusammenhange</span> die Worte “Das ist ein Baum” auszusprechen.
+<span class="series-number">533</span> Nun, wenn es richtig war, außer <span class="doubt">dem Zusammenhange</span> seinen Zustand zu beschreiben, dann war es ebenso richtig außer <span class="doubt">dem Zusammenhange</span> die Worte “Das ist ein Baum” auszusprechen.
 
 ### [Ms-176](/ms-176/#55r.3+55v.1) <span class="fac">[55r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/55r.webp),[55v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/55v.webp)</span>
 
@@ -2326,7 +2326,7 @@ Wer beim Anblick eines englischen Postkastens sagte: “Ich bin sicher, er ist r
 
 ### [Ms-176](/ms-176/#56v.1) <span class="fac">[56v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/56v.webp)</span>
 
-<span class="series-number">540</span> Ein Hund könnte lernen auf den Ruf “N” zu N zu laufen & auf den Ruf “M” zu “M”, – wüßte er aber darum , wie die Leute heißen?
+<span class="series-number">540</span> Ein Hund könnte lernen auf den Ruf “N” zu N zu laufen & auf den Ruf “M” zu “M”, – wüßte er aber darum, wie die Leute heißen?
 
 ### [Ms-176](/ms-176/#56v.2) <span class="fac">[56v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/56v.webp)</span>
 
@@ -2378,7 +2378,7 @@ Die Prätentionen sind eine Hypothek die die Denkkraft des Philosophen belastet.
 
 ### [Ms-176](/ms-176/#58r.3) <span class="fac">[58r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/58r.webp)</span>
 
-<span class="series-number">551</span> Und beantwortet man diese Frage, so muß es nach allgemein anerkannten Grundsätzen geschehen. _So_ weiß man soetwas.
+<span class="series-number">551</span> Und beantwortet man diese Frage, so muß es nach allgemein festgelegten Grundsätzen geschehen. _So_ läßt sich soetwas wissen.
 
 ### [Ms-176](/ms-176/#58r.4+58v.1) <span class="fac">[58r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/58r.webp),[58v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/58v.webp)</span>
 
@@ -2386,11 +2386,11 @@ Die Prätentionen sind eine Hypothek die die Denkkraft des Philosophen belastet.
 
 ### [Ms-176](/ms-176/#58v.2+59r.1) <span class="fac">[58v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/58v.webp),[59r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/59r.webp)</span>
 
-<span class="series-number">553</span> Es ist seltsam: Wenn ich, ohne besondern Anlaß, sage “Ich weiß”, z.B. “Ich weiß, daß ich jetzt auf einem Sessel sitze”, so erscheint mir der Satz ungerechtfertigt & anmaßend. Mache ich aber die gleiche Aussage, wo ein Bedürfnis nach ihr vorhanden ist, so erscheint sie mir nun, obgleich ich ihrer Wahrheit nicht um ein Haar sicherer bin, als vollkommen gerechtfertigt & alltäglich.
+<span class="series-number">553</span> Es ist seltsam: Wenn ich, ohne besondern Anlaß, sage “Ich weiß”, z.B. “Ich weiß, daß ich jetzt auf einem Sessel sitze”, so erscheint mir die Aussage ungerechtfertigt & anmaßend. Mache ich aber die gleiche Aussage, wo ein Bedürfnis danach vorhanden ist, so erscheint sie mir nun, obgleich ich ihrer Wahrheit nicht um ein Haar sicherer bin, als vollkommen gerechtfertigt & alltäglich.
 
 ### [Ms-176](/ms-176/#59r.2) <span class="fac">[59r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/59r.webp)</span>
 
-<span class="series-number">554</span> In ihrem Sprachspiel ist sie nicht anmaßend. Sie steht dort nicht höher als eben das menschliche Sprachspiel: Denn sie hat ihre (sehr) besondre Anwendung. Wie ich aber den Satz außerhalb seinem Zusammenhang sage, so erscheint er in einem falschen Lichte. Denn dann ist es, als wollte ich versichern, daß es Dinge gibt, die ich _weiß_. Worüber Gott selber mir nichts erzählen könnte.
+<span class="series-number">554</span> In ihrem Sprachspiel ist sie nicht anmaßend. Sie steht dort nicht höher als eben das menschliche Sprachspiel: Denn da hat sie ihre eingeschränkte Anwendung. Wie ich aber den Satz außerhalb seinem Zusammenhang sage, so erscheint er in einem falschen Lichte. Denn dann ist es, als wollte ich versichern, daß es Dinge gibt, die ich _weiß_. Worüber Gott selber mir nichts erzählen könnte.
 
 ### [Ms-176](/ms-176/#59v.1+60r.1) <span class="fac">[59v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/59v.webp),[60r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/60r.webp)</span>
 
@@ -2404,11 +2404,11 @@ Wir sagen, wir wissen, daß das Wasser kocht, wenn es an's Feuer gestellt wird. 
 
 ### [Ms-176](/ms-176/#60r.3) <span class="fac">[60r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/60r.webp)</span>
 
-<span class="series-number">557</span> Ein Kriegsgericht mag zu beurteilen haben, ob es in dieser Lage vernünftig war, das & das mit Sicherheit (wenn auch fälschlich) anzunehmen.
+<span class="series-number">557</span> Ein Kriegsgericht mag zu beurteilen haben, ob es in der & der Lage vernünftig war, das & das mit Sicherheit (wenn auch fälschlich) anzunehmen.
 
 ### [Ms-176](/ms-176/#60r.4+60v.1) <span class="fac">[60r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/60r.webp),[60v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/60v.webp)</span>
 
-<span class="series-number">558</span> Wir sagen, wir wissen, daß das Wasser unter den & den Umständen kocht & nicht gefriert. Ist es denkbar, daß wir uns darin irren? Würde nicht ein Irrtum alles Urteil mit sich reißen? Ich meine: Was könnte aufrecht stehen, wenn das fiele? Könnte Einer etwas finden, & wir nun sagen: “Es war ein Irrtum”? Was immer in Zukunft geschehen mag, wie immer sich Wasser in Zukunft verhalten mag, – wir _wissen_, daß es sich bis jetzt in unzähligen Fällen _so_ verhalten hat. Diese Tatsache ist in die Grundlagen unseres Sprachspiels eingeschmolzen.
+<span class="series-number">558</span> Wir sagen, wir wissen, daß das Wasser unter den & den Umständen kocht & nicht gefriert. Ist es denkbar, daß wir uns darin irren? Würde nicht ein Irrtum alles Urteil mit sich reißen? Ich meine: Was könnte aufrecht stehen, wenn das fiele? Könnte Einer etwas finden, & wir nun sagen: “Es war ein Irrtum”? Was immer in Zukunft geschehen mag, wie immer sich Wasser in Zukunft verhalten mag, – wir _wissen_, daß es sich bis jetzt in unzähligen Fällen _so_ verhalten hat. Diese Tatsache ist in das Fundament unseres Sprachspiels eingegossen.
 
 ### [Ms-176](/ms-176/#60v.2+61r.1) <span class="fac">[60v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/60v.webp),[61r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/61r.webp)</span>
 
@@ -2424,11 +2424,11 @@ Wir sagen, wir wissen, daß das Wasser kocht, wenn es an's Feuer gestellt wird. 
 
 ### [Ms-176](/ms-176/#61r.4) <span class="fac">[61r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/61r.webp)</span>
 
-<span class="series-number">562</span> Immerhin ist es wichtig, sich eine Sprache vorzustellen, in der es _unsern_ Begriff ‘wissen’ nicht gibt.
+<span class="series-number">562</span> Immerhin wäre es wichtig, sich eine Sprache vorzustellen, in der es _unsern_ Begriff ‘wissen’ nicht gibt.
 
 ### [Ms-176](/ms-176/#61r.5+61v.1+62r.1) <span class="fac">[61r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/61r.webp),[61v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/61v.webp),[62r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/62r.webp)</span>
 
-<span class="series-number">563</span> Man sagt “Ich _weiß_, daß er Schmerzen hat”, obwohl man keinen überzeugenden Grund dafür angeben kann. – Ist das dasselbe wie “Ich bin sicher, daß er …”? – Nein. “Ich bin sicher” gibt Dir die subjektive Sicherheit. “Ich weiß” heißt, daß zwischen mir, der es weiß, & dem, der's nicht weiß, ein Unterschied des Verständnisses liegt. (Etwa gegründet auf einen Unterschied des Grads der Erfahrung.) Sage ich in der Mathematik “Ich weiß”, so ist die Rechtfertigung dafür ein Beweis. Wenn man in diesen beiden Fällen statt “Ich weiß” “Du kannst Dich drauf verlassen” sagt, so ist die Begründung jedesmal von andrer Art. Und die Begründung hat ein Ende.
+<span class="series-number">563</span> Man sagt “Ich _weiß_, daß er Schmerzen hat”, obwohl man keinen überzeugenden Grund dafür angeben kann. – Ist das dasselbe wie “Ich bin sicher, daß er …”? – Nein. “Ich bin sicher” gibt Dir etwas Subjektives. “Ich weiß” heißt, daß zwischen mir, der es weiß, & dem, der's nicht weiß, ein Unterschied des Verständnisses liegt. (Etwa gegründet auf einen Unterschied des Grads der Erfahrung.) Sage ich in der Mathematik “Ich weiß”, so ist die Rechtfertigung dafür ein Beweis. Wenn man in diesen beiden Fällen statt “Ich weiß” “Du kannst Dich drauf verlassen” sagt, so ist die Begründung jedesmal von andrer Art. Und die Begründung hat ein Ende.
 
 ### [Ms-176](/ms-176/#62r.2) <span class="fac">[62r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/62r.webp)</span>
 
@@ -2444,7 +2444,7 @@ Wir sagen, wir wissen, daß das Wasser kocht, wenn es an's Feuer gestellt wird. 
 
 ### [Ms-176](/ms-176/#63r.2) <span class="fac">[63r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/63r.webp)</span>
 
-<span class="series-number">567</span> Und ist nun das Wissen, daß ich L. W. heiße, von der gleichen Art wie das, daß Wasser bei 100˚ C siedet? Diese Frage ist natürlich falsch gestellt.
+<span class="series-number">567</span> Und ist nun mein Wissen, daß ich L. W. heiße, von der gleichen Art wie das, daß Wasser bei 100˚ C siedet? Diese Frage ist natürlich falsch gestellt.
 
 ### [Ms-176](/ms-176/#63r.3) <span class="fac">[63r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/63r.webp)</span>
 
@@ -2464,7 +2464,7 @@ Wir sagen, wir wissen, daß das Wasser kocht, wenn es an's Feuer gestellt wird. 
 
 ### [Ms-176](/ms-176/#63v.4+64r.1) <span class="fac">[63v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/63v.webp),[64r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/64r.webp)</span>
 
-<span class="series-number">572</span> Ich scheine doch zu wissen daß ich mich, in meinem eigenen Namen z.B., nicht irren kann! Das drückt sich darin aus: “Wenn das falsch ist, dann bin ich verrückt.” Nun gut, aber das sind Worte; aber welchen Einfluß hat es auf die Anwendung der Sprache?
+<span class="series-number">572</span> Ich scheine doch zu wissen daß ich mich, in meinem eigenen Namen z.B., nicht irren kann! Das drückt sich in den Worten aus: “Wenn das falsch ist, dann bin ich verrückt.” Nun gut, aber das sind Worte; aber welchen Einfluß hat es auf die Anwendung der Sprache?
 
 ### [Ms-176](/ms-176/#64r.2) <span class="fac">[64r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/64r.webp)</span>
 
@@ -2480,11 +2480,11 @@ Wir sagen, wir wissen, daß das Wasser kocht, wenn es an's Feuer gestellt wird. 
 
 ### [Ms-176](/ms-176/#64v.2) <span class="fac">[64v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/64v.webp)</span>
 
-<span class="series-number">576</span> Man könnte fragen “Wie weiß ich, daß ich mich in meinem Namen nicht irre?” – & wenn darauf geantwortet würde “Weil ich ihn so oft verwendet habe”, so könnte man weiterfragen: “Wie weiß ich, daß ich mich _darin_ nicht irre?!” Und hier kann das “Wie weiß ich” keine Bedeutung mehr haben.
+<span class="series-number">576</span> Man könnte sagen “Wie weiß ich, daß ich mich in meinem Namen nicht irre?” – & wenn darauf geantwortet würde “Weil ich ihn so oft verwendet habe”, so könnte man weiterfragen: “Wie weiß ich, daß ich mich _darin_ nicht irre?!” Und hier kann das “Wie weiß ich” keine Bedeutung mehr haben.
 
 ### [Ms-176](/ms-176/#64v.3+65r.1) <span class="fac">[64v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/64v.webp),[65r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/65r.webp)</span>
 
-<span class="series-number">577</span> “Ich weiß meinen Namen mit voller Bestimmtheit.” Ich würde mich weigern, irgendein Argument in betracht zu ziehen, welches das Gegenteil zeigen wollte! Und was heißt: “Ich _würde_ mich weigern”? Ist es der Ausdruck einer Absicht?
+<span class="series-number">577</span> “Ich weiß meinen Namen mit voller Bestimmtheit.” Ich würde mich weigern, irgendein Argument in betracht zu ziehen, das das Gegenteil zeigen wollte! Und was heißt: “Ich _würde_ mich weigern”? Ist es der Ausdruck einer Absicht?
 
 ### [Ms-176](/ms-176/#65r.2) <span class="fac">[65r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/65r.webp)</span>
 
@@ -2502,7 +2502,7 @@ Es könnte doch sein, daß, wenn immer ich sagte “Ich weiß es”, es sich als
 
 ### [Ms-176](/ms-176/#65v.2) <span class="fac">[65v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/65v.webp)</span>
 
-<span class="series-number">581</span> Ich könnte mir aber vielleicht dennoch nicht helfen, & würde weiter versichern “Ich weiß –”. Aber wie hat denn der Mensch den Ausdruck gelernt?
+<span class="series-number">581</span> Ich könnte mir aber vielleicht dennoch nicht helfen, & würde weiter versichern “Ich weiß –”. Aber wie hat denn das Kind den Ausdruck gelernt?
 
 ### [Ms-176](/ms-176/#65v.3) <span class="fac">[65v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/65v.webp)</span>
 
@@ -2514,7 +2514,7 @@ Es könnte doch sein, daß, wenn immer ich sagte “Ich weiß es”, es sich als
 
 ### [Ms-176](/ms-176/#66r.2) <span class="fac">[66r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/66r.webp)</span>
 
-<span class="series-number">584</span> Wäre es möglich, das Verbum “wissen” nur in der Frage “Wie weißt Du das?” zu benutzen, die auf eine einfache Behauptung folgt? – Statt “Das weiß ich schon” sagt man “Das ist mir bekannt”; & die folgt nur auf die Mitteilung der Tatsache. Aber was sagt man statt “Ich weiß, was das ist”?
+<span class="series-number">584</span> Wäre es möglich, das Verbum “wissen” nur in der Frage “Wie weißt Du das?” zu benutzen, die auf die einfache Behauptung folgt? – Statt “Das weiß ich schon” sagt man “Das ist mir bekannt”; & die folgt nur auf die Mitteilung der Tatsache. Aber was sagt man statt “Ich weiß, was das ist”?
 
 ### [Ms-176](/ms-176/#66r.3) <span class="fac">[66r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/66r.webp)</span>
 
@@ -2534,7 +2534,7 @@ Es könnte doch sein, daß, wenn immer ich sagte “Ich weiß es”, es sich als
 
 ### [Ms-176](/ms-176/#67v.2) <span class="fac">[67v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/67v.webp)</span>
 
-<span class="series-number">589</span> Wie lernt denn Einer den Zustand des Wissens erkennen?
+<span class="series-number">589</span> Wie lernt denn Einer seinen Zustand des Wissens erkennen?
 
 ### [Ms-176](/ms-176/#67v.3) <span class="fac">[67v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/67v.webp)</span>
 
@@ -2564,7 +2564,7 @@ Es könnte doch sein, daß, wenn immer ich sagte “Ich weiß es”, es sich als
 
 ### [Ms-176](/ms-176/#69r.2+69v.1) <span class="fac">[69r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/69r.webp),[69v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/69v.webp)</span>
 
-<span class="series-number">596</span> Wenn Einer mir mitteilt, sein Name sei N.N., so hat es Sinn für mich, ihn zu fragen “Kannst Du Dich darin irren?” Das ist eine regelrechte Frage im Sprachspiel. Und es hat darauf die Antwort Ja & Nein Sinn. – Nun ist freilich auch diese Antwort nicht unfehlbar, d.h. sie kann sich einmal als falsch erweisen, aber das nimmt der Frage “Kannst Du Dich …” & der Antwort “Nein” nicht ihren Sinn.
+<span class="series-number">596</span> Wenn Einer mir mitteilt, sein Name sei N.N., so hat es Sinn für mich, ihn zu fragen “Kannst Du Dich darin irren?” Das ist eine regelrechte Frage im Sprachspiel. Und es hat darauf die Antwort Ja & Nein Sinn. – Nun ist freilich auch diese Antwort nicht unfehlbar, d.h. sie kann sich einmal als falsch erweisen, aber das macht die Frage “Kannst Du Dich …” & die Antwort “Nein” sinnlos.
 
 ### [Ms-176](/ms-176/#69v.2) <span class="fac">[69v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/69v.webp)</span>
 
@@ -2572,7 +2572,7 @@ Es könnte doch sein, daß, wenn immer ich sagte “Ich weiß es”, es sich als
 
 ### [Ms-176](/ms-176/#69v.3+70r.1) <span class="fac">[69v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/69v.webp),[70r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/70r.webp)</span>
 
-<span class="series-number">598</span> Aber könnte man nicht auf die Frage “Kannst Du …” antworten: “Ich will Dir den Fall beschreiben & Du kannst dann selbst beurteilen, ob ich mich irren kann”? Z.B., wenn es sich um den Namen der Person handelt könnte der Fall so stehen, daß die Person diesen Namen nie gebraucht hat, sich aber entsinnt, ihn auf einem Dokument gelesen zu haben, – & anderseits könnte die Antwort sein: “Ich habe diesen Namen mein ganzes Leben lang geführt, bin von allen Menschen so genannt worden”. Wenn _das_ nicht der Antwort “Ich kann mich darin nicht irren” gleichkommt, so hat sie überhaupt keinen Sinn. Und ganz offenbar wird doch damit auf einen sehr wichtigen Unterschied gedeutet.
+<span class="series-number">598</span> Aber könnte man nicht auf die Frage “Kannst Du …” antworten: “Ich will Dir den Fall beschreiben & Du kannst dann selbst beurteilen, ob ich mich irren kann”? Z.B., wenn es sich um einen Namen der Person handelt könnte der Fall so stehen, daß die Person diesen Namen nie gebraucht hat, sich aber entsinnt, ihn auf einem Dokument gelesen zu haben, – & anderseits könnte die Antwort sein: “Ich habe diesen Namen mein ganzes Leben lang geführt, bin von allen Menschen so genannt worden”. Wenn _das_ nicht der Antwort “Ich kann mich darin nicht irren” gleichkommt, so hat sie überhaupt keinen Sinn. Und ganz offenbar wird doch damit auf einen sehr wichtigen Unterschied gedeutet.
 
 ### [Ms-176](/ms-176/#70r.2+70v.1+71r.1) <span class="fac">[70r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/70r.webp),[70v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/70v.webp),[71r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/71r.webp)</span>
 
@@ -2604,7 +2604,7 @@ Soll ich sagen “Ich glaube an die Physik”, oder “Ich weiß, daß die Physi
 
 ### [Ms-176](/ms-176/#72v.2) <span class="fac">[72v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/72v.webp)</span>
 
-<span class="series-number">605</span> Aber wie, wenn die Aussage des Physikers Aberglaube wäre, & es ebenso falsch ist, daß das Urteil sich nach ihr, wie daß es sich nach einer Feuerprobe richtet?
+<span class="series-number">605</span> Aber wie, wenn die Aussage des Physikers Aberglaube wäre, & es ebenso absurd wäre, daß das Urteil sich nach ihr, wie daß es sich nach einer Feuerprobe richtet?
 
 ### [Ms-176](/ms-176/#72v.3+73r.1) <span class="fac">[72v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/72v.webp),[73r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/73r.webp)</span>
 
@@ -2620,11 +2620,11 @@ Soll ich sagen “Ich glaube an die Physik”, oder “Ich weiß, daß die Physi
 
 ### [Ms-176](/ms-176/#73v.2) <span class="fac">[73v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/73v.webp)</span>
 
-<span class="series-number">609</span> Angenommen, wir träfen Leute, die das nicht als triftigen Grund betrachteten. Nun, wie stellen wir uns das vor? Sie befragen statt dessen etwa ein Orakel. (Und wir halten sie darum für primitiv.) Ist es falsch, daß sie ein Orakel befragen & sich nach ihm richten? – Wenn wir dies “falsch” nennen, gehen wir nicht schon von unserm Sprachspiel aus & _bekämpfen_ das ihre?
+<span class="series-number">609</span> Angenommen, wir träfen Leute, die das nicht als triftigen Grund betrachteten. Nun, wie stellen wir uns das vor? Sie befragen statt des Physikers etwa ein Orakel. (Und wir halten sie darum für primitiv.) Ist es falsch, daß sie ein Orakel befragen & sich nach ihm richten? – Wenn wir dies “falsch” nennen, gehen wir nicht schon von unserm Sprachspiel aus & _bekämpfen_ das ihre?
 
 ### [Ms-176](/ms-176/#73v.3+74r.1) <span class="fac">[73v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/73v.webp),[74r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/74r.webp)</span>
 
-<span class="series-number">610</span> Und haben wir recht oder unrecht darin, daß wir's bekämpfen? Man könnte freilich unser Vorgehen mit allerlei Schlagworten (slogans) stützen.
+<span class="series-number">610</span> Und haben wir recht oder unrecht darin, daß wir's bekämpfen? Man wird freilich unser Vorgehen mit allerlei Schlagworten (slogans) aufstützen.
 
 ### [Ms-176](/ms-176/#74r.2) <span class="fac">[74r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/74r.webp)</span>
 
@@ -2636,7 +2636,7 @@ Soll ich sagen “Ich glaube an die Physik”, oder “Ich weiß, daß die Physi
 
 ### [Ms-176](/ms-176/#74v.1+75r.1) <span class="fac">[74v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/74v.webp),[75r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/75r.webp)</span>
 
-<span class="series-number">613</span> Wenn ich nun sage “Ich weiß, daß das Wasser im Kessel auf der Gasflamme nicht gefrieren, sondern kochen wird”, so scheine ich zu diesem “Ich weiß” so berechtigt wie zu _irgend_ einem. ‘Wenn ich etwas weiß, so weiß ich _das_.’ – Oder weiß ich, daß der Mensch mir gegenüber mein alter Freund so & so ist, mit noch _größerer_ Gewißheit? Und wie vergleicht sich das mit dem Satz, daß ich aus zwei _Augen_ schaue, & sie sehen werde, wenn ich in den Spiegel schaue? – Ich weiß nicht mit Sicherheit, was ich da antworten soll. – Aber es ist doch ein Unterschied zwischen den Fällen. Wenn das Wasser auf der Flamme gefriert, werde ich freilich im höchsten Maße erstaunt sein, aber einen mir noch unbekannnten Einfluß annehmen & etwa Physikern die Sache zur Beurteilung <span class="doubt">überlassen</span>. – Was aber könnte mich daran zweifeln machen, daß dieser Mensch hier N.N. ist, den ich seit Jahren kenne. Hier schiene ein Zweifel alles nach sich zu ziehen & ein Chaos zu erzeugen.
+<span class="series-number">613</span> Wenn ich nun sage “Ich weiß, daß das Wasser im Kessel auf der Gasflamme nicht gefrieren, sondern kochen wird”, so scheine ich zu diesem “Ich weiß” so berechtigt wie zu _irgend_ einem. ‘Wenn ich etwas weiß, so weiß ich _das_.’ – Oder weiß ich, daß der Mensch mir gegenüber mein alter Freund so & so ist, mit noch _größerer_ Gewißheit? Und wie vergleicht sich das mit dem Satz, daß ich aus zwei _Augen_ schaue, & sie sehen werde, wenn ich in den Spiegel schaue? – Ich weiß nicht mit Sicherheit, was ich da antworten soll. – Aber es ist doch ein Unterschied zwischen den Fällen. Wenn das Wasser auf der Flamme gefriert, werde ich freilich im höchsten Maße erstaunt sein, aber einen mir noch unbekannnten Einfluß annehmen & etwa Physikern die Sache zur Beurteilung <span class="doubt">überlassen</span>. – Was aber könnte mich daran zweifeln machen, daß dieser Mensch hier N.N. ist, den ich seit Jahren kenne. Hier schiene ein Zweifel alles nach sich zu ziehen & in ein Chaos zu stürzen.
 
 ### [Ms-176](/ms-176/#75r.2+75v.1) <span class="fac">[75r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/75r.webp),[75v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/75v.webp)</span>
 
@@ -2652,19 +2652,19 @@ Soll ich sagen “Ich glaube an die Physik”, oder “Ich weiß, daß die Physi
 
 ### [Ms-176](/ms-176/#75v.4+76r.1) <span class="fac">[75v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/75v.webp),[76r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/76r.webp)</span>
 
-<span class="series-number">617</span> Ich würde durch gewisse Ereignisse in eine Lage versetzt, in der ich das alte Spiel nicht mehr fortsetzen könnte. In der ich aus der _Sicherheit_ des Spiels herausgerissen würde. Ja, scheint es nicht selbstverständlich, daß ein Sprachspiel nur durch gewisse Tatsachen möglich ist?
+<span class="series-number">617</span> Ich würde durch gewisse Ereignisse in eine Lage versetzt, in der ich das alte Spiel nicht mehr fortsetzen könnte. In der ich aus der _Sicherheit_ des Spiels herausgerissen würde. Ja, ist es nicht selbstverständlich, daß die Möglichkeit eines Sprachspiels durch gewisse Tatsachen bedingt ist?
 
 ### [Ms-176](/ms-176/#76r.2) <span class="fac">[76r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/76r.webp)</span>
 
-<span class="series-number">618</span> Es schiene dann, als müßte das Sprachspiel, die Tatsachen, die es ermöglichen, ‘_zeigen_’. (Aber so ist es nicht.) Kann man denn sagen, daß nur eine gewisse Regelmäßigkeit in den Geschehnissen die Induktion möglich macht? Das ‘möglich’ müßte natürlich ‘_logisch möglich_’ sein.
+<span class="series-number">618</span> Es schiene dann, als müßte das Sprachspiel, die Tatsache, die es ermöglicht, ‘_zeigen_’. (Aber so ist es nicht.) Kann man denn sagen, daß nur eine gewisse Regelmäßigkeit in den Geschehnissen die Induktion möglich macht? Das ‘möglich’ müßte natürlich ‘_logisch möglich_’ sein.
 
 ### [Ms-176](/ms-176/#76r.3+76v.1) <span class="fac">[76r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/76r.webp),[76v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/76v.webp)</span>
 
-<span class="series-number">619</span> Soll ich sagen: Wenn auch plötzlich eine Unregelmäßigkeit im Naturgeschehn einträte, so _müßte_ das mich nicht aus dem Sattel heben. Ich könnte, nach wie vor, <span class="doubt">Schlüsse machen</span> – aber ob man das nun “Induktion” nennen wird, ist eine andre Frage.
+<span class="series-number">619</span> Soll ich sagen: Wenn auch plötzlich eine Unregelmäßigkeit im Naturgeschehn einträte, so _müßte_ das mich nicht aus dem Sattel heben. Ich könnte, nach wie vor, <span class="doubt">Schlüsse machen</span> – aber ob man das nun “Induktion” nennen würde, ist eine andre Frage.
 
 ### [Ms-176](/ms-176/#76v.2) <span class="fac">[76v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/76v.webp)</span>
 
-<span class="series-number">620</span> Unter bestimmten Umständen sagt man “Du kannst Dich drauf verlassen”; & diese Versicherung kann in der Alltagssprache berechtigt, oder unberechtigt sein, & sie kann auch dann berechtigt sein, wenn das nicht zutrifft, was vorhergesagt wurde. _Es gibt ein Sprachspiel_, worin die Versicherung verwendet wird.
+<span class="series-number">620</span> Unter bestimmten Umständen sagt man “Du kannst Dich drauf verlassen”; & diese Versicherung kann in der Alltagssprache berechtigt, oder unberechtigt sein, & sie kann auch dann als berechtigt gelten, wenn das nicht zutrifft, was vorhergesagt wurde. _Es gibt ein Sprachspiel_, worin mit dieser Versicherung operiert wird.
 
 ### [Ms-176](/ms-176/#77r.1) <span class="fac">[77r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/77r.webp)</span>
 
@@ -2682,11 +2682,11 @@ Wenn von Anatomie die Rede wäre, würde ich sagen: “Ich weiß, daß vom Gehir
 
 ### [Ms-176](/ms-176/#77v.3+78r.1) <span class="fac">[77v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/77v.webp),[78r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/78r.webp)</span>
 
-<span class="series-number">624</span> “Kannst Du Dich darin irren, daß diese Farbe auf Deutsch ‘Grün’ heißt?” Meine Antwort darauf kann nur “Nein” sein. Sagte ich “Ja, – denn eine Verblendung ist immer möglich”, so hieße das gar nichts. Ist denn der Nachsatz etwas dem Andern Unbekanntes? Und wie ist er mir bekannt?
+<span class="series-number">624</span> “Kannst Du Dich darin irren, daß diese Farbe auf Deutsch ‘Grün’ heißt?” Meine Antwort darauf kann nur “Nein” sein. Antwortete ich “Ja, – denn eine Verblendung ist immer möglich”, so hieße das gar nichts. Ist denn der Nachsatz etwas dem Andern Unbekanntes? Und wie ist er mir bekannt?
 
 ### [Ms-176](/ms-176/#78r.2) <span class="fac">[78r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/78r.webp)</span>
 
-<span class="series-number">625</span> Heißt das aber, daß es undenkbar wäre, daß das Wort “grün” hier aus einer Art von Versprechen oder momentaner Verwirrung entspringt? Kennen wir solche Fälle nicht? – Man kann einem auch sagen: “Du hast Dich nicht vielleicht versprochen –”. Das heißt etwa: “Überleg Dir's noch einmal!” – Aber diese Vorsichtsmaßregeln haben nur Sinn, wenn sie einmal zu einem Ende kommen. Ein Zweifel ohne Ende ist nicht einmal ein Zweifel.
+<span class="series-number">625</span> Heißt das aber, daß es undenkbar wäre, daß das Wort “grün” hier aus einer Art von Versprechen oder momentaner Verwirrung entspringt? Kennen wir solche Fälle nicht? – Man kann einen auch ermahnen: “Du hast Dich nicht vielleicht versprochen –”. Das heißt etwa: “Überleg Dir's noch einmal!” – Aber diese Vorsichtsmaßregeln haben nur Sinn, wenn sie einmal zu einem Ende kommen. Ein Zweifel ohne Ende ist nicht einmal ein Zweifel.
 
 ### [Ms-176](/ms-176/#78v.1) <span class="fac">[78v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/78v.webp)</span>
 
@@ -2698,7 +2698,7 @@ Wenn von Anatomie die Rede wäre, würde ich sagen: “Ich weiß, daß vom Gehir
 
 ### [Ms-176](/ms-176/#78v.3+79r.1) <span class="fac">[78v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/78v.webp),[79r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/79r.webp)</span>
 
-<span class="series-number">628</span> Wenn man sagt: “Gewisse Sätze müssen vom Zweifel ausgeschlossen werden”, dann scheint es, als sollte ich diese Sätze, z.B. daß ich L. W. heiße, in ein Buch über Logik aufnehmen. Denn wenn es zur Beschreibung des Sprachspiels gehört, so gehört es zur Logik. Aber daß ich L.W. heiße gehört nicht zu so einer Beschreibung. Das Sprachspiel, das mit Personennamen operiert, kann wohl bestehen, wenn ich mich in meinem Namen irre, – aber es setzt voraus, daß es unsinnig ist zu sagen, die Mehrzahl der Menschen irre sich in ihren Namen.
+<span class="series-number">628</span> Wenn man sagt: “Gewisse Sätze müssen vom Zweifel ausgeschlossen werden”, dann scheint es, als sollte ich diese Sätze, z.B. daß ich L. W. heiße, in ein Buch der Logik aufnehmen. Denn wenn es zur Beschreibung des Sprachspiels gehört, so gehört es zur Logik. Aber daß ich L.W. heiße gehört nicht zu so einer Beschreibung. Das Sprachspiel, das mit Personennamen operiert, kann wohl bestehen, wenn ich mich in meinem Namen irre, – aber es setzt voraus, daß es unsinnig ist zu sagen, die Mehrzahl der Menschen irre sich in ihren Namen.
 
 ### [Ms-176](/ms-176/#79r.2+79v.1) <span class="fac">[79r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/79r.webp),[79v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/79v.webp)</span>
 
@@ -2706,15 +2706,15 @@ Wenn von Anatomie die Rede wäre, würde ich sagen: “Ich weiß, daß vom Gehir
 
 ### [Ms-176](/ms-176/#79v.2) <span class="fac">[79v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/79v.webp)</span>
 
-<span class="series-number">630</span> Sich in der Muttersprache über die Bezeichnung gewisser Dinge nicht irren zu können ist einfach der gewöhnliche Fall.
+<span class="series-number">630</span> Sich in der Muttersprache über die Bezeichnung gewisser Dinge nicht irren können ist einfach der gewöhnliche Fall.
 
 ### [Ms-176](/ms-176/#79v.3) <span class="fac">[79v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/79v.webp)</span>
 
-<span class="series-number">631</span> “Ich kann mich darin nicht irren” ist einfach eine Art der Behauptung.
+<span class="series-number">631</span> “Ich kann mich darin nicht irren” kennzeichnet einfach eine Art der Behauptung.
 
 ### [Ms-176](/ms-176/#79v.4+80r.1) <span class="fac">[79v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/79v.webp),[80r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/80r.webp)</span>
 
-<span class="series-number">632</span> Sichere & unsichere Erinnerung. Wäre die sichere Erinnerung nicht im allgemeinen zuverlässiger, d.h., würde sie nicht mehr durch andere Verifikationen bestätigt als die unsichere, dann würde der Ausdruck der Sicherheit & Unsicherheit nicht seine <span class="doubt">gegenwärtige</span> Funktion in der Sprache haben.
+<span class="series-number">632</span> Sichere & unsichere Erinnerung. Wäre die sichere Erinnerung nicht im allgemeinen zuverlässiger, d.h., würde sie nicht öfter durch anderweitige Verifikationen bestätigt als die unsichere, dann würde der Ausdruck der Sicherheit & Unsicherheit nicht seine <span class="doubt">gegenwärtige</span> Funktion in der Sprache haben.
 
 ### [Ms-176](/ms-176/#80r.2) <span class="fac">[80r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/80r.webp)</span>
 
@@ -2762,7 +2762,7 @@ Wenn ich mich in meiner Behauptung irre, so nimmt das dem Sprachspiel nicht sein
 
 ### [Ms-177](/ms-177/#2r.1) <span class="fac">[2r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-177/2r.webp)</span>
 
-<span class="series-number">643</span> Man kann sich freilich einen Fall vorstellen & es gibt Fälle, wo man nach dem ‘Aufwachen’ nie mehr daran zweifelt, was Einbildung & was Wirklichkeit war. Aber so ein Fall, oder seine Möglichkeit, diskreditiert den Satz “Ich kann mich darin nicht irren” nicht.
+<span class="series-number">643</span> Man kann sich freilich einen Fall vorstellen & es gibt Fälle, wo man nach dem ‘Aufwachen’ nie mehr einen Zweifel dran hat, was Einbildung & was Wirklichkeit war. Aber so ein Fall, oder seine Möglichkeit, diskreditiert den Satz “Ich kann mich darin nicht irren” nicht.
 
 ### [Ms-177](/ms-177/#2r.2) <span class="fac">[2r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-177/2r.webp)</span>
 
@@ -2770,7 +2770,7 @@ Wenn ich mich in meiner Behauptung irre, so nimmt das dem Sprachspiel nicht sein
 
 ### [Ms-177](/ms-177/#2r.3) <span class="fac">[2r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-177/2r.webp)</span>
 
-<span class="series-number">645</span> Ich kann mich darin nicht irren, – aber ich mag wohl einmal, mit Recht oder mit Unrecht, entscheiden, ich sei nicht urteilsfähig gewesen.
+<span class="series-number">645</span> Ich kann mich darin nicht irren, – aber ich mag wohl einmal, mit Recht oder mit Unrecht, einzusehen glauben, ich sei nicht urteilsfähig gewesen.
 
 ### [Ms-177](/ms-177/#2v.1) <span class="fac">[2v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-177/2v.webp)</span>
 
@@ -2778,11 +2778,11 @@ Wenn ich mich in meiner Behauptung irre, so nimmt das dem Sprachspiel nicht sein
 
 ### [Ms-177](/ms-177/#2v.2) <span class="fac">[2v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-177/2v.webp)</span>
 
-<span class="series-number">647</span> Es ist ein Unterschied zwischen einem Irrtum für den, sozusagen, ein Platz im Spiel vorgesehen ist, & einer vollkommenen Regelwidrigkeit, die ausnahmsweise vorkommt.
+<span class="series-number">647</span> Es ist ein Unterschied zwischen einem Irrtum für den, sozusagen, ein Platz im Spiel vorgesehen ist, & einer Verwirrung, die als Ausnahme einmal vorkommt.
 
 ### [Ms-177](/ms-177/#2v.3+3r.1+3v.1) <span class="fac">[2v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-177/2v.webp),[3r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-177/3r.webp),[3v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-177/3v.webp)</span>
 
-<span class="series-number">648</span> Ich kann auch den Andern davon überzeugen, daß ich mich ‘darin nicht irren kann’. Ich sage Einem: “Der & der war heute vormittag bei mir & hat mir das & das erzählt.” Wenn es erstaunlich ist, so fragt er mich vielleicht: “Du kannst Dich nicht darin irren?” Das mag heißen: “Ist das auch gewiß _heute vormittag_ geschehen?”, oder aber: “Hast Du ihn auch gewiß recht verstanden?” – Es ist leicht zu sehen, durch welche Ausführungen ich zeigen könnte, daß ich mich in der Zeit nicht geirrt habe, & ebenso, daß ich die Erzählung nicht mißverstanden habe. Aber alles dies kann _nicht_ zeigen, daß ich die ganze Sache nicht geträumt, oder sie mir traumartig eingebildet habe. Es kann auch nicht zeigen, daß ich mich nicht etwa durchgehends _versprochen_ habe. (So etwas kommt vor.)
+<span class="series-number">648</span> Ich kann auch den Andern davon überzeugen, daß ich mich ‘darin nicht irren kann’. Ich sage Einem: “Der & der war heute vormittag bei mir & hat mir das & das erzählt.” Wenn es erstaunlich ist, so fragt er mich vielleicht: “Du kannst Dich nicht darin irren?” Das mag heißen: “Ist das auch gewiß _heute vormittag_ geschehen?”, oder aber: “Hast Du ihn auch gewiß recht verstanden?” – Es ist leicht zu sehen, durch welche Ausführungen ich zeigen könnte, daß ich mich in der Zeit nicht geirrt habe, & ähnlich, daß ich die Erzählung nicht mißverstanden habe. Aber alles das kann _nicht_ zeigen, daß ich die ganze Sache nicht geträumt, oder sie mir traumhaft eingebildet habe. Es kann auch nicht zeigen, daß ich mich nicht vielleicht durchgehends _versprochen_ habe. (So etwas kommt vor.)
 
 ### [Ms-177](/ms-177/#3v.2) <span class="fac">[3v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-177/3v.webp)</span>
 
@@ -2790,11 +2790,11 @@ Wenn ich mich in meiner Behauptung irre, so nimmt das dem Sprachspiel nicht sein
 
 ### [Ms-177](/ms-177/#3v.3+4r.1) <span class="fac">[3v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-177/3v.webp),[4r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-177/4r.webp)</span>
 
-<span class="series-number">650</span> Das heißt doch: die Möglichkeit eines _Irrtums_ läßt sich in gewissen (& häufigen) Fällen eliminieren. – So eliminiert man (<span class="doubt">ja auch</span>) Rechnungsfehler. Denn wenn eine Rechnung unzählige Male nachgerechnet worden ist, so kann man nun nicht sagen: “Ihre Richtigkeit ist immer nur _sehr wahrscheinlich_, – da sich immer noch ein Fehler eingeschlichen haben kann.” Denn angenommen es schiene nun einmal, daß ein Fehler entdeckt worden sei – warum sollen wir nicht _hier_ einen Fehler vermuten?
+<span class="series-number">650</span> Das heißt doch: die Möglichkeit eines _Irrtums_ läßt sich in gewissen (& häufigen) Fällen eliminieren. – So eliminiert man (<span class="doubt">ja auch</span>) Rechnungsfehler. Denn wenn eine Rechnung unzählige Male nachgerechnet worden ist, so kann man nun nicht sagen: “Ihre Richtigkeit ist dennoch nur _sehr wahrscheinlich_, – da immer noch ein Fehler der Aufmerksamkeit entgangen sein kann.” Denn angenommen es schiene nun einmal, daß ein Fehler entdeckt worden sei – warum sollen wir nicht _hier_ einen Fehler vermuten?
 
 ### [Ms-177](/ms-177/#4r.2+4v.1) <span class="fac">[4r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-177/4r.webp),[4v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-177/4v.webp)</span>
 
-<span class="series-number">651</span> Ich kann mich nicht darin irren, daß 12 × 12 = 144 ist. Und man kann nun nicht _mathematische_ Sicherheit der relativen Unsicherheit von Erfahrungssätzen entgegensetzen. Denn der mathematische Satz wurde durch eine Reihe von Handlungen erhalten, die sich in keiner Weise von Handlungen des <span class="doubt">übrigen</span> Lebens unterscheiden & die gleichermaßen dem Vergessen, Übersehen, der Täuschung, ausgesetzt sind.
+<span class="series-number">651</span> Ich kann mich nicht darin irren, daß 12 × 12 = 144 ist. Und man kann nun nicht _mathematische_ Sicherheit der relativen Unsicherheit von Erfahrungssätzen entgegenstellen. Denn der mathematische Satz wurde durch eine Reihe von Handlungen erhalten, die sich in keiner Weise von Handlungen des <span class="doubt">übrigen</span> Lebens unterscheiden & die gleichermaßen dem Vergessen, Übersehen, der Täuschung, ausgesetzt sind.
 
 ### [Ms-177](/ms-177/#4v.2) <span class="fac">[4v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-177/4v.webp)</span>
 
@@ -2808,7 +2808,7 @@ Wenn ich mich in meiner Behauptung irre, so nimmt das dem Sprachspiel nicht sein
 
 <span class="series-number">654</span> 26.04.1951
 
-Aber darauf kann man manches einwenden. – Erstens ist eben “12 × 12 etc.” ein _mathematischer_ Satz & daraus kann man folgern, daß nur solche Sätze in dieser Lage sind. Und wenn diese Folgerung nicht berechtigt ist, so sollte es einen ebenso sichern Satz geben, der vom Vorgang der Rechnung handelt, aber nicht mathematisch ist. – Ich denke an einen Satz etwa dieser Art: “Die Rechnung ‘12 × 12’ wird, wenn Rechenkundige sie ausführen, in der großen Mehrzahl der Fälle ‘144’ ergeben.” Diesen Satz wird niemand bestreiten & er ist natürlich kein mathematischer. Aber hat er die Gewißheit des mathematischen?
+Aber darauf kann man manches einwenden. – Erstens ist eben “12 × 12 etc.” ein _mathematischer_ Satz & daraus kann man folgern, daß nur solche Sätze in dieser Lage sind. Und wenn diese Folgerung nicht berechtigt ist, so sollte es einen ebenso gewissen Satz geben, der vom Vorgang jener Rechnung handelt, aber nicht mathematisch ist. – Ich denke an einen Satz etwa dieser Art: “Die Rechnung ‘12 × 12’ wird, wenn Rechenkundige sie ausführen, in der großen Mehrzahl der Fälle ‘144’ ergeben.” Diesen Satz wird niemand bestreiten & er ist natürlich kein mathematischer. Aber hat er die Gewißheit des mathematischen?
 
 ### [Ms-177](/ms-177/#5v.2) <span class="fac">[5v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-177/5v.webp)</span>
 
@@ -2820,7 +2820,7 @@ Aber darauf kann man manches einwenden. – Erstens ist eben “12 × 12 etc.”
 
 ### [Ms-177](/ms-177/#6r.1) <span class="fac">[6r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-177/6r.webp)</span>
 
-<span class="series-number">657</span> Die Sätze der Mathematik, könnte man sagen, sind Petrefakten. – Der Satz “Ich heiße …” ist dies nicht. Aber von denen, die, wie ich, die überwältigende Evidenz haben, wird auch er als _unumstößlich_ betrachtet. Und das nicht aus Gedankenlosigkeit. Denn, daß die Evidenz überwältigend ist, besteht eben darin, daß wir uns vor keiner entgegenstehenden Evidenz beugen _müssen_. Wir haben also hier einen Widerhalt ähnlich wie den, der die Sätze der Mathematik unumstößlich macht.
+<span class="series-number">657</span> Die Sätze der Mathematik, könnte man sagen, sind Petrefakten. – Der Satz “Ich heiße …” ist das nicht. Aber von denen, die, wie ich, die überwältigende Evidenz haben, wird auch er als _unumstößlich_ betrachtet. Und das nicht aus Gedankenlosigkeit. Denn, daß die Evidenz überwältigend ist, besteht eben darin, daß wir uns vor keiner entgegenstehenden Evidenz beugen _müssen_. Wir haben also hier einen Widerhalt ähnlich wie den, der die Sätze der Mathematik unumstößlich macht.
 
 ### [Ms-177](/ms-177/#6r.2+6v.1) <span class="fac">[6r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-177/6r.webp),[6v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-177/6v.webp)</span>
 
@@ -2844,7 +2844,7 @@ Aber das stimmt nicht. Ich könnte z.B. gleich nach Tisch, ohne es zu wissen, ei
 
 ### [Ms-177](/ms-177/#7r.4+7v.1) <span class="fac">[7r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-177/7r.webp),[7v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-177/7v.webp)</span>
 
-<span class="series-number">662</span> Wenn ich sagte “Ich bin nicht auf dem Mond gewesen – aber ich kann mich irren”, so wäre das blödsinnig. Denn selbst der Gedanke, ich hätte ja, durch unbekannte Mittel, im Schlaf, dorthin transportiert worden sein können, _gäbe mir kein Recht_ hier von einem möglichen Irrtum zu reden. Ich spiele das Spiel _falsch_, wenn ich es tue.
+<span class="series-number">662</span> Wenn ich sagte “Ich bin nicht auf dem Mond gewesen – aber ich kann mich irren”, so wäre das blödsinnig. Denn selbst der Gedanke, ich hätte ja, durch unbekannte Mittel, im Schlaf, dorthin transportiert worden sein können, _gäbe mir kein Recht_, die Möglichkeit eines Irrtums anzunehmen. Ich spiele das Spiel _falsch_, wenn ich es tue.
 
 ### [Ms-177](/ms-177/#7v.2) <span class="fac">[7v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-177/7v.webp)</span>
 
@@ -2860,7 +2860,7 @@ Aber das stimmt nicht. Ich könnte z.B. gleich nach Tisch, ohne es zu wissen, ei
 
 ### [Ms-177](/ms-177/#8r.3) <span class="fac">[8r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-177/8r.webp)</span>
 
-<span class="series-number">666</span> Aber wie ist es z.B. mit der Anatomie (oder einem großen Teil derselben)? Ist nicht auch, was sie beschreibt, von allem Zweifel <span class="doubt">ausgeschlossen</span>?
+<span class="series-number">666</span> Aber wie ist es z.B. mit der Anatomie (oder einem großen Teil derselben)? Ist nicht auch, was sie beschreibt, von allem Zweifel ausgenommen?
 
 ### [Ms-177](/ms-177/#8r.4) <span class="fac">[8r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-177/8r.webp)</span>
 
@@ -2872,7 +2872,7 @@ Aber das stimmt nicht. Ich könnte z.B. gleich nach Tisch, ohne es zu wissen, ei
 
 ### [Ms-177](/ms-177/#8v.2+9r.1) <span class="fac">[8v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-177/8v.webp),[9r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-177/9r.webp)</span>
 
-<span class="series-number">669</span> Der Satz “Ich kann mich darin nicht irren” wird sicher in der Praxis gebraucht. Man könnte aber bezweifeln, ob er dann in ganz strengem Sinne zu verstehen ist, oder ob er eher eine Übertreibung ist, die vielleicht nur zum Zweck der Überredung gebraucht wird.
+<span class="series-number">669</span> Der Satz “Ich kann mich darin nicht irren” wird sicher in der Praxis gebraucht. Man kann aber bezweifeln, ob er dann in ganz strengem Sinne zu verstehen ist, oder nur eine Art Übertreibung ist, die der Überredung dient.
 
 27.04.1951
 
@@ -2882,19 +2882,19 @@ Aber das stimmt nicht. Ich könnte z.B. gleich nach Tisch, ohne es zu wissen, ei
 
 ### [Ms-177](/ms-177/#9r.3+9v.1+10r.1) <span class="fac">[9r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-177/9r.webp),[9v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-177/9v.webp),[10r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-177/10r.webp)</span>
 
-<span class="series-number">671</span> Ich fliege von hier nach einem Weltteil, wo die Menschen nur unbestimmte, oder wo sie gar keine Nachricht von der Möglichkeit des Fliegens haben. Ich sage ihnen, ich sei soeben von … zu ihnen geflogen. Sie fragen mich, ob ich mich irren könnte. – Sie haben offenbar eine falsche Vorstellung davon, wie die Sache vor sich geht. (Wenn ich in eine Kiste gepackt würde, wäre es möglich, daß ich mich über die Art des Transportes irrte.) Sage ich ihnen einfach, ich könne mich nicht irren, so wird sie das vielleicht nicht überzeugen; wohl aber wenn ich ihnen den Vorgang beschreibe. Sie werden dann die Möglichkeit eines _Irrtums_ gewiß nicht in Frage ziehen. Dabei könnten sie aber – auch wenn sie mir trauen – glauben, ich habe geträumt, oder ein _Zauber_ habe mir das eingebildet.
+<span class="series-number">671</span> Ich fliege von hier nach einem Weltteil, wo die Menschen nur unbestimmte, oder wo sie gar keine Nachricht von der Möglichkeit des Fliegens haben. Ich sage ihnen, ich sei soeben von … zu ihnen geflogen. Sie fragen mich, ob ich mich irren könnte. – Sie haben offenbar eine falsche Vorstellung davon, wie die Sache vor sich geht. (Unter gewissen Umständen wäre es möglich, daß ich mich über die Art des Transportes irrte.) Sage ich ihnen einfach, ich könne mich nicht irren, so wird sie das vielleicht nicht überzeugen; wohl aber wenn ich ihnen den Vorgang beschreibe. Sie werden dann die Möglichkeit eines _Irrtums_ gewiß nicht in Frage ziehen. Dabei könnten sie aber – auch wenn sie mir trauen – glauben, ich habe geträumt, oder ein _Zauber_ habe mir das eingebildet.
 
 ### [Ms-177](/ms-177/#10r.2) <span class="fac">[10r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-177/10r.webp)</span>
 
-<span class="series-number">672</span> ‘Wenn ich _der_ Evidenz nicht traue, warum soll ich dann irgend einer Evidenz trauen?’
+<span class="series-number">672</span> ‘Wenn ich dieser Evidenz nicht traue, warum soll ich dann irgend einer Evidenz trauen?’
 
 ### [Ms-177](/ms-177/#10r.3) <span class="fac">[10r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-177/10r.webp)</span>
 
-<span class="series-number">673</span> Ist es nicht schwer zu unterscheiden zwischen den Fällen, in denen ich mich _nicht_ – & solchen in denen ich mich _schwerlich_ irren kann? Ist es immer klar, zu welcher Art ein Fall gehört? Ich glaube nicht.
+<span class="series-number">673</span> Ist es nicht schwer zu unterscheiden zwischen den Fällen, in denen ich mich _nicht_ – & solchen worin ich mich _schwerlich_ irren kann? Ist es immer klar, zu welcher Art ein Fall gehört? Ich glaube nicht.
 
 ### [Ms-177](/ms-177/#10r.4+10v.1) <span class="fac">[10r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-177/10r.webp),[10v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-177/10v.webp)</span>
 
-<span class="series-number">674</span> Es gibt nun aber bestimmte typische Fälle, in denen ich mit Recht sage, ich könne mich nicht irren, & Moore hat ein paar Beispiele solcher Fälle gegeben. Ich kann verschiedene typische Fälle aufzählen, aber keine allgemeine Charakteristik angeben. (N.N. kann sich darin nicht irren, daß er vor wenigen Tagen von Amerika nach England geflogen ist. Nur wenn er närrisch ist, kann er etwas andres für möglich halten.)
+<span class="series-number">674</span> Es gibt nun aber bestimmte Typen von Fällen, in denen ich mit Recht sage, ich könne mich nicht irren, & Moore hat ein paar Beispiele solcher Fälle gegeben. Ich kann verschiedene typische Fälle aufzählen, aber keine allgemeine Charakteristik angeben. (N.N. kann sich darin nicht irren, daß er vor wenigen Tagen von Amerika nach England geflogen ist. Nur wenn er närrisch ist, kann er etwas andres für möglich halten.)
 
 ### [Ms-177](/ms-177/#10v.2) <span class="fac">[10v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-177/10v.webp)</span>
 

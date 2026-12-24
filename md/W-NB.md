@@ -16,7 +16,7 @@ Die Logik muß für sich selber sorgen.
 
 ### [Ms-101](/ms-101/#8r.5+9r.1) <span class="fac">[8r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/8r.webp),[9r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/9r.webp)</span>
 
-φ(x) Wenn sich syntaktische Regeln für Funktionen _überhaupt_ aufstellen lassen, dann ist die ganze Theorie der Dinge, Eigenschaften etc. überflüssig. Es ist auch gar zu auffällig daß weder in den „Grundgesetzen” noch in den „Principia Mathematica” von dieser Theorie die Rede ist. Nochmals: denn die Logik muß für sich selbst sorgen. Ein _mögliches_ Zeichen muß auch bezeichnen können. Alles was überhaupt möglich ist, ist auch legitim. Erinnern wir uns an die Erklärung warum „Sokrates ist Plato” unsinnig ist. Nämlich darum weil _wir_ eine willkürliche Bestimmung nicht getroffen haben, aber _nicht_ darum weil das Zeichen an und für sich etwa illegitim sei!
+φ(x) Wenn sich syntaktische Regeln für Funktionen _überhaupt_ aufstellen lassen, dann ist die ganze Theorie der Dinge, Eigenschaften etc. überflüssig. Es ist auch gar zu auffällig daß weder in den „Grundgesetzen” noch in den „Principia Mathematica” von dieser Theorie die Rede ist. Nochmals: denn die Logik muß für sich selbst sorgen. Ein _mögliches_ Zeichen muß auch bezeichnen können. Alles was überhaupt möglich ist, ist auch erlaubt. Erinnern wir uns an die Erklärung warum „Sokrates ist Plato” unsinnig ist. Nämlich darum weil _wir_ eine willkürliche Bestimmung nicht getroffen haben, aber _nicht_ darum weil das Zeichen an und für sich etwa illegitim sei!
 
 ### [Ms-101](/ms-101/#12r.2+13r.1) <span class="fac">[12r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/12r.webp),[13r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/13r.webp)</span>
 
@@ -1699,7 +1699,7 @@ Im Satze vertritt den Gegenstand der Name.
 
 Ein Meterstab sagt nicht daß ein zu messendes Objekt einen Meter lang sei.
 
-Auch dann nicht wenn wir wissen daß er zum Messen _eines bestimmten_ Objektes dienen soll.
+Auch dann nicht wenn wir wissen daß er zum Messen dieses _bestimmten_ Objektes dienen soll.
 
 ### [Ms-102](/ms-102/#59r.3) <span class="fac">[59r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/59r.webp)</span>
 
@@ -2413,7 +2413,7 @@ Schon lange war es mir bewußt daß ich ein Buch schreiben könnte „Was für e
 
 ### [Ms-102](/ms-102/#102r.4+103r.1) <span class="fac">[102r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/102r.webp),[103r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/103r.webp)</span>
 
-Haben wir nicht eben das Gefühl von der einfachen Relation, welches uns immer als Hauptgrund für die Existenz der „einfachen Gegenstände” vorschwebt”, haben wir nicht dieses selbe Gefühl wenn wir an die Relation zwischen Namen & komplexem Gegenstand denken?
+Haben wir nicht eben das Gefühl von der einfachen Relation, welches uns immer als Hauptgrund für die Annahme der „einfachen Gegenstände” vorschwebt”, haben wir nicht dieses selbe Gefühl wenn wir an die Relation zwischen Namen & komplexem Gegenstand denken?
 
 ### [Ms-102](/ms-102/#103r.2) <span class="fac">[103r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/103r.webp)</span>
 
@@ -3883,7 +3883,7 @@ Kann es eine Ethik geben wenn es außer mir kein Lebewesen gibt?
 
 ### [Ms-103](/ms-103/#38r.1) <span class="fac">[38r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/38r.webp)</span>
 
-Wenn die Ethik etwas Grundlegendes sein soll, ja!.
+Wenn die Ethik etwas Grundlegendes sein soll: ja!.
 
 ### [Ms-103](/ms-103/#38r.2) <span class="fac">[38r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/38r.webp)</span>
 

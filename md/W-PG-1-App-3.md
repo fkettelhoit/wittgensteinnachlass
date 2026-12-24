@@ -14,7 +14,7 @@
 
 ### [Ts-214c1](/ts-214c1/#13.2) <span class="fac">[13\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-214c1/13.webp)</span>
 
-“Ein Gegenstand läßt sich, in gewissem Sinne, nicht beschreiben” (auch bei Plato: “er kann nicht beschrieben [erklärt] werden, sondern nur benannt”). Mit “Gegenstand” meint man hier “Bedeutung eines nicht weiter definierbaren Wortes” und mit “Beschreibung” oder “Erklärung” eigentlich: Definition. Denn, daß der Gegenstand ‘von außen beschrieben werden’ kann, daß ihm etwa Eigenschaften beigelegt werden können, wird natürlich nicht geleugnet.
+“Ein Gegenstand läßt sich, in gewissem Sinne, nicht beschreiben” (auch bei Plato: “er kann nicht beschrieben [erklärt] werden, sondern nur benannt”). Mit “Gegenstand” meint man hier “Bedeutung eines nicht weiter definierbaren Wortes” und mit “Beschreibung” oder “Erklärung” eigentlich: Definition. Denn, daß der Gegenstand ‘von außen beschrieben werden’ kann, daß ihm etwa Eigenschaften zugeschrieben werden können, wird natürlich nicht geleugnet.
 
 ### [Ts-214c1](/ts-214c1/#13.3) <span class="fac">[13\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-214c1/13.webp)</span>
 
@@ -22,7 +22,7 @@ Wir denken also bei einem Satz, wie dem oberen, an einen Kalkül mit undefinierb
 
 ### [Ts-214c1](/ts-214c1/#13.4) <span class="fac">[13\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-214c1/13.webp)</span>
 
-“Was ein Wort bedeutet, kann man nicht sagen”.
+“Was ein Wort bedeutet, kann ein Satz nicht sagen”.
 
 ### [Ts-214c1](/ts-214c1/#13.5+14.1) <span class="fac">[13\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-214c1/13.webp),[14\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-214c1/14.webp)</span>
 
@@ -50,7 +50,7 @@ Aber jedenfalls ist es doch nicht Zufall, daß man zur Erklärung der Bedeutung 
 
 ### [Ts-214c1](/ts-214c1/#14.7) <span class="fac">[14\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-214c1/14.webp)</span>
 
-(Was daran natürlich ist, ist in diesem Satze dargestellt durch das zweimalige <span class="doubt">Vorkommen</span> des Wortes ‘rot’.)
+(Was daran natürlich ist, ist in diesem Satze dargestellt durch das zweimalige <span class="doubt">Auftreten</span> des Wortes ‘rot’.)
 
 ### [Ts-214c1](/ts-214c1/#14.8) <span class="fac">[14\[8\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-214c1/14.webp)</span>
 

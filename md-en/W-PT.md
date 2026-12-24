@@ -1970,7 +1970,7 @@ Every correct symbolism must be translatable into every other according to such 
 
 ### [Ms-104](/ms-104/#53.4) <span class="fac">[53\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/53.webp)</span>
 
-<span class="series-number">5˙30641</span> Thus “Socrates is identical” says nothing, because we have given _no_ meaning to the word “identical” as an _adjective_. For when it occurs as the sign of equality, it symbolizes in an altogether different way, the symbolizing relation is a different one, so the sign too is altogether different in the two cases; the two signs have only their visible part in common, and that by chance.
+<span class="series-number">5˙30641</span> Thus “Socrates is identical” says nothing, because we have given _no_ meaning to the word “identical” as an _adjective_. For when it occurs as the sign of equality, it symbolizes in an altogether different way – the symbolizing relation is a different one – so the sign too is altogether different in the two cases; the two signs have only their visible part in common, and that by chance.
 
 ### [Ms-104](/ms-104/#53.5) <span class="fac">[53\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/53.webp)</span>
 

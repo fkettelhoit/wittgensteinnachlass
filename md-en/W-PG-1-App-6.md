@@ -42,7 +42,7 @@ What does it mean to be certain that one will have toothache? (If one _cannot_ b
 
 ### [Ts-213](/ts-213/#119r.1) <span class="fac">[119r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/119r.webp)</span>
 
-One says: “When I say that I see a chair there, I say more than I know for certain.” And then what one usually says is: “But there is _one_ thing I do know for certain.” But when one tries to say what that is, one finds oneself in some difficulty. “I see something _brown_ – that is certain”; what one <span class="doubt">really</span> means to say by this is that the brown colour is seen, and is not perhaps merely surmised (as, for instance, when I surmise it from certain other indications). And one does also simply say: “I _see_ something brown.”
+One says: “When I say that I see a chair there, I say more than I know for certain.” And then what one usually says is: “But there is _one_ thing I do know for certain.” But when one tries to say what that is, one finds oneself in some difficulty. “I see something _brown_ – that is certain”; what one <span class="doubt">really</span> means to say by this is that the brown colour is seen, and is not perhaps merely surmised from other indications. And one does also simply say: “I _see_ something brown.”
 
 ### [Ts-213](/ts-213/#119r.2) <span class="fac">[119r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/119r.webp)</span>
 
@@ -58,7 +58,7 @@ The best simile for any hypothesis, and itself an example, is a solid body with 
 
 ### [Ts-213](/ts-213/#119r.5+120r.1) <span class="fac">[119r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/119r.webp),[120r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/120r.webp)</span>
 
-The process of coming to know something in a scientific investigation (in experimental physics, say) is admittedly not the same as that of coming to know something in life outside the laboratory; but it is a _similar_ process and, set alongside the other, can shed light on it.
+The process of coming to know something in a scientific investigation (in experimental physics, say) is admittedly not the same as that of coming to know something in life outside the laboratory; but it is a _similar_ process and, held alongside the other, can shed light on it.
 
 ### [Ts-213](/ts-213/#120r.2) <span class="fac">[120r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/120r.webp)</span>
 

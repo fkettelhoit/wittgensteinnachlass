@@ -10,7 +10,7 @@
 
 ### [Ms-172](/ms-172/#21.1) <span class="fac">[21\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-172/21.webp)</span>
 
-<span class="series-number">1</span> Man könnte von dem Farbeindruck einer Fläche reden, womit nicht die Farbe gemeint wäre, sondern die Farbtöne & ihre Verteilung, wenn sich z.B. der Eindruck einer braunen Fläche ergeben soll.
+<span class="series-number">1</span> Man könnte von dem Farbeindruck einer Fläche reden, womit nicht die Farbe gemeint wäre, sondern das Zusammen der Farbtöne, das den Eindruck einer braunen Fläche (z.B.) ergibt.
 
 ### [Ms-172](/ms-172/#21.2) <span class="fac">[21\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-172/21.webp)</span> {.crossed}
 
@@ -38,7 +38,7 @@
 
 ### [Ms-172](/ms-172/#22.4) <span class="fac">[22\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-172/22.webp)</span>
 
-<span class="series-number">8</span> Man bedient sich, um klar zu sehen, manchmal gefärbter Brillengläser, aber nie trüber.
+<span class="series-number">8</span> Man bedient sich, um klar zu sehen, oft gefärbter Brillengläser, aber nie trüber.
 
 ### [Ms-172](/ms-172/#22.5) <span class="fac">[22\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-172/22.webp)</span> {.crossed}
 
@@ -56,11 +56,11 @@
 
 ### [Ms-172](/ms-172/#23.2) <span class="fac">[23\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-172/23.webp)</span> {.crossed}
 
-<span class="series-number">12</span> Denn hier (wenn ich die Farben betrachte z.B.) ist da erst nur eine Unfähigkeit irgend eine Ordnung zu machen. Wir stehen da, wie der Ochs vor der neu(an)gestrichenen Stalltür.
+<span class="series-number">12</span> Denn hier (wenn ich die Farben betrachte z.B.) ist da erst nur eine Unfähigkeit Ordnung in den Begriffen zu machen. Wir stehen da, wie der Ochs vor der neu(an)gestrichenen Stalltür.
 
 ### [Ms-172](/ms-172/#23.3) <span class="fac">[23\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-172/23.webp)</span> {.crossed}
 
-<span class="series-number">13</span> Denk daran, wie ein Maler die Durchsicht durch ein rötlich gefärbtes Glas darstellen würde. Es ist ja ein _kompliziertes_ Flächenbild, was sich da ergiebt. D.h., das Bild wird nebeneinander eine Menge von Abschattungen von Rot & andern Farben enthalten. Und analog, wenn man durch ein blaues Glas sähe. Wie aber, wenn man ein Bild malte, in dem dort, wo früher etwas bläulich oder rötlich wurde, es weißlich wird?
+<span class="series-number">13</span> Denk daran, wie ein Maler die Durchsicht durch ein rot gefärbtes Glas darstellen würde. Es ist ja ein _kompliziertes_ Flächenbild, was sich da ergiebt. D.h., das Bild wird nebeneinander eine Menge von Abschattungen von Rot & andern Farben enthalten. Und analog, wenn man durch ein blaues Glas sähe. Wie aber, wenn man ein Bild malte, in dem dort, wo früher etwas bläulich oder rötlich wurde, es weißlich wird?
 
 ### [Ms-172](/ms-172/#23.4) <span class="fac">[23\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-172/23.webp)</span> {.crossed}
 

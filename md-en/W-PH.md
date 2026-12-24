@@ -18,7 +18,7 @@
 
 ### [Ts-213](/ts-213/#406r.2) <span class="fac">[406r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/406r.webp)</span>
 
-As I have often said, philosophy does not lead me to renounce anything, since I do not refrain from saying something, but give up a certain combination of words as senseless. In another sense, however, philosophy does require resignation, but of feeling, not of the intellect. And perhaps that is what makes it so difficult for many. It can be hard not to use an expression, just as it is hard to hold back tears or an outburst of anger.
+As I have often said, philosophy does not lead me to renounce anything, since I do not refrain from saying something, but give up a certain combination of words as senseless. In another sense, however, philosophy does require resignation, but of feeling, not of the intellect. And perhaps that is what makes it so difficult for many. It can be hard not to use an expression, just as it is hard to hold back tears or an outburst of rage.
 
 ### [Ts-213](/ts-213/#406r.3+407r.1) <span class="fac">[406r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/406r.webp),[407r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/407r.webp)</span>
 
@@ -30,7 +30,7 @@ Work in philosophy is – as work in architecture often is – really more a mat
 
 ### [Ts-213](/ts-213/#407r.3) <span class="fac">[407r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/407r.webp)</span>
 
-Roughly speaking, in the old conception – say, that of the (great) Western philosophers – there were two kinds of problem in the scientific sense: essential, great, universal problems, and inessential, as it were accidental ones. Our conception, by contrast, is that there is no _great_, essential problem in the scientific sense.
+Roughly speaking, according to the old conception – say, that of the (great) Western philosophers – there were two different kinds of problem in the scientific sense: essential, great, universal problems, and inessential, as it were accidental ones. Our conception, by contrast, is that there is no _great_, essential problem in the scientific sense.
 
 ### [Ts-213](/ts-213/#408r.1) <span class="fac">[408r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/408r.webp)</span>
 
@@ -38,7 +38,7 @@ Roughly speaking, in the old conception – say, that of the (great) Western phi
 
 ### [Ts-213](/ts-213/#408r.2) <span class="fac">[408r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/408r.webp)</span>
 
-Is grammar, <span class="doubt">as I use the word</span>, merely a description of how language is actually handled? So that its sentences could really be understood as sentences of a natural science? One could call that the descriptive science of speaking, as opposed to that of thinking.
+Is grammar, <span class="doubt">as I use the word</span>, merely a description of how languages are actually handled? So that its sentences could really be understood as sentences of a natural science? One could call that the descriptive science of speaking, as opposed to that of thinking.
 
 ### [Ts-213](/ts-213/#408r.3) <span class="fac">[408r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/408r.webp)</span>
 
@@ -46,7 +46,7 @@ After all, the rules <span class="doubt">of chess</span> could also be understoo
 
 ### [Ts-213](/ts-213/#408r.4+409r.1) <span class="fac">[408r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/408r.webp),[409r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/409r.webp)</span>
 
-When I rectify a philosophical error and say that one has always imagined it this way, but it is not like that, I always point to an analogy that one has been guided by, and show that this analogy does not <span class="doubt">fit</span>.
+When I rectify a philosophical error and say that one has always imagined it this way, but it is not like that, I must always point out an analogy according to which one has been thinking, but which one has not recognized as an analogy.
 
 ### [Ts-213](/ts-213/#409r.2) <span class="fac">[409r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/409r.webp)</span>
 
@@ -62,11 +62,11 @@ To philosophize is to reject false arguments.
 
 ### [Ts-213](/ts-213/#409r.5) <span class="fac">[409r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/409r.webp)</span>
 
-The philosopher strives to find the redeeming word, that is, the word that finally allows us to grasp what has all along weighed on our consciousness without our being able to grasp it. (It is as if one had a hair on one’s tongue; one feels it but cannot grasp it and therefore cannot get rid of it.)
+The philosopher strives to find the redeeming word, that is, the word that finally allows us to grasp what has until then weighed on our consciousness without our being able to grasp it. (It is as if one had a hair on one’s tongue; one feels it but cannot seize it and therefore cannot get rid of it.)
 
 ### [Ts-213](/ts-213/#409r.6) <span class="fac">[409r\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/409r.webp)</span>
 
-The philosopher gives us the word with which one can express the matter and render it harmless.
+The philosopher gives us the word with which I can express the matter and render it harmless.
 
 ### [Ts-213](/ts-213/#410r.1) <span class="fac">[410r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/410r.webp)</span>
 
@@ -102,15 +102,15 @@ Where does our investigation get its importance, since it seems only to destroy 
 
 ### [Ts-213](/ts-213/#411r.4+412r.1) <span class="fac">[411r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/411r.webp),[412r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/412r.webp)</span>
 
-Where does our investigation get its importance: the investigation that draws our attention to the fact that one can use a table in more than _one_ way, that one can <span class="doubt">devise</span> a table as a guide to the use of a table, that one can also take an arrow as pointing in the direction from its tip to its tail, that I can use a model as a model in all sorts of ways?
+Where does our investigation get its importance, the investigation that draws our attention to the fact that one can use a table in more than _one_ way, that one can <span class="doubt">devise</span> a table as a guide to the use of a table, that one can also take an arrow as pointing in the direction from its tip to its tail, that I can use a model as a model in all sorts of ways?
 
 ### [Ts-213](/ts-213/#412r.2) <span class="fac">[412r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/412r.webp)</span>
 
-We bring words back from their metaphysical use to their <span class="doubt">proper</span> use in language. (The man who said that one cannot step twice into the same river said something false; one _can_ step twice into the same river.) And this is what the solution to all philosophical difficulties looks like. The answers to them, if they are right, must be <span class="doubt">homely</span> and <span class="doubt">ordinary</span>. But one must look at them in the right spirit; <span class="doubt">then it doesn’t matter</span>.
+We bring words back from their metaphysical use to their normal use in language. (The man who said that one cannot step twice into the same river said something false; one _can_ step twice into the same river.) And this is what the solution to all philosophical difficulties looks like. Our answers, if they are right, must be ordinary & trivial. But one must look at them in the right spirit; <span class="doubt">then it doesn’t matter</span>.
 
 ### [Ts-213](/ts-213/#412r.3) <span class="fac">[412r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/412r.webp)</span>
 
-Where do the old philosophical problems get their significance from?
+Where did the old philosophical problems get their significance from?
 
 ### [Ts-213](/ts-213/#412r.4) <span class="fac">[412r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/412r.webp)</span>
 
@@ -142,7 +142,7 @@ On the other hand, it would be misleading to say that we deal with what is essen
 
 ### [Ts-213](/ts-213/#413r.4) <span class="fac">[413r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/413r.webp)</span>
 
-“But that is only an outward distinction”. I think there is no other.
+“But that is only an outward difference”. I think there is no other.
 
 ### [Ts-213](/ts-213/#413r.5) <span class="fac">[413r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/413r.webp)</span>
 
@@ -162,7 +162,7 @@ One might also call a word, e.g. ‘red’, important in so far as it is used of
 
 ### [Ts-213](/ts-213/#414r.1) <span class="fac">[414r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/414r.webp)</span>
 
-<span class="series-number">89</span> _Method of philosophy: the surveyable representation of grammatical facts._
+<span class="series-number">89</span> _Method of philosophy: the surveyable representation of linguistic facts._
 
 _The aim: transparency of arguments. Justice._
 
@@ -176,11 +176,11 @@ The work of the philosopher is a gathering of reminders for a specific purpose.
 
 ### [Ts-213](/ts-213/#415r.3) <span class="fac">[415r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/415r.webp)</span>
 
-A philosophical question is like a question about the constitution of a particular society. – And it would be rather as if a society were to meet without clearly written rules, but with a need for them: indeed, with an instinct by which they observe certain rules at their meetings: only this is made harder by the fact that nothing <span class="doubt">about this</span> is clearly stated and no arrangements are made to make the rules plain. Thus they actually regard one of their number as president, but he does not sit at the head of the table, there is nothing to distinguish him, and this makes the proceedings more difficult. So we come along and establish a clear order: we seat the president in an easily recognizable place and his secretary beside him at a separate little table, and the remaining members, who have equal rights, in two rows on either side of the table, etc., etc.
+A philosophical question is like a question about the constitution of a particular society. – And it would be rather as if a society were to meet without clearly written rules, but with a need for them: indeed, with an instinct by which they keep to certain rules at their meetings: only this is made harder by the fact that nothing <span class="doubt">about this</span> is clearly stated and no arrangements are made to make the rules stand out clearly. Thus they actually regard one of their number as president, but he does not sit at the head of the table, there is nothing to distinguish him, and this makes the proceedings more difficult. So we come along and establish a clear order: we seat the president in an easily recognizable place and his secretary beside him at a separate little table, and the remaining members, who have equal rights, in two rows on either side of the table, etc., etc.
 
 ### [Ts-213](/ts-213/#415r.4+416r.1) <span class="fac">[415r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/415r.webp),[416r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/416r.webp)</span>
 
-When one asks philosophy: “_what is_ – for example – substance?” one is asking for a rule. A general rule that _holds_ for the word “substance”, i.e. one by which I am resolved to play. – What I mean is: the question “what is …” does not relate to a particular – practical – case; we ask it from our desks. Just recall the case of the law of identity to see that settling a philosophical difficulty is not a matter of stating new truths about the object of the investigation (identity). The difficulty is only to understand how laying down a rule helps us. Why it puts us at ease after we have been so <span class="doubt">deeply</span> troubled. What puts us at ease is evidently that we see a system that (<span class="doubt">systematically</span>) excludes those constructions that have always troubled us, that we didn’t know what to do with and yet thought we had to respect. In this respect, isn’t laying down such a grammatical rule like discovering an explanation in physics? e.g. the Copernican system? There is a similarity. – The strange thing about philosophical uneasiness and its resolution, <span class="doubt">it might seem</span>, is that it is like the <span class="doubt">torment</span> of the ascetic who stood there groaning as he held up a heavy ball, and whom a man released by saying to him: “let it drop”. One asks oneself: If these sentences trouble you and you didn’t know what to do with them, why didn’t you let them drop earlier, what stopped you? Well, I think it was the false system he thought he had to conform to, etc.
+When one asks philosophy: “_what is_ – for example – substance?” one is asking for a rule. A general rule that _holds_ for the word “substance”, i.e. one by which I am resolved to play. – What I mean is: the question “what is …” does not relate to a particular – practical – case; we ask it from our desks. Just recall the case of the law of identity to see that settling a philosophical difficulty is not a matter of stating new truths about the object of the investigation (identity). The difficulty is now to understand how laying down a rule helps us. Why it puts us at ease after we have been so profoundly troubled. What puts us at ease is evidently that we see a system that (<span class="doubt">systematically</span>) excludes those constructions that have always troubled us, that we didn’t know what to do with and yet thought we had to respect. In this respect, isn’t laying down such a grammatical rule like discovering an explanation in physics? e.g. the Copernican system? There is a similarity. – The strange thing about philosophical uneasiness and its resolution, <span class="doubt">it might seem</span>, is that it is like the <span class="doubt">torment</span> of the ascetic who stood there groaning as he held up a heavy ball, and whom a man released by saying to him: “let it drop”. One asks oneself: If these sentences trouble you and you didn’t know what to do with them, why didn’t you let them drop earlier, what stopped you? Well, I think it was the false system he thought he had to conform to, etc.
 
 Hen & chalk line
 
@@ -190,7 +190,7 @@ Hen & chalk line
 
 ### [Ts-213](/ts-213/#417r.1) <span class="fac">[417r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/417r.webp)</span>
 
-One can compare philosophical problems to the locks of safes which are opened by setting a particular word or number, so that no force can open the door until precisely that word has been hit upon, and once it has been hit upon any child can open it.
+One can compare philosophical problems to the locks of safes which are opened by setting a particular word or number, so that no force can open the door until precisely that word has been hit upon, and once it has been hit upon no effort at all is needed to open it.
 
 ### [Ts-213](/ts-213/#417r.2) <span class="fac">[417r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/417r.webp)</span>
 
@@ -198,7 +198,7 @@ The concept of surveyable representation is of fundamental importance to us. It 
 
 ### [Ts-213](/ts-213/#417r.3) <span class="fac">[417r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/417r.webp)</span>
 
-This surveyable representation conveys understanding, which consists precisely in our “seeing the connections”. Hence the importance of the _intermediate links_.
+This surveyable representation conveys comprehension, which consists precisely in our “seeing the connections”. Hence the importance of finding _intermediate links_.
 
 ### [Ts-213](/ts-213/#417r.4) <span class="fac">[417r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/417r.webp)</span>
 
@@ -210,7 +210,7 @@ What our grammar lacks above all is _surveyability_.
 
 ### [Ts-213](/ts-213/#417r.6) <span class="fac">[417r\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/417r.webp)</span>
 
-Philosophy must not interfere with the actual use of language in any way; in the end, then, it can only describe it.
+Philosophy must not interfere with what is actually said in any way; in the end, then, it can only describe it.
 
 ### [Ts-213](/ts-213/#417r.7+418r.1) <span class="fac">[417r\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/417r.webp),[418r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/418r.webp)</span>
 
@@ -218,11 +218,11 @@ For it cannot justify it either. It leaves everything as it is. It also leaves m
 
 ### [Ts-213](/ts-213/#418r.2) <span class="fac">[418r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/418r.webp)</span>
 
-(A simile belongs to our <span class="doubt">structure</span>; but we cannot draw any consequences from it either; it does not lead us beyond itself, but must stand as a simile. We cannot draw any inferences from it. So, when we compare a sentence with a picture (where, of course, what we understand by ‘picture’ must already be fixed in us) or when I compare the application of language with that of, say, the calculus of multiplication. Philosophy simply presents everything and explains and infers nothing.)
+(A simile belongs to our <span class="doubt">structure</span>; but we cannot draw any consequences from it either; it does not lead us beyond itself, but must stand as a simile. We cannot draw any inferences from it. So, when we compare a sentence with a picture (where, of course, what we understand by ‘picture’ must be fixed in us in advance) or when I compare the application of language with that of, say, the calculus of multiplication. Philosophy simply presents everything and explains and infers nothing.)
 
 ### [Ts-213](/ts-213/#418r.3) <span class="fac">[418r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/418r.webp)</span>
 
-Since everything lies open, there is nothing to explain. For whatever may not lie open to view does not interest us. The answer to the request <span class="doubt">for an explanation</span> of negation really is: don’t you understand it? Well, if you understand it, <span class="doubt">what is there still to explain</span>, what is there left for an explanation to do?
+Since everything lies open, there is nothing to explain, for whatever may be hidden does not interest us. The answer to the request <span class="doubt">for an explanation</span> of negation really is: don’t you understand it? Well, if you understand it, <span class="doubt">what is there still to explain</span>, what is there left for an explanation to do?
 
 ### [Ts-213](/ts-213/#418r.4) <span class="fac">[418r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/418r.webp)</span>
 
@@ -242,19 +242,19 @@ If one wanted to put forward _theses_ in philosophy, there could never be any di
 
 ### [Ts-213](/ts-213/#419r.4) <span class="fac">[419r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/419r.webp)</span>
 
-The aspects of things that are philosophically most important are hidden by their simplicity and everyday nature. (One cannot notice it because one always has it in (<span class="doubt">plain</span>) sight.)
+The aspects of language that are philosophically most important are hidden by their simplicity and everyday nature. (One cannot notice it because one always has it in (<span class="doubt">plain</span>) sight.)
 
 ### [Ts-213](/ts-213/#419r.5) <span class="fac">[419r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/419r.webp)</span>
 
-The very foundations of a person’s inquiry do not strike him at all. Unless _this_ has struck him at some point. (Frazer, etc., etc.) And that means: the most striking (strongest) thing does not strike him.
+The very foundations of a person’s inquiry do not strike him at all. Unless _this_ has entered his consciousness at some point. (Frazer, etc., etc.) And that means: the most striking (strongest) thing does not strike him.
 
 ### [Ts-213](/ts-213/#419r.6) <span class="fac">[419r\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/419r.webp)</span>
 
-(One of the greatest obstacles to philosophy is the expectation of new, deep insights.)
+(One of the greatest obstacles to philosophy is the expectation of new, unheard-of insights.)
 
 ### [Ts-213](/ts-213/#419r.7) <span class="fac">[419r\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/419r.webp)</span>
 
-One could also call what is possible _before_ all new discoveries and inventions philosophy.
+One could also call what is there _before_ all new discoveries and inventions philosophy.
 
 ### [Ts-213](/ts-213/#420r.1) <span class="fac">[420r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/420r.webp)</span>
 
@@ -262,11 +262,11 @@ This must also have to do with the fact that I cannot give any explanations of t
 
 ### [Ts-213](/ts-213/#420r.2) <span class="fac">[420r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/420r.webp)</span>
 
-If someone believes he has found the solution to the ‘problem of life’ and should want to say to himself that now everything is quite easy, to refute himself he need only remember that there was a time when this ‘solution’ had not been found; but even at _that_ time one had to be able to live, and in the light of that time the solution he has found seems like a mere accident. And so it is with us in logic. If there were a ‘solution’ to the logical (philosophical) problems, we would only have to remind ourselves that they were once unsolved (and even then one had to be able to live and think). – – –
+If someone believes he has found the solution to the ‘problem of life’ and should want to say to himself that now everything is quite easy, to refute himself he need only remember that there was a time when this ‘solution’ had not been found; but even at _that_ time one had to be able to live, and in the light of that time the solution he has found appears as a mere accident. And so it is with us in logic. If there were a ‘solution’ to the logical (philosophical) problems, we would only have to remind ourselves that they were once unsolved (and even then one had to be able to live and think). – – –
 
 ### [Ts-213](/ts-213/#420r.3) <span class="fac">[420r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/420r.webp)</span>
 
-All considerations can be pursued in a much more homely way than I pursued them in the past. And that is why no new words need be used in philosophy either; the old, ordinary words of the language suffice.
+All considerations can be pursued in a much more homely way than I pursued them in the past. And that is why no new words need be used in philosophy either; the old ones suffice.
 
 ### [Ts-213](/ts-213/#420r.4) <span class="fac">[420r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/420r.webp)</span>
 
@@ -298,7 +298,7 @@ If I am right, then philosophical problems, unlike all others, really must admit
 
 ### [Ts-213](/ts-213/#421r.6) <span class="fac">[421r\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/421r.webp)</span>
 
-When I say: Here we are at the boundary of language, it always seems as though resignation were called for here, whereas on the contrary one is fully satisfied, since _no_ question remains.
+When I say: Here we are at the boundary of language, it always sounds as though resignation were called for here, whereas on the contrary one is fully satisfied, since _no_ question remains.
 
 ### [Ts-213](/ts-213/#421r.7) <span class="fac">[421r\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/421r.webp)</span>
 
@@ -316,7 +316,7 @@ _The clarification of linguistic usage. Traps of language._
 
 ### [Ts-213](/ts-213/#422r.2) <span class="fac">[422r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/422r.webp)</span>
 
-How is it that philosophy is such a complicated structure? It should be completely simple if it is that ultimate thing, independent of all experience, that you make it out to be. – Philosophy unties the knots in our thinking; therefore, its result must be simple, but its activity must be as complicated as the knots that it unties.
+How is it that philosophy is such a complicated construction? It should be completely simple if it is that ultimate thing, independent of all experience, that you make it out to be. – Philosophy unties the knots in our thinking; therefore, its result must be simple, but its activity must be as complicated as the knots that it unties.
 
 ### [Ts-213](/ts-213/#422r.3) <span class="fac">[422r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/422r.webp)</span>
 
@@ -324,7 +324,7 @@ Lichtenberg: “All our philosophy is a correction of linguistic usage, hence th
 
 ### [Ts-213](/ts-213/#422r.4) <span class="fac">[422r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/422r.webp)</span>
 
-[→ ‘joke’, ‘depth’] (The <span class="doubt">capacity</span> for philosophy <span class="doubt">consists</span> in the <span class="doubt">capacity</span> to receive a strong <span class="doubt">and</span> lasting impression from a fact of grammar.)
+[→ ‘joke’, ‘depth’] (The disposition for philosophy lies in the receptivity to receive a strong <span class="doubt">and</span> lasting impression from a fact of grammar.)
 
 ### [Ts-213](/ts-213/#422r.5+423r.1) <span class="fac">[422r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/422r.webp),[423r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/423r.webp)</span>
 
@@ -332,19 +332,19 @@ Why grammatical problems are so stubborn and apparently impossible to root out �
 
 ### [Ts-213](/ts-213/#423r.2) <span class="fac">[423r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/423r.webp)</span>
 
-Teaching philosophy presents the same enormous difficulty that teaching geography would present if the pupil came with a host of false and far too simple ideas about the course and <span class="doubt">interconnections</span> of rivers and mountain ranges.
+Teaching philosophy presents the same enormous difficulty that teaching geography would present if the pupil came with a host of false and falsely simplified ideas about the course and <span class="doubt">interconnections</span> of rivers and mountains.
 
 ### [Ts-213](/ts-213/#423r.3) <span class="fac">[423r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/423r.webp)</span>
 
-People are deeply embedded in philosophical, i.e. grammatical, confusions. And freeing them from these <span class="doubt">presupposes</span> tearing them out of the immensely varied connections in which they are caught. One has, so to speak, to regroup their entire language. – But this language arose as it did precisely because people had – and have – a tendency to think _this way_. So they can be torn out only if they live in instinctive revolt against language. Not if their every instinct is to live in _the_ herd that created this language as its <span class="doubt">proper</span> expression.
+People are deeply embedded in philosophical, i.e. grammatical, confusions. And freeing them from these <span class="doubt">presupposes</span> tearing them out of the immensely varied connections in which they are caught. One has, so to speak, to regroup their entire language. – But this language became what it is precisely because people had – and have – a tendency to think _this way_. So they can be torn out only if they live in instinctive dissatisfaction with language. Not if their every instinct is to live in _the_ herd that created this language as its <span class="doubt">proper</span> expression.
 
 ### [Ts-213](/ts-213/#423r.4) <span class="fac">[423r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/423r.webp)</span>
 
-Language has the same traps ready for everyone; the vast network of well-maintained false paths. And so we see one person after another take the same paths, and already know where he will turn off now, where he will go straight on without noticing the turning, etc., etc. So I ought to put up signs wherever false paths branch off, to help people past the dangerous points.
+Language has the same traps ready for everyone; the vast network of easily passable false paths. And so we see one person after another take the same paths, and already know where he will turn off now, where he will go straight on without noticing the turning, etc., etc. So I ought to put up signs wherever false paths branch off, to help people past the dangerous points.
 
 ### [Ts-213](/ts-213/#424r.1) <span class="fac">[424r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/424r.webp)</span>
 
-One hears the <span class="doubt">remark</span> again and again that philosophy makes no real progress, that the same philosophical problems that already occupied the Greeks still occupy us. But those who <span class="doubt">say</span> this don’t understand why it is so. The reason is that our language has stayed the same and keeps seducing us into asking the same questions. As long as there is a verb ‘to be’ that seems to function like ‘to eat’ and ‘to drink’, as long as there are adjectives ‘identical’, ‘true’, ‘false’, ‘possible’, as long as there is talk of a flow of time and an extension of space, etc., etc., people will keep coming up against the same <span class="doubt">enigmatic difficulties</span> and staring at something that no explanation seems able to remove. And this, incidentally, satisfies a longing for the otherworldly, for in believing that they see the “limit of human understanding”, they naturally believe they can see beyond it.
+One hears the <span class="doubt">remark</span> again and again that philosophy makes no real progress, that the same philosophical problems that already occupied the Greeks still occupy us. But those who <span class="doubt">say</span> this don’t understand why it must be so. The reason is that our language has stayed the same and keeps seducing us into asking the same questions. As long as there is a verb ‘to be’ that seems to function like ‘to eat’ and ‘to drink’, as long as there are adjectives ‘identical’, ‘true’, ‘false’, ‘possible’, as long as there is talk of a flow of time and an extension of space, etc., etc., people will keep coming up against the same <span class="doubt">enigmatic difficulties</span> and staring at something that no explanation seems able to remove. And this, incidentally, satisfies a longing for the transcendent, for in believing that they see the “limit of human understanding”, they naturally believe they can see beyond it.
 
 ### [Ts-213](/ts-213/#424r.2) <span class="fac">[424r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/424r.webp)</span>
 
@@ -352,11 +352,11 @@ I read “‥‥ philosophers are no nearer to the meaning of ‘Reality’ than
 
 ### [Ts-213](/ts-213/#424r.3+425.1) <span class="fac">[424r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/424r.webp),[425\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/425r.webp)</span>
 
-The conflict in which we repeatedly find ourselves in logical investigations is like the conflict between two people who have entered into a contract whose final formulations are set down in <span class="doubt">words</span> that are easy to misinterpret, whereas the elucidations of those formulations explain everything unambiguously. Now one of the two has a short memory, keeps forgetting the elucidations, misinterprets the terms of the contract and is continually getting into difficulties. The other must keep reminding the first person of the elucidations in the contract and clearing up the difficulty.
+The conflict in which we repeatedly find ourselves in logical investigations is like the conflict between two people who have entered into a contract whose final formulations are set down in <span class="doubt">words</span> that are easy to misinterpret, whereas the elucidations of those formulations explain everything unambiguously. Now one of the two has a short memory, keeps forgetting the elucidations, misinterprets the terms of the contract and is therefore continually running into difficulties. The other must keep reminding the first person of the elucidations in the contract and clearing up the difficulty.
 
 ### [Ts-213](/ts-213/#425r.2) <span class="fac">[425r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/425r.webp)</span>
 
-Remember how hard it is for children to believe (<span class="doubt">or to see</span>) that a word really has two quite different meanings.
+Remember how hard it is for children to believe (<span class="doubt">or to see</span>) that a word really can have two quite different meanings.
 
 ### [Ts-213](/ts-213/#425r.3) <span class="fac">[425r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/425r.webp)</span>
 
@@ -364,7 +364,7 @@ The aim of philosophy is to put up a wall where language stops anyway.
 
 ### [Ts-213](/ts-213/#425r.4) <span class="fac">[425r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/425r.webp)</span>
 
-The results of philosophy are the discovery of some piece of plain nonsense, and the bumps the intellect has got from running up against the boundary of language. It is these bumps that let us <span class="doubt">understand</span> the value of that discovery.
+The results of philosophy are the discovery of some piece of plain nonsense, and the bumps the intellect has got from running up against the end of language. It is these bumps that let us recognize the value of that discovery.
 
 ### [Ts-213](/ts-213/#425r.5) <span class="fac">[425r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/425r.webp)</span>
 
@@ -376,7 +376,7 @@ Philosophy is set down not in sentences but in a language.
 
 ### [Ts-213](/ts-213/#425r.7) <span class="fac">[425r\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/425r.webp)</span>
 
-Just as laws become interesting only when there is a tendency to break them, so <span class="doubt">certain</span> grammatical rules become interesting only when philosophers would like to break them.
+Just as laws become interesting only when they are broken, so <span class="doubt">certain</span> grammatical rules become interesting only when philosophers would like to break them.
 
 ### [Ts-213](/ts-213/#426r.1) <span class="fac">[426r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/426r.webp)</span>
 
@@ -424,11 +424,11 @@ In the theories and disputes of philosophy we find words whose meanings are well
 
 ### [Ts-213](/ts-213/#430r.1) <span class="fac">[430r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/430r.webp)</span>
 
-When philosophers use a word and inquire into its meaning, one must always ask oneself: is this word ever actually used in that way in the language that created it? One will usually find that it is not, and that the word is being used contrary to its normal grammar. (“knowledge”, “being”, “thing”.)
+When philosophers use a word and inquire into its meaning, one must always ask oneself: is this word ever actually used in that way in the language for which it was created? One will usually find that it is not, and that the word is being used counter to its normal grammar. (“knowledge”, “being”, “thing”.)
 
 ### [Ts-213](/ts-213/#430r.2) <span class="fac">[430r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/430r.webp)</span>
 
-(Philosophers are often like little children who first scribble some <span class="doubt">arbitrary</span> lines on a piece of paper with their pencil and then ask the grown-up “what is that?” – What happened was this: the grown-up had often drawn something for the child and said: “that is a man”, “that is a house”, etc. And now the child draws lines too and asks: what, then, is _that_?)
+(It is often with philosophers as with little children who first scribble some lines or other on a piece of paper with their pencil and after that ask the grown-up “what is that?” – What happened was this: the grown-up had often drawn something for the child and said: “that is a man”, “that is a house”, etc. And now the child draws lines too and asks: what, then, is _that_?)
 
 ### [Ts-213](/ts-213/#431r.1) <span class="fac">[431r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/431r.webp)</span>
 
@@ -436,19 +436,19 @@ When philosophers use a word and inquire into its meaning, one must always ask o
 
 ### [Ts-213](/ts-213/#431r.2) <span class="fac">[431r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/431r.webp)</span>
 
-The real discovery is the one that enables me to stop philosophizing whenever I want to. The one that brings philosophy to rest, so that it is no longer lashed by questions that call _philosophy itself_ into question. Rather, a method is now demonstrated through examples, and the series of examples can be broken off.
+The real discovery is the one that enables me to stop philosophizing whenever I want to. The one that brings philosophy to rest, so that it is no longer being lashed by questions that call _philosophy itself_ into question. Rather, a method is now demonstrated through examples, and the series of examples can be broken off.
 
 ### [Ts-213](/ts-213/#431r.3) <span class="fac">[431r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/431r.webp)</span>
 
-But it would be more correct to say: problems are solved (sources of disquiet are removed), not _one_ problem.
+But it would be more correct to say: problems are solved (difficulties are removed), not _one_ problem.
 
 ### [Ts-213](/ts-213/#431r.4+432r.1) <span class="fac">[431r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/431r.webp),[432r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/432r.webp)</span>
 
-The unrest in philosophy comes from the fact that philosophers look at philosophy the wrong way, that they see it the wrong way, namely as if it were divided into (infinite) longitudinal strips, instead of (finite) transverse strips. This change in our way of looking at things is the _greatest_ difficulty. They want, then, as it were, to grasp the infinite strip, and complain that it is not possible piece by piece. Of course not, if one understands a piece as an endless longitudinal strip. But it would be possible if one saw a transverse strip as a piece. – But then we will never be finished with our work! Of course not, because it has no end, after all.
+The unrest in philosophy comes from the fact that philosophers look at philosophy the wrong way, that they see it the wrong way, namely as if it were divided into (infinite) longitudinal strips, instead of (finite) transverse strips. This change in our way of looking at things is the _greatest_ difficulty. They want, then, as it were, to grasp the infinite strip, and complain that this is not possible piece by piece. Of course not, if one understands a piece as an endless longitudinal strip. But it would be possible if one saw a transverse strip as a whole, definitive piece. – But then we will never be finished with our work! Of course not, because it has no end, after all.
 
 ### [Ts-213](/ts-213/#432r.2) <span class="fac">[432r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/432r.webp)</span>
 
-(Instead of turbulent conjectures and explanations, we want to give calm <span class="doubt">accounts</span> of linguistic facts.)
+(Instead of turbulent conjectures and explanations, we want the calm ascertainment of linguistic facts.)
 
 ### [Ts-213](/ts-213/#432r.3) <span class="fac">[432r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/432r.webp)</span>
 
@@ -488,7 +488,7 @@ A whole mythology is laid down in our language.
 
 ### [Ts-213](/ts-213/#434r.4) <span class="fac">[434r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/434r.webp)</span>
 
-Driving out death or killing death; but on the other hand death is represented as a skeleton, and so is itself in a certain sense dead. “As dead as death”. ‘Nothing is as dead as death; nothing as beautiful as beauty itself!’ The picture in terms of which one imagines reality here is that beauty, death, etc. are the pure (concentrated) substance, whereas in a beautiful object the substance is present as an admixture. – And don’t I recognize here my own reflections on ‘object’ and ‘complex’? (Plato.)
+Driving out death or killing death; but on the other hand death is represented as a skeleton, and so is itself in a certain sense dead. “As dead as death”. ‘Nothing is as dead as death; nothing as beautiful as beauty itself!’ The picture in terms of which one imagines reality here is that beauty, death, etc. are the pure (concentrated) substances, whereas in a beautiful object they are present as an admixture. – And don’t I recognize here my own reflections on ‘object’ and ‘complex’? (Plato.)
 
 ### [Ts-213](/ts-213/#434r.5) <span class="fac">[434r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/434r.webp)</span>
 

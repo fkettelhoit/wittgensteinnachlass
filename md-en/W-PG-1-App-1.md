@@ -14,7 +14,7 @@
 
 ### [Ts-214a1](/ts-214a1/#1.2) <span class="fac">[1\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-214a1/1.webp)</span>
 
-The use of the words “Tatsache” [fact] and “Tat” [deed]. – “That was a noble deed”. – “But that never happened.” – It is tempting to want to use the word “deed” in such a way that it corresponds only to the _true_ sentence. So one does not then speak of a deed that was never done. But surely the sentence “that was a noble deed” must retain its sense even if I am mistaken in thinking that what I call the deed happened. And that already contains everything important, and I can only stipulate that I shall use the words “deed”, “fact”, (and perhaps “event” too) only in a sentence which, taken as a whole, asserts that this fact obtains.
+The use of the words “Tatsache” [fact] and “Tat” [deed]. – “That was a noble deed”. – “But that never happened.” – It is tempting to want to use the word “deed” in such a way that it corresponds only to the _true_ sentence. So one does not then speak of a deed that was not done. But surely the sentence “that was a noble deed” must retain its sense even if I am mistaken in thinking that what I call the deed happened. And that already contains everything important, and I can only stipulate that I shall use the words “deed”, “fact”, (and perhaps “event” too) only in a sentence which, taken as a whole, asserts that this fact obtains.
 
 ### [Ts-214a1](/ts-214a1/#1.3) <span class="fac">[1\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-214a1/1.webp)</span>
 
@@ -42,15 +42,15 @@ A complex consists of its parts, the things of the same kind that form it. (This
 
 ### [Ts-214a1](/ts-214a1/#2.5) <span class="fac">[2\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-214a1/2.webp)</span>
 
-To say that a red circle _consists of_ redness and circularity, or that it is a complex made up of these constituents, is a misuse of these words and is misleading (Frege knew this and told me so). It is just as misleading to say that the fact that this circle is red (that I am tired) is a complex made up of the constituents circle and redness (of me and tiredness).
+To say that a red circle _consists of_ redness and circularity, or that it is a complex made up of these constituents, is a misuse of these words and is misleading (Frege knew this and told me so). It is just as misleading to say that the fact that this circle is red (that I am tired) is a complex made up of the constituents circle and redness (the I and tiredness).
 
 ### [Ts-214a1](/ts-214a1/#2.6) <span class="fac">[2\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-214a1/2.webp)</span>
 
-Nor is the house a complex made up of the bricks and their spatial relations. That is, this too goes against the correct use of the words.
+Nor is the house a complex made up of the bricks and their spatial relations. That is, this too goes against the correct use of the word.
 
 ### [Ts-214a1](/ts-214a1/#2.7+3.1) <span class="fac">[2\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-214a1/2.webp),[3\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-214a1/3.webp)</span>
 
-Now one can indeed point to a configuration and say: this configuration consists entirely of <span class="doubt">objects</span> I already know; but one cannot ‘point to a false fact’ and say this.
+Now one can indeed point to a configuration and say: this configuration consists entirely of <span class="doubt">constituents</span> I already know; but one cannot ‘point to a false fact’ and say this.
 
 ### [Ts-214a1](/ts-214a1/#3.2) <span class="fac">[3\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-214a1/3.webp)</span>
 

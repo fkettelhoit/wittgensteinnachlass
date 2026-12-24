@@ -14,7 +14,7 @@
 
 ### [Ts-214c1](/ts-214c1/#13.2) <span class="fac">[13\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-214c1/13.webp)</span>
 
-“An object cannot, in a certain sense, be described” (also in Plato: “it cannot be described [explained], but only named”). By “object” one means here “meaning of a word that cannot be defined any further”, and by “description” or “explanation” one really means: definition. For of course it is not denied that the object can be ‘described from outside’, that properties, for instance, can be ascribed to it.
+“An object cannot, in a certain sense, be described” (also in Plato: “it cannot be described [explained], but only named”). By “object” one means here “meaning of a word that cannot be defined any further”, and by “description” or “explanation” one really means: definition. For of course it is not denied that the object can be ‘described from outside’, that properties, for instance, can be attributed to it.
 
 ### [Ts-214c1](/ts-214c1/#13.3) <span class="fac">[13\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-214c1/13.webp)</span>
 
@@ -22,7 +22,7 @@ So when we consider a sentence like the one above, we think of a calculus with i
 
 ### [Ts-214c1](/ts-214c1/#13.4) <span class="fac">[13\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-214c1/13.webp)</span>
 
-“One cannot say what a word means”.
+“A sentence cannot say what a word means”.
 
 ### [Ts-214c1](/ts-214c1/#13.5+14.1) <span class="fac">[13\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-214c1/13.webp),[14\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-214c1/14.webp)</span>
 
@@ -50,7 +50,7 @@ But in any case it is surely no accident that, in explaining the meaning of the 
 
 ### [Ts-214c1](/ts-214c1/#14.7) <span class="fac">[14\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-214c1/14.webp)</span>
 
-(What is natural about it is represented in this sentence by the two <span class="doubt">occurrences</span> of the word ‘red’.)
+(What is natural about it is represented in this sentence by the two <span class="doubt">appearances</span> of the word ‘red’.)
 
 ### [Ts-214c1](/ts-214c1/#14.8) <span class="fac">[14\[8\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-214c1/14.webp)</span>
 

@@ -64,11 +64,11 @@ The transcription is a normalized reading text, not a diplomatic transcription. 
 - Paragraph breaks;
 - Section breaks (marks added by Wittgenstein to signal a change in the topic being addressed);
 - Emphasis (although the difference between “regular” and “strong” emphasis, which often corresponds in Wittgenstein’s manuscripts to the difference between a single and double straight underline, has not been retained);
-- Doubt marks: Wittgenstein often underlined a word or phrase with a wavy line to mark his uncertainty about or dissatisfaction with it, and his typists rendered these marks as broken underlines. Both are shown as a wavy underline;
+- Wavy underlines: Wittgenstein often underlined a word or phrase with a wavy line, probably because he wasn’t satisfied with the wording or wasn’t sure of keeping it. His typists rendered these as broken underlines; both are shown as a wavy underline;
 - Remarks that Wittgenstein struck through as a whole, usually after copying them into another manuscript or typescript: they are shown muted and labelled “crossed out”.
 
 The transcription simplifies other features of the originals.
-- Variants have not been retained in the reading text: where a choice of words is accompanied by one or more alternatives, usually marked through double slashes, only the first has been retained; each document’s Genetic view shows all of them;
+- Variants have not been retained in the reading text: where a choice of words is accompanied by one or more alternatives, usually marked through double slashes, only the last has been retained, passing over any that contain a wavy underline (if all of them do, the last is shown); each document’s Genetic view shows all of them;
 - Deletions have not been retained: struck-out text, including passages struck through within a remark, is omitted entirely. Where a stroke runs through only part of a sentence and would leave a fragment, the whole sentence is omitted;
 - Insertions marked as such have been retained, but they have not been marked in any way and are simply part of the flow of the text;
 - Marginal signs (_Randzeichen_), which Wittgenstein used to highlight certain passages, to express his doubts about others, etc., have not been retained;

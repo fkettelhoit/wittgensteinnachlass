@@ -25,7 +25,7 @@ The `md/` directory contains Markdown files for individual documents and publish
 
 `index.md` is the home page. `all.md` lists the works and documents in the order used by the translation tool.
 
-The `genetic/` directory contains the **Genetic text** of every document: the same remarks with all readings of Wittgenstein's undecided alternatives (see [Genetic text](#genetic-text)). `md/` is its Reading text, which shows the first reading of each alternative. The parser writes both and checks, remark by remark, that the Genetic text gives back the Reading text exactly. `genetic-en/` is the English Genetic text, built around the translation in `md-en/`. The site shows the Genetic text at `/genetic/<document>/` and both Genetic texts side by side at `/en/genetic/<document>/` (staging only for now).
+The `genetic/` directory contains the **Genetic text** of every document: the same remarks with all readings of Wittgenstein's undecided alternatives (see [Genetic text](#genetic-text)). `md/` is its Reading text, which shows one reading of each alternative: the last one without a wavy underline (see [Format reference](#format-reference)). The parser writes both and checks, remark by remark, that the Genetic text gives back the Reading text exactly. `genetic-en/` is the English Genetic text, and `md-en/` its Reading text, with the same reading of each alternative as the German. The site shows the Genetic text at `/genetic/<document>/` and both Genetic texts side by side at `/en/genetic/<document>/` (staging only for now).
 
 The `graphics/` directory contains SVG drawings and diagrams referenced by the Markdown files.
 
@@ -99,7 +99,7 @@ The HTML that may appear is closed: `tools/html-whitelist.txt` lists every allow
 - `<img class="graphic graphic-inline">` — a drawing within a line of text (drawings on their own line are Markdown images).
 - `<sup>text</sup>` and `<sub>text</sub>` — superscripts and subscripts.
 - `<span class="barover">text</span>` and `<span class="dot-over">text</span>` — an overline or a dot over letters, used for certain notational conventions.
-- `<span class="doubt">text</span>` — a doubt mark: Wittgenstein's wavy underline (or the broken underline his typists used for it) under words he was unsure of. It is shown as a wavy underline, not as emphasis.
+- `<span class="doubt">text</span>` — Wittgenstein's wavy underline, or the broken underline his typists used for it. It probably marks wording he wasn't satisfied with or wasn't sure of keeping. It is shown as a wavy underline, not as emphasis.
 - `<span class="pre-block-punct">text</span>` and `<span class="post-block-punct">text</span>` — punctuation marks that appear immediately before or after a block-level element (image or math block).
 - `<table class="correspondence-table">` — the correspondence table of Ts-231, with `<tr>`, `<td>`, and `<th>` elements.
 - `<details>` and `<summary>` — collapsible sections at the start of a document, containing metadata and the SVG visualization.
@@ -112,13 +112,13 @@ The generated home page (`index.md`) and list of documents (`all.md`) additional
 The files in `genetic/` and `genetic-en/` use the same format, plus a notation for undecided alternatives that reads as plain text:
 
 - `⟦a // b⟧` — an undecided alternative: Wittgenstein left readings `a` and `b` (sometimes more) without choosing. ` // ` (with spaces) separates the readings. Groups nest: `⟦Aber wie ist das/dies möglich? // Aber wie geschieht dies?⟧`. A group that would be a whole reading of another group is written as readings of that group instead (`⟦des Messens // des Gebrauchs des Messens // der Gepflogenheit des Messens⟧`, not `⟦des Messens // ⟦des Gebrauchs des Messens // der Gepflogenheit des Messens⟧⟧`); the first and the last reading stay the same.
-- `a/b` — the same for single words, without brackets: `Regel/Regeln/Regelung`, `sagt/⌞heißt⌟`. Each reading begins and ends with a letter (a doubt mark or emphasis may cover the whole word), so page references such as "S. 89/4" are never alternatives. Next to an emphasis outside it, an emphasised reading keeps its brackets (`_ihn_ ⟦_verstehe_ // auffasse⟧`), since without them the two would read as one.
+- `a/b` — the same for single words, without brackets: `Regel/Regeln/Regelung`, `sagt/⌞heißt⌟`. Each reading begins and ends with a letter (a wavy underline or emphasis may cover the whole word), so page references such as "S. 89/4" are never alternatives. Next to an emphasis outside it, an emphasised reading keeps its brackets (`_ihn_ ⟦_verstehe_ // auffasse⟧`), since without them the two would read as one.
 - `⟦a //⟧`, `⟦// a⟧` — an alternative between a word and nothing; the position of the empty reading matters.
-- `⌞text⌟` — a doubt mark; the Reading text writes it as `<span class="doubt">`.
+- `⌞text⌟` — a wavy underline; the Reading text writes it as `<span class="doubt">`.
 
-Readings are trimmed: whitespace, and punctuation shared by every reading, stand outside the brackets, except that alternative sentences each keep their own final punctuation. Alternatives that differ only in punctuation or capitalisation aren't shown as alternatives. The Reading text takes the first reading of every group (`src/main.rs`, `reading_projection`).
+Readings are trimmed: whitespace, and punctuation shared by every reading, stand outside the brackets, except that alternative sentences each keep their own final punctuation. Alternatives that differ only in punctuation or capitalisation aren't shown as alternatives. The Reading text takes the last reading of every group that contains no wavy underline (`⌞ ⌟`) once its own alternatives are resolved in the same way, or simply the last if all of them do: `⟦a // b // ⌞c⌟⟧` → b, `sagt/⌞heißt⌟` → sagt (`src/main.rs`, `reading_projection`). Readings that Wittgenstein struck out as a whole aren't in the Genetic text.
 
-`genetic-en/` mirrors `genetic/` group for group, each English reading translating the German one. Where English can't render a German difference (mood, as in `ist/sei`; relative pronouns; spelling variants), the English readings are the same (`is/is`). The file keeps such groups so that it still matches the German, but the site shows just the word (`tools/genetic_display.py`).
+`genetic-en/` mirrors `genetic/` group for group, each English reading translating the German one. Where English can't render a German difference (mood, as in `ist/sei`; relative pronouns; spelling variants), the English readings are the same (`is/is`). The English Reading text takes the readings chosen in the German, group by group; correct the English in `genetic-en/` and `md-en/` together. The file keeps such groups so that it still matches the German, but the site shows just the word (`tools/genetic_display.py`).
 
 ## Attribution
 

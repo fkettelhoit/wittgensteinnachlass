@@ -18,13 +18,13 @@ Sich verstellen ist nicht ein so einfacher Begriff wie Schmerzen haben.
 
 ### [Ms-174](/ms-174/#1r.4) <span class="fac">[1r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/1r.webp)</span>
 
-Bedenke, daß Du das Kind den _Begriff lehren_ mußt. Also mußt Du es das Spiel der Evidenz lehren.
+Bedenke, daß Du das Kind den _Begriff lehren_ mußt. Also mußt Du ihm das Spiel der Evidenz beibringen.
 
 ### [Ms-174](/ms-174/#2r.3) <span class="fac">[2r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/2r.webp)</span>
 
 24.04.1950
 
-Daß unsre Evidenz das Erlebnis des Andern nur wahrscheinlich macht, das führt uns nicht weit; wohl aber, daß dies schwer beschreibbare Muster der Erfahrung für uns eine wichtige Evidenz ist.
+Daß unsre Evidenz das Erlebnis des Andern nur wahrscheinlich macht, das führt uns nicht weit; wohl aber, daß dies schwer beschreibbare Muster von Erfahrungen für uns eine wichtige Evidenz ist.
 
 ### [Ms-174](/ms-174/#2r.4+2v.1) <span class="fac">[2r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/2r.webp),[2v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/2v.webp)</span>
 
@@ -40,11 +40,11 @@ Wovon nehmen wir im Leben Notiz? – “‥‥Da lächelte er.” – das kann u
 
 ### [Ms-174](/ms-174/#3r.1) <span class="fac">[3r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/3r.webp)</span>
 
-Sagt aber der Astronom, der eine Mondesfinsternis berechnet: man könne die Zukunft natürlich nicht _wissen_? Wir sagen's, wenn wir uns über die Zukunft unsicher fühlen. Der Landmann sagt es in betreff des Wetters; aber der Tischler (sagt) nicht, man könne nicht wissen, ob seine Sessel nicht zusammenbrechen werden.
+Sagt aber der Astronom, der eine Mondesfinsternis berechnet: man könne die Zukunft natürlich nicht _wissen_? Wir drücken uns so aus, wenn wir uns über die Zukunft unsicher fühlen. Der Landmann sagt es übers Wetter; aber der Tischler (sagt) nicht, man könne nicht wissen, ob seine Sessel nicht zusammenbrechen werden.
 
 ### [Ms-174](/ms-174/#3r.2+3v.1) <span class="fac">[3r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/3r.webp),[3v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/3v.webp)</span>
 
-“Ich weiß, daß er sich gefreut hat, mich zu sehen”. _Was_ weiß ich? Welche Konsequenzen hat die Tatsache? Ich fühle mich sicher in meinem Verhältnis zu ihm. Aber ist das ein Wissen? Was ist aber der Unterschied zwischen Vermuten & Wissen, daß er sich gefreut hat? Wenn ich's weiß, so werde ich's ohne Zeichen des Zweifels behaupten; & Andre werden diese Aussage verstehen. Nun ja, sie hat ja gewisse praktische Folgen, es läßt sich zur Not etwas aus ihr folgern, aber das scheint nur ihr Schatten zu sein. Was ist das Interesse seines inneren Zustandes der Freude?
+“Ich weiß, daß er sich gefreut hat, mich zu sehen”. _Was_ weiß ich? Welche Konsequenzen hat die Tatsache? Ich fühle mich sicher in meinem Umgang mit ihm. Aber ist das ein Wissen? Was ist aber der Unterschied zwischen Vermuten & Wissen, daß er sich gefreut hat? Wenn ich's weiß, so werde ich's ohne Zeichen des Zweifels aussagen; & Andre werden diese Aussage verstehen. Nun ja, sie hat ja gewisse praktische Folgen, es läßt sich zur Not etwas aus ihr folgern, aber das scheint nur ihr Schatten zu sein. Was ist das Interesse seines inneren Zustandes der Freude?
 
 ### [Ms-174](/ms-174/#3v.2) <span class="fac">[3v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/3v.webp)</span>
 
@@ -56,7 +56,7 @@ Welchen Unterschied macht es, wenn ich erst glaube, er habe sich gefreut & dann 
 
 ### [Ms-174](/ms-174/#3v.4) <span class="fac">[3v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/3v.webp)</span>
 
-Wir möchten alles in sein Inneres projizieren. _Dies_ sei, um was es sich handle. Denn so entgehen wir der Schwierigkeit das _Feld_ des Satzes zu beschreiben.
+Wir möchten alles in sein Inneres projizieren. _Dies_ sei, um was es sich handle. Denn so entgehen wir der Schwierigkeit vom _Feld_ der Aussage Rechenschaft zu geben.
 
 ### [Ms-174](/ms-174/#3v.5) <span class="fac">[3v\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/3v.webp)</span>
 
@@ -96,7 +96,7 @@ Wenn aber nun Ich weiß, daß er sich gefreut hat” _gewiß nicht_ heißt: Ich 
 
 ### [Ms-174](/ms-174/#5r.3) <span class="fac">[5r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/5r.webp)</span>
 
-Denn das innere Lächeln könnte man sogar <span class="doubt">zur Not</span> durch ein äußeres ersetzen, & es bliebe (noch immer) die Frage nach der _Bedeutung_ <span class="doubt">bestehen</span>.
+Denn das innere Lächeln könnte man unter besonderen Umständen sogar auch durch ein äußeres ersetzen, & es bliebe (noch immer) die Frage nach der _Bedeutung_ unbeantwortet.
 
 ### [Ms-174](/ms-174/#5v.1) <span class="fac">[5v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/5v.webp)</span>
 
@@ -104,11 +104,11 @@ Denn das innere Lächeln könnte man sogar <span class="doubt">zur Not</span> du
 
 ### [Ms-174](/ms-174/#5v.3+6r.1) <span class="fac">[5v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/5v.webp),[6r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/6r.webp)</span>
 
-Liegt mir aber deshalb daran, daß der Andre sich wirklich freut mich zu sehen, weil es andere Folgen hat? Ich fühle mich wohl, weil _dieser_ Mensch (mit _dieser_ Vergangenheit etc.) sich _so_ benimmt. Und das ‘_so_’ ist freilich ein sehr kompliziertes Muster.
+Liegt mir aber deshalb daran, daß der Andre sich wirklich freut mich zu sehen, weil es besondere Folgen hat? Ich fühle mich wohl, weil _dieser_ Mensch (mit _dieser_ Vergangenheit etc.) sich _so_ benimmt. Und das ‘_so_’ ist freilich ein sehr kompliziertes Muster.
 
 ### [Ms-174](/ms-174/#6r.2) <span class="fac">[6r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/6r.webp)</span>
 
-Wenn man philosophische Probleme nicht _lösen_ will, – warum gibt man es nicht auf, sich mit ihnen zu beschäftigen. Denn sie lösen heißt seinen Standpunkt, die alte Denkweise ändern. Und willst Du das nicht, so solltest Du die Probleme unlösbare nennen.
+Wenn man philosophische Probleme nicht _lösen_ will, – warum gibt man es nicht auf, sich mit ihnen zu beschäftigen. Denn sie lösen heißt seinen Standpunkt, die alte Denkweise ändern. Und willst Du das nicht, so solltest Du die Probleme für unlösbar halten.
 
 ### [Ms-174](/ms-174/#6r.3+6v.1) <span class="fac">[6r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/6r.webp),[6v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/6v.webp)</span>
 
@@ -116,7 +116,7 @@ Es wird immer vorausgesetzt, daß der Lächelnde ein Mensch _ist_, nicht nur da�
 
 ### [Ms-174](/ms-174/#6v.2) <span class="fac">[6v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/6v.webp)</span>
 
-Das ‘Innere’ ist eine Täuschung. D.h.: der ganze Ideenkomplex auf den damit angespielt ist, ist wie ein gemalter Vorhang vor die wirkliche Anwendung der Worte gezogen.
+Das ‘Innere’ ist eine Täuschung. D.h.: Der ganze Ideenkomplex, auf den damit angespielt wird, ist wie ein gemalter Vorhang vor die Szene der eigentlichen Wortverwendung gezogen.
 
 ### [Ms-174](/ms-174/#6v.3+7r.1) <span class="fac">[6v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/6v.webp),[7r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/7r.webp)</span>
 
@@ -128,11 +128,11 @@ Ist es nicht wahr, daß, wessen ich ‘sicher sein’ kann, das kann ich auch �
 
 ### [Ms-174](/ms-174/#7r.3) <span class="fac">[7r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/7r.webp)</span>
 
-Wäre es nicht lächerlich, wenn ein Anwalt im Gerichtssaal sagte, der Junge könne nicht _wissen_, der & der sei zornig gewesen, weil Zorn etwas Inneres sei? – Dann kann man auch nicht wissen, ob Hängen eine Strafe ist.
+Wäre es nicht lächerlich, wenn ein Anwalt im Gerichtssaal sagte, der Junge könne nicht _wissen_, daß Einer zornig gewesen ist, weil Zorn etwas Inneres sei? – Dann kann man auch nicht wissen, ob Hängen eine Strafe ist.
 
 ### [Ms-174](/ms-174/#7r.4) <span class="fac">[7r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/7r.webp)</span>
 
-Wer sagt “_das_ kann man nicht wissen”, macht eine Unterscheidung zwischen Sprachspielen. Er sagt: In _solchen_ Sprachspielen gibt es ein Wissen, in _solchen_ nicht. Und damit schränkt er den Begriff des ‘Wissens’ ein.
+Wer sagt “_das_ kann man nicht wissen”, macht einen Unterschied zwischen Sprachspielen. Er sagt: In _solchen_ Sprachspielen gibt es ein Wissen, in _solchen_ nicht. Und damit schränkt er den Begriff des ‘Wissens’ ein.
 
 ### [Ms-174](/ms-174/#7v.1) <span class="fac">[7v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/7v.webp)</span>
 
@@ -140,7 +140,7 @@ Diese Einschränkung könnte nützlich sein, wenn sie einen wichtigen Unterschie
 
 ### [Ms-174](/ms-174/#8r.2) <span class="fac">[8r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/8r.webp)</span>
 
-Aber ist denn die mathematische Sicherheit nicht größer als jede physikalische & schon erst recht als die Sicherheit darüber, was der Andre fühlt?
+Aber ist denn die mathematische Gewißheit nicht größer als jede physikalische & schon erst recht als die Sicherheit darüber, was der Andre fühlt?
 
 ### [Ms-174](/ms-174/#8v.1) <span class="fac">[8v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/8v.webp)</span>
 
@@ -152,7 +152,7 @@ In der Math. läßt eine bestimmte klar angebbare Evidenz keinen Zweifel offen. 
 
 ### [Ms-174](/ms-174/#8v.3+9r.1) <span class="fac">[8v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/8v.webp),[9r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/9r.webp)</span>
 
-Wenn man sagt, man weiß nie, ob der Andre wirklich so & so gefühlt hat, dann nicht, weil er vielleicht in Wirklichkeit doch anders gefühlt hat, sondern weil sozusagen auch Gott nicht _wissen_ kann daß er so gefühlt hat.
+Wenn man sagt, man weiß nie, ob der Andre wirklich so & so gefühlt hat, dann nicht, weil er vielleicht in Wirklichkeit doch anders gefühlt hat, sondern weil sozusagen auch Gott nicht _wissen_ kann daß der Mensch so gefühlt hat.
 
 ### [Ms-174](/ms-174/#9r.2+9v.1) <span class="fac">[9r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/9r.webp),[9v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/9v.webp)</span>
 
@@ -160,19 +160,19 @@ Ich bin z.B. überzeugt, daß mein Freund sich gefreut hat mich zu sehen. Nun ab
 
 ### [Ms-174](/ms-174/#9v.2) <span class="fac">[9v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/9v.webp)</span>
 
-Es gibt ein ‘warum’, worauf die Antwort keine Vorhersagen zuläßt. So ist es z.B. mit animistischen Erklärungen. Viele von Freuds Erklärungen, oder Göthes in der Farbenlehre sind von dieser Art. Die Erklärung <span class="doubt">gibt</span> uns eine Analogie. Und nun ist die Erscheinung nicht mehr isoliert, sondern mit andern verknüpft.
+Es gibt ein ‘warum’, worauf die Antwort keine Vorhersagen zuläßt. So ist es z.B. mit animistischen Erklärungen. Viele von Freuds Erklärungen, oder Göthes in der Farbenlehre sind von dieser Art. Die Erklärung präsentiert uns mit einer Analogie. Und nun ist Erscheinung nicht mehr allein, sie ist mit andern verbunden, & wir fühlen uns beruhigt.
 
 ### [Ms-174](/ms-174/#9v.3+10r.1) <span class="fac">[9v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/9v.webp),[10r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/10r.webp)</span>
 
-Wenn Einer ‘Freundschaft heuchelt & endlich seine wahren Gefühle zeigt, oder gesteht’, denken wir für gewöhnlich nicht daran nun dies Geständnis in Zweifel zu ziehen & auch hier zu sagen, wir könnten nicht wissen, was wirklich in ihm vorgeht. Vielmehr scheint jetzt _Sicherheit_ erreicht.
+Wenn Einer ‘Freundschaft heuchelt & endlich seine wahren Gefühle zeigt, oder gesteht’, denken wir für gewöhnlich nicht daran nun diese Evidenz in Zweifel zu ziehen & auch hier zu sagen, wir könnten nicht wissen, was wirklich in ihm vorgeht. Vielmehr scheint jetzt _Sicherheit_ erreicht.
 
 ### [Ms-174](/ms-174/#10r.2) <span class="fac">[10r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/10r.webp)</span>
 
-Wichtig ist dies: Ich mag aus gewissen Anzeichen & der Kenntnis einer Person, wissen, daß er sich freut, etc.. Aber einem Dritten kann ich nicht meine Beobachtungen beschreiben &, wenn er diesen traut, ihn dadurch von der Echtheit jener Freude etc. überzeugen.
+Wichtig ist dies: Ich mag aus gewissen Anzeichen & der Kenntnis einer Person, wissen, daß dieser Mensch sich freut, etc.. Aber einem Dritten kann ich nicht meine Beobachtungen beschreiben &, wenn er diesen traut, ihn dadurch von der Echtheit jener Freude etc. überzeugen.
 
 ### [Ms-174](/ms-174/#10r.3) <span class="fac">[10r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/10r.webp)</span>
 
-Man sagt von einer Gefühlsäußerung “Sie sieht echt aus”. Und welchen Sinn hätte das, wenn es nicht _überzeugende_ Kriterien der Echtheit gäbe? Man kann nicht sagen “Das scheint echt”, wenn man nicht auch sagen kann “Das _ist_ echt.”
+Man sagt von einer Gefühlsäußerung “Sie sieht echt aus”. Und welchen Sinn hätte das, wenn es nicht _überzeugende_ Kriterien der Echtheit gäbe? “Das scheint echt” hat nur Sinn, wenn es ein “Das ist echt” gibt.
 
 ### [Ms-174](/ms-174/#10v.2) <span class="fac">[10v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/10v.webp)</span>
 
@@ -228,11 +228,11 @@ Russell's Beispiel: “Ich weiß, daß der gegenwärtige Ministerpräsident eine
 
 ### [Ms-174](/ms-174/#13r.3) <span class="fac">[13r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/13r.webp)</span>
 
-“Ich _weiß_, daß es so ist” ist zwar ein Ausdruck meiner vollkommenen Sicherheit, aber es folgt aus ihm noch andres als meine Sicherheit.
+“Ich _weiß_, daß es so ist” ist zwar ein Ausdruck meiner vollkommenen Sicherheit, aber es folgt aus ihm noch andres, als daß ich sicher bin.
 
 ### [Ms-174](/ms-174/#13r.4) <span class="fac">[13r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/13r.webp)</span>
 
-Erstens heißt natürlich “Seine Gefühle kann ich nicht wissen” _nicht_: …im Gegensatz zu _meinen_. Zweitens heißt es nicht: ich kann seiner Gefühle nie ganz sicher sein.
+Erstens heißt natürlich “Seine Gefühle kann ich nicht wissen” _nicht_: …im Gegensatz zu _meinen_. Zweitens heißt es nicht: ich kann über seine Gefühle nie ganz sicher sein.
 
 ### [Ms-174](/ms-174/#13v.1) <span class="fac">[13v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/13v.webp)</span>
 
@@ -244,7 +244,7 @@ Nicht darauf richten wir unser Augenmerk, daß einer nicht _wissen_ kann, was ei
 
 ### [Ms-174](/ms-174/#14r.2) <span class="fac">[14r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/14r.webp)</span>
 
-Wichtig ist z.B. daß man einen Menschen ‘_kennen_’ muß, um beurteilen zu können, welche Bedeutung einer Gefühlsäußerung von ihm beizumessen ist, & daß man doch nicht beschreiben kann, was man an ihm kennt. Ebenso wichtig ist, daß man nicht sagen kann, worin die wesentlichen beobachtbaren Folgen eines innern Zustandes bestehen. Wenn er sich z.B. wirklich gefreut hat, was ist dann von ihm zu erwarten, & was nicht? Es gibt natürlich solche charakteristische Folgen aber sie sind nicht so zu beschreiben, wie die Reaktionen welche einen Zustand eines physikalischen Gegenstands kennzeichnen.
+Wichtig ist z.B. daß man einen Menschen ‘_kennen_’ muß, um beurteilen zu können, welche Bedeutung einer Gefühlsäußerung von ihm zukommt, & daß man doch nicht beschreiben kann, was man an ihm kennt. Ebenso wichtig ist, daß man nicht sagen kann, worin die wesentlichen beobachtbaren Folgen eines innern Zustandes bestehen. Wenn er sich z.B. wirklich gefreut hat, was ist dann von ihm zu erwarten, & was nicht? Es gibt natürlich solche charakteristische Folgen aber sie sind nicht so zu beschreiben, wie die Reaktionen welche einen Zustand eines physikalischen Gegenstands kennzeichnen.
 
 ### [Ms-174](/ms-174/#14v.1) <span class="fac">[14v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/14v.webp)</span>
 
