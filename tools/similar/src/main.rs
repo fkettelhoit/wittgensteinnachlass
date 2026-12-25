@@ -55,7 +55,7 @@ struct Doc {
     siglum: String,
     /// Document name, e.g. `Ms-115`.
     doc: String,
-    /// Date range (`YYYYMMDD`) from Bergen's XML, if known.
+    /// Date range (`YYYYMMDD`), if known.
     date: Option<(String, String)>,
     tokens: Vec<String>,
     /// Sorted, deduplicated shingle hashes.

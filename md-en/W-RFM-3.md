@@ -529,6 +529,7 @@ I want to say: the must corresponds to a track that I lay in the language.
 ### [Ms-122](/ms-122/#56v.3+57r.1) <span class="fac">[56v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/56v.webp),[57r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/57r.webp)</span>
 
 <span class="series-number">31</span> 24.12.1939
+
 When I said that a proof introduces a new concept, I meant something like this: it adds a new paradigm to <span class="doubt">the collection of paradigms</span> of language<span class="doubt">;</span> similarly, as if one mixed a special reddish-blue colour, fixed the particular mixture in some way, & gave it a name. But even if we are inclined to call a proof such a new paradigm – what is the precise similarity between a proof and such a concept model? One would like to say: the proof changes the grammar of our language, changes our concepts. It makes new connections & creates the concept of these connections. (It does not establish that they are there; they are not there until it makes them.)
 
 ### [Ms-122](/ms-122/#57v.2) <span class="fac">[57v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/57v.webp)</span>

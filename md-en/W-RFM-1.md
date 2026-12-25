@@ -556,7 +556,7 @@ If I now say that 10 strokes necessarily consist of 3 times 3 strokes and one st
 
 ### [Ts-222](/ts-222/#76.2) <span class="fac">[76\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/76.webp)</span>
 
-<span class="series-number">104</span> Compare with: “White is lighter than black.” This expression is also timeless, and it also expresses the existence of an _internal_ relation.
+<span class="series-number">104</span> Compare with: “White is lighter than black.” This expression is also atemporal, and it also expresses the existence of an _internal_ relation.
 
 ### [Ts-222](/ts-222/#77.1+78.1) <span class="fac">[77\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/77.webp),[78\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/78.webp)</span>
 
@@ -564,7 +564,7 @@ If I now say that 10 strokes necessarily consist of 3 times 3 strokes and one st
 
 ![](../graphics/222,77.svg)
 
-serves us _at the same time_ as a paradigm of what we understand by “lighter” and “darker” and as a paradigm for “white” and for “black”. Darkness now ‘lies’ ‘in’ black in _so_ far as _both_ are represented by this spot. It is dark, _in that_ it is black. – But more correctly said: it is _called_ “black” and thus, in our language, also “dark”. That connection, a connection of paradigms and names, is established in our language. And our sentence is timeless, because it only states the connection of the words “white,” “black,” and “lighter” with a paradigm. One can avoid misunderstandings by explaining that it is nonsense to say: “the colour of this body is lighter than the colour of that one”; one must say: “this body is lighter than that one.” That is, one excludes that form of expression from our language. To whom do we say “white is lighter than black”? What does it tell him?
+serves us _at the same time_ as a paradigm of what we understand by “lighter” and “darker” and as a paradigm for “white” and for “black”. Darkness now ‘lies’ ‘in’ black in _so_ far as _both_ are represented by this spot. It is dark, _in that_ it is black. – But more correctly said: it is _called_ “black” and thus, in our language, also “dark”. That connection, a connection of paradigms and names, is established in our language. And our sentence is atemporal, because it only states the connection of the words “white,” “black,” and “lighter” with a paradigm. One can avoid misunderstandings by explaining that it is nonsense to say: “the colour of this body is lighter than the colour of that one”; one must say: “this body is lighter than that one.” That is, one excludes that form of expression from our language. To whom do we say “white is lighter than black”? What does it tell him?
 
 ### [Ts-222](/ts-222/#79.1+80.1) <span class="fac">[79\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/79.webp),[80\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/80.webp)</span>
 
@@ -668,7 +668,7 @@ Imagine a material harder and more solid than any other. But if one brings a rod
 
 ### [Ts-222](/ts-222/#103.2) <span class="fac">[103\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/103.webp)</span>
 
-<span class="series-number">127</span> A use of the word that is not understood is interpreted as an expression of a strange _process_. (As one thinks of time as a strange medium, the mind as a strange entity.) However, the difficulty arises in all these cases from the confusion of “is” and “means.”
+<span class="series-number">127</span> A use of the word that is not understood is interpreted as an expression of a strange _process_. (As one thinks of time as a strange medium, the mind as a strange entity.) However, the difficulty arises in all these cases from the conflation of “is” and “means.”
 
 ### [Ts-222](/ts-222/#103.3) <span class="fac">[103\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/103.webp)</span>
 
@@ -848,7 +848,7 @@ Mathematics laid down among the primary standards of measurement
 
 ### [Ts-222](/ts-222/#134.3) <span class="fac">[134\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/134.webp)</span>
 
-<span class="series-number">167</span> But does it not need a sanction for this? Can it extend the network _arbitrarily_? Well, I could say: the mathematician keeps inventing new forms of representation. Some, prompted by practical needs, others by aesthetic needs, and by various other needs as well. And imagine here a landscape architect who designs paths for a garden; it may be that he merely draws them as ornamental bands on the drawing board, without thinking of anyone some day walking on them.
+<span class="series-number">167</span> But does it not need a sanction for this? Can it extend the network _arbitrarily_? Well, I could say: the mathematician keeps inventing new forms of representation. Some, prompted by practical needs, others by aesthetic needs, and by various other needs as well. And imagine here a landscape architect who designs paths for a landscaped garden; it may be that he merely draws them as ornamental bands on the drawing board, without thinking of anyone some day walking on them.
 
 ### [Ts-222](/ts-222/#134.4) <span class="fac">[134\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/134.webp)</span>
 

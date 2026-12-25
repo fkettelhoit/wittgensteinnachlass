@@ -1698,7 +1698,7 @@ The if-feeling is not a feeling that accompanies the utterance of the word “if
 
 ### [Ms-137](/ms-137/#116a.3) <span class="fac">[116a\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/116a.webp)</span>
 
-<span class="series-number">381</span> The special feeling that this passage gives me belongs to the passage, indeed to the passage in this context.
+<span class="series-number">381</span> The special feeling that this passage gives me belongs to the passage, indeed to it in this context.
 
 ### [Ms-137](/ms-137/#116a.4) <span class="fac">[116a\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/116a.webp)</span>
 
@@ -3098,7 +3098,7 @@ But even if “Now it is a house” does not express the _lighting up_ of the as
 
 ### [Ms-138](/ms-138/#1a.4) <span class="fac">[1a\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-138/1a.webp)</span>
 
-<span class="series-number">697</span> Experiences of an aspect have in common the form of expression: “I see it now as _this_” or “I see it now like this” or “Now it is _this_ – now _this_” or “I hear it now as …; before I heard it as …”. But the explanation of these expressions ‘_this_’ & ‘_like this_’ is of a very different kind in different cases.
+<span class="series-number">697</span> Experiences of an aspect have in common the form of expression: “I see it now as _this_” or “I see it now like this” or “Now it is _this_ – now _this_” or “I hear it now as …; before I heard it as …”. But the explanation of these expressions ‘_this_’ & ‘_like this_’ is of quite a different kind in different cases.
 
 ### [Ms-138](/ms-138/#1a.5) <span class="fac">[1a\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-138/1a.webp)</span>
 
@@ -3930,7 +3930,7 @@ One could also imagine people consciously calculating in their larynxes, just as
 
 ### [Ms-138](/ms-138/#21a.3) <span class="fac">[21a\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-138/21a.webp)</span>
 
-<span class="series-number">881</span> “I know what I want, what I desire, what I believe, what I hope, what I see” etc. etc. (through all psychological verbs) is either philosophical nonsense, or it is _not_ an a priori judgment.
+<span class="series-number">881</span> “I know what I want, what I desire, what I believe, what I hope, what I see” etc. etc. (through all psychological verbs) is either philosophers’ nonsense, or it is _not_ an a priori judgment.
 
 ### [Ms-138](/ms-138/#21a.4) <span class="fac">[21a\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-138/21a.webp)</span>
 

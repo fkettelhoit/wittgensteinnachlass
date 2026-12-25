@@ -556,7 +556,7 @@ If we substitute the word “kill” for the word “imagine” in this argument
 
 ### [Ts-233a](/ts-233a/#26.5) <span class="fac">[26\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233a/26.webp)</span>
 
-<span class="series-number">125</span> Compare the phenomenon of thinking with the phenomenon of burning! Cannot the burning, the flame, seem mysterious to us? And why the flame more than the table? – – And how do you solve this riddle? And how is the riddle of thinking to be solved? – In the same way as that of the flame?
+<span class="series-number">125</span> Compare the phenomenon of thinking with the phenomenon of burning! Cannot the burning, the flame, seem mysterious to us? And why the flame more than the table? – – And how do you clear up this riddle? And how is the riddle of thinking to be solved? – In the same way as that of the flame?
 
 ### [Ts-233a](/ts-233a/#26.6) <span class="fac">[26\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233a/26.webp)</span>
 
@@ -1311,7 +1311,7 @@ As one learns to see a face better by drawing it.
 
 ### [Ts-233a](/ts-233a/#62.3) <span class="fac">[62\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233a/62.webp)</span>
 
-<span class="series-number">300</span> With the words “_This_ number is the correct continuation of this series”, I could get him in future to call such and such a “correct continuation”. What such and such is, I can show only by examples. That is to say, I teach him to continue a series (basic series), without using an expression of the ‘law of the series’; rather, in order to obtain a substrate for the meaning of algebraic rules, or of whatever resembles them.
+<span class="series-number">300</span> With the words “_This_ number is the correct continuation of this series”, I could get someone in future to call such and such a “correct continuation”. What such and such is, I can show only by examples. That is to say, I teach him to continue a series (basic series), without using an expression of the ‘law of the series’; rather, in order to obtain a substrate for the meaning of algebraic rules, or of whatever resembles them.
 
 ### [Ts-233a](/ts-233a/#62.4) <span class="fac">[62\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233a/62.webp)</span>
 
@@ -1747,7 +1747,7 @@ Different. – But then it is as if his word could not _designate the same thing
 
 ### [Ts-233b](/ts-233b/#8.5.2) <span class="fac">[8\[5\].2](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233b/8.webp)</span>
 
-<span class="series-number">406</span> But “to know” is not usually used in this sense. “I know how much 97 × 78 is.” “I know that 97 × 78 is 432.” In the first case, I tell someone that I can do something, that I possess something; in the second, I simply assert that 97 × 78 is 432. Doesn’t the sentence “97 × 78 is definitely 432!” mean, _I know_ that it is so? The first sentence is not an arithmetical one, nor can an arithmetical sentence replace it; in place of the second, one could use an arithmetical sentence.
+<span class="series-number">406</span> But “to know” is not usually used in this sense. “I know how much 97 × 78 is.” “I know that 97 × 78 is 432.” In the first case, I tell someone that I can do something, that I possess something; in the second, I simply assert that 97 × 78 is 432. Doesn’t the sentence “97 × 78 is definitely 432!” say, _I know_ that it is so? The first sentence is not an arithmetical one, nor can an arithmetical sentence replace it; in place of the second, one could use an arithmetical sentence.
 
 ### [Ts-233b](/ts-233b/#8.6) <span class="fac">[8\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233b/8.webp)</span>
 
@@ -1779,7 +1779,7 @@ Different. – But then it is as if his word could not _designate the same thing
 
 ### [Ts-233b](/ts-233b/#10.2) <span class="fac">[10\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233b/10.webp)</span>
 
-<span class="series-number">414</span> But the idealist will teach the children the word “chair,” because he wants to teach them to do this & that, such as fetch a chair. So how will what the children brought up on idealist principles say differ from what the children brought up on realist principles say? Won’t the difference only be that of battle cries?
+<span class="series-number">414</span> But the idealist will teach the children the word “chair,” because he wants to teach them to do this & that, such as fetch a chair. So how will what the children brought up on idealist principles say differ from what the realist ones say? Won’t the difference only be that of battle cries?
 
 ### [Ts-233b](/ts-233b/#10.3) <span class="fac">[10\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233b/10.webp)</span>
 
@@ -1863,7 +1863,7 @@ Different. – But then it is as if his word could not _designate the same thing
 
 ### [Ts-233b](/ts-233b/#13.3) <span class="fac">[13\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233b/13.webp)</span>
 
-<span class="series-number">435</span> A description of what is seen subjectively is closely or distantly related to a description of a thing, but that does not make it function as a description of an object. How does one compare visual sensations? How do I compare my visual sensations with those of another?
+<span class="series-number">435</span> A description of what is seen subjectively is closely or distantly related to a description of a thing, but for that very reason does not function as a description of an object. How does one compare visual sensations? How do I compare my visual sensations with those of another?
 
 ### [Ts-233b](/ts-233b/#13.4) <span class="fac">[13\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233b/13.webp)</span>
 
@@ -2009,7 +2009,7 @@ Extension of a concept in a _theory_ (e.g. ‘wish-dream’).
 
 ### [Ts-233b](/ts-233b/#21.3) <span class="fac">[21\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233b/21.webp)</span>
 
-<span class="series-number">469</span> Suppose someone says: “Man hopes.” How would one describe this general phenomenon of natural history? – One could observe a child and wait until one day it expresses hope; and then one could say: “Today it hoped for the first time.” But that sounds rather odd! Although it would be quite natural to say, “Today it said ‘I hope’ for the first time.” And why odd? – One does not say of an infant that it hopes … nor that it does not hope …, and yet one does say it of the adult. – Well, <span class="doubt">life</span> gradually becomes something in which there is space for hope. But now one says: One cannot be certain when the child really begins to hope, because hoping is an inner process. What nonsense! How does one know what one is talking about, then?
+<span class="series-number">469</span> Suppose someone says: “Man hopes.” How would one describe this general phenomenon of natural history? – One could observe a child and wait until one day it expresses hope; and then one could say: “Today it hoped for the first time.” But that sounds odd! Although it would be quite natural to say, “Today it said ‘I hope’ for the first time.” And why odd? – One does not say of an infant that it hopes … nor that it does not hope …, and yet one does say it of the adult. – Well, <span class="doubt">life</span> gradually becomes something in which there is space for hope. But now one says: One cannot be certain when the child really begins to hope, because hoping is an inner process. What nonsense! How does one know what one is talking about, then?
 
 ### [Ts-233b](/ts-233b/#21.4) <span class="fac">[21\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233b/21.webp)</span>
 
@@ -2239,11 +2239,11 @@ Extension of a concept in a _theory_ (e.g. ‘wish-dream’).
 
 ### [Ts-233b](/ts-233b/#30.2) <span class="fac">[30\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233b/30a.webp)</span>
 
-<span class="series-number">526</span> We say of someone who behaves in a certain way under certain circumstances that he is sad. (Also of a dog.) In this sense, one cannot say that the behaviour is the _cause_ of the sadness; it is its sign. To call it the effect of the sadness would not be entirely correct either. – If he says it of himself (that he is sad), he will generally not give his sad face, and the like, as the reason for it. But how would it be with this: “Experience has taught me that I become sad as soon as I begin to sit there sadly, etc.”? This could signify two things. First: “As soon as I, perhaps yielding to a slight inclination, allow myself to adopt a certain posture and behave in a certain way, I get into a state in which I have to persist in this behaviour.” It could be that toothache is made worse by groaning. – But secondly, that sentence could contain a speculation about the cause of human sadness; to the effect that anyone who could somehow bring about certain bodily states would make a person sad. Here, however, the difficulty is that we would not call a person sad who, under all circumstances, _looked_ and _behaved_ as though he were sad. Yes, if we taught such a person the expression “I am sad” and he said it continually & incessantly with an expression of sadness, then these words, as well as the other signs, would have lost their normal sense.
+<span class="series-number">526</span> We say of someone who behaves in a certain way under certain circumstances that he is sad. (Also of a dog.) In this sense, one cannot say that the behaviour is the _cause_ of the sadness; it is its sign. To call it the effect of the sadness would not be entirely correct either. – If he says it of himself (that he is sad), he will generally not give his sad face, and the like, as the reason for it. But how would it be with this: “Experience has taught me that I become sad as soon as I begin to sit there sadly, etc.”? This could signify two things. First: “As soon as I, perhaps yielding to a slight inclination, allow myself to adopt a certain posture and behave in a certain way, I get into the state of having to persist in this behaviour.” It could be that toothache is made worse by groaning. – But secondly, that sentence could contain a speculation about the cause of human sadness; to the effect that anyone who could somehow bring about certain bodily states would make a person sad. Here, however, the difficulty is that we would not call a person sad who, under all circumstances, _looked_ and _behaved_ as though he were sad. Yes, if we taught such a person the expression “I am sad” and he said it continually & incessantly with an expression of sadness, then these words, as well as the other signs, would have lost their normal sense.
 
 ### [Ts-233b](/ts-233b/#30a.1) <span class="fac">[30a\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233b/30.webp)</span>
 
-<span class="series-number">527</span> Is it not as if one wanted to imagine a facial expression that would not be capable of gradual, elusive changes, but, for example, only had five kinds of positions. If it changes, one position passes with a single jerk to another. Would such a rigid smile, for example, really be a smile? And why not? – We call a “smile” a facial expression in a normal sequence of facial expressions. – (Perhaps) I could not behave towards it in the same way as towards a smile. It would not, for example, make me smile myself. “No wonder,” one wants to say, “that we have this concept under _these_ circumstances.”
+<span class="series-number">527</span> Is it not as if one wanted to imagine a facial expression that would not be capable of gradual, elusive changes, but, for example, only had five kinds of positions. If it changes, one position passes with a single jerk to another. Would such a rigid smile, for example, really be a smile? And why not? – “Smile” is what we call a facial expression in a normal sequence of facial expressions. – (Perhaps) I could not behave towards it in the same way as towards a smile. It would not, for example, make me smile myself. “No wonder,” one wants to say, “that we have this concept under _these_ circumstances.”
 
 ### [Ts-233b](/ts-233b/#30.3) <span class="fac">[30\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233b/30.webp)</span> [30a\*](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233b/30a.webp "Also on this page")
 

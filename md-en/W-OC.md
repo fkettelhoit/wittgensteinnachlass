@@ -154,7 +154,7 @@
 
 ### [Ms-172](/ms-172/#12.3+13.1) <span class="fac">[12\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-172/12.webp),[13\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-172/13.webp)</span>
 
-<span class="series-number">37</span> But is it a sufficient answer to what the idealists(, or realists) tell us: “There are physical objects” is nonsense? For them, it is not nonsense. But an answer would be: this assertion, or its opposite, is a failed attempt to express (something) which cannot be expressed in that way. And that it fails can be shown; but that does not yet settle their case. One must simply come to realize that what presents itself to us as the first expression of a difficulty or its solution may still not be its correct expression at all. Just as someone who rightly criticizes a picture will often at first place the criticism where it does not belong, & an _investigation_ is needed to find the correct point of attack for the criticism. We encounter such failed attempts at every turn.
+<span class="series-number">37</span> But is it a sufficient answer to what the idealists(, or realists) tell us: “There are physical objects” is nonsense? For them, it is not nonsense. But an answer would be: this assertion, or its opposite, is a failed attempt to express (something) which cannot be expressed in that way. And that it fails can be shown; but that does not yet settle their case. One must simply come to realize that what presents itself to us as the first expression of a difficulty or its solution may still not be its correct expression at all. Just as someone who rightly criticizes a picture will at first often place the criticism where it does not belong, & an _investigation_ is needed to find the correct point of attack for the criticism. We encounter such failed attempts at every turn.
 
 ### [Ms-172](/ms-172/#13.2) <span class="fac">[13\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-172/13.webp)</span>
 
@@ -756,7 +756,7 @@ I want to say: That I have not been on the moon is _just as_ firmly established 
 
 ### [Ms-174](/ms-174/#38r.5+38v.1) <span class="fac">[38r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/38r.webp),[38v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/38v.webp)</span>
 
-<span class="series-number">182</span> The more primitive image is that the Earth _never_ had a beginning. No child has any reason to ask how long the _Earth_ has existed, because all change takes place _on_ it. If what one calls the Earth really did come to be at some point, which is already difficult enough to imagine, one naturally places its beginning in the remote past.
+<span class="series-number">182</span> The more primitive image is that the Earth _never_ had a beginning. No child has any reason to ask how long the _Earth_ has existed, because all change takes place _on_ it. If what one calls the Earth really did come to be at some point, which is already difficult enough to imagine, one naturally places its beginning in time immemorial.
 
 ### [Ms-174](/ms-174/#38v.2) <span class="fac">[38v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/38v.webp)</span>
 
@@ -1834,7 +1834,7 @@ What ground do I have now, when I do not see my toes, for assuming that I have f
 
 <span class="series-number">431</span> 26.03.1951
 
-“I know that this room is on the second floor, that behind the door there is a short corridor leading to the stairs, etc.” One could imagine cases where I would make this utterance, but they would be rather rare. On the other hand, I show this knowledge day in, day out through my actions & also in what I say. What does the other person infer from these actions of mine & from what I say? Isn’t it just that I am _certain_ about it? – From the fact that I have been living here for many weeks & have been going up & down the stairs daily, he will infer that I _know_ where my room is located. – I will use the assurance “I know …” when he does _not_ yet know what he must necessarily infer my knowledge from.
+“I know that this room is on the second floor, that behind the door there is a short corridor leading to the stairs, etc.” One could imagine cases where I would make this utterance, but they would be rather rare. On the other hand, I show this knowledge day in, day out through my actions & also in what I say. What does the other person infer from these actions of mine & from what I say? Not only that I am _certain_ about it? – From the fact that I have been living here for many weeks & have been going up & down the stairs daily, he will infer that I _know_ where my room is located. – I will use the assurance “I know …” when he does _not_ yet know what he must necessarily infer my knowledge from.
 
 ### [Ms-176](/ms-176/#24r.2) <span class="fac">[24r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/24r.webp)</span>
 
@@ -1878,7 +1878,7 @@ One is often bewitched by a word. E.g. by the word “know”.
 
 ### [Ms-176](/ms-176/#26r.1) <span class="fac">[26r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/26r.webp)</span>
 
-<span class="series-number">441</span> In the courtroom, the witness’s mere assurance “I know …” would not convince anyone. It must be shown that the witness was in a position to know. Even the assurance “I know that this is a hand”, uttered while one is looking at one’s own hand, would not be credible if we were not acquainted with the circumstances of the statement. And if we are acquainted with it, it seems to give assurance that the speaker is normal in this respect.
+<span class="series-number">441</span> In the courtroom, the witness’s mere assurance “I know …” would not convince anyone. It must be shown that the witness was in a position to know. Even the assurance “I know that this is a hand”, uttered while one is looking at one’s own hand, would not be credible if we were not acquainted with the circumstances of the statement. And if we are acquainted with them, it seems to give assurance that the speaker is normal in this respect.
 
 ### [Ms-176](/ms-176/#26r.2+26v.1) <span class="fac">[26r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/26r.webp),[26v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/26v.webp)</span>
 
@@ -2758,7 +2758,7 @@ If I am mistaken in my assertion, that does not deprive the language-game of its
 
 ### [Ms-177](/ms-177/#1v.2) <span class="fac">[1v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-177/1v.webp)</span>
 
-<span class="series-number">642</span> But if one raises the objection: What if I suddenly, as it were, wake up & say, “I’ve just imagined that my name is L.W.!” – – who says that I will not wake up again & then explain _this_ as a strange imagining, and so on?
+<span class="series-number">642</span> But if one raises the misgiving: What if I suddenly, as it were, wake up & say, “I’ve just imagined that my name is L.W.!” – – who says that I will not wake up again & then explain _this_ as a strange imagining, and so on?
 
 ### [Ms-177](/ms-177/#2r.1) <span class="fac">[2r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-177/2r.webp)</span>
 

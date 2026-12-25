@@ -237,7 +237,7 @@ The simple form (& this is the original form) of the cause-and-effect game is th
 
 ### [Ms-119](/ms-119/#75r.4+75v.1) <span class="fac">[75r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-119/75r.webp),[75v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-119/75v.webp)</span>
 
-[“…Somewhere we must – without doubting – say: _this_ happens because of _this_ cause.”] In contrast, for example, _to what_? Presumably, in contrast to never _tightening_ the knot but always remaining doubtful as to what the cause <span class="doubt">of the phenomenon</span> really is; as if it made sense to say: strictly speaking<span class="doubt">,</span> one could never _know_ the cause with certainty. So that it would correspond most strictly to the _truth not_ to decide the question. An idea based on a complete misunderstanding of the role that falls to accuracy & doubt.
+[“…Somewhere we must – without doubting – say: _this_ happens because of _this_ cause.”] In contrast, for example, _to what_? Presumably, in contrast to never _tightening_ the knot but always remaining doubtful as to what the cause <span class="doubt">of the phenomenon</span> really is; as if it made sense to say: strictly speaking<span class="doubt">,</span> one could never _know_ the cause with certainty. So that it would correspond most strictly to the _truth not_ to decide the question. An idea based on a complete misunderstanding of the roles that fall to accuracy & doubt.
 
 ### [Ms-119](/ms-119/#77v.2) <span class="fac">[77v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-119/77v.webp)</span>
 

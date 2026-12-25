@@ -148,7 +148,7 @@ How does one make use of the sentence: “There is no largest cardinal number”
 
 ### [Ms-121](/ms-121/#28v.3+29r.1) <span class="fac">[28v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-121/28v.webp),[29r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-121/29r.webp)</span>
 
-<span class="series-number">25</span> First of all, it should be noted that we ask this at all, which suggests that the answer is not (<span class="doubt">entirely</span>) obvious. And furthermore, if one wants to answer the question quickly, one easily <span class="doubt">makes a mistake</span>. It is similar here to the question of what experience shows us that our space is three-dimensional.
+<span class="series-number">25</span> First of all, it should be noted that we ask this at all, which suggests that the answer is not (<span class="doubt">entirely</span>) obvious. And furthermore, if one wants to answer the question quickly, one easily slips <span class="doubt">up</span>. It is similar here to the question of what experience shows us that our space is three-dimensional.
 
 ### [Ms-121](/ms-121/#29r.2) <span class="fac">[29r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-121/29r.webp)</span>
 
@@ -314,7 +314,7 @@ If the interest here is attached to the sentence that ‘was proved’, then it 
 
 ### [Ms-121](/ms-121/#89r.2) <span class="fac">[89r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-121/89r.webp)</span>
 
-<span class="series-number">61</span> Finitism & Behaviourism are very similar movements. Both say: here there is only… Both deny the existence of something, both for the purpose of eluding a confusion.
+<span class="series-number">61</span> Finitism & Behaviourism are very similar trends. Both say: here there is only… Both deny the existence of something, both for the purpose of eluding a confusion.
 
 ### [Ms-121](/ms-121/#89r.3+89v.1) <span class="fac">[89r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-121/89r.webp),[89v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-121/89v.webp)</span>
 

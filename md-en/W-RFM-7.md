@@ -410,7 +410,7 @@ We say that the contradiction would _destroy_ the calculus. But if it were to ap
 
 21.06.1941
 
-Imagine that people had imagined that (a + b)² must be equal to a² + b². (Is this an illusion of the following kind: there must be a trisection of the angle with straightedge and compasses?) Can one, then, imagine in this way that two paths of calculation must yield the same result when they do not?
+Imagine that people had imagined that (a + b)² must be equal to a² + b². (Is this an illusion of the following kind: there must be a trisection of the angle with straightedge and compasses?) Can one, then, imagine in this way that two paths of calculation must yield the same result when this is not the case?
 
 ### [Ms-124](/ms-124/#66.3+67.1) <span class="fac">[66\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/66.webp),[67\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/67.webp)</span>
 
@@ -918,7 +918,7 @@ One might say: if you understood _no_ mathematical proposition better than the M
 
 ### [Ms-124](/ms-124/#118.2+119.1) <span class="fac">[118\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/118.webp),[119\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/119.webp)</span>
 
-What rules must the king lay down to avoid in future the unpleasant situation into which his prisoner has got him? – What kind of problem is this? – It is similar to this: How must I change the rules of this game so that such & such a situation cannot occur. And that is a mathematical task.
+What rules must the king lay down to avoid from now on the unpleasant situation into which his prisoner has got him? – What kind of problem is this? – It is similar to this: How must I change the rules of this game so that such & such a situation cannot occur. And that is a mathematical task.
 
 ### [Ms-124](/ms-124/#119.2) <span class="fac">[119\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/119.webp)</span>
 

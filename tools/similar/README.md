@@ -27,7 +27,7 @@ cargo run --release -- --samples 5 --samples-max-shared 5   # only pairs with li
 | `shared` | number of shared shingles |
 | `order` | chronology: `<` if `a` is earlier than `b`, `>` if later, `~` if undetermined |
 
-The chronology comes from the per-remark dates in Bergen's XML, which the parser writes to `md/dates.tsv`. Within a document, position decides. Across documents, disjoint date ranges are ordered, and so are overlapping ranges where one both starts and ends no later than the other. Identical or nested ranges stay `~`.
+The chronology comes from the date range of each remark in `md/dates.tsv`. Within a document, position decides. Across documents, disjoint date ranges are ordered, and so are overlapping ranges where one both starts and ends no later than the other. Identical or nested ranges stay `~`.
 
 Pairs with high scores are reliably versions of each other. Below roughly 0.7, pairs where a very short remark shares only 3–5 shingles with another remark are sometimes just a shared stock phrase. Consumers can filter on `score` and `shared`.
 

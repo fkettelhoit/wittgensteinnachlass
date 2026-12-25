@@ -73,7 +73,7 @@ pub fn parse_doc(path: &Path) -> Vec<Remark> {
 }
 
 /// Strip the `.N` suffix the parser adds to remarks split across work entries
-/// (`Ts-233b,14[4]et15[1].2` → `Ts-233b,14[4]et15[1]`): they share the XML remark's date.
+/// (`Ts-233b,14[4]et15[1].2` → `Ts-233b,14[4]et15[1]`): they share the date of the whole remark.
 fn date_base(siglum: &str) -> &str {
     match siglum.rfind("].") {
         Some(i) if siglum[i + 2..].chars().all(|c| c.is_ascii_digit()) && i + 2 < siglum.len() => {
@@ -83,7 +83,7 @@ fn date_base(siglum: &str) -> &str {
     }
 }
 
-/// Load `dates.tsv` (written by the parser, one row per remark of the XML): siglum → date
+/// Load `dates.tsv` (one row per remark): siglum → date
 /// range, if the remark is dated.
 pub fn load_dates(path: &Path) -> HashMap<String, Option<(String, String)>> {
     let content = fs::read_to_string(path).expect("cannot read dates.tsv (run the parser first)");

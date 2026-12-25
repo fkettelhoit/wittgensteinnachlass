@@ -17,7 +17,7 @@ Commit your changes **on a new branch** (not `main`) and push the branch. The co
 
 ## Structure
 
-The `md/` directory contains Markdown files for individual documents and published works. It also contains `dates.tsv`, the date range of every remark from the Bergen XML.
+The `md/` directory contains Markdown files for individual documents and published works. It also contains `dates.tsv`, the date range of every remark.
 
 **Documents** are named after their manuscript or typescript number (e.g. `Ms-116.md`, `Ts-228.md`). Each remark heading links to the available facsimiles. Page references without a scan remain as plain text.
 
@@ -25,7 +25,7 @@ The `md/` directory contains Markdown files for individual documents and publish
 
 `index.md` is the home page. `all.md` lists the works and documents in the order used by the translation tool.
 
-The `genetic/` directory contains the **Genetic text** of every document: the same remarks with all readings of Wittgenstein's undecided alternatives and with his revisions (see [Genetic text](#genetic-text)). `md/` is its Reading text, which shows the last state of every revision and one reading of each alternative: the last one without a wavy underline (see [Format reference](#format-reference)). The parser writes both and checks, remark by remark, that the Genetic text gives back the Reading text exactly. `genetic-en/` is the English Genetic text (so far with the alternatives only, not the revisions), and `md-en/` its Reading text, with the same reading of each alternative as the German. The site shows the Genetic text at `/genetic/<document>/` and both Genetic texts side by side at `/en/genetic/<document>/` (staging only for now). Like the Reading text, the German Genetic text of every document can be downloaded as an EPUB and a PDF (`Ms-101-genetic.epub`, linked from its page), which explain the notation at the start.
+The `genetic/` directory contains the **Genetic text** of every document: the same remarks with all readings of Wittgenstein's undecided alternatives and with his revisions (see [Genetic text](#genetic-text)). `md/` is its Reading text, which shows the last state of every revision and one reading of each alternative: the last one without a wavy underline (see [Format reference](#format-reference)). The parser writes both and checks, remark by remark, that the Genetic text gives back the Reading text exactly. `genetic-en/` is the English Genetic text, with the alternatives and revisions of the German, and `md-en/` its Reading text, with the same reading of each alternative as the German. The site shows the Genetic text at `/genetic/<document>/` and both Genetic texts side by side at `/en/genetic/<document>/` (staging only for now). Like the Reading text, the German Genetic text of every document can be downloaded as an EPUB and a PDF (`Ms-101-genetic.epub`, linked from its page), which explain the notation at the start.
 
 The `graphics/` directory contains SVG drawings and diagrams referenced by the Markdown files.
 
@@ -135,7 +135,9 @@ The revisions are a selection. The Genetic text shows those that add or remove a
 
 The states of one revision stand in the order in which they were written, as far as the Bergen transcription tells: a version that was kept stands before the ones tried after it and again at the end (`⟦Ergebnisse ⤳ Bemerkungen ⤳ Ergebnisse⟧`). Where the version kept is itself an addition and the other stands in the line, the one in the line came first (`⟦schaut ⤳ zusieht⟧`). Words added to a version and given up again are a deletion (`nennen ⟦können ⤳⟧`). When a revision was made isn't shown, nor which of two revisions came first.
 
-`genetic-en/` mirrors the alternatives of `genetic/` group for group, each English reading translating the German one. It doesn't have the revisions yet. Where English can't render a German difference (mood, as in `ist/sei`; relative pronouns; spelling variants), the English readings are the same (`is/is`). The English Reading text takes the readings chosen in the German, group by group; correct the English in `genetic-en/` and `md-en/` together. The file keeps such groups so that it still matches the German, but the site shows just the word (`tools/genetic_display.py`).
+`genetic-en/` mirrors the alternatives of `genetic/` group for group, each English reading translating the German one, and its revisions one for one, with the same number of states. The English Reading text takes the readings chosen in the German, group by group, and the last state of every revision; correct the English in `genetic-en/` and `md-en/` together.
+
+Where English can't render a German difference (mood, as in `ist/sei`; relative pronouns; spelling variants), the English readings or states are the same (`is/is`, `⟦which ⤳ which⟧`). The file keeps them so that it still matches the German, but the site shows just the word (`tools/genetic_display.py`). Because of word order, an English revision can take in more words than the German one (`gesagt ⟦hat ⤳ hätte⟧` → `⟦said it ⤳ would have said it⟧`) or be of another kind (`⟦⤳ nicht⟧` → `⟦does ⤳ does not⟧`), and stand in another order. Now and then an English sentence with alternatives has the same words in several readings; a revision in them is then written in each. Deletions are translated too, except for stumps of words that can't be made out, which stay German (`⟦[tenz]{lang="de"} ⤳ possibility⟧`).
 
 ## Attribution
 

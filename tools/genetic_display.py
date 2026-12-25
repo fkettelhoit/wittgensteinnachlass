@@ -8,8 +8,8 @@ Reads a document body on stdin, writes it to stdout with
   - what a revision replaced or deleted (`könnte` in `⟦könnte ⤳ möchte⟧`) in
     <span class="earlier">, so that the text can be read in its last state, and
   - doubt marks (⌞ ⌟) as <span class="doubt">, as on the Reading pages, and
-  - a group whose readings are all the same (English `is/is` for German `ist/sei`) as that
-    one reading (`collapse_identical`).
+  - a group whose readings or states are all the same (English `is/is` for German `ist/sei`,
+    `⟦which ⤳ which⟧` for `⟦welche ⤳ die⟧`) as that one reading (`collapse_identical`).
 
 The marks are recognised as the parser's projection recognises them
 (src/main.rs, `reading_projection`): a ` // ` has a space or bracket on both sides, and
@@ -47,9 +47,56 @@ def wordlike(c):
 
 def collapse_identical(text):
     """A group whose readings are all the same is shown once: in the English Genetic text
-    a German alternative English can't render (ist/sei → is/is) keeps its group in the file,
-    so that it matches the German group for group, but the reader sees just the word. The
-    German Genetic text never has such groups (the parser shows identical readings once)."""
+    a German alternative or revision English can't render (ist/sei → is/is, ⟦welche ⤳ die⟧ →
+    ⟦which ⤳ which⟧) keeps its group in the file, so that it matches the German group for
+    group, but the reader sees just the word. The German Genetic text never has such groups
+    (the parser shows identical readings once)."""
+    while True:
+        collapsed = collapse_states(collapse_readings(text))
+        if collapsed == text:
+            return text
+        text = collapsed
+
+
+def collapse_states(text):
+    """The revisions without the states that are the same as the one after them:
+    `⟦which ⤳ which⟧` → `which`, `⟦the ⤳ the ⤳ this⟧` → `⟦the ⤳ this⟧`. The later one stays,
+    with the revisions within it."""
+    if "⤳" not in text:
+        return text
+    stack = [[""]]  # the states of the groups that are open
+    i = 0
+    for m in re.finditer(r"[⟦⟧⤳]", text):
+        stack[-1][-1] += text[i : m.start()]
+        i = m.end()
+        if m.group() == "⟦":
+            stack.append([""])
+        elif len(stack) == 1:
+            stack[-1][-1] += m.group()
+        elif m.group() == "⤳":
+            stack[-1].append("")
+        else:
+            states = stack.pop()
+            group = "⟦" + "⤳".join(states) + "⟧"
+            if len(states) > 1:
+                shown = [s.strip(" ") for s in states]
+                kept = [s for s, after in zip(shown, shown[1:]) if settle(s) != settle(after)] + shown[-1:]
+                if len(kept) == 1:
+                    group = kept[0]
+                    before = stack[-1][-1]
+                    if not group and before.endswith(" ") and text[i : i + 1] in tuple(" \n" + CLAUSE_END):
+                        stack[-1][-1] = before[:-1]
+                elif len(kept) < len(states):
+                    group = "⟦" + " ⤳ ".join(kept).strip(" ") + "⟧"
+            stack[-1][-1] += group
+    while len(stack) > 1:
+        states = stack.pop()
+        stack[-1][-1] += "⟦" + "⤳".join(states)
+    return stack[0][0] + text[i:]
+
+
+def collapse_readings(text):
+    """The same for the readings of the alternatives."""
     inner = re.compile(r"⟦([^⟦⟧]*)⟧")
     while True:
         def one(m):
@@ -126,12 +173,13 @@ CLAUSE_END = ",;:.?!)”’"
 WORD_GROUP = re.compile(rf"⟦({READING}(?: // {READING})+)⟧")
 
 
-def same_apart_from_revisions(german, english):
-    """Whether the two are the same text but for the revisions, which only the German has.
-    A revision within one of two words gives them brackets: `⟦⟦a ⤳ b⟧ // c⟧` for `b/c`."""
+def same_text(german, english):
+    """Whether the two are the same text, apart from the marks of passages in code or in
+    another language. A revision within one of two words gives them brackets:
+    `⟦⟦a ⤳ b⟧ // c⟧` for `b/c`."""
     def words(text):
         return WORD_GROUP.sub(lambda m: m.group(1).replace(" // ", "/"), coded.plain(text))
-    return german == english or words(settle(coded.plain(german))) == words(english)
+    return german == english or words(german) == words(english)
 
 
 def earlier_states(text, protected):

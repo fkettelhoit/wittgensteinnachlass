@@ -19,7 +19,7 @@ links to the German/English pages.
 import re
 import sys
 
-from genetic_display import same_apart_from_revisions
+from genetic_display import same_text
 
 VERSIONS_NAV = re.compile(r'^<nav class="versions[^"]*">.*?</nav>\n')
 
@@ -63,7 +63,7 @@ def main():
 
     # Nothing translated: the German document as it is.
     if len(de_sections) == len(en_sections) and all(
-        same_apart_from_revisions(body(de), body(en)) for de, en in zip(de_sections, en_sections)
+        same_text(body(de), body(en)) for de, en in zip(de_sections, en_sections)
     ):
         sys.stdout.write(de_text.rstrip("\n") + "\n")
         return
@@ -103,7 +103,7 @@ def main():
         if nav:
             sys.stdout.write(f"{nav.group(0)}\n")
         sys.stdout.write(f'<div class="de" lang="de">\n\n{de_body}\n\n</div>\n')
-        if not en_sec or not same_apart_from_revisions(de_body, en_body):
+        if not en_sec or not same_text(de_body, en_body):
             sys.stdout.write(f'<div class="en" lang="en">\n\n{en_body}\n\n</div>\n')
 
 

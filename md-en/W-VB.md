@@ -1071,7 +1071,7 @@ If this stone does not want to move now, if it is wedged in, first move other st
 
 ### [Ms-117](/ms-117/#237.3) <span class="fac">[237\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-117/237.webp)</span>
 
-We just want to set you straight on the track if, that is, your carriage was sitting askew on the rails. Then you can go on by yourself.
+We just want to set you straight on the track if, that is, your carriage was standing askew on the rails. Then you can go on by yourself.
 
 ### [Ms-117](/ms-117/#253.2) <span class="fac">[253\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-117/253.webp)</span>
 
@@ -1477,7 +1477,7 @@ Once the new way of thinking is established, the old problems disappear; indeed,
 
 19.08.1946
 
-The hysterical fear that the public now has, or at least expresses, regarding the atomic bomb is almost a sign that for once a truly beneficial invention has been made. At least, the fear seems like fear of a truly effective bitter medicine. I cannot shake the thought that if there were not something good in it, the _Philistines_ would not raise such a fuss. But perhaps that is also a childish thought. For all I can mean is that the bomb holds out the prospect of the end, the destruction of a terrible evil, the disgusting, soapy science. And that is certainly not an unpleasant thought; but who says what would _follow_ such destruction? The people who are speaking out against the creation of the bomb today are, of course, the _dregs_ of the intelligentsia, but that does not necessarily prove that what they abhor is to be praised.
+The hysterical fear that the public now has, or at least expresses, regarding the atomic bomb is almost a sign that for once a truly beneficial invention has been made. At least, the fear seems like fear of a truly effective bitter medicine. I cannot shake the thought that if there were not something good in it, the _Philistines_ would not raise a fuss. But perhaps that is also a childish thought. For all I can mean is that the bomb holds out the prospect of the end, the destruction of a terrible evil, the disgusting, soapy science. And that is certainly not an unpleasant thought; but who says what would _follow_ such destruction? The people who are speaking out against the creation of the bomb today are, of course, the _dregs_ of the intelligentsia, but that does not necessarily prove that what they abhor is to be praised.
 
 ### [Ms-131](/ms-131/#79.2) <span class="fac">[79\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-131/79.webp)</span> {.coded}
 
@@ -1917,7 +1917,7 @@ May God grant the philosopher insight into what lies before everyone's eyes.
 
 ### [Ms-135](/ms-135/#55v.3) <span class="fac">[55v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-135/55v.webp)</span>
 
-Life is like a path on a mountain ridge; slippery slopes on the right & left, on which you slide inexorably down in the one direction or the other. Again and again I see people sliding down & say “How could anyone save himself there!” And _that_ means: “denying free will.” This is the stance that is expressed in this ‘belief’. But it is not a _scientific_ belief, it has nothing to do with scientific convictions.
+Life is like a path on a mountain ridge; slippery slopes on the right & left, on which you slide inexorably down in the one direction or the other. Again and again I see people sliding like this & say “How could anyone save himself there!” And _that_ means: “denying free will.” This is the stance that is expressed in this ‘belief’. But it is not a _scientific_ belief, it has nothing to do with scientific convictions.
 
 ### [Ms-135](/ms-135/#56r.1) <span class="fac">[56r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-135/56r.webp)</span>
 
@@ -2379,7 +2379,7 @@ There are indeed cases in which one has the sense of what he wants to say much m
 
 ### [Ms-138](/ms-138/#2a.4+2b.1) <span class="fac">[2a\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-138/2a.webp),[2b\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-138/2b.webp)</span>
 
-A mediocre writer must be careful not to replace a rough, incorrect expression too quickly with a correct one. In doing so, he kills the initial idea, which was still a living seedling. And now it is withered & _completely_ worthless. One can now throw it on the compost heap. Whereas the pitiful little seedling still had some value.
+A mediocre writer must be careful not to replace a rough, incorrect expression too quickly with a correct one. In doing so, he kills the initial idea, which was still a living seedling. And now it is withered & _completely_ worthless. One can now throw it on the compost heap. Whereas the pitiful little seedling still had some use.
 
 ### [Ms-138](/ms-138/#3a.3) <span class="fac">[3a\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-138/3a.webp)</span>
 

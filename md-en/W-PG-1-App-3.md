@@ -46,7 +46,7 @@ No, that is not a representation in a painting of the meaning of the word ‘red
 
 ### [Ts-214c1](/ts-214c1/#14.6) <span class="fac">[14\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-214c1/14.webp)</span>
 
-But in any case it is surely no accident that, in explaining the meaning of the word ‘red’, one <span class="doubt">quite naturally</span> points to a red object!
+But in any case it is surely no accident that, in explaining the meaning of the word ‘red’, one <span class="doubt">naturally</span> points to a red object!
 
 ### [Ts-214c1](/ts-214c1/#14.7) <span class="fac">[14\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-214c1/14.webp)</span>
 

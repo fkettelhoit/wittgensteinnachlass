@@ -42,7 +42,7 @@ Their analogue of our concept would then lack that uncertainty of the evidence t
 
 ### [Ms-176](/ms-176/#49r.3) <span class="fac">[49r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/49r.webp)</span>
 
-(Let us call that analogous concept “pain”; then these people can believe that they are in pain & also doubt it. However, if someone were to say: “Then there is essentially _no_ similarity between the concepts” – then we can reply: There are enormous differences here, but also great similarities.)
+(If we call that analogous concept “pain”, then these people can believe that they are in pain & also doubt it. However, if someone were to say: “Then there is essentially _no_ similarity between the concepts” – then we can reply: There are enormous differences here, but also great similarities.)
 
 ### [Ms-176](/ms-176/#49v.1) <span class="fac">[49v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/49v.webp)</span>
 

@@ -653,7 +653,7 @@ In the rules for the variable _a_ there can occur a variable _b_ as well as part
 
 ### [Ts-213](/ts-213/#343r.4) <span class="fac">[343r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/343r.webp)</span>
 
-But now it seems as if we had thereby _denied_ that something has a place (<span class="doubt">in logic</span>). Perhaps precisely the generality; or what the dots indicate. The unfinished (loose, extensible) character of the number series. And of course we must not and cannot deny the existence of anything. So where does this indeterminacy find expression? Perhaps like this: when we list numbers that we may substitute for the variable _a_, we do not say of any of them that it is the last, or the highest.
+But now it seems as if we had thereby _denied_ that something has a place (<span class="doubt">in logic</span>). Perhaps precisely the generality; or what the dots indicate. The unfinished (loose, extensible) character of the number series. And of course we must not and cannot deny the existence of anything. So where does this indeterminacy find expression? Perhaps like this: when we list numbers that we may substitute for the variable _a_, we do not say of any of them that it is the last, or highest.
 
 ### [Ts-213](/ts-213/#343r.5) <span class="fac">[343r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/343r.webp)</span>
 
