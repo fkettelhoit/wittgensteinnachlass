@@ -111,7 +111,7 @@ fn main() {
         let content = editions::site_links(&content, &stem, &cli.input);
         let mut content = prepare::with_title_heading(&content, &prepared.title);
         if editions::is_genetic(&cli.input) {
-            match editions::genetic_display(&content, &cli.genetic_display) {
+            match editions::display(&content, &cli.genetic_display) {
                 Ok(displayed) => content = displayed,
                 Err(e) => {
                     eprintln!("  FAILED {}: {}", name, e);

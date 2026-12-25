@@ -280,39 +280,107 @@ p {{
 
 /* Consecutive remarks Wittgenstein crossed out as a whole (prepare.rs): fine diagonal lines
    behind the text, like the site's. They are an SVG because WeasyPrint rejects the site's
-   gradient. The padding lets them reach a little beyond the text, whose place and distance
-   to the next remark stay the same. */
+   gradient. The padding lets them reach a little beyond the text at the sides. */
 .crossed-run {{
   clear: left; /* start below the page reference of the remark before */
-  margin: -3pt -4pt 8pt; /* WeasyPrint 61.x has no calc() */
-  padding: 3pt 4pt;
+  margin: 0 -2.4pt 1em;
+  padding: 0 2.4pt;
   background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath d='M-1 9L9 -1M-1 17L17 -1M-1 25L25 -1M7 25L25 7M15 25L25 15' stroke='%23e0e0e0' stroke-width='0.7'/%3E%3C/svg%3E")
     0 0 / 24pt 24pt;
 }}
 
 .crossed-run > :last-child,
-.crossed-run > .remark:last-child > :last-child {{
+.crossed-run > .remark:last-child > :last-child,
+.crossed-run > .coded:last-child > :last-child,
+.crossed-run > .remark:last-child > .coded:last-child > :last-child {{
   margin-bottom: 0;
 }}
 
-/* Text Wittgenstein wrote in code (css/transcription.css): the site's tint, a little larger
-   than the text, whose place stays the same. Within a remark, the tint of successive lines
-   joins up. */
-div.coded > p {{
-  margin: -3pt -4pt 8pt;
-  padding: 3pt 4pt;
+/* Text Wittgenstein wrote in code (tools/coded.py), like on the site: a tint as wide as the
+   lines behind a crossed-out remark, which runs on to the next paragraph or remark in code. */
+div.coded > p,
+p:has(.fill) {{
+  margin: 0 -2.4pt 1em;
+  padding: 0 2.4pt;
 }}
 
-.crossed-run > .coded:last-child > :last-child,
-.crossed-run > .remark:last-child > .coded:last-child > :last-child {{
-  margin-bottom: -3pt;
+div.coded > p:has(.joined),
+p:has(.fill):has(.joined) {{
+  margin-bottom: 0;
+  padding-bottom: 1em;
 }}
 
+/* Before the next remark, the page reference can be longer than the text: the tint fills the
+   space beside it, too. */
+.remark:has(.joined):has(+ .remark) {{
+  display: flow-root;
+  margin: 0 -2.4pt;
+  padding: 0 2.4pt;
+  background: rgba(128, 128, 128, 0.1);
+}}
+
+.remark:has(.joined):has(+ .remark) > .coded > p {{
+  margin: 0;
+  padding: 0 0 1em;
+  background: none;
+}}
+
+.remark > p:has(.fill) {{
+  background: #fff;
+}}
+
+/* A passage within a remark. The tint of successive lines joins up. */
 p span.coded {{
-  background: #f3f3f3; /* opaque, since successive lines overlap */
-  padding: 2.4pt 2pt 5pt;
-  margin: 0 -2pt;
+  background: #f2f2f2; /* opaque, since successive lines overlap */
+  padding: 2.4pt 2.4pt 5pt;
+  margin: 0 -2.4pt;
   box-decoration-break: clone;
+}}
+
+/* In a remark mostly in code, it fills the lines. They are justified, so that only the last one
+   (.rest) needs more, up to the edge of the paragraph, which cuts it off; so does the white of
+   the first word in clear after a passage. */
+p:has(.fill) {{
+  position: relative;
+  overflow: hidden;
+}}
+
+p span.rest,
+p span.clear {{
+  background: #f2f2f2;
+  padding: 2.4pt 400pt 5pt 0;
+  margin-right: -400pt;
+}}
+
+p span.clear {{
+  background: #fff;
+  padding-left: 2.4pt;
+  margin-left: -2.4pt;
+}}
+
+p:has(.fill) > .joined {{
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 1em;
+  background: #f2f2f2;
+}}
+
+/* If it is also crossed out, the lines show through the tint, but for the words in clear (one,
+   in Ms-126). */
+.crossed-run p:has(.fill) {{
+  background: rgba(128, 128, 128, 0.1);
+}}
+
+.crossed-run p span:is(.fill, .rest),
+.crossed-run p:has(.fill) > .joined {{
+  background: none;
+}}
+
+.crossed-run p span.clear {{
+  padding-right: 2.4pt;
+  margin-right: -2.4pt;
 }}
 
 hr {{

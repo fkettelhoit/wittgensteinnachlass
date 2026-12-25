@@ -70,6 +70,7 @@
   --color-highlight: #fbcba4;
   --color-hatch: color-mix(in srgb, var(--color-margin) 35%, var(--color-bg)); /* crossed-out remarks */
   --color-code: color-mix(in srgb, var(--color-margin) 18%, transparent); /* text in code */
+  --blend-code: multiply; /* the same, on the lines of a crossed-out remark */
   --color-shade: #000; /* shadows and dimming */
   --line-thickness: 1px; /* lines, borders and link underlines */
   --line-thickness-hover: 2px; /* a hovered link's underline */
@@ -107,6 +108,7 @@
     --color-series-number-fg: #1e1e1e;
     --color-highlight: #a0562a;
     --color-hatch: color-mix(in srgb, var(--color-margin) 50%, var(--color-bg));
+    --blend-code: lighten;
     --color-shade: #e1e1e1;
     /* The images' white becomes --color-bg, the covers' a shade lighter, the peach --color-highlight
        (layouts/partials/dark-filters.html); the filter also recolours the covers' outline, which
@@ -132,6 +134,7 @@
   --color-series-number-fg: #1e1e1e;
   --color-highlight: #a0562a;
   --color-hatch: color-mix(in srgb, var(--color-margin) 50%, var(--color-bg));
+  --blend-code: lighten;
   --color-shade: #e1e1e1;
   --image-filter: url(#dark-images);
   --cover-filter: url(#dark-covers);
@@ -586,82 +589,139 @@ details.similar details[open] {
   }
 }
 
-/* A remark Wittgenstein crossed out as a whole (`{.crossed}`): fine diagonal lines behind
-   its text, which keeps its colour (the ebooks show it muted: css/transcription.css). The
-   pattern repeats with every line of text, so that it runs on from one crossed-out remark to
-   the next, across the gap between them. Where there are margin columns, it is as high as
-   the text or, before another crossed-out remark, as the whole remark (its references can be
-   longer than its text); elsewhere it includes the references above the text.
+/* A remark Wittgenstein crossed out as a whole (`{.crossed}`) has fine diagonal lines behind
+   its text, which keeps its colour (the ebooks show it muted: css/transcription.css); text he
+   wrote in code has a light tint. Both are as high as the text, reach a little beyond it at the
+   sides, and run on from one remark to the next across the gap between them, whatever the
+   references need: beside the text they can be longer than it, elsewhere they stand above it.
+   So the lines and the tint are longer than that, and the section cuts them off at its edges.
    The sections must not become stacking contexts (e.g. with `isolation`): that would put the
    title bar's line of the selected remark (.remark-bar) below the bar. */
-section:has(> h3.crossed),
-section:has(> h3.crossed) > div {
-  position: relative;
+section:has(> h3:is(.crossed, .coded), .fill) {
+  overflow-y: clip;
 
-  &::before {
-    position: absolute;
-    z-index: -1;
-    background: repeating-linear-gradient(
-        135deg,
-        var(--color-hatch) 0 0.7px,
-        transparent 1.2px calc(100% / 6 - 0.5px),
-        var(--color-hatch) calc(100% / 6)
-      )
-      0 0 / 2rem 2rem;
+  & > div,
+  & > div > :is(.de, .en) {
+    position: relative;
   }
 }
 
-@media (width < 68rem) {
-  section:has(> h3.crossed) {
-    display: flow-root; /* with the last paragraph's margin */
-
-    &::before {
-      content: "";
-      inset: 0 -0.4rem 1.6rem;
-    }
-
-    &:has(+ section > h3.crossed)::before {
-      bottom: 0;
-    }
-  }
+/* With the last paragraph's margin (the bilingual pages have a grid, which includes it). */
+:where(section:has(> h3:is(.crossed, .coded), .fill)) > div {
+  display: flow-root;
 }
 
-@media (width >= 68rem) {
-  section:has(> h3.crossed) > div::before {
-    content: "";
-    inset: -0.4rem -0.4rem 1.6rem;
-  }
-
-  section:has(> h3.crossed):has(+ section > h3.crossed) {
-    &::before {
-      content: "";
-      grid-column: 3;
-      inset: -0.4rem -0.4rem 0.4rem;
-    }
-
-    & > div::before {
-      content: none;
-    }
-  }
+/* The pattern repeats with every line of text, so that it is continuous across remarks. The
+   colour space is for Firefox, which would fill the space between the lines. */
+section:has(> h3.crossed) > div::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0 -0.22em 2rem;
+  background: repeating-linear-gradient(
+      135deg in srgb,
+      var(--color-hatch) 0 0.7px,
+      transparent 1.2px calc(100% / 6 - 0.5px),
+      var(--color-hatch) calc(100% / 6)
+    )
+    0 0 / 2rem 2rem;
 }
 
-/* Text Wittgenstein wrote in code: a light tint behind the paragraphs of a remark in code
-   (`{.coded}`), apart from its dates, and behind a passage within another remark
-   (tools/coded.py). The first is translucent, so that the lines of a crossed-out remark
-   show; the tint of a passage's successive lines overlaps, so it is opaque; the
-   padding above and below fills the line height, so that no gaps remain between the lines. */
-section:has(> h3.coded) > div:not(:has(> .de)) > p:not(.date),
-section:has(> h3.coded) > div > :is(.de, .en) > p:not(.date) {
+section:has(> h3.crossed):has(+ section > h3.crossed) > div::before {
+  bottom: -40rem;
+}
+
+section:has(> h3.crossed) + section:has(> h3.crossed) > div::before {
+  top: -40rem;
+}
+
+/* A remark in code (`{.coded}`), apart from its dates. The tint is translucent, so that the
+   lines of a crossed-out remark show. */
+section:has(> h3.coded) > div p:not(.date),
+p:has(.fill) {
+  margin-left: -0.22em;
+  margin-right: -0.22em;
+  padding: 0 0.22em;
   background: var(--color-code);
-  box-shadow: 0 0 0 0.4rem var(--color-code);
 }
 
+/* The tint runs on to the next paragraph (tools/coded.py) … */
+p:has(> .joined):not(:last-child) {
+  margin-bottom: 0;
+  padding-bottom: 2rem;
+}
+
+/* … or to the next remark, and there from the references above the text. */
+p:last-child:has(> .joined)::after,
+section:has(> div p:last-child > .joined) + section > div:not(:has(> .de))::after,
+section:has(> div p:last-child > .joined) + section > div > :is(.de, .en)::after {
+  content: "";
+  display: block;
+  position: absolute;
+  z-index: -1;
+  left: -0.22em;
+  right: -0.22em;
+  height: 40rem;
+  background: var(--color-code);
+}
+
+section:has(> div p:last-child > .joined) + section > div:not(:has(> .de))::after,
+section:has(> div p:last-child > .joined) + section > div > :is(.de, .en)::after {
+  bottom: 100%;
+}
+
+/* Not where the English stands below the German, between it and the next remark's. */
+@media (width < 68rem) {
+  section > div > :is(.de, .en) > p:last-child::after,
+  section:has(> div p:last-child > .joined) + section > div > :is(.de, .en)::after {
+    content: none;
+  }
+}
+
+/* A passage in code within a remark. The tint of its successive lines overlaps, so it is
+   opaque; the padding above and below fills the line height, so that no gaps remain. */
 span.coded {
   background: linear-gradient(var(--color-code), var(--color-code)), var(--color-bg);
   padding: 0.42em 0.22em;
   margin: 0 -0.22em;
   -webkit-box-decoration-break: clone;
   box-decoration-break: clone;
+}
+
+/* A remark mostly in code looks like one in code, but for the words in clear: every line of
+   a passage has the tint up to the right edge, and the first word in clear after it does the
+   same with the page's colour. The paragraph cuts both off (but not what stands to the left
+   of it). */
+p:has(.fill) {
+  --color-code: color-mix(in srgb, var(--color-margin) 18%, var(--color-bg));
+  background: none;
+  clip-path: inset(-0.5px 0 -0.5px -100vw);
+
+  &:has(> .joined) {
+    background: linear-gradient(var(--color-code), var(--color-code)) bottom / 100% 2rem no-repeat;
+  }
+
+  &:last-child:has(> .joined) {
+    background: none;
+    clip-path: inset(-0.5px 0 -40rem -100vw);
+  }
+
+  /* The lines of a crossed-out remark show through. */
+  section:has(> h3.crossed) & {
+    mix-blend-mode: var(--blend-code);
+  }
+}
+
+span:is(.fill, .clear) {
+  margin: 0;
+  padding: 0;
+  background: none;
+  border: 0 solid;
+  border-image: linear-gradient(var(--color-code), var(--color-code)) 0 fill / 0 / 0.42em 100vw 0.42em 0.22em;
+}
+
+span.clear {
+  --color-code: var(--color-bg);
 }
 
 /* The notation and the earlier wordings of the Genetic view (css/transcription.css) in the
@@ -977,23 +1037,6 @@ body.bilingual {
 
     & section > h3:has(> a:not(.fragment-link), > .versions) + .fac::before {
       content: "· ";
-    }
-
-    & section:has(> h3.crossed) {
-      display: flow-root;
-
-      &::before {
-        content: "";
-        inset: 0 -0.4rem 1.6rem;
-      }
-
-      &:has(+ section > h3.crossed)::before {
-        bottom: 0;
-      }
-
-      & > div::before {
-        content: none;
-      }
     }
   }
 

@@ -59,6 +59,10 @@ struct Cli {
     #[arg(long, default_value = "../genetic_display.py")]
     genetic_display: PathBuf,
 
+    /// Script that marks the passages in code and where their tint changes
+    #[arg(long, default_value = "../coded.py")]
+    coded: PathBuf,
+
     /// Editors of the published works, for the note at the start of a work
     #[arg(long, default_value = "../../site/data/editions.yaml")]
     editions: PathBuf,
@@ -161,14 +165,14 @@ fn main() {
         if content.contains('ᾱ') {
             content = content.replace('ᾱ', "α\u{0304}");
         }
-        if editions::is_genetic(&cli.input) {
-            match editions::genetic_display(&content, &cli.genetic_display) {
-                Ok(displayed) => content = displayed,
-                Err(e) => {
-                    eprintln!("  FAILED {}: {}", name, e);
-                    failed += 1;
-                    continue;
-                }
+        let genetic = editions::is_genetic(&cli.input).then_some(&cli.genetic_display);
+        let coded = content.contains("coded").then_some(&cli.coded);
+        match genetic.into_iter().chain(coded).try_fold(content, |text, script| editions::display(&text, script)) {
+            Ok(displayed) => content = displayed,
+            Err(e) => {
+                eprintln!("  FAILED {}: {}", name, e);
+                failed += 1;
+                continue;
             }
         }
         fs::write(&tmp_md, &content).expect("Failed to write temp markdown");

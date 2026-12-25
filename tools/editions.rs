@@ -39,9 +39,9 @@ pub fn book_name(stem: &str, input: &Path) -> String {
     format!("{stem}{}", if is_genetic(input) { "-genetic" } else { "" })
 }
 
-/// Mark the notation and the earlier wordings of a Genetic text as the site does
-/// (tools/genetic_display.py).
-pub fn genetic_display(content: &str, script: &Path) -> Result<String, String> {
+/// The text with marks for its display, as on the site: the notation and the earlier wordings
+/// of a Genetic text (tools/genetic_display.py), or the passages in code (tools/coded.py).
+pub fn display(content: &str, script: &Path) -> Result<String, String> {
     let failed = |e: &dyn std::fmt::Display| format!("{} failed: {e}", script.display());
     let mut python = Command::new("python3")
         .arg(script)
@@ -402,11 +402,27 @@ mod tests {
         assert_eq!(with_note(text, "Ms-101", md, editions), text);
         let book = with_note(text, "Ms-101", genetic, editions);
         assert!(book.contains("⟦a ⤳ b⟧") && book.contains(ABOUT));
-        let book = genetic_display(&book, Path::new("../genetic_display.py")).unwrap();
+        let book = display(&book, Path::new("../genetic_display.py")).unwrap();
         assert!(book.contains(
             r#"Er <span class="gm">⟦</span><span class="earlier">könnte</span> <span class="gm">⤳</span> möchte<span class="gm">⟧</span>."#
         ));
-        assert!(genetic_display("", Path::new("missing.py")).is_err());
+        assert!(display("", Path::new("missing.py")).is_err());
+    }
+
+    #[test]
+    fn a_remark_mostly_in_code_is_marked_for_the_tint() {
+        let marked = |text: &str| display(text, Path::new("../coded.py")).unwrap().replace(" title=\"In code\"", "");
+        let coded = "### 1 {.coded}\n\n01.02.1914\n\nEins.\n\n";
+        // The tint runs on to the next remark, but not across a date.
+        assert_eq!(
+            marked(&format!("{coded}### 2\n\n[Zwei Briefe von]{{.coded}} “Drury” & Francis. [Gut!]{{.coded}}\n\n{coded}")),
+            "### 1 {.coded}\n\n01.02.1914\n\nEins.<span class=\"joined\"></span>\n\n### 2\n\n\
+             <span class=\"coded fill\">Zwei Briefe von</span> <span class=\"clear\">“Drury”</span> & Francis. \
+             <span class=\"coded fill\">Gut!</span><span class=\"rest\"></span>\n\n\
+             ### 1 {.coded}\n\n01.02.1914\n\nEins.\n\n"
+        );
+        // Not more than half in code: only the passage has a tint.
+        assert_eq!(marked("### 1\n\n[Eins]{.coded} zwei."), "### 1\n\n<span class=\"coded\">Eins</span> zwei.");
     }
 
     #[test]
