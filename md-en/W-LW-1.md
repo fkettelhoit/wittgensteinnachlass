@@ -418,7 +418,7 @@ But is the word now used with two meanings? No. (Otherwise, we would be obliged 
 
 ### [Ms-137](/ms-137/#86b.2) <span class="fac">[86b\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/86b.webp)</span>
 
-<span class="series-number">90</span> Everyone who thinks knows how notes, pictures, which would mean nothing to another person, & which one cannot even explain oneself, can represent thoughts for us, or individual features of thoughts. [Not yet successful.] Can stand for a thought, or individual features of the thought.
+<span class="series-number">90</span> Everyone who thinks knows how notes, pictures, which would mean nothing to another person, & which one cannot even explain oneself, can stand for thoughts, or at least certain facial features of thoughts. [Not yet successful.] Can stand for a thought, or individual features of the thought.
 
 ### [Ms-137](/ms-137/#86b.5) <span class="fac">[86b\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/86b.webp)</span>
 

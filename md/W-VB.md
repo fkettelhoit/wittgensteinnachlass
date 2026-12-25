@@ -1253,7 +1253,7 @@ Denk' Dir jemand hätte vor 2000 Jahren die _Form_
 
 ![](../graphics/127,27.svg)
 
-erfunden & gesagt, sie werde einmal die Form eines Instruments der Fortbewegung sein. Oder vielleicht: es hätte jemand den vollständigen _Mechanismus_ der Dampfmaschine konstruiert, ohne irgend welche Ahnung, wie er als Motor benützt werden könnte.
+erfunden & gesagt, sie werde einmal die Form eines Instruments der Fortbewegung sein. Oder vielleicht: es hätte jemand den vollständigen _Mechanismus_ der Dampfmaschine konstruiert, ohne irgendwelche Ahnung, daß, & wie<span class="doubt">,</span> er als Motor zu benutzen wäre.
 
 ### [Ms-127](/ms-127/#70.3) <span class="fac">[70\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/70.webp)</span>
 

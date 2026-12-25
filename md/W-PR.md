@@ -1134,7 +1134,7 @@ Eine Koordinate der Wirklichkeit darf nur _einmal_ bestimmt werden.
 
 ### [Ts-209](/ts-209/#35.10) <span class="fac">[35\[10\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/35.webp)</span>
 
-Wenn ich den allgemeinen Standpunkt darstellen wollte, würde ich sagen: “Man darf eben über eine Sache nicht einmal das Eine und einmal das Andere sagen“. Diese Sache aber wäre die Koordinate, der ich _einen_ Wert geben kann und nicht mehr.
+Wenn ich den allgemeinen Standpunkt darstellen wollte, würde ich sagen: “Man darf eben über eine Sache nicht einmal das Eine und einmal das Andere sagen”. Diese Sache aber wäre die Koordinate, der ich _einen_ Wert geben kann und nicht mehr.
 
 ### [Ts-209](/ts-209/#36.1) <span class="fac">[36\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/36.webp)</span>
 
@@ -4357,7 +4357,7 @@ So könnte man den Verlauf einer Erfahrung, der sich in dem Verlauf einer Kurve 
 
 ![](../graphics/209,130.svg)
 
-Die Linie ␣ ist der tatsächliche Verlauf, soweit er überhaupt beobachtet wurde. Die Linien a, b, c<sup>[vgl. [Ms-107, 251](/ms-107/#251.5)]</sup> stellen Darstellungsversuche dar, denen ein mehr oder weniger großes Stück des ganzen Beobachtungsmaterials zu Grunde liegt.
+Die Linie ␣ ist der tatsächliche Verlauf, soweit er überhaupt beobachtet wurde. Die Linien a, b, c stellen Darstellungsversuche dar, denen ein mehr oder weniger großes Stück des ganzen Beobachtungsmaterials zu Grunde liegt.
 
 ### [Ts-209](/ts-209/#131.1) <span class="fac">[131\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/131.webp)</span>
 

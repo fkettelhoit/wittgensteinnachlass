@@ -24,7 +24,7 @@ Eine Sprache in der es ein Wort “sich fürchteln” gibt, welches bedeutet: si
 
 ### [Ms-137](/ms-137/#76b.3) <span class="fac">[76b\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/76b.webp)</span>
 
-<span class="series-number">4</span> Als Beispiel der Satzform “Wenn p, so q” bedenke: “Ich verspreche Dir, wenn er kommt, werde ichs ihm sagen“. Wenn er nun _nicht_ kommt, – habe ich damit mein Versprechen gehalten? – habe ich's gebrochen? – Kann man aber sagen jener Satz behaupte einen ‘Zusammenhang’? Würde ich auf ihn antworten “Es _muß_ nicht sein”? Es ist nicht, wie wenn der Satz gewesen wäre: “Wenn _diese_ beiden sich treffen, gibt's eine Rauferei.” Hier wäre jene Antwort möglich.
+<span class="series-number">4</span> Als Beispiel der Satzform “Wenn p, so q” bedenke: “Ich verspreche Dir, wenn er kommt, werde ichs ihm sagen”. Wenn er nun _nicht_ kommt, – habe ich damit mein Versprechen gehalten? – habe ich's gebrochen? – Kann man aber sagen jener Satz behaupte einen ‘Zusammenhang’? Würde ich auf ihn antworten “Es _muß_ nicht sein”? Es ist nicht, wie wenn der Satz gewesen wäre: “Wenn _diese_ beiden sich treffen, gibt's eine Rauferei.” Hier wäre jene Antwort möglich.
 
 ### [Ms-137](/ms-137/#76b.4) <span class="fac">[76b\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/76b.webp)</span>
 
@@ -418,7 +418,7 @@ Aber wird nun das Wort in zwei Bedeutungen gebraucht? Nein. (Sonst wären wir ja
 
 ### [Ms-137](/ms-137/#86b.2) <span class="fac">[86b\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/86b.webp)</span>
 
-<span class="series-number">90</span> Jeder der denkt, weiß, wie Notizen, Bilder, die einem Andern nichts sagen würden, & die man auch selbst nicht zu erklären weiß, für uns Gedanken, oder einzelne Charakterzüge von Gedanken vorstellen können. [Noch nicht gelungen.] Für einen Gedanken, oder einzelne Züge des Gedankens stehen können.
+<span class="series-number">90</span> Jeder der denkt, weiß, wie Notizen, Bilder, die einem Andern nichts sagen würden, & die man auch selbst nicht zu erklären weiß, für Gedanken, oder doch gewisse Gesichtszüge von Gedanken stehen können. [Noch nicht gelungen.] Für einen Gedanken, oder einzelne Züge des Gedankens stehen können.
 
 ### [Ms-137](/ms-137/#86b.5) <span class="fac">[86b\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/86b.webp)</span>
 
@@ -1274,7 +1274,7 @@ Was willst Du mit der Entscheidung, das Wort habe nur eine, oder nicht nur eine,
 
 ### [Ms-137](/ms-137/#107a.7+107b.1) <span class="fac">[107a\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/107a.webp),[107b\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/107b.webp)</span>
 
-<span class="series-number">285</span> Ich schaue die Sprache an & sage “verschiedene Wörter werden ganz verschieden gebraucht”. Dann aber auch: “Diese haben ähnliche Verwendung“. Ja: “Diese (hier) haben die gleiche.” Und ferner: “Dieses Wort hat zwei ganz verschiedene Verwendungen.” Aber auch: “Es hat zwei verschiedene, & doch ähnliche Verwendungen.” – Und soweit beschreibe ich, was mir auffällt. (D.h., es ist hier noch kein Problem.) (Soweit bin ich noch ganz naiv.) Zu jeder Bedeutung gehört hier immer eine Erklärung der Bedeutung. Und die Erklärungen können ihrer Art nach ungemein von einander verschieden sein & wieder in verschiedener Weise mit einander ähnlich sein. [Eine Erklärung von “gehen”, & von “gegangen”.] Die Unterschiede können primitiver, & weniger primitiv sein.
+<span class="series-number">285</span> Ich schaue die Sprache an & sage “verschiedene Wörter werden ganz verschieden gebraucht”. Dann aber auch: “Diese haben ähnliche Verwendung”. Ja: “Diese (hier) haben die gleiche.” Und ferner: “Dieses Wort hat zwei ganz verschiedene Verwendungen.” Aber auch: “Es hat zwei verschiedene, & doch ähnliche Verwendungen.” – Und soweit beschreibe ich, was mir auffällt. (D.h., es ist hier noch kein Problem.) (Soweit bin ich noch ganz naiv.) Zu jeder Bedeutung gehört hier immer eine Erklärung der Bedeutung. Und die Erklärungen können ihrer Art nach ungemein von einander verschieden sein & wieder in verschiedener Weise mit einander ähnlich sein. [Eine Erklärung von “gehen”, & von “gegangen”.] Die Unterschiede können primitiver, & weniger primitiv sein.
 
 ### [Ms-137](/ms-137/#107b.2) <span class="fac">[107b\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/107b.webp)</span>
 

@@ -170,7 +170,7 @@ Sind die Striche A' und B' vorhanden, dann folgt allerdings jener zweite Satz au
 
 ### [Ts-213](/ts-213/#305r.3) <span class="fac">[305r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/305r.webp)</span>
 
-_“Eine ungeteilt gesehene Fläche hat keine Teile“._
+_“Eine ungeteilt gesehene Fläche hat keine Teile”._
 
 Denken wir uns aber einen Maßstab an die Fläche angelegt, sodaß wir etwa zuerst das Bild <img class="graphic graphic-inline" src="../graphics/109,106-1.svg" alt="" style="width:5.741em;height:0.855em;vertical-align:-0.178em">, dann das Bild <img class="graphic graphic-inline" src="../graphics/109,106-2.svg" alt="" style="width:5.741em;height:0.855em;vertical-align:-0.178em"> und dann <img class="graphic graphic-inline" src="../graphics/109,106-3.svg" alt="" style="width:5.741em;height:0.855em;vertical-align:-0.178em"> vor uns hätten, dann folgt daraus, daß das erste Band <span class="doubt">durchaus</span> weiß ist <span class="doubt">durchaus</span> nicht, daß im zweiten und dritten alles mit Ausnahme der Teilstriche weiß ist.
 
@@ -1411,7 +1411,7 @@ Unrichtig ausgedrückt, aber so, wie man es zunächst ausdrücken würde, lautet
 
 <img class="math math-block" src="../math/letter-stroke-series.svg" alt="\begin{array}{ccc}\mathrm{A}&amp;\text{und}&amp;\vert\;\vert\\\mathrm{A}\;\mathrm{B}&amp;&amp;\vert\;{\cdot}\;\vert\\\mathrm{A}\;\mathrm{B}\;\mathrm{C}&amp;&amp;\vert\,{\cdot}\,{\cdot}\,\vert\\\text{u.s.w.}&amp;&amp;\text{u.s.w.}\end{array}" style="display:block;width:10.061em;height:5.450em">
 
-die Unklarheit hebt. Es kommt alles darauf an, ob ich mit einer Zahlenreihe zähle, die mit 0 anfängt, oder mit einer, die mit 1 anfängt. So ist es auch, wenn ich die Längen von Stäben, oder die Größen von Hüten zähle. Wenn ich mit Zählstrichen zähle, so könnte ich sie <span class="doubt">dann</span> so schreiben: <img class="graphic graphic-inline" src="../graphics/113,42r-1.svg" alt="" style="width:0.100em;height:1.098em;vertical-align:-0.299em">, <img class="graphic graphic-inline" src="../graphics/113,42r-2.svg" alt="" style="width:0.665em;height:1.087em;vertical-align:-0.293em">, <img class="graphic graphic-inline" src="../graphics/113,42r-3.svg" alt="" style="width:1.185em;height:1.123em;vertical-align:-0.312em">, <img class="graphic graphic-inline" src="../graphics/113,42r-4.svg" alt="" style="width:1.353em;height:1.113em;vertical-align:-0.307em"><sup>[Striche nach [Ms-113, 41v–42r](/ms-113/#41r.5+41v.1+42r.1)]</sup>, um zu zeigen, daß es auf den Richtungs*unterschied* ankommt und der einfache Strich der 0 entspricht (d.h. der Anfang ist).
+die Unklarheit hebt. Es kommt alles darauf an, ob ich mit einer Zahlenreihe zähle, die mit 0 anfängt, oder mit einer, die mit 1 anfängt. So ist es auch, wenn ich die Längen von Stäben, oder die Größen von Hüten zähle. Wenn ich mit Zählstrichen zähle, so könnte ich sie <span class="doubt">dann</span> so schreiben: <img class="graphic graphic-inline" src="../graphics/113,42r-1.svg" alt="" style="width:0.100em;height:1.098em;vertical-align:-0.299em">, <img class="graphic graphic-inline" src="../graphics/113,42r-2.svg" alt="" style="width:0.665em;height:1.087em;vertical-align:-0.293em">, <img class="graphic graphic-inline" src="../graphics/113,42r-3.svg" alt="" style="width:1.185em;height:1.123em;vertical-align:-0.312em">, <img class="graphic graphic-inline" src="../graphics/113,42r-4.svg" alt="" style="width:1.353em;height:1.113em;vertical-align:-0.307em">, um zu zeigen, daß es auf den Richtungs*unterschied* ankommt und der einfache Strich der 0 entspricht (d.h. der Anfang ist).
 
 ### [Ts-213](/ts-213/#579r.2) <span class="fac">[579r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/579r.webp)</span>
 
@@ -2371,7 +2371,7 @@ Nun könnte man die Resultate der Teilungen im System T nach der Zahl der erzeu
 
 ![](../graphics/113,115v-2.svg)
 
-Denken wir nun, es hätte Einer im System T eine Strecke AB in 8 Teile geteilt, nehme diese nun zu den Strecken a, b, c zusammen und fragte: ist das eine Teilung in 3 gleiche Teile.<sup>[Zeichnung nach [Ms-113, 115v](/ms-113/#114v.2+115r.1+115v.1+116r.1)]</sup>
+Denken wir nun, es hätte Einer im System T eine Strecke AB in 8 Teile geteilt, nehme diese nun zu den Strecken a, b, c zusammen und fragte: ist das eine Teilung in 3 gleiche Teile.
 
 ![](../graphics/113,115v-abc.svg)
 

@@ -143,4 +143,4 @@ Man möchte sagen, diese beiden Arten des Gebrauchs geben nicht _eine_ Bedeutung
 
 ### [Ts-222](/ts-222/#147.1) <span class="fac">[147\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/147.webp)</span>
 
-<span class="series-number">27</span> “Was bedeutet das Wort ‘a’ im Satz F(a)’”? “Was bedeutet das Wort a im Satze Fa den Du soeben ausgesprochen hast?“ “Was bedeutet das Wort ‥‥ in diesem Satz?”
+<span class="series-number">27</span> “Was bedeutet das Wort ‘a’ im Satz F(a)’”? “Was bedeutet das Wort a im Satze Fa den Du soeben ausgesprochen hast?” “Was bedeutet das Wort ‥‥ in diesem Satz?”

@@ -384,7 +384,7 @@ Setzen wir in diesem Argument statt des Wortes “vorstellen” etwa das Wort �
 
 ### [Ts-233a](/ts-233a/#18.4) <span class="fac">[18\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233a/18.webp)</span>
 
-<span class="series-number">83</span> “Aber die Verschiedenheit von Wissen und Hören liegt doch nicht einfach in so einem Merkmal, wie die Art ihrer Dauer. Sie sind doch ganz und gar grundverschieden!“ Freilich. Aber man kann eben nicht sagen: “_Wisse_ und _höre_, und du wirst den Unterschied merken!“
+<span class="series-number">83</span> “Aber die Verschiedenheit von Wissen und Hören liegt doch nicht einfach in so einem Merkmal, wie die Art ihrer Dauer. Sie sind doch ganz und gar grundverschieden!” Freilich. Aber man kann eben nicht sagen: “_Wisse_ und _höre_, und du wirst den Unterschied merken!”
 
 ### [Ts-233a](/ts-233a/#18.5) <span class="fac">[18\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233a/18.webp)</span>
 
@@ -913,7 +913,7 @@ U.s.w.. (Wer nicht versteht, warum wir über diese Dinge reden, muß, was wir sa
 
 ### [Ts-233a](/ts-233a/#42.4) <span class="fac">[42\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233a/42.webp)</span> {.crossed}
 
-<span class="series-number">204</span> Wie sieht die Beschreibung einer ‘Einstellung’ aus? Man sagt z.B.: “Sieh von diesen Flecken ab und auch von dieser kleinen Unregelmäßigkeit, und schau es als Bild eines … an!” “Denk Dir das weg! Wär's Dir auch ohne dieses … unangenehm?“ Man wird doch sagen, ich ändere mein Gesichtsbild – wie durch Blinzeln, oder Weghalten eines Details. Dieses “Absehen von …” spielt doch eine ganz ähnliche Rolle, wie etwa die Anfertigung eines neuen Bildes.
+<span class="series-number">204</span> Wie sieht die Beschreibung einer ‘Einstellung’ aus? Man sagt z.B.: “Sieh von diesen Flecken ab und auch von dieser kleinen Unregelmäßigkeit, und schau es als Bild eines … an!” “Denk Dir das weg! Wär's Dir auch ohne dieses … unangenehm?” Man wird doch sagen, ich ändere mein Gesichtsbild – wie durch Blinzeln, oder Weghalten eines Details. Dieses “Absehen von …” spielt doch eine ganz ähnliche Rolle, wie etwa die Anfertigung eines neuen Bildes.
 
 ### [Ts-233a](/ts-233a/#42.5+43.1) <span class="fac">[42\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233a/42.webp),[43\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233a/43.webp)</span>
 
@@ -1707,7 +1707,7 @@ Verschieden. – Aber es ist dann doch, als ob sein Wort nicht _dasselbe bezeich
 
 ### [Ts-233b](/ts-233b/#7.2) <span class="fac">[7\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233b/7.webp)</span>
 
-<span class="series-number">396</span> Wie wäre es, wenn mir jemand allen Ernstes sagte, er wisse (wirklich) nicht, ob er träume oder wache? – Kann es diese Situation geben: Einer sagt “Ich glaube, ich träume jetzt”; wirklich wacht er bald danach auf, erinnert sich an jene Äußerung im Traum und sagt “So hatte ich also recht!” – – Diese Erzählung kann doch nur <span class="doubt">besagen</span>: Einer habe geträumt, er hätte gesagt, er träume. Denke, ein Bewußtloser sagte (etwa in der Narkose) “Ich bin bei Bewußtsein“– würden wir sagen “Er muß es wissen”? Und wenn Einer im Schlaf spräche “Ich schlafe”, – würden wir sagen “Er hat ganz recht”? Spricht Einer die Unwahrheit, der mir sagt: “Ich bin nicht bei Bewußtsein”? (Und die Wahrheit, wenn er's bewußtlos sagt? Und wie, wenn ein Papagei sagte “Ich verstehe kein Wort”, oder ein Grammophon “Ich bin bloß eine Maschine”?)
+<span class="series-number">396</span> Wie wäre es, wenn mir jemand allen Ernstes sagte, er wisse (wirklich) nicht, ob er träume oder wache? – Kann es diese Situation geben: Einer sagt “Ich glaube, ich träume jetzt”; wirklich wacht er bald danach auf, erinnert sich an jene Äußerung im Traum und sagt “So hatte ich also recht!” – – Diese Erzählung kann doch nur <span class="doubt">besagen</span>: Einer habe geträumt, er hätte gesagt, er träume. Denke, ein Bewußtloser sagte (etwa in der Narkose) “Ich bin bei Bewußtsein”– würden wir sagen “Er muß es wissen”? Und wenn Einer im Schlaf spräche “Ich schlafe”, – würden wir sagen “Er hat ganz recht”? Spricht Einer die Unwahrheit, der mir sagt: “Ich bin nicht bei Bewußtsein”? (Und die Wahrheit, wenn er's bewußtlos sagt? Und wie, wenn ein Papagei sagte “Ich verstehe kein Wort”, oder ein Grammophon “Ich bin bloß eine Maschine”?)
 
 ### [Ts-233b](/ts-233b/#7.3) <span class="fac">[7\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233b/7.webp)</span>
 
@@ -2077,7 +2077,7 @@ Ausdehnung eines Begriffs in einer _Theorie_ (z.B. ‘Wunschtraum’).
 
 ### [Ts-233b](/ts-233b/#24.3) <span class="fac">[24\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233b/24.webp)</span>
 
-<span class="series-number">486</span> “Ich fühle große Freude.“ –Wo? – Das klingt <span class="doubt">unsinnig</span>. Und doch sagt man auch “Ich fühle eine freudige Erregung in meiner Brust.” – Warum aber ist Freude nicht lokalisiert? Ist es, weil sie über den ganzen Körper verteilt ist? Auch dann ist sie nicht lokalisiert, wenn etwa das Gefühl, das sie hervorruft, dies ist; wenn wir uns etwa am Geruch einer Blume freuen. – Die Freude äußert sich im Gesichtsausdruck, im Benehmen. (Aber wir sagen nicht, wir freuten uns im Gesicht.)
+<span class="series-number">486</span> “Ich fühle große Freude.” –Wo? – Das klingt <span class="doubt">unsinnig</span>. Und doch sagt man auch “Ich fühle eine freudige Erregung in meiner Brust.” – Warum aber ist Freude nicht lokalisiert? Ist es, weil sie über den ganzen Körper verteilt ist? Auch dann ist sie nicht lokalisiert, wenn etwa das Gefühl, das sie hervorruft, dies ist; wenn wir uns etwa am Geruch einer Blume freuen. – Die Freude äußert sich im Gesichtsausdruck, im Benehmen. (Aber wir sagen nicht, wir freuten uns im Gesicht.)
 
 ### [Ts-233b](/ts-233b/#24.4) <span class="fac">[24\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233b/24.webp)</span>
 
@@ -2869,7 +2869,7 @@ Wenn mich jemand fragt: “Weißt du das ABC?” und ich jetzt im Geist das ABC 
 
 ### [Ts-233b](/ts-233b/#58.3) <span class="fac">[58\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233b/58.webp)</span>
 
-<span class="series-number">678</span> Einer wirft im Würfelspiel 5, dann 4 und sagt “Hätte ich bloß statt der 5 eine 4 geworfen, so hätte ich gewonnen”. Die Bedingtheit ist nicht physikalisch, sondern nur mathematisch, denn man könnte antworten: “Hättest Du zu erst 4 geworfen, – wer weiß, was Du danach geworfen hättest!“
+<span class="series-number">678</span> Einer wirft im Würfelspiel 5, dann 4 und sagt “Hätte ich bloß statt der 5 eine 4 geworfen, so hätte ich gewonnen”. Die Bedingtheit ist nicht physikalisch, sondern nur mathematisch, denn man könnte antworten: “Hättest Du zu erst 4 geworfen, – wer weiß, was Du danach geworfen hättest!”
 
 ### [Ts-233b](/ts-233b/#58.4) <span class="fac">[58\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233b/58.webp)</span>
 
@@ -3035,4 +3035,4 @@ Wer ihnen zusähe, fände es schwer, zu erraten, was sie tun. Und sie könnten e
 
 ### [Ts-233b](/ts-233b/#IIIr.3) <span class="fac">[IIIr\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233b/pocket3.webp)</span>
 
-<span class="series-number">717</span> “Gott kannst du nicht mit einem Andern reden hören, sondern nur, wenn du der Angeredete bist.“ Das ist eine grammatische Bemerkung.
+<span class="series-number">717</span> “Gott kannst du nicht mit einem Andern reden hören, sondern nur, wenn du der Angeredete bist.” Das ist eine grammatische Bemerkung.

@@ -312,13 +312,15 @@ If the interest here is attached to the sentence that ‘was proved’, then it 
 
 <span class="series-number">60</span> To pretend to be disappointed at not having found anything infinite in the calculus is <span class="doubt">(of course) strange</span>; but it is not strange to inquire: which is the everyday use of the word “infinite” that gives it its meaning for us, & what is its relationship with these mathematical calculi?
 
+Finitism, Behaviourism
+
 ### [Ms-121](/ms-121/#89r.2) <span class="fac">[89r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-121/89r.webp)</span>
 
 <span class="series-number">61</span> Finitism & Behaviourism are very similar trends. Both say: here there is only… Both deny the existence of something, both for the purpose of eluding a confusion.
 
 ### [Ms-121](/ms-121/#89r.3+89v.1) <span class="fac">[89r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-121/89r.webp),[89v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-121/89v.webp)</span>
 
-<span class="series-number">62</span> What I do (here) is not to prove calculations wrong, but to examine what _interest_ they have. I examine, for example, whether one is still warranted in using the word … here. More precisely: I keep calling for such an investigation. I show that there is such an investigation, & what there might be to investigate. Therefore, I must not say: “One must not express oneself in this way,” or “That is absurd,” or “That is uninteresting,” but: “Examine the warrant of this expression in this way”; for one does not yet know whether it is warranted, since one does not yet know its use, merely because one …
+<span class="series-number">62</span> What I do (here) is not to prove calculations wrong, but to examine what _interest_ they have. I examine, for example, whether one is still warranted in using the word … here. More precisely: I keep calling for such an investigation. I show that there is such an investigation, & what there might be to investigate. Therefore, I must not say: “One must not express oneself in this way,” or “That is absurd,” or “That is uninteresting,” but: “Examine the warrant of this expression in this way”; I draw attention to this: One does not yet know whether it is warranted<span class="doubt">,</span> since one does not yet know its use, merely because one …
 
 ### [Ms-121](/ms-121/#91r.2+91v.1+92r.1+92v.1) <span class="fac">[91r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-121/91r.webp),[91v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-121/91v.webp),[92r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-121/92r.webp),[92v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-121/92v.webp)</span>
 

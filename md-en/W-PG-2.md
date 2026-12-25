@@ -1411,7 +1411,7 @@ Put incorrectly, but as one would put it at first, the problem runs: “why can 
 
 <img class="math math-block" src="../math/letter-stroke-series-en.svg" alt="\begin{array}{ccc}\mathrm{A}&amp;\text{and}&amp;\vert\;\vert\\\mathrm{A}\;\mathrm{B}&amp;&amp;\vert\;{\cdot}\;\vert\\\mathrm{A}\;\mathrm{B}\;\mathrm{C}&amp;&amp;\vert\,{\cdot}\,{\cdot}\,\vert\\\text{and so on}&amp;&amp;\text{and so on}\end{array}" style="display:block;width:13.275em;height:5.450em">
 
-clears up the confusion. Everything depends on whether I count with a number series that starts with 0 or with one that starts with 1. It is the same when I count the lengths of rods or the sizes of hats. If I count with tally strokes, I could <span class="doubt">then</span> write them like this: <img class="graphic graphic-inline" src="../graphics/113,42r-1.svg" alt="" style="width:0.100em;height:1.098em;vertical-align:-0.299em">, <img class="graphic graphic-inline" src="../graphics/113,42r-2.svg" alt="" style="width:0.665em;height:1.087em;vertical-align:-0.293em">, <img class="graphic graphic-inline" src="../graphics/113,42r-3.svg" alt="" style="width:1.185em;height:1.123em;vertical-align:-0.312em">, <img class="graphic graphic-inline" src="../graphics/113,42r-4.svg" alt="" style="width:1.353em;height:1.113em;vertical-align:-0.307em"><sup>[Strokes from [Ms-113, 41v–42r](/ms-113/#41r.5+41v.1+42r.1)]</sup>, to show that what matters is the *difference* in direction and that the single stroke corresponds to 0 (i.e. is the beginning).
+clears up the confusion. Everything depends on whether I count with a number series that starts with 0 or with one that starts with 1. It is the same when I count the lengths of rods or the sizes of hats. If I count with tally strokes, I could <span class="doubt">then</span> write them like this: <img class="graphic graphic-inline" src="../graphics/113,42r-1.svg" alt="" style="width:0.100em;height:1.098em;vertical-align:-0.299em">, <img class="graphic graphic-inline" src="../graphics/113,42r-2.svg" alt="" style="width:0.665em;height:1.087em;vertical-align:-0.293em">, <img class="graphic graphic-inline" src="../graphics/113,42r-3.svg" alt="" style="width:1.185em;height:1.123em;vertical-align:-0.312em">, <img class="graphic graphic-inline" src="../graphics/113,42r-4.svg" alt="" style="width:1.353em;height:1.113em;vertical-align:-0.307em">, to show that what matters is the *difference* in direction and that the single stroke corresponds to 0 (i.e. is the beginning).
 
 ### [Ts-213](/ts-213/#579r.2) <span class="fac">[579r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/579r.webp)</span>
 
@@ -2371,7 +2371,7 @@ Now one could represent the results of the divisions in system T by the numbers
 
 ![](../graphics/113,115v-2.svg)
 
-Now imagine someone had divided a line segment AB into 8 parts in system T, then grouped them into the segments a, b, c and asked: is this a division into 3 equal parts.<sup>[Drawing from [Ms-113, 115v](/ms-113/#114v.2+115r.1+115v.1+116r.1)]</sup>
+Now imagine someone had divided a line segment AB into 8 parts in system T, then grouped them into the segments a, b, c and asked: is this a division into 3 equal parts.
 
 ![](../graphics/113,115v-abc.svg)
 

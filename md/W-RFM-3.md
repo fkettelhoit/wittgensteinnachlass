@@ -574,7 +574,7 @@ Ist nicht auch so der Beweis ein Teil einer Institution?
 
 ### [Ms-122](/ms-122/#64v.4+65r.1) <span class="fac">[64v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/64v.webp),[65r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/65r.webp)</span>
 
-Der Beweis ist ein Instrument – aber warum sage ich: “ein Instrument der Sprache“? Ist denn die Rechnung notwendigerweise ein Instrument der Sprache?
+Der Beweis ist ein Instrument – aber warum sage ich: “ein Instrument der Sprache”? Ist denn die Rechnung notwendigerweise ein Instrument der Sprache?
 
 ---
 
@@ -1018,7 +1018,7 @@ Warum nennen wir einen Teil des R'schen Kalküls den der Differentialrechnung en
 
 <span class="series-number">57</span> 26.01.1940
 
-Nun muß klar gesagt werden, daß die Rechnungen im Strichsystem <img class="math math-inline" src="../math/122,110v-1.svg" alt="({S}&#95;{N})" style="width:2.055em;height:0.870em;vertical-align:-0.164em"> normalerweise immer mit denen in der Dezimalnotation übereinstimmen werden. Vielleicht werden wir, um sichere Übereinstimmung zu erzielen, an einem Punkt dazu greifen müssen, die Rechnung mit Strichen von _mehreren_ Leuten rechnen zu lassen. Und das Gleiche werden wir <span class="doubt">bei</span> Rechnungen mit noch höheren Zahlen im Dezimalsystem vornehmen. Aber das zeigt freilich schon: daß nicht die Beweise im Strichsystem die Beweise im Dezimalsystem zwingend machen.
+Nun muß klar gesagt werden, daß die Rechnungen im Strichsystem <img class="math math-inline" src="../math/122,110v-1.svg" alt="({S}&#95;{N})" style="width:2.055em;height:0.870em;vertical-align:-0.164em"> normalerweise immer mit denen in der Dezimalnotation übereinstimmen werden. Vielleicht werden wir, um sichere Übereinstimmung zu erzielen, an einem Punkt dazu greifen müssen, die Rechnung mit Strichen von _mehreren_ Leuten rechnen zu lassen. Und das Gleiche werden wir <span class="doubt">bei</span> Rechnungen mit noch höheren Zahlen im Dezimalsystem vornehmen. Aber das zeigt freilich schon: daß nicht die Beweise im Strichsystem <span class="doubt">–</span> die Beweise im Dezimalsystem zu zwingenden Beweisen machen.
 
 ### [Ms-122](/ms-122/#111r.2+111v.1) <span class="fac">[111r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/111r.webp),[111v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/111v.webp)</span>
 

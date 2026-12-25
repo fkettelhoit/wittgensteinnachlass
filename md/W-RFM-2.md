@@ -312,13 +312,15 @@ Wenn hier das Interesse an dem Satz haftet der ‘bewiesen wurde’, so haftet e
 
 <span class="series-number">60</span> So zu tun, als sei man enttäuscht, nichts Unendliches im Kalkül gefunden zu haben ist <span class="doubt">(freilich) komisch</span>; nicht aber, zu fragen: was ist denn die alltägliche Verwendung des Wortes “unendlich”, die ihm seine Bedeutung für uns gibt, & was ist nun seine Verbindung mit diesen mathematischen Kalkülen?
 
+[Finitism, Behaviourism]{lang="en"}
+
 ### [Ms-121](/ms-121/#89r.2) <span class="fac">[89r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-121/89r.webp)</span>
 
 <span class="series-number">61</span> [Finitism]{lang="en"} & [Behaviourism]{lang="en"} sind ganz ähnliche Richtungen. Beide sagen: hier ist doch nur … Beide leugnen die Existenz von etwas, beide zu dem Zweck, um einer Verwirrung zu entrinnen.
 
 ### [Ms-121](/ms-121/#89r.3+89v.1) <span class="fac">[89r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-121/89r.webp),[89v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-121/89v.webp)</span>
 
-<span class="series-number">62</span> Was ich (hier) tue ist nicht Rechnungen als falsch zu erweisen; sondern das _Interesse_ von Rechnungen einer Prüfung zu unterziehen. Ich prüfe etwa die Berechtigung, hier noch das Wort … zu gebrauchen. Eigentlich aber: ich fordere immer wieder zu so einer Untersuchung auf. Zeige, daß es sie gibt, & was da etwa zu untersuchen ist. Ich darf also nicht sagen: “So darf man sich nicht ausdrücken”, oder “Das ist absurd”, oder “Das ist uninteressant”, sondern: “Prüfe die Berechtigung dieses Ausdrucks in dieser Weise”; denn man kennt seine Berechtigung, weil seine Verwendung, noch nicht, damit, daß man …
+<span class="series-number">62</span> Was ich (hier) tue ist nicht Rechnungen als falsch zu erweisen; sondern das _Interesse_ von Rechnungen einer Prüfung zu unterziehen. Ich prüfe etwa die Berechtigung, hier noch das Wort … zu gebrauchen. Eigentlich aber: ich fordere immer wieder zu so einer Untersuchung auf. Zeige, daß es sie gibt, & was da etwa zu untersuchen ist. Ich darf also nicht sagen: “So darf man sich nicht ausdrücken”, oder “Das ist absurd”, oder “Das ist uninteressant”, sondern: “Prüfe die Berechtigung dieses Ausdrucks in dieser Weise”; ich mache darauf aufmerksam: Man kennt seine Berechtigung<span class="doubt">,</span> weil seine Verwendung, noch nicht, damit, daß man …
 
 ### [Ms-121](/ms-121/#91r.2+91v.1+92r.1+92v.1) <span class="fac">[91r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-121/91r.webp),[91v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-121/91v.webp),[92r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-121/92r.webp),[92v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-121/92v.webp)</span>
 

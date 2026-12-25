@@ -1253,7 +1253,7 @@ Imagine that someone 2000 years ago invented the _form_
 
 ![](../graphics/127,27.svg)
 
-& said that it would one day be the form of an instrument of locomotion. Or perhaps: suppose someone had constructed the complete _mechanism_ of the steam engine, without any idea of how it could be used as a motor.
+& said that it would one day be the form of an instrument of locomotion. Or perhaps: suppose someone had constructed the complete _mechanism_ of the steam engine, without any idea that, & how<span class="doubt">,</span> it was to be used as a motor.
 
 ### [Ms-127](/ms-127/#70.3) <span class="fac">[70\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/70.webp)</span>
 

@@ -4357,7 +4357,7 @@ Thus one might try to represent the course of an experience, as depicted in the 
 
 ![](../graphics/209,130.svg)
 
-The line ␣ is the actual course, insofar as it was observed at all. The lines a, b, c<sup>[cf. [Ms-107, 251](/ms-107/#251.5)]</sup> are attempts at representation based on a larger or smaller portion of the entire body of observations.
+The line ␣ is the actual course, insofar as it was observed at all. The lines a, b, c are attempts at representation based on a larger or smaller portion of the entire body of observations.
 
 ### [Ts-209](/ts-209/#131.1) <span class="fac">[131\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/131.webp)</span>
 
