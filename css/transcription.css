@@ -9,6 +9,11 @@
   margin-right: 0.2em;
 }
 
+/* A reference to another remark beside the number (`1. → 18` in Ts-228). */
+.series-number a {
+  color: inherit;
+}
+
 /* Strikethrough */
 s {
   text-decoration: line-through;

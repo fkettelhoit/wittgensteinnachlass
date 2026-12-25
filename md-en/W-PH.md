@@ -324,7 +324,7 @@ Lichtenberg: “All our philosophy is a correction of linguistic usage, hence th
 
 ### [Ts-213](/ts-213/#422r.4) <span class="fac">[422r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/422r.webp)</span>
 
-[→ ‘joke’, ‘depth’] (The disposition for philosophy lies in the receptivity to receive a strong <span class="doubt">and</span> lasting impression from a fact of grammar.)
+[→ ‘joke’, ‘depth’](/ts-213/#412r.5) (The disposition for philosophy lies in the receptivity to receive a strong <span class="doubt">and</span> lasting impression from a fact of grammar.)
 
 ### [Ts-213](/ts-213/#422r.5+423r.1) <span class="fac">[422r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/422r.webp),[423r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/423r.webp)</span>
 

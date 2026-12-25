@@ -1993,7 +1993,7 @@ Wo Andre weitergehn, dort bleib ich stehn.
 
 ### [Ms-136](/ms-136/#81a.3) <span class="fac">[81a\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-136/81a.webp)</span>
 
-[→ Zum Vorwort.] Mit Widerstreben übergebe ich das Buch der Öffentlichkeit. Die Hände, in die es geraten wird, sind zumeist nicht diejenigen, in denen ich es mir gerne vorstelle. Möge es – das wünsche ich ihm – bald gänzlich von den philosophischen Journalisten vergessen werden, & so vielleicht einer bessern Art von Lesern aufbewahrt bleiben.
+[→ Zum Vorwort.](/ts-227a/#1.3) Mit Widerstreben übergebe ich das Buch der Öffentlichkeit. Die Hände, in die es geraten wird, sind zumeist nicht diejenigen, in denen ich es mir gerne vorstelle. Möge es – das wünsche ich ihm – bald gänzlich von den philosophischen Journalisten vergessen werden, & so vielleicht einer bessern Art von Lesern aufbewahrt bleiben.
 
 ### [Ms-136](/ms-136/#81b.2) <span class="fac">[81b\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-136/81b.webp)</span>
 

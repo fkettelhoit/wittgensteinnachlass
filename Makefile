@@ -13,7 +13,7 @@ COVERS_FLAGS ?=
 # preview the layouts with the language controls hidden.
 ENV ?= staging
 
-.PHONY: all production staging quick serve deploy content check-fonts viz covers epub epub-reading epub-genetic pdf pdf-reading pdf-genetic graphics fix translate verify check check-html check-render check-epub index similar clean
+.PHONY: all production staging quick serve deploy content check-fonts viz covers epub epub-reading epub-genetic pdf pdf-reading pdf-genetic graphics fix translate verify check check-html check-links check-render check-epub index similar clean
 
 # --- Full site builds -------------------------------------------------------
 # Both environments generate the bilingual pages. Production hides the
@@ -118,10 +118,10 @@ translate:
 verify:
 	cd tools/translate && cargo run --release -- verify
 
-# Check HTML, image references, work selections and assembly, and translation quality.
+# Check HTML, links between remarks, image references, work selections and assembly, and translation quality.
 # Exact reviewed pairs replace only the Git staleness check. Missing English remarks
 # are checked within translated documents. Read-only, no LLM, needs full Git history.
-check: check-html
+check: check-html check-links
 	cd tools/translate && cargo run --release -- check
 
 # --- Misc -------------------------------------------------------------------
@@ -142,6 +142,11 @@ check-render:
 # isn't well-formed enough to be copied into the EPUBs' XHTML. Part of `make check`.
 check-html:
 	python3 tools/check_html.py
+
+# Fail the build on a link to a remark that doesn't exist, e.g. a reference to another remark
+# (`[→ 386](/ts-228/#96.5)`). Part of `make check`.
+check-links:
+	python3 tools/check_links.py
 
 # Fail the build on any invalid EPUB. pandoc copies the raw HTML of the sources into the
 # EPUB's XHTML unchecked, so HTML-isms there (unclosed <img>, paragraph-spanning <s>, …)

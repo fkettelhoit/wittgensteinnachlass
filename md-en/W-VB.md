@@ -1993,7 +1993,7 @@ Where others go on, there I stand still.
 
 ### [Ms-136](/ms-136/#81a.3) <span class="fac">[81a\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-136/81a.webp)</span>
 
-[→ For the preface.] With reluctance I hand the book over to the public. The hands into which it will fall are mostly not those in which I would like to see it. May it – this is what I wish for it – soon be completely forgotten by the philosophical journalists, & thus perhaps be preserved for a better kind of reader.
+[→ For the preface.](/ts-227a/#1.3) With reluctance I hand the book over to the public. The hands into which it will fall are mostly not those in which I would like to see it. May it – this is what I wish for it – soon be completely forgotten by the philosophical journalists, & thus perhaps be preserved for a better kind of reader.
 
 ### [Ms-136](/ms-136/#81b.2) <span class="fac">[81b\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-136/81b.webp)</span>
 

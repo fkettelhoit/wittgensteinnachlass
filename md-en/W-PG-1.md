@@ -1293,7 +1293,7 @@ Socrates corrects the pupil who, in answer to the question about the nature of k
 
 ### [Ms-114](/ms-114/#85v.2) <span class="fac">[85v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/85v.webp)</span>
 
-When thinking about language & meaning, we can easily come to think that in philosophy one is not actually talking about words & sentences in the most ordinary sense, but in a sublimated, abstract sense. – As if a particular sentence were not actually what some human being utters, but an ideal entity (the “class of all sentences with the same meaning”, or something similar). But is the chess king, about which the rules of chess speak, also such an ideal thing, an abstract entity? [→ [“Here it is difficult to get one’s head …”]]
+When thinking about language & meaning, we can easily come to think that in philosophy one is not actually talking about words & sentences in the most ordinary sense, but in a sublimated, abstract sense. – As if a particular sentence were not actually what some human being utters, but an ideal entity (the “class of all sentences with the same meaning”, or something similar). But is the chess king, about which the rules of chess speak, also such an ideal thing, an abstract entity? [→ [“Here it is difficult to get one’s head …”]](/ms-115/#49.2+50.1)
 
 _[new line, not paragraph]_
 

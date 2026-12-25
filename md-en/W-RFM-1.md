@@ -12,7 +12,7 @@
 
 <span class="series-number">1</span> We use the expression: “the transitions are determined by the formula ‥‥․”. How is it used? –
 
-We can, for example, talk about how people are brought, through education (training), to use the formula y = x² in such a way that whenever they put in the same number for x, they all calculate the same number for y. Or we can say: “These people are so trained that they all make the same transition at the same stage in response to the command ‘+3’.” We could express this as follows: “The command ‘+3’ completely determines every transition from one number to the next for these people.” (In contrast to other people, who, when given this command, do not know what to do, or who do react to it with assurance, [→ (cf. 189)] but each in a different way.) We can, on the other hand, contrast different types of formulae and the different types of use (different types of training) that go with them. We then _call_ formulae of a certain type (and the corresponding way of using them) “formulae that determine a number y for a given x”, and formulae of another type those “that do not determine the number y for a given x”. (y = x² + 1 would be of the first type, y > x² + 1, y = x² ± 1, y = x² + z would be of the second type.) The sentence “the formula ‥‥․ determines a number y” is then a statement about the form of the formulae, and a sentence like “The formula that I have written down determines y,” or “Here is a formula that determines y”, must now be distinguished from a sentence such as: “The formula y = x² determines the number y for a given x.” The question “Is there a formula written there that determines y?” then means the same as: “Is there a formula of this type or of that type written there?”; but what we are supposed to do with the question: “Is y = x² a formula that determines y for a given x?” – is not immediately clear. One might, for example, ask this question of a pupil in order to test whether he understands the use of the expression “determine”; or it might be a mathematical problem to calculate whether only one variable appears on the right-hand side of the formula, as for example in the case:
+We can, for example, talk about how people are brought, through education (training), to use the formula y = x² in such a way that whenever they put in the same number for x, they all calculate the same number for y. Or we can say: “These people are so trained that they all make the same transition at the same stage in response to the command ‘+3’.” We could express this as follows: “The command ‘+3’ completely determines every transition from one number to the next for these people.” (In contrast to other people, who, when given this command, do not know what to do, or who do react to it with assurance, [→ (cf. 189)](/ts-221a/#188.2+189.1) but each in a different way.) We can, on the other hand, contrast different types of formulae and the different types of use (different types of training) that go with them. We then _call_ formulae of a certain type (and the corresponding way of using them) “formulae that determine a number y for a given x”, and formulae of another type those “that do not determine the number y for a given x”. (y = x² + 1 would be of the first type, y > x² + 1, y = x² ± 1, y = x² + z would be of the second type.) The sentence “the formula ‥‥․ determines a number y” is then a statement about the form of the formulae, and a sentence like “The formula that I have written down determines y,” or “Here is a formula that determines y”, must now be distinguished from a sentence such as: “The formula y = x² determines the number y for a given x.” The question “Is there a formula written there that determines y?” then means the same as: “Is there a formula of this type or of that type written there?”; but what we are supposed to do with the question: “Is y = x² a formula that determines y for a given x?” – is not immediately clear. One might, for example, ask this question of a pupil in order to test whether he understands the use of the expression “determine”; or it might be a mathematical problem to calculate whether only one variable appears on the right-hand side of the formula, as for example in the case:
 
 y = (x² + z)² ‒ z(2x² + z).
 
@@ -86,7 +86,7 @@ How would we come into conflict with the truth if our measuring rules were made 
 
 ### [Ts-222](/ts-222/#15.2) <span class="fac">[15\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/15.webp)</span>
 
-<span class="series-number">13</span> It seems to us that, apart from the _use_ of the word “all”, something else must also have changed if “fa” is no longer to follow from “(x)․fx”; something that is attached to the word itself. Isn’t this like saying: “If this person acted differently, then his character would also have to be different.” Now, in some cases this may mean something, and in some it may not. We say: “the way of acting flows from the character”, and so the use flows from the meaning. [→ See the remark ‘medicine helps’]
+<span class="series-number">13</span> It seems to us that, apart from the _use_ of the word “all”, something else must also have changed if “fa” is no longer to follow from “(x)․fx”; something that is attached to the word itself. Isn’t this like saying: “If this person acted differently, then his character would also have to be different.” Now, in some cases this may mean something, and in some it may not. We say: “the way of acting flows from the character”, and so the use flows from the meaning. [→ See the remark ‘medicine helps’](/ts-221a/#236.3+237.1)
 
 ### [Ts-222](/ts-222/#15.3+16.1) <span class="fac">[15\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/15.webp),[16\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/16.webp)</span>
 
@@ -98,7 +98,7 @@ How would we come into conflict with the truth if our measuring rules were made 
 
 ### [Ts-222](/ts-222/#16.3) <span class="fac">[16\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/16.webp)</span>
 
-<span class="series-number">16</span> The _point_ of the word “all” is that it allows no exception. – Yes, that is the point of its use in our language; but which kinds of use strike us as the ‘point’ depends on the role this use plays in our whole life. [→ See =, ε, is.]
+<span class="series-number">16</span> The _point_ of the word “all” is that it allows no exception. – Yes, that is the point of its use in our language; but which kinds of use strike us as the ‘point’ depends on the role this use plays in our whole life. [→ See =, ε, is.](/ts-221a/#261.3+262.1)
 
 ### [Ts-222](/ts-222/#17.1) <span class="fac">[17\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/17.webp)</span>
 
@@ -136,7 +136,7 @@ This, it is said, entitles us to infer ⊢q from ⊢p⊃q.p. But what does ‘in
 
 ### [Ts-222](/ts-222/#24.1) <span class="fac">[24\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/24.webp)</span>
 
-<span class="series-number">24</span> [→ See p. 171/252] Separate the feelings (gesticulations) of agreement from what you _do_ with the proof! Does it relate to [→ 172: Whoever calculates like that]?
+<span class="series-number">24</span> [→ See p. 171/252](/ts-221a/#170.2) Separate the feelings (gesticulations) of agreement from what you _do_ with the proof! Does it relate to [→ 172: Whoever calculates like that](/ts-221a/#172.2)?
 
 ### [Ts-222](/ts-222/#25.1) <span class="fac">[25\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/25.webp)</span>
 
@@ -376,7 +376,7 @@ B and one like C!” – I too say – that is, I too express myself in such a w
 
 ### [Ts-222](/ts-222/#48.3+49.1) <span class="fac">[48\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/48.webp),[49\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/49.webp)</span>
 
-<span class="series-number">68</span> And so, the drawing [→ 282] also functions as a proof. “Yes, indeed! two parallelograms combine to form this shape!” (This is very similar to when I say: “Yes, really! a curve can consist of straight segments.”) – I wouldn’t have expected it. Yes – not that the parts of this figure produce this figure. That means nothing. – Rather, I am only surprised when I imagine having placed the upper parallelogram on top of the lower one without knowing what to expect, and now seeing this result.
+<span class="series-number">68</span> And so, the drawing [→ 282](/ts-222/#39.3+40.1) also functions as a proof. “Yes, indeed! two parallelograms combine to form this shape!” (This is very similar to when I say: “Yes, really! a curve can consist of straight segments.”) – I wouldn’t have expected it. Yes – not that the parts of this figure produce this figure. That means nothing. – Rather, I am only surprised when I imagine having placed the upper parallelogram on top of the lower one without knowing what to expect, and now seeing this result.
 
 ### [Ts-222](/ts-222/#49.2) <span class="fac">[49\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/49.webp)</span>
 
@@ -384,7 +384,7 @@ B and one like C!” – I too say – that is, I too express myself in such a w
 
 ### [Ts-222](/ts-222/#49.3) <span class="fac">[49\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/49.webp)</span>
 
-<span class="series-number">70</span> For why do I say that that figure [→ 282] convinces me of something, and not that this one does so just as well:
+<span class="series-number">70</span> For why do I say that that figure [→ 282](/ts-222/#39.3+40.1) convinces me of something, and not that this one does so just as well:
 
 ![](../graphics/222,49.svg)
 

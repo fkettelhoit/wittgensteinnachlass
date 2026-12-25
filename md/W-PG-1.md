@@ -1295,7 +1295,7 @@ Sokrates weist den Schüler zurecht, der, auf die Frage nach dem Wesen der Erken
 
 ### [Ms-114](/ms-114/#85v.2) <span class="fac">[85v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/85v.webp)</span>
 
-Wir können leicht, beim Nachdenken über Sprache & Bedeutung, dahin kommen zu denken, man redete in der Philosophie eigentlich nicht von Wörtern & Sätzen im ganz hausbackenen Sinn, sondern in einem sublimierten, abstrakten Sinn. – So als wäre ein bestimmter Satz nicht eigentlich das, was irgend ein Mensch ausspricht, sondern ein Idealwesen (die “Klasse aller gleichbedeutenden Sätze”, oder dergleichen). Aber ist auch der Schachkönig von dem die Schachregeln handeln ein solches Idealding, ein abstraktes Wesen? [→ [“Hier ist es schwer den Kopf …”]]
+Wir können leicht, beim Nachdenken über Sprache & Bedeutung, dahin kommen zu denken, man redete in der Philosophie eigentlich nicht von Wörtern & Sätzen im ganz hausbackenen Sinn, sondern in einem sublimierten, abstrakten Sinn. – So als wäre ein bestimmter Satz nicht eigentlich das, was irgend ein Mensch ausspricht, sondern ein Idealwesen (die “Klasse aller gleichbedeutenden Sätze”, oder dergleichen). Aber ist auch der Schachkönig von dem die Schachregeln handeln ein solches Idealding, ein abstraktes Wesen? [→ [“Hier ist es schwer den Kopf …”]](/ms-115/#49.2+50.1)
 
 _[neue Zeile, nicht Absatz]_
 

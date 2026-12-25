@@ -1,4 +1,5 @@
 use regex::Regex;
+use std::sync::LazyLock;
 
 pub struct CoverData {
     pub title: String,
@@ -106,7 +107,17 @@ fn is_horizontal_rule(line: &str) -> bool {
     !chars.is_empty() && chars.iter().all(|&c| c == '-' || c == '*' || c == '_')
 }
 
+/// The text of the links `[text](url)`, which can have brackets of its own
+/// (`[23v\[2\]](…)`, `[→ [S. 87]](…)`).
+fn without_urls(text: &str) -> String {
+    static LINK: LazyLock<Regex> = LazyLock::new(|| {
+        Regex::new(r"\[((?:\\.|\[[^\[\]]*\]|[^\[\]\\])*)\]\([^)]*\)").unwrap()
+    });
+    LINK.replace_all(text, "$1").into_owned()
+}
+
 fn make_paragraph(text: &str) -> Paragraph {
+    let text = &without_urls(text);
     let question_marks = text.chars().filter(|&c| c == '?').count();
     let periods = text.chars().filter(|&c| c == '.').count();
     let has_bold = text.contains("**");
@@ -136,9 +147,6 @@ fn strip_markup(text: &str) -> String {
     // Remove markdown emphasis markers (simple: single underscores around words)
     let em_re = Regex::new(r"_([^_]+)_").unwrap();
     s = em_re.replace_all(&s, "$1").to_string();
-    // Remove markdown links [text](url)
-    let link_re = Regex::new(r"\[([^\]]*)\]\([^)]*\)").unwrap();
-    s = link_re.replace_all(&s, "$1").to_string();
     // Remove {primary // alternative} variants — keep primary
     let variant_re = Regex::new(r"\{([^/}]*)\s*//[^}]*\}").unwrap();
     s = variant_re.replace_all(&s, "$1").to_string();

@@ -324,7 +324,7 @@ Lichtenberg: “Unsere ganze Philosophie ist Berichtigung des Sprachgebrauchs, a
 
 ### [Ts-213](/ts-213/#422r.4) <span class="fac">[422r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/422r.webp)</span>
 
-[→ Zu ‘Witz’ ‘Tiefe’] (Die Veranlagung zur Philosophie liegt in der Empfänglichkeit, von einer Tatsache der Grammatik einen starken <span class="doubt">und</span> nachhaltigen Eindruck zu empfangen.)
+[→ Zu ‘Witz’ ‘Tiefe’](/ts-213/#412r.5) (Die Veranlagung zur Philosophie liegt in der Empfänglichkeit, von einer Tatsache der Grammatik einen starken <span class="doubt">und</span> nachhaltigen Eindruck zu empfangen.)
 
 ### [Ts-213](/ts-213/#422r.5+423r.1) <span class="fac">[422r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/422r.webp),[423r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/423r.webp)</span>
 

@@ -62,8 +62,9 @@ impl Res {
             // (the parser writes it with `*`, since `_` doesn't work inside a word).
             intraword_pre: Regex::new(r"(\w)\*([^*\s]+)\*").unwrap(),
             intraword_post: Regex::new(r"\*([^*\s]+)\*(\w)").unwrap(),
-            // Markdown link `[text](url)` -> keep the text.
-            md_link: Regex::new(r"\[([^\]]*)\]\([^)]*\)").unwrap(),
+            // Markdown link `[text](url)` -> keep the text, which can have brackets of its own
+            // (`[23v\[2\]](…)`, `[→ [S. 87]](…)`).
+            md_link: Regex::new(r"\[((?:\\.|\[[^\[\]]*\]|[^\[\]\\])*)\]\([^)]*\)").unwrap(),
             // `{primary // alternative}` reading variants -> keep the primary.
             variant: Regex::new(r"\{([^/}]*)\s*//[^}]*\}").unwrap(),
             // `<s …>deleted</s>` strikethrough -> drop entirely (editorially deleted text).
@@ -204,7 +205,8 @@ fn parse_body(lines: &[&str], res: &Res) -> (Option<String>, Option<u64>, Option
         // Capture, then remove, the series-number span so its digits don't leak into content.
         if series.is_none() {
             if let Some(c) = res.series.captures(&s) {
-                series = Some(c[1].trim().to_string());
+                // (It can hold a reference to another remark: `1. [→ 18](/ts-230a/#5.2)`.)
+                series = Some(res.md_link.replace_all(&c[1], "$1").trim().to_string());
             }
         }
         s = res.series.replace_all(&s, "").to_string();
@@ -334,6 +336,15 @@ Nach meinem Tod zu senden
         let (_, remarks) = parse_file(doc, &res).unwrap();
         assert_eq!(remarks[0].series_number.as_deref(), Some("1˙1"));
         assert_eq!(remarks[0].content, "Die Welt ist die Gesamtheit der Tatsachen.");
+    }
+
+    #[test]
+    fn references_to_other_remarks_keep_their_words() {
+        let res = Res::new();
+        let doc = "# Ts-228\n\n### <span class=\"fac\">[5\\[2\\]](https://cdn/webp/Ts-228/5.webp)</span>\n\n<span class=\"series-number\">1. [→ 18](/ts-230a/#5.2)</span> Nun ([→ 77](/ts-228/#21.2)) [→ [S. 87]](/ms-124/#86.2+87.1).\n";
+        let (_, remarks) = parse_file(doc, &res).unwrap();
+        assert_eq!(remarks[0].series_number.as_deref(), Some("1. → 18"));
+        assert_eq!(remarks[0].content, "Nun (→ 77) → [S. 87].");
     }
 
     #[test]

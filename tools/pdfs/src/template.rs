@@ -204,6 +204,13 @@ body {{
   counter-reset: page;
 }}
 
+/* Links, e.g. the references to other remarks, are underlined as on the site. */
+a {{
+  color: inherit;
+  text-decoration: underline 0.05em #bbb;
+  text-underline-offset: 0.2em;
+}}
+
 h1 {{
   font-family: "SangBleu Empire", "TeX Gyre Pagella", serif;
   font-size: 48pt;

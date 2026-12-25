@@ -2998,7 +2998,7 @@ Wenn unser Zahlensystem mit der Zahl unserer Finger zusammenhängt, warum denn n
 
 <span class="series-number">731</span> “Wenn p eintrifft, so trifft q ein” könnte man eine bedingte Vorhersage nennen. D.h.: für den Fall nicht-p mache ich _keine_ Vorhersage. Aber darum wird, was ich sage, durch “nicht-p & nicht-q” auch nicht wahrgemacht. Oder auch _so_: es gibt bedingte Vorhersagen, und “p impliziert q” ist _keine_ solche.
 
-[→ ((Zu Bd. Q. S. 14)).]
+[→ ((Zu Bd. Q. S. 14)).](/ms-136/#13b.4+14a.1)
 
 ### [Ts-232](/ts-232/#772.3) <span class="fac">[772\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/772.webp)</span>
 

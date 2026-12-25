@@ -18,7 +18,8 @@ re!(SERIES_NUMBER, r#"(?s)<span class="series-number">.*?</span>"#);
 // A deletion; an unclosed `<s>` runs to the end of the remark.
 re!(STRIKE, r"(?s)<s>.*?(</s>|\z)");
 re!(TAG, r"<[^>]+>");
-re!(LINK, r"\[([^\]]*)\]\([^)]*\)");
+// The text of a link can have brackets of its own: `[23v\[2\]](…)`, `[→ [S. 87]](…)`.
+re!(LINK, r"\[((?:\\.|\[[^\[\]]*\]|[^\[\]\\])*)\]\([^)]*\)");
 // Dotted abbreviations made of single letters: `d.h.`, `z.B.`, `u.s.w.` → `dh`, `zb`, `usw`.
 re!(ABBREV, r"\b(?:\p{L}\.){2,}");
 re!(INNER_HYPHEN, r"(\p{L})[-‐](\p{L})");
@@ -103,6 +104,12 @@ mod tests {
     #[test]
     fn passages_in_code() {
         assert_eq!(t("Nun [_wieder_ gearbeitet.]{.coded} Nichts."), "nun wieder gearbeitet nichts");
+    }
+
+    #[test]
+    fn references_to_other_remarks() {
+        assert_eq!(t("Nun. ([→ 77](/ts-228/#21.2))"), "nun 77");
+        assert_eq!(t(r"[→ [S. 87]](/ms-124/#86.2+87.1) ↖ [23v\[2\]](/ms-122/#23v.2)"), "s 87 23v 2");
     }
 
     #[test]

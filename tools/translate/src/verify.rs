@@ -147,6 +147,13 @@ fn extract_images(text: &str) -> Vec<String> {
     DRAWING.find_iter(text).map(|m| m.as_str().to_string()).collect()
 }
 
+/// The remarks that the references in a text lead to (`[→ 386](/ts-228/#96.5)`).
+fn extract_references(text: &str) -> Vec<String> {
+    static REFERENCE: LazyLock<Regex> =
+        LazyLock::new(|| Regex::new(r"\]\((/[^)\s]*#[^)\s]*)").unwrap());
+    REFERENCE.captures_iter(text).map(|c| c[1].to_string()).collect()
+}
+
 /// Strip all markup/formatting, leaving only natural language text.
 fn plain_text(text: &str) -> String {
     let text = crate::coded::plain(text);
@@ -154,7 +161,7 @@ fn plain_text(text: &str) -> String {
     let no_html = HTML.replace_all(&no_images, "");
     // Keep the label of an ordinary link, excluding the URL.
     static LINK: LazyLock<Regex> =
-        LazyLock::new(|| Regex::new(r"\[([^\]\n]*)\]\([^)\n]*\)").unwrap());
+        LazyLock::new(|| Regex::new(r"\[((?:\\.|\[[^\[\]\n]*\]|[^\[\]\\\n])*)\]\([^)\n]*\)").unwrap());
     LINK.replace_all(&no_html, "$1")
         .replace('_', "")
         .replace('*', "")
@@ -271,6 +278,19 @@ pub fn verify_remark(
                 de_imgs.len(),
                 en_imgs.len()
             ),
+        });
+    }
+
+    // Structural check — references must lead to the same remarks, in any order
+    let (mut de_refs, mut en_refs) = (extract_references(de_body), extract_references(en_body));
+    de_refs.sort();
+    en_refs.sort();
+    if de_refs != en_refs {
+        issues.push(Issue {
+            file: file_name.to_string(),
+            remark_id: remark_id.to_string(),
+            check: "structure",
+            description: format!("References to other remarks differ: DE {de_refs:?} vs EN {en_refs:?}"),
         });
     }
 
@@ -493,6 +513,22 @@ mod tests {
     fn image_paths_and_formula_labels_are_excluded_from_prose() {
         let body = r#"a![](../graphics/113,37r-circles.svg)b<img class="math" src="../math/a.svg" alt="Schmerzen">[c](https://example.test/)"#;
         assert_eq!(plain_text(body), "a b c");
+        assert_eq!(plain_text("[→ 77](/ts-228/#21.2) [→ [S. 87]](/ms-124/#86.2)"), "→ 77 → [S. 87]");
+    }
+
+    #[test]
+    fn references_lead_to_the_same_remarks_in_both_languages() {
+        let exceptions = WordExceptions { global: HashSet::new(), by_remark: HashMap::new() };
+        let checks = |de: &str, en: &str| {
+            let remark = |text: &str| Remark { heading: String::new(), body: text.to_string() };
+            let mut issues = Vec::new();
+            verify_remark("Ts-230a.md", 0, "24.5", &remark(de), &remark(en), &mut issues, 0, &exceptions);
+            issues.into_iter().map(|issue| issue.check).collect::<Vec<_>>()
+        };
+        let german = "Siehe [→ 77](/ts-228/#21.2).";
+        assert!(checks(german, "See [→ 77](/ts-228/#21.2).").is_empty());
+        assert_eq!(checks(german, "See [→ 77](/ts-228/#21.3)."), ["structure"]);
+        assert_eq!(checks(german, "See [→ 77]."), ["structure"]);
     }
 
     #[test]

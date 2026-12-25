@@ -922,6 +922,10 @@ body.bilingual {
     color: var(--color-text);
   }
 
+  & .en .series-number a {
+    color: inherit;
+  }
+
   /* No room for the margin columns yet: the references run inline, as on narrow screens. */
   @media (width >= 68rem) and (width < 94rem) {
     & section {

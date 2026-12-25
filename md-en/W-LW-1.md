@@ -102,7 +102,7 @@ Remember that the subjunctive has no sense except in a conditional sentence. If 
 
 ### [Ms-137](/ms-137/#78b.5) <span class="fac">[78b\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/78b.webp)</span>
 
-<span class="series-number">22</span> [→ From p. 77<sub>R</sub>] One asks oneself, “What does ‘I am afraid’ actually mean, what am I aiming at (with it)?” And of course no answer comes, or one that is not sufficient. The question is: “In what kind of context does it occur?”
+<span class="series-number">22</span> [→ From p. 77<sub>R</sub>](/ms-137/#77b.6+78a.1) One asks oneself, “What does ‘I am afraid’ actually mean, what am I aiming at (with it)?” And of course no answer comes, or one that is not sufficient. The question is: “In what kind of context does it occur?”
 
 ### [Ms-137](/ms-137/#78b.6+79a.1) <span class="fac">[78b\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/78b.webp),[79a\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/79a.webp)</span>
 
@@ -184,7 +184,7 @@ And do you want to tell me that he doesn’t feel it? How else would he _know_ i
 
 ### [Ms-137](/ms-137/#80b.3) <span class="fac">[80b\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/80b.webp)</span>
 
-<span class="series-number">41</span> [→ Typescript, p. 652] We learn to use the word “thinking” _under certain circumstances_. If the circumstances are different, we do not know how to use it. – But that does not mean that we must be able to describe those circumstances.
+<span class="series-number">41</span> [→ Typescript, p. 652](/ts-232/#651.5+652.1) We learn to use the word “thinking” _under certain circumstances_. If the circumstances are different, we do not know how to use it. – But that does not mean that we must be able to describe those circumstances.
 
 ### [Ms-137](/ms-137/#80b.4) <span class="fac">[80b\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/80b.webp)</span>
 
@@ -274,7 +274,7 @@ It is as if one were posing a question of physics in a book on pure mathematics 
 
 ### [Ms-137](/ms-137/#83a.1) <span class="fac">[83a\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/83a.webp)</span>
 
-<span class="series-number">61</span> [→ Last sentence on p. 82 v.] It is not as if two things were persistently designated with the same word, & one asked: Why does one do this, if they are _really_ different? – The new use consists precisely in the fact that the old expression is used in a new situation; not to designate something else.
+<span class="series-number">61</span> [→ Last sentence on p. 82 v.](/ms-137/#82a.6) It is not as if two things were persistently designated with the same word, & one asked: Why does one do this, if they are _really_ different? – The new use consists precisely in the fact that the old expression is used in a new situation; not to designate something else.
 
 ### [Ms-137](/ms-137/#83a.2) <span class="fac">[83a\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/83a.webp)</span>
 
@@ -300,7 +300,7 @@ But what do I call by that name? – An experience? And which experience? Can I 
 
 <span class="series-number">66</span> 29.10.1948
 
-[→ First sentence on p. 82 r.] Call it a dream!
+[→ First sentence on p. 82 r.](/ms-137/#82b.1) Call it a dream!
 
 ### [Ms-137](/ms-137/#83b.3) <span class="fac">[83b\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/83b.webp)</span>
 
@@ -316,7 +316,7 @@ But what do I call by that name? – An experience? And which experience? Can I 
 
 “Schubert” – It is as if the name were an adjective.
 
-[→ Typescript, bottom of p. 667] One cannot say, “Look at all that ‘_fits_’. For example, the name also fits the bearer.” [→ From typescript, p. 667 v.] An addition would be an extension; & an extension is precisely what is _not_ the case here. For one does not call something a ‘fitting together’ when it is _actually_ no such thing. As if one were merely extending this concept. Rather, there is something like an _illusion_, a reflection. We believe we are seeing what is not there. But it is so only _as it were_. – We know very well that the name “Schubert” stands in no relation of fitting to its bearer & to Schubert’s works; & yet we are under <span class="doubt">compulsion</span> to express ourselves in this way.
+[→ Typescript, bottom of p. 667](/ts-232/#667.4+668.1) One cannot say, “Look at all that ‘_fits_’. For example, the name also fits the bearer.” [→ From typescript, p. 667 v.](/ts-232/#666.6+667.1) An addition would be an extension; & an extension is precisely what is _not_ the case here. For one does not call something a ‘fitting together’ when it is _actually_ no such thing. As if one were merely extending this concept. Rather, there is something like an _illusion_, a reflection. We believe we are seeing what is not there. But it is so only _as it were_. – We know very well that the name “Schubert” stands in no relation of fitting to its bearer & to Schubert’s works; & yet we are under <span class="doubt">compulsion</span> to express ourselves in this way.
 
 ### [Ms-137](/ms-137/#83b.6+84a.1) <span class="fac">[83b\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/83b.webp),[84a\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/84a.webp)</span>
 
@@ -366,7 +366,7 @@ One can, of course, explain: Fitting together & close connectedness in use often
 
 ### [Ms-137](/ms-137/#85a.3) <span class="fac">[85a\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/85a.webp)</span>
 
-<span class="series-number">78</span> [→ From the bottom of p. 82 v.] But then the question remains as to why, in that _game_ of meaning, we also speak of ‘_meaning_’. The question does not belong here (at all). We use the word (<span class="doubt">here</span>) because it bears _that_ meaning. No other word, no other meaning would do for us. The fact has to be accepted.
+<span class="series-number">78</span> [→ From the bottom of p. 82 v.](/ms-137/#82a.6) But then the question remains as to why, in that _game_ of meaning, we also speak of ‘_meaning_’. The question does not belong here (at all). We use the word (<span class="doubt">here</span>) because it bears _that_ meaning. No other word, no other meaning would do for us. The fact has to be accepted.
 
 ### [Ms-137](/ms-137/#85a.4) <span class="fac">[85a\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/85a.webp)</span>
 
@@ -632,7 +632,7 @@ Of course, I could have used a sign customary for this purpose.
 
 ### [Ms-137](/ms-137/#91a.6) <span class="fac">[91a\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/91a.webp)</span>
 
-<span class="series-number">139</span> [→ Typescript, p. 708/4] “_This_ number is the correct continuation of this series.” By means of these words, I could get someone to call this & that the “correct continuation” in the future. What ‘this & that’ is, I can only show by means of examples. – That is to say, I teach him to form a series (basic series) without using an expression for the law of the series, rather as a substrate for the use of algebraic rules or of something akin to them.
+<span class="series-number">139</span> [→ Typescript, p. 708/4](/ts-232/#708.4) “_This_ number is the correct continuation of this series.” By means of these words, I could get someone to call this & that the “correct continuation” in the future. What ‘this & that’ is, I can only show by means of examples. – That is to say, I teach him to form a series (basic series) without using an expression for the law of the series, rather as a substrate for the use of algebraic rules or of something akin to them.
 
 ### [Ms-137](/ms-137/#91b.1) <span class="fac">[91b\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/91b.webp)</span>
 
@@ -814,7 +814,7 @@ But when I utter it on a specific occasion, is it always clear whether I wanted 
 
 <span class="series-number">180</span> 13.11.1948
 
-[→ Typescript, p. 740] Two uses of the report “I see ‥‥” – One language-game: The observer reports what he sees from his post. – The other: The same objects are looked at by several people; one says: “I see a similarity between them”. In the first language-game, the report could, for example, have been “I see two people who are as similar as father & son”. That is a much less complete description than, for example, that provided by an accurate drawing. But someone could give this more complete description & yet not notice the similarity. And another could see that person’s drawing & discover the similarity in it.
+[→ Typescript, p. 740](/ts-232/#739.6+740.1) Two uses of the report “I see ‥‥” – One language-game: The observer reports what he sees from his post. – The other: The same objects are looked at by several people; one says: “I see a similarity between them”. In the first language-game, the report could, for example, have been “I see two people who are as similar as father & son”. That is a much less complete description than, for example, that provided by an accurate drawing. But someone could give this more complete description & yet not notice the similarity. And another could see that person’s drawing & discover the similarity in it.
 
 ### [Ms-137](/ms-137/#96a.2) <span class="fac">[96a\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/96a.webp)</span>
 
@@ -856,7 +856,7 @@ But when I utter it on a specific occasion, is it always clear whether I wanted 
 
 <span class="series-number">190</span> 14.11.1948
 
-[→ Typescript, p. 742] If a lion could speak, we could not understand him.
+[→ Typescript, p. 742](/ts-232/#741.6) If a lion could speak, we could not understand him.
 
 ### [Ms-137](/ms-137/#97a.1) <span class="fac">[97a\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/97a.webp)</span>
 
@@ -900,7 +900,7 @@ Whoever is suspicious of a mathematical result will suspect the _calculation_. B
 
 <span class="series-number">200</span> 16.11.1948
 
-[→ Typescript, p. 750] But how do I know what I would do _if_ …? Perhaps, if I went out into the street & found everything different from anything I had _ever_ seen, I would cheerfully go along with it. And so would behave quite differently from the way I had ever behaved before. And yet there is something important in my remark.
+[→ Typescript, p. 750](/ts-232/#749.3+750.1) But how do I know what I would do _if_ …? Perhaps, if I went out into the street & found everything different from anything I had _ever_ seen, I would cheerfully go along with it. And so would behave quite differently from the way I had ever behaved before. And yet there is something important in my remark.
 
 ### [Ms-137](/ms-137/#97b.6) <span class="fac">[97b\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/97b.webp)</span>
 
@@ -934,7 +934,7 @@ And how could they fail to become conscious of the difference when they complain
 
 ### [Ms-137](/ms-137/#99a.3) <span class="fac">[99a\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/99a.webp)</span>
 
-[→ Typescript, p. 759]
+[→ Typescript, p. 759](/ts-232/#758.5+759.1)
 
 18.11.1948
 
@@ -942,7 +942,7 @@ And how could they fail to become conscious of the difference when they complain
 
 ### [Ms-137](/ms-137/#99a.4) <span class="fac">[99a\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/99a.webp)</span>
 
-<span class="series-number">207</span> [→ Typescript, p. 760] If colours played a different role in the human world than in ours, what would be the consequences for the concepts of colour? This is actually a question of natural science, & I do not want to ask such a question. Rather: what consequences would seem plausible to us? What consequences would not surprise us?
+<span class="series-number">207</span> [→ Typescript, p. 760](/ts-232/#759.7) If colours played a different role in the human world than in ours, what would be the consequences for the concepts of colour? This is actually a question of natural science, & I do not want to ask such a question. Rather: what consequences would seem plausible to us? What consequences would not surprise us?
 
 ### [Ms-137](/ms-137/#99b.1) <span class="fac">[99b\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/99b.webp)</span>
 
@@ -1128,7 +1128,7 @@ Believing that such-and-such a person is not in pain because he does not express
 
 <span class="series-number">252</span> 22.11.1948
 
-[→ Typescript, p. 751] “Could he not have been pretending?” – But couldn’t he merely _imagine_ that he is pretending? (Wouldn’t this be conceivable? & it is the conceivability that matters here.) Pretending is only a special case; only under special circumstances can we interpret behaviour as pretending.
+[→ Typescript, p. 751](/ts-232/#750.5+751.1) “Could he not have been pretending?” – But couldn’t he merely _imagine_ that he is pretending? (Wouldn’t this be conceivable? & it is the conceivability that matters here.) Pretending is only a special case; only under special circumstances can we interpret behaviour as pretending.
 
 ### [Ms-137](/ms-137/#104a.7+104b.1) <span class="fac">[104a\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/104a.webp),[104b\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/104b.webp)</span> [105a\[6\]\*](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/105a.webp "Relocated from here")
 
@@ -1354,13 +1354,13 @@ But now he also compares his language with the primitive language that is learne
 
 <span class="series-number">304</span> And of course, this concept is extremely vague.
 
-[→ _Continued on_ p. 111 v.]
+[→ _Continued on_ p. 111 v.](/ms-137/#111a.2)
 
 ### [Ms-137](/ms-137/#111a.2) <span class="fac">[111a\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/111a.webp)</span>
 
 28.11.1948
 
-[→ Continued from p. 109 v.] But is the primitive function of negation in a report, for example, the same as that of warding something off by a command (“Don’t do that!”)? – What one will call the same function, & what not the same, will depend on human nature. As, of course, will what counts as a primitive need & what does not.
+[→ Continued from p. 109 v.](/ms-137/#109a.2) But is the primitive function of negation in a report, for example, the same as that of warding something off by a command (“Don’t do that!”)? – What one will call the same function, & what not the same, will depend on human nature. As, of course, will what counts as a primitive need & what does not.
 
 ### [Ms-137](/ms-137/#109a.3) <span class="fac">[109a\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/109a.webp)</span>
 
@@ -3004,7 +3004,7 @@ I immediately recognize the 6-sided figures as such. Now I look at them & ask my
 
 ### [Ms-137](/ms-137/#142a.4) <span class="fac">[142a\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/142a.webp)</span>
 
-<span class="series-number">675</span> But wait! Do I ever actually say of the ordinary picture (of a lion) that I see it as a lion? I have never heard that. [→ The remark on p. 733 of the typescript belongs here.]
+<span class="series-number">675</span> But wait! Do I ever actually say of the ordinary picture (of a lion) that I see it as a lion? I have never heard that. [→ The remark on p. 733 of the typescript belongs here.](/ts-232/#732.6)
 
 ### [Ms-137](/ms-137/#142a.5) <span class="fac">[142a\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/142a.webp)</span>
 
@@ -3026,7 +3026,7 @@ I could say of a picture by Picasso that I do not _see_ it as a person. Or of so
 
 ### [Ms-137](/ms-137/#142b.2) <span class="fac">[142b\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/142b.webp)</span>
 
-<span class="series-number">680</span> We do not say of a conventional picture of a person, “I see that as a person.” “I see it as a ‥‥” goes together with ‥‥‥ [→ Typescript, p. 733] (“Goes together” in the technique of the language-game.)
+<span class="series-number">680</span> We do not say of a conventional picture of a person, “I see that as a person.” “I see it as a ‥‥” goes together with ‥‥‥ [→ Typescript, p. 733](/ts-232/#732.6) (“Goes together” in the technique of the language-game.)
 
 ### [Ms-137](/ms-137/#142b.3) <span class="fac">[142b\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/142b.webp)</span>
 
