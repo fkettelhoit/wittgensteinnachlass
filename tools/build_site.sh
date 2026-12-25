@@ -200,6 +200,12 @@ if [ -f "$TITLES_SRC" ]; then
   python3 "$SCRIPT_DIR/sigils_page.py" "$TITLES_SRC" > "$CONTENT_DIR/sigils/_index.md"
 fi
 
+# The marginal mark reference, its occurrence lists, and the per-document
+# placements for Hugo. Keep the outlines out of Hugo's global data table.
+python3 "$SCRIPT_DIR/marginal_marks.py" "$CONTENT_DIR" "$VERSIONS_DIR/marks"
+mkdir -p "$SITE_DIR/assets/marginal-marks"
+rsync -r --checksum --delete "$VERSIONS_DIR/marks/" "$SITE_DIR/assets/marginal-marks/"
+
 # Create the About page at /about
 ABOUT_SRC="$SCRIPT_DIR/../about.md"
 if [ -f "$ABOUT_SRC" ]; then

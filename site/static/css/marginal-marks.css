@@ -1,0 +1,197 @@
+/* The Reading text has one narrow margin. In Genetic the original side
+   belongs to the tracing. Both bilingual views use the German column. */
+body[data-marks] {
+  --mark-margin: 2.2rem;
+  --mark-gap: 0.25rem;
+  --mark-right: 0rem;
+  --red-ink: light-dark(#c8102e, #ff6679);
+  --red-margin: color-mix(in srgb, var(--red-ink) 74%, var(--color-bg));
+
+  &:has(.marks.R) {
+    --mark-right: var(--mark-margin);
+  }
+
+  & main > section > div,
+  & main > section > div > .de {
+    position: relative;
+    overflow-wrap: anywhere;
+    margin-left: var(--mark-extra-left, 0px);
+    margin-right: var(--mark-extra-right, 0px);
+  }
+
+  & main > section > div {
+    margin-left: calc(var(--mark-margin) + var(--mark-extra-left, 0px));
+  }
+
+  /* Keep the first line of the text aligned with the heading and page
+     columns. A table or a displayed image has no first line. */
+  & main > section:has(.mark-anchor:first-child + :is(table, img.math-block, img.math-block-part, img:not([class])))
+    > :is(h3, .fac) {
+    align-self: start;
+  }
+
+  @media (width >= 68rem) {
+    &:not(.bilingual) {
+      --sticky-title-extend: calc(var(--margin-offset) + var(--mark-margin));
+      --max-width: min(44rem, 100vw - 2 * var(--sticky-title-extend) - 3.25rem);
+    }
+
+    &:not(.bilingual) main > section {
+      margin-left: calc(-1 * var(--sticky-title-extend));
+    }
+
+    /* Leave part of the gap between columns clear beside a right-hand mark. */
+    &.bilingual main > section > div > .de {
+      margin-right: calc(var(--mark-right) / 2 + var(--mark-extra-right, 0px));
+    }
+  }
+
+  @media (width >= 94rem) {
+    &.bilingual {
+      --sticky-title-extend: calc(var(--margin-offset) + var(--mark-margin));
+      max-width: min(70rem, 100vw - 2 * var(--sticky-title-extend) - 3.25rem);
+    }
+
+    &.bilingual main > section {
+      margin-left: calc(-1 * var(--sticky-title-extend));
+    }
+  }
+
+  @media (width < 94rem) {
+    &.bilingual main > section > h3 {
+      margin-left: var(--mark-margin);
+    }
+  }
+
+  @media (width < 68rem) {
+    & main > section > h3 {
+      margin-left: var(--mark-margin);
+    }
+
+    & main > section > div {
+      margin-right: calc(var(--mark-right) + var(--mark-extra-right, 0px));
+    }
+  }
+}
+
+.mark-anchor {
+  font: inherit;
+}
+
+/* Keep punctuation beside a display, even when its paragraph is a flex row. */
+.mark-anchor.block-anchor,
+.mark-anchor:has(+ img.math-block),
+p:has(> .post-block-punct, > .pre-block-punct) > .mark-anchor {
+  display: contents;
+}
+
+.marks {
+  position: absolute;
+  display: flex;
+  width: calc(var(--mark-margin) - var(--mark-gap));
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+  user-select: none;
+  color: var(--color-text);
+  font: normal 1.125rem/1 var(--font-body);
+  text-indent: 0;
+  z-index: 2;
+
+  &.L {
+    right: calc(100% + var(--mark-gap));
+  }
+  &.R {
+    left: calc(100% + var(--mark-gap));
+  }
+}
+
+.mark {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+  color: var(--color-text);
+
+  & svg {
+    display: block;
+    pointer-events: none;
+    flex: none;
+  }
+}
+
+/* Genetic preserves the scale of the pen as well as the filled outline. */
+[data-marks="genetic"] .marks {
+  flex-wrap: wrap;
+  min-width: min-content;
+  gap: 0.06rem;
+}
+
+.mark.full svg {
+  max-width: min(8.5em, 24vw);
+}
+
+/* Two rows per normal line. The first symbol is centred on the same
+   baseline whether it is alone or has further signs below it. */
+[data-marks="reading"] .marks {
+  flex-direction: column;
+}
+
+a.mark {
+  pointer-events: auto;
+  width: 100%;
+  height: 1rem;
+  line-height: 1rem;
+  text-decoration: none;
+  white-space: nowrap;
+
+  &:only-child {
+    height: 2rem;
+  }
+
+  &:not(:hover, :focus-visible) {
+    color: var(--color-margin);
+    --red-ink: var(--red-margin);
+  }
+
+  &:is(:hover, :focus-visible) {
+    background: color-mix(in srgb, var(--color-link) 8%, transparent);
+    color: var(--color-link);
+    border-radius: 0.2rem;
+  }
+
+  &:focus-visible {
+    outline: 1px solid var(--color-link);
+    outline-offset: 0;
+  }
+
+  &[data-ink="red"] svg {
+    color: var(--red-ink);
+  }
+
+  &.symbol svg {
+    width: 1.05rem;
+    height: 1.05rem;
+    stroke-width: 3.25;
+  }
+
+  &[href$="#c"] svg {
+    transform: translateX(0.046rem);
+  }
+
+  &:is(.trace, .fragment) svg {
+    max-width: 100%;
+    max-height: 0.9rem;
+  }
+
+  &:is(.trace, .fragment):only-child svg {
+    max-height: 1.75rem;
+  }
+
+  &.detail {
+    font-style: italic;
+    font-size: 0.72rem;
+    text-decoration: underline 1px var(--color-margin);
+    text-underline-offset: 0.14rem;
+  }
+}

@@ -27,6 +27,8 @@ The `md/` directory contains Markdown files for individual documents and publish
 
 The `genetic/` directory contains the **Genetic text** of every document: the same remarks with all readings of Wittgenstein's undecided alternatives and with his revisions (see [Genetic text](#genetic-text)). `md/` is its Reading text, which shows the last state of every revision and one reading of each alternative: the last one without a wavy underline (see [Format reference](#format-reference)). The parser writes both and checks, remark by remark, that the Genetic text gives back the Reading text exactly. `genetic-en/` is the English Genetic text, with the alternatives and revisions of the German, and `md-en/` its Reading text, with the same reading of each alternative as the German. The site shows the Genetic text at `/genetic/<document>/` and both Genetic texts side by side at `/en/genetic/<document>/` (staging only for now). Like the Reading text, the German Genetic text of every document can be downloaded as an EPUB and a PDF (`Ms-101-genetic.epub`, linked from its page), which explain the notation at the start.
 
+The [marginal mark tables](marginal-marks/README.md) supply the symbols in the Reading text, the tracings in the Genetic text and the reference page at `/marginal-marks/`. The website places the marks next to the relevant German wording in each view.
+
 The `graphics/` directory contains SVG drawings and diagrams referenced by the Markdown files.
 
 The `math/` directory contains formulas numbered by document and page. For example, `115,153-1.svg` is the first formula on page 153 of Ms-115. Published works reuse the source files.
@@ -57,7 +59,7 @@ Only `make translate` needs [Ollama](https://ollama.com/) running locally.
 - **`make translate`** applies mechanical fixes first, then translates new and changed remarks into English in `md-en/`.
 - **`make verify`** checks existing translations, including partial files, for structural and language issues. It also checks image files in both editions.
 - **`make check`** checks HTML, links between remarks, translation quality, headings, images and missing or stale remarks in translated documents. It also checks that every work exists in both languages and matches its sources. This read-only CI check needs full Git history.
-- **`make check-render`** checks the built pages for missing local images and rendering errors. Run it after building the site.
+- **`make check-render`** checks the built pages for missing local images and rendering errors. It also checks the placement of marginal marks against the text of each view and verifies the links to the remarks. Run it after building the site.
 
 ## Tools
 

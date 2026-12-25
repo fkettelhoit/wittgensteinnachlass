@@ -3,6 +3,7 @@ fonts/sangbleu/
 
 # Hugo generated
 content/
+assets/marginal-marks/
 # The Nachlass Map, kept between builds (tools/build_site.sh)
 .map-cache/
 public/

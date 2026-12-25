@@ -1,0 +1,37 @@
+{{/* Insert marks after Goldmark has rendered the text. Only the original
+     column is in scope. Keep the existing line flow even at a mid-line mark.
+     Each entry pairs a text selector with all the signs at that position. */}}
+{{ $out := newScratch }}
+{{ $found := 0 }}
+{{ $bilingual := eq .page.Params.layout "bilingual" }}
+{{ range $i, $section := split .c "<section>" }}
+  {{ with findRESubmatch `^<h3 id="([^"]+)"` $section 1 }}
+    {{ $id := index . 0 1 }}
+    {{ with index $.placements $id }}
+      {{ $found = add $found 1 }}
+      {{ $original := index (split (index (split $section "</h3>") 1) `<div class="en"`) 0 }}
+      {{ $de := $original }}
+      {{ range . }}
+        {{ $pattern := index . 0 }}
+        {{ $marks := index . 1 }}
+        {{ if $bilingual }}
+          {{ $marks = replace $marks `href="/genetic/` `href="/en/genetic/` }}
+        {{ end }}
+        {{/* Empty selector: the first paragraph, including a date in clear. */}}
+        {{ $matches := findRESubmatch (default `(<p(?: [^>]*)?>)()` $pattern) $de (cond (eq $pattern "") 1 2) }}
+        {{ if ne (len $matches) 1 }}
+          {{ errorf "Check marginal mark placement in %s#%s (%d matches)" $.page.RelPermalink $id (len $matches) }}
+        {{ else }}
+          {{ $m := index $matches 0 }}
+          {{ $de = replace $de (index $m 0) (print (index $m 1) $marks (index $m 2)) 1 }}
+        {{ end }}
+      {{ end }}
+      {{ $section = replace $section $original $de 1 }}
+    {{ end }}
+  {{ end }}
+  {{ $out.SetInMap "sections" (printf "%06d" $i) $section }}
+{{ end }}
+{{ if ne $found (len .placements) }}
+  {{ errorf "Missing remark for marginal marks on %s" .page.RelPermalink }}
+{{ end }}
+{{ return (delimit ($out.GetSortedMapValues "sections") "<section>" | string) }}

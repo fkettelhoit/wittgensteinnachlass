@@ -43,6 +43,9 @@
   {{ $c = replaceRE `<p>((?:<em>)?\d\d\.\d\d\.\d{4}(?:</em>)?)</p>` `<p class="date">${1}</p>` $c }}
 {{ end }}
 {{ $c = printf "%s</div></section>" $c }}
+{{ with .page.Store.Get "marginal-marks" }}
+  {{ $c = partial "marginal-signs.html" (dict "c" $c "page" $.page "placements" (transform.Unmarshal .)) }}
+{{ end }}
 {{/* Each remark's copy of the title bar's line (partials/sticky-title-line.html), with a
      Reading | Genetic switch leading to the same remark in the other view
      (partials/view-switch.html). Hidden in the heading; style.css lays it over the title

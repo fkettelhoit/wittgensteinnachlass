@@ -852,8 +852,8 @@ section > h3 > .versions a {
   color: var(--color-series-number-fg);
 }
 
-section > div > p:first-child > .series-number:first-child,
-section > div > .de > p:first-child > .series-number:first-child,
+section > div > p:first-child > .series-number:is(:first-child, .mark-anchor:first-child + *),
+section > div > .de > p:first-child > .series-number:is(:first-child, .mark-anchor:first-child + *),
 section > div > .en > p:first-child > .series-number:first-child {
   padding: 0.2em 0.35em 0px 0.35em;
   margin-right: 0.2em;
@@ -1200,7 +1200,7 @@ body.bilingual .bilingual-notes {
 
 /* --- About --- */
 
-/* The works' sigils (/sigils/): the sigil, then the German and English title. */
+/* The works' sigils and the marginal mark reference. */
 .sigils {
   display: grid;
   grid-template-columns: max-content 1fr;
@@ -1242,6 +1242,30 @@ body.bilingual .bilingual-notes {
     background: var(--color-highlight);
     -webkit-box-decoration-break: clone;
     box-decoration-break: clone;
+  }
+}
+
+.about #other:target {
+  background: var(--color-highlight);
+}
+
+.mark-index {
+  grid-template-columns: max-content minmax(0, 1fr);
+
+  & dd {
+    overflow-wrap: anywhere;
+  }
+
+  & dd a {
+    text-underline-offset: 0.18em;
+  }
+
+  @media (width < 38rem) {
+    display: block;
+
+    & dt:not(:first-child) {
+      margin-top: 1.5rem;
+    }
   }
 }
 

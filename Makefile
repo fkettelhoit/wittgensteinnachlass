@@ -133,10 +133,11 @@ similar:
 	cd tools/similar && cargo run --release
 
 
-# Check for missing local images, truncation, mangled formulas and stray <blockquote>
+# Check local images, text, formulas, and the placement and links of marginal marks
 # in site/public after `make quick`, `make production` or `make staging`.
 check-render:
 	python3 tools/verify_render.py
+	python3 tools/check_marginal_marks.py
 
 # Fail the build on raw HTML in md/ or md-en/ that isn't in tools/html-whitelist.txt, or that
 # isn't well-formed enough to be copied into the EPUBs' XHTML. Part of `make check`.

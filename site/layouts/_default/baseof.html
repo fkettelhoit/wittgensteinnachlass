@@ -9,6 +9,16 @@
   {{- $home := or .IsHome (eq .RelPermalink "/en/") }}
   <title>{{ if not $home }}{{ .Title }} – {{ end }}{{ .Site.Title }}</title>
   <link rel="stylesheet" href="/css/style.css">
+  {{- $marks := "" }}
+  {{- if in (slice "Ms" "Ts") .Params.doctype }}
+    {{- $view := cond (or (eq .Params.layout "genetic") .Params.genetic) "genetic" "reading" }}
+    {{- with resources.Get (printf "marginal-marks/%s/%s.json" $view (lower .File.ContentBaseName)) }}
+      {{- $.Store.Set "marginal-marks" . }}
+      {{- $marks = $view }}
+      <link rel="stylesheet" href="/css/marginal-marks.css">
+      <script src="/js/marginal-marks.js" defer></script>
+    {{- end }}
+  {{- end }}
   {{ with resources.Get "css/doc-formats.css" | resources.ExecuteAsTemplate "css/doc-formats.css" . | minify | fingerprint }}<link rel="stylesheet" href="{{ .RelPermalink }}">{{ end }}
   <link rel="icon" type="image/png" sizes="any" href="/favicon.png" media="(prefers-color-scheme: light)">
   <link rel="icon" type="image/png" sizes="any" href="/favicon-dark.png" media="(prefers-color-scheme: dark)">
@@ -16,7 +26,7 @@
 </head>
 {{- /* German/English pages: two columns where there is English (tools/merge_bilingual.py);
   a document with nothing to translate is laid out like its German page. */}}
-<body{{ if eq .Params.layout "bilingual" }}{{ if findRE `<div class="en"` .RawContent 1 }} class="bilingual"{{ else if not (findRE `(?m)^### ` .RawContent 1) }} class="overview"{{ end }}{{ end }}>
+<body{{ with $marks }} data-marks="{{ . }}"{{ end }}{{ if eq .Params.layout "bilingual" }}{{ if findRE `<div class="en"` .RawContent 1 }} class="bilingual"{{ else if not (findRE `(?m)^### ` .RawContent 1) }} class="overview"{{ end }}{{ end }}>
   {{ block "main" . }}{{ end }}
   {{ partial "dark-filters.html" . }}
   <script src="/js/theme.js" defer></script>
