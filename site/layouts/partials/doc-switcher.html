@@ -1,7 +1,7 @@
 {{- /* A document page's switcher, under its title and above its description: the text shown,
-  Reading | Genetic, the one shown with its files where it has any (so far the original
-  Reading text's EPUB and PDF), then Facsimiles; on staging, an interpunct apart (style.css),
-  Original | Original/Translated. Each link keeps the other choice.
+  Reading | Genetic, the one shown with its EPUB and PDF (so far only on the original's
+  pages), then Facsimiles; on staging, an interpunct apart (style.css), Original |
+  Original/Translated. Each link keeps the other choice.
   Context: dict "page" and "translated" (true on a German/English page). Returns an HTML
   string. */ -}}
 {{- $p := .page -}}
@@ -12,7 +12,7 @@
 {{- $genetic := eq (index $views "current") "genetic" -}}
 {{- $dl := partial "downloads.html" $p -}}
 {{- $files := "" -}}
-{{- if and (not $translated) (not $genetic) -}}
+{{- if not $translated -}}
   {{- $files = printf ` (<a href="%s">epub</a>, <a href="%s">pdf</a>)` $dl.epub $dl.pdf -}}
 {{- end -}}
 {{- $text := slice -}}

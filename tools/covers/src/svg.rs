@@ -12,6 +12,11 @@ const TITLE_ROW: usize = 28; // 920px / 33 ≈ 28
 const TITLE_COL: usize = 3;
 const TITLE_LINE_STEP: usize = 4; // 4×35=140px per word line
 
+/// The line below the title on the covers of the Genetic texts.
+pub const GENETIC: &str = "Genetic text";
+const GENETIC_FONT_SIZE: f64 = 72.0;
+const GENETIC_ROWS: usize = 3; // 3×32 = 96px below the title's last line
+
 const BRANDING_FONT_SIZE: f64 = TITLE_FONT_SIZE;
 const BRANDING_ROW: usize = 7; // 240px / 35 ≈ 7
 
@@ -40,10 +45,12 @@ const CIRCLE_STROKE_WIDTH: f64 = 6.0;
 /// Approximate width of a character in SangBleu Empire Bold at title size.
 const CHAR_WIDTH_RATIO: f64 = 0.57;
 
-/// Generate a minimal SVG containing only the text elements and font references.
+/// Generate a minimal SVG containing only the text elements and font references, with
+/// `genetic` also the line for the cover of the Genetic text.
 /// This SVG is meant to be processed by Inkscape's --export-text-to-path.
 pub fn render_text_svg(
     title: &str,
+    genetic: bool,
     font_bold_path: &str,
     font_regular_path: &str,
     embed_font_face: bool,
@@ -91,6 +98,13 @@ pub fn render_text_svg(
         ));
         y += TITLE_LINE_STEP as f64 * CELL;
     }
+    if genetic {
+        let y = y - (TITLE_LINE_STEP - GENETIC_ROWS) as f64 * CELL;
+        svg.push_str(&format!(
+            r#"<g aria-label="{GENETIC}"><text x="{x}" y="{y:.0}" font-family="SangBleu Empire, TeX Gyre Pagella, serif" font-size="{GENETIC_FONT_SIZE}" font-weight="400" fill="{COLOR_HEADING}">{GENETIC}</text></g>
+"#,
+        ));
+    }
 
     // Branding text
     let brand_x = TITLE_COL as f64 * CELL;
@@ -111,15 +125,16 @@ pub fn render_text_svg(
 
 /// Returns (svg_string, paragraphs_placed).
 /// `text_paths` contains pre-rendered <g aria-label="..."><path .../></g> groups
-/// extracted from Inkscape's text-to-path output.
-pub fn render_cover(data: &CoverData, text_paths: &str) -> (String, usize) {
+/// extracted from Inkscape's text-to-path output. The cover of a Genetic text (`genetic`)
+/// has the same circles, which leave room for its line below the title.
+pub fn render_cover(data: &CoverData, text_paths: &str, genetic: bool) -> (String, usize) {
     let mut svg_bg = Circles::default(); // halos (behind everything)
     let mut svg_fg = Circles::default(); // circles
 
     let words = title_lines(&data.title);
 
     // Build title cell occupation map (with fuzzy margin)
-    let title_cells = compute_title_cells(&words);
+    let title_cells = compute_title_cells(&words, genetic);
 
     // Branding area
     let branding_cells = compute_branding_cells(data.subtitle.is_some());
@@ -368,9 +383,19 @@ fn text_cols(text: &str) -> f64 {
         .sum()
 }
 
-/// Compute which grid cells the title text occupies (with margins).
-fn compute_title_cells(words: &[String]) -> HashSet<(usize, usize)> {
+/// Compute which grid cells the title text occupies (with margins), and with `genetic` the
+/// line below it.
+fn compute_title_cells(words: &[String], genetic: bool) -> HashSet<(usize, usize)> {
     let mut cells = HashSet::new();
+    if genetic {
+        let row = TITLE_ROW + words.len() * TITLE_LINE_STEP;
+        let cols = (text_cols(GENETIC) * GENETIC_FONT_SIZE / TITLE_FONT_SIZE).ceil() as usize + 1;
+        for r in row..=row + GENETIC_ROWS {
+            for c in TITLE_COL - 1..=TITLE_COL + cols {
+                cells.insert((r, c));
+            }
+        }
+    }
     for (i, word) in words.iter().enumerate() {
         let row = TITLE_ROW + i * TITLE_LINE_STEP;
         let word_cols = text_cols(word).ceil() as usize + 1;

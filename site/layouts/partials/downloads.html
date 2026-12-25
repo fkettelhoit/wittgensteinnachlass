@@ -1,9 +1,12 @@
 {{/* The page's files: its EPUB and PDF, and for documents with scans the facsimile PDF
-     (works link to scans from their source documents). Context: the page. Returns a dict
+     (works link to scans from their source documents). A Genetic page has the books of the
+     Genetic text (`Ms-101-genetic.epub`). Context: the page. Returns a dict
      (epub, pdf, facsimiles; facsimiles is empty without scans). */}}
 {{ $stem := .File.ContentBaseName }}
+{{ $book := $stem }}
+{{ if eq .Params.layout "genetic" }}{{ $book = printf "%s-genetic" $stem }}{{ end }}
 {{ $fac := "" }}
 {{ if and (ne .Params.doctype "Work") (in .RawContent (printf "/webp/%s/" $stem)) }}
   {{ $fac = printf `https://cdn.wittgensteinnachlass.com/2000px/pdf/%s.pdf` $stem }}
 {{ end }}
-{{ return dict "epub" (printf "/epub/%s.epub" $stem) "pdf" (printf "/pdf/%s.pdf" $stem) "facsimiles" $fac }}
+{{ return dict "epub" (printf "/epub/%s.epub" $book) "pdf" (printf "/pdf/%s.pdf" $book) "facsimiles" $fac }}

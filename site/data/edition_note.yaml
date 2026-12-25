@@ -5,3 +5,5 @@
 # (relative on the site, absolute in the books).
 credit: "Edited by {editors} ({year}{extra})."
 note: "Arranged as in the published edition, but with Wittgenstein’s original text, which differs from the printed book in <a href=\"{about}\">variants, spelling and punctuation</a>."
+# {about} as above. At the start of the Genetic texts' ebooks and pdfs:
+genetic: "This is the Genetic text, with Wittgenstein’s undecided alternatives and his revisions. a/b and ⟦a // b⟧ are alternatives between which he didn’t choose, ⟦a //⟧ one between a wording and nothing. In ⟦a ⤳ b⟧ he replaced a with b, in ⟦a ⤳⟧ he deleted a, in ⟦⤳ b⟧ he added b, and in ⟦a ⤳ b ⤳ a⟧ he tried b and went back to a. <a href=\"{about}\">More on the transcription</a>."

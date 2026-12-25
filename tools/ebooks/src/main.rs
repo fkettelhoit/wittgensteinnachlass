@@ -49,6 +49,10 @@ struct Cli {
     #[arg(long, default_value = "../../css/transcription.css")]
     transcription_css: PathBuf,
 
+    /// Script that marks the notation of the Genetic texts, used with `--input ../../genetic`
+    #[arg(long, default_value = "../genetic_display.py")]
+    genetic_display: PathBuf,
+
     /// Editors of the published works, for the note at the start of a work
     #[arg(long, default_value = "../../site/data/editions.yaml")]
     editions: PathBuf,
@@ -66,6 +70,7 @@ fn main() {
 
     for path in &files {
         let stem = path.file_stem().unwrap().to_string_lossy().to_string();
+        let name = editions::book_name(&stem, &cli.input);
 
         let raw = fs::read_to_string(path).expect("Failed to read markdown file");
 
@@ -101,10 +106,20 @@ fn main() {
         }
 
         // Write prepared markdown to temp file
-        let tmp_md = cli.output.join(format!("_tmp_{}.md", stem));
-        let content = editions::with_note(&prepared.content, &stem, &cli.editions);
+        let tmp_md = cli.output.join(format!("_tmp_{}.md", name));
+        let content = editions::with_note(&prepared.content, &stem, &cli.input, &cli.editions);
         let content = editions::site_links(&content, &stem, &cli.input);
-        let content = prepare::with_title_heading(&content, &prepared.title);
+        let mut content = prepare::with_title_heading(&content, &prepared.title);
+        if editions::is_genetic(&cli.input) {
+            match editions::genetic_display(&content, &cli.genetic_display) {
+                Ok(displayed) => content = displayed,
+                Err(e) => {
+                    eprintln!("  FAILED {}: {}", name, e);
+                    failed += 1;
+                    continue;
+                }
+            }
+        }
         fs::write(&tmp_md, &content).expect("Failed to write temp markdown");
 
         // Convert the cover SVG to PNG. A cover that exists but fails to convert (e.g.
@@ -112,7 +127,7 @@ fn main() {
         // hard failure rather than shipping degraded output. Files with no cover SVG
         // (e.g. browse pages) legitimately have no cover.
         let cover_svg = cli.covers.join(format!("{}.svg", stem));
-        let cover_png = cli.output.join(format!("_tmp_{}_cover.png", stem));
+        let cover_png = cli.output.join(format!("_tmp_{}_cover.png", name));
         let has_cover = if cover_svg.exists() {
             if convert_svg_to_png(&cli.rsvg_convert, &cover_svg, &cover_png) {
                 true
@@ -127,7 +142,7 @@ fn main() {
         };
 
         // Build pandoc command
-        let epub_path = cli.output.join(format!("{}.epub", stem));
+        let epub_path = cli.output.join(format!("{}.epub", name));
         let result = run_pandoc(
             &cli.pandoc,
             &tmp_md,
@@ -135,6 +150,7 @@ fn main() {
             if has_cover { Some(&cover_png) } else { None },
             &cli.input,
             &cli.transcription_css,
+            editions::is_genetic(&cli.input),
         );
 
         // Clean up temp files
@@ -143,11 +159,11 @@ fn main() {
 
         match result {
             Ok(()) => {
-                eprintln!("  {} -> {}", stem, epub_path.display());
+                eprintln!("  {} -> {}", name, epub_path.display());
                 success += 1;
             }
             Err(e) => {
-                eprintln!("  FAILED {}: {}", stem, e);
+                eprintln!("  FAILED {}: {}", name, e);
                 failed += 1;
             }
         }
@@ -192,6 +208,7 @@ fn run_pandoc(
     cover: Option<&PathBuf>,
     resource_path: &PathBuf,
     css: &PathBuf,
+    genetic: bool,
 ) -> Result<(), String> {
     let mut cmd = Command::new(pandoc);
     cmd.arg(editions::PANDOC_READER);
@@ -202,6 +219,11 @@ fn run_pandoc(
 
     if css.exists() {
         cmd.arg(format!("--css={}", css.display()));
+    }
+
+    // The signs of the Genetic texts (⟦ ⟧ ⤳) are missing from the fonts of many readers.
+    if genetic {
+        cmd.args(["--css=notation/notation.css", "--epub-embed-font=notation/notation.otf"]);
     }
 
     if let Some(cover_path) = cover {

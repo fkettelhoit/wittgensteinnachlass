@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Show a Genetic text (output/genetic/) on the site.
+"""Show a Genetic text (output/genetic/) on the site and in the books (tools/editions.rs).
 
 Reads a document body on stdin, writes it to stdout with
   - the notation marks of undecided alternatives (⟦ ⟧, the ` // ` between readings, the
@@ -14,8 +14,8 @@ Reads a document body on stdin, writes it to stdout with
 The marks are recognised as the parser's projection recognises them
 (src/main.rs, `reading_projection`): a ` // ` has a space or bracket on both sides, and
 each reading of a single-word alternative begins and ends with a letter (inside a
-doubt mark or emphasis that covers the whole word). Headings, tags
-and link targets are left alone. The spans exist only in the built page.
+doubt mark or emphasis that covers the whole word). Page references,
+tags and link targets are left alone. The spans exist only in the built page or book.
 """
 
 import re
@@ -27,10 +27,12 @@ WORD = rf"{LETTER}(?:[^\s/⟦⟧<>_*⌞⌟\[\]()]*{LETTER})?"
 # A reading may carry a doubt mark or emphasis over the whole word (`sagt/⌞heißt⌟`).
 READING = rf"(?:_⌞{WORD}⌟_|⌞_{WORD}_⌟|⌞{WORD}⌟|_{WORD}_|{WORD})"
 BARE = re.compile(rf"{READING}(?:/{READING})+")
-PROTECTED = re.compile(r"<[A-Za-z/!][^>]*>|\]\([^)]*\)|^#.*$", re.M)
+# Tags, link targets, and the document's title and page references (a section title, `## `, is
+# Wittgenstein's text).
+PROTECTED = re.compile(r"<[A-Za-z/!][^>]*>|\]\([^)]*\)|^#(?!# ).*$", re.M)
 DOUBT = re.compile(r"⌞(.*?)⌟", re.S)
 # Lines whose Markdown a <span> would break: tables, headings, list items.
-BLOCK = re.compile(r"\||#|- |<(?:table|div)")
+BLOCK = re.compile(r"\||#|- |</?(?:table|div)")
 
 
 def wordlike(c):

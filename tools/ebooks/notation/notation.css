@@ -1,0 +1,11 @@
+/* The Genetic texts' ebooks bring their own signs: ⟦ ⟧ ⤳ are missing from the fonts of many
+   reading systems. notation.otf holds only these and the slash, from TeX Gyre Pagella (see
+   README.md); pandoc puts it in fonts/. */
+@font-face {
+  font-family: "Nachlass Notation";
+  src: url("../fonts/notation.otf");
+}
+
+.gm {
+  font-family: "Nachlass Notation", serif;
+}

@@ -22,6 +22,11 @@ struct Cli {
     #[arg(long, default_value = "../../covers")]
     output: PathBuf,
 
+    /// Directory with the Genetic texts: each document in it gets a second cover, in
+    /// `genetic/` in the output directory, which says so below the title
+    #[arg(long, default_value = "../../genetic")]
+    genetic: PathBuf,
+
     /// Generate cover for a single file (e.g., W-PI.md, Ms-101.md)
     #[arg(long)]
     file: Option<String>,
@@ -120,15 +125,27 @@ fn main() {
 
         // Generate text-only SVG, convert to paths via Inkscape, then combine with circles.
         // A failed conversion yields a cover with no/broken title — fail rather than ship it.
-        let (text_paths, paths_ok) = convert_text_to_paths(&data.title, &font_bold_str, &font_regular_str, &cli.output, !cli.no_font_face);
+        let genetic = !cli.english && cli.genetic.join(format!("{stem}.md")).exists();
+        let (text_paths, paths_ok) = convert_text_to_paths(&data.title, genetic, &font_bold_str, &font_regular_str, &cli.output, !cli.no_font_face);
         if !paths_ok {
             eprintln!("  FAILED {} (title-to-path conversion failed)", stem);
             failed += 1;
             continue;
         }
 
+        if genetic {
+            let dir = cli.output.join("genetic");
+            fs::create_dir_all(&dir).expect("Failed to create output directory");
+            let (cover, _) = svg::render_cover(&data, &text_paths, true);
+            fs::write(dir.join(format!("{stem}.svg")), cover).expect("Failed to write SVG");
+        }
+        // The same paths, without the line that only the Genetic text's cover has.
+        let genetic_line = format!("<g aria-label=\"{}\">", svg::GENETIC);
+        let text_paths: String =
+            text_paths.split_inclusive('\n').filter(|g| !g.starts_with(&genetic_line)).collect();
+
         let total = data.paragraphs.len();
-        let (svg_final, placed) = svg::render_cover(&data, &text_paths);
+        let (svg_final, placed) = svg::render_cover(&data, &text_paths, false);
 
         let out_path = cli.output.join(format!("{}.svg", stem));
         fs::write(&out_path, &svg_final).expect("Failed to write SVG");
@@ -161,8 +178,8 @@ fn main() {
 /// extracted path groups along with a success flag. Success requires both that Inkscape
 /// exited cleanly and that at least one path group was extracted (an empty result means
 /// the title would be missing from the cover).
-fn convert_text_to_paths(title: &str, font_bold: &str, font_regular: &str, output_dir: &PathBuf, embed_font_face: bool) -> (String, bool) {
-    let text_svg = svg::render_text_svg(title, font_bold, font_regular, embed_font_face);
+fn convert_text_to_paths(title: &str, genetic: bool, font_bold: &str, font_regular: &str, output_dir: &PathBuf, embed_font_face: bool) -> (String, bool) {
+    let text_svg = svg::render_text_svg(title, genetic, font_bold, font_regular, embed_font_face);
 
     let tmp_path = output_dir.join("_text_tmp.svg");
     fs::write(&tmp_path, &text_svg).expect("Failed to write temp text SVG");

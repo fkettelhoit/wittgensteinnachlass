@@ -11,6 +11,12 @@ cargo run -- --all
 cargo run -- --file W-PI.md
 ```
 
+The books of the Genetic texts are made from `genetic/`. They are called `Ms-101-genetic.pdf`, say "Genetic text" on the cover and the title page, explain their notation in a note at the start (`site/data/edition_note.yaml`), and show it as the site does (`tools/genetic_display.py`, which needs Python 3).
+
+```sh
+cargo run -- --input ../../genetic --covers ../../covers/genetic --all
+```
+
 For a local English copy, use the `md-en` directory and keep the preview outside the site's download directories. Run `make graphics` at the repository root after changing drawings.
 
 ```sh
@@ -26,6 +32,7 @@ without a scan, and the failure to build if a translated image is missing.
 - `--input` -- markdown directory (default: `../../md`)
 - `--output` -- output directory for PDF files (default: `../../pdf`)
 - `--covers` -- directory with SVG cover images from the covers tool (default: `../../covers`)
+- `--genetic-display` -- script that marks the notation of the Genetic texts (default: `../genetic_display.py`)
 - `--file` -- generate a single PDF
 - `--all` -- generate PDFs for all files
 - `--pandoc` -- path to pandoc binary

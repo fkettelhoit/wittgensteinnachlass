@@ -55,6 +55,10 @@ struct Cli {
     #[arg(long, default_value = "../../css/transcription.css")]
     transcription_css: PathBuf,
 
+    /// Script that marks the notation of the Genetic texts, used with `--input ../../genetic`
+    #[arg(long, default_value = "../genetic_display.py")]
+    genetic_display: PathBuf,
+
     /// Editors of the published works, for the note at the start of a work
     #[arg(long, default_value = "../../site/data/editions.yaml")]
     editions: PathBuf,
@@ -75,11 +79,11 @@ fn main() {
     let html_template = template::build_template();
 
     // Write template to temp file (pandoc needs it on disk)
-    let tmp_template = cli.output.join("_tmp_template.html");
+    let tmp_template = cli.output.join(editions::book_name("_tmp_template", &cli.input) + ".html");
     fs::write(&tmp_template, &html_template).expect("Failed to write template");
 
     // Write CSS to temp file
-    let tmp_css = cli.output.join("_tmp_style.css");
+    let tmp_css = cli.output.join(editions::book_name("_tmp_style", &cli.input) + ".css");
     fs::write(&tmp_css, &css).expect("Failed to write CSS");
 
     let mut success = 0;
@@ -87,6 +91,7 @@ fn main() {
 
     for path in &files {
         let stem = path.file_stem().unwrap().to_string_lossy().to_string();
+        let name = editions::book_name(&stem, &cli.input);
         let raw = fs::read_to_string(path).expect("Failed to read markdown file");
 
         let prepared = if prepare::is_index_file(&raw) {
@@ -147,14 +152,24 @@ fn main() {
         }
 
         // Write prepared markdown to temp file
-        let tmp_md = cli.output.join(format!("_tmp_{}.md", stem));
-        let content = editions::with_note(&prepared.content, &stem, &cli.editions);
+        let tmp_md = cli.output.join(format!("_tmp_{}.md", name));
+        let content = editions::with_note(&prepared.content, &stem, &cli.input, &cli.editions);
         let mut content = editions::site_links(&content, &stem, &cli.input);
         // Pagella draws ᾱ as two glyphs. If WeasyPrint sees it before α,
         // the PDF maps every plain α to empty text on copy. Give it the
         // equivalent decomposed spelling in the temporary input only.
         if content.contains('ᾱ') {
             content = content.replace('ᾱ', "α\u{0304}");
+        }
+        if editions::is_genetic(&cli.input) {
+            match editions::genetic_display(&content, &cli.genetic_display) {
+                Ok(displayed) => content = displayed,
+                Err(e) => {
+                    eprintln!("  FAILED {}: {}", name, e);
+                    failed += 1;
+                    continue;
+                }
+            }
         }
         fs::write(&tmp_md, &content).expect("Failed to write temp markdown");
 
@@ -166,7 +181,7 @@ fn main() {
             None
         };
 
-        let pdf_path = cli.output.join(format!("{}.pdf", stem));
+        let pdf_path = cli.output.join(format!("{}.pdf", name));
         let result = run_pandoc_weasyprint(
             &cli.pandoc,
             &tmp_md,
@@ -175,17 +190,18 @@ fn main() {
             &tmp_css,
             cover_path.as_ref(),
             &cli.input,
+            editions::is_genetic(&cli.input),
         );
 
         let _ = fs::remove_file(&tmp_md);
 
         match result {
             Ok(()) => {
-                eprintln!("  {} -> {}", stem, pdf_path.display());
+                eprintln!("  {} -> {}", name, pdf_path.display());
                 success += 1;
             }
             Err(e) => {
-                eprintln!("  FAILED {}: {}", stem, e);
+                eprintln!("  FAILED {}: {}", name, e);
                 failed += 1;
             }
         }
@@ -225,9 +241,11 @@ fn run_pandoc_weasyprint(
     css: &PathBuf,
     cover: Option<&PathBuf>,
     resource_dir: &PathBuf,
+    genetic: bool,
 ) -> Result<(), String> {
     let mut cmd = Command::new(pandoc);
-    cmd.arg(editions::PANDOC_READER);
+    // The <div>s around the remarks stay as they are, too, for the same reason.
+    cmd.arg(format!("{}-native_divs", editions::PANDOC_READER));
     cmd.arg(input);
     cmd.arg("--pdf-engine=weasyprint");
     cmd.arg(format!("--template={}", template.display()));
@@ -247,6 +265,10 @@ fn run_pandoc_weasyprint(
     if let Some(cover_path) = cover {
         // Pass cover image path as a pandoc variable
         cmd.arg(format!("--variable=cover-image:{}", cover_path.display()));
+    }
+
+    if genetic {
+        cmd.arg("--variable=genetic");
     }
 
     cmd.arg("-o");

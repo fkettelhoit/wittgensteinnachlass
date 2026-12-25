@@ -664,28 +664,16 @@ span.coded {
   box-decoration-break: clone;
 }
 
-/* The Genetic view (layouts/_default/genetic.html): the notation of undecided alternatives
-   (⟦ ⟧, //, the / of single-word alternatives) and revisions (⤳) is set apart from
-   Wittgenstein's text in the translation grey, and so are the words he replaced or deleted
-   (`könnte` in ⟦könnte ⤳ möchte⟧; tools/genetic_display.py). */
+/* The notation and the earlier wordings of the Genetic view (css/transcription.css) in the
+   greys of the current theme. */
 .gm,
 .earlier {
   color: var(--color-translation);
 }
 
-/* These are also struck through, which tells them apart where the text around them is grey
-   too (the English column). The line is lighter than the letters, so that they stay
-   readable. */
 .earlier {
-  text-decoration: line-through;
   -webkit-text-decoration-color: var(--color-margin);
   text-decoration-color: var(--color-margin);
-  text-decoration-thickness: 0.05em;
-}
-
-/* Drawings and formulas can't be struck through. */
-.earlier img {
-  opacity: 0.55;
 }
 
 /* In the English column, already in that grey, the notation is fainter than the text. */

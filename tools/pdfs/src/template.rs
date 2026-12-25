@@ -154,6 +154,17 @@ pub fn build_css(font_dir: &Path, heading_font_dir: &Path, transcription_css: &P
   hyphens: none;
 }}
 
+/* Below the title of a Genetic text. */
+.title-page .text {{
+  font-family: "SangBleu Empire", "TeX Gyre Pagella", serif;
+  font-size: 22pt;
+  font-weight: 400;
+  text-align: left;
+  color: #000;
+  margin: -0.3em 0 1.2em 0;
+  line-height: 1.2;
+}}
+
 .title-page .author-first {{
   font-family: "SangBleu Empire", "TeX Gyre Pagella", serif;
   font-size: 22pt;
@@ -339,6 +350,9 @@ $if(cover-image)$
 $endif$
 <div class="title-page">
 <h1>$title$</h1>
+$if(genetic)$
+<p class="text">Genetic text</p>
+$endif$
 <p class="author-first">Ludwig</p>
 <p class="author-last">Wittgenstein</p>
 </div>

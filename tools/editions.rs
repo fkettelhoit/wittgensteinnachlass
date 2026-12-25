@@ -1,4 +1,5 @@
-//! Book metadata, part links and the editor note of the published works (W-*).
+//! Book metadata, part links, the editor note of the published works (W-*), and what sets
+//! the books of the Genetic texts apart.
 //! The note follows the site: "Edited by … (year).",
 //! a revised edition or later title if there is one, and how the text differs from the
 //! printed book. Shared by the ebooks and pdfs tools
@@ -8,7 +9,9 @@
 
 use regex::{Captures, Regex};
 use std::collections::HashMap;
+use std::io::Write;
 use std::path::Path;
+use std::process::{Command, Stdio};
 use std::sync::LazyLock;
 
 /// The editorial criteria on the site, for {about} in the wording.
@@ -17,10 +20,44 @@ const ABOUT: &str = "https://www.wittgensteinnachlass.com/about/#editorial-crite
 /// The manuscripts use ~ for negation, | for a stroke, and (n) as a quantifier.
 /// Pandoc otherwise turns these into formatting, even reducing "~~p = p" to "p = p".
 /// Preserve literal dots and primes as on the site (see Ms-111 on four dots).
+/// The <span>s stay as they are: read as Pandoc's own (native_spans), the thousands in a
+/// Genetic text take it several gigabytes of memory.
 pub const PANDOC_READER: &str = concat!(
     "--from=markdown-fancy_lists-smart-line_blocks-definition_lists",
-    "-strikeout-subscript-superscript-fenced_code_blocks"
+    "-strikeout-subscript-superscript-fenced_code_blocks-native_spans"
 );
+
+/// Whether the books are made from the Genetic texts (output/genetic/). These say so on the
+/// cover and in the title, and explain their notation at the start.
+pub fn is_genetic(input: &Path) -> bool {
+    input.ends_with("genetic")
+}
+
+/// The name of a document's book without its extension: Ms-101, and Ms-101-genetic for its
+/// Genetic text, so that the two can be kept in the same folder.
+pub fn book_name(stem: &str, input: &Path) -> String {
+    format!("{stem}{}", if is_genetic(input) { "-genetic" } else { "" })
+}
+
+/// Mark the notation and the earlier wordings of a Genetic text as the site does
+/// (tools/genetic_display.py).
+pub fn genetic_display(content: &str, script: &Path) -> Result<String, String> {
+    let failed = |e: &dyn std::fmt::Display| format!("{} failed: {e}", script.display());
+    let mut python = Command::new("python3")
+        .arg(script)
+        .env("PYTHONIOENCODING", "utf-8")
+        .stdin(Stdio::piped())
+        .stdout(Stdio::piped())
+        .spawn()
+        .map_err(|e| failed(&e))?;
+    // The script reads all of its input before it writes.
+    python.stdin.take().unwrap().write_all(content.as_bytes()).map_err(|e| failed(&e))?;
+    let result = python.wait_with_output().map_err(|e| failed(&e))?;
+    if !result.status.success() {
+        return Err(failed(&result.status));
+    }
+    String::from_utf8(result.stdout).map_err(|e| failed(&e))
+}
 
 /// What the classes of a remark's heading say about it.
 #[derive(Clone, Copy, Debug, Default, PartialEq)]
@@ -105,7 +142,8 @@ fn site_root(input: &Path) -> &'static str {
 
 /// Local paths have no host in a downloaded book. Resolve remark links
 /// in prose and PDF margins to the same addresses as render-link.html.
-/// Fragment-only links already contain the final id (including case).
+/// Fragment-only links already contain the final id (including case). They stay within the
+/// text of the book: a Genetic text's lead to its page.
 pub fn site_links(content: &str, stem: &str, input: &Path) -> String {
     static LINK: LazyLock<Regex> = LazyLock::new(|| {
         Regex::new(
@@ -122,6 +160,9 @@ pub fn site_links(content: &str, stem: &str, input: &Path) -> String {
                     .replace('.', "-")
                     .replace('+', "--"),
             ),
+            None if is_genetic(input) => {
+                (format!("genetic/{}", stem.to_ascii_lowercase()), m[3].to_string())
+            }
             None => (stem.to_ascii_lowercase(), m[3].to_string()),
         };
         format!("{}{root}{slug}/#{id}{}", &m[1], &m[4])
@@ -199,6 +240,12 @@ fn parse(yaml: &str) -> HashMap<String, HashMap<String, String>> {
     works
 }
 
+/// The note on the notation at the start of a Genetic text.
+fn genetic_note(editions: &Path) -> Option<String> {
+    let wording = wording(&editions.with_file_name("edition_note.yaml"))?;
+    Some(format!("<p>{}</p>\n\n", wording.get("genetic")?.replace("{about}", ABOUT)))
+}
+
 /// The note's Markdown for a work file (by stem, e.g. "W-RPP-2"), or None for documents.
 /// Like the site, a work uses the longest key that is its stem or a prefix of it
 /// followed by "-" (W-LW-2-MS-169 uses W-LW-2, then W-LW).
@@ -235,8 +282,9 @@ pub fn note(stem: &str, editions: &Path) -> Option<String> {
 }
 
 /// Insert the note at the start of the body of pandoc input (after its YAML front matter).
-pub fn with_note(content: &str, stem: &str, editions: &Path) -> String {
-    let Some(note) = note(stem, editions) else {
+pub fn with_note(content: &str, stem: &str, input: &Path, editions: &Path) -> String {
+    let note = if is_genetic(input) { genetic_note(editions) } else { note(stem, editions) };
+    let Some(note) = note else {
         return content.to_string();
     };
     match content.strip_prefix("---\n").and_then(|rest| rest.find("\n---\n")) {
@@ -320,6 +368,11 @@ mod tests {
             site_links("[page](#29v-4)", "Ms-144", Path::new("md")),
             "[page](https://www.wittgensteinnachlass.com/ms-144/#29v-4)"
         );
+        assert_eq!(
+            site_links("[page](#29v-4) [PI](/w-pi/#ms-142-1.1)", "Ms-144", Path::new("../../genetic")),
+            "[page](https://www.wittgensteinnachlass.com/genetic/ms-144/#29v-4) \
+             [PI](https://www.wittgensteinnachlass.com/w-pi/#ms-142-1-1)"
+        );
     }
 
     #[test]
@@ -327,6 +380,23 @@ mod tests {
         let metadata = |dir: &str| front_matter("Title", "Author", Path::new(dir));
         assert!(metadata("../../md-en/").contains("\nlang: en\n"));
         assert!(metadata("../../md").contains("\nlang: de\n"));
+    }
+
+    #[test]
+    fn a_genetic_text_has_its_own_name_and_explains_its_notation() {
+        let (md, genetic) = (Path::new("../../md"), Path::new("../../genetic"));
+        assert_eq!(book_name("Ms-101", md), "Ms-101");
+        assert_eq!(book_name("Ms-101", genetic), "Ms-101-genetic");
+        let editions = Path::new("../../site/data/editions.yaml");
+        let text = "---\ntitle: \"Ms-101\"\n---\n\nEr ⟦könnte ⤳ möchte⟧.\n";
+        assert_eq!(with_note(text, "Ms-101", md, editions), text);
+        let book = with_note(text, "Ms-101", genetic, editions);
+        assert!(book.contains("⟦a ⤳ b⟧") && book.contains(ABOUT));
+        let book = genetic_display(&book, Path::new("../genetic_display.py")).unwrap();
+        assert!(book.contains(
+            r#"Er <span class="gm">⟦</span><span class="earlier">könnte</span> <span class="gm">⤳</span> möchte<span class="gm">⟧</span>."#
+        ));
+        assert!(genetic_display("", Path::new("missing.py")).is_err());
     }
 
     #[test]

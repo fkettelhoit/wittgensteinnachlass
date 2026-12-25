@@ -47,9 +47,11 @@ target = "static/graphics"
 source = "../math"
 target = "static/math"
 
+# The covers of the Genetic texts are only needed for their books.
 [[module.mounts]]
 source = "../covers"
 target = "static/covers"
+files = ["! genetic/**"]
 
 [[module.mounts]]
 source = "../epub"

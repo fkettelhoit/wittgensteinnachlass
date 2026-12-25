@@ -215,6 +215,10 @@ pub fn prepare(raw: &str, author: &str, input: &Path) -> PreparedMarkdown {
 
     let body = prepare_body(raw);
 
+    // A library lists a document's two books by their titles.
+    if editions::is_genetic(input) {
+        title.push_str(" (Genetic text)");
+    }
     let mut content = editions::front_matter(&title, author, input);
     content.push_str(&body);
 

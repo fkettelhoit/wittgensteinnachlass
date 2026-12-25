@@ -13,7 +13,7 @@ COVERS_FLAGS ?=
 # preview the layouts with the language controls hidden.
 ENV ?= staging
 
-.PHONY: all production staging quick serve deploy content check-fonts viz covers epub pdf graphics fix translate verify check check-html check-render check-epub index similar clean
+.PHONY: all production staging quick serve deploy content check-fonts viz covers epub epub-reading epub-genetic pdf pdf-reading pdf-genetic graphics fix translate verify check check-html check-render check-epub index similar clean
 
 # --- Full site builds -------------------------------------------------------
 # Both environments generate the bilingual pages. Production hides the
@@ -71,7 +71,8 @@ check-fonts:
 viz: similar
 	cd tools/visualize && cargo run --release -- --all --all-docs --all-similar
 
-# Covers (independent, needs only md/)
+# Covers (independent, needs only md/ and genetic/): for each document also one for its
+# Genetic text, in covers/genetic/
 covers:
 	cd tools/covers && cargo run --release -- --all $(COVERS_FLAGS) \
 		--font-bold "$(COVERS_FONT_DIR)/SangBleuEmpire-Bold-WebS.ttf" \
@@ -81,13 +82,24 @@ covers:
 		--font-bold "$(COVERS_FONT_DIR)/SangBleuEmpire-Bold-WebS.ttf" \
 		--font-regular "$(COVERS_FONT_DIR)/SangBleuEmpire-Regular-WebS.ttf"
 
-# EPUBs (needs md/ + covers/)
-epub: covers
+# EPUBs (needs md/, genetic/ + covers/). The books of the Genetic texts stand next to those of
+# the Reading texts: Ms-101.epub, Ms-101-genetic.epub.
+epub: epub-reading epub-genetic
+
+epub-reading: covers
 	cd tools/ebooks && cargo run --release -- --all
 
-# PDFs (needs md/ + covers/)
-pdf: covers
+epub-genetic: covers
+	cd tools/ebooks && cargo run --release -- --all --input ../../genetic --covers ../../covers/genetic
+
+# PDFs (likewise)
+pdf: pdf-reading pdf-genetic
+
+pdf-reading: covers
 	cd tools/pdfs && cargo run --release -- --all
+
+pdf-genetic: covers
+	cd tools/pdfs && cargo run --release -- --all --input ../../genetic --covers ../../covers/genetic
 
 # Graphics processing (manual, not part of default build)
 graphics:

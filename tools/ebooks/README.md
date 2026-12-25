@@ -11,6 +11,12 @@ cargo run -- --all
 cargo run -- --file Ms-116.md
 ```
 
+The books of the Genetic texts are made from `genetic/`. They are called `Ms-101-genetic.epub`, say "Genetic text" on the cover and in the title, explain their notation in a note at the start (`site/data/edition_note.yaml`), and show it as the site does (`tools/genetic_display.py`, which needs Python 3). They also bring a font for the signs ⟦ ⟧ ⤳, which many e-readers lack: `notation/notation.otf`, those signs and the slash from TeX Gyre Pagella ([GUST Font License](https://www.gust.org.pl/fonts/licenses/GUST-FONT-LICENSE.txt)).
+
+```sh
+cargo run -- --input ../../genetic --covers ../../covers/genetic --all
+```
+
 For a local English copy, use the `md-en` directory and keep the preview outside the site's download directories. Run `make graphics` at the repository root after changing drawings.
 
 ```sh
@@ -24,6 +30,7 @@ Run `cargo test -- --include-ignored` with Pandoc installed to check that the ex
 - `--input` -- markdown directory (default: `../../md`)
 - `--output` -- output directory for EPUB files (default: `../../epub`)
 - `--covers` -- directory with SVG cover images from the covers tool (default: `../../covers`)
+- `--genetic-display` -- script that marks the notation of the Genetic texts (default: `../genetic_display.py`)
 - `--file` -- generate a single ebook
 - `--all` -- generate ebooks for all files
 - `--pandoc` -- path to pandoc binary

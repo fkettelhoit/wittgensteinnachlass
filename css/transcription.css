@@ -141,6 +141,30 @@ p:has(img.math-block-part) {
   text-decoration-skip-ink: none;
 }
 
+/* The Genetic text (tools/genetic_display.py): the notation of undecided alternatives
+   (⟦ ⟧, //, the / of single-word alternatives) and revisions (⤳) is set apart from
+   Wittgenstein's text in the site's translation grey (--color-translation), and so are the
+   words he replaced or deleted (`könnte` in ⟦könnte ⤳ möchte⟧). */
+.gm,
+.earlier {
+  color: #777;
+}
+
+/* These are also struck through, which tells them apart where the text around them is grey
+   too (the site's English column, crossed-out remarks in the ebooks). The line is lighter
+   than the letters, so that they stay readable. */
+.earlier {
+  text-decoration: line-through;
+  -webkit-text-decoration-color: #bbb;
+  text-decoration-color: #bbb;
+  text-decoration-thickness: 0.05em;
+}
+
+/* Drawings and formulas can't be struck through. */
+.earlier img {
+  opacity: 0.55;
+}
+
 /* Lists of corresponding expressions and page references can wrap inside
    each cell. Keep a second line beside the same row as its first. */
 table.correspondence-table {
