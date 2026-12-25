@@ -139,7 +139,7 @@ The states of one revision stand in the order in which they were written, as far
 
 ## Attribution
 
-The transcriptions use the remark numbering established by the Bergen Nachlass Edition. The facsimile images linked from the remark headings are provided by the Wren Library at Trinity College Cambridge, the Austrian National Library, and other institutions.
+The transcriptions use the remark numbering established by the Bergen Nachlass Edition. The poems by Pushkin that Wittgenstein copied out in Russian (Ms-166, 43v–47v) were transcribed and translated from the facsimiles. The facsimile images linked from the remark headings are provided by the Wren Library at Trinity College Cambridge, the Austrian National Library, and other institutions.
 
 Most of the drawings and diagrams in the `graphics/` directory come from the [Wittgenstein Nachlass Graphics](https://nachlass-graphics.wittgensteinproject.org/w/index.php/Project:About) project of the Ludwig Wittgenstein Project. These are released under a [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/) license. When reusing these images, please credit the Wittgenstein Nachlass Graphics project and the Ludwig Wittgenstein Project.
 
