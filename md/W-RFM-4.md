@@ -224,7 +224,7 @@ Die R.sche Logik sagt nichts darüber, welcher Art & Verwendung _Sätze_, ich me
 
 ### [Ms-125](/ms-125/#28v.1+29r.1) <span class="fac">[28v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/28v.webp),[29r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/29r.webp)</span>
 
-<span class="series-number">15</span> Man kann sich denken daß Leute eine angewandte Mathematik haben ohne eine reine Mathematik. Sie können z.B. – nehmen wir an – die Bahn berechnen, welche gewisse sich bewegende Körper beschreiben & deren Ort zu einer gegebenen Zeit vorhersagen. Dazu benüutzen sie ein Koordinatensystem, die Gleichungen von Kurven (_eine Form der Beschreibung wirklicher Bewegung_) & die Technik des Rechnens im Dezimalsystem.
+<span class="series-number">15</span> Man kann sich denken daß Leute eine angewandte Mathematik haben ohne eine reine Mathematik. Sie können z.B. – nehmen wir an – die Bahn berechnen, welche gewisse sich bewegende Körper beschreiben & deren Ort zu einer gegebenen Zeit vorhersagen. Dazu benützen sie ein Koordinatensystem, die Gleichungen von Kurven (_eine Form der Beschreibung wirklicher Bewegung_) & die Technik des Rechnens im Dezimalsystem.
 
 Die Idee eines Satzes der reinen Mathematik kann ihnen ganz fremd sein. Diese Leute haben also Regeln denen gemäß sie die betreffenden Zeichen insbesondere z.B. Zahlzeichen transformieren zum Zweck der Voraussage des Eintreffens gewisser <span class="doubt">Ereignisse</span>.
 

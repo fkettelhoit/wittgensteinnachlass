@@ -320,7 +320,7 @@ Wir sind im gewöhnlichen Leben beinahe von lauter unreinen Farben umgeben. Um s
 
 ### [Ms-173](/ms-173/#18v.1) <span class="fac">[18v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/18v.webp)</span> {.crossed}
 
-<span class="series-number">76</span> Runge sagt, es gebe durchsichtige & undurchsichtige Farben. Aber ein Stück grünes Glas wird im einem Bild darum nicht mit einem andern Grün gemalt als grünes Tuch.
+<span class="series-number">76</span> Runge sagt, es gebe durchsichtige & undurchsichtige Farben. Aber ein Stück grünes Glas wird in einem Bild darum nicht mit einem andern Grün gemalt als grünes Tuch.
 
 ### [Ms-173](/ms-173/#18v.2) <span class="fac">[18v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/18v.webp)</span>
 
@@ -634,7 +634,7 @@ Die Göthesche Lehre von der Entstehung des Spektrums ist nicht eine Theorie, ei
 
 ### [Ms-173](/ms-173/#52r.4+52v.1) <span class="fac">[52r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/52r.webp),[52v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/52v.webp)</span> {.crossed}
 
-<span class="series-number">151</span> Warum kann eine visuell einfärbige Ebene im Gesichtsfeld nicht bernsteinfarbig ([amber]{lang="en"}) sein? Dies Farbwort bezieht sich auf ein durchsichtiges Medium; wenn daher ein Maler ein Glas mit bernsteinfarbenem Wein malt, so könnte man etwa die Fläche des Bildes, die es darstellt, ‘bernsteinfarbenem” nennen, aber nicht ein einfärbiges Element dieser Fläche.
+<span class="series-number">151</span> Warum kann eine visuell einfärbige Ebene im Gesichtsfeld nicht bernsteinfarbig ([amber]{lang="en"}) sein? Dies Farbwort bezieht sich auf ein durchsichtiges Medium; wenn daher ein Maler ein Glas mit bernsteinfarbenem Wein malt, so könnte man etwa die Fläche des Bildes, die es darstellt, “bernsteinfarben” nennen, aber nicht ein einfärbiges Element dieser Fläche.
 
 ### [Ms-173](/ms-173/#52v.2) <span class="fac">[52v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/52v.webp)</span> {.crossed}
 
@@ -1176,7 +1176,7 @@ Warum nennt man z.B. ein weißliches Grün oder Rot, “nicht _satt_”? Warum _
 
 ### [Ms-173](/ms-173/#84r.3+84v.1) <span class="fac">[84r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/84r.webp),[84v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/84v.webp)</span> {.crossed}
 
-<span class="series-number">284</span> Ich kann niemand ein Spiel lehren, daß ich selbst nicht erlernen kann. Ein Farbenblinder kann den Normalsehenden nicht den normalen Gebrauch der Farbwörter lehren. Ist das wahr? Er kann ihm das Spiel, den Gebrauch nicht _vorführen_.
+<span class="series-number">284</span> Ich kann niemand ein Spiel lehren, das ich selbst nicht erlernen kann. Ein Farbenblinder kann den Normalsehenden nicht den normalen Gebrauch der Farbwörter lehren. Ist das wahr? Er kann ihm das Spiel, den Gebrauch nicht _vorführen_.
 
 ### [Ms-173](/ms-173/#84v.2) <span class="fac">[84v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/84v.webp)</span> {.crossed}
 

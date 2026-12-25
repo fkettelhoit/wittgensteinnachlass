@@ -310,7 +310,7 @@ Wenn hier das Interesse an dem Satz haftet der ‘bewiesen wurde’, so haftet e
 
 ### [Ms-121](/ms-121/#88v.2+88v.3+88v.4+89r.1) <span class="fac">[88v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-121/88v.webp),[88v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-121/88v.webp),[88v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-121/88v.webp),[89r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-121/89r.webp)</span>
 
-<span class="series-number">60</span> So zu tun, als sei man enttäuscht, nichts Unendliches im Kalkül gefunden zu haben ist (<span class="doubt">freilich) komisch</span>; nicht aber, zu fragen: was ist denn die alltägliche Verwendung des Wortes “unendlich”, die ihm seine Bedeutung für uns gibt, & was ist nun seine Verbindung mit diesen mathematischen Kalkülen?
+<span class="series-number">60</span> So zu tun, als sei man enttäuscht, nichts Unendliches im Kalkül gefunden zu haben ist <span class="doubt">(freilich) komisch</span>; nicht aber, zu fragen: was ist denn die alltägliche Verwendung des Wortes “unendlich”, die ihm seine Bedeutung für uns gibt, & was ist nun seine Verbindung mit diesen mathematischen Kalkülen?
 
 ### [Ms-121](/ms-121/#89r.2) <span class="fac">[89r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-121/89r.webp)</span>
 

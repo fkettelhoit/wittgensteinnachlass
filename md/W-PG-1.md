@@ -1145,7 +1145,7 @@ Lernt das Kind nur sprechen, oder auch denken? Lernt es den Sinn des Multiplizie
 
 ### [Ms-114](/ms-114/#78r.3+78v.1) <span class="fac">[78r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/78r.webp),[78v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/78v.webp)</span>
 
-Ist es, quasi, eine Verunreinigung des Sinnes, daß wir ihn ein einer bestimmten Sprache, mit ihren Zufälligkeiten, ausdrücken, & nicht gleichsam körperlos & rein? Spiele ich eigentlich doch nicht das Schachspiel selbst, da die Figuren auch anders sein könnten?! (Ist ein mathematischer Beweis in der allgemeinen Theorie der Irrationalzahlen darum weniger allgemein oder streng, weil wir ihn mit Bezug auf die Dezimalnotation dieser Zahlen führen? Beeinträchtigt es auch die Strenge & Reinheit des Satzes 25 × 25 = 625, daß er in einem bestimmten Zahlensystem hingeschrieben ist?)
+Ist es, quasi, eine Verunreinigung des Sinnes, daß wir ihn in einer bestimmten Sprache, mit ihren Zufälligkeiten, ausdrücken, & nicht gleichsam körperlos & rein? Spiele ich eigentlich doch nicht das Schachspiel selbst, da die Figuren auch anders sein könnten?! (Ist ein mathematischer Beweis in der allgemeinen Theorie der Irrationalzahlen darum weniger allgemein oder streng, weil wir ihn mit Bezug auf die Dezimalnotation dieser Zahlen führen? Beeinträchtigt es auch die Strenge & Reinheit des Satzes 25 × 25 = 625, daß er in einem bestimmten Zahlensystem hingeschrieben ist?)
 
 ### [Ms-114](/ms-114/#78v.2) <span class="fac">[78v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/78v.webp)</span>
 

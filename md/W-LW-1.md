@@ -688,7 +688,7 @@ Man könnte das so ausdrücken: Es ist nicht so, aber ich _muß_ es glauben.
 
 ### [Ms-137](/ms-137/#92b.4+93a.1) <span class="fac">[92b\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/92b.webp),[93a\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/93a.webp)</span>
 
-<span class="series-number">151</span> Soll ich nun hier sagen, der Gesichts*eindruck*, das Sinnesdatum, der visuelle Gegenstand sei ein anderer? Dieser Begriff scheint hier nicht recht zu passen. Wollte man sich vorstellen, man sähe Ähnlichkeit oder die Verschiedenheit als etwas Bildartiges, so dächte man sie sich etwa im Bild _betont_; so wie man, um Einem zu zeigen, wo die Verschiedenheit zweier Bilder liegt, verschieden ist stark nachziehen kann. Aber wer das Nachgezogene in beiden sieht, bemerkt damit noch nicht die Verschiedenheit der Bilder. Du mußt das Spiel als Ganzes ausschauen, dann siehst Du den Unterschied.
+<span class="series-number">151</span> Soll ich nun hier sagen, der Gesichts*eindruck*, das Sinnesdatum, der visuelle Gegenstand sei ein anderer? Dieser Begriff scheint hier nicht recht zu passen. Wollte man sich vorstellen, man sähe Ähnlichkeit oder die Verschiedenheit als etwas Bildartiges, so dächte man sie sich etwa im Bild _betont_; so wie man, um Einem zu zeigen, wo die Verschiedenheit zweier Bilder liegt, was verschieden ist, stark nachziehen kann. Aber wer das Nachgezogene in beiden sieht, bemerkt damit noch nicht die Verschiedenheit der Bilder. Du mußt das Spiel als Ganzes ausschauen, dann siehst Du den Unterschied.
 
 ### [Ms-137](/ms-137/#93a.2) <span class="fac">[93a\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/93a.webp)</span>
 
@@ -1374,7 +1374,7 @@ Die Worte “die Rose ist rot” sind sinnlos, wenn das Wort “ist” die Bedeu
 
 ### [Ms-137](/ms-137/#109a.5) <span class="fac">[109a\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/109a.webp)</span>
 
-<span class="series-number">307</span> Und dennoch ist es wahr, daß einem der beim Wort “ist” an “gleich” denkt der Sinn jenes Satzes im Geist zu zerfallen scheint. Ähnlich wie wenn jemand beim Ausrufe Ei, ei! an zwei Eier dächte. – Man könnte Einem sagen: Wenn Du den Ausruf “Ei, ei!” ausdrucksvoll sprechen willst, darf er Dich nicht an ein Ei erinnern!
+<span class="series-number">307</span> Und dennoch ist es wahr, daß Einem der beim Wort “ist” an “gleich” denkt der Sinn jenes Satzes im Geist zu zerfallen scheint. Ähnlich wie wenn jemand beim Ausrufe Ei, ei! an zwei Eier dächte. – Man könnte Einem sagen: Wenn Du den Ausruf “Ei, ei!” ausdrucksvoll sprechen willst, darf er Dich nicht an ein Ei erinnern!
 
 ### [Ms-137](/ms-137/#109b.1) <span class="fac">[109b\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/109b.webp)</span>
 
@@ -1536,7 +1536,7 @@ Was macht dies Bild zu _seinem_ Portrait? – Es ist im Katalog als das bezeichn
 
 ### [Ms-137](/ms-137/#112b.6) <span class="fac">[112b\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/112b.webp)</span>
 
-<span class="series-number">346</span> “[‘ne’ & ‘non’]{lang="fr"}” hat in allen diesen Fällen genau die gleiche Bedeutung.” Das könnte man z.B. sagen, wenn von den Leuten selbst die Worte in diesen Fällen wie Synonyme _behandelt_ werden. (Und wir wissen wie das ausschaut.) – Es könnte aber auch sein, daß der Stamm sie zwar nicht wie Synonyme behandelt, sie nicht ‘_vermischt_’, & sie für uns dennoch Synonyme wären.
+<span class="series-number">346</span> “[‘ne’ & ‘non’]{lang="fr"} hat in allen diesen Fällen genau die gleiche Bedeutung.” Das könnte man z.B. sagen, wenn von den Leuten selbst die Worte in diesen Fällen wie Synonyme _behandelt_ werden. (Und wir wissen wie das ausschaut.) – Es könnte aber auch sein, daß der Stamm sie zwar nicht wie Synonyme behandelt, sie nicht ‘_vermischt_’, & sie für uns dennoch Synonyme wären.
 
 ### [Ms-137](/ms-137/#113a.4) <span class="fac">[113a\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/113a.webp)</span>
 
@@ -3174,7 +3174,7 @@ Von einem beliebigen Schriftzeichen – diesem etwa <img class="math math-inline
 
 ### [Ms-138](/ms-138/#3b.2) <span class="fac">[3b\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-138/3b.webp)</span>
 
-<span class="series-number">715</span> Was geschah da? Zuerst blickte ich das Gesicht mit einem eigentümlichen Ausdruck in meinem an, & hätte mich jemand gefragt “Warum schaust Du ihn so interessiert an?”, so hätte ich geantwortet “Weil er _so_ seinem Vater ähnlich sieht”. Vielleicht spricht er zu mir & ich gebe gar nicht recht auf das acht, was er sagt, weil ich nur an diese Ähnlichkeit denke. – Das ist etwa was mir auf die Frage, was da geschah”, einfällt.
+<span class="series-number">715</span> Was geschah da? Zuerst blickte ich das Gesicht mit einem eigentümlichen Ausdruck in meinem an, & hätte mich jemand gefragt “Warum schaust Du ihn so interessiert an?”, so hätte ich geantwortet “Weil er _so_ seinem Vater ähnlich sieht”. Vielleicht spricht er zu mir & ich gebe gar nicht recht auf das acht, was er sagt, weil ich nur an diese Ähnlichkeit denke. – Das ist etwa was mir auf die Frage, “was da geschah”, einfällt.
 
 ### [Ms-138](/ms-138/#3b.3) <span class="fac">[3b\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-138/3b.webp)</span>
 
@@ -3468,7 +3468,7 @@ Es erhebt sich nun die Frage: Könnte es Menschen geben, die nicht das als das z
 
 ### [Ms-138](/ms-138/#10b.2) <span class="fac">[10b\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-138/10b.webp)</span>
 
-<span class="series-number">781</span> Der Aspektblinde soll die Aspekte A nicht wechseln sehen. Soll er aber nicht erkennen, daß das Doppelkreuz ein schwarzes Kreuz enthält?? Soll er also die Aufgabe “Zeig mir unter diesen Figuren solche, die ein schwarzes Kreuz enthalten” nicht bewältigen können? Nein; er soll nur nicht sagen: “Jetzt ist es ein schwarzes Kreuz auf weißem Grund!”
+<span class="series-number">781</span> Der Aspektblinde soll die Aspekte A nicht wechseln sehen. Soll er aber nicht erkennen, daß das Doppelkreuz ein schwarzes Kreuz enthält? Soll er also die Aufgabe “Zeig mir unter diesen Figuren solche, die ein schwarzes Kreuz enthalten” nicht bewältigen können? Nein; er soll nur nicht sagen: “Jetzt ist es ein schwarzes Kreuz auf weißem Grund!”
 
 ### [Ms-138](/ms-138/#10b.3) <span class="fac">[10b\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-138/10b.webp)</span>
 
@@ -3758,7 +3758,7 @@ James will eigentlich sagen: “Was für ein merkwürdiges Erlebnis! Das Wort is
 
 ### [Ms-138](/ms-138/#17a.4+17b.1) <span class="fac">[17a\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-138/17a.webp),[17b\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-138/17b.webp)</span>
 
-<span class="series-number">843</span> Es gibt hier, wie in vielen verwandten Fällen, was man das Erlebnis eines _Keimes_ nennen kann: eine Vorstellung, Empfindung, die dann nach & nach zur vollen Erklärung _heranwächst_. Und man möchte sagen, es sei ein _logischer_ Keim, einer, der sich mit _logischer_ Notwendigkeit so auswachsen mußte. Mir fällt bei irgendeinem Anlaß der & der Mensch ein. Wie geschah es? – Ich sah ein Bild vor mir, etwa bloß graue Haare – dann sagte ich, ich sehe den N. vor mir (aber dieser Name kann auch noch vielen Menschen angehören) – aber ich erkläre, ich meine _den_ N., welcher … etc.– Und ferner habe ich den Namen nicht von dem Vorstellungsbild _abgelesen_, & ich habe ihn auch nicht nachträglich so & so _gedeutet_; denn auf die Frage, ob ist erst später gewußt oder entschieden hätte, wem die grauen Haare & der Name N. gehören, verneine ich's & sage, ich hätte es von Anfang an gewußt. Aber wissen ist kein Erlebnis. – “Ich habe es von Anfang an gewußt” heißt eigentlich nur: Ich habe den Namen vom Bild nicht abgelesen, denn ich habe mir z.B. nicht überlegt “Wessen Haare sind das, wer schaut so aus!” – noch sagte ich mir “Der Name ‘N’ soll einmal für _diesen_ Menschen stehn”. Man könnte sagen, ich wurde immer expliziter. Aber woher nun die Idee vom logischen Keim? D.h. eigentlich: Woher die Idee “Es war alles schon im Anfang da & im ersten Erlebnis enthalten”? Hat es nicht einen ähnlichen Grund wie James's Behauptung, der Gedanke sei schon zu Anfang des Satzes fertig? Dies behandelt die Absicht als ein Erlebnis.
+<span class="series-number">843</span> Es gibt hier, wie in vielen verwandten Fällen, was man das Erlebnis eines _Keimes_ nennen kann: eine Vorstellung, Empfindung, die dann nach & nach zur vollen Erklärung _heranwächst_. Und man möchte sagen, es sei ein _logischer_ Keim, einer, der sich mit _logischer_ Notwendigkeit so auswachsen mußte. Mir fällt bei irgendeinem Anlaß der & der Mensch ein. Wie geschah es? – Ich sah ein Bild vor mir, etwa bloß graue Haare – dann sagte ich, ich sehe den N. vor mir (aber dieser Name kann auch noch vielen Menschen angehören) – aber ich erkläre, ich meine _den_ N., welcher … etc.– Und ferner habe ich den Namen nicht von dem Vorstellungsbild _abgelesen_, & ich habe ihn auch nicht nachträglich so & so _gedeutet_; denn auf die Frage, ob ich erst später gewußt oder entschieden hätte, wem die grauen Haare & der Name N. gehören, verneine ich's & sage, ich hätte es von Anfang an gewußt. Aber wissen ist kein Erlebnis. – “Ich habe es von Anfang an gewußt” heißt eigentlich nur: Ich habe den Namen vom Bild nicht abgelesen, denn ich habe mir z.B. nicht überlegt “Wessen Haare sind das, wer schaut so aus?” – noch sagte ich mir “Der Name ‘N’ soll einmal für _diesen_ Menschen stehn”. Man könnte sagen, ich wurde immer expliziter. Aber woher nun die Idee vom logischen Keim? D.h. eigentlich: Woher die Idee “Es war alles schon im Anfang da & im ersten Erlebnis enthalten”? Hat es nicht einen ähnlichen Grund wie James's Behauptung, der Gedanke sei schon zu Anfang des Satzes fertig? Dies behandelt die Absicht als ein Erlebnis.
 
 ### [Ms-138](/ms-138/#17b.2) <span class="fac">[17b\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-138/17b.webp)</span>
 
@@ -3926,7 +3926,7 @@ Es ließe sich auch denken, daß Menschen bewußt im Kehlkopf rechneten, wie sie
 
 ### [Ms-138](/ms-138/#21a.2) <span class="fac">[21a\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-138/21a.webp)</span>
 
-<span class="series-number">880</span> Daß das, was der Andre innerlich redet, mir verborgen ist, es sei denn, er teile es mir mit, liegt im _Begriff_ innerliches Reden’. Nur ist “verborgen” hier das falsche Wort; denn ist es mir verborgen, so sollte es ihm selbst offenbar sein, er müßte es _wissen_. Aber er ‘weiß’ es nicht, es gibt nur für ihn meinen Zweifel nicht.
+<span class="series-number">880</span> Daß das, was der Andre innerlich redet, mir verborgen ist, es sei denn, er teile es mir mit, liegt im _Begriff_ ‘innerliches Reden’. Nur ist “verborgen” hier das falsche Wort; denn ist es mir verborgen, so sollte es ihm selbst offenbar sein, er müßte es _wissen_. Aber er ‘weiß’ es nicht, es gibt nur für ihn meinen Zweifel nicht.
 
 ### [Ms-138](/ms-138/#21a.3) <span class="fac">[21a\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-138/21a.webp)</span>
 

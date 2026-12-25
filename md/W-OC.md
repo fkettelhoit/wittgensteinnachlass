@@ -896,7 +896,7 @@ Manches scheint uns festzustehen & es scheidet aus dem Verkehr aus. Es wird sozu
 
 ### [Ms-175](/ms-175/#7v.2) <span class="fac">[7v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/7v.webp)</span>
 
-<span class="series-number">214</span> Was hindert mich anzunehmen daß dieser Tisch, wenn ihn niemand betrachtet, entweder verschwindet, oder seine Form & Farbe verändert, & nur wieder jemand wenn ihn ansieht, in seinen alten Zustand zurückkehrt? – “Wer wird aber auch so etwas annehmen!” – möchte man sagen.
+<span class="series-number">214</span> Was hindert mich anzunehmen daß dieser Tisch, wenn ihn niemand betrachtet, entweder verschwindet, oder seine Form & Farbe verändert, & nur wenn ihn wieder jemand ansieht, in seinen alten Zustand zurückkehrt? – “Wer wird aber auch so etwas annehmen!” – möchte man sagen.
 
 ### [Ms-175](/ms-175/#7v.3+8r.1) <span class="fac">[7v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/7v.webp),[8r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/8r.webp)</span>
 

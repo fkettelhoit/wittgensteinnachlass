@@ -310,7 +310,7 @@ If the interest here is attached to the sentence that ‘was proved’, then it 
 
 ### [Ms-121](/ms-121/#88v.2+88v.3+88v.4+89r.1) <span class="fac">[88v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-121/88v.webp),[88v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-121/88v.webp),[88v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-121/88v.webp),[89r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-121/89r.webp)</span>
 
-<span class="series-number">60</span> To pretend to be disappointed at not having found anything infinite in the calculus is (<span class="doubt">of course) strange</span>; but it is not strange to inquire: which is the everyday use of the word “infinite” that gives it its meaning for us, & what is its relationship with these mathematical calculi?
+<span class="series-number">60</span> To pretend to be disappointed at not having found anything infinite in the calculus is <span class="doubt">(of course) strange</span>; but it is not strange to inquire: which is the everyday use of the word “infinite” that gives it its meaning for us, & what is its relationship with these mathematical calculi?
 
 ### [Ms-121](/ms-121/#89r.2) <span class="fac">[89r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-121/89r.webp)</span>
 

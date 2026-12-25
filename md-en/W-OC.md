@@ -896,7 +896,7 @@ Some things seem to us to stand fast & they drop out of circulation. They are, a
 
 ### [Ms-175](/ms-175/#7v.2) <span class="fac">[7v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/7v.webp)</span>
 
-<span class="series-number">214</span> What prevents me from assuming that this table, when no one is looking at it, either disappears or changes its shape & colour, & only returns to its old state when someone looks at it? – “Who would even assume such a thing!” – one might say.
+<span class="series-number">214</span> What prevents me from assuming that this table, when no one is looking at it, either disappears or changes its shape & colour, & only returns to its old state when someone looks at it again? – “Who would even assume such a thing!” – one might say.
 
 ### [Ms-175](/ms-175/#7v.3+8r.1) <span class="fac">[7v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/7v.webp),[8r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/8r.webp)</span>
 
