@@ -392,11 +392,11 @@ Setzen wir in diesem Argument statt des Wortes “vorstellen” etwa das Wort �
 
 ### [Ts-233a](/ts-233a/#18.6) <span class="fac">[18\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233a/18.webp)</span>
 
-<span class="series-number">85</span> Man sagt wohl überhaupt kaum, man habe etwas seit gestern “ununterbrochen” geglaubt, verstanden, beabsichtigt. Eine Unterbrechung des Glaubens wäre eine Zeit des Unglaubens, nicht z.B. die Abwendung der Aufmerksamkeit von dem Geglaubten, z.B. der Schlaf. (Unterschied zwischen ‘knowing’ und ‘being aware of’.)
+<span class="series-number">85</span> Man sagt wohl überhaupt kaum, man habe etwas seit gestern “ununterbrochen” geglaubt, verstanden, beabsichtigt. Eine Unterbrechung des Glaubens wäre eine Zeit des Unglaubens, nicht z.B. die Abwendung der Aufmerksamkeit von dem Geglaubten, z.B. der Schlaf. (Unterschied zwischen ‘[knowing]{lang="en"}’ und ‘[being aware of]{lang="en"}’.)
 
 ### [Ts-233a](/ts-233a/#20.8) <span class="fac">[20\[8\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233a/20.webp)</span>
 
-(Unterschied zwischen ‘knowing’ und ‘being aware of’.)
+(Unterschied zwischen ‘[knowing]{lang="en"}’ und ‘[being aware]{lang="en"} of’.)
 
 ### [Ts-233a](/ts-233a/#19.1) <span class="fac">[19\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233a/19.webp)</span>
 
@@ -909,7 +909,7 @@ U.s.w.. (Wer nicht versteht, warum wir über diese Dinge reden, muß, was wir sa
 
 ### [Ts-233a](/ts-233a/#42.3) <span class="fac">[42\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233a/42.webp)</span> {.crossed}
 
-<span class="series-number">203</span> Man könnte sagen: Ich hätte keinen Eindruck von dem Zimmer als Ganzes, könnte ich nicht meinen Blick schnell in ihm dahin und dorthin schweifen lassen und mich nicht frei in ihm herumbewegen. (Stream of thought.) Aber nun ist die Frage wie manifestiert es sich, daß ich von ihm als Ganzes einen Eindruck habe? Z.B.: In der Selbstverständlichkeit, mit der ich mich in ihm zurechtfinde; in der Abwesenheit des Suchens, Zweifelns und der Verwunderung. darin, daß ich es nützlich & notwendig finde, mich immer wieder des Begriffs ‘mein Zimmer’ zu bedienen, im Gegensatz zu seinen Wänden, Ecken, etc.
+<span class="series-number">203</span> Man könnte sagen: Ich hätte keinen Eindruck von dem Zimmer als Ganzes, könnte ich nicht meinen Blick schnell in ihm dahin und dorthin schweifen lassen und mich nicht frei in ihm herumbewegen. ([Stream of thought]{lang="en"}.) Aber nun ist die Frage wie manifestiert es sich, daß ich von ihm als Ganzes einen Eindruck habe? Z.B.: In der Selbstverständlichkeit, mit der ich mich in ihm zurechtfinde; in der Abwesenheit des Suchens, Zweifelns und der Verwunderung. darin, daß ich es nützlich & notwendig finde, mich immer wieder des Begriffs ‘mein Zimmer’ zu bedienen, im Gegensatz zu seinen Wänden, Ecken, etc.
 
 ### [Ts-233a](/ts-233a/#42.4) <span class="fac">[42\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233a/42.webp)</span> {.crossed}
 
@@ -931,7 +931,7 @@ U.s.w.. (Wer nicht versteht, warum wir über diese Dinge reden, muß, was wir sa
 
 <span class="series-number">208</span> Überlegen wir uns was man über ein Phänomen, wie dieses, sagt:
 
-Die Figur <img class="math math-inline math-drawing" src="../math/233a,43-1.svg" alt="Ŧ (F with its mirror image)" style="width:0.777em;height:0.720em;vertical-align:-0.020em"> einmal als ein F, einmal als das Spiegelbild eines F sehen. Ich will fragen: Worin besteht es, die Figur einmal so, einmal anders sehen? – Sehe ich wirklich jedesmal etwas anderes? oder _deute_ ich nur, was ich sehe, auf verschiedene Weise? – Ich bin geneigt, das erste zu sagen. _Aber warum?_ Nun, Deuten ist eine Handlung. Es kann z.B. darin bestehen, daß Einer sagt “Das soll ein F sein”, oder daß er's nicht sagt, aber das Zeichen beim Kopieren durch ein F ersetzt; oder sich überlegt: “Was mag das wohl sein? Es wird ein F sein, das dem Schreiber mißglückt ist.” – Sehen ist keine Handlung, sondern ein Zustand. (Grammatische Bemerkung.) Und wenn ich die Figur nie anders als F gelesen, mir nie überlegt habe, was es wohl sein mag, so wird man sagen, ich _sehe_ sie als F, wenn man nämlich weiß, daß es sich auch anders sehen läßt. “Deuten” würde ich es nennen, wenn ich sagte: “Das soll gewiß ein ‘F’ sein; der Schreiber schreibt alle seine ‘F’ so.” Wie ist man denn überhaupt zu dem Begriff des Dies als das sehen’ gekommen? Bei welcher Gelegenheit wird er gebildet, ist für ihn ein Bedarf? (Sehr häufig in der Kunst.) Dort z.B., wo es sich um ein Phrasieren durchs Aug oder Ohr handelt. Wir sagen “Du mußt diese Takte als Einleitung hören”, “Du mußt nach dieser Tonart hin hören, “Wenn man diese Figur einmal als … gesehen hat, ist es schwer, sie anders zu sehen”, “ich höre das französische ‘ne … pas’ als zweiteilige Verneinung, aber nicht als ‘nicht einmal ein Schritt’”, etc. etc. Ist es nun ein wirkliches Sehen oder Hören? Nun: so nennen wir es; mit diesen Worten reagieren wir in bestimmten Situationen. Und _auf_ diese Worte reagieren wir wieder durch bestimmte Handlungen.
+Die Figur <img class="math math-inline math-drawing" src="../math/233a,43-1.svg" alt="Ŧ (F with its mirror image)" style="width:0.777em;height:0.720em;vertical-align:-0.020em"> einmal als ein F, einmal als das Spiegelbild eines F sehen. Ich will fragen: Worin besteht es, die Figur einmal so, einmal anders sehen? – Sehe ich wirklich jedesmal etwas anderes? oder _deute_ ich nur, was ich sehe, auf verschiedene Weise? – Ich bin geneigt, das erste zu sagen. _Aber warum?_ Nun, Deuten ist eine Handlung. Es kann z.B. darin bestehen, daß Einer sagt “Das soll ein F sein”, oder daß er's nicht sagt, aber das Zeichen beim Kopieren durch ein F ersetzt; oder sich überlegt: “Was mag das wohl sein? Es wird ein F sein, das dem Schreiber mißglückt ist.” – Sehen ist keine Handlung, sondern ein Zustand. (Grammatische Bemerkung.) Und wenn ich die Figur nie anders als F gelesen, mir nie überlegt habe, was es wohl sein mag, so wird man sagen, ich _sehe_ sie als F, wenn man nämlich weiß, daß es sich auch anders sehen läßt. “Deuten” würde ich es nennen, wenn ich sagte: “Das soll gewiß ein ‘F’ sein; der Schreiber schreibt alle seine ‘F’ so.” Wie ist man denn überhaupt zu dem Begriff des Dies als das sehen’ gekommen? Bei welcher Gelegenheit wird er gebildet, ist für ihn ein Bedarf? (Sehr häufig in der Kunst.) Dort z.B., wo es sich um ein Phrasieren durchs Aug oder Ohr handelt. Wir sagen “Du mußt diese Takte als Einleitung hören”, “Du mußt nach dieser Tonart hin hören, “Wenn man diese Figur einmal als … gesehen hat, ist es schwer, sie anders zu sehen”, “ich höre das französische ‘[ne … pas]{lang="fr"}’ als zweiteilige Verneinung, aber nicht als ‘nicht einmal ein Schritt’”, etc. etc. Ist es nun ein wirkliches Sehen oder Hören? Nun: so nennen wir es; mit diesen Worten reagieren wir in bestimmten Situationen. Und _auf_ diese Worte reagieren wir wieder durch bestimmte Handlungen.
 
 ### [Ts-233a](/ts-233a/#44.2) <span class="fac">[44\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233a/44.webp)</span> {.crossed}
 
@@ -1155,7 +1155,7 @@ Wie man ein Gesicht besser sehen lernt, wenn man es zeichnet.
 
 ### [Ts-233a](/ts-233a/#54.8) <span class="fac">[54\[8\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233a/54.webp)</span>
 
-<span class="series-number">262</span> “Ich kann doch nicht in den Gedanken, durch Worte, eine Voraussicht erschleichen von etwas, was ich _nicht kenne_. (Nihil est in intellectu …) Als könnte ich in den Gedanken gleichsam von hinten herum kommen, und einen Blick von etwas erhaschen, was von vorn zu sehen unmöglich ist.”
+<span class="series-number">262</span> “Ich kann doch nicht in den Gedanken, durch Worte, eine Voraussicht erschleichen von etwas, was ich _nicht kenne_. ([Nihil est in intellectu]{lang="la"} …) Als könnte ich in den Gedanken gleichsam von hinten herum kommen, und einen Blick von etwas erhaschen, was von vorn zu sehen unmöglich ist.”
 
 ### [Ts-233a](/ts-233a/#54.9) <span class="fac">[54\[9\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233a/54.webp)</span>
 
@@ -1203,7 +1203,7 @@ Wie man ein Gesicht besser sehen lernt, wenn man es zeichnet.
 
 ### [Ts-233a](/ts-233a/#56.2) <span class="fac">[56\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233a/56.webp)</span>
 
-<span class="series-number">273</span> Hardy: “That ‘the finite cannot understand the infinite’ should surely be a theological and not a mathematical war cry.” Es ist wahr, dieser Ausdruck ist ungeschickt. Aber was Leute damit sagen wollen, ist: “Es muß hier doch mit rechten Dingen zugehen! Woher dieser Sprung vom Endlichen zum Unendlichen? Und so ganz unsinnig ist die Ausdrucksweise auch nicht – nur ist das ‘Endliche’, was das Unendliche nicht soll denken können, nicht ‘der Mensch’, oder ‘unser Verstand’, sondern der Kalkül. Und _**wie**_ dieser das ‘Unendliche’ denkt, dies ist wohl einer Untersuchung wert. Und die ist zu vergleichen der genauen Untersuchung und Klärung der Geschäftsgebarung eines Unternehmens durch einen Chartered Accountant. Das Ziel ist eine übersichtliche vergleichende Darstellung aller Anwendungen, Illustrationen, Auffassungen, des Kalküls. Die vollkommene Übersicht über alles, was Unklarheit schaffen kann. Und diese Übersicht muß sich auf ein weites Gebiet erstrecken, denn die Wurzeln unserer Ideen reichen weit. – “Das Endliche kann nicht das Unendliche verstehen” heißt hier: _So_ kann es nicht zugehen, wie ihr es, in charakteristischer Oberflächlichkeit, darstellt. Der Gedanke kann gleichsam _fliegen,_ er braucht nicht zu gehen. Du verstehst, d.h. übersiehst, deine Transaktionen nicht, und projizierst, quasi, dein Unverständnis in die Idee eines Mediums, in dem das Erstaunlichste möglich ist.
+<span class="series-number">273</span> [Hardy: “That ‘the finite cannot understand the infinite’ should surely be a theological and not a mathematical war cry.”]{lang="en"} Es ist wahr, dieser Ausdruck ist ungeschickt. Aber was Leute damit sagen wollen, ist: “Es muß hier doch mit rechten Dingen zugehen! Woher dieser Sprung vom Endlichen zum Unendlichen? Und so ganz unsinnig ist die Ausdrucksweise auch nicht – nur ist das ‘Endliche’, was das Unendliche nicht soll denken können, nicht ‘der Mensch’, oder ‘unser Verstand’, sondern der Kalkül. Und _**wie**_ dieser das ‘Unendliche’ denkt, dies ist wohl einer Untersuchung wert. Und die ist zu vergleichen der genauen Untersuchung und Klärung der Geschäftsgebarung eines Unternehmens durch einen [Chartered Accountant]{lang="en"}. Das Ziel ist eine übersichtliche vergleichende Darstellung aller Anwendungen, Illustrationen, Auffassungen, des Kalküls. Die vollkommene Übersicht über alles, was Unklarheit schaffen kann. Und diese Übersicht muß sich auf ein weites Gebiet erstrecken, denn die Wurzeln unserer Ideen reichen weit. – “Das Endliche kann nicht das Unendliche verstehen” heißt hier: _So_ kann es nicht zugehen, wie ihr es, in charakteristischer Oberflächlichkeit, darstellt. Der Gedanke kann gleichsam _fliegen,_ er braucht nicht zu gehen. Du verstehst, d.h. übersiehst, deine Transaktionen nicht, und projizierst, quasi, dein Unverständnis in die Idee eines Mediums, in dem das Erstaunlichste möglich ist.
 
 ### [Ts-233a](/ts-233a/#57.1) <span class="fac">[57\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233a/57.webp)</span>
 
@@ -1867,7 +1867,7 @@ Verschieden. – Aber es ist dann doch, als ob sein Wort nicht _dasselbe bezeich
 
 ### [Ts-233b](/ts-233b/#13.4) <span class="fac">[13\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233b/13.webp)</span>
 
-<span class="series-number">436</span> “Verifying by inspection” ist ein gänzlich irreführender Ausdruck. Er sagt nämlich, daß zuerst ein Vorgang, die Inspektion, geschieht, und die wäre mit dem Schauen durch ein Mikroskop vergleichbar, oder mit dem Vorgang des Umwendens des Kopfes _um etwas zu sehen._ Und, daß dann das Sehen notwendig erfolge. Man könnte von “sehen durch umwenden” oder “sehen durch schauen” reden. Aber dann ist eben das Umwenden (oder Schauen) ein dem Sehen externer Vorgang, der uns (<span class="doubt">daher</span>) nur praktisch interessiert. Was man sagen möchte ist: “sehen durch sehen”.
+<span class="series-number">436</span> “[Verifying by inspection]{lang="en"}” ist ein gänzlich irreführender Ausdruck. Er sagt nämlich, daß zuerst ein Vorgang, die Inspektion, geschieht, und die wäre mit dem Schauen durch ein Mikroskop vergleichbar, oder mit dem Vorgang des Umwendens des Kopfes _um etwas zu sehen._ Und, daß dann das Sehen notwendig erfolge. Man könnte von “sehen durch umwenden” oder “sehen durch schauen” reden. Aber dann ist eben das Umwenden (oder Schauen) ein dem Sehen externer Vorgang, der uns (<span class="doubt">daher</span>) nur praktisch interessiert. Was man sagen möchte ist: “sehen durch sehen”.
 
 ### [Ts-233b](/ts-233b/#14.2) <span class="fac">[14\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233b/14.webp)</span> {.crossed}
 
@@ -1953,13 +1953,13 @@ Ausdehnung eines Begriffs in einer _Theorie_ (z.B. ‘Wunschtraum’).
 
 ### [Ts-233b](/ts-233b/#19.4) <span class="fac">[19\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233b/19.webp)</span>
 
-<span class="series-number">456</span> Manche Philosophen (oder wie man sie nennen soll) leiden an dem, was man “loss of problems”, “Problemverlust” nennen kann. Es scheint ihnen dann alles ganz einfach und es scheinen keine tiefen Probleme mehr zu existieren, die Welt wird weit und flach und verliert jede Tiefe; und was sie schreiben wird unendlich seicht und trivial. Russell und H.G. Wells haben dieses Leiden.
+<span class="series-number">456</span> Manche Philosophen (oder wie man sie nennen soll) leiden an dem, was man “[loss of problems]{lang="en"}”, “Problemverlust” nennen kann. Es scheint ihnen dann alles ganz einfach und es scheinen keine tiefen Probleme mehr zu existieren, die Welt wird weit und flach und verliert jede Tiefe; und was sie schreiben wird unendlich seicht und trivial. Russell und H.G. Wells haben dieses Leiden.
 
 ### [Ts-233b](/ts-233b/#20.1) <span class="fac">[20\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233b/20.webp)</span>
 
 <span class="series-number">457</span> _(Vorwort)_
 
-…quia plus loquitur inquisitio quam inventio … (Augustinus)
+…[quia plus loquitur inquisitio quam inventio]{lang="la"} … (Augustinus)
 
 ### [Ts-233b](/ts-233b/#20.2) <span class="fac">[20\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233b/20.webp)</span>
 
@@ -2825,7 +2825,7 @@ Die Sprachspiele die diese Begriffe verwenden sind grundverschieden, – haben k
 
 ### [Ts-233b](/ts-233b/#56.5) <span class="fac">[56\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233b/56.webp)</span>
 
-<span class="series-number">668</span> Die Bedeutung eines Wortes vergessen – sich wieder an sie erinnern. Was für Vorgänge gibt es da? An was erinnert man sich, was fällt einem da ein, wenn man sich wieder daran erinnert, was das englische Wort “perhaps” bedeutet.
+<span class="series-number">668</span> Die Bedeutung eines Wortes vergessen – sich wieder an sie erinnern. Was für Vorgänge gibt es da? An was erinnert man sich, was fällt einem da ein, wenn man sich wieder daran erinnert, was das englische Wort “[perhaps]{lang="en"}” bedeutet.
 
 ### [Ts-233b](/ts-233b/#56.7) <span class="fac">[56\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-233b/56.webp)</span>
 

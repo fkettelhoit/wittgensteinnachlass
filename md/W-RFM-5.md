@@ -366,7 +366,7 @@ Wie, wenn den Kindern beigebracht wird, die Erde sei eine unendliche Ebene; oder
 
 ### [Ms-126](/ms-126/#78.1) <span class="fac">[78\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/78.webp)</span>
 
-‘Wir werden ein Ende nicht in Betracht ziehen’. (We won't bother about an end.)
+‘Wir werden ein Ende nicht in Betracht ziehen’. ([We won't bother about an end.]{lang="en"})
 
 ### [Ms-126](/ms-126/#78.2) <span class="fac">[78\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/78.webp)</span>
 
@@ -830,7 +830,7 @@ Oder wie, wenn man die Stätigkeit als Eigenschaft des Zeichens “x² + y² = z
 
 ### [Ms-127](/ms-127/#37.2+38.1) <span class="fac">[37\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/37.webp),[38\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/38.webp)</span>
 
-Es wird bei jener Prüfung der Gleichung etwas vorgenommen was mit gewissen Extensionen zusammenhängt. Aber nicht als handelte es sich da um eine Extension, die der Gleichung selbst irgendwie äquivalent wäre. Es wird nur auf gewisse Extensionen sozusagen, angespielt. – Nicht die Extension ist hier das Eigentliche, das nur faute de mieux intensional beschrieben wird; sondern die _Intension_ wird beschrieben – oder dargestellt – vermittels gewisser Extensionen, die sich da & dort aus ihr ergeben.
+Es wird bei jener Prüfung der Gleichung etwas vorgenommen was mit gewissen Extensionen zusammenhängt. Aber nicht als handelte es sich da um eine Extension, die der Gleichung selbst irgendwie äquivalent wäre. Es wird nur auf gewisse Extensionen sozusagen, angespielt. – Nicht die Extension ist hier das Eigentliche, das nur [faute de mieux]{lang="fr"} intensional beschrieben wird; sondern die _Intension_ wird beschrieben – oder dargestellt – vermittels gewisser Extensionen, die sich da & dort aus ihr ergeben.
 
 ### [Ms-127](/ms-127/#38.2+39.1) <span class="fac">[38\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/38.webp),[39\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/39.webp)</span>
 

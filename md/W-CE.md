@@ -290,75 +290,75 @@ Wann nennen wir zwei Körper gleich schwer? Wenn wir sie gewogen haben, oder nur
 
 “Aber der Körper hatte doch zu jeder Zeit irgend _ein_ Gewicht, also war doch die Antwort die richtige: wir _wüßten_ nicht wann er es geändert habe.” – Und wie, wenn wir sagten, ein Körper habe gar kein Gewicht, außer dann wenn es sich irgendwie zeigt, oder, er habe kein _bestimmtes_ Gewicht, außer wenn es gemessen wird? Könnten wir nicht auch dieses Spiel spielen? Denke, wir verkaufen ein Material ‘nach dem Gewicht’ & das Herkommen ist so: Wir wägen das Material alle fünf Minuten & berechnen dann den Preis nach dem Resultat der letzten Wägung. Oder ein anderes Herkommen: Wir berechnen den Preis auf diese Weise nur wenn das Gewicht bei der Wägung nach dem Kauf das gleiche ist, hat es sich dann geändert, so berechnen wir den Preis nach dem arithmetischen Mittel der beiden Gewichte. Welche Art der Preisbestimmung ist die richtigere? – (Wenn sich der Preis einer Ware von gestern auf heute geändert hat, _wann_ hat er sich geändert? Wie hoch stand er um 12 Uhr Mitternacht, als niemand kaufte?) Resultat: Die Verbindung der Ausdrücke: “der Körper hat jetzt das Gewicht …”, “der Körper wiegt jetzt ungefähr …”, “ich weiß nicht, wieviel er jetzt wiegt”, mit den Ergebnissen der Wägung ist keine ganz einfache, hängt von diversen Umständen ab, wir können uns leicht verschiedene Rollen denken, die die Wägung in den Verrichtungen des Lebens spielen könnten & also verschiedene Rollen für die Ausdrücke die das Wägespiel begleiten. Und das Gleiche gilt von der Rolle des Wortes “passen” in <span class="doubt">unsern Sprachspielen</span>.
 
-### [Ms-159](/ms-159/#9v.1) <span class="fac">[9v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-159/9v.webp)</span>
+### [Ms-159](/ms-159/#9v.1) <span class="fac">[9v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-159/9v.webp)</span> {lang="en"}
 
 “Immediately aware”
 
-### [Ms-159](/ms-159/#9v.2) <span class="fac">[9v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-159/9v.webp)</span>
+### [Ms-159](/ms-159/#9v.2) <span class="fac">[9v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-159/9v.webp)</span> {lang="en"}
 
 “I'm immediately aware of that which I can't be wrong about”.
 
-### [Ms-159](/ms-159/#9v.3) <span class="fac">[9v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-159/9v.webp)</span>
+### [Ms-159](/ms-159/#9v.3) <span class="fac">[9v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-159/9v.webp)</span> {lang="en"}
 
 “I'm not sure whether a man went into this room, but I am sure that it seemed to me that one did, that I saw that image.”
 
-### [Ms-159](/ms-159/#9v.4+10r.1+10v.1) <span class="fac">[9v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-159/9v.webp),[10r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-159/10r.webp),[10v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-159/10v.webp)</span>
+### [Ms-159](/ms-159/#9v.4+10r.1+10v.1) <span class="fac">[9v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-159/9v.webp),[10r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-159/10r.webp),[10v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-159/10v.webp)</span> {lang="en"}
 
 If I painted my impression instead of just describing it in words, I could now point to my picture & say: “I'm sure that _this_ was what I saw”. (Of course the “I'm sure” is really superfluous.) But further: I have painted, portrayed my impression – but have I portrayed, projected it correctly? All justifications you might try to give are idle wheels they don't drive anything. – Now this is why the expression “immediate awareness” or “knowledge” are in this sort of case misleading. The proposition is not unquestionable because it rests so securely on something but there is no question of its resting on anything. To say that we are _certain_ that we have this impression is like saying the earth rests on something that is firm in itself.
 
-### [Ms-159](/ms-159/#10v.2+11r.1) <span class="fac">[10v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-159/10v.webp),[11r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-159/11r.webp)</span>
+### [Ms-159](/ms-159/#10v.2+11r.1) <span class="fac">[10v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-159/10v.webp),[11r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-159/11r.webp)</span> {lang="en"}
 
 “I am immediately aware that my exclamation is caused by something.” – So I'm immediately aware that the word “cause” fits the case? But remember that _words_ are public property.
 
-### [Ms-159](/ms-159/#11r.2) <span class="fac">[11r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-159/11r.webp)</span>
+### [Ms-159](/ms-159/#11r.2) <span class="fac">[11r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-159/11r.webp)</span> {lang="en"}
 
 Private language: Playing a game of chess in the imagination. Playing a soccer-match in the imagination.
 
-### [Ms-159](/ms-159/#11r.3+11v.1) <span class="fac">[11r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-159/11r.webp),[11v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-159/11v.webp)</span>
+### [Ms-159](/ms-159/#11r.3+11v.1) <span class="fac">[11r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-159/11r.webp),[11v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-159/11v.webp)</span> {lang="en"}
 
 What if I said: the word “cause” fits my impression privately? – But “to fit” is a public word. Ask yourself: What do we make this noise of words for?
 
-### [Ms-159](/ms-159/#11v.2) <span class="fac">[11v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-159/11v.webp)</span>
+### [Ms-159](/ms-159/#11v.2) <span class="fac">[11v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-159/11v.webp)</span> {lang="en"}
 
 “You are immediately aware” makes one think that you are _right_ about something, that you can be shown to be right about; whereas the point is that there is no _right_ (or wrong) about it. (And of course no one would say: I'm sure I'm right that I have pain.)
 
-### [Ms-159](/ms-159/#11v.3) <span class="fac">[11v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-159/11v.webp)</span>
+### [Ms-159](/ms-159/#11v.3) <span class="fac">[11v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-159/11v.webp)</span> {lang="en"}
 
 Being _immediately aware_ of the cause when you say: “That's where it hurts!”
 
-### [Ms-159](/ms-159/#12r.1) <span class="fac">[12r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-159/12r.webp)</span>
+### [Ms-159](/ms-159/#12r.1) <span class="fac">[12r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-159/12r.webp)</span> {lang="en"}
 
 Being _immediately aware_ of the cause of terror, pleasure etc.
 
-### [Ms-159](/ms-159/#12r.2) <span class="fac">[12r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-159/12r.webp)</span>
+### [Ms-159](/ms-159/#12r.2) <span class="fac">[12r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-159/12r.webp)</span> {lang="en"}
 
 Being _immediately aware_ of the cause in a mechanism. Causal ‘nexus’. ‘Cause – reaction’.
 
-### [Ms-159](/ms-159/#12r.3) <span class="fac">[12r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-159/12r.webp)</span>
+### [Ms-159](/ms-159/#12r.3) <span class="fac">[12r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-159/12r.webp)</span> {lang="en"}
 
 ‘Cause isn't just temporary coincidence but influence.’
 
-### [Ms-159](/ms-159/#12r.4+12v.1) <span class="fac">[12r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-159/12r.webp),[12v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-159/12v.webp)</span>
+### [Ms-159](/ms-159/#12r.4+12v.1) <span class="fac">[12r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-159/12r.webp),[12v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-159/12v.webp)</span> {lang="en"}
 
 “You can't go on having one thing resting on another; in the end there must be something resting on itself.” (The a priori.) Something firm in itself. I propose to drop this mode of speech as it leads to puzzlements.
 
-### [Ms-159](/ms-159/#12v.2) <span class="fac">[12v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-159/12v.webp)</span>
+### [Ms-159](/ms-159/#12v.2) <span class="fac">[12v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-159/12v.webp)</span> {lang="en"}
 
 “If a stone could think he would think that he wished to drop.”
 
-### [Ms-159](/ms-159/#12v.3) <span class="fac">[12v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-159/12v.webp)</span>
+### [Ms-159](/ms-159/#12v.3) <span class="fac">[12v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-159/12v.webp)</span> {lang="en"}
 
 “Immediately aware of motive.”
 
-### [Ms-159](/ms-159/#12v.4) <span class="fac">[12v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-159/12v.webp)</span>
+### [Ms-159](/ms-159/#12v.4) <span class="fac">[12v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-159/12v.webp)</span> {lang="en"}
 
 Immediately aware of what makes me laugh in a joke.
 
-### [Ms-160](/ms-160/#6r.2) <span class="fac">[6r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-160/6r.webp)</span>
+### [Ms-160](/ms-160/#6r.2) <span class="fac">[6r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-160/6r.webp)</span> {lang="en"}
 
 You know what I mean by ‘sense-datum’: _this_! –
 
-### [Ms-160](/ms-160/#6r.3) <span class="fac">[6r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-160/6r.webp)</span>
+### [Ms-160](/ms-160/#6r.3) <span class="fac">[6r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-160/6r.webp)</span> {lang="en"}
 
 And how do you know that you mean _it_; how do you know that you hit it with the meaning?
 
@@ -426,63 +426,63 @@ Wenn ich sage: Ich werde in den Garten gehen & mich unter den großen Nußbaum s
 
 “Von etwas reden” kann eben so manches heißen. (Reden wir von zukünftigem oder gegenwärtigem, wenn wir auf den Himmel zeigen & sagen “es wird bald regnen”?)
 
-### [Ms-159](/ms-159/#20r.1) <span class="fac">[20r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-159/20r.webp)</span>
+### [Ms-159](/ms-159/#20r.1) <span class="fac">[20r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-159/20r.webp)</span> {lang="en"}
 
 The unity of grammar & experience.
 
-### [Ms-159](/ms-159/#20r.2+20v.1) <span class="fac">[20r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-159/20r.webp),[20v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-159/20v.webp)</span>
+### [Ms-159](/ms-159/#20r.2+20v.1) <span class="fac">[20r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-159/20r.webp),[20v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-159/20v.webp)</span> {lang="en"}
 
 “You can't have the relation of ‘knowing’ to a fact of this sort”. The relation of knowing does not fit such a fact it has not the right number of valencies, as O can't combine with one atom of H. “A cube can't lie in a plane or be cut by a straight line in two – – –”. “A fact of this sort hasn't the right structure for being known.”
 
-### [Ms-159](/ms-159/#20v.2) <span class="fac">[20v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-159/20v.webp)</span>
+### [Ms-159](/ms-159/#20v.2) <span class="fac">[20v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-159/20v.webp)</span> {lang="en"}
 
 “Or else – if you call _this_ knowing it's something else than knowing that you have a sense-datum”.
 
-### [Ms-159](/ms-159/#20v.3) <span class="fac">[20v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-159/20v.webp)</span>
+### [Ms-159](/ms-159/#20v.3) <span class="fac">[20v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-159/20v.webp)</span> {lang="en"}
 
 Collecting the evidence; distinguishing between evidence & surmise. “Now what did you actually see?” – “Did you touch it?” – No – Then it might also have been a – – –”
 
-### [Ms-159](/ms-159/#21r.1) <span class="fac">[21r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-159/21r.webp)</span>
+### [Ms-159](/ms-159/#21r.1) <span class="fac">[21r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-159/21r.webp)</span> {lang="en"}
 
 We take one _particular_ game & make it into _the_ game always played.
 
-### [Ms-159](/ms-159/#21r.2) <span class="fac">[21r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-159/21r.webp)</span>
+### [Ms-159](/ms-159/#21r.2) <span class="fac">[21r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-159/21r.webp)</span> {lang="en"}
 
 “The logical structure of the universe”
 
 ---
 
-### [Ms-159](/ms-159/#23r.2+23v.1) <span class="fac">[23r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-159/23r.webp),[23v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-159/23v.webp)</span>
+### [Ms-159](/ms-159/#23r.2+23v.1) <span class="fac">[23r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-159/23r.webp),[23v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-159/23v.webp)</span> {lang="en"}
 
 “You can't ‘know’ it _in the same sense_ ….”
 
 Can you deny in the same sense that 20 × 20 = 400 & that it rains?
 
-### [Ms-159](/ms-159/#23v.2) <span class="fac">[23v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-159/23v.webp)</span>
+### [Ms-159](/ms-159/#23v.2) <span class="fac">[23v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-159/23v.webp)</span> {lang="en"}
 
 “We can't be directly aware of …”
 
-### [Ms-159](/ms-159/#23v.3) <span class="fac">[23v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-159/23v.webp)</span>
+### [Ms-159](/ms-159/#23v.3) <span class="fac">[23v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-159/23v.webp)</span> {lang="en"}
 
 ‘To be directly aware of the direction the sound comes from.’
 
-### [Ms-159](/ms-159/#30v.1) <span class="fac">[30v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-159/30v.webp)</span>
+### [Ms-159](/ms-159/#30v.1) <span class="fac">[30v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-159/30v.webp)</span> {lang="en"}
 
 “You can't _know_.”
 
-### [Ms-159](/ms-159/#30v.2) <span class="fac">[30v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-159/30v.webp)</span>
+### [Ms-159](/ms-159/#30v.2) <span class="fac">[30v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-159/30v.webp)</span> {lang="en"}
 
 _Knowing_ is here like _having_; having in yourself.
 
-### [Ms-159](/ms-159/#30v.3) <span class="fac">[30v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-159/30v.webp)</span>
+### [Ms-159](/ms-159/#30v.3) <span class="fac">[30v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-159/30v.webp)</span> {lang="en"}
 
 You _know_ only the data; everything else is conjecture.
 
-### [Ms-159](/ms-159/#30v.4) <span class="fac">[30v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-159/30v.webp)</span>
+### [Ms-159](/ms-159/#30v.4) <span class="fac">[30v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-159/30v.webp)</span> {lang="en"}
 
 We identify knowing & data.
 
-### [Ms-159](/ms-159/#31v.1) <span class="fac">[31v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-159/31v.webp)</span>
+### [Ms-159](/ms-159/#31v.1) <span class="fac">[31v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-159/31v.webp)</span> {lang="en"}
 
 <img class="math math-block math-drawing" src="../math/ms-159-31v-joined.svg" alt="Two forks meeting in a diamond. “This ↗ fits ↖ this”" style="display:block;width:9.100em;height:4.350em">
 
@@ -500,7 +500,7 @@ Information
 
 “Things being what they are”. ‘Can we imagine it not fitting?’
 
-### [Ms-159](/ms-159/#32r.1) <span class="fac">[32r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-159/32r.webp)</span>
+### [Ms-159](/ms-159/#32r.1) <span class="fac">[32r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-159/32r.webp)</span> {lang="en"}
 
 <img class="math math-block math-drawing" src="../math/ms-159-32r-forks.svg" alt="Two offset forks. “This ↗ does not fit ↖ this”" style="display:block;width:11.050em;height:5.150em">
 
@@ -510,11 +510,11 @@ How do you know whether this is a statement or a rule? Is it _meant_ as one or t
 
 <img class="math math-block math-drawing" src="../math/ms-159-32r-segment.svg" alt="─────┼─────   /   This ↑ fits this ↑" style="display:block;width:7.800em;height:3.450em">
 
-### [Ms-159](/ms-159/#32r.4) <span class="fac">[32r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-159/32r.webp)</span>
+### [Ms-159](/ms-159/#32r.4) <span class="fac">[32r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-159/32r.webp)</span> {lang="en"}
 
 Everything fits itself.
 
-### [Ms-159](/ms-159/#32r.5) <span class="fac">[32r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-159/32r.webp)</span>
+### [Ms-159](/ms-159/#32r.5) <span class="fac">[32r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-159/32r.webp)</span> {lang="en"}
 
 ‘Does this fit?’ – Make an experiment!
 

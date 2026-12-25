@@ -173,7 +173,8 @@ fn check_quotes(text: &str) -> Vec<String> {
     static TAG: LazyLock<Regex> =
         LazyLock::new(|| Regex::new(r"<[^>]+>").unwrap());
     let mut hits = Vec::new();
-    for (i, line) in text.lines().enumerate() {
+    // Without the marks of the passages in another language (`{lang="la"}`).
+    for (i, line) in crate::coded::plain(text).lines().enumerate() {
         let no_math = MATH.replace_all(line, "");
         let no_tags = TAG.replace_all(&no_math, "");
         if no_tags.contains('"') {

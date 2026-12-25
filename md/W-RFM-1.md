@@ -90,7 +90,7 @@ Wie würden wir mit der Wahrheit in Konflikt geraten, wenn unsere Zollstäbe aus
 
 ### [Ts-222](/ts-222/#15.3+16.1) <span class="fac">[15\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/15.webp),[16\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/16.webp)</span>
 
-<span class="series-number">14</span> Das zeigt Dir – könnte man sagen – wie fest verbunden gewisse Gesten, Bilder, Reaktionen, mit einem ständig geübten Gebrauch sind. ‘Es drängt sich uns das Bild auf ‥‥․’. Es ist sehr interessant, daß sich Bilder uns _aufdrängen_. Und wäre das nicht, wie könnte ein Satz wie der “What's done cannot be undone” uns etwas sagen.
+<span class="series-number">14</span> Das zeigt Dir – könnte man sagen – wie fest verbunden gewisse Gesten, Bilder, Reaktionen, mit einem ständig geübten Gebrauch sind. ‘Es drängt sich uns das Bild auf ‥‥․’. Es ist sehr interessant, daß sich Bilder uns _aufdrängen_. Und wäre das nicht, wie könnte ein Satz wie der “[What's done cannot be undone]{lang="en"}” uns etwas sagen.
 
 ### [Ts-222](/ts-222/#16.2) <span class="fac">[16\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/16.webp)</span>
 

@@ -10,7 +10,7 @@
 
 ### [Ms-169](/ms-169/#2r.1) <span class="fac">[2r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/2r.webp)</span> {.crossed}
 
-non & ne Es hat denselben Zweck, dieselbe Verwendung – bis auf _eine_ Bestimmung.
+[non & ne]{lang="la"} Es hat denselben Zweck, dieselbe Verwendung – bis auf _eine_ Bestimmung.
 
 ### [Ms-169](/ms-169/#2r.3) <span class="fac">[2r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/2r.webp)</span> {.crossed}
 
@@ -1164,7 +1164,7 @@ Das Wort “wenn”, mit diesem Ausdruck gesprochen, deuten wir als den Ausdruck
 
 ### [Ms-169](/ms-169/#60r.2) <span class="fac">[60r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/60r.webp)</span>
 
-Frage: ist das wenn-Gefühl das gleiche, wie das if-Gefühl?
+Frage: ist das wenn-Gefühl das gleiche, wie das [if]{lang="en"}-Gefühl?
 
 ### [Ms-169](/ms-169/#60r.3) <span class="fac">[60r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/60r.webp)</span>
 

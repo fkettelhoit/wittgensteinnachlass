@@ -2137,7 +2137,7 @@ Es ist eine Hauptkunst des Philosophen sich nicht mit Fragen zu beschäftigen, d
 
 ### [Ms-102](/ms-102/#82r.5+83r.1) <span class="fac">[82r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/82r.webp),[83r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/83r.webp)</span>
 
-Russells Methode in seiner „Scientific Method in Philosophy” ist geradezu ein Rückschritt von der Methode der Physik.
+Russells Methode in seiner „[Scientific Method in Philosophy]{lang="en"}” ist geradezu ein Rückschritt von der Methode der Physik.
 
 ### [Ms-102](/ms-102/#83r.2) <span class="fac">[83r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/83r.webp)</span>
 
@@ -2203,7 +2203,7 @@ Ist räumliche Zusammengesetztheit auch logische Zusammengesetztheit? Es scheint
 
 ### [Ms-102](/ms-102/#87r.1) <span class="fac">[87r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/87r.webp)</span>
 
-Aus was besteht aber z.B. ein gleichförmig gefärbter Teil meines Gesichtsbildes? Aus minimum sensibile? Wie sollte man denn den Ort eines jeden solchen bestimmen?
+Aus was besteht aber z.B. ein gleichförmig gefärbter Teil meines Gesichtsbildes? Aus [minimum sensibile]{lang="la"}? Wie sollte man denn den Ort eines jeden solchen bestimmen?
 
 ### [Ms-102](/ms-102/#87r.2) <span class="fac">[87r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/87r.webp)</span>
 
@@ -2461,7 +2461,7 @@ Wie würden wir, z.B., eine gleichmäßig mit Blau bedeckte Fläche beschreiben?
 
 25.05.1915
 
-Erscheint uns das Gesichtsbild eines minimum visibile wirklich als unteilbar? Was Ausdehnung hat ist teilbar. Gibt es Teile in unserem Gesichtsbild die _keine_ Ausdehnung haben? Etwa die der Fixsterne? –
+Erscheint uns das Gesichtsbild eines [minimum visibile]{lang="la"} wirklich als unteilbar? Was Ausdehnung hat ist teilbar. Gibt es Teile in unserem Gesichtsbild die _keine_ Ausdehnung haben? Etwa die der Fixsterne? –
 
 ### [Ms-102](/ms-102/#107r.3+108r.1) <span class="fac">[107r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/107r.webp),[108r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/108r.webp)</span>
 
@@ -3287,7 +3287,7 @@ Wie ist das wenn sich Sätze der Wahrheit nähern?
 
 ### [Ms-102](/ms-102/#185r.4+186r.1) <span class="fac">[185r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/185r.webp),[186r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/186r.webp)</span>
 
-Aber die Logik wie sie etwa in den „Principia Mathematica” steht läßt sich ganz gut auf unsere gewöhnlichen Sätze anwenden z.B. aus „Alle Menschen sind sterblich” und „Sokrates ist ein Mensch” folgt nach dieser Logik „Sokrates ist sterblich” was offenbar richtig ist obwohl ich, ebenso offenbar, nicht weiß welche Struktur das Ding Sokrates oder die Eigenschaft der Sterblichkeit hat. Diese fungieren eben hier als einfache Gegenstände.
+Aber die Logik wie sie etwa in den „[Principia Mathematica]{lang="la"}” steht läßt sich ganz gut auf unsere gewöhnlichen Sätze anwenden z.B. aus „Alle Menschen sind sterblich” und „Sokrates ist ein Mensch” folgt nach dieser Logik „Sokrates ist sterblich” was offenbar richtig ist obwohl ich, ebenso offenbar, nicht weiß welche Struktur das Ding Sokrates oder die Eigenschaft der Sterblichkeit hat. Diese fungieren eben hier als einfache Gegenstände.
 
 ### [Ms-102](/ms-102/#186r.2) <span class="fac">[186r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/186r.webp)</span>
 
@@ -3305,7 +3305,7 @@ Es ist also auch _dem unbefangenen Geist_ klar daß der Sinn des Satzes „die U
 
 ### [Ms-102](/ms-102/#187r.3+188r.1) <span class="fac">[187r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/187r.webp),[188r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/188r.webp)</span>
 
-Die Abmachungen unserer Sprache sind außerordentlich kompliziert. Es wird enorm viel zu jedem Satz dazugedacht was nicht gesagt wird. (Diese Abmachungen sind ganz wie die „Conventions” Whiteheads. Sie sind wohl Definitionen mit _einer gewissen Allgemeinheit der Form.)_
+Die Abmachungen unserer Sprache sind außerordentlich kompliziert. Es wird enorm viel zu jedem Satz dazugedacht was nicht gesagt wird. (Diese Abmachungen sind ganz wie die „[Conventions]{lang="en"}” Whiteheads. Sie sind wohl Definitionen mit _einer gewissen Allgemeinheit der Form.)_
 
 ### [Ms-102](/ms-102/#188r.2) <span class="fac">[188r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/188r.webp)</span>
 
@@ -4105,7 +4105,7 @@ Jetzt wird klar warum ich dachte Denken und Sprechen wäre dasselbe. Das Denken 
 
 19.09.1916
 
-Die Menschheit hat immer nach einer Wissenschaft gesucht in welcher simplex sigillum veri ist.
+Die Menschheit hat immer nach einer Wissenschaft gesucht in welcher [simplex sigillum veri]{lang="la"} ist.
 
 ### [Ms-103](/ms-103/#53r.3+54r.1) <span class="fac">[53r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/53r.webp),[54r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/54r.webp)</span>
 

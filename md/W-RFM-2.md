@@ -314,7 +314,7 @@ Wenn hier das Interesse an dem Satz haftet der ‘bewiesen wurde’, so haftet e
 
 ### [Ms-121](/ms-121/#89r.2) <span class="fac">[89r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-121/89r.webp)</span>
 
-<span class="series-number">61</span> Finitism & Behaviourism sind ganz ähnliche Richtungen. Beide sagen: hier ist doch nur … Beide leugnen die Existenz von etwas, beide zu dem Zweck, um einer Verwirrung zu entrinnen.
+<span class="series-number">61</span> [Finitism]{lang="en"} & [Behaviourism]{lang="en"} sind ganz ähnliche Richtungen. Beide sagen: hier ist doch nur … Beide leugnen die Existenz von etwas, beide zu dem Zweck, um einer Verwirrung zu entrinnen.
 
 ### [Ms-121](/ms-121/#89r.3+89v.1) <span class="fac">[89r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-121/89r.webp),[89v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-121/89v.webp)</span>
 

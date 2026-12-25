@@ -142,7 +142,7 @@ Engelmann sagte mir, wenn er zu Hause in seiner Lade voll von seinen Manuskripte
 
 05.11.1930
 
-Ich lese in Renan Peuple d'Israel: „La naissance, la maladie, la mort, le délire, la catalepsie, le sommeil, les rêves frappaient infiniment, et, même aujourd'hui, il n'est donné qu'à un petit nombre de voir clairement que ces phénomènes ont leurs causes dans notre organisation.” Im Gegenteil es besteht gar kein Grund sich über diese Dinge zu wundern; weil sie so alltäglich sind. Wenn sich der primitive Mensch über sie wundern _muß_, wieviel mehr der Hund & der Affe. Oder nimmt man an daß die Menschen quasi plötzlich aufgewacht sind & diese Dinge die schon immer da waren plötzlich bemerkten & begreiflicherweise erstaunt waren? – Ja, etwas Ähnliches könnte man sogar annehmen; aber nicht daß sie diese Dinge zum erstenmal wahrnahmen sondern daß sie plötzlich anfingen sich über sie zu wundern. Das aber hat wieder nichts mit ihrer Primitivität zu tun. Es sei denn daß man es primitiv nennt sich nicht über die Dinge zu wundern, dann aber sind gerade die heutigen Menschen & Renan selbst primitiv wenn er glaubt die Erklärung der Wissenschaft könne das Staunen heben. Als ob der Blitz heute alltäglicher oder weniger staunenswert wäre als vor 2000 Jahren. Zum Staunen muß der Mensch – und vielleicht Völker – aufwachen. Die Wissenschaft ist ein Mittel um ihn wieder einzuschläfern.
+Ich lese in Renan [Peuple d'Israel]{lang="fr"}: „[La naissance, la maladie, la mort, le délire, la catalepsie, le sommeil, les rêves frappaient infiniment, et, même aujourd'hui, il n'est donné qu'à un petit nombre de voir clairement que ces phénomènes ont leurs causes dans notre organisation.]{lang="fr"}” Im Gegenteil es besteht gar kein Grund sich über diese Dinge zu wundern; weil sie so alltäglich sind. Wenn sich der primitive Mensch über sie wundern _muß_, wieviel mehr der Hund & der Affe. Oder nimmt man an daß die Menschen quasi plötzlich aufgewacht sind & diese Dinge die schon immer da waren plötzlich bemerkten & begreiflicherweise erstaunt waren? – Ja, etwas Ähnliches könnte man sogar annehmen; aber nicht daß sie diese Dinge zum erstenmal wahrnahmen sondern daß sie plötzlich anfingen sich über sie zu wundern. Das aber hat wieder nichts mit ihrer Primitivität zu tun. Es sei denn daß man es primitiv nennt sich nicht über die Dinge zu wundern, dann aber sind gerade die heutigen Menschen & Renan selbst primitiv wenn er glaubt die Erklärung der Wissenschaft könne das Staunen heben. Als ob der Blitz heute alltäglicher oder weniger staunenswert wäre als vor 2000 Jahren. Zum Staunen muß der Mensch – und vielleicht Völker – aufwachen. Die Wissenschaft ist ein Mittel um ihn wieder einzuschläfern.
 
 ### [Ms-109](/ms-109/#201.2+202.1) <span class="fac">[201\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-109/201.webp),[202\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-109/202.webp)</span>
 
@@ -150,7 +150,7 @@ D.h. einfach es ist falsch zu sagen: Natürlich, diese primitiven Völker _mußt
 
 ### [Ms-109](/ms-109/#202.2) <span class="fac">[202\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-109/202.webp)</span>
 
-Wenn Renan vom bon sens précoce der semitischen Rassen spricht (eine Idee die mir vor langer Zeit schon <span class="doubt">vorgeschwebt</span> ist) so ist das das _Undichterische_, unmittelbar auf's Konkrete Gehende. Das was meine Philosophie bezeichnet. Die Dinge liegen unmittelbar da <span class="doubt">vor</span> uns, kein Schleier über ihnen. – Hier trennen sich Religion & Kunst.
+Wenn Renan vom [bon sens précoce]{lang="fr"} der semitischen Rassen spricht (eine Idee die mir vor langer Zeit schon <span class="doubt">vorgeschwebt</span> ist) so ist das das _Undichterische_, unmittelbar auf's Konkrete Gehende. Das was meine Philosophie bezeichnet. Die Dinge liegen unmittelbar da <span class="doubt">vor</span> uns, kein Schleier über ihnen. – Hier trennen sich Religion & Kunst.
 
 ### [Ms-109](/ms-109/#204.4+205.1+206.1) <span class="fac">[204\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-109/204.webp),[205\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-109/205.webp),[206\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-109/206.webp)</span>
 
@@ -226,7 +226,7 @@ Es gibt Probleme an die ich nie herankomme, die nicht in meiner Linie oder in me
 
 ### [Ms-110](/ms-110/#13.2+14.1) <span class="fac">[13\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-110/13.webp),[14\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-110/14.webp)</span>
 
-Ich aber komme zu diesen Problemen überhaupt nicht. Wenn ich „have done with the world” so habe ich eine amorphe (durchsichtige) Masse geschaffen & die Welt mit ihrer ganzen Vielfältigkeit bleibt wie eine uninteressante Gerümpelkammer links liegen. Oder vielleicht richtiger: das ganze Resultat der <span class="doubt">ganzen</span> Arbeit ist das Linksliegenlassen der Welt. (Das In-die-Rumpelkammer-werfen der ganzen Welt.)
+Ich aber komme zu diesen Problemen überhaupt nicht. Wenn ich „[have done with the world]{lang="en"}” so habe ich eine amorphe (durchsichtige) Masse geschaffen & die Welt mit ihrer ganzen Vielfältigkeit bleibt wie eine uninteressante Gerümpelkammer links liegen. Oder vielleicht richtiger: das ganze Resultat der <span class="doubt">ganzen</span> Arbeit ist das Linksliegenlassen der Welt. (Das In-die-Rumpelkammer-werfen der ganzen Welt.)
 
 ### [Ms-110](/ms-110/#14.2) <span class="fac">[14\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-110/14.webp)</span>
 
@@ -386,7 +386,7 @@ Man könnte sagen (ob es nun stimmt oder nicht) daß der jüdische Geist nicht i
 
 ### [Ms-154](/ms-154/#17v.2+18r.1+18v.1) <span class="fac">[17v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-154/17v.webp),[18r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-154/18r.webp),[18v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-154/18v.webp)</span>
 
-Ich habe mich oft dabei <span class="doubt">ertappt</span> wenn ich ein Bild entweder richtig hatte rahmen lassen oder in die richtige Umgebung gehangen hatte so stolz zu sein als hätte ich das Bild gemalt. Das ist eigentlich nicht richtig; nicht „so stolz als hätte ich es gemalt” sondern so stolz als hätte ich es malen geholfen, als hätte ich sozusagen einen kleinen Teil davon gemalt. Es ist so als würde der außerordentliche Arrangeur von Gräsern am Schluß denken daß er doch, wenigstens ein ganz winziges Gräschen, selbst erzeugt habe. Während er sich klar sein muß, daß seine Arbeit auf einem gänzlich andern Gebiet liegt.
+Ich habe mich oft dabei <span class="doubt">ertappt</span> wenn ich ein Bild entweder richtig hatte rahmen lassen oder in die richtige Umgebung gehangen hatte so stolz zu sein als hätte ich das Bild gemalt. Das ist eigentlich nicht richtig; nicht „so stolz als hätte ich es gemalt” sondern so stolz als hätte ich es malen geholfen, als hätte ich sozusagen einen kleinen Teil davon gemalt. Es ist so als würde der außerordentliche [Arrangeur]{lang="fr"} von Gräsern am Schluß denken daß er doch, wenigstens ein ganz winziges Gräschen, selbst erzeugt habe. Während er sich klar sein muß, daß seine Arbeit auf einem gänzlich andern Gebiet liegt.
 
 Der Vorgang der Entstehung auch des winzigsten & schäbigsten Gräschens ist ihm gänzlich fremd & unbekannt.
 
@@ -430,7 +430,7 @@ Leidenschaftlich
 
 ![](../graphics/154,25r.svg)
 
-Das wäre das Ende eines Themas, das ich nicht weiß. Es fiel mir heute ein als ich über meine Arbeit in der Philosophie nachdachte & mir vorsagte: „I destroy, I destroy, I destroy –”
+Das wäre das Ende eines Themas, das ich nicht weiß. Es fiel mir heute ein als ich über meine Arbeit in der Philosophie nachdachte & mir vorsagte: „[I destroy, I destroy, I destroy]{lang="en"} –”
 
 ### [Ms-154](/ms-154/#25v.2+26r.1) <span class="fac">[25v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-154/25v.webp),[26r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-154/26r.webp)</span>
 
@@ -510,7 +510,7 @@ Man hört immer wieder die <span class="doubt">Bemerkung</span> daß die Philoso
 
 ### [Ms-111](/ms-111/#134.2) <span class="fac">[134\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-111/134.webp)</span>
 
-Ich lese „… philosophers are no nearer to the meaning of ‚Reality’ than Plato got; …”. Welche seltsame Sachlage. Wie sonderbar daß Plato dann überhaupt so weit kommen konnte! Oder, daß wir dann nicht weiter kommen konnten! War es, weil Plato _so_ gescheit war?
+Ich lese „[… philosophers are no nearer to the meaning of ‚Reality’ than]{lang="en"} Plato [got; …]{lang="en"}”. Welche seltsame Sachlage. Wie sonderbar daß Plato dann überhaupt so weit kommen konnte! Oder, daß wir dann nicht weiter kommen konnten! War es, weil Plato _so_ gescheit war?
 
 ### [Ms-111](/ms-111/#173.3) <span class="fac">[173\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-111/173.webp)</span>
 
@@ -818,7 +818,7 @@ Gnadenwahl: So darf man nur schreiben unter den fürchterlichsten Leiden – & d
 
 01.10.1937
 
-Russell tat im Laufe unserer Gespräche oft den Ausspruch: “Logic 's hell!” – Und dies drückt _ganz_ aus, was sowohl er wie ich im Nachdenken über die logischen Probleme empfanden; nämlich ihre ungeheure Schwierigkeit. Ihre Härte – <span class="doubt">ihre</span> Härte & _Glätte_.
+Russell tat im Laufe unserer Gespräche oft den Ausspruch: “[Logic 's hell]{lang="en"}!” – Und dies drückt _ganz_ aus, was sowohl er wie ich im Nachdenken über die logischen Probleme empfanden; nämlich ihre ungeheure Schwierigkeit. Ihre Härte – <span class="doubt">ihre</span> Härte & _Glätte_.
 
 Die Empfindung war, daß die Sprache immer neue, & unmöglichere, Forderungen heranbringen konnte – jeden Erklärungsversuch vereitelnd. –
 
@@ -904,10 +904,10 @@ Nichts ist so schwer, als sich nicht betrügen.
 
 Longfellow:
 
-In the elder days of art,\
-Builders wrought with greatest care\
-Each minute & unseen part,\
-For the gods are everywhere.
+[In the elder days of art,]{lang="en"}\
+[Builders wrought with greatest care]{lang="en"}\
+[Each minute & unseen part,]{lang="en"}\
+[For the gods are everywhere.]{lang="en"}
 
 (Könnte mir als ein Motto dienen.)
 
@@ -1035,7 +1035,7 @@ Damit verbunden: Wir mögen mit Recht sagen “er macht jetzt das gleiche Gesich
 
 ### [Ms-117](/ms-117/#151.4) <span class="fac">[151\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-117/151.webp)</span> {.coded}
 
-Not funk but funk conquered is what is worthy of admiration & makes life worth having been lived. Der Mut, nicht die Geschicklichkeit; nicht einmal wie Inspiration, ist das Senfkorn, das zum großen Baum emporwächst. Soviel Mut, soviel Zusammenhang mit Leben & Tod. (Ich dachte an Labor's & Mendelssohn's Orgelmusik.) Aber dadurch, daß man den Mangel an Mut in einem Andern einsieht, erhält man selbst nicht Mut.
+[Not funk but funk conquered is what is worthy of admiration & makes life worth having been lived]{lang="en"}. Der Mut, nicht die Geschicklichkeit; nicht einmal wie Inspiration, ist das Senfkorn, das zum großen Baum emporwächst. Soviel Mut, soviel Zusammenhang mit Leben & Tod. (Ich dachte an Labor's & Mendelssohn's Orgelmusik.) Aber dadurch, daß man den Mangel an Mut in einem Andern einsieht, erhält man selbst nicht Mut.
 
 ### [Ms-117](/ms-117/#152.2) <span class="fac">[152\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-117/152.webp)</span> {.coded}
 
@@ -1117,7 +1117,7 @@ Unsere größten Dummheiten können sehr weise sein.
 
 ### [Ms-124](/ms-124/#25.2) <span class="fac">[25\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/25.webp)</span>
 
-Es ist unglaublich, wie eine neue Lade, an geeignetem Ort in unserem <span class="doubt">filing cabinet</span>, hilft.
+Es ist unglaublich, wie eine neue Lade, an geeignetem Ort in unserem <span class="doubt">[filing cabinet]{lang="en"}</span>, hilft.
 
 ### [Ms-124](/ms-124/#28.4) <span class="fac">[28\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/28.webp)</span>
 
@@ -1337,19 +1337,19 @@ Menschen sind in dem Maße religiös, als sie sich nicht so sehr _unvollkommen_,
 
 Jeder halbwegs anständige Mensch glaubt sich höchst unvollkommen, aber der religiöse glaubt sich _elend_.
 
-### [Ms-128](/ms-128/#47.1) <span class="fac">[47\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-128/47.webp)</span>
+### [Ms-128](/ms-128/#47.1) <span class="fac">[47\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-128/47.webp)</span> {lang="en"}
 
 What's ragged should be left ragged.
 
-### [Ms-128](/ms-128/#47.2) <span class="fac">[47\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-128/47.webp)</span>
+### [Ms-128](/ms-128/#47.2) <span class="fac">[47\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-128/47.webp)</span> {lang="en"}
 
 A miracle is, as it were, a _gesture_ which God makes. As a man sits quietly & then makes an impressive gesture, God lets the world run on smoothly & then accompanies the words of a saint by a symbolic occurrence, a gesture of nature. It would be an instance if, when a saint has spoken, the trees around him bowed as if in reverence. – Now do I believe that this happens? I don't.
 
-### [Ms-128](/ms-128/#47.3) <span class="fac">[47\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-128/47.webp)</span>
+### [Ms-128](/ms-128/#47.3) <span class="fac">[47\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-128/47.webp)</span> {lang="en"}
 
 The only way for me to believe in a miracle in this sense would be to be _impressed_ by an occurrence in this particular way. So that I should say e.g.: “It was _impossible_ to see these trees & not to feel that they were responding to the words.” Just as I might say “It is impossible to see the face of this dog & not to see that he is alert & full of attention to what his master is doing.” And I can imagine that the mere report of the _words_ & life of a saint can make someone believe the reports that the trees bowed. But I am not so impressed.
 
-### [Ms-128](/ms-128/#47.4) <span class="fac">[47\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-128/47.webp)</span>
+### [Ms-128](/ms-128/#47.4) <span class="fac">[47\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-128/47.webp)</span> {lang="en"}
 
 When I came home I expected a surprise & there was no surprise for me, so, of course, I was surprised.
 
@@ -1459,7 +1459,7 @@ Es ist schwer sich recht zu verstehen, denn dasselbe, was man aus Größe & Güt
 
 ### [Ms-131](/ms-131/#43.2+44.1) <span class="fac">[43\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-131/43.webp),[44\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-131/44.webp)</span>
 
-Ich will also sagen: Wer – z.B. – das Wort “pas” in “je ne sais pas” nicht als “Schritt” _empfinden_ kann, dem kann man nicht eine Feinheit der Betonung beibringen, indem man ihm sagt “sprich es in dieser Bedeutung aus”. Wenn man vorliest & _gut_ vorlesen will, begleitet man die Worte mit stärkeren Vorstellungen. Wenigstens ist es _oft_ so. Manchmal aber [“Nach Korinthus von Athen …”] ist es die Interpunktion, d.h., die genaue Intonation & die Länge der Pausen, auf die uns alles ankommt.
+Ich will also sagen: Wer – z.B. – das Wort “[pas]{lang="fr"}” in “[je ne sais pas]{lang="fr"}” nicht als “Schritt” _empfinden_ kann, dem kann man nicht eine Feinheit der Betonung beibringen, indem man ihm sagt “sprich es in dieser Bedeutung aus”. Wenn man vorliest & _gut_ vorlesen will, begleitet man die Worte mit stärkeren Vorstellungen. Wenigstens ist es _oft_ so. Manchmal aber [“Nach Korinthus von Athen …”] ist es die Interpunktion, d.h., die genaue Intonation & die Länge der Pausen, auf die uns alles ankommt.
 
 ### [Ms-131](/ms-131/#46.1) <span class="fac">[46\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-131/46.webp)</span>
 
@@ -1683,7 +1683,7 @@ Begriffe _können_ einen Unfug erleichtern oder erschweren; begünstigen, oder h
 
 12.11.1946
 
-[The fundamental insecurity of life. Jammer, wohin man sieht.]{.coded} Die grinsenden Gesichter der Dummen können uns allerdings glauben machen, _sie_ hätten kein wirkliches Leid; aber sie haben es, nur wo anders als der Gescheitere. Sie haben, sozusagen, keinen *Kopf*schmerz, aber so viel anderes Elend, wie jeder Andere. Es muß ja nicht alles Elend den _gleichen_ Gesichtsausdruck hervorrufen. Ein edlerer Mensch in seinem Leiden wird anders anschaun als ich.
+[[The fundamental insecurity of life.]{lang="en"} Jammer, wohin man sieht.]{.coded} Die grinsenden Gesichter der Dummen können uns allerdings glauben machen, _sie_ hätten kein wirkliches Leid; aber sie haben es, nur wo anders als der Gescheitere. Sie haben, sozusagen, keinen *Kopf*schmerz, aber so viel anderes Elend, wie jeder Andere. Es muß ja nicht alles Elend den _gleichen_ Gesichtsausdruck hervorrufen. Ein edlerer Mensch in seinem Leiden wird anders anschaun als ich.
 
 ### [Ms-133](/ms-133/#42r.2) <span class="fac">[42r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-133/42r.webp)</span>
 
@@ -1757,7 +1757,7 @@ Ist, was ich tue überhaupt der Mühe wert? Doch nur, wenn es von oben her ein L
 
 ### [Ms-134](/ms-134/#100.2+101.1) <span class="fac">[100\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-134/100.webp),[101\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-134/101.webp)</span>
 
-Ich verstehe es vollkommen, wie Einer es _hassen_ kann, wenn ihm die Priorität seiner Erfindung, oder Entdeckung streitig gemacht wird, daß er diese Priorität with tooth & claw verteidigen möchte. _Und doch_ ist sie nur eine Chimäre. Es scheint mir freilich zu billig, all zu leicht, wenn _Claudius_ über die Prioritätsstreitigkeiten zwischen Newton & Leibniz spottet; aber es ist, glaube ich, doch wahr, daß dieser Streit nur üblen Schwächen entspringt & von _üblen_ Menschen genährt wird. _Was_ hätte Newton verloren, wenn er die Originalität Leibnizens anerkannt hätte? Gar nichts! Er hätte viel gewonnen. Und doch, wie schwer ist dieses Anerkennen, das Einem, der es versucht, wie ein Eingeständnis des eigenen Unvermögens erscheint. Nur Menschen, die Dich schätzen & zugleich _lieben_, können Dir dieses Verhalten _leicht_ machen. Es handelt sich natürlich um _Neid_. Und wer ihn fühlt, müßte sich immer sagen: “Es ist ein Irrtum! Es ist ein Irrtum! –”
+Ich verstehe es vollkommen, wie Einer es _hassen_ kann, wenn ihm die Priorität seiner Erfindung, oder Entdeckung streitig gemacht wird, daß er diese Priorität [with tooth & claw]{lang="en"} verteidigen möchte. _Und doch_ ist sie nur eine Chimäre. Es scheint mir freilich zu billig, all zu leicht, wenn _Claudius_ über die Prioritätsstreitigkeiten zwischen Newton & Leibniz spottet; aber es ist, glaube ich, doch wahr, daß dieser Streit nur üblen Schwächen entspringt & von _üblen_ Menschen genährt wird. _Was_ hätte Newton verloren, wenn er die Originalität Leibnizens anerkannt hätte? Gar nichts! Er hätte viel gewonnen. Und doch, wie schwer ist dieses Anerkennen, das Einem, der es versucht, wie ein Eingeständnis des eigenen Unvermögens erscheint. Nur Menschen, die Dich schätzen & zugleich _lieben_, können Dir dieses Verhalten _leicht_ machen. Es handelt sich natürlich um _Neid_. Und wer ihn fühlt, müßte sich immer sagen: “Es ist ein Irrtum! Es ist ein Irrtum! –”
 
 ### [Ms-134](/ms-134/#105.3) <span class="fac">[105\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-134/105.webp)</span>
 
@@ -1857,7 +1857,7 @@ Der Philosoph sagt “Sieh' die Dinge _so_ an!” – aber damit ist erstens nic
 
 ### [Ms-134](/ms-134/#147.2+148.1) <span class="fac">[147\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-134/147.webp),[148\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-134/148.webp)</span>
 
-Nichts kommt mir weniger wahrscheinlich vor, als daß ein Wissenschaftler, oder Mathematiker, der mich liest, dadurch in seiner Arbeitsweise ernstlich beeinflußt werden sollte. (In sofern sind meine Betrachtungen wie die Plakate an den Kartenschaltern der englischen Bahnhöfe “Is your journey really necessary?” Als ob Einer, der das liest sich sagen würde “Wenn ich's recht bedenke nein”.) Hier muß man mit ganz anderen Geschützen kommen, als ich im Stande bin in's Feld zu führen. Am ehesten könnte ich noch dadurch eine Wirkung erzielen, daß vor allem, durch meine Anregung eine _große_ Menge Dreck geschrieben wird, & daß _vielleicht_ dieser die Anregung zu etwas Gutem wird. Ich dürfte immer nur auf die aller indirekteste Wirkung hoffen.
+Nichts kommt mir weniger wahrscheinlich vor, als daß ein Wissenschaftler, oder Mathematiker, der mich liest, dadurch in seiner Arbeitsweise ernstlich beeinflußt werden sollte. (In sofern sind meine Betrachtungen wie die Plakate an den Kartenschaltern der englischen Bahnhöfe “[Is your journey really necessary?]{lang="en"}” Als ob Einer, der das liest sich sagen würde “Wenn ich's recht bedenke nein”.) Hier muß man mit ganz anderen Geschützen kommen, als ich im Stande bin in's Feld zu führen. Am ehesten könnte ich noch dadurch eine Wirkung erzielen, daß vor allem, durch meine Anregung eine _große_ Menge Dreck geschrieben wird, & daß _vielleicht_ dieser die Anregung zu etwas Gutem wird. Ich dürfte immer nur auf die aller indirekteste Wirkung hoffen.
 
 ### [Ms-134](/ms-134/#148.2) <span class="fac">[148\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-134/148.webp)</span>
 
@@ -2091,7 +2091,7 @@ Bach hat gesagt, er habe alles nur durch Fleiß geleistet. Aber ein solcher Flei
 
 ### [Ms-137](/ms-137/#42a.6+42b.1) <span class="fac">[42a\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/42a.webp),[42b\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/42b.webp)</span>
 
-Ich glaube, daß die Erziehung der Menschen heute dahingeht, die Leidensfähigkeit zu verringern. Eine Schule gilt heute für gut, if the children have a good time. Und das war früher _nicht_ der Maßstab. Und die Eltern möchten daß die Kinder werden, wie sie selbst sind (only more so) & doch lassen sie sie durch eine Erziehung gehen, die von der ihren _ganz_ verschieden ist. – Auf die Leidensfähigkeit gibt man nichts, denn Leiden soll es nicht geben, sie sind eigentlich veraltet.
+Ich glaube, daß die Erziehung der Menschen heute dahingeht, die Leidensfähigkeit zu verringern. Eine Schule gilt heute für gut, [if the children have a good time]{lang="en"}. Und das war früher _nicht_ der Maßstab. Und die Eltern möchten daß die Kinder werden, wie sie selbst sind ([only more so]{lang="en"}) & doch lassen sie sie durch eine Erziehung gehen, die von der ihren _ganz_ verschieden ist. – Auf die Leidensfähigkeit gibt man nichts, denn Leiden soll es nicht geben, sie sind eigentlich veraltet.
 
 ### [Ms-137](/ms-137/#42b.2) <span class="fac">[42b\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/42b.webp)</span>
 
@@ -2125,7 +2125,7 @@ Worin liegt die Wichtigkeit des genauen Ausmalens von Anomalien? Kann man es nic
 
 ### [Ms-137](/ms-137/#57a.2) <span class="fac">[57a\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/57a.webp)</span>
 
-Wenn Gott wirklich die zu errettenden Menschen _wählt_, dann ist kein Grund, warum er sie nicht nach Nationen, Rassen, oder Temperamenten wählen soll. Warum die Wahl nicht in den Naturgesetzen ihren Ausdruck haben soll. (Er _konnte_ ja auch so wählen, daß die Wahl einem Gesetz folgt.) Ich habe in Auszügen aus den Schriften von St. John of the Cross gelesen, Leute seien zu Grunde gegangen weil sie nicht das Glück hatten im richtigen Moment einen weisen geistlichen Führer zu finden. Und wie darf man dann sagen, Gott versuche den Menschen nicht über seine Kräfte? Ich bin hier zwar geneigt zu sagen, daß schiefe Begriffe viel Unheil angerichtet haben, aber die Wahrheit ist, daß ich gar _nicht weiß_, was Heil & was Unheil anstiftet.
+Wenn Gott wirklich die zu errettenden Menschen _wählt_, dann ist kein Grund, warum er sie nicht nach Nationen, Rassen, oder Temperamenten wählen soll. Warum die Wahl nicht in den Naturgesetzen ihren Ausdruck haben soll. (Er _konnte_ ja auch so wählen, daß die Wahl einem Gesetz folgt.) Ich habe in Auszügen aus den Schriften von [St. John of the Cross]{lang="en"} gelesen, Leute seien zu Grunde gegangen weil sie nicht das Glück hatten im richtigen Moment einen weisen geistlichen Führer zu finden. Und wie darf man dann sagen, Gott versuche den Menschen nicht über seine Kräfte? Ich bin hier zwar geneigt zu sagen, daß schiefe Begriffe viel Unheil angerichtet haben, aber die Wahrheit ist, daß ich gar _nicht weiß_, was Heil & was Unheil anstiftet.
 
 ### [Ms-137](/ms-137/#57b.3) <span class="fac">[57b\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/57b.webp)</span>
 
@@ -2293,7 +2293,7 @@ Wovon sagt man denn “es ist in meiner Macht”? – Man sagt es wo man einen U
 
 ### [Ms-137](/ms-137/#130a.8+130b.1) <span class="fac">[130a\[8\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/130a.webp),[130b\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/130b.webp)</span>
 
-Das heißt aber nicht, daß es richtig ist zu sagen: “Er straft, obgleich man nicht anders _kann_.” – Wohl aber könnte man sagen: Hier wird gestraft, wo der Mensch nicht strafen dürfte. Und der Begriff der ‘Strafe’ überhaupt ändert sich hier. Denn die alten Illustrationen lassen sich hier nicht mehr anwenden, oder müssen nun ganz anders angewendet werden. Sieh Dir nur eine Allegorie an wie “The Pilgrim's Progress” & wie hier alles – im menschlichen Sinne – nicht stimmt. – Aber stimmt sie nicht doch? d.h.: läßt sie nicht anwenden? Sie ist ja angewendet worden. (Auf den Bahnhöfen gibt es Zifferblätter mit zwei Zeigern, sie zeigen an, wann der nächste Zug abfährt. Sie schauen aus wie Uhren & sind keine; haben aber ihre Verwendung.) (Es gäbe hier ein besseres Gleichnis.)
+Das heißt aber nicht, daß es richtig ist zu sagen: “Er straft, obgleich man nicht anders _kann_.” – Wohl aber könnte man sagen: Hier wird gestraft, wo der Mensch nicht strafen dürfte. Und der Begriff der ‘Strafe’ überhaupt ändert sich hier. Denn die alten Illustrationen lassen sich hier nicht mehr anwenden, oder müssen nun ganz anders angewendet werden. Sieh Dir nur eine Allegorie an wie “[The Pilgrim's Progress]{lang="en"}” & wie hier alles – im menschlichen Sinne – nicht stimmt. – Aber stimmt sie nicht doch? d.h.: läßt sie nicht anwenden? Sie ist ja angewendet worden. (Auf den Bahnhöfen gibt es Zifferblätter mit zwei Zeigern, sie zeigen an, wann der nächste Zug abfährt. Sie schauen aus wie Uhren & sind keine; haben aber ihre Verwendung.) (Es gäbe hier ein besseres Gleichnis.)
 
 ### [Ms-137](/ms-137/#130b.2) <span class="fac">[130b\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/130b.webp)</span>
 
@@ -2351,7 +2351,7 @@ Der Begriff des ‘Festes’. Für uns mit Lustbarkeit verbunden; zu einer ander
 
 ### [Ms-137](/ms-137/#140a.8+140b.1) <span class="fac">[140a\[8\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/140a.webp),[140b\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/140b.webp)</span>
 
-“Le stile c'est l'homme” “Le stile c'est l'homme même.” Der erste Ausdruck hat eine billige epigrammatische Kürze. Der zweite, richtige, eröffnet eine ganz andere Perspektive. Er sagt, daß der Stil das _Bild_ des Menschen sei.
+[“Le stile c'est l'homme” “Le stile c'est l'homme même.”]{lang="fr"} Der erste Ausdruck hat eine billige epigrammatische Kürze. Der zweite, richtige, eröffnet eine ganz andere Perspektive. Er sagt, daß der Stil das _Bild_ des Menschen sei.
 
 ### [Ms-137](/ms-137/#140b.2) <span class="fac">[140b\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/140b.webp)</span>
 

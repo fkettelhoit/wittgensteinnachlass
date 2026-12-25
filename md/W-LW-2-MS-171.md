@@ -94,7 +94,7 @@ Jemand stöhnt in der Narkose oder im Schlaf. Man fragt mich “Hat er Schmerzen
 
 Etwas stellt sich als Schmerz oder als Verstellung heraus. Und das ist den Begriffen ‘Schmerz’ & ‘Verstellung’ wesentlich, auch wenn es sich nicht in jeder ihrer Anwendungen herausstellt.
 
-### [Ms-171](/ms-171/#9.2) <span class="fac">[9\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-171/9.webp)</span>
+### [Ms-171](/ms-171/#9.2) <span class="fac">[9\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-171/9.webp)</span> {lang="en"}
 
 “Beyond a reasonable doubt”
 

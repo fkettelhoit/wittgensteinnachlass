@@ -857,11 +857,11 @@ But how is it possible for one thing to stand for another? I cannot have just an
 
 ### [Ms-114](/ms-114/#61v.2+62r.1) <span class="fac">[61v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/61v.webp),[62r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/62r.webp)</span>
 
-<span class="series-number">47</span> One says: a red tile, or the like, is the primary sign for the colour red, the word by contrast a secondary sign: for it explains the meaning of the word “rot” [red] when I point to a red tile, etc., but not when I say that “rot” means the same as “rouge”.
+<span class="series-number">47</span> One says: a red tile, or the like, is the primary sign for the colour red, the word by contrast a secondary sign: for it explains the meaning of the word “rot” [red] when I point to a red tile, etc., but not when I say that “rot” means the same as “[rouge]{lang="fr"}”.
 
 ### [Ms-114](/ms-114/#123r.4+123v.1) <span class="fac">[123r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/123r.webp),[123v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/123v.webp)</span>
 
-But do I not explain the meaning of the word “rot” [red] to a Frenchman in just this way? “Yes, but only because he has learnt the meaning of ‘rouge’ by means of an _ostensive_ definition.” But must this definition be present to him (& otherwise it is mere history), or a red mental image, when he understands my explanation “rot = rouge”? Must such an image be present when he, as we would say, uses the word “rouge” with understanding? (Think of the command: “Imagine a circular red patch!”)
+But do I not explain the meaning of the word “rot” [red] to a Frenchman in just this way? “Yes, but only because he has learnt the meaning of ‘[rouge]{lang="fr"}’ by means of an _ostensive_ definition.” But must this definition be present to him (& otherwise it is mere history), or a red mental image, when he understands my explanation “rot = [rouge]{lang="fr"}”? Must such an image be present when he, as we would say, uses the word “[rouge]{lang="fr"}” with understanding? (Think of the command: “Imagine a circular red patch!”)
 
 ### [Ms-114](/ms-114/#62v.3) <span class="fac">[62v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/62v.webp)</span>
 

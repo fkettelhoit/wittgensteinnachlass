@@ -21,11 +21,17 @@ tags and link targets are left alone. The spans exist only in the built page or 
 import re
 import sys
 
+import coded
+
 MARK = '<span class="gm">{}</span>'
 LETTER = r"(?:[^\W\d_]|&)"
 WORD = rf"{LETTER}(?:[^\s/⟦⟧<>_*⌞⌟\[\]()]*{LETTER})?"
 # A reading may carry a doubt mark or emphasis over the whole word (`sagt/⌞heißt⌟`).
-READING = rf"(?:_⌞{WORD}⌟_|⌞_{WORD}_⌟|⌞{WORD}⌟|_{WORD}_|{WORD})"
+READING = r"(?:_⌞{0}⌟_|⌞_{0}_⌟|⌞{0}⌟|_{0}_|{0})"
+# It may be marked as a passage in code or in another language (coded.py), within the doubt mark
+# or around it.
+PASSAGE = r"(?:{0}|\[{0}\]\{{[^{{}}\n]*\}})"
+READING = PASSAGE.format(READING.format(PASSAGE.format(WORD)))
 BARE = re.compile(rf"{READING}(?:/{READING})+")
 # Tags, link targets, and the document's title and page references (a section title, `## `, is
 # Wittgenstein's text).
@@ -124,8 +130,8 @@ def same_apart_from_revisions(german, english):
     """Whether the two are the same text but for the revisions, which only the German has.
     A revision within one of two words gives them brackets: `⟦⟦a ⤳ b⟧ // c⟧` for `b/c`."""
     def words(text):
-        return WORD_GROUP.sub(lambda m: m.group(1).replace(" // ", "/"), text)
-    return german == english or words(settle(german)) == words(english)
+        return WORD_GROUP.sub(lambda m: m.group(1).replace(" // ", "/"), coded.plain(text))
+    return german == english or words(settle(coded.plain(german))) == words(english)
 
 
 def earlier_states(text, protected):

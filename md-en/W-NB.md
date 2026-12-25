@@ -2203,7 +2203,7 @@ Is spatial compositeness also logical compositeness? It does seem so!
 
 ### [Ms-102](/ms-102/#87r.1) <span class="fac">[87r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/87r.webp)</span>
 
-But what does a uniformly coloured part of my visual image consist of, for example? Of minimum sensibile? How, then, would one determine the location of each such minimum?
+But what does a uniformly coloured part of my visual image consist of, for example? Of [minimum sensibile]{lang="la"}? How, then, would one determine the location of each such minimum?
 
 ### [Ms-102](/ms-102/#87r.2) <span class="fac">[87r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/87r.webp)</span>
 
@@ -2461,7 +2461,7 @@ How, for example, would we describe a surface uniformly covered with blue?
 
 25.05.1915
 
-Does the visual image of a minimum visibile really appear to us indivisible? What has extension is divisible. Are there parts of our visual image that have _no_ extension? Those of the fixed stars, perhaps? –
+Does the visual image of a [minimum visibile]{lang="la"} really appear to us indivisible? What has extension is divisible. Are there parts of our visual image that have _no_ extension? Those of the fixed stars, perhaps? –
 
 ### [Ms-102](/ms-102/#107r.3+108r.1) <span class="fac">[107r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/107r.webp),[108r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/108r.webp)</span>
 
@@ -3287,7 +3287,7 @@ What happens when propositions approach the truth?
 
 ### [Ms-102](/ms-102/#185r.4+186r.1) <span class="fac">[185r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/185r.webp),[186r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/186r.webp)</span>
 
-But logic as it appears, for example, in the ‘Principia Mathematica’ can be applied quite well to our ordinary propositions: for example, from ‘All men are mortal’ and ‘Socrates is a man’ there follows, according to this logic, ‘Socrates is mortal’, which is evidently right, although, just as evidently, I do not know what structure the thing Socrates or the property of mortality has. Here they function precisely as simple objects.
+But logic as it appears, for example, in the ‘[Principia Mathematica]{lang="la"}’ can be applied quite well to our ordinary propositions: for example, from ‘All men are mortal’ and ‘Socrates is a man’ there follows, according to this logic, ‘Socrates is mortal’, which is evidently right, although, just as evidently, I do not know what structure the thing Socrates or the property of mortality has. Here they function precisely as simple objects.
 
 ### [Ms-102](/ms-102/#186r.2) <span class="fac">[186r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/186r.webp)</span>
 
@@ -4105,7 +4105,7 @@ It is now clear why I thought thinking and speaking were the same. For thinking 
 
 19.09.1916
 
-Humanity has always sought a science in which simplex sigillum veri holds.
+Humanity has always sought a science in which [simplex sigillum veri]{lang="la"} holds.
 
 ### [Ms-103](/ms-103/#53r.3+54r.1) <span class="fac">[53r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/53r.webp),[54r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-103/54r.webp)</span>
 

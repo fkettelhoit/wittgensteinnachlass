@@ -1082,6 +1082,14 @@ pub fn detect_changed_remarks(
         }
     }
 
+    // A mark for a passage in another language doesn't change the text to translate (one in
+    // code has to be marked in the English too).
+    let same = |old: &str, new: &str| {
+        old == new
+            || crate::coded::plain(old) == crate::coded::plain(new)
+                && old.matches("]{.coded").count() == new.matches("]{.coded").count()
+    };
+
     // Compare current remarks against old
     let mut changed = Vec::new();
     for (i, r) in current_remarks.iter().enumerate() {
@@ -1090,7 +1098,7 @@ pub fn detect_changed_remarks(
             continue;
         }
         match old_map.get(&dedup_anchor(&anchor)) {
-            Some(old_body) if old_body == &r.body => {} // unchanged
+            Some(old_body) if same(old_body, &r.body) => {} // unchanged
             _ => changed.push((i, anchor)),             // changed or new
         }
     }
@@ -1485,6 +1493,15 @@ mod tests {
         assert_eq!(anchor_from_doc_heading(mixed), "74av.4+75r.1");
         assert_eq!(anchor_from_doc_heading(plain), "128a.2");
         assert_eq!(anchor_from_doc_heading("### [1\\[1\\]](https://cdn/1.webp)"), "1.1");
+    }
+
+    #[test]
+    fn a_language_mark_does_not_make_a_translation_stale() {
+        let doc = |body: &str| format!("# Ms-1\n\n### [1\\[1\\]](https://cdn/1.webp)\n\n{body}\n");
+        let changed = |old: &str, new: &str| detect_changed_remarks(&doc(old), &doc(new)).len();
+        assert_eq!(changed("Bis 10 [p.m.]{lang=\"en\"} [so]{.coded}", "Bis 10 p.m. [so]{.coded lang=\"en\"}"), 0);
+        assert_eq!(changed("Bis 10 p.m.", "Bis 11 p.m."), 1);
+        assert_eq!(changed("Bis 10 p.m.", "[Bis 10 p.m.]{.coded}"), 1);
     }
 
     // Ts-222 class: the German `>` was escaped to `\>`; the English still has the

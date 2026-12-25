@@ -1097,7 +1097,7 @@ Bei welcher Gelegenheit wird man sagen: “wenn Du der Regel folgst _muß_ das h
 
 ### [Ms-164](/ms-164/#142.2+143.1) <span class="fac">[142\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/142.webp),[143\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/143.webp)</span>
 
-<span class="series-number">47</span> “Ich weiß doch bei jedem Schritt absolut, was ich zu tun habe; was die Regel von mir fordert. Die Regel, wie ich sie auffasse. I don't reason. Das Bild der Regel macht es klar, wie das Bild der Reihe fortzusetzen ist. Ich weiß doch bei jedem Schritt, was ich zu tun habe. Ich sehe es ganz klar vor mir. Es mag langweilig sein, aber es ist kein Zweifel, was ich zu tun habe.” Woher diese Sicherheit? Aber warum frage ich dies? Ist es nicht genug, daß diese Sicherheit existiert. Wozu soll ich noch eine Quelle für sie suchen? (Und _Ursachen_ für sie kann ich ja angeben.)
+<span class="series-number">47</span> “Ich weiß doch bei jedem Schritt absolut, was ich zu tun habe; was die Regel von mir fordert. Die Regel, wie ich sie auffasse. [I don't reason.]{lang="en"} Das Bild der Regel macht es klar, wie das Bild der Reihe fortzusetzen ist. Ich weiß doch bei jedem Schritt, was ich zu tun habe. Ich sehe es ganz klar vor mir. Es mag langweilig sein, aber es ist kein Zweifel, was ich zu tun habe.” Woher diese Sicherheit? Aber warum frage ich dies? Ist es nicht genug, daß diese Sicherheit existiert. Wozu soll ich noch eine Quelle für sie suchen? (Und _Ursachen_ für sie kann ich ja angeben.)
 
 ### [Ms-164](/ms-164/#144.1) <span class="fac">[144\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-164/144.webp)</span> {.crossed}
 

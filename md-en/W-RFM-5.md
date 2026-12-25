@@ -830,7 +830,7 @@ Or what if one were to regard continuity as a property of the sign “x² + y² 
 
 ### [Ms-127](/ms-127/#37.2+38.1) <span class="fac">[37\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/37.webp),[38\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/38.webp)</span>
 
-In that test of the equation something is done that is connected with certain extensions. But not as if it were an extension that would in some way be equivalent to the equation itself. Certain extensions are merely alluded to, so to speak. – It is not that the extension is what really matters here and is described intensionally only faute de mieux; rather, the _intension_ is described—or represented—by means of certain extensions that arise from it here and there.
+In that test of the equation something is done that is connected with certain extensions. But not as if it were an extension that would in some way be equivalent to the equation itself. Certain extensions are merely alluded to, so to speak. – It is not that the extension is what really matters here and is described intensionally only [faute de mieux]{lang="fr"}; rather, the _intension_ is described—or represented—by means of certain extensions that arise from it here and there.
 
 ### [Ms-127](/ms-127/#38.2+39.1) <span class="fac">[38\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/38.webp),[39\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/39.webp)</span>
 

@@ -12,7 +12,7 @@
 
 ## Philosophische Bemerkungen
 
-### [Ts-209](/ts-209/#TP.2) <span class="fac">[TP\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/TP.webp)</span>
+### [Ts-209](/ts-209/#TP.2) <span class="fac">[TP\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/TP.webp)</span> {lang="la"}
 
 Et multi ante nos vitam istam agentes, praestruxerant aerumnosas vias, per quas transire cogebamur multiplicato labore et dolore filiis Adam. (Augustinus)
 
@@ -106,7 +106,7 @@ Gewiß geht das Denken der gewöhnlichen Menschen in einer Mischung von Symbolen
 
 ### [Ts-209](/ts-209/#3.2) <span class="fac">[3\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/3.webp)</span>
 
-<span class="series-number">7</span> Die Grammatik ist eine “theory of logical types”.
+<span class="series-number">7</span> Die Grammatik ist eine “[theory of logical types]{lang="en"}”.
 
 ### [Ts-209](/ts-209/#3.3) <span class="fac">[3\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/3.webp)</span>
 
@@ -190,7 +190,7 @@ Denken wir uns etwa ein Schaltwerk, dessen Hebel 4 Stellungen annehmen kann. Nun
 
 ### [Ts-209](/ts-209/#6.1) <span class="fac">[6\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/6.webp)</span>
 
-Man kann sagen: Der Sinn eines Satzes ist sein Zweck. (Oder von einem Wort “its meaning is its purpose”.)
+Man kann sagen: Der Sinn eines Satzes ist sein Zweck. (Oder von einem Wort “[its meaning is its purpose]{lang="en"}”.)
 
 ### [Ts-209](/ts-209/#6.2) <span class="fac">[6\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/6.webp)</span>
 
@@ -562,7 +562,7 @@ Soll ich konstatieren, ob 2 Punkte eine gewisse Entfernung haben, so muß ich di
 
 ### [Ts-209](/ts-209/#16.10) <span class="fac">[16\[10\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/16.webp)</span>
 
-<span class="series-number">44</span> Wie ist eine “formally certified proposition” möglich? Es wäre ein Satz, dem man ansieht, ob er wahr oder falsch ist. Aber wie kann man durch Hinsehen auf den Satz oder den Gedanken herausfinden, daß er wahr ist? Der Gedanke ist doch etwas ganz anderes als der Sachverhalt, den der Satz behauptet.
+<span class="series-number">44</span> Wie ist eine “[formally certified proposition]{lang="en"}” möglich? Es wäre ein Satz, dem man ansieht, ob er wahr oder falsch ist. Aber wie kann man durch Hinsehen auf den Satz oder den Gedanken herausfinden, daß er wahr ist? Der Gedanke ist doch etwas ganz anderes als der Sachverhalt, den der Satz behauptet.
 
 ### [Ts-209](/ts-209/#16.11) <span class="fac">[16\[11\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/16.webp)</span>
 
@@ -796,7 +796,7 @@ Kann ich mir Schmerzen in der Spitze meines Nagels denken, oder in meinen Haaren
 
 ### [Ts-209](/ts-209/#26.1) <span class="fac">[26\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/26.webp)</span>
 
-<span class="series-number">65</span> Hier ist die Logik unserer Sprache so schwer zu erfassen: Unsere Sprache gebraucht den Ausdruck “meine Schmerzen” und “seine Schmerzen” und auch die Ausdrücke “ich habe (oder fühle) Schmerzen” und “er hat (oder fühlt) Schmerzen”. Ein Ausdruck “ich fühle meine Schmerzen” oder “ich fühle seine Schmerzen” ist Unsinn. Und darauf scheint mir am Ende die ganze Kontroverse über den Behaviourism zu beruhen.
+<span class="series-number">65</span> Hier ist die Logik unserer Sprache so schwer zu erfassen: Unsere Sprache gebraucht den Ausdruck “meine Schmerzen” und “seine Schmerzen” und auch die Ausdrücke “ich habe (oder fühle) Schmerzen” und “er hat (oder fühlt) Schmerzen”. Ein Ausdruck “ich fühle meine Schmerzen” oder “ich fühle seine Schmerzen” ist Unsinn. Und darauf scheint mir am Ende die ganze Kontroverse über den [Behaviourism]{lang="en"} zu beruhen.
 
 ### [Ts-209](/ts-209/#26.2) <span class="fac">[26\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/26.webp)</span>
 
@@ -876,7 +876,7 @@ Die Sprache selbst gehört zum zweiten System. Wenn ich eine Sprache beschreibe,
 
 ### [Ts-209](/ts-209/#28.1) <span class="fac">[28\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/28.webp)</span>
 
-<span class="series-number">69</span> Ist es nicht so: Das Phänomen (specious present) enthält die Zeit, ist aber nicht in der Zeit? Seine Form ist die Zeit, aber es hat keinen Platz in der Zeit.
+<span class="series-number">69</span> Ist es nicht so: Das Phänomen ([specious present]{lang="en"}) enthält die Zeit, ist aber nicht in der Zeit? Seine Form ist die Zeit, aber es hat keinen Platz in der Zeit.
 
 ### [Ts-209](/ts-209/#28.2) <span class="fac">[28\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/28.webp)</span>
 
@@ -1334,7 +1334,7 @@ Das Problem ist: Wie kann man Vorbereitungen zum Empfang von etwas eventuell Exi
 
 ### [Ts-209](/ts-209/#42.9) <span class="fac">[42\[9\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/42.webp)</span>
 
-Das Axiom of infinity ist schon darum ein Unsinn, weil die Möglichkeit, es auszusprechen, unendlich viele Dinge – also, was es behaupten will – voraussetzen würde. Von den logischen Begriffen, z.B. von der Unendlichkeit, kann man sagen, daß ihre Essenz ihre Existenz beweist.
+Das [Axiom of infinity]{lang="en"} ist schon darum ein Unsinn, weil die Möglichkeit, es auszusprechen, unendlich viele Dinge – also, was es behaupten will – voraussetzen würde. Von den logischen Begriffen, z.B. von der Unendlichkeit, kann man sagen, daß ihre Essenz ihre Existenz beweist.
 
 ### [Ts-209](/ts-209/#42.10) <span class="fac">[42\[10\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/42.webp)</span>
 
@@ -1793,7 +1793,7 @@ Es wäre etwa so: Wir haben eine unendlich lange Baumreihe und ich mache, um sie
 
 ### [Ts-209](/ts-209/#55.5) <span class="fac">[55\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/55.webp)</span>
 
-Man kann auch nicht sagen: “Der Satz kann alle Zahlen nicht sukzessive erfassen, so muß er sie durch den Begriff fassen”, als ob das faute de mieux so wäre: “Weil er es _so_ nicht kann, muß er es auf die andere Art tun”. Aber so ist es nicht: Ein sukzessives Erfassen ist schon möglich, nur führt es eben _nicht_ zur Gesamtheit. Die Gesamtheit aber ist nur als Begriff vorhanden.
+Man kann auch nicht sagen: “Der Satz kann alle Zahlen nicht sukzessive erfassen, so muß er sie durch den Begriff fassen”, als ob das [faute de mieux]{lang="fr"} so wäre: “Weil er es _so_ nicht kann, muß er es auf die andere Art tun”. Aber so ist es nicht: Ein sukzessives Erfassen ist schon möglich, nur führt es eben _nicht_ zur Gesamtheit. Die Gesamtheit aber ist nur als Begriff vorhanden.
 
 ### [Ts-209](/ts-209/#55.6) <span class="fac">[55\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/55.webp)</span>
 
@@ -2663,7 +2663,7 @@ Das Unglück ist, daß unsere Sprache so grundverschiedene Dinge mit jedem der W
 
 ### [Ts-209](/ts-209/#81.1) <span class="fac">[81\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/81.webp)</span>
 
-Es frägt sich wieder, welche Art der Verifikation lasse ich für meine Hypothese gelten? Oder kann ich vorläufig – faute de mieux – die empirische gelten lassen, solange ich noch keinen “strengen Beweis” habe? Nein. Solange ein solcher Beweis nicht besteht, besteht gar keine Verbindung zwischen meiner Hypothese und dem “Begriff” der Primzahl.
+Es frägt sich wieder, welche Art der Verifikation lasse ich für meine Hypothese gelten? Oder kann ich vorläufig – [faute de mieux]{lang="fr"} – die empirische gelten lassen, solange ich noch keinen “strengen Beweis” habe? Nein. Solange ein solcher Beweis nicht besteht, besteht gar keine Verbindung zwischen meiner Hypothese und dem “Begriff” der Primzahl.
 
 ### [Ts-209](/ts-209/#81.2) <span class="fac">[81\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/81.webp)</span>
 
@@ -2743,7 +2743,7 @@ Das “c” im Skolem'schen Beweis hat _im_ Beweis noch keine Bedeutung, es steh
 
 Nehmen wir nun an, ich will den Satz auf 5, 6, 7, anwenden, so sagt mir der Beweis, daß ich das bestimmt darf. Wenn ich nämlich diese Ziffern in der Form ((1 + 1) + 1) etc. schreibe, so kann ich erkennen, daß der Satz ein Glied jener Satzreihe ist, die mir der letzte Satz der Skolem'schen Beweiskette darstellt. Dieses Erkennen ist wieder nicht beweisbar sondern intuitiv.
 
-### [Ts-209](/ts-209/#83.2) <span class="fac">[83\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/83.webp)</span>
+### [Ts-209](/ts-209/#83.2) <span class="fac">[83\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/83.webp)</span> {lang="en"}
 
 “Every symbol is what it is and not another symbol”.
 
@@ -2845,7 +2845,7 @@ Die Verifikation ist nicht _ein_ Anzeichen der Wahrheit, sondern _der_ Sinn des 
 
 ### [Ts-209](/ts-209/#85.8) <span class="fac">[85\[8\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/85.webp)</span>
 
-Eigentlich hat ja schon Russell durch seine Theorie der Deskriptionen gezeigt, daß man sich nicht eine Kenntnis der Dinge von hinten herum erschleichen kann und daß es nur _scheinen_ kann, als wüßten wir von den Dingen mehr, als sie uns auf geradem Weg geoffenbart haben. Aber er hat durch das Wort “indirect knowledge” wieder alles verhüllt.
+Eigentlich hat ja schon Russell durch seine Theorie der Deskriptionen gezeigt, daß man sich nicht eine Kenntnis der Dinge von hinten herum erschleichen kann und daß es nur _scheinen_ kann, als wüßten wir von den Dingen mehr, als sie uns auf geradem Weg geoffenbart haben. Aber er hat durch das Wort “[indirect knowledge]{lang="en"}” wieder alles verhüllt.
 
 ### [Ts-209](/ts-209/#86.1) <span class="fac">[86\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/86.webp)</span>
 
@@ -3753,7 +3753,7 @@ Der Beweis, der zeigt, daß etwas die, einer Zahl nötigen, Eigenschaften hat, m
 
 ### [Ts-209](/ts-209/#109.3) <span class="fac">[109\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/109.webp)</span>
 
-Ist F nicht auch eine unendliche Einschränkung eines Intervalls? Wie kann ich wissen, daß, oder ob, sich die Spirale nicht in diesem Punkt zusammenziehen wird? Im Falle der √2 weiß ich es. Kann ich nun eine solche Spirale auch eine Zahl nennen? Eine Spirale, die for all I know, an einem rationalen Punkt stehen bleiben kann. Aber das kann es auch nicht sein: Es ist das Fehlen einer _Methode_ des Vergleichs mit den Rationalzahlen. Denn: das Entwickeln der Extension ist keine solche Methode, da ich nie wissen kann, ob oder wann, es zu einer Entscheidung führen wird. Es ist keine Methode ins Unbestimmte hinein zu entwickeln, wenn auch dieses Entwickeln zu einem Resultat des Vergleichs führt. Dagegen ist es eine Methode, _a_ zu quadratieren und zu sehen, ob das Quadrat größer oder kleiner als 2 ist.
+Ist F nicht auch eine unendliche Einschränkung eines Intervalls? Wie kann ich wissen, daß, oder ob, sich die Spirale nicht in diesem Punkt zusammenziehen wird? Im Falle der √2 weiß ich es. Kann ich nun eine solche Spirale auch eine Zahl nennen? Eine Spirale, die [for all I know]{lang="en"}, an einem rationalen Punkt stehen bleiben kann. Aber das kann es auch nicht sein: Es ist das Fehlen einer _Methode_ des Vergleichs mit den Rationalzahlen. Denn: das Entwickeln der Extension ist keine solche Methode, da ich nie wissen kann, ob oder wann, es zu einer Entscheidung führen wird. Es ist keine Methode ins Unbestimmte hinein zu entwickeln, wenn auch dieses Entwickeln zu einem Resultat des Vergleichs führt. Dagegen ist es eine Methode, _a_ zu quadratieren und zu sehen, ob das Quadrat größer oder kleiner als 2 ist.
 
 ### [Ts-209](/ts-209/#109.4) <span class="fac">[109\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/109.webp)</span>
 
@@ -4201,7 +4201,7 @@ Ein Gesichts-Kreis und eine Gesichts-Gerade können ein Stück miteinander gemei
 
 ### [Ts-209](/ts-209/#125.3) <span class="fac">[125\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/125.webp)</span>
 
-Man kann nun _unmittelbar_ Farben als Mischungen von rot, grün, blau, gelb, schwarz und weiß erkennen. Dabei ist Farbe immer color, nie pigmentum, nie Licht, nie Vorgang auf oder in der Netzhaut etc. Man kann auch sehen, daß die eine Farbe rötlicher ist als die andere, oder weißlicher etc. Aber kann ich eine Metrik der Farben finden? Hat es einen Sinn zu sagen, daß die eine Farbe etwa in Bezug auf ihren Gehalt an Rot _in der Mitte_ zwischen zwei andern Farben steht? Es scheint jedenfalls einen Sinn zu haben, zu sagen, die eine Farbe steht einer andern in dieser Beziehung näher als einer dritten.
+Man kann nun _unmittelbar_ Farben als Mischungen von rot, grün, blau, gelb, schwarz und weiß erkennen. Dabei ist Farbe immer [color]{lang="la"}, nie [pigmentum]{lang="la"}, nie Licht, nie Vorgang auf oder in der Netzhaut etc. Man kann auch sehen, daß die eine Farbe rötlicher ist als die andere, oder weißlicher etc. Aber kann ich eine Metrik der Farben finden? Hat es einen Sinn zu sagen, daß die eine Farbe etwa in Bezug auf ihren Gehalt an Rot _in der Mitte_ zwischen zwei andern Farben steht? Es scheint jedenfalls einen Sinn zu haben, zu sagen, die eine Farbe steht einer andern in dieser Beziehung näher als einer dritten.
 
 ### [Ts-209](/ts-209/#125.4) <span class="fac">[125\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/125.webp)</span>
 
@@ -4531,7 +4531,7 @@ Wenn ich behaupte “das ist die Regel”, so hat das nur so lange Sinn, als ich
 
 ### [Ts-209](/ts-209/#136.7) <span class="fac">[136\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/136.webp)</span>
 
-Was heißt bei einem Häufigkeitsexperiment “in the long run”? Ein Experiment muß einen Anfang und ein Ende haben.
+Was heißt bei einem Häufigkeitsexperiment “[in the long run]{lang="en"}”? Ein Experiment muß einen Anfang und ein Ende haben.
 
 ### [Ts-209](/ts-209/#136.8) <span class="fac">[136\[8\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/136.webp)</span>
 
@@ -4717,7 +4717,7 @@ Wenn wir fragen: “worin besteht die Unendlichkeit der Zeit”, so wird man uns
 
 ### [Ts-215a](/ts-215a/#9.3+10.1+11.1) <span class="fac">[9\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-215a/9.webp),[10\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-215a/10.webp),[11\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-215a/11.webp)</span>
 
-Vergleichen wir die Sätze: “ich richte meine Handlungsweise darauf ein, daß dieser Zustand noch 2 Jahre dauern wird” und “ich richte mich darauf ein, daß dieser Zustand ewig dauern wird”. – Hat der Satz Sinn: “ich glaube (oder erwarte, oder hoffe), daß es die unendliche Zeit hindurch so bleiben wird”? – Man kann sagen: “ich treffe Vorbereitungen für die nächsten 3 Tage”, oder 10 Jahre, etc., und auch “ich treffe Vorbereitungen auf unbestimmte Zeit”; – aber auch: “auf unendliche Zeit”? Wenn ich “Vorbereitungen auf unbestimmte Zeit treffe”, dann läßt sich gewiß ein Zeitraum angeben, für den ich jedenfalls keine Vorbereitungen mehr treffe. D.h., aus dem Satz “ich treffe Vorbereitungen für unbestimmte Zeit” folgt nicht jeder beliebige Satz von der Form: “ich treffe Vorbereitungen für n Jahre”. Denken wir gar an den Satz: “ich _vermute_, daß dieser Zustand ohne Ende so weitergehen wird”! Oder an den komischen Klang der Widerlegung: “Du hast gesagt, dieses Uhrwerk werde immer so weitergehen, – nun, es steht _jetzt_ schon”. Wir fühlen, daß ja doch auch jede endliche Vorhersage einer zu langen <span class="doubt">Gangdauer</span> durch die Tatsache widerlegt wäre, und die Widerlegung daher in irgend einem Sinn mit der Behauptung inkommensurabel sei. – Es ist nämlich Unsinn, zu sagen: “das Uhrwerk ist nicht unendlich weiter gelaufen, sondern nach 10 Jahren stehen geblieben” (oder, noch komischer: “…, sondern schon nach 10 Jahren stehen geblieben”). Wie seltsam, wenn man sagte: “Es gehört große Kühnheit dazu, etwas auf 100 Jahre vorauszusagen; – aber welche Kühnheit muß dazu gehören, um etwas auf unendliche Zeit vorauszusagen, wie es Newton im Trägheitsgesetz getan hat!” Ich glaube, das wird immer so weiter gehen”. – “Ist es nicht genug (for all practical purposes), wenn Du sagst, Du glaubst, es werde noch 10000 Jahre so weiter gehen?” – Wir müssen nämlich fragen: kann es Gründe zu diesem Glauben geben? Welches sind sie? Welches sind die Gründe zur Annahme, daß die Uhr noch 1000 Jahre lang weiter gehen wird; welches, die Gründe für die Annahme, daß sie noch 10000 Jahre gehen wird; – und welches nun die Gründe zur unendlichen Annahme?! – Das ist es ja, was den Satz “ich vermute, daß es endlos so weitergehen wird” so komisch macht; wir wollen fragen: warum vermutest Du das? Wir wollen nämlich sagen, daß es sinnlos ist zu sagen, man vermute das: weil es sinnlos ist, von Gründen so einer Vermutung zu reden. Denken wir an den Satz: “dieser Komet wird sich in einer Parabel von der Gleichung … bewegen”. Wie wird dieser Satz gebraucht? Er kann nicht verifiziert werden; d.h.: _wir_ haben keine Verifikation in seiner Grammatik für ihn vorgesehen (das heißt natürlich nicht, daß man nicht sagen kann, es sei wahr; denn “p ist wahr” sagt dasselbe wie “p”). Der Satz kann uns nun dazu bringen, bestimmte Beobachtungen zu machen. Aber für die hätte es immer auch eine endliche Vorhersage getan. Er wird auch gewisse Handlungen bestimmen. Z.B. könnte er uns davon abhalten, den Kometen an dem und dem Ort zu suchen. Aber auch dazu hätte eine endliche Angabe genügt. Die Unendlichkeit der Hypothese besteht nicht in ihrer _Größe_, sondern in ihrer Unabgeschlossenheit.
+Vergleichen wir die Sätze: “ich richte meine Handlungsweise darauf ein, daß dieser Zustand noch 2 Jahre dauern wird” und “ich richte mich darauf ein, daß dieser Zustand ewig dauern wird”. – Hat der Satz Sinn: “ich glaube (oder erwarte, oder hoffe), daß es die unendliche Zeit hindurch so bleiben wird”? – Man kann sagen: “ich treffe Vorbereitungen für die nächsten 3 Tage”, oder 10 Jahre, etc., und auch “ich treffe Vorbereitungen auf unbestimmte Zeit”; – aber auch: “auf unendliche Zeit”? Wenn ich “Vorbereitungen auf unbestimmte Zeit treffe”, dann läßt sich gewiß ein Zeitraum angeben, für den ich jedenfalls keine Vorbereitungen mehr treffe. D.h., aus dem Satz “ich treffe Vorbereitungen für unbestimmte Zeit” folgt nicht jeder beliebige Satz von der Form: “ich treffe Vorbereitungen für n Jahre”. Denken wir gar an den Satz: “ich _vermute_, daß dieser Zustand ohne Ende so weitergehen wird”! Oder an den komischen Klang der Widerlegung: “Du hast gesagt, dieses Uhrwerk werde immer so weitergehen, – nun, es steht _jetzt_ schon”. Wir fühlen, daß ja doch auch jede endliche Vorhersage einer zu langen <span class="doubt">Gangdauer</span> durch die Tatsache widerlegt wäre, und die Widerlegung daher in irgend einem Sinn mit der Behauptung inkommensurabel sei. – Es ist nämlich Unsinn, zu sagen: “das Uhrwerk ist nicht unendlich weiter gelaufen, sondern nach 10 Jahren stehen geblieben” (oder, noch komischer: “…, sondern schon nach 10 Jahren stehen geblieben”). Wie seltsam, wenn man sagte: “Es gehört große Kühnheit dazu, etwas auf 100 Jahre vorauszusagen; – aber welche Kühnheit muß dazu gehören, um etwas auf unendliche Zeit vorauszusagen, wie es Newton im Trägheitsgesetz getan hat!” Ich glaube, das wird immer so weiter gehen”. – “Ist es nicht genug ([for all practical purposes]{lang="en"}), wenn Du sagst, Du glaubst, es werde noch 10000 Jahre so weiter gehen?” – Wir müssen nämlich fragen: kann es Gründe zu diesem Glauben geben? Welches sind sie? Welches sind die Gründe zur Annahme, daß die Uhr noch 1000 Jahre lang weiter gehen wird; welches, die Gründe für die Annahme, daß sie noch 10000 Jahre gehen wird; – und welches nun die Gründe zur unendlichen Annahme?! – Das ist es ja, was den Satz “ich vermute, daß es endlos so weitergehen wird” so komisch macht; wir wollen fragen: warum vermutest Du das? Wir wollen nämlich sagen, daß es sinnlos ist zu sagen, man vermute das: weil es sinnlos ist, von Gründen so einer Vermutung zu reden. Denken wir an den Satz: “dieser Komet wird sich in einer Parabel von der Gleichung … bewegen”. Wie wird dieser Satz gebraucht? Er kann nicht verifiziert werden; d.h.: _wir_ haben keine Verifikation in seiner Grammatik für ihn vorgesehen (das heißt natürlich nicht, daß man nicht sagen kann, es sei wahr; denn “p ist wahr” sagt dasselbe wie “p”). Der Satz kann uns nun dazu bringen, bestimmte Beobachtungen zu machen. Aber für die hätte es immer auch eine endliche Vorhersage getan. Er wird auch gewisse Handlungen bestimmen. Z.B. könnte er uns davon abhalten, den Kometen an dem und dem Ort zu suchen. Aber auch dazu hätte eine endliche Angabe genügt. Die Unendlichkeit der Hypothese besteht nicht in ihrer _Größe_, sondern in ihrer Unabgeschlossenheit.
 
 ### [Ts-215a](/ts-215a/#12.1) <span class="fac">[12\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-215a/12.webp)</span>
 

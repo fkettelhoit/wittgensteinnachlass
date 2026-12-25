@@ -1326,7 +1326,7 @@ What do you want to achieve by deciding that the word has only one meaning, or n
 
 ### [Ms-137](/ms-137/#108a.7) <span class="fac">[108a\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/108a.webp)</span>
 
-<span class="series-number">298</span> The question does not even occur to him: “Do ‘non’ & ‘ne’ have the same meaning?”
+<span class="series-number">298</span> The question does not even occur to him: “Do ‘[non]{lang="fr"}’ & ‘[ne]{lang="fr"}’ have the same meaning?”
 
 ### [Ms-137](/ms-137/#108b.1) <span class="fac">[108b\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/108b.webp)</span>
 
@@ -1344,7 +1344,7 @@ But now he also compares his language with the primitive language that is learne
 
 ### [Ms-137](/ms-137/#108b.4+109a) <span class="fac">[108b\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/108b.webp),[109a](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/109a.webp)</span>
 
-<span class="series-number">302</span> One can therefore ask: If a stranger comes to the people who say “non” & “ne”, at what stage will the difference be taught to him? Certainly not at first; he will learn a negation that does not recognize the difference.
+<span class="series-number">302</span> One can therefore ask: If a stranger comes to the people who say [“non” & “ne”]{lang="fr"}, at what stage will the difference be taught to him? Certainly not at first; he will learn a negation that does not recognize the difference.
 
 ### [Ms-137](/ms-137/#109a.1) <span class="fac">[109a\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/109a.webp)</span>
 
@@ -1500,7 +1500,7 @@ What makes this picture _his_ portrait? – It is designated as such in the cata
 
 ### [Ms-137](/ms-137/#112a.3) <span class="fac">[112a\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/112a.webp)</span>
 
-<span class="series-number">337</span> You set yourself tasks & then solve them, like a mathematician. The task: non & ne.
+<span class="series-number">337</span> You set yourself tasks & then solve them, like a mathematician. The task: [non & ne]{lang="fr"}.
 
 ### [Ms-137](/ms-137/#112a.4) <span class="fac">[112a\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/112a.webp)</span>
 
@@ -1516,7 +1516,7 @@ What makes this picture _his_ portrait? – It is designated as such in the cata
 
 ### [Ms-137](/ms-137/#112a.7+112b.1) <span class="fac">[112a\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/112a.webp),[112b\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/112b.webp)</span>
 
-<span class="series-number">341</span> Let us imagine _this_ use of “non” & “ne”: The two words are used like our “not”; in the same circumstances, sometimes one is used and sometimes the other; in this respect they behave just like synonymous words; only in the rare case of doubling is a distinction made. I will therefore be tempted to distinguish the word use ‘as _a whole_’ from a partial use. Yes, here the partial use will seem more important than the ‘whole’.
+<span class="series-number">341</span> Let us imagine _this_ use of [“non” & “ne”]{lang="fr"}: The two words are used like our “not”; in the same circumstances, sometimes one is used and sometimes the other; in this respect they behave just like synonymous words; only in the rare case of doubling is a distinction made. I will therefore be tempted to distinguish the word use ‘as _a whole_’ from a partial use. Yes, here the partial use will seem more important than the ‘whole’.
 
 ### [Ms-137](/ms-137/#112b.2) <span class="fac">[112b\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/112b.webp)</span>
 
@@ -1528,7 +1528,7 @@ What makes this picture _his_ portrait? – It is designated as such in the cata
 
 ### [Ms-137](/ms-137/#112b.4) <span class="fac">[112b\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/112b.webp)</span>
 
-<span class="series-number">344</span> Or also like this: The traveller, who explores the land where “non” & “ne” are used & tries to translate the language into his own, will have no reason to translate each into a separate word in his language – until he comes to a case of double negation (then he _may_ <span class="doubt">find</span> an equivalent in his language).
+<span class="series-number">344</span> Or also like this: The traveller, who explores the land where [“non” & “ne”]{lang="fr"} are used & tries to translate the language into his own, will have no reason to translate each into a separate word in his language – until he comes to a case of double negation (then he _may_ <span class="doubt">find</span> an equivalent in his language).
 
 ### [Ms-137](/ms-137/#112b.5) <span class="fac">[112b\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/112b.webp)</span>
 
@@ -1536,7 +1536,7 @@ What makes this picture _his_ portrait? – It is designated as such in the cata
 
 ### [Ms-137](/ms-137/#112b.6) <span class="fac">[112b\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/112b.webp)</span>
 
-<span class="series-number">346</span> “‘ne’ & ‘non’ have exactly the same meaning in all these cases.” One could say this, for example, if the words are _treated_ by the people themselves like synonyms in these cases. (And we know what that looks like.) – But it could also be that the tribe does not treat them like synonyms, does not ‘_mix_’ them, & they would still be synonyms for us.
+<span class="series-number">346</span> “[‘ne’ & ‘non’]{lang="fr"} have exactly the same meaning in all these cases.” One could say this, for example, if the words are _treated_ by the people themselves like synonyms in these cases. (And we know what that looks like.) – But it could also be that the tribe does not treat them like synonyms, does not ‘_mix_’ them, & they would still be synonyms for us.
 
 ### [Ms-137](/ms-137/#113a.4) <span class="fac">[113a\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/113a.webp)</span>
 
@@ -1718,7 +1718,7 @@ The if-feeling is not a feeling that accompanies the utterance of the word “if
 
 04.12.1948
 
-<span class="series-number">384</span> [non & ne] It has the same purpose, the same use – except for _one_ stipulation.
+<span class="series-number">384</span> [[non & ne]{lang="fr"}] It has the same purpose, the same use – except for _one_ stipulation.
 
 ### [Ms-137](/ms-137/#116a.7+116b.1) <span class="fac">[116a\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/116a.webp),[116b\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/116b.webp)</span>
 
@@ -3324,7 +3324,7 @@ But does that not simply mean that I could not then apply _these_ concepts, whic
 
 ### [Ms-138](/ms-138/#6b.5+7a.1) <span class="fac">[6b\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-138/6b.webp),[7a\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-138/7a.webp)</span>
 
-<span class="series-number">748</span> The truth is this: ‘lamenting’ is a concept that is not purely acoustic. But I can use it to describe something purely acoustic. (“The steam whistle gives a plaintive note”.) The word “to lament” could also lose all its non-acoustic associations & become a purely acoustic designation. (Roughly as the words “to travel” & “travailler” originally had an association with torment, which they then lost.)
+<span class="series-number">748</span> The truth is this: ‘lamenting’ is a concept that is not purely acoustic. But I can use it to describe something purely acoustic. (“The steam whistle gives a plaintive note”.) The word “to lament” could also lose all its non-acoustic associations & become a purely acoustic designation. (Roughly as the words “to travel” & “[travailler]{lang="fr"}” originally had an association with torment, which they then lost.)
 
 ### [Ms-138](/ms-138/#7a.2) <span class="fac">[7a\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-138/7a.webp)</span>
 
@@ -3624,7 +3624,7 @@ The _purpose_ of a sign. – “If you want him to come, wave your hand _like th
 
 ### [Ms-138](/ms-138/#14b.5) <span class="fac">[14b\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-138/14b.webp)</span>
 
-<span class="series-number">814</span> And one could, for example, say: “non” & “ne” fulfil more or less the same purposes, & also: “_This_ word has hardly any purpose. You can easily do without it.”
+<span class="series-number">814</span> And one could, for example, say: “[non]{lang="fr"}” & “[ne]{lang="fr"}” fulfil more or less the same purposes, & also: “_This_ word has hardly any purpose. You can easily do without it.”
 
 ### [Ms-138](/ms-138/#14b.6) <span class="fac">[14b\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-138/14b.webp)</span>
 
@@ -4226,7 +4226,7 @@ On what grounds can one say that a child must learn certain things before it can
 
 ### [Ms-138](/ms-138/#28b.4) <span class="fac">[28b\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-138/28b.webp)</span>
 
-<span class="series-number">947</span> And if a game of _expression_ develops, then of course I can say that a mind, an _inner life_, develops. But here what is inner no longer appears as the primum movens of the expression. (Just as little as mathematical thinking generates calculation, is the driving force behind calculation. And this is a remark about concepts.)
+<span class="series-number">947</span> And if a game of _expression_ develops, then of course I can say that a mind, an _inner life_, develops. But here what is inner no longer appears as the [primum movens]{lang="la"} of the expression. (Just as little as mathematical thinking generates calculation, is the driving force behind calculation. And this is a remark about concepts.)
 
 ### [Ms-138](/ms-138/#28b.5) <span class="fac">[28b\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-138/28b.webp)</span>
 

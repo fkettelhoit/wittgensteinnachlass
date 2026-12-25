@@ -1906,7 +1906,7 @@ The trouble is that our language designates such fundamentally different things 
 
 ### [Ts-213](/ts-213/#616r.3) <span class="fac">[616r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/616r.webp)</span>
 
-The question again is: what kind of verification do I accept for my hypothesis? Or can I provisionally – faute de mieux – accept empirical verification as long as I have no “rigorous proof”? No. As long as there is no such proof, there is no connection at all between my hypothesis and the “concept” of a prime number.
+The question again is: what kind of verification do I accept for my hypothesis? Or can I provisionally – [faute de mieux]{lang="fr"} – accept empirical verification as long as I have no “rigorous proof”? No. As long as there is no such proof, there is no connection at all between my hypothesis and the “concept” of a prime number.
 
 ### [Ts-213](/ts-213/#616r.4) <span class="fac">[616r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/616r.webp)</span>
 
@@ -3395,7 +3395,7 @@ One cannot think of the proposition that deals with all numbers as verified by w
 
 ### [Ts-213](/ts-213/#734r.2) <span class="fac">[734r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/734r.webp)</span>
 
-Nor can one say: “The proposition cannot grasp all the numbers in succession, so it must grasp them by means of the concept”, – as if this were so faute de mieux: “Because it cannot do it _this_ way, it must do it another way”. But grasping them in succession is indeed possible; it just does not lead to the totality. The totality lies: _not_ on the path we take step by step, – and not: at the infinitely distant end of that path. (All this means only – “P(0) & P(1) & P(2) & etc.” is not the sign of a logical product.)
+Nor can one say: “The proposition cannot grasp all the numbers in succession, so it must grasp them by means of the concept”, – as if this were so [faute de mieux]{lang="fr"}: “Because it cannot do it _this_ way, it must do it another way”. But grasping them in succession is indeed possible; it just does not lead to the totality. The totality lies: _not_ on the path we take step by step, – and not: at the infinitely distant end of that path. (All this means only – “P(0) & P(1) & P(2) & etc.” is not the sign of a logical product.)
 
 ### [Ts-213](/ts-213/#734r.3+735r.1) <span class="fac">[734r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/734r.webp),[735r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/735r.webp)</span>
 

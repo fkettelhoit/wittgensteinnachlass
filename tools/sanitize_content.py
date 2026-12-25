@@ -9,7 +9,8 @@ syntax is neutralized:
   - leading > (blockquote, Wittgenstein's angle-mark)   -> backslash-escaped
   - * _ ` in math image alt text                       -> HTML entities
 
-Passages in code (`[so]{.coded}`, which Hugo doesn't read) become elements (coded.py).
+Passages in code or in another language (`[so]{.coded}`, `[so]{lang="la"}`, which Hugo doesn't
+read) become elements (coded.py).
 
 It also makes the relative asset paths the parser writes (../math/, ../graphics/)
 site-absolute, so they resolve on nested pages such as /en/<doc>/ as well.

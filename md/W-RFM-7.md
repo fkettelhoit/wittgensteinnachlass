@@ -190,7 +190,7 @@ Aber das sagt nicht, daß dieser Gegensatz nicht nach allen Richtungen hin abfä
 
 ### [Ms-124](/ms-124/#35.1) <span class="fac">[35\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/35.webp)</span>
 
-Das piédestal, auf welchem die Math. für uns steht, hat sie vermöge einer bestimmten Rolle, welche die Sätze der Math. in unsern Sprachspielen spielen.
+Das [piédestal]{lang="fr"}, auf welchem die Math. für uns steht, hat sie vermöge einer bestimmten Rolle, welche die Sätze der Math. in unsern Sprachspielen spielen.
 
 ### [Ms-124](/ms-124/#36.2) <span class="fac">[36\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/36.webp)</span>
 
@@ -1467,7 +1467,7 @@ Es wird auch beobachtet:\
 und Einer zieht den Schluß:\
    ~ grün ⊃ rot ∙ blau ∙ ~ schwarz
 
-Und diese Implikationen sind ‘material implications’ in Russells Sinn.
+Und diese Implikationen sind ‘[material implications]{lang="en"}’ in Russells Sinn.
 
 ### [Ms-124](/ms-124/#173.2+174.1) <span class="fac">[173\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/173.webp),[174\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/174.webp)</span>
 

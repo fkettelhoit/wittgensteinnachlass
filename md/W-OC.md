@@ -384,7 +384,7 @@ Aber könnte ich nicht doch das Gegenteil glauben? Aber die Frage ist: wie würd
 
 ### [Ms-174](/ms-174/#19v.2+20r.1) <span class="fac">[19v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/19v.webp),[20r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/20r.webp)</span>
 
-<span class="series-number">90</span> “Ich weiß” hat eine primitive Bedeutung ähnlich & verwandt der von “Ich sehe”. (“wissen”, “videre”.) Und “ich wußte, daß er im Zimmer war, aber er war nicht im Zimmer” ist ähnlich wie “Ich sah ihn im Zimmer, aber er war nicht da”. “Ich weiß” soll eine Beziehung ausdrücken, nicht zwischen mir & einem Satzsinn (wie “Ich glaube”), sondern zwischen mir & einer Tatsache. So daß die _Tatsache_ in mein Bewußtsein aufgenommen wird. (Hier ist auch der Grund, warum man sagen will, man _wisse_ eigentlich nicht, was in der Außenwelt, sondern nur was im Reich der sogenannten Sinnesdaten geschieht.) Ein Bild des Wissens wäre dann das Wahrnehmen eines äußern Vorgangs durch Sehstrahlen, die ihn, wie er ist, in's Auge & Bewußtsein projizieren. Nur ist sofort die Frage, ob man denn dieser Projektion auch sicher sein könne. Und dieses Bild zeigt zwar die _Vorstellung_, die wir uns vom Wissen machen, aber nicht eigentlich, was dieser Vorstellung zu Grunde liegt.
+<span class="series-number">90</span> “Ich weiß” hat eine primitive Bedeutung ähnlich & verwandt der von “Ich sehe”. (“wissen”, “[videre]{lang="la"}”.) Und “ich wußte, daß er im Zimmer war, aber er war nicht im Zimmer” ist ähnlich wie “Ich sah ihn im Zimmer, aber er war nicht da”. “Ich weiß” soll eine Beziehung ausdrücken, nicht zwischen mir & einem Satzsinn (wie “Ich glaube”), sondern zwischen mir & einer Tatsache. So daß die _Tatsache_ in mein Bewußtsein aufgenommen wird. (Hier ist auch der Grund, warum man sagen will, man _wisse_ eigentlich nicht, was in der Außenwelt, sondern nur was im Reich der sogenannten Sinnesdaten geschieht.) Ein Bild des Wissens wäre dann das Wahrnehmen eines äußern Vorgangs durch Sehstrahlen, die ihn, wie er ist, in's Auge & Bewußtsein projizieren. Nur ist sofort die Frage, ob man denn dieser Projektion auch sicher sein könne. Und dieses Bild zeigt zwar die _Vorstellung_, die wir uns vom Wissen machen, aber nicht eigentlich, was dieser Vorstellung zu Grunde liegt.
 
 ### [Ms-174](/ms-174/#20r.2) <span class="fac">[20r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/20r.webp)</span>
 
@@ -1258,7 +1258,7 @@ Sagt man nicht eben dies? Aber nicht nur ich weiß, oder glaube alles das, sonde
 
 <span class="series-number">298</span> Wir sind dessen ganz sicher, heißt nicht nur, daß jeder Einzelne dessen gewiß ist, sondern, daß wir zu einer Gemeinschaft gehören, die durch die Wissenschaft & Erziehung verbunden ist.
 
-### [Ms-175](/ms-175/#34v.2) <span class="fac">[34v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/34v.webp)</span>
+### [Ms-175](/ms-175/#34v.2) <span class="fac">[34v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/34v.webp)</span> {lang="en"}
 
 <span class="series-number">299</span> We are satisfied that the earth is round.
 
@@ -1464,7 +1464,7 @@ Wenn wir überhaupt auf den Glauben hinauf mit Sicherheit handeln, sollen wir un
 
 <span class="series-number">347</span> 15.03.1951
 
-“I know that that's a tree.” Warum kommt mir vor, ich verstünde den Satz nicht? wo es doch ein so einfacher Satz, von der gewöhnlichsten Art ist? Es ist als könnte ich ihn nicht auf irgend eine Bedeutung einstellen. Weil ich nämlich die Einstellung nicht in dem Bereiche suche, wo sie ist. Sowie ich aus der philosophischen an eine alltägliche Anwendung des Satzes denke, wird sein Sinn klar & gewöhnlich.
+“[I know that that's a tree.]{lang="en"}” Warum kommt mir vor, ich verstünde den Satz nicht? wo es doch ein so einfacher Satz, von der gewöhnlichsten Art ist? Es ist als könnte ich ihn nicht auf irgend eine Bedeutung einstellen. Weil ich nämlich die Einstellung nicht in dem Bereiche suche, wo sie ist. Sowie ich aus der philosophischen an eine alltägliche Anwendung des Satzes denke, wird sein Sinn klar & gewöhnlich.
 
 ### [Ms-175](/ms-175/#50r.2+50v.1) <span class="fac">[50r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/50r.webp),[50v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/50v.webp)</span>
 
@@ -1544,7 +1544,7 @@ Wenn wir überhaupt auf den Glauben hinauf mit Sicherheit handeln, sollen wir un
 
 ### [Ms-175](/ms-175/#58r.3+58v.1) <span class="fac">[58r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/58r.webp),[58v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/58v.webp)</span>
 
-<span class="series-number">367</span> Ist nicht der Zweck, ein Wort wie “wissen” parallel mit “glauben” zu führen, daß dann der Aussage “Ich weiß” ein Opprobrium anhaftet, wenn, der das sagt, sich geirrt hat. Ein Irrtum wird dadurch zu etwas Unerlaubtem.
+<span class="series-number">367</span> Ist nicht der Zweck, ein Wort wie “wissen” parallel mit “glauben” zu führen, daß dann der Aussage “Ich weiß” ein [Opprobrium]{lang="la"} anhaftet, wenn, der das sagt, sich geirrt hat. Ein Irrtum wird dadurch zu etwas Unerlaubtem.
 
 ### [Ms-175](/ms-175/#58v.2) <span class="fac">[58v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/58v.webp)</span>
 
@@ -1764,7 +1764,7 @@ Unser Wissen bildet ein großes System. Und nur in diesem System hat das Einzeln
 
 <span class="series-number">416</span> Ist nun so ein Satz z.B., daß ich in diesem Zimmer wochenlang gelebt habe, daß mich mein Gedächtnis darin nicht täuscht?
 
-– “certain beyond all reasonable doubt” –
+– “[certain beyond all reasonable doubt]{lang="en"}” –
 
 ### [Ms-175](/ms-175/#74v.2+75r.1) <span class="fac">[74v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/74v.webp),[75r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/75r.webp)</span>
 
@@ -2112,7 +2112,7 @@ A: “Weißt Du, oder glaubst Du nur, daß dieser Teil des Hauses neu dazugebaut
 
 ### [Ms-176](/ms-176/#39r.3+39v.1) <span class="fac">[39r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/39r.webp),[39v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/39v.webp)</span>
 
-<span class="series-number">492</span> “Weiß ich, oder glaube ich nur, …?” könnte man auch so ausdrücken: Wie, wenn es sich herauszustellen _schiene_, daß, was mir bisher dem Zweifel nicht zugänglich schien, nicht so sei, wie ich immer angenommen habe? Würde ich da reagieren, wie wenn ein Glauben sich als falsch erwiesen hat; oder würde das den Boden meines Urteilens auszuschlagen scheinen? – Aber ich will hier natürlich nicht eine _Prophezeiung_. Würde ich einfach sagen “Das hätte ich nie gedacht!” – oder aber mich weigern (<span class="doubt">müssen</span>) mein Urteil zu revidieren, weil nämlich eine solche ‘revision’ einer Vernichtung aller Maßstäbe gleichkäme?
+<span class="series-number">492</span> “Weiß ich, oder glaube ich nur, …?” könnte man auch so ausdrücken: Wie, wenn es sich herauszustellen _schiene_, daß, was mir bisher dem Zweifel nicht zugänglich schien, nicht so sei, wie ich immer angenommen habe? Würde ich da reagieren, wie wenn ein Glauben sich als falsch erwiesen hat; oder würde das den Boden meines Urteilens auszuschlagen scheinen? – Aber ich will hier natürlich nicht eine _Prophezeiung_. Würde ich einfach sagen “Das hätte ich nie gedacht!” – oder aber mich weigern (<span class="doubt">müssen</span>) mein Urteil zu revidieren, weil nämlich eine solche ‘[revision]{lang="en"}’ einer Vernichtung aller Maßstäbe gleichkäme?
 
 ### [Ms-176](/ms-176/#39v.2) <span class="fac">[39v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/39v.webp)</span>
 
@@ -2612,7 +2612,7 @@ Soll ich sagen “Ich glaube an die Physik”, oder “Ich weiß, daß die Physi
 
 ### [Ms-176](/ms-176/#73r.2) <span class="fac">[73r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/73r.webp)</span>
 
-<span class="series-number">607</span> Der Richter könnte ja sagen “Das ist die Wahrheit – soweit ein Mensch sie erkennen kann.” – Aber was würde dieser Zusatz leisten? (“beyond all reasonable doubt”)
+<span class="series-number">607</span> Der Richter könnte ja sagen “Das ist die Wahrheit – soweit ein Mensch sie erkennen kann.” – Aber was würde dieser Zusatz leisten? (“[beyond all reasonable doubt]{lang="en"}”)
 
 ### [Ms-176](/ms-176/#73r.3+73v.1) <span class="fac">[73r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/73r.webp),[73v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/73v.webp)</span>
 
@@ -2624,7 +2624,7 @@ Soll ich sagen “Ich glaube an die Physik”, oder “Ich weiß, daß die Physi
 
 ### [Ms-176](/ms-176/#73v.3+74r.1) <span class="fac">[73v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/73v.webp),[74r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/74r.webp)</span>
 
-<span class="series-number">610</span> Und haben wir recht oder unrecht darin, daß wir's bekämpfen? Man wird freilich unser Vorgehen mit allerlei Schlagworten (slogans) aufstützen.
+<span class="series-number">610</span> Und haben wir recht oder unrecht darin, daß wir's bekämpfen? Man wird freilich unser Vorgehen mit allerlei Schlagworten ([slogans]{lang="en"}) aufstützen.
 
 ### [Ms-176](/ms-176/#74r.2) <span class="fac">[74r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/74r.webp)</span>
 
@@ -2674,7 +2674,7 @@ Wenn von Anatomie die Rede wäre, würde ich sagen: “Ich weiß, daß vom Gehir
 
 ### [Ms-176](/ms-176/#77r.2+77v.1) <span class="fac">[77r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/77r.webp),[77v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/77v.webp)</span>
 
-<span class="series-number">622</span> Nun ist es aber auch richtig “Ich weiß” in den Verbindungen zu gebrauchen, die Moore erwähnt, wenigstens _unter bestimmten Umständen_. (Was “I know that I am a human being” heißt, weiß ich allerdings nicht. Aber auch dem könnte man einen Sinn geben.) Ich kann mir zu jedem dieser Sätze Umstände vorstellen, die ihn zum Zug in einem unsrer Sprachspiele machen, wodurch er alles philosophisch Erstaunliche verliert.
+<span class="series-number">622</span> Nun ist es aber auch richtig “Ich weiß” in den Verbindungen zu gebrauchen, die Moore erwähnt, wenigstens _unter bestimmten Umständen_. (Was “[I know that I am a human being]{lang="en"}” heißt, weiß ich allerdings nicht. Aber auch dem könnte man einen Sinn geben.) Ich kann mir zu jedem dieser Sätze Umstände vorstellen, die ihn zum Zug in einem unsrer Sprachspiele machen, wodurch er alles philosophisch Erstaunliche verliert.
 
 ### [Ms-176](/ms-176/#77v.2) <span class="fac">[77v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-176/77v.webp)</span>
 
@@ -2786,7 +2786,7 @@ Wenn ich mich in meiner Behauptung irre, so nimmt das dem Sprachspiel nicht sein
 
 ### [Ms-177](/ms-177/#3v.2) <span class="fac">[3v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-177/3v.webp)</span>
 
-<span class="series-number">649</span> (Ich sagte einmal jemandem – auf Englisch – die Form eines bestimmten Zweiges sei charakteristisch für den Zweig einer Ulme [elm], was der Andre bestritt. Wir kamen dann an Eschen vorbei, & ich sagte “Siehst Du, hier sind die Zweige, von denen ich gesprochen habe.” Worauf er: “But that's an ash” – & ich: “I always meant ash when I said elm”.)
+<span class="series-number">649</span> (Ich sagte einmal jemandem – auf Englisch – die Form eines bestimmten Zweiges sei charakteristisch für den Zweig einer Ulme [[elm]{lang="en"}], was der Andre bestritt. Wir kamen dann an Eschen vorbei, & ich sagte “Siehst Du, hier sind die Zweige, von denen ich gesprochen habe.” Worauf er: “[But that's an ash]{lang="en"}” – & ich: “[I always meant ash when I said elm]{lang="en"}”.)
 
 ### [Ms-177](/ms-177/#3v.3+4r.1) <span class="fac">[3v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-177/3v.webp),[4r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-177/4r.webp)</span>
 

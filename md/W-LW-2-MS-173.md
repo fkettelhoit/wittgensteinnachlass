@@ -280,7 +280,7 @@ Wenn Menschen sich so benehmen, daß wir Verstellung vermuten möchten, aber die
 
 ### [Ms-173](/ms-173/#88r.4+88v.1) <span class="fac">[88r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/88r.webp),[88v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/88v.webp)</span>
 
-Wir könnten gewisse Leute auf der Bühne darstellen & ihnen Selbstgespräche (asides) in ihren Mund legen, die sie natürlich im wirklichen Leben nicht aussprachen, die aber doch ihren Gedanken entsprächen. Fremdartige Menschen aber könnten wir so nicht darstellen. Selbst, wenn wir ihre Handlungen voraussehen könnten, könnten wir ihnen keine <span class="doubt">passenden</span> Selbstgespräche in den Mund legen. Und doch ist auch in dieser Betrachtungsweise etwas Falsches. Denn Einer könnte, während er handelt, wirklich etwas zu sich selbst sagen, & dies könnte z.B. ganz konventionell sein.
+Wir könnten gewisse Leute auf der Bühne darstellen & ihnen Selbstgespräche ([asides]{lang="en"}) in ihren Mund legen, die sie natürlich im wirklichen Leben nicht aussprachen, die aber doch ihren Gedanken entsprächen. Fremdartige Menschen aber könnten wir so nicht darstellen. Selbst, wenn wir ihre Handlungen voraussehen könnten, könnten wir ihnen keine <span class="doubt">passenden</span> Selbstgespräche in den Mund legen. Und doch ist auch in dieser Betrachtungsweise etwas Falsches. Denn Einer könnte, während er handelt, wirklich etwas zu sich selbst sagen, & dies könnte z.B. ganz konventionell sein.
 
 ### [Ms-173](/ms-173/#88v.2) <span class="fac">[88v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/88v.webp)</span>
 

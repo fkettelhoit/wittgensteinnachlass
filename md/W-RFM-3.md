@@ -236,7 +236,7 @@ Es gibt <span class="doubt">(so)</span> etwas wie: Eine Reihe von Wörtern auswe
 
 Aber ich verwende nun das Aufsagen, oder Anschreiben aus dem Gedächtnis, einer Zeichenfolge als Kriterium der Zahlengleichheit, Mengengleichheit.
 
-[I'm much [too slick & all I produce is pretty slick. Es hat nicht genug Falten im Gesicht sondern ist oberflächlich & von glatter Stirn. Zugleich macht es fälschlich den Eindruck der Tiefe, denn es ist von Einem geschrieben der sich so gern tief wüßte. Das Gesicht ist zu faltenlos; aber Falten kommen vom _Kummer_, nicht von der Bequemlichkeit. Wer auf dem Kummer schwimmen will, um ja nie unterzutauchen, wie sollte der Tiefe kennen. Mein ganzes Leben (inneres & äußeres) ist darauf angelegt, im sicheren Boot _auf_ dem Meere, auf der Oberfläche, zu schwimmen. Ich will doch gar nicht zahlen;]{.coded} wie [sollte ich erhalten?]{.coded}]
+[[I'm much]{lang="en"} [[too slick & all I produce is pretty slick.]{lang="en"} Es hat nicht genug Falten im Gesicht sondern ist oberflächlich & von glatter Stirn. Zugleich macht es fälschlich den Eindruck der Tiefe, denn es ist von Einem geschrieben der sich so gern tief wüßte. Das Gesicht ist zu faltenlos; aber Falten kommen vom _Kummer_, nicht von der Bequemlichkeit. Wer auf dem Kummer schwimmen will, um ja nie unterzutauchen, wie sollte der Tiefe kennen. Mein ganzes Leben (inneres & äußeres) ist darauf angelegt, im sicheren Boot _auf_ dem Meere, auf der Oberfläche, zu schwimmen. Ich will doch gar nicht zahlen;]{.coded} wie [sollte ich erhalten?]{.coded}]
 
 ### [Ms-122](/ms-122/#38r.2) <span class="fac">[38r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/38r.webp)</span>
 
@@ -540,7 +540,7 @@ Wenn ich sagte, ein Beweis führe einen neuen Begriff ein so meinte ich so etwas
 
 ### [Ms-122](/ms-122/#58r.2) <span class="fac">[58r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/58r.webp)</span>
 
-<span class="series-number">33</span> Wenn ich vom Beweis sage, er sei ein Vorbild(<span class="doubt">, ein Bild,</span>) so muß ich es auch von einer R.schen primitive proposition sagen können (als der Eizelle eines Beweises).
+<span class="series-number">33</span> Wenn ich vom Beweis sage, er sei ein Vorbild(<span class="doubt">, ein Bild,</span>) so muß ich es auch von einer R.schen [primitive proposition]{lang="en"} sagen können (als der Eizelle eines Beweises).
 
 ### [Ms-122](/ms-122/#58r.3+58v.1) <span class="fac">[58r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/58r.webp),[58v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/58v.webp)</span>
 
@@ -562,7 +562,7 @@ Die ‘Verwendung’ des Beweises hat natürlich mit jener Verwendung seiner Zei
 
 ### [Ms-122](/ms-122/#61v.4+62r.1) <span class="fac">[61v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/61v.webp),[62r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/62r.webp)</span>
 
-<span class="series-number">35</span> Wie gesagt, ich bin ja auch schon von den primitive propositions Russell's in gewissem Sinne überzeugt. Die Überzeugung also, die der Beweis hervorbringt kann nicht nur von der Beweiskonstruktion herrühren.
+<span class="series-number">35</span> Wie gesagt, ich bin ja auch schon von den [primitive propositions]{lang="en"} Russell's in gewissem Sinne überzeugt. Die Überzeugung also, die der Beweis hervorbringt kann nicht nur von der Beweiskonstruktion herrühren.
 
 ### [Ms-122](/ms-122/#64v.2) <span class="fac">[64v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/64v.webp)</span>
 
@@ -672,7 +672,7 @@ Und doch ist etwas daran, daß der <span class="doubt">math.</span> Beweis einen
 
 ### [Ms-122](/ms-122/#76r.2) <span class="fac">[76r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/76r.webp)</span>
 
-Aber zu was ist er ein Bekenntnis? Nur zu _dieser_ Verwendung der Übergangsregeln von Formel zu Formel? Oder (ist er) auch ein Bekenntnis zu den primitive propositions?
+Aber zu was ist er ein Bekenntnis? Nur zu _dieser_ Verwendung der Übergangsregeln von Formel zu Formel? Oder (ist er) auch ein Bekenntnis zu den [primitive propositions]{lang="en"}?
 
 ### [Ms-122](/ms-122/#76r.3) <span class="fac">[76r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/76r.webp)</span>
 
@@ -1308,7 +1308,7 @@ Und wenn sie nun einen Beweis der Widerspruchsfreiheit fordern, weil sie sonst b
 
 ### [Ms-117](/ms-117/#207.2) <span class="fac">[207\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-117/207.webp)</span>
 
-Nun, die Multiplikation würde doch durch ihre Vieldeutigkeit praktisch unbrauchbar – d.h.: für die früheren normalen Zwecke. Voraussagen, die wir auf Multiplikationen basiert hätten, träfen nicht mehr ein. (Wenn ich voraussagen wollte, wie lang eine Reihe von Soldaten ist, die aus einem Carré von 50 × 50 gebildet werden kann, käme ich immer wieder zu <span class="doubt">unrichtigen</span> <span class="doubt">Resultaten</span>.) Also ist diese Rechnungsart falsch? – Nun, sie ist für _diese_ Zwecke unbrauchbar. (Vielleicht für andre brauchbar.) Ist es nicht, wie wenn ich einmal statt zu multiplizieren dividierte? (Wie dies <span class="doubt">wirklich</span> vorkommen kann.)
+Nun, die Multiplikation würde doch durch ihre Vieldeutigkeit praktisch unbrauchbar – d.h.: für die früheren normalen Zwecke. Voraussagen, die wir auf Multiplikationen basiert hätten, träfen nicht mehr ein. (Wenn ich voraussagen wollte, wie lang eine Reihe von Soldaten ist, die aus einem [Carré]{lang="fr"} von 50 × 50 gebildet werden kann, käme ich immer wieder zu <span class="doubt">unrichtigen</span> <span class="doubt">Resultaten</span>.) Also ist diese Rechnungsart falsch? – Nun, sie ist für _diese_ Zwecke unbrauchbar. (Vielleicht für andre brauchbar.) Ist es nicht, wie wenn ich einmal statt zu multiplizieren dividierte? (Wie dies <span class="doubt">wirklich</span> vorkommen kann.)
 
 ### [Ms-117](/ms-117/#207.3) <span class="fac">[207\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-117/207.webp)</span>
 
@@ -1356,7 +1356,7 @@ ein andermal als:
 
 ### [Ms-117](/ms-117/#222.3+223.1) <span class="fac">[222\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-117/222.webp),[223\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-117/223.webp)</span>
 
-Wir möchten sagen: ‘heteronom ist nicht heteronom; also kann man es, nach der Definition, “heteronom” nennen.’ Und klingt ganz richtig, <span class="doubt">geht [English?] ganz glatt</span>, & es braucht uns der Widerspruch gar nicht auffallen. Werden wir auf den Widerspruch aufmerksam, so wollen wir <span class="doubt">zuerst</span> sagen, daß wir mit der Aussage, ξ ist heteronom, in den beiden Fällen nicht dasselbe meinen. Einmal sei es die unabgekürzte Aussage das andremal die nach der Definition abgekürzte. Wir möchten uns dann aus der Affaire ziehen, indem wir sagen: <img class="math math-inline" src="../math/ms-117-222-phi.svg" alt="\text{“}{\sim}\;\Phi(\Phi)={\Phi}&#95;{1}\;(\Phi)\text{”}" style="width:9.162em;height:0.873em;vertical-align:-0.164em">. ← Aber warum sollen wir uns so belügen? Es führen hier wirklich zwei _entgegengesetzte_ Wege – zu dem _Gleichen_. Oder auch: – _es ist ebenso natürlich_, in diesem Falle ‘~Φ(Φ)’ zu sagen, wie ‘Φ(Φ)’. Es ist, der Regel gemäß, ein ebenso natürlicher Ausdruck, zu sagen C liege vom Punkte A rechts, wie, es liege links.
+Wir möchten sagen: ‘heteronom ist nicht heteronom; also kann man es, nach der Definition, “heteronom” nennen.’ Und klingt ganz richtig, <span class="doubt">geht [[English]{lang="en"}?] ganz glatt</span>, & es braucht uns der Widerspruch gar nicht auffallen. Werden wir auf den Widerspruch aufmerksam, so wollen wir <span class="doubt">zuerst</span> sagen, daß wir mit der Aussage, ξ ist heteronom, in den beiden Fällen nicht dasselbe meinen. Einmal sei es die unabgekürzte Aussage das andremal die nach der Definition abgekürzte. Wir möchten uns dann aus der [Affaire]{lang="fr"} ziehen, indem wir sagen: <img class="math math-inline" src="../math/ms-117-222-phi.svg" alt="\text{“}{\sim}\;\Phi(\Phi)={\Phi}&#95;{1}\;(\Phi)\text{”}" style="width:9.162em;height:0.873em;vertical-align:-0.164em">. ← Aber warum sollen wir uns so belügen? Es führen hier wirklich zwei _entgegengesetzte_ Wege – zu dem _Gleichen_. Oder auch: – _es ist ebenso natürlich_, in diesem Falle ‘~Φ(Φ)’ zu sagen, wie ‘Φ(Φ)’. Es ist, der Regel gemäß, ein ebenso natürlicher Ausdruck, zu sagen C liege vom Punkte A rechts, wie, es liege links.
 
 ![](../graphics/117,223.svg)
 
@@ -1524,7 +1524,7 @@ Man wird dabei auch immer vom Beschreiben in's Erklären fallen.
 
 ### [Ms-117](/ms-117/#247.3+248.1+249.1) <span class="fac">[247\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-117/247.webp),[248\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-117/248.webp),[249\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-117/249.webp)</span>
 
-Es war, oder scheint _ungefähr_ so: Wir haben einen Kalkül, sagen wir, mit Kugeln einer Rechenmaschine; ersetzen den durch einen Kalkül mit Schriftzeichen; dieser Kalkül legt uns eine Ausdehnung der Rechnu<span class="doubt">ngsweise</span> nahe, die der erste Kalkül uns nicht nahegelegt hat – oder vielleicht besser: der zweite Kalkül _verwischt_ einen Unterschied, der im ersten nicht zu übersehen war. Wenn es nun der Witz des ersten Kalküls war, daß dieser Unterschied gemacht werde & er im zweiten nicht gemacht wird so hat dieser damit seine Brauchbarkeit als Äquivalent verloren. Und nun könnte das Problem entstehen – so scheint es –: _wo_ haben wir uns von dem ursprünglichen Kalkül entfernt, welche Grenzen in dem neuen entsprechen den natürlichen Grenzen des alten? Ich habe ein System von Rechenregeln, die nach denen eines andern Kalküls gemodelt wurden. Ich habe mir <span class="doubt">ihn</span> zum Vorbild genommen. Bin aber über ihn hinausgegangen. Dies war sogar ein Vorzug; aber nun wurde der neue Kalkül an gewissen Stellen (zum mindesten für die alten Zwecke) unbrauchbar. Ich suche ihn daher abzuändern: d.h., durch einen _einigermaßen_ anderen zu ersetzen. Und zwar durch einen, der die Vorteile des neuen ohne die Nachteile hat. Aber ist das eine klar _bestimmte_ Aufgabe? Gibt es – könnte man auch fragen – _den richtigen_ logischen Kalkül – nur ohne die Widersprüche? Könnte man z.B. sagen, daß R's Theory of Types zwar den Widerspruch vermeidet, daß aber R's Kalkül doch nicht _der_ allgemeine logische Kalkül ist, sondern etwa ein künstlich eingeschränkter, verstümmelter? Könnte man sagen, daß der _reine_, _allgemeine_ logische Kalkül erst gefunden werden muß??
+Es war, oder scheint _ungefähr_ so: Wir haben einen Kalkül, sagen wir, mit Kugeln einer Rechenmaschine; ersetzen den durch einen Kalkül mit Schriftzeichen; dieser Kalkül legt uns eine Ausdehnung der Rechnu<span class="doubt">ngsweise</span> nahe, die der erste Kalkül uns nicht nahegelegt hat – oder vielleicht besser: der zweite Kalkül _verwischt_ einen Unterschied, der im ersten nicht zu übersehen war. Wenn es nun der Witz des ersten Kalküls war, daß dieser Unterschied gemacht werde & er im zweiten nicht gemacht wird so hat dieser damit seine Brauchbarkeit als Äquivalent verloren. Und nun könnte das Problem entstehen – so scheint es –: _wo_ haben wir uns von dem ursprünglichen Kalkül entfernt, welche Grenzen in dem neuen entsprechen den natürlichen Grenzen des alten? Ich habe ein System von Rechenregeln, die nach denen eines andern Kalküls gemodelt wurden. Ich habe mir <span class="doubt">ihn</span> zum Vorbild genommen. Bin aber über ihn hinausgegangen. Dies war sogar ein Vorzug; aber nun wurde der neue Kalkül an gewissen Stellen (zum mindesten für die alten Zwecke) unbrauchbar. Ich suche ihn daher abzuändern: d.h., durch einen _einigermaßen_ anderen zu ersetzen. Und zwar durch einen, der die Vorteile des neuen ohne die Nachteile hat. Aber ist das eine klar _bestimmte_ Aufgabe? Gibt es – könnte man auch fragen – _den richtigen_ logischen Kalkül – nur ohne die Widersprüche? Könnte man z.B. sagen, daß R's [Theory of Types]{lang="en"} zwar den Widerspruch vermeidet, daß aber R's Kalkül doch nicht _der_ allgemeine logische Kalkül ist, sondern etwa ein künstlich eingeschränkter, verstümmelter? Könnte man sagen, daß der _reine_, _allgemeine_ logische Kalkül erst gefunden werden muß??
 
 ### [Ms-117](/ms-117/#249.2+250.1) <span class="fac">[249\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-117/249.webp),[250\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-117/250.webp)</span>
 

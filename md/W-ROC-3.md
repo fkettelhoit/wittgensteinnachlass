@@ -296,7 +296,7 @@ Wir sind im gewöhnlichen Leben beinahe von lauter unreinen Farben umgeben. Um s
 
 ### [Ms-173](/ms-173/#17r.2+17v.1) <span class="fac">[17r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/17r.webp),[17v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/17v.webp)</span> {.crossed}
 
-<span class="series-number">70</span> Es ist nicht wahr, daß eine dunklere Farbe <span class="doubt">zugleich</span> eine schwärzlichere ist. Das ist ja klar. Ein sattes Gelb ist dunkler, aber nicht schwärzlicher als ein Weißlichgelb. Aber Amber ist auch nicht ein ‘schwärzliches Gelb’. Und doch redet man auch von einem ‘schwarzen’ Glas oder Spiegel. – Liegt die Schwierigkeit darin, daß ich mit “Schwarz” wesentlich eine Oberflächenfarbe meine? Ich würde von einem Rubin nicht sagen, er habe ein schwärzliches Rot, denn das würde auf _Trübe_ deuten. (Anderseits erinnere Dich, daß sich Trübe & Durchsichtigkeit _malen_ lassen.)
+<span class="series-number">70</span> Es ist nicht wahr, daß eine dunklere Farbe <span class="doubt">zugleich</span> eine schwärzlichere ist. Das ist ja klar. Ein sattes Gelb ist dunkler, aber nicht schwärzlicher als ein Weißlichgelb. Aber [Amber]{lang="en"} ist auch nicht ein ‘schwärzliches Gelb’. Und doch redet man auch von einem ‘schwarzen’ Glas oder Spiegel. – Liegt die Schwierigkeit darin, daß ich mit “Schwarz” wesentlich eine Oberflächenfarbe meine? Ich würde von einem Rubin nicht sagen, er habe ein schwärzliches Rot, denn das würde auf _Trübe_ deuten. (Anderseits erinnere Dich, daß sich Trübe & Durchsichtigkeit _malen_ lassen.)
 
 ### [Ms-173](/ms-173/#17v.2+18r.1) <span class="fac">[17v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/17v.webp),[18r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/18r.webp)</span>
 
@@ -634,7 +634,7 @@ Die Göthesche Lehre von der Entstehung des Spektrums ist nicht eine Theorie, ei
 
 ### [Ms-173](/ms-173/#52r.4+52v.1) <span class="fac">[52r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/52r.webp),[52v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/52v.webp)</span> {.crossed}
 
-<span class="series-number">151</span> Warum kann eine visuell einfärbige Ebene im Gesichtsfeld nicht bernsteinfarbig (amber) sein? Dies Farbwort bezieht sich auf ein durchsichtiges Medium; wenn daher ein Maler ein Glas mit bernsteinfarbenem Wein malt, so könnte man etwa die Fläche des Bildes, die es darstellt, ‘bernsteinfarbenem” nennen, aber nicht ein einfärbiges Element dieser Fläche.
+<span class="series-number">151</span> Warum kann eine visuell einfärbige Ebene im Gesichtsfeld nicht bernsteinfarbig ([amber]{lang="en"}) sein? Dies Farbwort bezieht sich auf ein durchsichtiges Medium; wenn daher ein Maler ein Glas mit bernsteinfarbenem Wein malt, so könnte man etwa die Fläche des Bildes, die es darstellt, ‘bernsteinfarbenem” nennen, aber nicht ein einfärbiges Element dieser Fläche.
 
 ### [Ms-173](/ms-173/#52v.2) <span class="fac">[52v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/52v.webp)</span> {.crossed}
 
@@ -1204,7 +1204,7 @@ Warum nennt man z.B. ein weißliches Grün oder Rot, “nicht _satt_”? Warum _
 
 ### [Ms-173](/ms-173/#86r.3) <span class="fac">[86r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/86r.webp)</span> {.crossed}
 
-<span class="series-number">291</span> Kann man Einem höhere Mathematik beschreiben, außer indem man sie ihm beibringt? Oder auch: _Ist_ dieser Unterricht eine _Beschreibung_ der Rechnungsart? Einem das Tennisspiel beschreiben heißt _nicht_, es ihn lehren. (und umgekehrt) Anderseits: wer nicht wüßte, was Tennis ist & es nun spielen lernt, der weiß es dann. (“Knowledge by description & knowledge by acquaintance.”)
+<span class="series-number">291</span> Kann man Einem höhere Mathematik beschreiben, außer indem man sie ihm beibringt? Oder auch: _Ist_ dieser Unterricht eine _Beschreibung_ der Rechnungsart? Einem das Tennisspiel beschreiben heißt _nicht_, es ihn lehren. (und umgekehrt) Anderseits: wer nicht wüßte, was Tennis ist & es nun spielen lernt, der weiß es dann. (“[Knowledge by description & knowledge by acquaintance]{lang="en"}.”)
 
 ### [Ms-173](/ms-173/#86v.1) <span class="fac">[86v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/86v.webp)</span> {.crossed}
 
@@ -1240,7 +1240,7 @@ Warum nennt man z.B. ein weißliches Grün oder Rot, “nicht _satt_”? Warum _
 
 ### [Ms-173](/ms-173/#88r.4+88v.1) <span class="fac">[88r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/88r.webp),[88v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/88v.webp)</span>
 
-<span class="series-number">300</span> Wir könnten gewisse Leute auf der Bühne darstellen & ihnen Selbstgespräche (asides) in ihren Mund legen, die sie natürlich im wirklichen Leben nicht aussprachen, die aber doch ihren Gedanken entsprächen. Fremdartige Menschen aber könnten wir so nicht darstellen. Selbst, wenn wir ihre Handlungen voraussehen könnten, könnten wir ihnen keine <span class="doubt">passenden</span> Selbstgespräche in den Mund legen. Und doch ist auch in dieser Betrachtungsweise etwas Falsches. Denn Einer könnte, während er handelt, wirklich etwas zu sich selbst sagen, & dies könnte z.B. ganz konventionell sein.
+<span class="series-number">300</span> Wir könnten gewisse Leute auf der Bühne darstellen & ihnen Selbstgespräche ([asides]{lang="en"}) in ihren Mund legen, die sie natürlich im wirklichen Leben nicht aussprachen, die aber doch ihren Gedanken entsprächen. Fremdartige Menschen aber könnten wir so nicht darstellen. Selbst, wenn wir ihre Handlungen voraussehen könnten, könnten wir ihnen keine <span class="doubt">passenden</span> Selbstgespräche in den Mund legen. Und doch ist auch in dieser Betrachtungsweise etwas Falsches. Denn Einer könnte, während er handelt, wirklich etwas zu sich selbst sagen, & dies könnte z.B. ganz konventionell sein.
 
 ### [Ms-173](/ms-173/#88v.2) <span class="fac">[88v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-173/88v.webp)</span>
 

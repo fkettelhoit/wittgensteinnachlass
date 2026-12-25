@@ -208,7 +208,7 @@ Wenn ich etwa ein Lineal von t' nach t'' am Kreis abrollen sehe, so sehe ich –
 
 ### [Ts-213](/ts-213/#308r.2) <span class="fac">[308r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/308r.webp)</span>
 
-Es ist nur wesentlich, daß wir (hier) nicht sagen können, wir sind durch Erfahrung daraufgekommen, daß es auch noch diesen Fall der Grammatik gibt. Denn den müßten wir in diesem statement beschreiben und diese Beschreibung, obwohl ich ihre Wahrheit erst jetzt einsehe, hätte ich doch schon vor dieser Erfahrung verstehen können.
+Es ist nur wesentlich, daß wir (hier) nicht sagen können, wir sind durch Erfahrung daraufgekommen, daß es auch noch diesen Fall der Grammatik gibt. Denn den müßten wir in diesem [statement]{lang="en"} beschreiben und diese Beschreibung, obwohl ich ihre Wahrheit erst jetzt einsehe, hätte ich doch schon vor dieser Erfahrung verstehen können.
 
 ### [Ts-213](/ts-213/#308r.3) <span class="fac">[308r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/308r.webp)</span>
 
@@ -1127,7 +1127,7 @@ Die Arithmetik aber kümmert sich (wie wir alle sehr wohl wissen) überhaupt nic
 
 ### [Ts-213](/ts-213/#553r.1) <span class="fac">[553r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/553r.webp)</span>
 
-Daher ist alles ängstliche Suchen nach den Unterschieden zwischen Subjekt-Prädikat-Formen, aber auch die Konstruktion von Funktionen ‘in extension’ (Ramsey), zur Begründung der Arithmetik Zeitverschwendung.
+Daher ist alles ängstliche Suchen nach den Unterschieden zwischen Subjekt-Prädikat-Formen, aber auch die Konstruktion von Funktionen ‘[in extension]{lang="en"}’ (Ramsey), zur Begründung der Arithmetik Zeitverschwendung.
 
 ### [Ts-213](/ts-213/#553r.2) <span class="fac">[553r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/553r.webp)</span>
 
@@ -1287,7 +1287,7 @@ Es gibt unendlich viele Kardinalzahlen, weil _wir_ dieses unendliche System kons
 
 ### [Ts-213](/ts-213/#569r.5+570r.1) <span class="fac">[569r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/569r.webp),[570r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/570r.webp)</span>
 
-Daß das axiom of infinity nicht ist, wofür Russell es gehalten hat, daß es weder ein Satz der Logik, noch auch – wie es da steht – ein Satz der Physik ist, ist klar. Ob der Kalkül damit, in eine ganz andre Umgebung gebracht (in ganz anderer “Interpretation”), irgendwo eine praktische Anwendung finden könnte, weiß ich nicht. Von den logischen Begriffen, z.B. von dem (oder: einem) der Unendlichkeit, könnte man sagen: ihre Essenz beweise ihre Existenz.
+Daß das [axiom of infinity]{lang="en"} nicht ist, wofür Russell es gehalten hat, daß es weder ein Satz der Logik, noch auch – wie es da steht – ein Satz der Physik ist, ist klar. Ob der Kalkül damit, in eine ganz andre Umgebung gebracht (in ganz anderer “Interpretation”), irgendwo eine praktische Anwendung finden könnte, weiß ich nicht. Von den logischen Begriffen, z.B. von dem (oder: einem) der Unendlichkeit, könnte man sagen: ihre Essenz beweise ihre Existenz.
 
 ### [Ts-213](/ts-213/#570r.2) <span class="fac">[570r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/570r.webp)</span>
 
@@ -1524,7 +1524,7 @@ es folgen die Kombinationen zu zwei Elementen. U.s.f.. Es könnte aber auch defi
 
 ![](../graphics/113,62r.svg)
 
-Eigentümlichkeit miteinander gemein; sagen wir etwa ein Zeichen innerhalb des Kreises. (Dann sollen natürlich auch je 3 der Kreise ein Zeichen gemeinsam haben, etc..) Denn, wenn ich überhaupt etwas über die Wirklichkeit annehme, warum nicht _das_? Das “axiom of reducibility” ist wesentlich von keiner andern Art. In diesem Sinne könnte man sagen, daß zwar 2 und 2 immer 4 ergeben, aber 4 nicht immer aus 2 und 2 besteht. (Nur durch die gänzliche Vagheit und Allgemeinheit des Reduktionsaxioms werden wir zu dem Glauben verleitet, es handle sich hier – wenn überhaupt um einen sinnvollen Satz – um mehr, als eine willkürliche Annahme, zu der kein Grund vorhanden ist. Drum ist es hier und in allen ähnlichen Fällen äußerst klärend, diese Allgemeinheit, die die Sache ja doch nicht mathematischer macht, ganz fallen zu lassen und statt ihrer ganz spezialisierte Annahmen zu machen).
+Eigentümlichkeit miteinander gemein; sagen wir etwa ein Zeichen innerhalb des Kreises. (Dann sollen natürlich auch je 3 der Kreise ein Zeichen gemeinsam haben, etc..) Denn, wenn ich überhaupt etwas über die Wirklichkeit annehme, warum nicht _das_? Das “[axiom of reducibility]{lang="en"}” ist wesentlich von keiner andern Art. In diesem Sinne könnte man sagen, daß zwar 2 und 2 immer 4 ergeben, aber 4 nicht immer aus 2 und 2 besteht. (Nur durch die gänzliche Vagheit und Allgemeinheit des Reduktionsaxioms werden wir zu dem Glauben verleitet, es handle sich hier – wenn überhaupt um einen sinnvollen Satz – um mehr, als eine willkürliche Annahme, zu der kein Grund vorhanden ist. Drum ist es hier und in allen ähnlichen Fällen äußerst klärend, diese Allgemeinheit, die die Sache ja doch nicht mathematischer macht, ganz fallen zu lassen und statt ihrer ganz spezialisierte Annahmen zu machen).
 
 ### [Ts-213](/ts-213/#587r.3+588r.1) <span class="fac">[587r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/587r.webp),[588r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/588r.webp)</span>
 
@@ -1906,7 +1906,7 @@ Das Unglück ist, daß unsere Sprache so grundverschiedene Dinge mit jedem der W
 
 ### [Ts-213](/ts-213/#616r.3) <span class="fac">[616r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/616r.webp)</span>
 
-Es frägt sich wieder, welche Art der Verifikation lasse ich für meine Hypothese gelten? Oder kann ich vorläufig – faute de mieux – die empirische gelten lassen, solange ich noch keinen “strengen Beweis” habe? Nein. Solange ein solcher Beweis nicht besteht, besteht gar keine Verbindung zwischen meiner Hypothese und dem “Begriff” der Primzahl.
+Es frägt sich wieder, welche Art der Verifikation lasse ich für meine Hypothese gelten? Oder kann ich vorläufig – [faute de mieux]{lang="fr"} – die empirische gelten lassen, solange ich noch keinen “strengen Beweis” habe? Nein. Solange ein solcher Beweis nicht besteht, besteht gar keine Verbindung zwischen meiner Hypothese und dem “Begriff” der Primzahl.
 
 ### [Ts-213](/ts-213/#616r.4) <span class="fac">[616r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/616r.webp)</span>
 
@@ -1978,7 +1978,7 @@ Wenn man sagt, der Gegenstand ist so versteckt, daß es unmöglich ist, ihn zu f
 
 ### [Ts-213](/ts-213/#621r.3+622r.1) <span class="fac">[621r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/621r.webp),[622r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/622r.webp)</span>
 
-Irregeführt wird man hier leicht durch die Rechtmäßigkeit einer unvollkommenen Beschreibung im Falle des Suchens eines wirklichen Gegenstandes, und hier spielt wieder eine Unklarheit über die Begriffe ‘Beschreibung’ und ‘Gegenstand’ hinein. Wenn man sagt, ich gehe auf den Nordpol und erwarte mir dort eine Flagge zu finden, so hieße das in der Russell'schen Auffassung: ich erwarte mir Etwas (ein X) zu finden, das eine Flagge – etwa von dieser und dieser Farbe und Größe – ist. Und es scheint dann, als bezöge sich die Erwartung (das Suchen) auch hier nur auf eine indirekte Kenntnis und nicht auf den Gegenstand selbst, den ich erst dann eigentlich kenne (knowledge by acquaintance), wenn ich ihn vor mir habe (während ich vorher nur indirekt mit ihm bekannt bin). Aber das ist Unsinn. Was immer ich dort wahrnehmen kann – soweit es eine Bestätigung meiner Erwartung ist – kann ich auch schon vorher beschreiben. Und “beschreiben” heißt hier nicht, etwas darüber aussagen, sondern es aussprechen, d.h.: Was ich suche, muß ich _vollständig_ beschreiben _können_.
+Irregeführt wird man hier leicht durch die Rechtmäßigkeit einer unvollkommenen Beschreibung im Falle des Suchens eines wirklichen Gegenstandes, und hier spielt wieder eine Unklarheit über die Begriffe ‘Beschreibung’ und ‘Gegenstand’ hinein. Wenn man sagt, ich gehe auf den Nordpol und erwarte mir dort eine Flagge zu finden, so hieße das in der Russell'schen Auffassung: ich erwarte mir Etwas (ein X) zu finden, das eine Flagge – etwa von dieser und dieser Farbe und Größe – ist. Und es scheint dann, als bezöge sich die Erwartung (das Suchen) auch hier nur auf eine indirekte Kenntnis und nicht auf den Gegenstand selbst, den ich erst dann eigentlich kenne ([knowledge by acquaintance]{lang="en"}), wenn ich ihn vor mir habe (während ich vorher nur indirekt mit ihm bekannt bin). Aber das ist Unsinn. Was immer ich dort wahrnehmen kann – soweit es eine Bestätigung meiner Erwartung ist – kann ich auch schon vorher beschreiben. Und “beschreiben” heißt hier nicht, etwas darüber aussagen, sondern es aussprechen, d.h.: Was ich suche, muß ich _vollständig_ beschreiben _können_.
 
 ### [Ts-213](/ts-213/#622r.2) <span class="fac">[622r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/622r.webp)</span>
 
@@ -2058,7 +2058,7 @@ Eine logische Fiktion gibt es nicht und darum kann man nicht mit logischen Fikti
 
 ### [Ts-213](/ts-213/#629r.1) <span class="fac">[629r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/629r.webp)</span>
 
-In der Mathematik kann es nur mathematische troubles geben, nicht philosophische.
+In der Mathematik kann es nur mathematische [troubles]{lang="en"} geben, nicht philosophische.
 
 ### [Ts-213](/ts-213/#629r.2) <span class="fac">[629r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/629r.webp)</span>
 
@@ -2617,7 +2617,7 @@ Eine Untersuchung Schritt für Schritt dieser Beweise wäre sehr lehrreich. Der 
 
 <img class="math math-block" src="../math/ts-211-92-recursion.svg" alt="\left.\begin{array}{l} F&#95;1(1)=F&#95;2(1),\\ F&#95;1(x+1)=f(F&#95;1(x))\\F&#95;2(x+1)=f(F&#95;2(x))\end{array}\right\}\;\begin{array}{c}F&#95;1(x)=F&#95;2(x)\\\ldots\;(r)\end{array}" style="display:block;width:18.112em;height:4.102em">
 
-Aber diese Regel ist vague in bezug auf <img class="math math-inline" src="../math/ts-211-92-indices.svg" alt="F&#95;1,\,F&#95;2" style="width:2.569em;height:0.847em;vertical-align:-0.155em"> und f.
+Aber diese Regel ist [vague]{lang="en"} in bezug auf <img class="math math-inline" src="../math/ts-211-92-indices.svg" alt="F&#95;1,\,F&#95;2" style="width:2.569em;height:0.847em;vertical-align:-0.155em"> und f.
 
 ### [Ts-213](/ts-213/#677r.2) <span class="fac">[677r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/677r.webp)</span>
 
@@ -3397,7 +3397,7 @@ Den Satz, der von allen Zahlen handelt, kann man sich nicht durch ein endloses S
 
 ### [Ts-213](/ts-213/#734r.2) <span class="fac">[734r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/734r.webp)</span>
 
-Man kann auch nicht sagen: “Der Satz kann alle Zahlen nicht sukzessive erfassen, so muß er sie durch den Begriff fassen”, – als ob das faute de mieux so wäre: “Weil er es _so_ nicht kann, muß er es auf andre Weise tun”. Aber ein sukzessives Erfassen ist schon möglich, nur führt es eben nicht zur Gesamtheit. Diese liegt: _nicht_ auf dem Weg, den wir schrittweise gehn, – und nicht: am unendlich fernen Ende dieses Weges. (Das alles heißt nur – “P(0) & P(1) & P(2) & u.s.w.” ist nicht das Zeichen eines logischen Produkts.)
+Man kann auch nicht sagen: “Der Satz kann alle Zahlen nicht sukzessive erfassen, so muß er sie durch den Begriff fassen”, – als ob das [faute de mieux]{lang="fr"} so wäre: “Weil er es _so_ nicht kann, muß er es auf andre Weise tun”. Aber ein sukzessives Erfassen ist schon möglich, nur führt es eben nicht zur Gesamtheit. Diese liegt: _nicht_ auf dem Weg, den wir schrittweise gehn, – und nicht: am unendlich fernen Ende dieses Weges. (Das alles heißt nur – “P(0) & P(1) & P(2) & u.s.w.” ist nicht das Zeichen eines logischen Produkts.)
 
 ### [Ts-213](/ts-213/#734r.3+735r.1) <span class="fac">[734r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/734r.webp),[735r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/735r.webp)</span>
 

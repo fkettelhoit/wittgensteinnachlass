@@ -12,7 +12,7 @@
 
 <span class="series-number">1</span> 22.10.1948
 
-Eine Sprache in der es ein Wort “sich fürchteln” gibt, welches bedeutet: sich mit Furchtgedanken quälen. – Und nun könnte man z.B. annehmen, daß dies Zeitwort keine erste Person des Präsens hat. Das Englische “I am …ing”
+Eine Sprache in der es ein Wort “sich fürchteln” gibt, welches bedeutet: sich mit Furchtgedanken quälen. – Und nun könnte man z.B. annehmen, daß dies Zeitwort keine erste Person des Präsens hat. Das Englische “[I am …ing]{lang="en"}”
 
 ### [Ms-137](/ms-137/#76a.7+76b.1) <span class="fac">[76a\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/76a.webp),[76b\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/76b.webp)</span>
 
@@ -64,7 +64,7 @@ Erinnre Dich, daß der Konjunktiv keinen Sinn hat, außer im Konditionalsatz. We
 
 ### [Ms-137](/ms-137/#77b.5) <span class="fac">[77b\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/77b.webp)</span>
 
-<span class="series-number">13</span> Das Englische “I'm furious” ist kein Ausdruck der Selbstbetrachtung. Ähnlich im Deutschen “Ich bin wütend”; aber nicht “Ich bin zornig”. (Entsetzlich wechselt mir der Grimm im Busen ‥‥”. Es ist ein Zittern des Grimms.)
+<span class="series-number">13</span> Das Englische “[I'm furious]{lang="en"}” ist kein Ausdruck der Selbstbetrachtung. Ähnlich im Deutschen “Ich bin wütend”; aber nicht “Ich bin zornig”. (Entsetzlich wechselt mir der Grimm im Busen ‥‥”. Es ist ein Zittern des Grimms.)
 
 ### [Ms-137](/ms-137/#77b.6+78a.1) <span class="fac">[77b\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/77b.webp),[78a\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/78a.webp)</span>
 
@@ -130,7 +130,7 @@ Erinnre Dich, daß der Konjunktiv keinen Sinn hat, außer im Konditionalsatz. We
 
 ### [Ms-137](/ms-137/#79b.1) <span class="fac">[79b\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/79b.webp)</span>
 
-<span class="series-number">29</span> “Now you mention it: I think he'll come”. Ich glaube jetzt, Du hast recht: er würde kommen.” “Nein. Ich bin davon überzeugt: er wird kommen.” Man kann sich bei allen solchen Ausdrücken einen charakteristischen Zusammenhang ausdenken.
+<span class="series-number">29</span> “[Now you mention it: I think he'll come”.]{lang="en"} Ich glaube jetzt, Du hast recht: er würde kommen.” “Nein. Ich bin davon überzeugt: er wird kommen.” Man kann sich bei allen solchen Ausdrücken einen charakteristischen Zusammenhang ausdenken.
 
 ### [Ms-137](/ms-137/#79b.2) <span class="fac">[79b\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/79b.webp)</span>
 
@@ -1326,7 +1326,7 @@ Was willst Du mit der Entscheidung, das Wort habe nur eine, oder nicht nur eine,
 
 ### [Ms-137](/ms-137/#108a.7) <span class="fac">[108a\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/108a.webp)</span>
 
-<span class="series-number">298</span> Die Frage kommt ihm gar nicht: “Haben ‘non’ & ‘ne’ die gleiche Bedeutung?”
+<span class="series-number">298</span> Die Frage kommt ihm gar nicht: “Haben ‘[non]{lang="fr"}’ & ‘[ne]{lang="fr"}’ die gleiche Bedeutung?”
 
 ### [Ms-137](/ms-137/#108b.1) <span class="fac">[108b\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/108b.webp)</span>
 
@@ -1344,7 +1344,7 @@ Aber nun vergleicht er auch seine Sprache mit der primitiven, die Einer lernt, w
 
 ### [Ms-137](/ms-137/#108b.4+109a) <span class="fac">[108b\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/108b.webp),[109a](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/109a.webp)</span>
 
-<span class="series-number">302</span> Man kann also fragen: Wenn ein Fremder zu den Leuten kommt, die “non” & “ne” sagen, auf welcher Stufe wird ihm der Unterschied beigebracht werden? Anfänglich gewiß nicht; er wird eine Verneinung lernen die den Unterschied nicht kennt.
+<span class="series-number">302</span> Man kann also fragen: Wenn ein Fremder zu den Leuten kommt, die [“non” & “ne”]{lang="fr"} sagen, auf welcher Stufe wird ihm der Unterschied beigebracht werden? Anfänglich gewiß nicht; er wird eine Verneinung lernen die den Unterschied nicht kennt.
 
 ### [Ms-137](/ms-137/#109a.1) <span class="fac">[109a\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/109a.webp)</span>
 
@@ -1500,7 +1500,7 @@ Was macht dies Bild zu _seinem_ Portrait? – Es ist im Katalog als das bezeichn
 
 ### [Ms-137](/ms-137/#112a.3) <span class="fac">[112a\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/112a.webp)</span>
 
-<span class="series-number">337</span> Du stellst Dir Aufgaben & löst sie dann, wie ein Mathematiker. Die Aufgabe: non & ne.
+<span class="series-number">337</span> Du stellst Dir Aufgaben & löst sie dann, wie ein Mathematiker. Die Aufgabe: [non & ne]{lang="fr"}.
 
 ### [Ms-137](/ms-137/#112a.4) <span class="fac">[112a\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/112a.webp)</span>
 
@@ -1516,7 +1516,7 @@ Was macht dies Bild zu _seinem_ Portrait? – Es ist im Katalog als das bezeichn
 
 ### [Ms-137](/ms-137/#112a.7+112b.1) <span class="fac">[112a\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/112a.webp),[112b\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/112b.webp)</span>
 
-<span class="series-number">341</span> Denken wir uns also _diesen_ Gebrauch von “non” & “ne”: Die beiden Wörter werden wie unser “nicht” gebraucht; bei dem gleichen Anlaß wird einmal das eine, einmal das andre verwendet, sie verhalten sich darin ganz wie synonyme Wörter; nur in dem seltenen Fall der Verdopplung wird unterschieden. Ich werde also versucht sein die Wortverwendung ‘als _ganze_’ von einer Teilverwendung zu unterscheiden. Ja, hier wird die Teilverwendung wichtiger scheinen als die ‘ganze’.
+<span class="series-number">341</span> Denken wir uns also _diesen_ Gebrauch von [“non” & “ne”]{lang="fr"}: Die beiden Wörter werden wie unser “nicht” gebraucht; bei dem gleichen Anlaß wird einmal das eine, einmal das andre verwendet, sie verhalten sich darin ganz wie synonyme Wörter; nur in dem seltenen Fall der Verdopplung wird unterschieden. Ich werde also versucht sein die Wortverwendung ‘als _ganze_’ von einer Teilverwendung zu unterscheiden. Ja, hier wird die Teilverwendung wichtiger scheinen als die ‘ganze’.
 
 ### [Ms-137](/ms-137/#112b.2) <span class="fac">[112b\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/112b.webp)</span>
 
@@ -1528,7 +1528,7 @@ Was macht dies Bild zu _seinem_ Portrait? – Es ist im Katalog als das bezeichn
 
 ### [Ms-137](/ms-137/#112b.4) <span class="fac">[112b\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/112b.webp)</span>
 
-<span class="series-number">344</span> Oder auch so: Der Reisende, welcher das Land, wo “non” & “ne” gebraucht wird, erforscht & die Sprache in die seine zu übersetzen trachtet, wird keinen Grund haben, jedes durch ein besondres Wort seiner Sprache zu übersetzen, – bis er einmal zu einem Fall der doppelten Verneinung kommt (dann _mag_ er in seiner Sprache ein Äquivalent <span class="doubt">finden</span>).
+<span class="series-number">344</span> Oder auch so: Der Reisende, welcher das Land, wo [“non” & “ne”]{lang="fr"} gebraucht wird, erforscht & die Sprache in die seine zu übersetzen trachtet, wird keinen Grund haben, jedes durch ein besondres Wort seiner Sprache zu übersetzen, – bis er einmal zu einem Fall der doppelten Verneinung kommt (dann _mag_ er in seiner Sprache ein Äquivalent <span class="doubt">finden</span>).
 
 ### [Ms-137](/ms-137/#112b.5) <span class="fac">[112b\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/112b.webp)</span>
 
@@ -1536,7 +1536,7 @@ Was macht dies Bild zu _seinem_ Portrait? – Es ist im Katalog als das bezeichn
 
 ### [Ms-137](/ms-137/#112b.6) <span class="fac">[112b\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/112b.webp)</span>
 
-<span class="series-number">346</span> “‘ne’ & ‘non’” hat in allen diesen Fällen genau die gleiche Bedeutung.” Das könnte man z.B. sagen, wenn von den Leuten selbst die Worte in diesen Fällen wie Synonyme _behandelt_ werden. (Und wir wissen wie das ausschaut.) – Es könnte aber auch sein, daß der Stamm sie zwar nicht wie Synonyme behandelt, sie nicht ‘_vermischt_’, & sie für uns dennoch Synonyme wären.
+<span class="series-number">346</span> “[‘ne’ & ‘non’]{lang="fr"}” hat in allen diesen Fällen genau die gleiche Bedeutung.” Das könnte man z.B. sagen, wenn von den Leuten selbst die Worte in diesen Fällen wie Synonyme _behandelt_ werden. (Und wir wissen wie das ausschaut.) – Es könnte aber auch sein, daß der Stamm sie zwar nicht wie Synonyme behandelt, sie nicht ‘_vermischt_’, & sie für uns dennoch Synonyme wären.
 
 ### [Ms-137](/ms-137/#113a.4) <span class="fac">[113a\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/113a.webp)</span>
 
@@ -1718,7 +1718,7 @@ Das Wenn-Gefühl ist nicht ein Gefühl, das das Aussprechen des Wortes “Wenn�
 
 04.12.1948
 
-<span class="series-number">384</span> [non & ne] Es hat denselben Zweck, dieselbe Verwendung – bis auf _eine_ Bestimmung.
+<span class="series-number">384</span> [[non & ne]{lang="fr"}] Es hat denselben Zweck, dieselbe Verwendung – bis auf _eine_ Bestimmung.
 
 ### [Ms-137](/ms-137/#116a.7+116b.1) <span class="fac">[116a\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/116a.webp),[116b\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/116b.webp)</span>
 
@@ -2350,7 +2350,7 @@ Der Aspekt leuchtet nur auf, er bleibt nicht stehn. Und das muß eine begrifflic
 
 ### [Ms-137](/ms-137/#129a.3) <span class="fac">[129a\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/129a.webp)</span>
 
-<span class="series-number">527</span> “Ich bemerke die Ähnlichkeit der Beiden vielleicht fünf Minuten lang.” – Das sagt man etwa wenn sie sich andeuten, sie beschäftigten mich 5 Minuten lang, ich mußte während dieser Zeit immer wieder an sie denken. “Sie fiel mir nur für fünf Minuten auf, dann nicht mehr.” “Die Ähnlichkeit verblüffte mich fünf Minuten lang. Ich mußte immer wieder ausrufen …” Das heißt nicht: ich beobachtete sie 5 Minuten lang, dann verschwand sie. “The similarity struck me for 5 minutes” “Die Ähnlichkeit verblüffte mich 5 Minuten lang. Danach vergaß ich sie.”
+<span class="series-number">527</span> “Ich bemerke die Ähnlichkeit der Beiden vielleicht fünf Minuten lang.” – Das sagt man etwa wenn sie sich andeuten, sie beschäftigten mich 5 Minuten lang, ich mußte während dieser Zeit immer wieder an sie denken. “Sie fiel mir nur für fünf Minuten auf, dann nicht mehr.” “Die Ähnlichkeit verblüffte mich fünf Minuten lang. Ich mußte immer wieder ausrufen …” Das heißt nicht: ich beobachtete sie 5 Minuten lang, dann verschwand sie. “[The similarity struck me for 5 minutes]{lang="en"}” “Die Ähnlichkeit verblüffte mich 5 Minuten lang. Danach vergaß ich sie.”
 
 ### [Ms-137](/ms-137/#129a.4) <span class="fac">[129a\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/129a.webp)</span>
 
@@ -2660,7 +2660,7 @@ Der Gesichtseindruck schien sich zu dieser <span class="doubt">Form</span> zu or
 
 ### [Ms-137](/ms-137/#135a.3) <span class="fac">[135a\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/135a.webp)</span>
 
-<span class="series-number">599</span> Die Figur a) <img class="graphic graphic-inline" src="../graphics/137,135a-1.svg" alt="" style="width:1.431em;height:2.279em;vertical-align:-0.640em;margin:-0.309em 0 -0.249em"> ist die Umkehrung der Figur b) <img class="graphic graphic-inline" src="../graphics/137,135a-2.svg" alt="" style="width:1.431em;height:2.279em;vertical-align:-0.640em;margin:-0.309em 0 -0.249em">, wie die Figur c) <img class="math math-inline math-drawing" src="../math/137,135a-1.svg" alt="“Freude” in mirror writing" style="width:3.123em;height:0.746em;vertical-align:-0.020em"> von d) <img class="math math-inline math-drawing" src="../math/137,135a-2.svg" alt="Freude" style="width:3.123em;height:0.746em;vertical-align:-0.020em">. Aber zwischen meinem Eindruck von c & d besteht noch ein anderer Unterschied – möchte ich sagen – als zwischen a & b, (d sieht z.B. ordentlich aus, c unordentlich. Vergl. Lewis Carroll ‘Looking glass’) d ist leicht zu kopieren, c schwer.
+<span class="series-number">599</span> Die Figur a) <img class="graphic graphic-inline" src="../graphics/137,135a-1.svg" alt="" style="width:1.431em;height:2.279em;vertical-align:-0.640em;margin:-0.309em 0 -0.249em"> ist die Umkehrung der Figur b) <img class="graphic graphic-inline" src="../graphics/137,135a-2.svg" alt="" style="width:1.431em;height:2.279em;vertical-align:-0.640em;margin:-0.309em 0 -0.249em">, wie die Figur c) <img class="math math-inline math-drawing" src="../math/137,135a-1.svg" alt="“Freude” in mirror writing" style="width:3.123em;height:0.746em;vertical-align:-0.020em"> von d) <img class="math math-inline math-drawing" src="../math/137,135a-2.svg" alt="Freude" style="width:3.123em;height:0.746em;vertical-align:-0.020em">. Aber zwischen meinem Eindruck von c & d besteht noch ein anderer Unterschied – möchte ich sagen – als zwischen a & b, (d sieht z.B. ordentlich aus, c unordentlich. Vergl. Lewis Carroll ‘[Looking glass]{lang="en"}’) d ist leicht zu kopieren, c schwer.
 
 ### [Ms-137](/ms-137/#135a.5) <span class="fac">[135a\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/135a.webp)</span>
 
@@ -3158,7 +3158,7 @@ Von einem beliebigen Schriftzeichen – diesem etwa <img class="math math-inline
 
 ### [Ms-138](/ms-138/#2b.6) <span class="fac">[2b\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-138/2b.webp)</span>
 
-<span class="series-number">711</span> “Wenn man die Bedeutung der Wörter nicht _erlebte_, wie könnte man dann über Wortwitze lachen?” [Hairdresser & sculptor.] – Man lacht über Wortwitze – – – & insofern (z.B.) kann man sagen, man erlebe die Bedeutung.
+<span class="series-number">711</span> “Wenn man die Bedeutung der Wörter nicht _erlebte_, wie könnte man dann über Wortwitze lachen?” [[Hairdresser & sculptor]{lang="en"}.] – Man lacht über Wortwitze – – – & insofern (z.B.) kann man sagen, man erlebe die Bedeutung.
 
 ### [Ms-138](/ms-138/#3a.1) <span class="fac">[3a\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-138/3a.webp)</span>
 
@@ -3324,7 +3324,7 @@ Aber heißt das nicht nur, daß ich _diese_ Begriffe, die sich eben _nicht nur_ 
 
 ### [Ms-138](/ms-138/#6b.5+7a.1) <span class="fac">[6b\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-138/6b.webp),[7a\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-138/7a.webp)</span>
 
-<span class="series-number">748</span> Die Wahrheit ist doch die: ‘Klagen’ ist ein Begriff der nicht rein akustisch ist. Ich kann ihn aber zum Beschreibung von rein Akustischem verwenden. (“Die Dampfpfeife gibt einen klagenden Ton”.) Das Wort “klagen” könnte auch alle seine nicht-akustischen Beziehungen verlieren & zu einer rein akustischen Bezeichnung werden. (Etwa wie die Worte “to travel” & “travailler” ursprünglich eine Beziehung zum Qualvollen hatten, die sie dann verloren.)
+<span class="series-number">748</span> Die Wahrheit ist doch die: ‘Klagen’ ist ein Begriff der nicht rein akustisch ist. Ich kann ihn aber zum Beschreibung von rein Akustischem verwenden. (“Die Dampfpfeife gibt einen klagenden Ton”.) Das Wort “klagen” könnte auch alle seine nicht-akustischen Beziehungen verlieren & zu einer rein akustischen Bezeichnung werden. (Etwa wie die Worte “[to travel]{lang="en"}” & “[travailler]{lang="fr"}” ursprünglich eine Beziehung zum Qualvollen hatten, die sie dann verloren.)
 
 ### [Ms-138](/ms-138/#7a.2) <span class="fac">[7a\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-138/7a.webp)</span>
 
@@ -3430,7 +3430,7 @@ Man sieht die Trauer, insofern man z.B. den traurigen Gesichtsausdruck sieht, ab
 
 ### [Ms-138](/ms-138/#9a.5) <span class="fac">[9a\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-138/9a.webp)</span>
 
-<span class="series-number">773</span> Denk dir, Einer fragte Dich bluntly “Warum sagst Du, er _sieht_ es anders?” (Was könntest Du antworten?) Zuerst möchte ich antworten “Er _schaut_ auf etwas anderes”, dann etwa “Er wird andere Vergleiche ziehen”. Es mag ja auch sein, daß das bloße <span class="doubt">Faktum</span>, daß der Mensch _nicht_ weint, oder klagt, sein Gesicht trauriger aussehen läßt.
+<span class="series-number">773</span> Denk dir, Einer fragte Dich [bluntly]{lang="en"} “Warum sagst Du, er _sieht_ es anders?” (Was könntest Du antworten?) Zuerst möchte ich antworten “Er _schaut_ auf etwas anderes”, dann etwa “Er wird andere Vergleiche ziehen”. Es mag ja auch sein, daß das bloße <span class="doubt">Faktum</span>, daß der Mensch _nicht_ weint, oder klagt, sein Gesicht trauriger aussehen läßt.
 
 ### [Ms-138](/ms-138/#9a.6) <span class="fac">[9a\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-138/9a.webp)</span>
 
@@ -3624,11 +3624,11 @@ Der _Zweck_ eines Zeichens. – “Wenn Du willst daß er komme, wink ihm mit de
 
 ### [Ms-138](/ms-138/#14b.5) <span class="fac">[14b\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-138/14b.webp)</span>
 
-<span class="series-number">814</span> Und man könnte z.B. sagen: “non” & “ne” erfüllen im Großen & Ganzen dieselben Zwecke, & auch: “_Dieses_ Wort hat so gut wie gar keinen Zweck. Du kannst ganz leicht ohne es auskommen.”
+<span class="series-number">814</span> Und man könnte z.B. sagen: “[non]{lang="fr"}” & “[ne]{lang="fr"}” erfüllen im Großen & Ganzen dieselben Zwecke, & auch: “_Dieses_ Wort hat so gut wie gar keinen Zweck. Du kannst ganz leicht ohne es auskommen.”
 
 ### [Ms-138](/ms-138/#14b.6) <span class="fac">[14b\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-138/14b.webp)</span>
 
-<span class="series-number">815</span> Wer z.B. eine Kunstsprache (Esperanto, Basic English) konstruiert, wird ihre Wörter nach gewissen Gesichtspunkten auswählen, & aus diesen Gesichtspunkten könnte man dann wieder _unsre_ Sprache betrachten. Er könnte z.B. sagen: “Ich werde nicht _zwei_ Wörter, eins für “gehen”, eins für “schreiten”, zulassen, denn für alle wichtigen Zwecke genügt hier _ein_ Wort.” Und also auch: “‘gehen’ & ‘schreiten’ haben wesentlich die _gleiche_ Bedeutung.”
+<span class="series-number">815</span> Wer z.B. eine Kunstsprache (Esperanto, [Basic English]{lang="en"}) konstruiert, wird ihre Wörter nach gewissen Gesichtspunkten auswählen, & aus diesen Gesichtspunkten könnte man dann wieder _unsre_ Sprache betrachten. Er könnte z.B. sagen: “Ich werde nicht _zwei_ Wörter, eins für “gehen”, eins für “schreiten”, zulassen, denn für alle wichtigen Zwecke genügt hier _ein_ Wort.” Und also auch: “‘gehen’ & ‘schreiten’ haben wesentlich die _gleiche_ Bedeutung.”
 
 ### [Ms-138](/ms-138/#14b.7) <span class="fac">[14b\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-138/14b.webp)</span>
 
@@ -3812,7 +3812,7 @@ Das stille Reden ist kein halb-verborgenes Phänomen, wie durch einen Schleier g
 
 ### [Ms-138](/ms-138/#18b.4) <span class="fac">[18b\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-138/18b.webp)</span>
 
-<span class="series-number">854</span> Denk Dir _dieses_ Spiel – ich nenne es “Tennis ohne Ball”: Die Spieler bewegen sich auf einem Tennisplatz ganz wie im Tennis, sie haben auch Rackets aber keinen Ball. Jeder reagiert auf des Andern <span class="doubt">stroke</span> so, oder ungefähr so, als hätte ein Ball ihre Reaktion verursacht. (Manöver) Der Schiedsrichter der einen ‘Blick’ für das Spiel haben muß beurteilt strittigenfalls, ob ein Ball in's Netz gegangen ist, etc. etc.. Das Spiel hat offenbar große Ähnlichkeit mit dem Tennis & ist doch anderseits *grund*verschieden.
+<span class="series-number">854</span> Denk Dir _dieses_ Spiel – ich nenne es “Tennis ohne Ball”: Die Spieler bewegen sich auf einem Tennisplatz ganz wie im Tennis, sie haben auch [Rackets]{lang="en"} aber keinen Ball. Jeder reagiert auf des Andern <span class="doubt">[stroke]{lang="en"}</span> so, oder ungefähr so, als hätte ein Ball ihre Reaktion verursacht. (Manöver) Der Schiedsrichter der einen ‘Blick’ für das Spiel haben muß beurteilt strittigenfalls, ob ein Ball in's Netz gegangen ist, etc. etc.. Das Spiel hat offenbar große Ähnlichkeit mit dem Tennis & ist doch anderseits *grund*verschieden.
 
 ### [Ms-138](/ms-138/#19a.1) <span class="fac">[19a\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-138/19a.webp)</span>
 
@@ -3922,7 +3922,7 @@ Es ließe sich auch denken, daß Menschen bewußt im Kehlkopf rechneten, wie sie
 
 ### [Ms-138](/ms-138/#20b.6+21a.1) <span class="fac">[20b\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-138/20b.webp),[21a\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-138/21a.webp)</span>
 
-<span class="series-number">879</span> Denk Dir Unsicherheit in ein Spiel eingeführt! Das könnte auf vielerlei Weise geschehen. Denk Dir's so: [Tennis ohne Ball]. Wenn Du fändest, daß Leute dies Spiel spielen, würdest Du sagen, dies _sei_ kein Spiel? Nun, verglichen mit den unsern wäre es von weit verschiedenem Charakter. (It takes many kinds …)
+<span class="series-number">879</span> Denk Dir Unsicherheit in ein Spiel eingeführt! Das könnte auf vielerlei Weise geschehen. Denk Dir's so: [Tennis ohne Ball]. Wenn Du fändest, daß Leute dies Spiel spielen, würdest Du sagen, dies _sei_ kein Spiel? Nun, verglichen mit den unsern wäre es von weit verschiedenem Charakter. ([It takes many kinds]{lang="en"} …)
 
 ### [Ms-138](/ms-138/#21a.2) <span class="fac">[21a\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-138/21a.webp)</span>
 
@@ -4024,7 +4024,7 @@ Das Kind, das den ersten primitiven Wortausdruck des eigenen Schmerzes lernt, �
 
 <span class="series-number">902</span> 19.02.1949
 
-Eine Form des Gedankenerratens: Einer stellt ein Jigsaw puzzle zusammen, der Andre kann ihn nicht sehen, aber er sagt von Zeit zu Zeit: “Jetzt kann er etwas nicht finden”, “Jetzt denkt er ‘wo habe ich nur ein solches Stück gesehen?’”, “Jetzt ist er sehr befriedigt”, “Jetzt denkt er ‘jetzt weiß ich wie es paßt!’”, “Jetzt denkt er ‘Es paßt nicht recht’ – & dabei braucht der Andre weder laut noch zu sich selber sprechen.
+Eine Form des Gedankenerratens: Einer stellt ein [Jigsaw puzzle]{lang="en"} zusammen, der Andre kann ihn nicht sehen, aber er sagt von Zeit zu Zeit: “Jetzt kann er etwas nicht finden”, “Jetzt denkt er ‘wo habe ich nur ein solches Stück gesehen?’”, “Jetzt ist er sehr befriedigt”, “Jetzt denkt er ‘jetzt weiß ich wie es paßt!’”, “Jetzt denkt er ‘Es paßt nicht recht’ – & dabei braucht der Andre weder laut noch zu sich selber sprechen.
 
 ### [Ms-138](/ms-138/#23a.5) <span class="fac">[23a\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-138/23a.webp)</span>
 
@@ -4144,7 +4144,7 @@ Ein wichtiges Faktum ist hier, daß wir Gewisses nur durch lange Erfahrung lerne
 
 ### [Ms-138](/ms-138/#26a.4) <span class="fac">[26a\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-138/26a.webp)</span>
 
-<span class="series-number">928</span> Aber will ich etwa sagen, die Sicherheit der Mathematik beruhe auf der Zuverlässigkeit von Tinte & Papier? _Nein_. (Das wäre ein circulus vitiosus) Ich habe nicht gesagt _warum_ es zwischen den Mathematikern nicht zum Streit kommt, sondern nur _daß_ es nicht zum Streit kommt.
+<span class="series-number">928</span> Aber will ich etwa sagen, die Sicherheit der Mathematik beruhe auf der Zuverlässigkeit von Tinte & Papier? _Nein_. (Das wäre ein [circulus vitiosus]{lang="la"}) Ich habe nicht gesagt _warum_ es zwischen den Mathematikern nicht zum Streit kommt, sondern nur _daß_ es nicht zum Streit kommt.
 
 ### [Ms-138](/ms-138/#26a.5) <span class="fac">[26a\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-138/26a.webp)</span>
 
@@ -4226,7 +4226,7 @@ Mit welchem Recht kann man sagen, ein Kind müsse manches lernen, ehe es heuchel
 
 ### [Ms-138](/ms-138/#28b.4) <span class="fac">[28b\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-138/28b.webp)</span>
 
-<span class="series-number">947</span> Und wenn sich ein *Ausdrucks*spiel entwickelt, so kann ich freilich sagen, es entwickle sich eine Seele, ein _Inneres_. Aber es erscheint hier das Innere nicht mehr als das primum movens des Ausdrucks. (Sowenig wie das mathematische Denken das Rechnen erzeugt, die Triebkraft des Rechnens ist. Und dies ist eine Bemerkung über Begriffe.)
+<span class="series-number">947</span> Und wenn sich ein *Ausdrucks*spiel entwickelt, so kann ich freilich sagen, es entwickle sich eine Seele, ein _Inneres_. Aber es erscheint hier das Innere nicht mehr als das [primum movens]{lang="la"} des Ausdrucks. (Sowenig wie das mathematische Denken das Rechnen erzeugt, die Triebkraft des Rechnens ist. Und dies ist eine Bemerkung über Begriffe.)
 
 ### [Ms-138](/ms-138/#28b.5) <span class="fac">[28b\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-138/28b.webp)</span>
 
@@ -4342,7 +4342,7 @@ Die Beschreibung des Wortgebrauchs. Das Wort wird ausgesprochen – in welcher U
 
 ### [Ms-138](/ms-138/#32a.2) <span class="fac">[32a\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-138/32a.webp)</span>
 
-<span class="series-number">973</span> Und wenn ich mir nun eine Aufzählung solcher Umstände denke, für wen wäre sie von Interesse? – Ja einzelne Apercus haben wohl Interesse. Aber wäre eine Aufzählung interessant, die Vollständigkeit _anstrebte_? Könnte man sie praktisch brauchen? – So funktioniert dieses Spiel gar nicht.
+<span class="series-number">973</span> Und wenn ich mir nun eine Aufzählung solcher Umstände denke, für wen wäre sie von Interesse? – Ja einzelne [Apercus]{lang="fr"} haben wohl Interesse. Aber wäre eine Aufzählung interessant, die Vollständigkeit _anstrebte_? Könnte man sie praktisch brauchen? – So funktioniert dieses Spiel gar nicht.
 
 ### [Ms-138](/ms-138/#32a.3) <span class="fac">[32a\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-138/32a.webp)</span>
 

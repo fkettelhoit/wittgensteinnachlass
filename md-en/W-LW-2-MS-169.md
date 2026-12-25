@@ -10,7 +10,7 @@
 
 ### [Ms-169](/ms-169/#2r.1) <span class="fac">[2r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/2r.webp)</span> {.crossed}
 
-non & ne It has the same purpose, the same use – except for _one_ specification.
+[non & ne]{lang="la"} It has the same purpose, the same use – except for _one_ specification.
 
 ### [Ms-169](/ms-169/#2r.3) <span class="fac">[2r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-169/2r.webp)</span> {.crossed}
 

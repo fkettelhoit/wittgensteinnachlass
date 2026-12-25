@@ -2860,7 +2860,7 @@ If our number system is related to the number of our fingers, why should our sys
 
 ### [Ts-232](/ts-232/#766.4) <span class="fac">[766\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/766.webp)</span>
 
-<span class="series-number">697</span> ‘The genuineness of the expression cannot be proved.’ ‘One must feel it.’ But what follows from this now? If one says “Voilà comment s'extreme un coeur vraiment epris” [That is how a heart truly in love expresses itself], and also converts another to his view, what further consequences does it have? One can imagine consequences in a vague way. The other person’s attention is directed differently.
+<span class="series-number">697</span> ‘The genuineness of the expression cannot be proved.’ ‘One must feel it.’ But what follows from this now? If one says “[Voilà comment s'extreme un coeur vraiment epris]{lang="fr"}” [That is how a heart truly in love expresses itself], and also converts another to his view, what further consequences does it have? One can imagine consequences in a vague way. The other person’s attention is directed differently.
 
 ### [Ts-232](/ts-232/#766.5) <span class="fac">[766\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/766.webp)</span>
 
@@ -2924,7 +2924,7 @@ If our number system is related to the number of our fingers, why should our sys
 
 ### [Ts-232](/ts-232/#769.3) <span class="fac">[769\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/769.webp)</span>
 
-<span class="series-number">713</span> But consider: why should someone have to pretend; are there not other possibilities? Can he not dream? Can things not get tangled up in some other way? (_Couvade_.) Remember how often it is impossible to say: someone is honest, or dishonest; sincere, or insincere. (A politician, for example.) Well-meaning or the opposite. How many foolish questions are asked about this! How often _the concepts do not fit_!
+<span class="series-number">713</span> But consider: why should someone have to pretend; are there not other possibilities? Can he not dream? Can things not get tangled up in some other way? (_[Couvade]{lang="fr"}_.) Remember how often it is impossible to say: someone is honest, or dishonest; sincere, or insincere. (A politician, for example.) Well-meaning or the opposite. How many foolish questions are asked about this! How often _the concepts do not fit_!
 
 ### [Ts-232](/ts-232/#769.4) <span class="fac">[769\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-232/769.webp)</span>
 

@@ -424,7 +424,7 @@ Ist es gesagt, daß Einer, der sieht, daß man mit diesen Steinen einen Teil des
 
 ### [Ms-125](/ms-125/#48v.2) <span class="fac">[48v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/48v.webp)</span>
 
-Muß man hier nicht zwischen (dem) Denken & dem praktischen success des Denkens unterscheiden?
+Muß man hier nicht zwischen (dem) Denken & dem praktischen [success]{lang="en"} des Denkens unterscheiden?
 
 ### [Ms-125](/ms-125/#48v.3+49r.1) <span class="fac">[48v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/48v.webp),[49r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-125/49r.webp)</span>
 

@@ -384,7 +384,7 @@ But couldn’t I still believe the opposite? But the question is: how would this
 
 ### [Ms-174](/ms-174/#19v.2+20r.1) <span class="fac">[19v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/19v.webp),[20r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/20r.webp)</span>
 
-<span class="series-number">90</span> “I know” has a primitive meaning similar & related to that of “I see”. (“wissen” [to know], “videre” [to see].) And “I knew that he was in the room, but he wasn’t in the room” is similar to “I saw him in the room, but he wasn’t there.” “I know” is meant to express a relationship, not between me & the sense of a sentence (as in “I believe”), but between me & a fact. So that the _fact_ is taken into my consciousness. (Here is also the reason why one wants to say that one doesn’t actually _know_ what happens in the external world, but only what happens in the realm of so-called sense-data.) A picture of knowledge would then be the perception of an external event through rays of sight, which project it, as it is, into the eye & consciousness. But the question immediately arises as to whether one can actually be sure of this projection. And this picture does show the _idea_ we have of knowledge, but not actually what underlies this idea.
+<span class="series-number">90</span> “I know” has a primitive meaning similar & related to that of “I see”. (“wissen” [to know], “[videre]{lang="la"}” [to see].) And “I knew that he was in the room, but he wasn’t in the room” is similar to “I saw him in the room, but he wasn’t there.” “I know” is meant to express a relationship, not between me & the sense of a sentence (as in “I believe”), but between me & a fact. So that the _fact_ is taken into my consciousness. (Here is also the reason why one wants to say that one doesn’t actually _know_ what happens in the external world, but only what happens in the realm of so-called sense-data.) A picture of knowledge would then be the perception of an external event through rays of sight, which project it, as it is, into the eye & consciousness. But the question immediately arises as to whether one can actually be sure of this projection. And this picture does show the _idea_ we have of knowledge, but not actually what underlies this idea.
 
 ### [Ms-174](/ms-174/#20r.2) <span class="fac">[20r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-174/20r.webp)</span>
 
@@ -1258,7 +1258,7 @@ Isn’t that just what one says? But it is not only I who know or believe all th
 
 <span class="series-number">298</span> To say “We are quite certain of this” means not only that each individual is certain of it, but that we belong to a community that is connected through science & education.
 
-### [Ms-175](/ms-175/#34v.2) <span class="fac">[34v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/34v.webp)</span>
+### [Ms-175](/ms-175/#34v.2) <span class="fac">[34v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/34v.webp)</span> {lang="en"}
 
 <span class="series-number">299</span> We are satisfied that the earth is round.
 
@@ -1544,7 +1544,7 @@ If we act with certainty on the strength of belief at all, should we then be sur
 
 ### [Ms-175](/ms-175/#58r.3+58v.1) <span class="fac">[58r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/58r.webp),[58v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/58v.webp)</span>
 
-<span class="series-number">367</span> Isn’t the purpose of treating a word like “know” in parallel with “believe” that the statement “I know” is then associated with opprobrium if the person who says that is mistaken? An error is thereby made something impermissible.
+<span class="series-number">367</span> Isn’t the purpose of treating a word like “know” in parallel with “believe” that the statement “I know” is then associated with [opprobrium]{lang="la"} if the person who says that is mistaken? An error is thereby made something impermissible.
 
 ### [Ms-175](/ms-175/#58v.2) <span class="fac">[58v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-175/58v.webp)</span>
 

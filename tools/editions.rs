@@ -68,14 +68,15 @@ pub struct RemarkClasses {
     pub coded: bool,
 }
 
-/// A remark's heading without its classes, and these.
+/// A remark's heading without its attributes, and its classes. (The other attribute is the
+/// language of a remark not in German, `{lang="en"}`, which the books don't use.)
 pub fn remark_classes(heading: &str) -> (&str, RemarkClasses) {
     let Some((rest, classes)) = heading.strip_suffix('}').and_then(|h| h.rsplit_once(" {")) else {
         return (heading, RemarkClasses::default());
     };
     let has = |class| classes.split(' ').any(|c| c == class);
     let found = RemarkClasses { crossed: has(".crossed"), coded: has(".coded") };
-    if found == RemarkClasses::default() {
+    if found == RemarkClasses::default() && !classes.starts_with("lang=") {
         return (heading, found);
     }
     (rest, found)
@@ -373,6 +374,15 @@ mod tests {
             "[page](https://www.wittgensteinnachlass.com/genetic/ms-144/#29v-4) \
              [PI](https://www.wittgensteinnachlass.com/w-pi/#ms-142-1-1)"
         );
+    }
+
+    #[test]
+    fn heading_attributes_are_read_and_removed() {
+        let crossed = RemarkClasses { crossed: true, coded: false };
+        assert_eq!(remark_classes("### a {.crossed}"), ("### a", crossed));
+        assert_eq!(remark_classes("### a {.crossed lang=\"en\"}"), ("### a", crossed));
+        assert_eq!(remark_classes("### a {lang=\"en\"}"), ("### a", RemarkClasses::default()));
+        assert_eq!(remark_classes("### a {#x}"), ("### a {#x}", RemarkClasses::default()));
     }
 
     #[test]

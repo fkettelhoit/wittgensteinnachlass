@@ -10,7 +10,7 @@
 
 ### [Ts-229](/ts-229/#186.1+187.1) <span class="fac">[186\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/186.webp),[187\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/187.webp)</span>
 
-<span class="series-number">1</span> Überlegen wir uns, was man über ein Phänomen wie dieses sagt: Die Figur ␣ einmal als ein F, einmal als das Spiegelbild eines F sehen. Ich will fragen: worin besteht es, die Figur einmal so, einmal anders sehen? – Sehe ich wirklich jedesmal etwas anderes; oder _deute_ ich nur, was ich sehe, auf verschiedene Weise? – Ich bin geneigt, das erste zu sagen. _Aber warum?_ Nun, Deuten ist eine Handlung. Es kann z.B. darin bestehen, daß Einer sagt “Das soll ein F sein”; oder daß er's nicht sagt, aber das Zeichen beim Kopieren durch ein F ersetzt; oder sich überlegt: “Was mag das wohl sein? Es wird ein F sein, das dem Schreiber mißglückt ist.” – Sehen ist keine Handlung, sondern ein Zustand. (Grammatische Bemerkung.) Und wenn ich die Figur nie anders als “F” gelesen, mir nie überlegt habe, was es wohl sein mag, so wird man sagen, ich _sehe_ sie als F; wenn man nämlich weiß, daß sie sich auch anders sehen läßt. Wie ist man denn überhaupt zu dem Begriff des ‘das als das sehen’ gekommen? Bei welchen Gelegenheiten wird er gebildet, ist für ihn ein Bedarf? (Sehr häufig, wenn wir über ein Kunstwerk reden.) Dort, z.B., wo es sich um ein Phrasieren durchs Aug oder Ohr handelt. Wir sagen “Du mußt diese Takte als Einleitung hören”, “Du mußt nach dieser Tonart hinhören”, aber auch “Ich höre das französische ‘ne … pas’ als zweiteilige Verneinung, nicht als ‘nicht ein Schritt’” etc. Ist es nun ein wirkliches Sehen oder Hören? Nun: so nennen wir es; mit diesen Worten reagieren wir in bestimmten Situationen. Und _auf_ diese Worte reagieren wir wieder durch bestimmte Handlungen.
+<span class="series-number">1</span> Überlegen wir uns, was man über ein Phänomen wie dieses sagt: Die Figur ␣ einmal als ein F, einmal als das Spiegelbild eines F sehen. Ich will fragen: worin besteht es, die Figur einmal so, einmal anders sehen? – Sehe ich wirklich jedesmal etwas anderes; oder _deute_ ich nur, was ich sehe, auf verschiedene Weise? – Ich bin geneigt, das erste zu sagen. _Aber warum?_ Nun, Deuten ist eine Handlung. Es kann z.B. darin bestehen, daß Einer sagt “Das soll ein F sein”; oder daß er's nicht sagt, aber das Zeichen beim Kopieren durch ein F ersetzt; oder sich überlegt: “Was mag das wohl sein? Es wird ein F sein, das dem Schreiber mißglückt ist.” – Sehen ist keine Handlung, sondern ein Zustand. (Grammatische Bemerkung.) Und wenn ich die Figur nie anders als “F” gelesen, mir nie überlegt habe, was es wohl sein mag, so wird man sagen, ich _sehe_ sie als F; wenn man nämlich weiß, daß sie sich auch anders sehen läßt. Wie ist man denn überhaupt zu dem Begriff des ‘das als das sehen’ gekommen? Bei welchen Gelegenheiten wird er gebildet, ist für ihn ein Bedarf? (Sehr häufig, wenn wir über ein Kunstwerk reden.) Dort, z.B., wo es sich um ein Phrasieren durchs Aug oder Ohr handelt. Wir sagen “Du mußt diese Takte als Einleitung hören”, “Du mußt nach dieser Tonart hinhören”, aber auch “Ich höre das französische ‘[ne … pas]{lang="fr"}’ als zweiteilige Verneinung, nicht als ‘nicht ein Schritt’” etc. Ist es nun ein wirkliches Sehen oder Hören? Nun: so nennen wir es; mit diesen Worten reagieren wir in bestimmten Situationen. Und _auf_ diese Worte reagieren wir wieder durch bestimmte Handlungen.
 
 ### [Ts-229](/ts-229/#187.2) <span class="fac">[187\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/187.webp)</span>
 
@@ -182,7 +182,7 @@ So eine Entdeckung würde man geneigt sein, als Beweis dafür zu betrachten, da�
 
 ### [Ts-229](/ts-229/#199.2) <span class="fac">[199\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/199.webp)</span>
 
-<span class="series-number">43</span> Daher die Idee, man kann den Satz nicht denken; denn im Gedanken müßte ich nun die Bedeutungen der Worte zu einem Sinn _zusammenstellen_, und das geht nicht. (jigsaw puzzle).
+<span class="series-number">43</span> Daher die Idee, man kann den Satz nicht denken; denn im Gedanken müßte ich nun die Bedeutungen der Worte zu einem Sinn _zusammenstellen_, und das geht nicht. ([jigsaw puzzle]{lang="en"}).
 
 ### [Ts-229](/ts-229/#199.3) <span class="fac">[199\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/199.webp)</span>
 
@@ -190,7 +190,7 @@ So eine Entdeckung würde man geneigt sein, als Beweis dafür zu betrachten, da�
 
 ### [Ts-229](/ts-229/#199.4+200.1) <span class="fac">[199\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/199.webp),[200\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/200.webp)</span>
 
-<span class="series-number">45</span> Man kann denken: “Wie merkwürdig, daß die _eine_ Bedeutung des Wortes “empfinden” (und der anderen psychologischen Verben) zusammengesetzt ist aus den heterogenen Bestandteilen, der Bedeutung der ersten Person und der dritten Person.” Aber was kann verschiedener sein, als das Profil und das en face eines Gesichts; und doch sind die Begriffe unserer Sprache so gebildet, daß das eine nur als Variation des anderen erscheint. Und es ist natürlich leicht, diese Begriffsbildung zu begründen. (Heterogene: der Pfeifenkopf und das Pfeifenrohr.)
+<span class="series-number">45</span> Man kann denken: “Wie merkwürdig, daß die _eine_ Bedeutung des Wortes “empfinden” (und der anderen psychologischen Verben) zusammengesetzt ist aus den heterogenen Bestandteilen, der Bedeutung der ersten Person und der dritten Person.” Aber was kann verschiedener sein, als das Profil und das [en face]{lang="fr"} eines Gesichts; und doch sind die Begriffe unserer Sprache so gebildet, daß das eine nur als Variation des anderen erscheint. Und es ist natürlich leicht, diese Begriffsbildung zu begründen. (Heterogene: der Pfeifenkopf und das Pfeifenrohr.)
 
 ### [Ts-229](/ts-229/#200.2) <span class="fac">[200\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/200.webp)</span>
 
@@ -236,7 +236,7 @@ Daß sie aber das Wort dennoch auch für ein Geldinstitut verwendeten; davon abe
 
 ### [Ts-229](/ts-229/#203.5+204.1) <span class="fac">[203\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/203.webp),[204\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/204.webp)</span>
 
-<span class="series-number">55</span> Haben die Worte “gehen” und “ging” die gleiche Bedeutung? Haben die Worte “gehen” und “gehst” die gleiche Bedeutung? Hat das Wort “go” in “I go” und in “you go” die gleiche Bedeutung?
+<span class="series-number">55</span> Haben die Worte “gehen” und “ging” die gleiche Bedeutung? Haben die Worte “gehen” und “gehst” die gleiche Bedeutung? Hat das Wort “[go]{lang="en"}” in “[I go]{lang="en"}” und in “[you go]{lang="en"}” die gleiche Bedeutung?
 
 ### [Ts-229](/ts-229/#204.2) <span class="fac">[204\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/204.webp)</span>
 
@@ -384,7 +384,7 @@ wenn der Maßstab, in welchem das kleine Quadrat aufzufassen ist nicht bestimmt 
 
 ### [Ts-229](/ts-229/#211.1) <span class="fac">[211\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/211.webp)</span>
 
-<span class="series-number">91</span> Der ‘Inhalt’ der Erfahrung, des Erlebnisses: – Ich weiß, wie Zahnschmerzen sind, ich kenne Zahnschmerzen, I know what it's like to see red, green, blue, yellow, I know what it's like to feel sorrow, hope, fear, joy, affection, to wish to do something, to remember having done something to intend doing something, to see a drawing alternately as the head of a rabbit and of a duck, to take a word in one meaning and not in another, etc. Ich weiß, wie es ist, den Laut _a_ grau zu sehen und den Laut _ü_ dunkelviolett. – Ich weiß auch, was es heißt, sich diese Erlebnisse vorführen. Wenn ich sie mir vorführe, so führe ich mir nicht Arten des Benehmens, oder Situationen vor. – – So weiß ich also, was es heißt, sich diese Erlebnisse vorführen? Und was heißt es? Wie kann ich's einem Andern, oder mir selbst, erklären?
+<span class="series-number">91</span> Der ‘Inhalt’ der Erfahrung, des Erlebnisses: – Ich weiß, wie Zahnschmerzen sind, ich kenne Zahnschmerzen, [I know what it's like to see red, green, blue, yellow, I know what it's like to feel sorrow, hope, fear, joy, affection, to wish to do something, to remember having done something to intend doing something, to see a drawing alternately as the head of a rabbit and of a duck, to take a word in one meaning and not in another]{lang="en"}, etc. Ich weiß, wie es ist, den Laut _a_ grau zu sehen und den Laut _ü_ dunkelviolett. – Ich weiß auch, was es heißt, sich diese Erlebnisse vorführen. Wenn ich sie mir vorführe, so führe ich mir nicht Arten des Benehmens, oder Situationen vor. – – So weiß ich also, was es heißt, sich diese Erlebnisse vorführen? Und was heißt es? Wie kann ich's einem Andern, oder mir selbst, erklären?
 
 ### [Ts-229](/ts-229/#211.2) <span class="fac">[211\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/211.webp)</span>
 
@@ -866,7 +866,7 @@ wenn der Maßstab, in welchem das kleine Quadrat aufzufassen ist nicht bestimmt 
 
 ### [Ts-229](/ts-229/#240.3) <span class="fac">[240\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/240.webp)</span>
 
-<span class="series-number">211</span> “I found myself going ‥‥” “saying ‥‥” etc. Diese Beschreibung trifft nicht _immer_ zu, wenn ich etwas sage, einen Weg mache, etc.
+<span class="series-number">211</span> “[I found myself going ‥‥” “saying]{lang="en"} ‥‥” etc. Diese Beschreibung trifft nicht _immer_ zu, wenn ich etwas sage, einen Weg mache, etc.
 
 ### [Ts-229](/ts-229/#240.4) <span class="fac">[240\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/240.webp)</span>
 
@@ -1038,7 +1038,7 @@ wenn der Maßstab, in welchem das kleine Quadrat aufzufassen ist nicht bestimmt 
 
 ### [Ts-229](/ts-229/#250.3) <span class="fac">[250\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/250.webp)</span>
 
-<span class="series-number">254</span> “Ja, ich weiß das Wort. Es liegt mir auf der Zunge. –” Hier drängt sich einem die Idee von dem Spalt (gap) auf, von dem James spricht, in welchen nur dieses Wort hineinpaßt usw. – Man erlebt irgendwie schon das Wort, obwohl es noch nicht da ist. – – Man erlebt ein _wachsendes_ Wort. – Und ich könnte natürlich auch sagen, ich erlebte eine wachsende Bedeutung, oder wachsende Erklärung der Bedeutung. – Seltsam ist es nur, daß wir nicht sagen wollen, es sei etwas da gewesen, was dann zu dieser Erklärung herangewachsen ist. Denn wenn Du ‘aufzeigst’, sagst Du, Du wissest es schon. – Wohl, aber Du könntest auch sagen “Jetzt kann ich's sagen” und ob sich das _Können_ zu einem Sagen auswächst, das weißt Du nicht. Und wie, wenn man nun sagte: “Das Sagen ist dann die Frucht _dieses_ Könnens, wenn es aus diesem Können gewachsen ist.”
+<span class="series-number">254</span> “Ja, ich weiß das Wort. Es liegt mir auf der Zunge. –” Hier drängt sich einem die Idee von dem Spalt ([gap]{lang="en"}) auf, von dem James spricht, in welchen nur dieses Wort hineinpaßt usw. – Man erlebt irgendwie schon das Wort, obwohl es noch nicht da ist. – – Man erlebt ein _wachsendes_ Wort. – Und ich könnte natürlich auch sagen, ich erlebte eine wachsende Bedeutung, oder wachsende Erklärung der Bedeutung. – Seltsam ist es nur, daß wir nicht sagen wollen, es sei etwas da gewesen, was dann zu dieser Erklärung herangewachsen ist. Denn wenn Du ‘aufzeigst’, sagst Du, Du wissest es schon. – Wohl, aber Du könntest auch sagen “Jetzt kann ich's sagen” und ob sich das _Können_ zu einem Sagen auswächst, das weißt Du nicht. Und wie, wenn man nun sagte: “Das Sagen ist dann die Frucht _dieses_ Könnens, wenn es aus diesem Können gewachsen ist.”
 
 ### [Ts-229](/ts-229/#250.4) <span class="fac">[250\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/250.webp)</span>
 
@@ -1054,7 +1054,7 @@ wenn der Maßstab, in welchem das kleine Quadrat aufzufassen ist nicht bestimmt 
 
 ### [Ts-229](/ts-229/#251.1) <span class="fac">[251\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/251.webp)</span>
 
-<span class="series-number">258</span> Freilich ist mir die _Bedeutung damals_ eingefallen! Nicht zu der Zeit, da ich es berichte, noch in der Zwischenzeit. Das ist es eben, was man so nennt: das ist eben der Gebrauch der Worte “Mir ist die Bedeutung eingefallen”. (“in this so called twentieth century”).
+<span class="series-number">258</span> Freilich ist mir die _Bedeutung damals_ eingefallen! Nicht zu der Zeit, da ich es berichte, noch in der Zwischenzeit. Das ist es eben, was man so nennt: das ist eben der Gebrauch der Worte “Mir ist die Bedeutung eingefallen”. (“[in this so called twentieth century]{lang="en"}”).
 
 ### [Ts-229](/ts-229/#251.2) <span class="fac">[251\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/251.webp)</span>
 
@@ -1110,7 +1110,7 @@ wenn der Maßstab, in welchem das kleine Quadrat aufzufassen ist nicht bestimmt 
 
 ### [Ts-229](/ts-229/#253.6+254.1) <span class="fac">[253\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/253.webp),[254\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/254.webp)</span>
 
-<span class="series-number">272</span> Man kann sehr wohl sagen, der Satz “Wenn …, so …” sei entweder wahr, oder er sei falsch, oder unentschieden. – Aber bei welcher Gelegenheit wird man das sagen? Ich denke: als Einleitung zu einer weiteren Auseinandersetzung. Man bespricht die Sache <span class="doubt">unter diesen drei Gesichtspunkten (headings)</span>. Ich teile das Feld der Möglichkeiten in drei Teile. Man wird nun vielleicht sagen: ein _Satz_ teile es in _zwei_ Teile. Aber warum? Es sei denn, das gehöre zur Definition eines Satzes. Warum soll ich nicht auch etwas einen Satz nennen, was eine Dreiteilung macht?
+<span class="series-number">272</span> Man kann sehr wohl sagen, der Satz “Wenn …, so …” sei entweder wahr, oder er sei falsch, oder unentschieden. – Aber bei welcher Gelegenheit wird man das sagen? Ich denke: als Einleitung zu einer weiteren Auseinandersetzung. Man bespricht die Sache <span class="doubt">unter diesen drei Gesichtspunkten ([headings]{lang="en"})</span>. Ich teile das Feld der Möglichkeiten in drei Teile. Man wird nun vielleicht sagen: ein _Satz_ teile es in _zwei_ Teile. Aber warum? Es sei denn, das gehöre zur Definition eines Satzes. Warum soll ich nicht auch etwas einen Satz nennen, was eine Dreiteilung macht?
 
 ### [Ts-229](/ts-229/#254.2) <span class="fac">[254\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/254.webp)</span>
 
@@ -1286,7 +1286,7 @@ wenn der Maßstab, in welchem das kleine Quadrat aufzufassen ist nicht bestimmt 
 
 ### [Ts-229](/ts-229/#263.3) <span class="fac">[263\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/263.webp)</span>
 
-<span class="series-number">316</span> Die Ähnlichkeit eines Gesichts mit einem andern sehen, die Analogie einer mathematischen Form mit einer andern, eine menschliche Gestalt in den Linien eines Vexierbildes, eine Raumform in einer schematischen Zeichnung, “pas” in “ne ‥‥ pas” in der Bedeutung von “Schritt” hören oder aussprechen ‥‥ alle diese Erscheinungen sind irgendwie ähnlich, aber doch auch wieder sehr verschieden. (Eine Gesichtswahrnehmung, eine Gehörswahrnehmung, eine Geruchswahrnehmung, eine Bewegungswahrnehmung.)
+<span class="series-number">316</span> Die Ähnlichkeit eines Gesichts mit einem andern sehen, die Analogie einer mathematischen Form mit einer andern, eine menschliche Gestalt in den Linien eines Vexierbildes, eine Raumform in einer schematischen Zeichnung, “[pas]{lang="fr"}” in “[ne ‥‥ pas]{lang="fr"}” in der Bedeutung von “Schritt” hören oder aussprechen ‥‥ alle diese Erscheinungen sind irgendwie ähnlich, aber doch auch wieder sehr verschieden. (Eine Gesichtswahrnehmung, eine Gehörswahrnehmung, eine Geruchswahrnehmung, eine Bewegungswahrnehmung.)
 
 ### [Ts-229](/ts-229/#264.1) <span class="fac">[264\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/264.webp)</span>
 
@@ -1294,11 +1294,11 @@ wenn der Maßstab, in welchem das kleine Quadrat aufzufassen ist nicht bestimmt 
 
 ### [Ts-229](/ts-229/#264.2) <span class="fac">[264\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/264.webp)</span>
 
-<span class="series-number">318</span> Ein Erlebnis, das sich in einem Vergleich äußert. – Um z.B. “Je ne sais pas” auf die bewußte Art zu hören muß Einer andere Ausdrücke, wie “not a thing”, kennen. Der Ausdruck des Erlebnisses durch den Vergleich ist eben _der_ Ausdruck, der unmittelbare Ausdruck. Ja, das Phänomen, das wir beobachten und das uns interessiert.
+<span class="series-number">318</span> Ein Erlebnis, das sich in einem Vergleich äußert. – Um z.B. “[Je ne sais pas]{lang="fr"}” auf die bewußte Art zu hören muß Einer andere Ausdrücke, wie “[not a thing]{lang="en"}”, kennen. Der Ausdruck des Erlebnisses durch den Vergleich ist eben _der_ Ausdruck, der unmittelbare Ausdruck. Ja, das Phänomen, das wir beobachten und das uns interessiert.
 
 ### [Ts-229](/ts-229/#264.3) <span class="fac">[264\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/264.webp)</span>
 
-<span class="series-number">319</span> Wenn nun Einer “pas” nicht so hören, erleben, könnte, wenn er nicht verstünde was wir meinen, wenn wir von einem ‘so-hören’ reden, – würde der uns auch nicht verstehen, wenn wir ihm erklären, daß “pas” auch in der Verneinung so viel wie “Schritt” geheißen habe, und wenn wir sagten es sei analog dem Wort “bißchen”, “bit”, “thing” etc.? Aber was sieht der ein, der einsieht, der Gebrauch des Wortes … sei dem des Wortes … _analog_?
+<span class="series-number">319</span> Wenn nun Einer “[pas]{lang="fr"}” nicht so hören, erleben, könnte, wenn er nicht verstünde was wir meinen, wenn wir von einem ‘so-hören’ reden, – würde der uns auch nicht verstehen, wenn wir ihm erklären, daß “[pas]{lang="fr"}” auch in der Verneinung so viel wie “Schritt” geheißen habe, und wenn wir sagten es sei analog dem Wort “bißchen”, “[bit]{lang="en"}”, “[thing]{lang="en"}” etc.? Aber was sieht der ein, der einsieht, der Gebrauch des Wortes … sei dem des Wortes … _analog_?
 
 ### [Ts-229](/ts-229/#264.4) <span class="fac">[264\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/264.webp)</span>
 
@@ -1442,11 +1442,11 @@ Ja, man könnte auch so fühlen: “Es gehört alles zu allem.” (Interne und E
 
 ### [Ts-229](/ts-229/#271.2) <span class="fac">[271\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/271.webp)</span>
 
-<span class="series-number">353</span> Man kann den Befehl befolgen “Denk an gar nichts!”, “make your mind a blank!”
+<span class="series-number">353</span> Man kann den Befehl befolgen “Denk an gar nichts!”, “[make your mind a blank]{lang="en"}!”
 
 ### [Ts-229](/ts-229/#271.3) <span class="fac">[271\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/271.webp)</span>
 
-<span class="series-number">354</span> So wie man die Redensart “im Kopf”, in Verbindung mit dem Denken, gelernt hat, so auch die: “das Wort hat diese (‘eine’) Bedeutung”, und alle Phrasen, die damit verwandt sind. Auch die Ausdrucksweise: “diese beiden Wörter klingen nur gleich, haben aber sonst nichts mit einander zu tun” und viele ähnliche. Und das Bedeutungserlebnis folgt eigentlich genau diesen Redewendungen. (Die doch auch eine gänzlich andere Form haben könnten das französische “vouloir dire” z.B.)
+<span class="series-number">354</span> So wie man die Redensart “im Kopf”, in Verbindung mit dem Denken, gelernt hat, so auch die: “das Wort hat diese (‘eine’) Bedeutung”, und alle Phrasen, die damit verwandt sind. Auch die Ausdrucksweise: “diese beiden Wörter klingen nur gleich, haben aber sonst nichts mit einander zu tun” und viele ähnliche. Und das Bedeutungserlebnis folgt eigentlich genau diesen Redewendungen. (Die doch auch eine gänzlich andere Form haben könnten das französische “[vouloir dire]{lang="fr"}” z.B.)
 
 ### [Ts-229](/ts-229/#271.4) <span class="fac">[271\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/271.webp)</span>
 
@@ -1454,7 +1454,7 @@ Ja, man könnte auch so fühlen: “Es gehört alles zu allem.” (Interne und E
 
 ### [Ts-229](/ts-229/#271.5) <span class="fac">[271\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/271.webp)</span>
 
-<span class="series-number">356</span> Es ist übrigens auffallend, daß das Wort “Association” in meinen Bemerkungen eine so geringe Rolle spielt. Ich glaube, daß dieses Wort in äußerst vager, verschwommener Weise verwendet wird, und für ganz unähnliche Erscheinungen.
+<span class="series-number">356</span> Es ist übrigens auffallend, daß das Wort “[Association]{lang="en"}” in meinen Bemerkungen eine so geringe Rolle spielt. Ich glaube, daß dieses Wort in äußerst vager, verschwommener Weise verwendet wird, und für ganz unähnliche Erscheinungen.
 
 ### [Ts-229](/ts-229/#271.6+272.1) <span class="fac">[271\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/271.webp),[272\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/272.webp)</span>
 
@@ -1546,7 +1546,7 @@ Ja, man könnte auch so fühlen: “Es gehört alles zu allem.” (Interne und E
 
 ### [Ts-229](/ts-229/#279.3+280.1) <span class="fac">[279\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/279.webp),[280\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/280.webp)</span>
 
-<span class="series-number">379</span> “Das Phänomen, <img class="graphic graphic-inline" src="../graphics/131,203.svg" alt="" style="width:1.949em;height:1.640em;vertical-align:-0.570em"> als Pfeil, oder anders zu sehen, ist doch ein wahrhaftes visuelles Phänomen; auch wenn es nicht so handgreiflich ist wie das der Form und Farbe”. Wie sollte es kein visuelles Phänomen sein?! – Wer, der davon spricht (außer wenn er Philosophie oder Psychologie treibt), zweifelt daran? Fragen wir nicht einen Menschen danach und erzählen ihm davon, wie von jedem andern Gesichtsphänomen? Ich will sagen: Reden wir davon etwa mehr zaghaft, mit dem Verdacht, was wir sagen, habe vielleicht keinen klaren Sinn? Gewiß nicht. Aber nun sind dennoch Unterschiede vorhanden. Die, welche wir durch den Ausdruck “weniger handgreiflich” andeuten. Nur ist es so: Wenn ich Einem zwei Substanzen vorlege, so kann ich sagen: “Fühl diese hier an! Findest Du nicht auch, daß sie sich weicher angreift?” Und bejaht er es, so sage ich etwa: “Ja, das fühle ich auch. Es _ist_ also ein Unterschied zwischen ihnen” (D.h.: ich habe es mir nicht bloß eingebildet.) – _Anders_ ist es aber mit den psychologischen Phänomenen. Wenn ich sage: “Dies ist weniger handgreiflich als jenes” – nämlich als zeitloser Satz – so beruht dies nicht auf einem Consensus der Urteile, _nicht_ darauf, daß wir Alle das auch fühlen (wenn wir das Erlebnis ‘_betrachten_’).
+<span class="series-number">379</span> “Das Phänomen, <img class="graphic graphic-inline" src="../graphics/131,203.svg" alt="" style="width:1.949em;height:1.640em;vertical-align:-0.570em"> als Pfeil, oder anders zu sehen, ist doch ein wahrhaftes visuelles Phänomen; auch wenn es nicht so handgreiflich ist wie das der Form und Farbe”. Wie sollte es kein visuelles Phänomen sein?! – Wer, der davon spricht (außer wenn er Philosophie oder Psychologie treibt), zweifelt daran? Fragen wir nicht einen Menschen danach und erzählen ihm davon, wie von jedem andern Gesichtsphänomen? Ich will sagen: Reden wir davon etwa mehr zaghaft, mit dem Verdacht, was wir sagen, habe vielleicht keinen klaren Sinn? Gewiß nicht. Aber nun sind dennoch Unterschiede vorhanden. Die, welche wir durch den Ausdruck “weniger handgreiflich” andeuten. Nur ist es so: Wenn ich Einem zwei Substanzen vorlege, so kann ich sagen: “Fühl diese hier an! Findest Du nicht auch, daß sie sich weicher angreift?” Und bejaht er es, so sage ich etwa: “Ja, das fühle ich auch. Es _ist_ also ein Unterschied zwischen ihnen” (D.h.: ich habe es mir nicht bloß eingebildet.) – _Anders_ ist es aber mit den psychologischen Phänomenen. Wenn ich sage: “Dies ist weniger handgreiflich als jenes” – nämlich als zeitloser Satz – so beruht dies nicht auf einem [Consensus]{lang="la"} der Urteile, _nicht_ darauf, daß wir Alle das auch fühlen (wenn wir das Erlebnis ‘_betrachten_’).
 
 ### [Ts-229](/ts-229/#280.2) <span class="fac">[280\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/280.webp)</span>
 
@@ -1882,7 +1882,7 @@ Ja, man könnte auch so fühlen: “Es gehört alles zu allem.” (Interne und E
 
 ### [Ts-229](/ts-229/#296.6+297.1) <span class="fac">[296\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/296.webp),[297\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/297.webp)</span>
 
-<span class="series-number">463</span> Man könnte sagen: _Die_ Aussage sagt etwas über den Geisteszustand, aus der ich auf den Geisteszustand schließen kann. (Das klingt dümmer, als es ist.) Wenn es _so_ ist, dann sagt der Ausdruck des Wunsches “Gib mir diesen Apfel!!” etwas über meinen Geisteszustand. Und ist dieser Satz also eine Beschreibung dieses Zustands? Das wird man nicht sagen wollen. (“off with his head!”)
+<span class="series-number">463</span> Man könnte sagen: _Die_ Aussage sagt etwas über den Geisteszustand, aus der ich auf den Geisteszustand schließen kann. (Das klingt dümmer, als es ist.) Wenn es _so_ ist, dann sagt der Ausdruck des Wunsches “Gib mir diesen Apfel!!” etwas über meinen Geisteszustand. Und ist dieser Satz also eine Beschreibung dieses Zustands? Das wird man nicht sagen wollen. (“[off with his head]{lang="en"}!”)
 
 ### [Ts-229](/ts-229/#297.2) <span class="fac">[297\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/297.webp)</span>
 
@@ -1890,7 +1890,7 @@ Ja, man könnte auch so fühlen: “Es gehört alles zu allem.” (Interne und E
 
 ### [Ts-229](/ts-229/#297.3) <span class="fac">[297\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/297.webp)</span>
 
-<span class="series-number">465</span> Ich sage zu mir selbst: “Ich hoffe und hoffe immer noch, obwohl‥‥” –dabei schüttle ich gleichsam über mich selbst den Kopf. Das heißt etwas ganz anderes als einfach “Ich hoffe ‥‥!” (Der Unterschied im Englischen zwischen “I am hoping” und “I hope”.)
+<span class="series-number">465</span> Ich sage zu mir selbst: “Ich hoffe und hoffe immer noch, obwohl‥‥” –dabei schüttle ich gleichsam über mich selbst den Kopf. Das heißt etwas ganz anderes als einfach “Ich hoffe ‥‥!” (Der Unterschied im Englischen zwischen “[I am hoping]{lang="en"}” und “[I hope]{lang="en"}”.)
 
 ### [Ts-229](/ts-229/#297.4) <span class="fac">[297\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/297.webp)</span>
 
@@ -2648,7 +2648,7 @@ Man könnte hier fragen: “Wie denkst Du Dir denn, daß ich über diesen meinen
 
 ### [Ts-229](/ts-229/#339.2) <span class="fac">[339\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/339.webp)</span>
 
-<span class="series-number">654</span> Nimm den Gebrauch des englischen “this”, “that”, “these”, “those”, “will”, “shall”: Regeln für den Gebrauch dieser Wörter zu geben, wäre schwer. Es ist aber möglich ihn zu _verstehen_, sodaß Du dann geneigt wärst, zu sagen: “Wenn man einmal das richtige _Gefühl_ für den Sinn dieser Wörter hat, dann kann man sie auch anwenden.” Man könnte also auch diesen Wörtern eine eigentümliche Bedeutung in der englischen Sprache zuschreiben. Ihr Gebrauch wird sozusagen als _eine_ Physiognomie empfunden.
+<span class="series-number">654</span> Nimm den Gebrauch des englischen “[this”, “that”, “these”, “those”, “will”, “shall”]{lang="en"}: Regeln für den Gebrauch dieser Wörter zu geben, wäre schwer. Es ist aber möglich ihn zu _verstehen_, sodaß Du dann geneigt wärst, zu sagen: “Wenn man einmal das richtige _Gefühl_ für den Sinn dieser Wörter hat, dann kann man sie auch anwenden.” Man könnte also auch diesen Wörtern eine eigentümliche Bedeutung in der englischen Sprache zuschreiben. Ihr Gebrauch wird sozusagen als _eine_ Physiognomie empfunden.
 
 ### [Ts-229](/ts-229/#339.3+340.1) <span class="fac">[339\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/339.webp),[340\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/340.webp)</span>
 
@@ -2928,7 +2928,7 @@ Man könnte hier fragen: “Wie denkst Du Dir denn, daß ich über diesen meinen
 
 ### [Ts-229](/ts-229/#358.3) <span class="fac">[358\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/358.webp)</span>
 
-<span class="series-number">724</span> Die Angst borgt die Bilder der Furcht. “I have the feeling of impending doom.”
+<span class="series-number">724</span> Die Angst borgt die Bilder der Furcht. “[I have the feeling of impending doom]{lang="en"}.”
 
 ### [Ts-229](/ts-229/#358.4) <span class="fac">[358\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/358.webp)</span>
 
@@ -3492,7 +3492,7 @@ Man könnte hier fragen: “Wie denkst Du Dir denn, daß ich über diesen meinen
 
 ### [Ts-229](/ts-229/#391.2) <span class="fac">[391\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/391.webp)</span>
 
-<span class="series-number">865</span> Talk of hallucination! – Was könnte es seltsameres geben, als daß uns der _Punkt_, das Auge, Richtung zu haben scheint!
+<span class="series-number">865</span> [Talk of hallucination]{lang="en"}! – Was könnte es seltsameres geben, als daß uns der _Punkt_, das Auge, Richtung zu haben scheint!
 
 ### [Ts-229](/ts-229/#391.3) <span class="fac">[391\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/391.webp)</span>
 
@@ -4284,7 +4284,7 @@ kann nicht nur auf zwei, sondern auf sehr viele verschiedene Arten gesehen werde
 
 ### [Ts-229](/ts-229/#437.4) <span class="fac">[437\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/437.webp)</span>
 
-<span class="series-number">1059</span> Aber wie ist es: Wenn ich ein Gedicht, oder ausdrucksvolle Prosa lese, besonders wenn ich sie laut lese, so geht doch beim Lesen etwas vor, was nicht vorgeht, wenn ich die Sätze nur der Information wegen überfliege. Ich kann doch, z.B., einen Satz mehr, oder weniger eindringlich lesen. Ich bemühe mich den Ton genau zu treffen. Dabei sehe ich oft ein Bild, gleichsam eine Illustration, vor mir. Ja ich kann auch einem _Wort_ einen Ton verleihen, der seine Bedeutung, beinahe als wäre das Wort ein Bild, heraushebt. Man könnte sich selbst eine Schreibweise denken, in der gewisse Wörter durch bildliche Zeichen ersetzt und so hervorgehoben werden. Ja dies geschieht manchmal, wenn wir ein Wort unterstreichen, oder es im Satz gleichsam auf ein Postament stellen. ((“‥‥ there lay a something ‥‥”))
+<span class="series-number">1059</span> Aber wie ist es: Wenn ich ein Gedicht, oder ausdrucksvolle Prosa lese, besonders wenn ich sie laut lese, so geht doch beim Lesen etwas vor, was nicht vorgeht, wenn ich die Sätze nur der Information wegen überfliege. Ich kann doch, z.B., einen Satz mehr, oder weniger eindringlich lesen. Ich bemühe mich den Ton genau zu treffen. Dabei sehe ich oft ein Bild, gleichsam eine Illustration, vor mir. Ja ich kann auch einem _Wort_ einen Ton verleihen, der seine Bedeutung, beinahe als wäre das Wort ein Bild, heraushebt. Man könnte sich selbst eine Schreibweise denken, in der gewisse Wörter durch bildliche Zeichen ersetzt und so hervorgehoben werden. Ja dies geschieht manchmal, wenn wir ein Wort unterstreichen, oder es im Satz gleichsam auf ein Postament stellen. ((“‥‥ [there lay a something]{lang="en"} ‥‥”))
 
 ### [Ts-229](/ts-229/#437.5+438.1) <span class="fac">[437\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/437.webp),[438\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/438.webp)</span>
 
@@ -4400,7 +4400,7 @@ kann nicht nur auf zwei, sondern auf sehr viele verschiedene Arten gesehen werde
 
 ### [Ts-229](/ts-229/#445.3+446.1) <span class="fac">[445\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/445.webp),[446\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/446.webp)</span>
 
-<span class="series-number">1088</span> Wir lehren Einen die Bedeutung des Wortes “unheimlich”, indem wir es mit einem gewissen Benehmen in gewissen Situationen in Zusammenhang bringen (aber nicht: das Benehmen so nennen). Er sagt nun in solchen Situationen, es sei ihm unheimlich; und einmal auch, das Wort “ghost” habe etwas Unheimliches. – Inwiefern war das Wort “unheimlich” von Haus aus die Bezeichnung eines Gefühls? Wenn Einer davor zurückscheut, in ein dunkles Zimmer zu gehen, warum soll ich dies und Ähnliches die Äußerung eines Gefühls nennen? Denn “Gefühl” läßt uns ja doch an Empfindung und Sinneseindruck denken, und dies wieder sind die Gegenstände, die unsere Seele unmittelbar vor sich hat. ((Ich will hier einen logischen Schritt machen, der mir sehr schwer fällt.))
+<span class="series-number">1088</span> Wir lehren Einen die Bedeutung des Wortes “unheimlich”, indem wir es mit einem gewissen Benehmen in gewissen Situationen in Zusammenhang bringen (aber nicht: das Benehmen so nennen). Er sagt nun in solchen Situationen, es sei ihm unheimlich; und einmal auch, das Wort “[ghost]{lang="en"}” habe etwas Unheimliches. – Inwiefern war das Wort “unheimlich” von Haus aus die Bezeichnung eines Gefühls? Wenn Einer davor zurückscheut, in ein dunkles Zimmer zu gehen, warum soll ich dies und Ähnliches die Äußerung eines Gefühls nennen? Denn “Gefühl” läßt uns ja doch an Empfindung und Sinneseindruck denken, und dies wieder sind die Gegenstände, die unsere Seele unmittelbar vor sich hat. ((Ich will hier einen logischen Schritt machen, der mir sehr schwer fällt.))
 
 ### [Ts-229](/ts-229/#446.2) <span class="fac">[446\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-229/446.webp)</span>
 

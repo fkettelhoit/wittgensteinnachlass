@@ -1386,7 +1386,7 @@ Der Punkt an dem das Gleichnis hinkt ist nun der: Wir können auf einen Punkt de
 
 ### [Ms-104](/ms-104/#34.3) <span class="fac">[34\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/34.webp)</span>
 
-<span class="series-number">3˙20171</span> Kein Satz kann etwas über sich selbst aussagen, weil das Satzzeichen nicht in sich selbst enthalten sein kann. (Das ist die ganze „Theory of Types”.)
+<span class="series-number">3˙20171</span> Kein Satz kann etwas über sich selbst aussagen, weil das Satzzeichen nicht in sich selbst enthalten sein kann. (Das ist die ganze „[Theory of Types]{lang="en"}”.)
 
 ### [Ms-104](/ms-104/#34.4) <span class="fac">[34\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/34.webp)</span>
 
@@ -1566,7 +1566,7 @@ Man könnte nun freilich sagen daß eben _nur a_ diese Beziehung zu a habe, aber
 
 ### [Ms-104](/ms-104/#39.5+40.1) <span class="fac">[39\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/39.webp),[40\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/40.webp)</span>
 
-<span class="series-number">5˙3342</span> Es gibt gewisse Fälle wo man in Versuchung gerät, Ausdrücke von der Form a = a oder p⊃p u. dergl. zu benützen; und zwar geschieht dies, wenn man gerne von dem Urbild Satz, Ding, etc. reden möchte. So hat Russell in den „Principles of Mathematics” den Unsinn „p ist ein Satz” in Symbolen durch „p⊃p” wiedergegeben und als Hypothese vor gewisse Sätze gestellt damit deren Argumentstellen nur von Sätzen besetzt werden könnten.
+<span class="series-number">5˙3342</span> Es gibt gewisse Fälle wo man in Versuchung gerät, Ausdrücke von der Form a = a oder p⊃p u. dergl. zu benützen; und zwar geschieht dies, wenn man gerne von dem Urbild Satz, Ding, etc. reden möchte. So hat Russell in den „[Principles of Mathematics]{lang="en"}” den Unsinn „p ist ein Satz” in Symbolen durch „p⊃p” wiedergegeben und als Hypothese vor gewisse Sätze gestellt damit deren Argumentstellen nur von Sätzen besetzt werden könnten.
 
 ### [Ms-104](/ms-104/#40.2) <span class="fac">[40\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/40.webp)</span>
 
@@ -2006,7 +2006,7 @@ Jede richtige Zeichensprache muß sich in jede andere nach solchen Regeln übers
 
 ### [Ms-104](/ms-104/#55.4) <span class="fac">[55\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/55.webp)</span>
 
-<span class="series-number">3˙20152</span> In der logischen Syntax darf nie die Bedeutung eines Zeichens eine Rolle spielen; sie muß sich aufstellen lassen, ohne daß hiebei von der _Bedeutung_ eines Zeichens die Rede wäre, sie darf _nur_ die Beschreibung der Symbole voraussetzen. – Von dieser Bemerkung sehen wir in Russells „Theory of Types” hinüber: Der Irrtum Russells zeigt sich darin, daß er bei der Aufstellung der Zeichenregeln die Bedeutungen von Zeichen nennen mußte.
+<span class="series-number">3˙20152</span> In der logischen Syntax darf nie die Bedeutung eines Zeichens eine Rolle spielen; sie muß sich aufstellen lassen, ohne daß hiebei von der _Bedeutung_ eines Zeichens die Rede wäre, sie darf _nur_ die Beschreibung der Symbole voraussetzen. – Von dieser Bemerkung sehen wir in Russells „[Theory of Types]{lang="en"}” hinüber: Der Irrtum Russells zeigt sich darin, daß er bei der Aufstellung der Zeichenregeln die Bedeutungen von Zeichen nennen mußte.
 
 ### [Ms-104](/ms-104/#55.5) <span class="fac">[55\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/55.webp)</span>
 
@@ -2014,7 +2014,7 @@ Jede richtige Zeichensprache muß sich in jede andere nach solchen Regeln übers
 
 ### [Ms-104](/ms-104/#55.6) <span class="fac">[55\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/55.webp)</span>
 
-<span class="series-number">5˙33411</span> Alle Probleme, die Russells Axiom of infinity mit sich bringt sind schon hier zu lösen.
+<span class="series-number">5˙33411</span> Alle Probleme, die Russells [Axiom of infinity]{lang="en"} mit sich bringt sind schon hier zu lösen.
 
 ### [Ms-104](/ms-104/#55.7) <span class="fac">[55\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/55.webp)</span>
 
@@ -2046,7 +2046,7 @@ Jede richtige Zeichensprache muß sich in jede andere nach solchen Regeln übers
 
 ### [Ms-104](/ms-104/#56.7) <span class="fac">[56\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/56.webp)</span>
 
-<span class="series-number">5˙401</span> Russell sagte es gäbe einfache Relationen zwischen verschiedenen Anzahlen von Dingen (individuals). Aber zwischen welchen Anzahlen? Und wie soll sich das entscheiden? – Durch die Erfahrung?
+<span class="series-number">5˙401</span> Russell sagte es gäbe einfache Relationen zwischen verschiedenen Anzahlen von Dingen ([individuals]{lang="en"}). Aber zwischen welchen Anzahlen? Und wie soll sich das entscheiden? – Durch die Erfahrung?
 
 ### [Ms-104](/ms-104/#56.8) <span class="fac">[56\[8\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/56.webp)</span>
 
@@ -2134,7 +2134,7 @@ Jede richtige Zeichensprache muß sich in jede andere nach solchen Regeln übers
 
 ### [Ms-104](/ms-104/#59.6) <span class="fac">[59\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/59.webp)</span>
 
-<span class="series-number">5˙33412</span> Das was das Axiom of infinity sagen soll würde sich in der Sprache dadurch ausdrücken daß es unendlich viele Namen mit verschiedener Bedeutung gäbe.
+<span class="series-number">5˙33412</span> Das was das [Axiom of infinity]{lang="en"} sagen soll würde sich in der Sprache dadurch ausdrücken daß es unendlich viele Namen mit verschiedener Bedeutung gäbe.
 
 ### [Ms-104](/ms-104/#59.7) <span class="fac">[59\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/59.webp)</span>
 
@@ -2416,11 +2416,11 @@ Und dies ist auch der Fall, denn das Symbol „p” und „q” setzt ja selbst 
 
 ### [Ms-104](/ms-104/#69.4) <span class="fac">[69\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/69.webp)</span>
 
-<span class="series-number">6˙1142</span> Die logische Allgemeingültigkeit könnte man wesentlich nennen, im Gegensatz zu jener zufälligen, etwa des Satzes „alle Menschen sind sterblich”. Sätze wie Russells Axiom of reducibility sind nicht logische Sätze, und dies erklärt unser Gefühl, nämlich, daß sie, wenn wahr, so doch nur durch einen günstigen Zufall wahr sein könnten.
+<span class="series-number">6˙1142</span> Die logische Allgemeingültigkeit könnte man wesentlich nennen, im Gegensatz zu jener zufälligen, etwa des Satzes „alle Menschen sind sterblich”. Sätze wie Russells [Axiom of reducibility]{lang="en"} sind nicht logische Sätze, und dies erklärt unser Gefühl, nämlich, daß sie, wenn wahr, so doch nur durch einen günstigen Zufall wahr sein könnten.
 
 ### [Ms-104](/ms-104/#69.5) <span class="fac">[69\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/69.webp)</span>
 
-<span class="series-number">6˙1143</span> Es läßt sich eine Welt denken, in der das Axiom of reducibility nicht gilt. Es ist aber klar daß die Logik nichts mit der Frage zu schaffen hat ob unsere Welt wirklich so ist oder nicht.
+<span class="series-number">6˙1143</span> Es läßt sich eine Welt denken, in der das [Axiom of reducibility]{lang="en"} nicht gilt. Es ist aber klar daß die Logik nichts mit der Frage zu schaffen hat ob unsere Welt wirklich so ist oder nicht.
 
 ### [Ms-104](/ms-104/#69.6) <span class="fac">[69\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/69.webp)</span>
 
@@ -2584,7 +2584,7 @@ Wenn sich eine Frage überhaupt stellen läßt so _kann_ sie auch beantwortet we
 
 <span class="series-number">5˙30225</span> Die Menschen haben immer geahnt, daß es ein Gebiet von Fragen geben müsse, worin die Antworten – a priori – symmetrisch, und zu einem abgeschlossenen, regelmäßigen Gebilde vereint-liegen.
 
-Ein Gebiet in dem der Satz gilt: simplex sigillum veri.
+Ein Gebiet in dem der Satz gilt: [simplex sigillum veri]{lang="la"}.
 
 ### [Ms-104](/ms-104/#76.5) <span class="fac">[76\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/76.webp)</span>
 
@@ -2664,7 +2664,7 @@ Alle diese Bezeichnungsweisen genügen nicht, weil sie nicht die notwendige math
 
 ### [Ms-104](/ms-104/#79.1) <span class="fac">[79\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/79.webp)</span>
 
-<span class="series-number">5˙00</span> Die Theory of Types wird nun klar.
+<span class="series-number">5˙00</span> Die [Theory of Types]{lang="en"} wird nun klar.
 
 ### [Ms-104](/ms-104/#79.2) <span class="fac">[79\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/79.webp)</span>
 
@@ -3044,7 +3044,7 @@ Und der Begriff der Zahlengleichheit ist die allgemeine Form aller speziellen Za
 
 ### [Ms-104](/ms-104/#93.5) <span class="fac">[93\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/93.webp)</span>
 
-<span class="series-number">4˙0721</span> Auch der Satz „ambulo” ist zusammengesetzt, denn sein Stamm ergiebt mit einer anderen Endung und seine Endung mit einem anderen Stamm einen anderen Sinn.
+<span class="series-number">4˙0721</span> Auch der Satz „[ambulo]{lang="la"}” ist zusammengesetzt, denn sein Stamm ergiebt mit einer anderen Endung und seine Endung mit einem anderen Stamm einen anderen Sinn.
 
 ### [Ms-104](/ms-104/#93.7) <span class="fac">[93\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-104/93.webp)</span>
 

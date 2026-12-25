@@ -348,7 +348,7 @@ Man hört immer wieder die <span class="doubt">Bemerkung</span>, daß die Philos
 
 ### [Ts-213](/ts-213/#424r.2) <span class="fac">[424r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/424r.webp)</span>
 
-Ich lese “‥‥ philosophers are no nearer to the meaning of ‘Reality’ than Plato got ‥‥․”. Welche seltsame Sachlage. Wie sonderbar, daß Plato dann überhaupt so weit kommen konnte! Oder, daß wir dann nicht weiter kommen konnten! War es, weil Plato _so_ gescheit war?
+Ich lese “[‥‥ philosophers are no nearer to the meaning of ‘Reality’ than Plato got ‥‥․]{lang="en"}”. Welche seltsame Sachlage. Wie sonderbar, daß Plato dann überhaupt so weit kommen konnte! Oder, daß wir dann nicht weiter kommen konnten! War es, weil Plato _so_ gescheit war?
 
 ### [Ts-213](/ts-213/#424r.3+425.1) <span class="fac">[424r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/424r.webp),[425\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/425r.webp)</span>
 
@@ -472,7 +472,7 @@ Der Sündenbock, auf den man seine Sünde legt und der damit in die Wüste hinau
 
 ### [Ts-213](/ts-213/#433r.4) <span class="fac">[433r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/433r.webp)</span>
 
-Ich möchte sagen: nichts zeigt unsere Verwandtschaft mit jenen Wilden besser, als daß Frazer ein ihm und uns so geläufiges Wort wie “ghost” oder “shade” bei der Hand hat, um die Ansichten dieser Leute zu beschreiben.
+Ich möchte sagen: nichts zeigt unsere Verwandtschaft mit jenen Wilden besser, als daß Frazer ein ihm und uns so geläufiges Wort wie “[ghost]{lang="en"}” oder “[shade]{lang="en"}” bei der Hand hat, um die Ansichten dieser Leute zu beschreiben.
 
 ### [Ts-213](/ts-213/#434r.1) <span class="fac">[434r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/434r.webp)</span>
 
@@ -480,7 +480,7 @@ Ich möchte sagen: nichts zeigt unsere Verwandtschaft mit jenen Wilden besser, a
 
 ### [Ts-213](/ts-213/#434r.2) <span class="fac">[434r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/434r.webp)</span>
 
-Ja, diese Sonderbarkeit bezieht sich nicht nur auf die Ausdrücke “ghost” und “shade”, und es wird viel zu wenig Aufhebens davon gemacht, daß wir das Wort “Seele”, “Geist” (“spirit”) zu unserem eigenen gebildeten Vokabular zählen. <span class="doubt">Dagegen</span> ist es eine <span class="doubt">Kleinigkeit</span>, daß wir nicht glauben, daß unsere Seele ißt und trinkt.
+Ja, diese Sonderbarkeit bezieht sich nicht nur auf die Ausdrücke “[ghost]{lang="en"}” und “[shade]{lang="en"}”, und es wird viel zu wenig Aufhebens davon gemacht, daß wir das Wort “Seele”, “Geist” (“[spirit]{lang="en"}”) zu unserem eigenen gebildeten Vokabular zählen. <span class="doubt">Dagegen</span> ist es eine <span class="doubt">Kleinigkeit</span>, daß wir nicht glauben, daß unsere Seele ißt und trinkt.
 
 ### [Ts-213](/ts-213/#434r.3) <span class="fac">[434r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/434r.webp)</span>
 
@@ -488,7 +488,7 @@ In unserer Sprache ist eine ganze Mythologie niedergelegt.
 
 ### [Ts-213](/ts-213/#434r.4) <span class="fac">[434r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/434r.webp)</span>
 
-Austreiben des Todes oder Umbringen des Todes; aber anderseits wird er als Gerippe dargestellt, also selbst in gewissem Sinne tot. “As dead as death”. ‘Nichts ist so tot wie der Tod; nichts so schön wie die Schönheit selbst!’ Das Bild, worunter man sich hier die Realität denkt ist, daß die Schönheit, der Tod, etc. die reinen (konzentrierten) Substanzen sind, während sie in einem schönen Gegenstand als Beimischung vorhanden sind. – Und erkenne ich hier nicht meine eigenen Betrachtungen über ‘Gegenstand’ und ‘Komplex’? (Plato.)
+Austreiben des Todes oder Umbringen des Todes; aber anderseits wird er als Gerippe dargestellt, also selbst in gewissem Sinne tot. “[As dead as death]{lang="en"}”. ‘Nichts ist so tot wie der Tod; nichts so schön wie die Schönheit selbst!’ Das Bild, worunter man sich hier die Realität denkt ist, daß die Schönheit, der Tod, etc. die reinen (konzentrierten) Substanzen sind, während sie in einem schönen Gegenstand als Beimischung vorhanden sind. – Und erkenne ich hier nicht meine eigenen Betrachtungen über ‘Gegenstand’ und ‘Komplex’? (Plato.)
 
 ### [Ts-213](/ts-213/#434r.5) <span class="fac">[434r\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-213/434r.webp)</span>
 

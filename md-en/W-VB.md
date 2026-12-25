@@ -142,7 +142,7 @@ Engelmann told me that when he rummaged at home in his drawer full of his manusc
 
 05.11.1930
 
-I read in Renan’s Peuple d'Israel: “La naissance, la maladie, la mort, le délire, la catalepsie, le sommeil, les rêves frappaient infiniment, et, même aujourd'hui, il n'est donné qu'à un petit nombre de voir clairement que ces phénomènes ont leurs causes dans notre organisation.” On the contrary, there is no reason at all to wonder at these things; for they are so commonplace. If primitive man _must_ wonder at them, how much more so the dog & the ape. Or does one assume that human beings, as it were, suddenly woke up & suddenly noticed these things that had always been there & were understandably astonished? – Yes, one might even assume something of the sort; but not that they perceived these things for the first time, rather that they suddenly began to wonder at them. But that in turn has nothing to do with their primitiveness. Unless one calls it primitive not to wonder at things; but then it is precisely people today who are primitive, & Renan himself, if he believes that scientific explanation can dispel wonder. As if lightning were more commonplace or less worthy of wonder today than it was 2000 years ago. A human being must wake up to wonder – and perhaps peoples must too. Science is a means of putting him back to sleep.
+I read in Renan’s [Peuple d'Israel]{lang="fr"}: “[La naissance, la maladie, la mort, le délire, la catalepsie, le sommeil, les rêves frappaient infiniment, et, même aujourd'hui, il n'est donné qu'à un petit nombre de voir clairement que ces phénomènes ont leurs causes dans notre organisation.]{lang="fr"}” On the contrary, there is no reason at all to wonder at these things; for they are so commonplace. If primitive man _must_ wonder at them, how much more so the dog & the ape. Or does one assume that human beings, as it were, suddenly woke up & suddenly noticed these things that had always been there & were understandably astonished? – Yes, one might even assume something of the sort; but not that they perceived these things for the first time, rather that they suddenly began to wonder at them. But that in turn has nothing to do with their primitiveness. Unless one calls it primitive not to wonder at things; but then it is precisely people today who are primitive, & Renan himself, if he believes that scientific explanation can dispel wonder. As if lightning were more commonplace or less worthy of wonder today than it was 2000 years ago. A human being must wake up to wonder – and perhaps peoples must too. Science is a means of putting him back to sleep.
 
 ### [Ms-109](/ms-109/#201.2+202.1) <span class="fac">[201\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-109/201.webp),[202\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-109/202.webp)</span>
 
@@ -150,7 +150,7 @@ I.e. it is simply wrong to say: Of course, these primitive peoples _had_ to marv
 
 ### [Ms-109](/ms-109/#202.2) <span class="fac">[202\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-109/202.webp)</span>
 
-When Renan speaks of the bon sens précoce of the Semitic races (an idea I already <span class="doubt">had in mind</span> a long time ago), what he is talking about is the _unpoetic_, what goes straight to the concrete. What characterizes my philosophy. Things lie there directly <span class="doubt">before</span> us, with no veil over them. – Here religion & art part ways.
+When Renan speaks of the [bon sens précoce]{lang="fr"} of the Semitic races (an idea I already <span class="doubt">had in mind</span> a long time ago), what he is talking about is the _unpoetic_, what goes straight to the concrete. What characterizes my philosophy. Things lie there directly <span class="doubt">before</span> us, with no veil over them. – Here religion & art part ways.
 
 ### [Ms-109](/ms-109/#204.4+205.1+206.1) <span class="fac">[204\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-109/204.webp),[205\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-109/205.webp),[206\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-109/206.webp)</span>
 
@@ -1337,19 +1337,19 @@ People are religious to the extent that they believe themselves to be not so muc
 
 Every reasonably decent person believes himself to be highly imperfect, but the religious person believes himself to be _wretched_.
 
-### [Ms-128](/ms-128/#47.1) <span class="fac">[47\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-128/47.webp)</span>
+### [Ms-128](/ms-128/#47.1) <span class="fac">[47\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-128/47.webp)</span> {lang="en"}
 
 What's ragged should be left ragged.
 
-### [Ms-128](/ms-128/#47.2) <span class="fac">[47\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-128/47.webp)</span>
+### [Ms-128](/ms-128/#47.2) <span class="fac">[47\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-128/47.webp)</span> {lang="en"}
 
 A miracle is, as it were, a _gesture_ which God makes. As a man sits quietly & then makes an impressive gesture, God lets the world run on smoothly & then accompanies the words of a saint by a symbolic occurrence, a gesture of nature. It would be an instance if, when a saint has spoken, the trees around him bowed as if in reverence. – Now do I believe that this happens? I don't.
 
-### [Ms-128](/ms-128/#47.3) <span class="fac">[47\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-128/47.webp)</span>
+### [Ms-128](/ms-128/#47.3) <span class="fac">[47\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-128/47.webp)</span> {lang="en"}
 
 The only way for me to believe in a miracle in this sense would be to be _impressed_ by an occurrence in this particular way. So that I should say e.g.: “It was _impossible_ to see these trees & not to feel that they were responding to the words.” Just as I might say “It is impossible to see the face of this dog & not to see that he is alert & full of attention to what his master is doing.” And I can imagine that the mere report of the _words_ & life of a saint can make someone believe the reports that the trees bowed. But I am not so impressed.
 
-### [Ms-128](/ms-128/#47.4) <span class="fac">[47\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-128/47.webp)</span>
+### [Ms-128](/ms-128/#47.4) <span class="fac">[47\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-128/47.webp)</span> {lang="en"}
 
 When I came home I expected a surprise & there was no surprise for me, so, of course, I was surprised.
 
@@ -1459,7 +1459,7 @@ It is difficult to understand oneself properly, because the same thing that one 
 
 ### [Ms-131](/ms-131/#43.2+44.1) <span class="fac">[43\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-131/43.webp),[44\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-131/44.webp)</span>
 
-So I want to say: If someone – for example – cannot _feel_ the word “pas” in “je ne sais pas” [I don’t know] as “step”, one cannot teach him a subtlety of emphasis by saying “say it with this meaning”. When one reads aloud & wants to read _well_, one accompanies the words with more vivid mental images. At least, it is _often_ like that. Sometimes, however [“To Corinth from Athens …”], it is the punctuation, that is, the precise intonation & the length of the pauses, that is all-important to us.
+So I want to say: If someone – for example – cannot _feel_ the word “[pas]{lang="fr"}” in “[je ne sais pas]{lang="fr"}” [I don’t know] as “step”, one cannot teach him a subtlety of emphasis by saying “say it with this meaning”. When one reads aloud & wants to read _well_, one accompanies the words with more vivid mental images. At least, it is _often_ like that. Sometimes, however [“To Corinth from Athens …”], it is the punctuation, that is, the precise intonation & the length of the pauses, that is all-important to us.
 
 ### [Ms-131](/ms-131/#46.1) <span class="fac">[46\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-131/46.webp)</span>
 
@@ -2351,7 +2351,7 @@ The concept of ‘festival’. For us associated with merrymaking; at another ti
 
 ### [Ms-137](/ms-137/#140a.8+140b.1) <span class="fac">[140a\[8\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/140a.webp),[140b\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/140b.webp)</span>
 
-“Le stile c'est l'homme” “Le stile c'est l'homme même.” The first expression has a cheap, epigrammatic brevity. The second, correct one, opens up a completely different perspective. It says that style is the _picture_ of the man.
+[“Le stile c'est l'homme” “Le stile c'est l'homme même.”]{lang="fr"} The first expression has a cheap, epigrammatic brevity. The second, correct one, opens up a completely different perspective. It says that style is the _picture_ of the man.
 
 ### [Ms-137](/ms-137/#140b.2) <span class="fac">[140b\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-137/140b.webp)</span>
 
