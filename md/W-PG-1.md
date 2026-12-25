@@ -1448,7 +1448,7 @@ Etwas ist ein Satz nur in einer Sprache. Einen Satz verstehen, heißt, eine Spra
 
 ### [Ms-114](/ms-114/#94r.3) <span class="fac">[94r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/94r.webp)</span>
 
-“Geh' in der Richtung, in der der Pfeil zeigt.” “Geh' 100 mal soweit als der Pfeil lang ist.” “Mach soviele Schritte als ich Pfeile zeichne.” “Zeichne diesen Pfeil nach.” “Komm' um die Zeit die dieser Pfeil anzeigt wenn er der Stundenzeiger einer Uhr ist.” Für jeden dieser Befehle könnte der gleiche Pfeil stehen. ↑ im Gegensatz zu ↗ ist ein andres Zeichen, als <img class="math math-inline math-drawing" src="../math/ms-114-94r-up-15.svg" alt="↑" style="width:0.600em;height:0.950em;vertical-align:-0.225em"> im Gegensatz zu <img class="math math-inline math-drawing" src="../math/ms-114-94r-up-30.svg" alt="↑ (2×)" style="width:0.600em;height:1.700em;vertical-align:-0.600em">.
+“Geh' in der Richtung, in der der Pfeil zeigt.” “Geh' 100 mal soweit als der Pfeil lang ist.” “Mach soviele Schritte als ich Pfeile zeichne.” “Zeichne diesen Pfeil nach.” “Komm' um die Zeit die dieser Pfeil anzeigt wenn er der Stundenzeiger einer Uhr ist.” Für jeden dieser Befehle könnte der gleiche Pfeil stehen. ↑ im Gegensatz zu ↗ ist ein andres Zeichen, als <img class="math math-inline" src="../math/ms-114-94r-up-15.svg" alt="↑" style="width:0.600em;height:0.950em;vertical-align:-0.225em"> im Gegensatz zu <img class="math math-inline" src="../math/ms-114-94r-up-30.svg" alt="↑ (2×)" style="width:0.600em;height:1.700em;vertical-align:-0.600em">.
 
 ### [Ms-114](/ms-114/#94v.1) <span class="fac">[94v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/94v.webp)</span>
 
@@ -2535,7 +2535,7 @@ Ein dem philosophischen _analoges_ Problem, oder eine Beunruhigung, könnte etwa
 
 Denken wir uns wieder eine Sprache die aus Befehlen besteht. Man soll mit ihr die Bewegungen eines Menschen leiten können; die Befehle bestehen aus einer Längenangabe verbunden mit den Wörtern “vor”, “rückwärts”, “rechts”, “links” & den Wörtern “schnell” & “langsam”. Man könnte nun natürlich alle diejenigen Befehle die man wirklich gebrauchen wird durch von einander unabhängige Zeichen ersetzen. Es könnte Einer diese Signale zuerst als Abkürzungen der Sätze jener ersten Sprache lernen, sie auch in sie zurückübersetzen ehe er sie befolgt, später aber unmittelbar nach den Signalen handeln. – Man könnte dann von zwei Sprachen reden & die erste bildhafter nennen als die zweite. Man würde nämlich nicht sagen, daß ich aus einer Reihe solcher Signale allein ein Bild der Bewegung des Menschen, der ihnen folgte, _ableiten_ kann, wenn nicht zu den Signalen noch das tritt, was man eine allgemeine Regel der Übersetzung in die Zeichnung nennen würde. Wir würden nicht sagen: aus dem Zeichen abbcd läßt sich die Figur
 
-<img class="math math-block math-drawing" src="../math/ms-114-119v-abbcd.svg" alt="↑→→↓←" style="display:block;width:3.900em;height:2.300em">
+<img class="math math-block" src="../math/ms-114-119v-abbcd.svg" alt="↑→→↓←" style="display:block;width:3.900em;height:2.300em">
 
 _ableiten_; wohl aber aus abbcd und der Tabelle
 

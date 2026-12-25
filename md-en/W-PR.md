@@ -1674,7 +1674,7 @@ The cardinal number is an internal property of a list.
 
 ### [Ts-209](/ts-209/#52.5) <span class="fac">[52\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/52.webp)</span>
 
-<img class="math math-block math-drawing" src="../math/ts-209-52-pairing.svg" alt="○ ○ ○ / × ×" style="display:block;width:5.600em;height:4.550em">
+<img class="math math-block" src="../math/ts-209-52-pairing.svg" alt="○ ○ ○ / × ×" style="display:block;width:5.600em;height:4.550em">
 
 Of what kind is the _impossibility_ of putting, e.g., 3 circles and 2 crosses into 1–1 correspondence? One could also ask – and it would evidently be the same kind of question – of what kind is the impossibility of establishing the correspondence by drawing parallel straight lines, given the arrangement shown?
 
@@ -2263,7 +2263,7 @@ Does the question of relevance have a sense? If so, one must always be able to s
 
 ### [Ts-209](/ts-209/#70.4) <span class="fac">[70\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/70.webp)</span>
 
-What drives us, apart from Fermat’s alleged proof, to concern ourselves with the formula <img class="math math-inline math-stacked" src="../math/209,70-1.svg" alt="{x}^{n}+{y}^{n}=" style="width:4.472em;height:0.980em;vertical-align:-0.276em"><img class="math math-inline math-stacked" src="../math/209,70-2.svg" alt="{z}^{n}\;…(F)" style="width:3.796em;height:0.868em;vertical-align:-0.164em"> is the fact that one has never come across cardinal numbers that satisfy the equation; but that gives the general proposition _no_ support (probability) whatsoever and is thus no good reason to concern ourselves with this formula. One can, however, simply regard it as a way of writing a particular general form and ask whether the syntax deals with this form in _any_ way.
+What drives us, apart from Fermat’s alleged proof, to concern ourselves with the formula <img class="math math-inline" src="../math/209,70-1.svg" alt="{x}^{n}+{y}^{n}=" style="width:4.472em;height:0.980em;vertical-align:-0.276em"><img class="math math-inline" src="../math/209,70-2.svg" alt="{z}^{n}\;…(F)" style="width:3.796em;height:0.868em;vertical-align:-0.164em"> is the fact that one has never come across cardinal numbers that satisfy the equation; but that gives the general proposition _no_ support (probability) whatsoever and is thus no good reason to concern ourselves with this formula. One can, however, simply regard it as a way of writing a particular general form and ask whether the syntax deals with this form in _any_ way.
 
 ### [Ts-209](/ts-209/#70.5) <span class="fac">[70\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/70.webp)</span>
 
@@ -2347,7 +2347,7 @@ One can search only within a system: so there is necessarily something one _cann
 
 ### [Ts-209](/ts-209/#72.5) <span class="fac">[72\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/72.webp)</span>
 
-<span class="series-number">151</span> Only where the answer is “I have to calculate it” can one ask (or conjecture) in mathematics. But can I not also say that in the case of <img class="math math-inline math-stacked" src="../math/209,72-1.svg" alt="1:3=0{,}\dot{3}" style="width:4.371em;height:1.149em;vertical-align:-0.155em">, even if the result is not an extension but the emergence of that inductive relation? To do so, however, we must have a clear idea of this inductive relation if we are to expect it. I.e. here too we cannot simply conjecture or expect at random.
+<span class="series-number">151</span> Only where the answer is “I have to calculate it” can one ask (or conjecture) in mathematics. But can I not also say that in the case of <img class="math math-inline" src="../math/209,72-1.svg" alt="1:3=0{,}\dot{3}" style="width:4.371em;height:1.149em;vertical-align:-0.155em">, even if the result is not an extension but the emergence of that inductive relation? To do so, however, we must have a clear idea of this inductive relation if we are to expect it. I.e. here too we cannot simply conjecture or expect at random.
 
 ### [Ts-209](/ts-209/#72.6) <span class="fac">[72\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/72.webp)</span>
 
@@ -2355,7 +2355,7 @@ What the “mathematical question” has in common with a question proper is pre
 
 ### [Ts-209](/ts-209/#72.7) <span class="fac">[72\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/72.webp)</span>
 
-If the <img class="math math-inline math-stacked" src="../math/209,72-2.svg" alt="\dot{3}" style="width:0.500em;height:1.014em;vertical-align:-0.020em"> in <img class="math math-inline math-stacked" src="../math/209,72-1.svg" alt="1:3=0{,}\dot{3}" style="width:4.371em;height:1.149em;vertical-align:-0.155em"> points to a particular method, then <img class="math math-inline math-stacked" src="../math/209,72-3.svg" alt="0{,}11\dot{0}" style="width:2.250em;height:1.149em;vertical-align:-0.155em"> means nothing in connection with F, since here there is no method.
+If the <img class="math math-inline" src="../math/209,72-2.svg" alt="\dot{3}" style="width:0.500em;height:1.014em;vertical-align:-0.020em"> in <img class="math math-inline" src="../math/209,72-1.svg" alt="1:3=0{,}\dot{3}" style="width:4.371em;height:1.149em;vertical-align:-0.155em"> points to a particular method, then <img class="math math-inline" src="../math/209,72-3.svg" alt="0{,}11\dot{0}" style="width:2.250em;height:1.149em;vertical-align:-0.155em"> means nothing in connection with F, since here there is no method.
 
 ### [Ts-209](/ts-209/#72.8) <span class="fac">[72\[8\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/72.webp)</span>
 
@@ -2767,7 +2767,7 @@ In what sense, then, can one call such an instruction directing one to proofs th
 
 I know a proof with endless possibility, which, e.g., starts with “A(1)” and goes on through “A(2)” etc. etc. The “recursive proof” is the general form of progression in this series. But it must itself prove something, after all, for it actually saves me having to prove each proposition of the form “A(7)”. But how could it have proved this proposition? Evidently it points along that series of proofs.
 
-<img class="math math-block math-drawing" src="../math/209,83-1.svg" alt="a+(b+(x+d)) = (a+(b+x))+d = ((a+b)+x)+d = (a+b)+(x+d); below it a+(b+((x+d)+d)) = (a+(b+(x+d)))+d = ((a+b)+(x+d))+d = (a+b)+((x+d)+d); one arrow runs from x+d in the first term of the upper row to x+d in the second term of the lower row, another from the last term of the upper row to x+d in the third term of the lower row" style="display:block;width:44.022em;height:4.150em">
+<img class="math math-block" src="../math/209,83-1.svg" alt="a+(b+(x+d)) = (a+(b+x))+d = ((a+b)+x)+d = (a+b)+(x+d); below it a+(b+((x+d)+d)) = (a+(b+(x+d)))+d = ((a+b)+(x+d))+d = (a+b)+((x+d)+d); one arrow runs from x+d in the first term of the upper row to x+d in the second term of the lower row, another from the last term of the upper row to x+d in the third term of the lower row" style="display:block;width:44.022em;height:4.150em">
 
 This is a piece of the spiral taken from the middle. x holds the place open for what only emerges as it is developed.
 
@@ -2929,7 +2929,7 @@ If the proof that every equation has a root is a recursive proof, then that mean
 
 ### [Ts-209](/ts-209/#87.9) <span class="fac">[87\[9\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/87.webp)</span>
 
-<span class="series-number">169</span> If I want to know what “<img class="math math-inline math-stacked" src="../math/209,87-1.svg" alt="1:3=0{,}\dot{3}" style="width:4.371em;height:1.149em;vertical-align:-0.155em">” means, then a relevant question is: “How can I know that?” For the proof comes in answer to this “how”, and I know no more than it shows.
+<span class="series-number">169</span> If I want to know what “<img class="math math-inline" src="../math/209,87-1.svg" alt="1:3=0{,}\dot{3}" style="width:4.371em;height:1.149em;vertical-align:-0.155em">” means, then a relevant question is: “How can I know that?” For the proof comes in answer to this “how”, and I know no more than it shows.
 
 ### [Ts-209](/ts-209/#88.1) <span class="fac">[88\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/88.webp)</span>
 
@@ -2945,7 +2945,7 @@ Is it not that alone that I cannot reflect in the algebraic proposition?
 
 ### [Ts-209](/ts-209/#88.4) <span class="fac">[88\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/88.webp)</span>
 
-An equation can be proved only by reducing it to equations. The last equations in this process are definitions. If an equation cannot be reduced to other equations, it is a definition. An induction cannot justify an equation. Hence, for example, the introduction of the notation <img class="math math-inline math-stacked" src="../math/209,88-1.svg" alt="\dot{3}" style="width:0.500em;height:1.014em;vertical-align:-0.020em"> cannot relate to the induction of which it seems to be the sign. It must be similar to the relation of “A(c)” to its proof by induction. Or rather, it presumably relates to the mere facts of the induction, but not to the generality that is its proper sense.
+An equation can be proved only by reducing it to equations. The last equations in this process are definitions. If an equation cannot be reduced to other equations, it is a definition. An induction cannot justify an equation. Hence, for example, the introduction of the notation <img class="math math-inline" src="../math/209,88-1.svg" alt="\dot{3}" style="width:0.500em;height:1.014em;vertical-align:-0.020em"> cannot relate to the induction of which it seems to be the sign. It must be similar to the relation of “A(c)” to its proof by induction. Or rather, it presumably relates to the mere facts of the induction, but not to the generality that is its proper sense.
 
 ### [Ts-209](/ts-209/#88.5) <span class="fac">[88\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/88.webp)</span>
 
@@ -3033,7 +3033,7 @@ It does not say “among _all_ the points there is only one at which it intersec
 
 ### [Ts-209](/ts-209/#90.5) <span class="fac">[90\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/90.webp)</span>
 
-<span class="series-number">173</span> But what then of a proper – not amorphous – explanation of <img class="math math-inline math-stacked" src="../math/209,90-1.svg" alt="{R}&#95;{&#42;}" style="width:1.133em;height:0.807em;vertical-align:-0.115em">? Here I do need “(n) …”. In this case this expression seems to be permissible. But “(∃x)․Fx” also says “there are a number of x that satisfy Fx”, and yet the expression “(∃x)․Fx” must not presuppose the totality of numbers.
+<span class="series-number">173</span> But what then of a proper – not amorphous – explanation of <img class="math math-inline" src="../math/209,90-1.svg" alt="{R}&#95;{&#42;}" style="width:1.133em;height:0.807em;vertical-align:-0.115em">? Here I do need “(n) …”. In this case this expression seems to be permissible. But “(∃x)․Fx” also says “there are a number of x that satisfy Fx”, and yet the expression “(∃x)․Fx” must not presuppose the totality of numbers.
 
 ### [Ts-209](/ts-209/#90.6) <span class="fac">[90\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/90.webp)</span>
 
@@ -3275,7 +3275,7 @@ What is arithmetical about the process of tossing is not the actual result but t
 
 ### [Ts-209](/ts-209/#97.2) <span class="fac">[97\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/97.webp)</span>
 
-If I indicate a law like this “0˙001001001… ad inf.”, what I want to show is not the finite series as a specimen of a part of an infinite one, but the kind of regularity that can be gathered from it. But from <img class="math math-inline math-stacked" src="../math/209,97-1.svg" alt="0{\cdot}\stack{00}{11}…" style="width:2.754em;height:1.278em;vertical-align:-0.347em"> I gather _no_ law at all, but precisely the lack of a law. Unless perhaps it is the law that only “0” and “1”, and no other signs, represent the results of the particular laws.
+If I indicate a law like this “0˙001001001… ad inf.”, what I want to show is not the finite series as a specimen of a part of an infinite one, but the kind of regularity that can be gathered from it. But from <img class="math math-inline" src="../math/209,97-1.svg" alt="0{\cdot}\stack{00}{11}…" style="width:2.754em;height:1.278em;vertical-align:-0.347em"> I gather _no_ law at all, but precisely the lack of a law. Unless perhaps it is the law that only “0” and “1”, and no other signs, represent the results of the particular laws.
 
 ### [Ts-209](/ts-209/#97.3) <span class="fac">[97\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/97.webp)</span>
 
@@ -3379,11 +3379,11 @@ The rules for the digits belong at the beginning, as preparation for the express
 
 ### [Ts-209](/ts-209/#100.2) <span class="fac">[100\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/100.webp)</span>
 
-One could then also put it quite naively like this: I understand what <img class="math math-inline math-drawing" src="../math/root-stage-prime-four.svg" alt="{}&#95;{4}\sqrt{2\text{'}}" style="width:1.700em;height:2.100em;vertical-align:-0.995em"> means, but not <img class="math math-inline" src="../math/root-prime-two.svg" alt="\sqrt{2\text{'}}" style="width:1.511em;height:1.210em;vertical-align:-0.154em">, since √2 has no digits at all, so I cannot replace any of them with others.
+One could then also put it quite naively like this: I understand what <img class="math math-inline" src="../math/root-stage-prime-four.svg" alt="{}&#95;{4}\sqrt{2\text{'}}" style="width:1.700em;height:2.100em;vertical-align:-0.995em"> means, but not <img class="math math-inline" src="../math/root-prime-two.svg" alt="\sqrt{2\text{'}}" style="width:1.511em;height:1.210em;vertical-align:-0.154em">, since √2 has no digits at all, so I cannot replace any of them with others.
 
 ### [Ts-209](/ts-209/#100.3) <span class="fac">[100\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/100.webp)</span>
 
-What about ⅐ (5→3)? Of course <img class="math math-inline math-stacked" src="../math/209,100-1.svg" alt="0{,}14283\dot{7}" style="width:3.750em;height:1.149em;vertical-align:-0.155em"> is not an infinite extension but again an infinite rule by means of which an extension can be formed. But it is the sort of rule that can, so to speak, digest the “(5→3)”.
+What about ⅐ (5→3)? Of course <img class="math math-inline" src="../math/209,100-1.svg" alt="0{,}14283\dot{7}" style="width:3.750em;height:1.149em;vertical-align:-0.155em"> is not an infinite extension but again an infinite rule by means of which an extension can be formed. But it is the sort of rule that can, so to speak, digest the “(5→3)”.
 
 ### [Ts-209](/ts-209/#100.4) <span class="fac">[100\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/100.webp)</span>
 
@@ -3505,7 +3505,7 @@ What I mean might be expressed by saying that for a real number a construction, 
 
 <span class="series-number">187</span> <img class="math math-block" src="../math/209,103-1.svg" alt="\begin{array}{l} {\cdot}10:3=0{,}3 \\ \phantom{{\cdot}1}10 \end{array}" style="display:block;width:6.151em;height:2.650em">
 
-What I actually see and express by <img class="math math-inline math-stacked" src="../math/209,103-2.svg" alt="\dot{3}" style="width:0.500em;height:1.014em;vertical-align:-0.020em"> is that the circle closes. <img class="math math-inline math-stacked" src="../math/209,103-2.svg" alt="\dot{3}" style="width:0.500em;height:1.014em;vertical-align:-0.020em"> does not mean “nothing but 3s occur”, but “a 3 must occur again and again”.
+What I actually see and express by <img class="math math-inline" src="../math/209,103-2.svg" alt="\dot{3}" style="width:0.500em;height:1.014em;vertical-align:-0.020em"> is that the circle closes. <img class="math math-inline" src="../math/209,103-2.svg" alt="\dot{3}" style="width:0.500em;height:1.014em;vertical-align:-0.020em"> does not mean “nothing but 3s occur”, but “a 3 must occur again and again”.
 
 ### [Ts-209](/ts-209/#103.2) <span class="fac">[103\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/103.webp)</span>
 
@@ -3561,7 +3561,7 @@ It is like this: The number π is represented in the decimal system. One cannot 
 
 ### [Ts-209](/ts-209/#104.5) <span class="fac">[104\[5\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/104.webp)</span>
 
-<span class="series-number">189</span> But what about a law <img class="math math-inline math-stacked" src="../math/209,104-2.svg" alt="\Sigma\frac{1}{{10}^{p}}" style="width:2.166em;height:1.278em;vertical-align:-0.393em"> (where p runs through the series of prime numbers), or the case where p runs through the series of integers, except those for which Fermat’s proposition does not hold? – Do these instructions determine real numbers?
+<span class="series-number">189</span> But what about a law <img class="math math-inline" src="../math/209,104-2.svg" alt="\Sigma\frac{1}{{10}^{p}}" style="width:2.166em;height:1.278em;vertical-align:-0.393em"> (where p runs through the series of prime numbers), or the case where p runs through the series of integers, except those for which Fermat’s proposition does not hold? – Do these instructions determine real numbers?
 
 ### [Ts-209](/ts-209/#104.6) <span class="fac">[104\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/104.webp)</span>
 
@@ -3577,7 +3577,7 @@ The number F wants to use the spiral <img class="math math-inline" src="../math/
 
 ### [Ts-209](/ts-209/#105.1) <span class="fac">[105\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/105.webp)</span>
 
-This is also how the paradox arises that it becomes nonsensical to ask whether F = 0,11. For the assumption of F rests after all on the assumption of a law, an infinite law, according to which the numbers in Fermat’s formula behave. – But what does the infinity of the law signify to us? Only induction. And where does that lie here? In the infinite possibility of the exponent n in <img class="math math-inline math-stacked" src="../math/209,105-1.svg" alt="{x}^{n}+{y}^{n}={z}^{n}" style="width:5.393em;height:0.980em;vertical-align:-0.276em">, that is, in the infinite possibility of making trials. But for us this is worth no more than the infinite possibility of throwing dice, since we know of no law to which the _results_ of these trials correspond.
+This is also how the paradox arises that it becomes nonsensical to ask whether F = 0,11. For the assumption of F rests after all on the assumption of a law, an infinite law, according to which the numbers in Fermat’s formula behave. – But what does the infinity of the law signify to us? Only induction. And where does that lie here? In the infinite possibility of the exponent n in <img class="math math-inline" src="../math/209,105-1.svg" alt="{x}^{n}+{y}^{n}={z}^{n}" style="width:5.393em;height:0.980em;vertical-align:-0.276em">, that is, in the infinite possibility of making trials. But for us this is worth no more than the infinite possibility of throwing dice, since we know of no law to which the _results_ of these trials correspond.
 
 ### [Ts-209](/ts-209/#105.2) <span class="fac">[105\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/105.webp)</span>
 
@@ -3585,7 +3585,7 @@ There is a law there already (and hence an arithmetical interest too), but it do
 
 ### [Ts-209](/ts-209/#105.3) <span class="fac">[105\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/105.webp)</span>
 
-So does it make no sense, even when Fermat’s proposition has been proved, to say that <img class="math math-inline math-stacked" src="../math/209,105-2.svg" alt="F=0{,}11\dot{0}" style="width:4.122em;height:1.149em;vertical-align:-0.155em">? (If, say, I read about it in the newspaper.)
+So does it make no sense, even when Fermat’s proposition has been proved, to say that <img class="math math-inline" src="../math/209,105-2.svg" alt="F=0{,}11\dot{0}" style="width:4.122em;height:1.149em;vertical-align:-0.155em">? (If, say, I read about it in the newspaper.)
 
 ### [Ts-209](/ts-209/#105.4) <span class="fac">[105\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/105.webp)</span>
 
@@ -3597,7 +3597,7 @@ Only what I see is a law; not what I _describe_. I think that alone prevents me 
 
 ### [Ts-209](/ts-209/#105.6) <span class="fac">[105\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/105.webp)</span>
 
-<span class="series-number">190</span> Here we keep coming up against something one might call an “arithmetical experiment”. What comes out is determined by what is given, but I cannot see _how_ it is determined by it. (Rather as it is, for example, with the occurrence of 7 in π.) That is how prime numbers too come out of the method of searching for them, as results of an experiment. I can satisfy myself that 7 is a prime number, but I do not see the connection between it and the condition to which it corresponds. – I have merely found it, not generated it. I search for it, but do not generate it. I do see a law in the rule that teaches me how to find prime numbers, but not in the numbers that come out of it. So it is not as in <img class="math math-inline math-stacked" src="../math/209,105-3.svg" alt="+\frac{1}{1!},-\frac{1}{3!},+\frac{1}{5!}" style="width:6.084em;height:1.244em;vertical-align:-0.359em">, etc., where I see a law _in the numbers_.
+<span class="series-number">190</span> Here we keep coming up against something one might call an “arithmetical experiment”. What comes out is determined by what is given, but I cannot see _how_ it is determined by it. (Rather as it is, for example, with the occurrence of 7 in π.) That is how prime numbers too come out of the method of searching for them, as results of an experiment. I can satisfy myself that 7 is a prime number, but I do not see the connection between it and the condition to which it corresponds. – I have merely found it, not generated it. I search for it, but do not generate it. I do see a law in the rule that teaches me how to find prime numbers, but not in the numbers that come out of it. So it is not as in <img class="math math-inline" src="../math/209,105-3.svg" alt="+\frac{1}{1!},-\frac{1}{3!},+\frac{1}{5!}" style="width:6.084em;height:1.244em;vertical-align:-0.359em">, etc., where I see a law _in the numbers_.
 
 ### [Ts-209](/ts-209/#105.7) <span class="fac">[105\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/105.webp)</span>
 
@@ -3653,7 +3653,7 @@ The expansion proper is precisely the method of comparison with the rational num
 
 ### [Ts-209](/ts-209/#107.2) <span class="fac">[107\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/107.webp)</span>
 
-<span class="series-number">193</span> If I say that <img class="math math-inline math-drawing" src="../math/root-stage-square-n.svg" alt="\left({}&#95;{n}\sqrt{2}\right)^2" style="width:3.100em;height:2.500em;vertical-align:-0.977em"> approaches 2 and therefore reaches the numbers 1,9, 1,99, 1,999 _at some point_, this is nonsensical if I cannot specify within how many steps these values will be reached, for “_at some point_” means nothing.
+<span class="series-number">193</span> If I say that <img class="math math-inline" src="../math/root-stage-square-n.svg" alt="\left({}&#95;{n}\sqrt{2}\right)^2" style="width:3.100em;height:2.500em;vertical-align:-0.977em"> approaches 2 and therefore reaches the numbers 1,9, 1,99, 1,999 _at some point_, this is nonsensical if I cannot specify within how many steps these values will be reached, for “_at some point_” means nothing.
 
 ### [Ts-209](/ts-209/#107.3) <span class="fac">[107\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/107.webp)</span>
 
@@ -3765,7 +3765,7 @@ The question must make sense: “Can this number be π?”
 
 ### [Ts-209](/ts-209/#109.6+110) <span class="fac">[109\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/109.webp),[110](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/110.webp)</span>
 
-<span class="series-number">198</span> F is not the interval <img class="math math-inline math-stacked" src="../math/209,109-1.svg" alt="0-0{,}\dot{1}" style="width:2.954em;height:1.154em;vertical-align:-0.155em">, for I can also reach a certain decision within this interval, but it is not a number in this interval, since we cannot make the decisions that would be needed for that. Could one say, then: F is presumably an arithmetical construct, only not a number (nor an interval). That is, I cannot compare F with a point, nor with a segment. Is there a geometrical construct to which it corresponds? The law, i.e. the method of comparison, says only that it will yield either the answers “less, greater or equal” or “greater” (but not equal). It is similar when I walk in a dark room and say: I can only establish whether it is lower than I am or the same height – or – higher. And here one could say: So you cannot establish a height; what, then, is it that you can establish? The comparison falls short only because if I bump into the ceiling I can after all determine the height, whereas in the case of F I cannot in principle ask “is it this point”. I know no method for determining whether it is this point, so it is not a point. If the question of comparing F with a rational number makes no sense because all our work on the expansion has still not given us the answer, then this question makes no sense before one has tried, at random, to decide the matter by means of the extension either. If it makes no sense now to ask “is F = 0,11”, then it made no sense before one had examined 100 places of the extension, and so neither did it before one had examined just _one_. But then it would make no sense at all in this case to ask whether the number is equal to _any_ rational number. That is, as long as one has no method that decides the matter unconditionally.
+<span class="series-number">198</span> F is not the interval <img class="math math-inline" src="../math/209,109-1.svg" alt="0-0{,}\dot{1}" style="width:2.954em;height:1.154em;vertical-align:-0.155em">, for I can also reach a certain decision within this interval, but it is not a number in this interval, since we cannot make the decisions that would be needed for that. Could one say, then: F is presumably an arithmetical construct, only not a number (nor an interval). That is, I cannot compare F with a point, nor with a segment. Is there a geometrical construct to which it corresponds? The law, i.e. the method of comparison, says only that it will yield either the answers “less, greater or equal” or “greater” (but not equal). It is similar when I walk in a dark room and say: I can only establish whether it is lower than I am or the same height – or – higher. And here one could say: So you cannot establish a height; what, then, is it that you can establish? The comparison falls short only because if I bump into the ceiling I can after all determine the height, whereas in the case of F I cannot in principle ask “is it this point”. I know no method for determining whether it is this point, so it is not a point. If the question of comparing F with a rational number makes no sense because all our work on the expansion has still not given us the answer, then this question makes no sense before one has tried, at random, to decide the matter by means of the extension either. If it makes no sense now to ask “is F = 0,11”, then it made no sense before one had examined 100 places of the extension, and so neither did it before one had examined just _one_. But then it would make no sense at all in this case to ask whether the number is equal to _any_ rational number. That is, as long as one has no method that decides the matter unconditionally.
 
 ![](../graphics/209,110-interval-en.svg)
 
@@ -3773,11 +3773,11 @@ The given rational number is either equal to, less than, or greater than the int
 
 ### [Ts-209](/ts-209/#110.1) <span class="fac">[110\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/110.webp)</span>
 
-<span class="series-number">199</span> <img class="math math-inline math-stacked" src="../math/209,110-1.svg" alt="0{,}\dot{3}" style="width:1.250em;height:1.149em;vertical-align:-0.155em"> is not a result of 1 : 3 in the same sense as, say, 0,25 is of 1 : 4; it points to a different arithmetical fact.
+<span class="series-number">199</span> <img class="math math-inline" src="../math/209,110-1.svg" alt="0{,}\dot{3}" style="width:1.250em;height:1.149em;vertical-align:-0.155em"> is not a result of 1 : 3 in the same sense as, say, 0,25 is of 1 : 4; it points to a different arithmetical fact.
 
 ### [Ts-209](/ts-209/#110.2) <span class="fac">[110\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/110.webp)</span>
 
-Suppose the division kept yielding the same digit 3, without one seeing in it any necessity for this; would it then make sense to voice the conjecture that the result would be <img class="math math-inline math-stacked" src="../math/209,110-1.svg" alt="0{,}\dot{3}" style="width:1.250em;height:1.149em;vertical-align:-0.155em">? That is, does <img class="math math-inline math-stacked" src="../math/209,110-1.svg" alt="0{,}\dot{3}" style="width:1.250em;height:1.149em;vertical-align:-0.155em"> not designate just an induction that is seen, and not – an extension.
+Suppose the division kept yielding the same digit 3, without one seeing in it any necessity for this; would it then make sense to voice the conjecture that the result would be <img class="math math-inline" src="../math/209,110-1.svg" alt="0{,}\dot{3}" style="width:1.250em;height:1.149em;vertical-align:-0.155em">? That is, does <img class="math math-inline" src="../math/209,110-1.svg" alt="0{,}\dot{3}" style="width:1.250em;height:1.149em;vertical-align:-0.155em"> not designate just an induction that is seen, and not – an extension.
 
 ### [Ts-209](/ts-209/#110.3) <span class="fac">[110\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/110.webp)</span>
 
@@ -3793,7 +3793,7 @@ The expansion in the decimal system does not give me that, since I cannot know h
 
 ### [Ts-209](/ts-209/#110.6) <span class="fac">[110\[6\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/110.webp)</span>
 
-The question “is <img class="math math-inline math-stacked" src="../math/209,110-2.svg" alt="e\;2{,}7\dot{3}" style="width:2.417em;height:1.149em;vertical-align:-0.155em">” is nonsensical, for it asks not about an extension but about a law, namely an induction of which, however, we have no conception here. In the case of division one can ask this question; only because we know the form of induction that we call <img class="math math-inline math-stacked" src="../math/209,110-3.svg" alt="\dot{3}" style="width:0.500em;height:1.014em;vertical-align:-0.020em">.
+The question “is <img class="math math-inline" src="../math/209,110-2.svg" alt="e\;2{,}7\dot{3}" style="width:2.417em;height:1.149em;vertical-align:-0.155em">” is nonsensical, for it asks not about an extension but about a law, namely an induction of which, however, we have no conception here. In the case of division one can ask this question; only because we know the form of induction that we call <img class="math math-inline" src="../math/209,110-3.svg" alt="\dot{3}" style="width:0.500em;height:1.014em;vertical-align:-0.020em">.
 
 ### [Ts-209](/ts-209/#110.7) <span class="fac">[110\[7\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/110.webp)</span>
 
@@ -3933,7 +3933,7 @@ Can one say: If one sees a figure in the visual field, say a red triangle, one c
 
 ### [Ts-209](/ts-209/#116.2) <span class="fac">[116\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/116.webp)</span>
 
-As for the composition of spatial configurations out of their smaller spatial constituents, it is like this: the larger geometrical configuration is not composed of smaller _geometrical_ configurations, any more than one can say that 5 is composed of 3 and 2, or indeed that 2 is composed of 5 and ‒ 3. For here the larger entails the smaller just as the smaller entails the larger. The quadrilateral <img class="graphic graphic-inline" src="../graphics/209,116-1.svg" alt="" style="width:2.200em;height:1.325em;vertical-align:-0.412em"> is not composed of the quadrilaterals <img class="math math-inline math-drawing" src="../math/two-square-outlines.svg" alt="□  □" style="width:2.993em;height:1.325em;vertical-align:-0.420em">. Rather, the first geometrical figure entails the other two and vice versa. So here Nicod would be right in saying that the larger figure does not contain the smaller ones as constituents. But things are different in filled space: the figure <img class="graphic graphic-inline" src="../graphics/209,116-4.svg" alt="" style="width:2.200em;height:1.325em;vertical-align:-0.412em"> does in fact consist of the constituents <img class="graphic graphic-inline" src="../graphics/209,116-5.svg" alt="" style="width:1.325em;height:1.325em;vertical-align:-0.412em"> and <img class="graphic graphic-inline" src="../graphics/209,116-6.svg" alt="" style="width:1.325em;height:1.325em;vertical-align:-0.412em;margin-right:0.14em">, although the purely geometrical figure of the large square does _not_ consist of the figures of the two rectangles. These “purely geometrical figures” are after all only logical possibilities. – Now one can in fact see a physical chessboard as a unity – not as composed of its squares – by seeing it as one large quadrilateral and disregarding its squares. – But if one does not disregard its squares, then it is a complex and the squares are its constituents, which constitute it, to use Nicod’s way of speaking. (Incidentally, I cannot understand what it is supposed to mean for something to be “determined” but not “constituted” by certain objects. If these two expressions have any sense at all, they have the same sense.) An intellect that surveys the constituents and their relations but not the whole is an absurdity. If each point in visual space is a distinguished point, then it certainly makes sense to speak of Here and There in visual space, and this now seems to me to make the representation of visual states of affairs simpler. But is this property of distinguished points really essential to visual space? I mean, could we not conceive of a visual space in which one perceived only certain relations of position but no absolute position, that is, could we picture such an experience? In much the same sense as we can imagine the experiences of someone with one eye –? I do not think so. One could not, for example, perceive a rotation of the whole visual image, or rather, it would not be conceivable. What, for instance, would the hand of a clock look like as it moved round the dial? (I assume that the dial, as on some large clocks, has only dots and no numerals.) We would then indeed perceive the movement from one dot to the next – provided it did not happen in _one_ jerk – but once the hand had reached a dot, we could not distinguish its position from the one at the previous dot. I think it turns out that such a thing is unimaginable with our sense of sight.
+As for the composition of spatial configurations out of their smaller spatial constituents, it is like this: the larger geometrical configuration is not composed of smaller _geometrical_ configurations, any more than one can say that 5 is composed of 3 and 2, or indeed that 2 is composed of 5 and ‒ 3. For here the larger entails the smaller just as the smaller entails the larger. The quadrilateral <img class="graphic graphic-inline" src="../graphics/209,116-1.svg" alt="" style="width:2.200em;height:1.325em;vertical-align:-0.412em"> is not composed of the quadrilaterals <img class="math math-inline" src="../math/two-square-outlines.svg" alt="□  □" style="width:2.993em;height:1.325em;vertical-align:-0.420em">. Rather, the first geometrical figure entails the other two and vice versa. So here Nicod would be right in saying that the larger figure does not contain the smaller ones as constituents. But things are different in filled space: the figure <img class="graphic graphic-inline" src="../graphics/209,116-4.svg" alt="" style="width:2.200em;height:1.325em;vertical-align:-0.412em"> does in fact consist of the constituents <img class="graphic graphic-inline" src="../graphics/209,116-5.svg" alt="" style="width:1.325em;height:1.325em;vertical-align:-0.412em"> and <img class="graphic graphic-inline" src="../graphics/209,116-6.svg" alt="" style="width:1.325em;height:1.325em;vertical-align:-0.412em;margin-right:0.14em">, although the purely geometrical figure of the large square does _not_ consist of the figures of the two rectangles. These “purely geometrical figures” are after all only logical possibilities. – Now one can in fact see a physical chessboard as a unity – not as composed of its squares – by seeing it as one large quadrilateral and disregarding its squares. – But if one does not disregard its squares, then it is a complex and the squares are its constituents, which constitute it, to use Nicod’s way of speaking. (Incidentally, I cannot understand what it is supposed to mean for something to be “determined” but not “constituted” by certain objects. If these two expressions have any sense at all, they have the same sense.) An intellect that surveys the constituents and their relations but not the whole is an absurdity. If each point in visual space is a distinguished point, then it certainly makes sense to speak of Here and There in visual space, and this now seems to me to make the representation of visual states of affairs simpler. But is this property of distinguished points really essential to visual space? I mean, could we not conceive of a visual space in which one perceived only certain relations of position but no absolute position, that is, could we picture such an experience? In much the same sense as we can imagine the experiences of someone with one eye –? I do not think so. One could not, for example, perceive a rotation of the whole visual image, or rather, it would not be conceivable. What, for instance, would the hand of a clock look like as it moved round the dial? (I assume that the dial, as on some large clocks, has only dots and no numerals.) We would then indeed perceive the movement from one dot to the next – provided it did not happen in _one_ jerk – but once the hand had reached a dot, we could not distinguish its position from the one at the previous dot. I think it turns out that such a thing is unimaginable with our sense of sight.
 
 ### [Ts-209](/ts-209/#114.3) <span class="fac">[114\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/114.webp)</span>
 
@@ -4543,7 +4543,7 @@ So if, e.g., I toss a coin for heads and tails and find in the results of the ex
 
 ### [Ts-209](/ts-209/#136.10) <span class="fac">[136\[10\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/136.webp)</span>
 
-I cannot say, “The line <img class="math math-inline math-drawing" src="../math/209,136-1.svg" alt="wavy line" style="width:4.600em;height:0.850em;vertical-align:-0.000em"> looks straight”, for it may be part of a line that, taken as a whole, gives me the impression of being straight.
+I cannot say, “The line <img class="math math-inline" src="../math/209,136-1.svg" alt="wavy line" style="width:4.600em;height:0.850em;vertical-align:-0.000em"> looks straight”, for it may be part of a line that, taken as a whole, gives me the impression of being straight.
 
 ### [Ts-209](/ts-209/#137.2) <span class="fac">[137\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/137.webp)</span>
 
@@ -4571,7 +4571,7 @@ To say that it is probable that an event will occur means: _Something speaks in 
 
 ### [Ts-209](/ts-209/#137.8) <span class="fac">[137\[8\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-209/137.webp)</span>
 
-<span class="series-number">238</span> <img class="math math-block math-drawing" src="../math/ts-209-137-ray.svg" alt="Q, AB, AB′, M, M′, m, m′" style="display:block;width:12.800em;height:9.550em">
+<span class="series-number">238</span> <img class="math math-block" src="../math/ts-209-137-ray.svg" alt="Q, AB, AB′, M, M′, m, m′" style="display:block;width:12.800em;height:9.550em">
 
 A ray of light is emitted from the light source Q; it strikes the disc AB and produces a spot of light there, then strikes the disc AB' and produces a spot of light on it. We have no grounds for assuming that the spot on AB is to the right or to the left of M, but no grounds either for assuming that the spot on AB' is to the right or to the left of m; this gives apparently contradictory probabilities. But suppose I have made an assumption about the probability that the spot on AB lies in AM: how is this assumption verified? Surely by an experiment to determine frequencies. Suppose this confirms one of the views, then that view is thereby recognized as correct and thus proves to be a _physical_ hypothesis. The geometrical construction shows only that the equality of the segments AM and BM was _no_ ground for assuming equal probability.
 

@@ -166,7 +166,7 @@ Nur sich nicht von Fragen überhäufen lassen; nur es sich bequem machen!
 
 ### [Ms-101](/ms-101/#24r.2+25r.1) <span class="fac">[24r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/24r.webp),[25r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/25r.webp)</span>
 
-„<img class="math math-inline math-drawing" src="../math/ms-101-24r-relation.svg" alt="φ(ψx)  φ ↔ x" style="width:2.800em;height:1.600em;vertical-align:-0.800em">”: Nehmen wir an uns sei eine Funktion eines S.P.-Satzes gegeben und wir wollen die Art der Beziehung der Funktion zum Satz dadurch erklären daß wir sagen: Die Funktion bezieht sich unmittelbar nur auf das Subjekt des S.P.-Satzes und was bezeichnet ist das logische Produkt aus dieser Beziehung und dem S.P.-Satzzeichen. Wenn wir das nun sagen so könnte man fragen: wenn du den Satz so erklären kannst warum erklärst du dann nicht auch seine Bedeutung auf die analoge Art & Weise. Nämlich „sie sei keine Funktion einer S.P.-Tatsache sondern das logische Produkt einer solchen & einer Funktion ihres Subjektes”? Muß nicht der Einwand der gegen diese Erklärung gilt auch gegen jene gelten?
+„<img class="math math-inline" src="../math/ms-101-24r-relation.svg" alt="φ(ψx)  φ ↔ x" style="width:2.800em;height:1.600em;vertical-align:-0.800em">”: Nehmen wir an uns sei eine Funktion eines S.P.-Satzes gegeben und wir wollen die Art der Beziehung der Funktion zum Satz dadurch erklären daß wir sagen: Die Funktion bezieht sich unmittelbar nur auf das Subjekt des S.P.-Satzes und was bezeichnet ist das logische Produkt aus dieser Beziehung und dem S.P.-Satzzeichen. Wenn wir das nun sagen so könnte man fragen: wenn du den Satz so erklären kannst warum erklärst du dann nicht auch seine Bedeutung auf die analoge Art & Weise. Nämlich „sie sei keine Funktion einer S.P.-Tatsache sondern das logische Produkt einer solchen & einer Funktion ihres Subjektes”? Muß nicht der Einwand der gegen diese Erklärung gilt auch gegen jene gelten?
 
 ### [Ms-101](/ms-101/#25r.2) <span class="fac">[25r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/25r.webp)</span>
 
@@ -731,7 +731,7 @@ Um das Zeichen im Zeichen zu erkennen muß man auf den Gebrauch achten.
 
 Wollten wir dasjenige welches wir durch „(x).φ(x)” ausdrücken durch das Vorsetzen eines Index vor „φ(x)” ausdrücken etwa so „Allg.φ(x)”, es würde nicht genügen (wir wüßten nicht was verallgemeinert wurde).
 
-Wollten wir es durch einen Index am „x” anzeigen etwa so <img class="math math-inline math-stacked" src="../math/101,59r-1.svg" alt="\varphi({x}&#95;{A})" style="width:2.579em;height:0.940em;vertical-align:-0.276em"> es würde auch nicht genügen (wir wüßten auf diese Weise nicht den Bereich der Allgemeinheit.).
+Wollten wir es durch einen Index am „x” anzeigen etwa so <img class="math math-inline" src="../math/101,59r-1.svg" alt="\varphi({x}&#95;{A})" style="width:2.579em;height:0.940em;vertical-align:-0.276em"> es würde auch nicht genügen (wir wüßten auf diese Weise nicht den Bereich der Allgemeinheit.).
 
 Wollten wir es durch Einfüllen einer Marke in die leeren Argumentstellen versuchen etwa so „(A,A)․ψ(A,A)” es würde nicht genügen (wir könnten die Identität der Variablen nicht feststellen). Alle diese Bezeichnungsweisen genügen nicht _weil sie nicht die notwendigen logischen Eigenschaften haben_. Alle jene Zeichenverbindungen vermögen den gewünschten Sinn – auf die vorgeschlagene Weise – nicht abzubilden.
 
@@ -1277,7 +1277,7 @@ Wenn ich nun eine Funktion von der Nullklasse auszusagen scheine so sage ich da�
 
 ### [Ms-102](/ms-102/#28r.2) <span class="fac">[28r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/28r.webp)</span>
 
-Ist <img class="math math-inline math-stacked" src="../math/102,28r-1.svg" alt="x≠x\;.{≡}&#95;{x}.\;\varphi x" style="width:6.039em;height:0.926em;vertical-align:-0.276em"> identisch mit (x).~φx? Gewiß!
+Ist <img class="math math-inline" src="../math/102,28r-1.svg" alt="x≠x\;.{≡}&#95;{x}.\;\varphi x" style="width:6.039em;height:0.926em;vertical-align:-0.276em"> identisch mit (x).~φx? Gewiß!
 
 ### [Ms-102](/ms-102/#28r.3) <span class="fac">[28r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/28r.webp)</span>
 
@@ -1337,7 +1337,7 @@ Diese Vorstellung ist _sehr_ deutlich und müßte zur Lösung führen.
 
 Projektion des Bildes auf die Wirklichkeit
 
-<img class="math math-block math-drawing" src="../math/ms-102-32r-projection.svg" alt="a — Wirklichkeit, “a” — Modell (Bild)" style="display:block;width:16.000em;height:4.750em">
+<img class="math math-block" src="../math/ms-102-32r-projection.svg" alt="a — Wirklichkeit, “a” — Modell (Bild)" style="display:block;width:16.000em;height:4.750em">
 
 (Maxwells Methode der mechanischen Modelle)
 
@@ -2743,7 +2743,7 @@ Der Satz sagt, es ist: _so_, und nicht: _so_. Er stellt eine Möglichkeit dar un
 
 ### [Ms-102](/ms-102/#128r.2) <span class="fac">[128r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/128r.webp)</span>
 
-<img class="math math-block math-drawing" src="../math/ms-102-128r-negations.svg" alt="~p — p — ~p, ~q — q — ~q, ~r — r — ~r, ~s — s — ~s" style="display:block;width:9.150em;height:6.250em">
+<img class="math math-block" src="../math/ms-102-128r-negations.svg" alt="~p — p — ~p, ~q — q — ~q, ~r — r — ~r, ~s — s — ~s" style="display:block;width:9.150em;height:6.250em">
 
 Die Möglichkeit von „p⌵q” wenn „p” gegeben ist, ist eine Möglichkeit nach einer anderen Dimension als die Unmöglichkeit von „~p”.
 
@@ -2867,7 +2867,7 @@ Aus allen Sätzen folgt das Gegenteil von „p․~p”, heißt das soviel daß �
 
 ### [Ms-102](/ms-102/#137r.2) <span class="fac">[137r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/137r.webp)</span>
 
-<img class="math math-block math-drawing" src="../math/ms-102-137r-positions.svg" alt="Contradiction  ├────○────┤  Tautologie  /  ○ Satz" style="display:block;width:18.850em;height:2.600em">
+<img class="math math-block" src="../math/ms-102-137r-positions.svg" alt="Contradiction  ├────○────┤  Tautologie  /  ○ Satz" style="display:block;width:18.850em;height:2.600em">
 
 ### [Ms-102](/ms-102/#137r.3) <span class="fac">[137r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/137r.webp)</span>
 

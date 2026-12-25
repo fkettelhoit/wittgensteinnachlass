@@ -60,7 +60,7 @@ Suppose we prove, using Russell's method, that (∃a‥‥․g) ‥‥ (∃a‥�
 
 ### [Ms-122](/ms-122/#11v.2+12r.1) <span class="fac">[11v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/11v.webp),[12r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/12r.webp)</span>
 
-Suppose even that Russell's proof is carried out using a notation of the kind <img class="math math-inline math-stacked" src="../math/122,11v-1.svg" alt="{x}&#95;{1}{x}&#95;{2}\;…{x}&#95;{10}{x}&#95;{11}\;…{x}&#95;{100}\;…" style="width:10.344em;height:0.646em;vertical-align:-0.164em">, as in decimal notation, & there are 100 members in the first pair of parentheses, 300 members in the second & 400 members in the third; does the proof itself then show that 100 + 300 = 400? – What if this proof were to lead on one occasion to this result and on another to a different result, e.g. 100 + 300 = 420? What is required to see that the result of the proof, if it is carried out correctly, always depends only on the last numerals in the first two pairs of parentheses?
+Suppose even that Russell's proof is carried out using a notation of the kind <img class="math math-inline" src="../math/122,11v-1.svg" alt="{x}&#95;{1}{x}&#95;{2}\;…{x}&#95;{10}{x}&#95;{11}\;…{x}&#95;{100}\;…" style="width:10.344em;height:0.646em;vertical-align:-0.164em">, as in decimal notation, & there are 100 members in the first pair of parentheses, 300 members in the second & 400 members in the third; does the proof itself then show that 100 + 300 = 400? – What if this proof were to lead on one occasion to this result and on another to a different result, e.g. 100 + 300 = 420? What is required to see that the result of the proof, if it is carried out correctly, always depends only on the last numerals in the first two pairs of parentheses?
 
 ### [Ms-122](/ms-122/#12r.2+12v.1) <span class="fac">[12r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/12r.webp),[12v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/12v.webp)</span>
 
@@ -94,7 +94,7 @@ Should I, then, for example, put a _question_ here instead of the answer that on
 
 <span class="series-number">6</span> 01.11.1939
 
-The proof that <img class="math math-inline math-stacked" src="../math/122,14v-1.svg" alt="{(}^{1}){(}^{2})⊃{(}^{3})" style="width:5.187em;height:1.018em;vertical-align:-0.164em"> is a tautology consists in crossing off the members in 3 & those in 1 & 2 against one another. And there are, of course, many ways of matching them up like this. Or one could also say: there are many different ways of establishing that the 1 → 1 correspondence has been achieved. One way would be, for example, to construct star-shaped patterns, one for the left, one for the right side of the implication, & to compare them again by forming an ornament from both. One could, therefore, give the rule: “If you want to know whether the numbers A & B really make C, write an expression of the form … & put the variables in the parentheses into correspondence by writing down (or trying to write down) the proof that the expression is a tautology.” My objection to this is now _not_ that it is arbitrary to prescribe precisely this method of matching them up, but that in this way one cannot establish that 1000 + 1000 = 2000.
+The proof that <img class="math math-inline" src="../math/122,14v-1.svg" alt="{(}^{1}){(}^{2})⊃{(}^{3})" style="width:5.187em;height:1.018em;vertical-align:-0.164em"> is a tautology consists in crossing off the members in 3 & those in 1 & 2 against one another. And there are, of course, many ways of matching them up like this. Or one could also say: there are many different ways of establishing that the 1 → 1 correspondence has been achieved. One way would be, for example, to construct star-shaped patterns, one for the left, one for the right side of the implication, & to compare them again by forming an ornament from both. One could, therefore, give the rule: “If you want to know whether the numbers A & B really make C, write an expression of the form … & put the variables in the parentheses into correspondence by writing down (or trying to write down) the proof that the expression is a tautology.” My objection to this is now _not_ that it is arbitrary to prescribe precisely this method of matching them up, but that in this way one cannot establish that 1000 + 1000 = 2000.
 
 ### [Ms-122](/ms-122/#16r.4+16v.1) <span class="fac">[16r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/16r.webp),[16v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/16v.webp)</span>
 
@@ -146,7 +146,7 @@ The numeral for 1000 in the 1 + 1 + 1 + 1… system cannot be recognized by its 
 
 ### [Ms-122](/ms-122/#28r.4+28v.1) <span class="fac">[28r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/28r.webp),[28v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/28v.webp)</span>
 
-<span class="series-number">11</span> <img class="math math-block math-drawing" src="../math/ms-122-28r-count-en.svg" alt="27 tally marks, a tall divider and 16 tally marks" style="display:block;margin-left:auto;margin-right:auto;width:15.100em;height:3.050em">
+<span class="series-number">11</span> <img class="math math-block" src="../math/ms-122-28r-count-en.svg" alt="27 tally marks, a tall divider and 16 tally marks" style="display:block;margin-left:auto;margin-right:auto;width:15.100em;height:3.050em">
 
 Is this figure a proof for 27 + 16 = 43: because one arrives at “27” by counting the strokes on the left side, at the word “16” on the right side, & at “43” when counting the entire row?
 
@@ -174,7 +174,7 @@ Can we, starting from the 1 + 1 + 1… system, learn to do arithmetic in the dec
 
 ### [Ms-122](/ms-122/#31v.2+32r.1) <span class="fac">[31v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/31v.webp),[32r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/32r.webp)</span>
 
-<span class="series-number">13</span> Suppose I have proven a sentence of the form (∃xyz…) (∃uvw…) ⊃ (∃abc…) according to Russell – & now I ‘make it surveyable’ by writing above the variables the signs <img class="math math-inline math-stacked" src="../math/122,32r-1.svg" alt="{x}&#95;{1},{x}&#95;{2},{x}&#95;{3}…" style="width:4.670em;height:0.646em;vertical-align:-0.164em"> – am I now to say that I have proved an arithmetical sentence in the decimal system by Russell’s method?
+<span class="series-number">13</span> Suppose I have proven a sentence of the form (∃xyz…) (∃uvw…) ⊃ (∃abc…) according to Russell – & now I ‘make it surveyable’ by writing above the variables the signs <img class="math math-inline" src="../math/122,32r-1.svg" alt="{x}&#95;{1},{x}&#95;{2},{x}&#95;{3}…" style="width:4.670em;height:0.646em;vertical-align:-0.164em"> – am I now to say that I have proved an arithmetical sentence in the decimal system by Russell’s method?
 
 ### [Ms-122](/ms-122/#32r.2) <span class="fac">[32r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/32r.webp)</span>
 
@@ -196,7 +196,7 @@ What if someone said: Russell’s arithmetic agrees with ordinary arithmetic for
 
 Isn’t my whole difficulty in seeing how one, without leaving Russell’s logical calculus, can arrive at the concept of the _set of the variables_ in the expression “(∃ x,y,z etc.)”, where this expression is unsurveyable? – Now, however, one can make it surveyable by writing:
 
-(<img class="math math-inline math-stacked" src="../math/122,33r-1.svg" alt="∃{x}&#95;{1},{x}&#95;{2},{x}&#95;{3},\text{etc}." style="width:6.199em;height:0.864em;vertical-align:-0.164em">). And yet I don’t understand something: one has now changed the criterion for the identity of such an expression! I now see in a different way that the set of signs in two such expressions is the same.
+(<img class="math math-inline" src="../math/122,33r-1.svg" alt="∃{x}&#95;{1},{x}&#95;{2},{x}&#95;{3},\text{etc}." style="width:6.199em;height:0.864em;vertical-align:-0.164em">). And yet I don’t understand something: one has now changed the criterion for the identity of such an expression! I now see in a different way that the set of signs in two such expressions is the same.
 
 ### [Ms-122](/ms-122/#33v.2) <span class="fac">[33v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/33v.webp)</span>
 
@@ -224,7 +224,7 @@ If I count the squares of a chessboard, I almost always arrive at ‘64’.
 
 If I know two series of words by heart, e.g., number-words & the alphabet, & I now put them into 1 → 1 correspondence:
 
-<img class="math math-block math-drawing" src="../math/ms-122-37r-pairs.svg" alt="a  1   /   b  2   /   c  3   /   etc." style="display:block;width:2.800em;height:4.700em">
+<img class="math math-block" src="../math/ms-122-37r-pairs.svg" alt="a  1   /   b  2   /   c  3   /   etc." style="display:block;width:2.800em;height:4.700em">
 
 then I almost always arrive at ‘26’ for ‘z’.
 
@@ -254,7 +254,7 @@ Logic only forces me insofar as the logical calculus forces me.
 
 But it is essential for the calculus with 1000000 that this number must be resolvable into a sum of 1 + 1 + 1…. And to be sure that we have the correct sum in front of us, we can number the ones.
 
-<img class="math math-block math-drawing" src="../math/ms-122-39r-indices.svg" alt="\underset{1}{1}+\underset{2}{1}+\underset{3}{1}+\underset{\underline{4}}{1}+\ldots+\underset{1000000}{1}" style="display:block;width:12.700em;height:2.150em">
+<img class="math math-block" src="../math/ms-122-39r-indices.svg" alt="\underset{1}{1}+\underset{2}{1}+\underset{3}{1}+\underset{\underline{4}}{1}+\ldots+\underset{1000000}{1}" style="display:block;width:12.700em;height:2.150em">
 
 This notation would be similar to: ‘100,000.000,000’, which also makes the numeral surveyable. And I can imagine that someone had entered large sums of money in pfennigs in a book where they would appear as 100-digit numbers, with which I would now have to calculate. I would now start by translating them into a surveyable notation, but I would still call them ‘numerals’, treat them as documents of numbers. Yes, I would even consider it a document of a number if someone said that N has as many shillings as there are peas that will fit into this barrel. Alternatively: “He has as many shillings as the Song of Songs has letters”.
 
@@ -262,7 +262,7 @@ This notation would be similar to: ‘100,000.000,000’, which also makes the n
 
 <span class="series-number">17</span> 29.11.1939
 
-The notation ‘<img class="math math-inline math-stacked" src="../math/122,39v-1.svg" alt="{x}&#95;{1},{x}&#95;{2},{x}&#95;{3}…" style="width:4.670em;height:0.646em;vertical-align:-0.164em">’ gives the expression ‘(∃…)’ a shape & hence gives a shape to the tautology proved by R.’s method.
+The notation ‘<img class="math math-inline" src="../math/122,39v-1.svg" alt="{x}&#95;{1},{x}&#95;{2},{x}&#95;{3}…" style="width:4.670em;height:0.646em;vertical-align:-0.164em">’ gives the expression ‘(∃…)’ a shape & hence gives a shape to the tautology proved by R.’s method.
 
 ### [Ms-122](/ms-122/#39v.4+40r.1) <span class="fac">[39v\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/39v.webp),[40r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/40r.webp)</span>
 
@@ -794,7 +794,7 @@ It seems to me that we are, without knowing it, introducing new concepts into Ru
 
 ### [Ms-122](/ms-122/#87v.3+88r.1) <span class="fac">[87v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/87v.webp),[88r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/88r.webp)</span>
 
-But how about this – : If I first introduce ‘p⌵q’ & ‘~p’ & construct some tautologies with them – & then I present (say) the sequence ~p, ~ ~p, ~ ~ ~p, etc. & introduce a notation like <img class="math math-inline math-stacked" src="../math/122,88r-1.svg" alt="{{\sim}}^{1}p" style="width:1.695em;height:1.130em;vertical-align:-0.276em">, <img class="math math-inline math-stacked" src="../math/122,88r-2.svg" alt="{{\sim}}^{2}p\;.....{{\sim}}^{10}p\;...." style="width:7.882em;height:1.130em;vertical-align:-0.276em"> ‒ ‒ I would like to say: we may not have originally thought about the _possibility_ of such an arrangement in a sequence, & we have now introduced a new concept into our calculation. Here is a ‘new aspect’.
+But how about this – : If I first introduce ‘p⌵q’ & ‘~p’ & construct some tautologies with them – & then I present (say) the sequence ~p, ~ ~p, ~ ~ ~p, etc. & introduce a notation like <img class="math math-inline" src="../math/122,88r-1.svg" alt="{{\sim}}^{1}p" style="width:1.695em;height:1.130em;vertical-align:-0.276em">, <img class="math math-inline" src="../math/122,88r-2.svg" alt="{{\sim}}^{2}p\;.....{{\sim}}^{10}p\;...." style="width:7.882em;height:1.130em;vertical-align:-0.276em"> ‒ ‒ I would like to say: we may not have originally thought about the _possibility_ of such an arrangement in a sequence, & we have now introduced a new concept into our calculation. Here is a ‘new aspect’.
 
 ### [Ms-122](/ms-122/#88v.2) <span class="fac">[88v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/88v.webp)</span>
 
@@ -832,7 +832,7 @@ Suppose I had Russellian proofs of the sentences
 
 <img class="math math-block" src="../math/122,91r-1.svg" alt="\begin{array}{rcl} {\text{‘}p} &amp; ≡ &amp; {∼∼p\text{’}} \\ {\text{‘}∼p} &amp; ≡ &amp; {∼∼∼p\text{’}} \\ {\text{‘}p} &amp; ≡ &amp; {∼∼∼∼p\text{’}} \end{array}" style="display:block;width:9.939em;height:4.128em">
 
-before me & now found a shortened way to prove the sentence ‘<img class="math math-inline math-stacked" src="../math/122,91r-2.svg" alt="p≡{{\sim}}^{10}p" style="width:3.864em;height:1.130em;vertical-align:-0.276em">’. Within the old calculus I have discovered a new type of calculation. What does the discovery consist in?
+before me & now found a shortened way to prove the sentence ‘<img class="math math-inline" src="../math/122,91r-2.svg" alt="p≡{{\sim}}^{10}p" style="width:3.864em;height:1.130em;vertical-align:-0.276em">’. Within the old calculus I have discovered a new type of calculation. What does the discovery consist in?
 
 ### [Ms-122](/ms-122/#91r.3+91v.1) <span class="fac">[91r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/91r.webp),[91v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/91v.webp)</span>
 
@@ -846,7 +846,7 @@ Apparently, the mere ‘abbreviated’, or _different_, way of writing – ‘16
 
 ### [Ms-122](/ms-122/#92r.2+92v.1+93r.1) <span class="fac">[92r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/92r.webp),[92v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/92v.webp),[93r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/93r.webp)</span>
 
-When I ask, “What is new about the ‘new method of calculation’ of exponentiation?”—it seems hard to say. The term ‘new aspect’ is vague. It means we now see the matter differently—but the question is: what is the essential, the _important_<span class="doubt">,</span> expression of this ‘looking at it differently’? First, I want to say: “I might never have _noticed_ that in certain products all factors are the same”—or: “‘product of identical factors’ is a new concept”—or: “The novelty lies in the fact that we group the calculations differently.” In exponentiation, it is apparently <span class="doubt">essential</span> that we attend to the _number_ of factors. It is not a given that we have ever paid attention to the number of factors. It _need_ not have struck us that there are products with 2, 3, 4, etc., factors, even though we have been calculating such products often. A new aspect—but again: What is its _important_ side? What do I use this new aspect for?—Well, first of all, I might perhaps record it in a notation. So I write, for example, ‘<img class="math math-inline math-stacked" src="../math/122,93r-1.svg" alt="{a}^{2}" style="width:0.881em;height:0.861em;vertical-align:-0.011em">’ instead of ‘a × a’. In doing so, I refer to the sequence of numbers (allude to it), which had not happened before. So I am indeed establishing a new connection! – A connection – between which things? Between the technique of counting factors & the technique of multiplying.
+When I ask, “What is new about the ‘new method of calculation’ of exponentiation?”—it seems hard to say. The term ‘new aspect’ is vague. It means we now see the matter differently—but the question is: what is the essential, the _important_<span class="doubt">,</span> expression of this ‘looking at it differently’? First, I want to say: “I might never have _noticed_ that in certain products all factors are the same”—or: “‘product of identical factors’ is a new concept”—or: “The novelty lies in the fact that we group the calculations differently.” In exponentiation, it is apparently <span class="doubt">essential</span> that we attend to the _number_ of factors. It is not a given that we have ever paid attention to the number of factors. It _need_ not have struck us that there are products with 2, 3, 4, etc., factors, even though we have been calculating such products often. A new aspect—but again: What is its _important_ side? What do I use this new aspect for?—Well, first of all, I might perhaps record it in a notation. So I write, for example, ‘<img class="math math-inline" src="../math/122,93r-1.svg" alt="{a}^{2}" style="width:0.881em;height:0.861em;vertical-align:-0.011em">’ instead of ‘a × a’. In doing so, I refer to the sequence of numbers (allude to it), which had not happened before. So I am indeed establishing a new connection! – A connection – between which things? Between the technique of counting factors & the technique of multiplying.
 
 ### [Ms-122](/ms-122/#93v.2) <span class="fac">[93v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/93v.webp)</span>
 
@@ -854,7 +854,7 @@ But in this way, every proof, every single calculation, creates new connections!
 
 ### [Ms-122](/ms-122/#93v.3+94r.1) <span class="fac">[93v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/93v.webp),[94r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/94r.webp)</span>
 
-But the _same_ proof that shows that a × a × a × a… = b also shows that <img class="math math-inline math-stacked" src="../math/122,93v-1.svg" alt="{a}^{n}=b" style="width:2.699em;height:0.744em;vertical-align:-0.011em">; only that we must make the transition according to the definition of ‘a<sup>n</sup>’. But this transition is precisely what is new. But if it is merely a transition to the old proof, how can it be important?
+But the _same_ proof that shows that a × a × a × a… = b also shows that <img class="math math-inline" src="../math/122,93v-1.svg" alt="{a}^{n}=b" style="width:2.699em;height:0.744em;vertical-align:-0.011em">; only that we must make the transition according to the definition of ‘a<sup>n</sup>’. But this transition is precisely what is new. But if it is merely a transition to the old proof, how can it be important?
 
 ### [Ms-122](/ms-122/#94r.2) <span class="fac">[94r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/94r.webp)</span>
 
@@ -1014,7 +1014,7 @@ Why do we call part of Russell's calculus the one corresponding to differential 
 
 <span class="series-number">57</span> 26.01.1940
 
-Now, it must be clearly stated that the calculations in the stroke system <img class="math math-inline math-stacked" src="../math/122,110v-1.svg" alt="({S}&#95;{N})" style="width:2.055em;height:0.870em;vertical-align:-0.164em"> will normally always agree with those in the decimal notation. Perhaps, in order to achieve reliable agreement, we will have to resort to having the calculation with strokes done by _several_ people. And we shall do the same <span class="doubt">with</span> calculations with even higher numbers in the decimal system. But this already shows: that the proofs in the stroke system do not make the proofs in the decimal system compelling.
+Now, it must be clearly stated that the calculations in the stroke system <img class="math math-inline" src="../math/122,110v-1.svg" alt="({S}&#95;{N})" style="width:2.055em;height:0.870em;vertical-align:-0.164em"> will normally always agree with those in the decimal notation. Perhaps, in order to achieve reliable agreement, we will have to resort to having the calculation with strokes done by _several_ people. And we shall do the same <span class="doubt">with</span> calculations with even higher numbers in the decimal system. But this already shows: that the proofs in the stroke system do not make the proofs in the decimal system compelling.
 
 ### [Ms-122](/ms-122/#111r.2+111v.1) <span class="fac">[111r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/111r.webp),[111v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-122/111v.webp)</span>
 

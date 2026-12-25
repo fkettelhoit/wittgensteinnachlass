@@ -18,7 +18,7 @@ y = (x² + z)² ‒ z(2x² + z).
 
 ### [Ts-222](/ts-222/#2.2) <span class="fac">[2\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/2.webp)</span>
 
-<span class="series-number">2</span> “How the formula is meant determines which transitions are to be made.” What is the criterion for how the formula is meant? Surely it is the way in which we constantly use it, the way in which we were taught to use it. We say, for example, to someone who is using a sign unknown to us: “If you mean x² by ‘<img class="math math-inline math-stacked" src="../math/222,2-1.svg" alt="\wavyfrac{x}{2}" style="width:1.238em;height:2.615em;vertical-align:-0.640em;margin:-0.478em 0 -0.418em">’, then you will get _this_ value for y; if you mean √x, then you will get _that_.” – Now ask yourself: how does one do it, how does one _mean_ one thing or the other by ‘<img class="math math-inline math-stacked" src="../math/222,2-1.svg" alt="\wavyfrac{x}{2}" style="width:1.238em;height:2.615em;vertical-align:-0.640em;margin:-0.478em 0 -0.418em">’? _This_, then, is how meaning something can determine the transitions in advance.
+<span class="series-number">2</span> “How the formula is meant determines which transitions are to be made.” What is the criterion for how the formula is meant? Surely it is the way in which we constantly use it, the way in which we were taught to use it. We say, for example, to someone who is using a sign unknown to us: “If you mean x² by ‘<img class="math math-inline" src="../math/222,2-1.svg" alt="\wavyfrac{x}{2}" style="width:1.238em;height:2.615em;vertical-align:-0.640em;margin:-0.478em 0 -0.418em">’, then you will get _this_ value for y; if you mean √x, then you will get _that_.” – Now ask yourself: how does one do it, how does one _mean_ one thing or the other by ‘<img class="math math-inline" src="../math/222,2-1.svg" alt="\wavyfrac{x}{2}" style="width:1.238em;height:2.615em;vertical-align:-0.640em;margin:-0.478em 0 -0.418em">’? _This_, then, is how meaning something can determine the transitions in advance.
 
 ### [Ts-222](/ts-222/#3.1+4.1) <span class="fac">[3\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/3.webp),[4\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/4.webp)</span>
 
@@ -158,7 +158,7 @@ Now, what do I convince myself of when I look at this figure? I see a star with 
 
 <span class="series-number">27</span> For if I first draw any polygon
 
-<img class="math math-block math-drawing" src="../math/ts-222-25-polygon.svg" alt="Vieleck / polygon" style="display:block;width:7.100em;height:7.000em">
+<img class="math math-block" src="../math/ts-222-25-polygon.svg" alt="Vieleck / polygon" style="display:block;width:7.100em;height:7.000em">
 
 and then any row of strokes
 
@@ -216,11 +216,11 @@ Triangle in the Euclidean proof.
 
 <span class="series-number">38</span> “You only have to look at the figure
 
-<img class="math math-block math-drawing" src="../math/ts-222-32-1.svg" alt="(+ +) (× ×)" style="display:block;width:5.600em;height:4.850em">
+<img class="math math-block" src="../math/ts-222-32-1.svg" alt="(+ +) (× ×)" style="display:block;width:5.600em;height:4.850em">
 
 to see that 2 + 2 = 4.” – Then I only have to look at the figure
 
-<img class="math math-block math-drawing" src="../math/ts-222-32-2.svg" alt="(× ×) (× ×) / (× ×)" style="display:block;width:5.600em;height:4.850em">
+<img class="math math-block" src="../math/ts-222-32-2.svg" alt="(× ×) (× ×) / (× ×)" style="display:block;width:5.600em;height:4.850em">
 
 to see that 2 + 2 + 2 = 4.
 
@@ -242,7 +242,7 @@ This figure could also be used as a proof for something! Namely, to show that on
 
 <span class="series-number">41</span> What was the sense of our suggestion back then that we give names to the shapes of the 5 parallel strokes and the pentagonal star? What has happened as a result of their being given names? This indicates something about how these figures are used. Namely – that one recognizes them at a glance as such-and-such. One does not count their strokes or corners to do so; they are for us types of shape, like knife and fork, the letters and digits. So I can, upon the command: “Draw an H.” (for example), immediately reproduce this shape. – Now the proof shows me a way of putting the two shapes into correspondence. (I would like to say that it is not only these individual figures that are put into correspondence in the proof, but the _shapes themselves_; but that only means that I memorize those shapes well; memorize them as paradigms.) If I want to put the shapes H. and D. into correspondence in this way, can I not get into difficulties – if, for example, there is one corner too many at the bottom, or one stroke too many at the top? – “But not if you have really drawn H. and D. again! – And that can be proved; look at this figure!”
 
-<img class="math math-block math-drawing" src="../math/ts-222-35-stars.svg" alt="☆ ↔ ☆" style="display:block;width:15.850em;height:9.050em">
+<img class="math math-block" src="../math/ts-222-35-stars.svg" alt="☆ ↔ ☆" style="display:block;width:15.850em;height:9.050em">
 
 – This figure teaches me a new way of checking that I have really drawn the same figures; but if I now want to follow this template, can I not still get into difficulties? But I say, I am sure that I will normally not get into any difficulties.
 
@@ -344,7 +344,7 @@ as proof that 100 parallelograms, when put together in this way, must form a str
 
 ### [Ts-222](/ts-222/#46.2) <span class="fac">[46\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ts-222/46.webp)</span>
 
-<span class="series-number">62</span> <img class="math math-block math-drawing" src="../math/ts-222-46-groups.svg" alt="(∣∣∣) (∣∣)" style="display:block;width:5.600em;height:2.550em">
+<span class="series-number">62</span> <img class="math math-block" src="../math/ts-222-46-groups.svg" alt="(∣∣∣) (∣∣)" style="display:block;width:5.600em;height:2.550em">
 
 Here we have something that looks inexorable. And yet: ‘inexorable’ it can only be in its consequences! Because otherwise it is only a picture. What is the action at a distance – as one might call it – of this schema?
 
@@ -506,7 +506,7 @@ Imagine that I said: “Yes, there is a quadrilateral here – but let's see any
 
 <span class="series-number">96</span> Examine the sentence: <span class="doubt">I once wrote</span> that it is not an _empirical fact_: that the tangent of a visual curve coincides with it for a stretch; and if a figure shows this, it does not show it as the result of an experiment.
 
-<img class="math math-block math-drawing" src="../math/ts-222-71-tangent.svg" alt="Tangente / tangent" style="display:block;width:16.000em;height:5.300em">
+<img class="math math-block" src="../math/ts-222-71-tangent.svg" alt="Tangente / tangent" style="display:block;width:16.000em;height:5.300em">
 
 One could also say: You see here that portions of a continuous visual curve are straight. – But shouldn’t I say: – “You call this a ‘curve’. – And do you now call this little piece ‘curved’ or ‘straight’? – You call this a ‘straight line’, and it contains this piece.” But why shouldn’t one use a new name for visual segments of a curve that do not show any curvature themselves? “The experiment of drawing these lines has shown that they do not touch at a _point_.” – That _they_ do not touch at a point? How are ‘_they_’ defined? Or: Can you show me a picture of what it is like when they ‘touch at a point’? For why shouldn’t I simply say: the experiment has shown that they – namely a curved and a straight line – _touch_ each other? For is this _not_ what I call “contact” between such lines?
 

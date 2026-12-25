@@ -25,7 +25,7 @@ We immediately think of an analogous case in geometry: “Two half-turns added t
 
 [Figures]
 
-<img class="math math-block math-drawing" src="../math/ts-222-136-turns-en.svg" alt="I. Two half-turns in a circle. II. Two parallel semicircles." style="display:block;width:12.800em;height:5.250em">
+<img class="math math-block" src="../math/ts-222-136-turns-en.svg" alt="I. Two half-turns in a circle. II. Two parallel semicircles." style="display:block;width:12.800em;height:5.250em">
 
 It just depends on how we add them (connected in series or in parallel).
 

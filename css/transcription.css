@@ -124,11 +124,6 @@ p:has(img.math-block-part) {
   display: block;
 }
 
-/* Overline (e.g. line segments) */
-.barover {
-  text-decoration: overline;
-}
-
 /* A doubt mark: Wittgenstein's wavy underline, or the broken underline his typists used
    for it, under words he was unsure of. It is not emphasis. Readers without wavy lines
    show a plain underline, which emphasis (italics) never uses either. The line runs below

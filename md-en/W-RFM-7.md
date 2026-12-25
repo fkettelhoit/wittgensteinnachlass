@@ -1060,7 +1060,7 @@ An undecided sentence of mathematics is something that is recognized neither as 
 
 ### [Ms-124](/ms-124/#135.3) <span class="fac">[135\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/135.webp)</span>
 
-Imagine <img class="math math-inline math-stacked" src="../math/124,135-1.svg" alt="\lim\limits&#95;{n→∞}\;\varphi n=ℓ" style="width:5.044em;height:1.435em;vertical-align:-0.640em;margin:-0.000em 0 -0.069em"> as a property of a piece of music (for example). But of course not _in such a way_ that the piece would continue endlessly, but as a property recognizable to the ear (as it were, an _algebraic_ property) of the piece.
+Imagine <img class="math math-inline" src="../math/124,135-1.svg" alt="\lim\limits&#95;{n→∞}\;\varphi n=ℓ" style="width:5.044em;height:1.435em;vertical-align:-0.640em;margin:-0.000em 0 -0.069em"> as a property of a piece of music (for example). But of course not _in such a way_ that the piece would continue endlessly, but as a property recognizable to the ear (as it were, an _algebraic_ property) of the piece.
 
 ### [Ms-124](/ms-124/#137.2) <span class="fac">[137\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/137.webp)</span>
 
@@ -1100,7 +1100,7 @@ Of course, one says, “that is all already contained in our concept” of the r
 
 ### [Ms-124](/ms-124/#140.4+141.1) <span class="fac">[140\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/140.webp),[141\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/141.webp)</span>
 
-The number is, as Frege says, a property of a concept—but in mathematics it is a characteristic of a mathematical concept. <img class="math math-inline math-stacked" src="../math/124,141-1.svg" alt="{ℵ}&#95;{o}" style="width:1.060em;height:0.888em;vertical-align:-0.158em"> is a _characteristic_ of the concept of (the) cardinal number; & the _property_ of a technique. <img class="math math-inline math-stacked" src="../math/124,141-2.svg" alt="{2}^{{ℵ}&#95;{o}}" style="width:1.333em;height:0.882em;vertical-align:-0.003em"> is a characteristic of the concept of the infinite decimal fraction, but of what is this number a property? That is: of what kind of concept can it be predicated empirically?
+The number is, as Frege says, a property of a concept—but in mathematics it is a characteristic of a mathematical concept. <img class="math math-inline" src="../math/124,141-1.svg" alt="{ℵ}&#95;{o}" style="width:1.060em;height:0.888em;vertical-align:-0.158em"> is a _characteristic_ of the concept of (the) cardinal number; & the _property_ of a technique. <img class="math math-inline" src="../math/124,141-2.svg" alt="{2}^{{ℵ}&#95;{o}}" style="width:1.333em;height:0.882em;vertical-align:-0.003em"> is a characteristic of the concept of the infinite decimal fraction, but of what is this number a property? That is: of what kind of concept can it be predicated empirically?
 
 ---
 
@@ -1515,7 +1515,7 @@ Remember that a rhombus, when viewed as a diamond, does not look like a parallel
 
 He had, for example, figures in front of him, such as these:
 
-<img class="math math-block math-drawing" src="../math/ms-124-177-stars-en.svg" alt="Two stars at different angles, each with five red points (r) and a yellow centre (y), a red pentagon (r) and a blue triangle (b)." style="display:block;width:17.333em;height:4.000em">
+<img class="math math-block" src="../math/ms-124-177-stars-en.svg" alt="Two stars at different angles, each with five red points (r) and a yellow centre (y), a red pentagon (r) and a blue triangle (b)." style="display:block;width:17.333em;height:4.000em">
 
 Asked whether he sees a red pentagon, he would say ‘yes’; asked whether he sees a yellow one: ‘no’. Similarly, he says he sees a blue triangle, but no red one. – When his attention was drawn to it, he might say something like: “Yes, now I see it; I hadn’t considered the stars in that way.” And so it might also seem to him that one cannot separate the colours in the star because one cannot separate the shapes.
 

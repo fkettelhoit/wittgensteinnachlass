@@ -16,10 +16,9 @@
 span.fac
 span.series-number
 
-# Text-critical markup: sub- and superscripts, overlines, dots over letters and doubt marks.
+# Text-critical markup: sub- and superscripts, dots over letters and doubt marks.
 sub
 sup
-span.barover
 span.dot-over
 # A doubt mark (wavy underline). Agreed with the maintainer as a stopgap: it goes again once
 # doubt marks have their own Markdown notation.
@@ -27,11 +26,8 @@ span.doubt
 
 # Formulas, rendered from LaTeX to SVG by the parser.
 img.math.math-inline                 src alt style
-img.math.math-inline.math-stacked    src alt style
-img.math.math-inline.math-drawing    src alt style
 img.math.math-block                  src alt style
 img.math.math-block.math-display     src alt style
-img.math.math-block.math-drawing     src alt style
 img.math.math-block-part             src alt style
 
 # Drawings inside a line of text (drawings on their own line are markdown images).

@@ -25,7 +25,7 @@ Wir denken gleich an einen analogen Fall der Geometrie: “Zwei halbe Drehungen 
 
 [Figuren]
 
-<img class="math math-block math-drawing" src="../math/ts-222-136-turns.svg" alt="I. Zwei halbe Drehungen im Kreis. II. Zwei parallele Halbkreise." style="display:block;width:12.800em;height:5.250em">
+<img class="math math-block" src="../math/ts-222-136-turns.svg" alt="I. Zwei halbe Drehungen im Kreis. II. Zwei parallele Halbkreise." style="display:block;width:12.800em;height:5.250em">
 
 Es kommt eben darauf an, wie wir sie addieren (hintereinander geschaltet, oder nebeneinander).
 

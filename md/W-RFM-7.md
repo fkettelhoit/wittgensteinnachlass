@@ -1060,7 +1060,7 @@ Ein unentschiedener Satz der Mathematik ist etwas, was weder als Regel, noch als
 
 ### [Ms-124](/ms-124/#135.3) <span class="fac">[135\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/135.webp)</span>
 
-Denke Dir den <img class="math math-inline math-stacked" src="../math/124,135-1.svg" alt="\lim\limits&#95;{n→∞}\;\varphi n=ℓ" style="width:5.044em;height:1.435em;vertical-align:-0.640em;margin:-0.000em 0 -0.069em"> als eine Eigenschaft eines Musikstücks (etwa). Aber natürlich nicht _so_ daß das Stück endlos weiterliefe, sondern als eine dem Ohr erkennbare Eigenschaft (gleichsam _algebraische_ Eigenschaft) des Stückes.
+Denke Dir den <img class="math math-inline" src="../math/124,135-1.svg" alt="\lim\limits&#95;{n→∞}\;\varphi n=ℓ" style="width:5.044em;height:1.435em;vertical-align:-0.640em;margin:-0.000em 0 -0.069em"> als eine Eigenschaft eines Musikstücks (etwa). Aber natürlich nicht _so_ daß das Stück endlos weiterliefe, sondern als eine dem Ohr erkennbare Eigenschaft (gleichsam _algebraische_ Eigenschaft) des Stückes.
 
 ### [Ms-124](/ms-124/#137.2) <span class="fac">[137\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/137.webp)</span>
 
@@ -1100,7 +1100,7 @@ Man sagt freilich “das liegt alles schon in unserm Begriff” von der Regel, z
 
 ### [Ms-124](/ms-124/#140.4+141.1) <span class="fac">[140\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/140.webp),[141\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-124/141.webp)</span>
 
-Die Zahl ist, wie Frege sagt, eine Eigenschaft eines Begriffs – – aber in der Mathematik ist sie ein Merkmal eines mathematischen Begriffs. <img class="math math-inline math-stacked" src="../math/124,141-1.svg" alt="{ℵ}&#95;{o}" style="width:1.060em;height:0.888em;vertical-align:-0.158em"> ist ein _Merkmal_ des Begriffs (der) Kardinalzahl; & die _Eigenschaft_ einer Technik. <img class="math math-inline math-stacked" src="../math/124,141-2.svg" alt="{2}^{{ℵ}&#95;{o}}" style="width:1.333em;height:0.882em;vertical-align:-0.003em"> ist ein Merkmal des Begriffs des unendlichen Dezimalbruchs, aber wovon ist diese Zahl eine Eigenschaft? D.h.: von welcher Art von Begriff kann man sie empirisch aussagen?
+Die Zahl ist, wie Frege sagt, eine Eigenschaft eines Begriffs – – aber in der Mathematik ist sie ein Merkmal eines mathematischen Begriffs. <img class="math math-inline" src="../math/124,141-1.svg" alt="{ℵ}&#95;{o}" style="width:1.060em;height:0.888em;vertical-align:-0.158em"> ist ein _Merkmal_ des Begriffs (der) Kardinalzahl; & die _Eigenschaft_ einer Technik. <img class="math math-inline" src="../math/124,141-2.svg" alt="{2}^{{ℵ}&#95;{o}}" style="width:1.333em;height:0.882em;vertical-align:-0.003em"> ist ein Merkmal des Begriffs des unendlichen Dezimalbruchs, aber wovon ist diese Zahl eine Eigenschaft? D.h.: von welcher Art von Begriff kann man sie empirisch aussagen?
 
 ---
 
@@ -1515,7 +1515,7 @@ Erinnere Dich dran, daß ein Rhombus, als Raute angesehen, nicht wie ein Paralle
 
 Er hatte z.B. Figuren vor sich, wie diese
 
-<img class="math math-block math-drawing" src="../math/ms-124-177-stars.svg" alt="Zwei verschieden gedrehte Sterne mit je fünf roten Spitzen (r) und gelber Mitte (g), ein rotes Fünfeck (r) und ein blaues Dreieck (b)." style="display:block;width:17.333em;height:4.000em">
+<img class="math math-block" src="../math/ms-124-177-stars.svg" alt="Zwei verschieden gedrehte Sterne mit je fünf roten Spitzen (r) und gelber Mitte (g), ein rotes Fünfeck (r) und ein blaues Dreieck (b)." style="display:block;width:17.333em;height:4.000em">
 
 Gefragt, ob er ein rotes Fünfeck sieht & würde er ‘ja’ sagen; gefragt ob er ein gelbes sieht: ‘nein’. Ebenso sagt er er sehe ein blaues Dreieck, aber kein rotes. – Aufmerksam gemacht sagte er etwa: “Ja, jetzt seh ich's; ich hatte die Sterne nicht so aufgefaßt.” Und so könnte es ihm auch vorkommen, man könne die Farben im Stern nicht trennen, weil man die Formen nicht trennen kann.
 

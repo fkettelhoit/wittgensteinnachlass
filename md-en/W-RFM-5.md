@@ -302,7 +302,7 @@ Approximately: It is in the _law_ of this series not to contain any figure … F
 
 ### [Ms-126](/ms-126/#68.2+69.1) <span class="fac">[68\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/68.webp),[69\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/69.webp)</span>
 
-‘But surely all terms of the series from the <img class="math math-inline math-stacked" src="../math/126,68-1-en.svg" alt="{1}^{\text{st}}" style="width:1.113em;height:0.805em;vertical-align:-0.003em"> to the <img class="math math-inline math-stacked" src="../math/126,68-2-en.svg" alt="{1000}^{\text{th}}" style="width:2.725em;height:0.954em;vertical-align:-0.020em">, up to the 10¹⁰th, and so on, are determined; so surely _all_ terms are determined.’ That is correct, if it is to mean that it is not the case that (<span class="doubt">say</span>) the so-and-so-th term is _not_ determined. But you see that _this_ gives you no indication as to whether a figure will appear in the series (if it has not appeared by that point). _So we see_ that we are using a misleading _picture_.
+‘But surely all terms of the series from the <img class="math math-inline" src="../math/126,68-1-en.svg" alt="{1}^{\text{st}}" style="width:1.113em;height:0.805em;vertical-align:-0.003em"> to the <img class="math math-inline" src="../math/126,68-2-en.svg" alt="{1000}^{\text{th}}" style="width:2.725em;height:0.954em;vertical-align:-0.020em">, up to the 10¹⁰th, and so on, are determined; so surely _all_ terms are determined.’ That is correct, if it is to mean that it is not the case that (<span class="doubt">say</span>) the so-and-so-th term is _not_ determined. But you see that _this_ gives you no indication as to whether a figure will appear in the series (if it has not appeared by that point). _So we see_ that we are using a misleading _picture_.
 
 ### [Ms-126](/ms-126/#69.2) <span class="fac">[69\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-126/69.webp)</span>
 
@@ -772,7 +772,7 @@ But the line is a _law_ of progression.*
 
 ### [Ms-127](/ms-127/#17.2) <span class="fac">[17\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/17.webp)</span>
 
-The concepts of the limit & continuity, as they are <span class="doubt">introduced</span> today, implicitly depend on the concept of _proof_. For we say <img class="math math-inline math-stacked" src="../math/127,17-1.svg" alt="\lim\limits&#95;{x→∞}\;f(x)=ℓ" style="width:5.571em;height:1.444em;vertical-align:-0.640em;margin:-0.000em 0 -0.071em"> when it can be _proven_ that … That is to say, we use concepts that are infinitely more difficult to grasp than those we openly present.
+The concepts of the limit & continuity, as they are <span class="doubt">introduced</span> today, implicitly depend on the concept of _proof_. For we say <img class="math math-inline" src="../math/127,17-1.svg" alt="\lim\limits&#95;{x→∞}\;f(x)=ℓ" style="width:5.571em;height:1.444em;vertical-align:-0.640em;margin:-0.000em 0 -0.071em"> when it can be _proven_ that … That is to say, we use concepts that are infinitely more difficult to grasp than those we openly present.
 
 ### [Ms-127](/ms-127/#20.2+21.1+21.2+22.1) <span class="fac">[20\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/20.webp),[21\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/21.webp),[21\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/21.webp),[22\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/22.webp)</span>
 
@@ -881,7 +881,7 @@ Compare the two forms of explanation:
 “We say <img class="math math-inline" src="../math/127,43-1.svg" alt="\lim\limits&#95;{x\to\infty}\Phi(x)=L" style="width:5.907em;height:1.437em;vertical-align:-0.640em;margin:-0.000em 0 -0.071em">,\
 _if it can be shown_ that ‥‥”, &
 
-“<img class="math math-inline math-stacked" src="../math/127,43-2.svg" alt="\lim\limits&#95;{n→∞}\;\Phi(n)=L" style="width:6.281em;height:1.435em;vertical-align:-0.640em;margin:-0.000em 0 -0.069em"> means:\
+“<img class="math math-inline" src="../math/127,43-2.svg" alt="\lim\limits&#95;{n→∞}\;\Phi(n)=L" style="width:6.281em;height:1.435em;vertical-align:-0.640em;margin:-0.000em 0 -0.069em"> means:\
 _for every_ ε _there is_ a δ‥‥”
 
 ### [Ms-127](/ms-127/#57.4+58.1+58.2+59.1) <span class="fac">[57\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/57.webp),[58\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/58.webp),[58\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/58.webp),[59\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-127/59.webp)</span>

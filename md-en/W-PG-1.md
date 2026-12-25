@@ -1446,7 +1446,7 @@ Something is a sentence only in a language. Understanding a sentence means under
 
 ### [Ms-114](/ms-114/#94r.3) <span class="fac">[94r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/94r.webp)</span>
 
-“Go in the direction in which the arrow points.” “Go 100 times as far as the arrow is long.” “Take as many steps as I draw arrows.” “Copy this arrow.” “Come at the time indicated by this arrow if it is the hour hand of a clock.” The same arrow could stand for each of these commands. ↑ in contrast to ↗ is a different sign from <img class="math math-inline math-drawing" src="../math/ms-114-94r-up-15.svg" alt="↑" style="width:0.600em;height:0.950em;vertical-align:-0.225em"> in contrast to <img class="math math-inline math-drawing" src="../math/ms-114-94r-up-30.svg" alt="↑ (2×)" style="width:0.600em;height:1.700em;vertical-align:-0.600em">.
+“Go in the direction in which the arrow points.” “Go 100 times as far as the arrow is long.” “Take as many steps as I draw arrows.” “Copy this arrow.” “Come at the time indicated by this arrow if it is the hour hand of a clock.” The same arrow could stand for each of these commands. ↑ in contrast to ↗ is a different sign from <img class="math math-inline" src="../math/ms-114-94r-up-15.svg" alt="↑" style="width:0.600em;height:0.950em;vertical-align:-0.225em"> in contrast to <img class="math math-inline" src="../math/ms-114-94r-up-30.svg" alt="↑ (2×)" style="width:0.600em;height:1.700em;vertical-align:-0.600em">.
 
 ### [Ms-114](/ms-114/#94v.1) <span class="fac">[94v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-114/94v.webp)</span>
 
@@ -2533,7 +2533,7 @@ A problem _analogous_ to a philosophical one, or a disquietude, might arise, say
 
 Let us again imagine a language consisting of commands. One is to be able to direct a person’s movements with it; the commands consist of an indication of length combined with the words “forwards”, “backwards”, “right”, “left” & the words “quickly” & “slowly”. One could of course replace all those commands that one will actually use by independent signs. Someone could first learn these signals as abbreviations of the sentences of that first language, also translate them back into it before obeying them, but later act directly on the signals. – One could then speak of two languages & call the first more pictorial than the second. For one would not say that from a series of such signals alone I can _derive_ a picture of the movement of the person who followed them, unless what one would call a general rule for translating into the drawing is added to the signals. We would not say: the figure
 
-<img class="math math-block math-drawing" src="../math/ms-114-119v-abbcd.svg" alt="↑→→↓←" style="display:block;width:3.900em;height:2.300em">
+<img class="math math-block" src="../math/ms-114-119v-abbcd.svg" alt="↑→→↓←" style="display:block;width:3.900em;height:2.300em">
 
 can be _derived_ from the sign abbcd; but rather from abbcd and the table
 

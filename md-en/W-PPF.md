@@ -627,7 +627,7 @@ Hold a drawing of a head upside down & you cannot recognize the expression of th
 
 ### [Ms-144](/ms-144/#28v.1) <span class="fac">[28v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-144/28v.webp)</span>
 
-Figure a) <img class="graphic graphic-inline" src="../graphics/144,28v-1.svg" alt="" style="width:1.431em;height:2.279em;vertical-align:-0.640em;margin:-0.309em 0 -0.249em"> is the reversal of figure b) <img class="graphic graphic-inline" src="../graphics/144,28v-2.svg" alt="" style="width:1.431em;height:2.279em;vertical-align:-0.640em;margin:-0.309em 0 -0.249em">, as figure c) <img class="math math-inline math-drawing" src="../math/144,28v-1-en.svg" alt="“Joy” in mirror writing, boxed" style="width:1.635em;height:1.175em;vertical-align:-0.383em"> is the reversal of d) <img class="math math-inline math-drawing" src="../math/144,28v-2-en.svg" alt="Joy, boxed" style="width:1.635em;height:1.175em;vertical-align:-0.383em">. But the difference between my impressions of c & d is of a different kind – I would like to say – from that between my impressions of a & b. (For example, d looks neater than c. Compare a remark by Lewis Carroll.) d is easy to copy, c difficult.
+Figure a) <img class="graphic graphic-inline" src="../graphics/144,28v-1.svg" alt="" style="width:1.431em;height:2.279em;vertical-align:-0.640em;margin:-0.309em 0 -0.249em"> is the reversal of figure b) <img class="graphic graphic-inline" src="../graphics/144,28v-2.svg" alt="" style="width:1.431em;height:2.279em;vertical-align:-0.640em;margin:-0.309em 0 -0.249em">, as figure c) <img class="math math-inline" src="../math/144,28v-1-en.svg" alt="“Joy” in mirror writing, boxed" style="width:1.635em;height:1.175em;vertical-align:-0.383em"> is the reversal of d) <img class="math math-inline" src="../math/144,28v-2-en.svg" alt="Joy, boxed" style="width:1.635em;height:1.175em;vertical-align:-0.383em">. But the difference between my impressions of c & d is of a different kind – I would like to say – from that between my impressions of a & b. (For example, d looks neater than c. Compare a remark by Lewis Carroll.) d is easy to copy, c difficult.
 
 ### [Ms-144](/ms-144/#28v.2) <span class="fac">[28v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-144/28v.webp)</span>
 
@@ -849,7 +849,7 @@ The duck-rabbit. One wonders: How is it possible that the eye, this _point_, gaz
 
 ### [Ms-144](/ms-144/#34v.3) <span class="fac">[34v\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-144/34v.webp)</span>
 
-“I see it now as a…” goes together with “I try to see it as a…” or “I cannot yet see it as a…”. But you cannot try to see the conventional picture of a lion _as this_, just as I cannot try to see <img class="math math-inline math-drawing" src="../math/144,34v-1.svg" alt="Ŧ (F with its mirror image)" style="width:0.777em;height:0.720em;vertical-align:-0.020em"> as this letter. (But I can try to see it as a gallows, for example.)
+“I see it now as a…” goes together with “I try to see it as a…” or “I cannot yet see it as a…”. But you cannot try to see the conventional picture of a lion _as this_, just as I cannot try to see <img class="math math-inline" src="../math/144,34v-1.svg" alt="Ŧ (F with its mirror image)" style="width:0.777em;height:0.720em;vertical-align:-0.020em"> as this letter. (But I can try to see it as a gallows, for example.)
 
 
 
@@ -989,7 +989,7 @@ When someone feels the seriousness of a melody, what does he perceive? – Nothi
 
 ### [Ms-144](/ms-144/#36r.2) <span class="fac">[36r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-144/36r.webp)</span>
 
-Of any written character – this one, for example <img class="math math-inline math-drawing" src="../math/144,36r-1.svg" alt="𝖄" style="width:0.766em;height:0.737em;vertical-align:-0.047em"> – I can imagine that it is a letter of some foreign alphabet written with perfect correctness. Or, it is a poorly written one; & in this case, poorly written in one way or another: e.g., hastily, or in a typically childishly awkward way, or bureaucratically ornate. It could deviate from the correctly written one in various ways. – And depending on the fiction with which I surround it, I can see it in different aspects. And here there is a close kinship with ‘experiencing the meaning of a word’.
+Of any written character – this one, for example <img class="math math-inline" src="../math/144,36r-1.svg" alt="𝖄" style="width:0.766em;height:0.737em;vertical-align:-0.047em"> – I can imagine that it is a letter of some foreign alphabet written with perfect correctness. Or, it is a poorly written one; & in this case, poorly written in one way or another: e.g., hastily, or in a typically childishly awkward way, or bureaucratically ornate. It could deviate from the correctly written one in various ways. – And depending on the fiction with which I surround it, I can see it in different aspects. And here there is a close kinship with ‘experiencing the meaning of a word’.
 
 ### [Ms-144](/ms-144/#36v.2) <span class="fac">[36v\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-144/36v.webp)</span>
 

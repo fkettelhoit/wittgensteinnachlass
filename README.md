@@ -100,10 +100,10 @@ The HTML that may appear is closed: `tools/html-whitelist.txt` lists every allow
 
 - `<span class="fac">` — the facsimile link(s) in a remark heading.
 - `<span class="series-number">N</span>` — remark or section numbers. The first one in a remark typically marks the remark's position in a numbered series or published work.
-- `<img class="math …">` — formulas (see above): `math-inline` (optionally `math-stacked` or `math-drawing`), `math-block` (optionally `math-display` or `math-drawing`), and `math-block-part` for the pieces of a long formula broken over several lines.
+- `<img class="math …">` — formulas and drawings set like them (see above): `math-inline`, `math-block` (optionally `math-display`), and `math-block-part` for the pieces of a long formula broken over several lines.
 - `<img class="graphic graphic-inline">` — a drawing within a line of text (drawings on their own line are Markdown images).
 - `<sup>text</sup>` and `<sub>text</sub>` — superscripts and subscripts.
-- `<span class="barover">text</span>` and `<span class="dot-over">text</span>` — an overline or a dot over letters, used for certain notational conventions.
+- `<span class="dot-over">text</span>` — a dot over letters, used for certain notational conventions.
 - `<span class="doubt">text</span>` — Wittgenstein's wavy underline, or the broken underline his typists used for it. It probably marks wording he wasn't satisfied with or wasn't sure of keeping. It is shown as a wavy underline, not as emphasis.
 - `<span class="pre-block-punct">text</span>` and `<span class="post-block-punct">text</span>` — punctuation marks that appear immediately before or after a block-level element (image or math block).
 - `<table class="correspondence-table">` — the correspondence table of Ts-231, with `<tr>`, `<td>`, and `<th>` elements.

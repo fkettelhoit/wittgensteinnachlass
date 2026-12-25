@@ -166,7 +166,7 @@ Just don’t let yourself be swamped with questions; just make yourself comforta
 
 ### [Ms-101](/ms-101/#24r.2+25r.1) <span class="fac">[24r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/24r.webp),[25r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/25r.webp)</span>
 
-“<img class="math math-inline math-drawing" src="../math/ms-101-24r-relation.svg" alt="φ(ψx)  φ ↔ x" style="width:2.800em;height:1.600em;vertical-align:-0.800em">”: Let us assume that we are given a function of an S.P. proposition and that we want to explain the nature of the function’s relation to the proposition by saying: The function refers directly only to the subject of the S.P. proposition and what is designated is the logical product of this relation and the S.P. propositional sign. Now if we say that, one could ask: if you can explain the proposition in this way, why do you not also explain its meaning in the analogous way? Namely, “that it is not a function of an S.P. fact but the logical product of such a fact & a function of its subject”? Must not the objection that holds against this explanation also hold against the other?
+“<img class="math math-inline" src="../math/ms-101-24r-relation.svg" alt="φ(ψx)  φ ↔ x" style="width:2.800em;height:1.600em;vertical-align:-0.800em">”: Let us assume that we are given a function of an S.P. proposition and that we want to explain the nature of the function’s relation to the proposition by saying: The function refers directly only to the subject of the S.P. proposition and what is designated is the logical product of this relation and the S.P. propositional sign. Now if we say that, one could ask: if you can explain the proposition in this way, why do you not also explain its meaning in the analogous way? Namely, “that it is not a function of an S.P. fact but the logical product of such a fact & a function of its subject”? Must not the objection that holds against this explanation also hold against the other?
 
 ### [Ms-101](/ms-101/#25r.2) <span class="fac">[25r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-101/25r.webp)</span>
 
@@ -731,7 +731,7 @@ In order to recognize the sign in the sign one must consider its use.
 
 If we wanted to express what we express by “(x).φ(x)” by putting an index in front of “φ(x)”, say like this: “Allg.φ(x)”, it would not do (we should not know what was generalized).
 
-If we wanted to indicate it by an index attached to “x”, say like this: <img class="math math-inline math-stacked" src="../math/101,59r-1.svg" alt="\varphi({x}&#95;{A})" style="width:2.579em;height:0.940em;vertical-align:-0.276em"> it would not do either (in this way we should not know the scope of the generality.).
+If we wanted to indicate it by an index attached to “x”, say like this: <img class="math math-inline" src="../math/101,59r-1.svg" alt="\varphi({x}&#95;{A})" style="width:2.579em;height:0.940em;vertical-align:-0.276em"> it would not do either (in this way we should not know the scope of the generality.).
 
 If we wanted to try putting a mark in the empty argument places, say like this: “(A,A)․ψ(A,A)”, it would not do (we could not establish the identity of the variables). All these modes of designation are inadequate _because they do not have the necessary logical properties_. None of those combinations of signs can depict the desired sense – in the way proposed.
 
@@ -1277,7 +1277,7 @@ If I now seem to assert a function of the null class, what I say is that this fu
 
 ### [Ms-102](/ms-102/#28r.2) <span class="fac">[28r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/28r.webp)</span>
 
-Is <img class="math math-inline math-stacked" src="../math/102,28r-1.svg" alt="x≠x\;.{≡}&#95;{x}.\;\varphi x" style="width:6.039em;height:0.926em;vertical-align:-0.276em"> identical with (x).~φx? Certainly!
+Is <img class="math math-inline" src="../math/102,28r-1.svg" alt="x≠x\;.{≡}&#95;{x}.\;\varphi x" style="width:6.039em;height:0.926em;vertical-align:-0.276em"> identical with (x).~φx? Certainly!
 
 ### [Ms-102](/ms-102/#28r.3) <span class="fac">[28r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/28r.webp)</span>
 
@@ -1337,7 +1337,7 @@ This image is _very_ clear and ought to lead to a solution.
 
 Projection of the picture onto reality
 
-<img class="math math-block math-drawing" src="../math/ms-102-32r-projection-en.svg" alt="a — Reality, “a” — Model (picture)" style="display:block;width:15.250em;height:4.750em">
+<img class="math math-block" src="../math/ms-102-32r-projection-en.svg" alt="a — Reality, “a” — Model (picture)" style="display:block;width:15.250em;height:4.750em">
 
 (Maxwell’s method of mechanical models)
 
@@ -2743,7 +2743,7 @@ The proposition says that it is: _like this_, and not: _like that_. It represent
 
 ### [Ms-102](/ms-102/#128r.2) <span class="fac">[128r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/128r.webp)</span>
 
-<img class="math math-block math-drawing" src="../math/ms-102-128r-negations.svg" alt="~p — p — ~p, ~q — q — ~q, ~r — r — ~r, ~s — s — ~s" style="display:block;width:9.150em;height:6.250em">
+<img class="math math-block" src="../math/ms-102-128r-negations.svg" alt="~p — p — ~p, ~q — q — ~q, ~r — r — ~r, ~s — s — ~s" style="display:block;width:9.150em;height:6.250em">
 
 The possibility of “p⌵q” when “p” is given is a possibility along a different dimension from the impossibility of “~p”.
 
@@ -2867,7 +2867,7 @@ The opposite of “p․~p” follows from all propositions; does this amount to 
 
 ### [Ms-102](/ms-102/#137r.2) <span class="fac">[137r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/137r.webp)</span>
 
-<img class="math math-block math-drawing" src="../math/ms-102-137r-positions-en.svg" alt="Contradiction  ├────○────┤  Tautology  /  ○ Proposition" style="display:block;width:18.850em;height:2.600em">
+<img class="math math-block" src="../math/ms-102-137r-positions-en.svg" alt="Contradiction  ├────○────┤  Tautology  /  ○ Proposition" style="display:block;width:18.850em;height:2.600em">
 
 ### [Ms-102](/ms-102/#137r.3) <span class="fac">[137r\[3\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-102/137r.webp)</span>
 

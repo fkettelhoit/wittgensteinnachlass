@@ -142,9 +142,9 @@ Denk' Dir diese Frage: “Kann die Partie eines Spiels damit _anfangen_, daß ei
 
 Wir sagen, wenn das & das nicht eintrifft, wir haben uns _geirrt_, eine falsche Annahme gemacht. Der Irrtum ist ein Fehler; wir werden seinetwegen getadelt, tadeln uns selbst. Vergleiche (<span class="doubt">damit</span>) folgendes: Wir bestimmen die Mitte zwischen zwei Stellen (<span class="doubt">im Raum</span>) A & B durch mehrmalige Schätzung auf _die_ Weise: wir sagen
 
-<img class="math math-block math-drawing" src="../math/ms-119-119-midpoint.svg" alt="A ─── C │ C′ ─── B" style="display:block;width:15.900em;height:2.100em">
+<img class="math math-block" src="../math/ms-119-119-midpoint.svg" alt="A ─── C │ C′ ─── B" style="display:block;width:15.900em;height:2.100em">
 
-“Ich nehme an, sie liegt bei C” & machen, mehr oder weniger nahe der Mitte, einen Punkt. – Tragen wir dann <span class="barover">AC</span> von B aus auf & erhalten C'. Dann wiederholen wir den Vorgang gegen die Mitte von <span class="barover">CC'</span> hin. – War die erste Annahme ein Irrtum? Du kannst sie so nennen – aber dieser ‘Irrtum’ wird hier nicht als Fehler behandelt.
+“Ich nehme an, sie liegt bei C” & machen, mehr oder weniger nahe der Mitte, einen Punkt. – Tragen wir dann <img class="math math-inline" src="../math/119,118-1.svg" alt="\overline{\text{AC}}" style="width:1.487em;height:1.069em;vertical-align:-0.020em"> von B aus auf & erhalten C'. Dann wiederholen wir den Vorgang gegen die Mitte von <img class="math math-inline" src="../math/119,118-2.svg" alt="\overline{\text{CC'}}" style="width:1.696em;height:1.069em;vertical-align:-0.020em"> hin. – War die erste Annahme ein Irrtum? Du kannst sie so nennen – aber dieser ‘Irrtum’ wird hier nicht als Fehler behandelt.
 
 ### [Ms-119](/ms-119/#119.2+120.1) <span class="fac">[119\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-119/119.webp),[120\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-119/120.webp)</span>
 
@@ -484,7 +484,7 @@ We identify knowing & data.
 
 ### [Ms-159](/ms-159/#31v.1) <span class="fac">[31v\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-159/31v.webp)</span> {lang="en"}
 
-<img class="math math-block math-drawing" src="../math/ms-159-31v-joined.svg" alt="Two forks meeting in a diamond. “This ↗ fits ↖ this”" style="display:block;width:9.100em;height:4.350em">
+<img class="math math-block" src="../math/ms-159-31v-joined.svg" alt="Two forks meeting in a diamond. “This ↗ fits ↖ this”" style="display:block;width:9.100em;height:4.350em">
 
 Not _every_ sequence of puzzles is beneficial. Language idles
 
@@ -494,21 +494,21 @@ Information
 
 “This colour matches this very nicely”.
 
-<img class="math math-block math-drawing" src="../math/ms-159-31v-combs.svg" alt="Two inward-facing combs, with “fits” between them." style="display:block;width:9.000em;height:3.600em">
+<img class="math math-block" src="../math/ms-159-31v-combs.svg" alt="Two inward-facing combs, with “fits” between them." style="display:block;width:9.000em;height:3.600em">
 
-<img class="math math-block math-drawing" src="../math/ms-159-31v-return.svg" alt="Both arrows return to one fork. “this ↗ fits this ⤴”" style="display:block;width:8.950em;height:4.300em">
+<img class="math math-block" src="../math/ms-159-31v-return.svg" alt="Both arrows return to one fork. “this ↗ fits this ⤴”" style="display:block;width:8.950em;height:4.300em">
 
 “Things being what they are”. ‘Can we imagine it not fitting?’
 
 ### [Ms-159](/ms-159/#32r.1) <span class="fac">[32r\[1\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-159/32r.webp)</span> {lang="en"}
 
-<img class="math math-block math-drawing" src="../math/ms-159-32r-forks.svg" alt="Two offset forks. “This ↗ does not fit ↖ this”" style="display:block;width:11.050em;height:5.150em">
+<img class="math math-block" src="../math/ms-159-32r-forks.svg" alt="Two offset forks. “This ↗ does not fit ↖ this”" style="display:block;width:11.050em;height:5.150em">
 
 How do you know whether this is a statement or a rule? Is it _meant_ as one or the other?
 
 ### [Ms-159](/ms-159/#32r.2) <span class="fac">[32r\[2\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-159/32r.webp)</span>
 
-<img class="math math-block math-drawing" src="../math/ms-159-32r-segment.svg" alt="─────┼─────   /   This ↑ fits this ↑" style="display:block;width:7.800em;height:3.450em">
+<img class="math math-block" src="../math/ms-159-32r-segment.svg" alt="─────┼─────   /   This ↑ fits this ↑" style="display:block;width:7.800em;height:3.450em">
 
 ### [Ms-159](/ms-159/#32r.4) <span class="fac">[32r\[4\]](https://cdn.wittgensteinnachlass.com/2000px/webp/Ms-159/32r.webp)</span> {lang="en"}
 
