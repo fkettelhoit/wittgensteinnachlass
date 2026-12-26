@@ -1292,6 +1292,19 @@ body.bilingual .bilingual-notes {
   background: var(--color-highlight);
 }
 
+/* The years of a marginal mark (tools/mark_reference.py) or of a search's results (js/search.js),
+   as bars over a line with a dash for each year. */
+.year-bars {
+  & svg {
+    fill: currentColor;
+  }
+
+  & .all {
+    stroke: var(--color-margin);
+    stroke-dasharray: 2 1;
+  }
+}
+
 .mark-index {
   grid-template-columns: max-content minmax(0, 1fr);
 
@@ -1546,6 +1559,11 @@ a.sigil-help {
   line-height: 1.5;
   width: 100%;
   box-sizing: border-box;
+  /* A textarea as high as its text (js/search.js where field-sizing is not supported). */
+  display: block;
+  field-sizing: content;
+  resize: none;
+  overflow: hidden;
   /* Room at the end for the "?" (.search-help). */
   padding: 0.125rem 1em 0.125rem 0;
   margin: 0 0 0.5rem 0;
@@ -1557,11 +1575,6 @@ a.sigil-help {
   &:focus {
     outline: none;
     border-bottom-color: var(--color-link);
-  }
-
-  &::-webkit-search-cancel-button,
-  &::-webkit-search-decoration {
-    appearance: none;
   }
 
   &::placeholder {
@@ -1662,10 +1675,17 @@ a.sigil-help {
   color: var(--color-margin-link);
 }
 
-/* The count of the results (or of a Nachlass Map view's remarks); right on a map. */
+/* The magnifying glass before a link to a search (tools/mark_reference.py). */
+.icon-search {
+  width: 0.7em;
+  height: 0.7em;
+  margin-right: 0.18em;
+  vertical-align: -0.05em;
+}
+
+/* The count of the results; right on a map. */
 .search-status,
-.search-nojs,
-.map-summary {
+.search-nojs {
   color: var(--color-margin);
   font-style: italic;
 }
@@ -1693,6 +1713,18 @@ body:has(.search-map:not([hidden])) {
 .search-result {
   & > div.en > p {
     color: var(--color-translation);
+  }
+
+  /* Formulas and drawings run on in the text; drawings are small, as in a snippet. */
+  & img {
+    display: inline;
+    margin: 0;
+    vertical-align: middle;
+  }
+
+  & img[src*="/graphics/"] {
+    max-height: 6rem;
+    width: auto;
   }
 
   /* The matched terms, in the covers' peach. */

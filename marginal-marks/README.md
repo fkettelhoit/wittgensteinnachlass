@@ -13,7 +13,7 @@ A single **mark** can contain several **signs**. In Ms-137, 82b[5], the strokes 
 | [tracings.tsv](tracings.tsv) | The filled outline and any red areas |
 | [fragments.tsv](fragments.tsv) | The part of a tracing to retain alongside identified signs |
 | [reading-symbols.tsv](reading-symbols.tsv) | The drawing of each symbol |
-| [reference.tsv](reference.tsv) | The accessible label and short explanation of each sign |
+| [reference.tsv](reference.tsv) | The name and the accessible label of each sign |
 
 The tables use UTF-8, tabs and no quoting. The first four share a mark `key`. Use `target` in `positions.tsv` for the remark URL, since a key can retain an earlier number. The last two tables share a sign `id`.
 
@@ -55,7 +55,7 @@ In `tracings.tsv`, `path` preserves the varying width of the strokes as a filled
 
 ## Reference and checks
 
-[The build script](../tools/marginal_marks.py) generates `/marginal-marks/` and the lists of occurrences. Each remark counts once under each identified sign. For a mark spanning several remarks, list the additional URLs in `also`. The mark appears once. Dates come from [dates.tsv](../md/dates.tsv).
+[The build script](../tools/marginal_marks.py) generates `/marginal-marks/` and the lists of occurrences. Each remark counts once under each identified sign. For a mark spanning several remarks, list the additional URLs in `also`. The mark appears once. The bars show the years from [dates.tsv](../md/dates.tsv), relative to the most frequent year of each sign. An entry links to its search on the Nachlass Map (`mark:slash`), which finds only the remarks where Reading shows the sign, so its number can be lower. The Reference V, which Reading never shows, comes last and has no search.
 
 Occurrence links lead to Reading when possible and otherwise to Genetic. Parentheses identify passages where the edition shows no separate mark.
 

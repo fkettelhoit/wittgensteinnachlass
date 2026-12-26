@@ -6,7 +6,7 @@ from pathlib import Path
 import re
 
 from marginal_marks import (ROOT, URL, VIEWS, artwork, field, headings, index_marks, load, pattern,
-                            placements)
+                            placements, reading_signs)
 from mark_anchors import document, locate
 import mark_reference as reference
 
@@ -43,7 +43,7 @@ def check_page(directory, doc, view, bilingual, marks, expected):
     return count, bodies.keys()
 
 
-def check_reference(directory, forms, refs, totals, targets):
+def check_reference(directory, forms, refs, totals, shown, targets):
     root = directory / URL.strip('/')
     page = (root / 'index.html').read_text(encoding='utf-8')
     for key in [*forms, 'other']:
@@ -52,7 +52,7 @@ def check_reference(directory, forms, refs, totals, targets):
     # Undo the document icons added by Hugo, including in single-document totals.
     page = re.sub(r'<span class="doc-link">(<a href="/(?:ms|ts)-[0-9a-z]+/">[^<]+</a>)'
                   r'<a class="doc-format [^>]+></a></span>', r'\1', page)
-    entries = [row for row in reference.page(forms, totals) if row.startswith('<dt ')]
+    entries = [row for row in reference.page(forms, totals, shown) if row.startswith('<dt ')]
     if entries != re.findall(r'<dt id="[^"]+"[^\n]*?</dd>', page):
         raise ValueError('Stale or misplaced marginal mark reference entry')
     count = 0
@@ -86,7 +86,8 @@ def check(directory):
                 if not bilingual:
                     prefix = '/genetic' if view == 'genetic' else ''
                     targets.update(f'{prefix}/{doc.lower()}/#{fragment}' for fragment in ids)
-    links = check_reference(directory, forms, refs, totals, targets)
+    shown = set().union(*reading_signs(grouped, drawings).values())
+    links = check_reference(directory, forms, refs, totals, shown, targets)
     print(f'Marginal marks: {sum(counts.values()):,} positions across four views, '
           f'{links:,} links under {len(refs)} signs.')
 

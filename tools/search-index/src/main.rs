@@ -1,10 +1,14 @@
 #[path = "../../coded.rs"]
 mod coded;
+mod dates;
+mod marks;
 mod meili;
+mod notation;
 mod orders;
 mod parse;
 mod record;
 mod slug;
+mod versions;
 
 use clap::Parser;
 use parse::Res;
@@ -45,6 +49,24 @@ struct Cli {
     /// results can't be sorted by them.
     #[arg(long, default_value = "../../site/content/map/data.json")]
     orders: PathBuf,
+
+    /// WAB's kinds of notation per remark (written by the parser), for `has:` in a search.
+    #[arg(long, default_value = "../../md/notation.tsv")]
+    notation: PathBuf,
+
+    /// The dates of the remarks (written by the parser), for the years of a search's results.
+    #[arg(long, default_value = "../../md/dates.tsv")]
+    dates: PathBuf,
+
+    /// The marks in the Reading text's margins (written by tools/marginal_marks.py, run by `make
+    /// content`), for `mark:` in a search.
+    #[arg(long, default_value = "../../site/assets/marginal-marks/signs.json")]
+    marks: PathBuf,
+
+    /// The pairs of similar remarks (written by `make similar`), with the score from which they
+    /// are versions of each other in min-score.txt beside it, for `version:` in a search.
+    #[arg(long, default_value = "../../similar/similar.tsv")]
+    similar: PathBuf,
 
     /// Extract and report only — no network calls. Prints counts and a couple of sample records.
     #[arg(long)]
@@ -108,11 +130,16 @@ fn build_records(cli: &Cli, res: &Res) -> Result<Vec<SearchRecord>, String> {
         }
     };
     let orders = orders.as_ref();
+    let notation = notation::Notation::load(&cli.notation)?;
     // Index only the home-page fragment: the documents linked from all.md, which is exactly
     // what the translate tool processes (mirrors its parse_index_order).
     let fragment = fragment_docs(&cli.md_dir)?;
-    records.extend(records_for_dir(&cli.md_dir, "de", "/{slug}/#{frag}", res, &mut ord, fragment.as_ref(), orders)?);
-    records.extend(records_for_dir(&cli.en_dir, "en", "/en/{slug}/#{frag}", res, &mut ord, fragment.as_ref(), orders)?);
+    records.extend(records_for_dir(&cli.md_dir, "de", "/{slug}/#{frag}", res, &mut ord, fragment.as_ref(), orders, &notation)?);
+    records.extend(records_for_dir(&cli.en_dir, "en", "/en/{slug}/#{frag}", res, &mut ord, fragment.as_ref(), orders, &notation)?);
+
+    dates::assign(&cli.dates, &mut records)?;
+    marks::assign(&cli.marks, &mut records)?;
+    versions::assign(&cli.similar, &mut records)?;
 
     let with_works = records.iter().filter(|r| !r.works.is_empty()).count();
 
@@ -144,6 +171,7 @@ fn records_for_dir(
     ord: &mut u32,
     only: Option<&HashSet<String>>,
     orders: Option<&orders::Orders>,
+    notation: &notation::Notation,
 ) -> Result<Vec<SearchRecord>, String> {
     let mut out = Vec::new();
     if !dir.exists() {
@@ -172,7 +200,7 @@ fn records_for_dir(
                 }
             }
             if r.content.is_empty() {
-                continue; // e.g. English section titles with no translated body
+                continue; // e.g. section titles, or a remark that is all struck out
             }
             let url = url_template
                 .replace("{slug}", &meta.doc_slug)
@@ -180,6 +208,7 @@ fn records_for_dir(
             let this_ord = *ord;
             let order = |name: &str| orders.and_then(|o| o.of(name, &meta.doc, &r.fragment));
             let (order_date, order_name, order_format) = (order("date"), order("name"), order("format"));
+            let has = notation.of(&meta.doc, &r.page_refs, &r.images);
             *ord += 1;
             out.push(SearchRecord {
                 // Meilisearch document ids allow only [a-zA-Z0-9_-]. doc_slug, fragment and
@@ -196,12 +225,17 @@ fn records_for_dir(
                 image_url: r.image_url,
                 date: r.date,
                 date_sort: r.date_sort,
+                years: None,
                 series_number: r.series_number,
                 order_date,
                 order_name,
                 order_format,
+                has,
                 content: r.content,
+                images: r.images,
                 works: r.works,
+                marks: Vec::new(),
+                versions: Vec::new(),
             });
         }
     }
@@ -368,6 +402,14 @@ fn report(records: &[SearchRecord]) {
     println!("Total records: {}", records.len());
     println!("  de: {de}   en: {en}");
     println!("  with date: {with_date}   with work: {with_works}");
+    for kind in ["maths", "logic", "music", "drawing"] {
+        let n = records.iter().filter(|r| r.language == "de" && r.has.contains(&kind)).count();
+        println!("  de has:{kind}: {n}");
+    }
+    let german = |test: fn(&SearchRecord) -> bool| records.iter().filter(|r| r.language == "de" && test(r)).count();
+    println!("  de with a year: {}", german(|r| r.years.is_some()));
+    println!("  de with a mark: {}", german(|r| !r.marks.is_empty()));
+    println!("  de version:published: {}", german(|r| !r.versions.is_empty()));
     for lang in ["de", "en"] {
         let missing: Vec<&SearchRecord> = records
             .iter()

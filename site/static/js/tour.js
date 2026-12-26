@@ -25,8 +25,7 @@
 
   // --- Steps ------------------------------------------------------------------
   // page: pathname the step lives on, or several (the first is where going back to
-  // the step loads it), e.g. a Nachlass Map view, which js/map.js switches to in
-  // place, without loading the page. target: element(s) to highlight (the highlight
+  // the step loads it). target: element(s) to highlight (the highlight
   // spans the content of all matches, e.g. a remark's margin columns and text): a
   // selector, or a function returning the elements.
   // click: advance when this is clicked ("Next" clicks it, if visible). cue:
@@ -51,7 +50,7 @@
   // The route follows the motto of the Philosophical Investigations, which quotes
   // Nestroy: search → PI → its facsimile → a later version in Ms-134 → Ms-134's
   // similar remarks → Ts-229, where many of them were reworked → back home to the
-  // Nachlass Map: the same search there, its hits on the map → the Mathematics view.
+  // Nachlass Map: the same search there, its hits on the map → the search for Mathematics.
 
   const HOME = "/"; // the German home page, which the German pages link to
   const PI = "/w-pi/";
@@ -63,16 +62,17 @@
   const RESULT = `.search-results ${RESULT_LINK}`;
   const MS134 = "/ms-134/";
   const MAP = "/map/"; // the Nachlass Map's Search view
-  const MATH = "/map/themes/math/"; // its Mathematics view (js/map.js switches to it in place)
+  const MATH = ".map-page > .map-views a[data-preset]"; // its first ready-made search, Mathematics
   const MOTTO_DOCS = ["Ts-227a", "Ts-227b", "Ms-134"]; // where the search finds the motto
-  const SIMILAR = "main > details.similar";
+  const SIMILAR = ".doc-about > details.similar"; // in the document header
   const TS229 = `${SIMILAR} > details:has(> summary a[href="/ts-229/"])`;
   const searchInput = () => document.querySelector(".search:not([hidden]) .search-input");
-  const clearSearch = () => {
+  const search = (query) => {
     const input = searchInput();
-    input.value = "";
+    input.value = query;
     input.dispatchEvent(new Event("input", { bubbles: true }));
   };
+  const clearSearch = () => search("");
 
   const steps = [
     {
@@ -102,11 +102,7 @@
       skip: () => !searchInput(),
       // Wait until the reader has typed most of the word, not just its first letter.
       done: () => /^nestr/i.test(searchInput()?.value.trim() ?? "") && document.querySelector(RESULT),
-      next: () => {
-        const input = searchInput();
-        input.value = "Nestroy";
-        input.dispatchEvent(new Event("input", { bubbles: true }));
-      },
+      next: () => search("Nestroy"),
       title: "Search",
       text: "You can also search all transcriptions at once. While you search, the rest of the home page is hidden; clear the search to bring it back.\n\nTry it: search for <strong>Nestroy</strong>.",
     },
@@ -167,27 +163,27 @@
     {
       page: MS134,
       // The page header: title, downloads, and the overview lines below them.
-      target: "main > h1, main > .doc-description, main > .lang-switcher, main > details > summary",
-      cue: `${SIMILAR} > summary > span`,
+      target: ".doc-title > h1, .doc-title > .lang-switcher, .doc-about > .doc-description, .doc-about > details > summary",
+      cue: `${SIMILAR} > summary > span:first-child`,
       done: () => document.querySelector(SIMILAR)?.open,
       next: () => (document.querySelector(SIMILAR).open = true),
       title: "Overviews",
-      text: "Every document and edited writing starts with an overview. Many of the remarks in this notebook reappear, reworked, in later typescripts.\n\nClick <strong>189 similar remarks</strong> to see where.",
+      text: "Every document and edited writing starts with an overview. Many of the remarks in this notebook reappear, reworked, in later typescripts.\n\nClick <strong>similar remarks</strong> to see where.",
     },
     {
       page: MS134,
       target: SIMILAR,
-      cue: () => (document.querySelector(TS229)?.open ? `${TS229} > summary a[href="/ts-229/"]` : `${TS229} > summary > span`),
+      cue: () => (document.querySelector(TS229)?.open ? `${TS229} > summary a[href="/ts-229/"]` : `${TS229} > summary > span:first-child`),
       click: `${TS229} > summary a[href="/ts-229/"]`,
       next: () => (document.querySelector(TS229).open = true),
       undo: () => (document.querySelector(SIMILAR).open = false),
       continues: true,
       title: "Overviews",
-      text: "Almost all of them reappear in Ts-245 and in Ts-229. The visualization for Ts-229 connects each remark in the notebook (left) to the similar one in the typescript (right): remarks from all over the notebook were gathered into a few dozen pages.\n\nOpen <strong>184 similar</strong>, then click <strong>Ts-229</strong>.",
+      text: "Almost all of them reappear in Ts-245 and in Ts-229. The visualization for Ts-229 connects each remark in the notebook (left) to the similar one in the typescript (right): remarks from all over the notebook were gathered into a few dozen pages.\n\nOpen <strong>similar</strong> before Ts-229, then click <strong>Ts-229</strong>.",
     },
     {
       page: "/ts-229/",
-      target: "body > nav, main > h1, main > .doc-description, main > .lang-switcher",
+      target: "body > nav, .doc-title > h1, .doc-title > .lang-switcher, .doc-about > .doc-description",
       click: `body > nav a[href="${HOME}"]`,
       title: "Downloads",
       text: "Every document and edited writing can be downloaded as an epub or a pdf, and every document also as a pdf of its facsimiles. The title at the top of every page takes you back to the home page.\n\nClick <strong>Wittgenstein’s Writings</strong> to go back.",
@@ -206,11 +202,7 @@
       cue: ".map-page .search-input",
       skip: () => !searchInput(),
       done: () => /^nestr/i.test(searchInput()?.value.trim() ?? "") && document.querySelector(".map-page > .map .hit"),
-      next: () => {
-        const input = searchInput();
-        input.value = "Nestroy";
-        input.dispatchEvent(new Event("input", { bubbles: true }));
-      },
+      next: () => search("Nestroy"),
       continues: true,
       title: "Nachlass Map",
       text: "The map has a search of its own, which marks its hits on the map.\n\nSearch for <strong>Nestroy</strong> again.",
@@ -232,22 +224,24 @@
     {
       page: MAP,
       target: ".map-page > .map-views",
-      click: `.map-page > .map-views a[href="${MATH}"]`,
+      click: MATH,
+      skip: () => !searchInput(),
       title: "Themes",
-      text: "Besides a search, the map can mark where a theme was worked on, all published remarks, or the remarks of one edited writing.\n\nClick <strong>Mathematics</strong>.",
+      text: "Some searches are ready-made: they mark where a theme was worked on, which remarks were published, or where a certain mark is in the margin.\n\nClick <strong>Mathematics</strong>.",
     },
     {
-      // Also on the Search view's page: the view switches in place once loaded.
-      page: [MATH, MAP],
+      page: MAP,
       target: '.map-page > .map .d[data-doc="Ms-122"]',
       boxes: ".d",
+      skip: () => !searchInput(),
+      undo: () => search("Nestroy"),
       continues: true,
       title: "Themes",
-      text: "Here a block is darker the more its remark, and the remarks around it, are about mathematics. Ms-122 (<strong>122</strong>), a notebook from 1939–40, is almost all mathematics. Hovering over a block shows its page and the terms that mark it; clicking it opens the remark.\n\nClick <strong>Next</strong> to finish the tour.",
+      text: "The search box now has the words that mark a remark as mathematics; you can change them. Those remarks are the dark blocks, and the peach is strongest where most of them lie close together. Ms-122 (<strong>122</strong>), a notebook from 1939–40, is almost all mathematics. Clicking a block opens its remark.\n\nClick <strong>Next</strong> to finish the tour.",
     },
     {
       // Back up to the page's title, the way home.
-      page: [MATH, MAP],
+      page: MAP,
       final: true,
       target: ".map-page > nav",
       title: "That’s the Tour!",
@@ -595,7 +589,7 @@
     if (e.altKey || e.ctrlKey || e.metaKey || e.shiftKey) return;
     const field = e.target.closest?.("input, textarea, select, [contenteditable]");
     if (e.key === "Enter") {
-      if (e.target.closest?.("a, button, summary, textarea, select, [contenteditable]")) return;
+      if (e.target.closest?.("a, button, summary, textarea:not(.search-input), select, [contenteditable]")) return;
       $(".tour-next").click();
     } else if (e.key === "ArrowRight" && !field) $(".tour-next").click();
     else if (e.key === "ArrowLeft" && !field) back();

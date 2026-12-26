@@ -9,7 +9,7 @@
 //! requests that are safe to repeat are re-sent with backoff, and the whole build-then-swap run
 //! is retried, which is safe because every run rebuilds the build index from scratch.
 
-use crate::record::SearchRecord;
+use crate::record::{SearchRecord, IMAGE_MARK, IMAGE_MARKS};
 use reqwest::blocking::Client;
 use reqwest::StatusCode;
 use serde_json::{json, Value};
@@ -217,9 +217,13 @@ fn task_uid(v: &Value) -> Result<u64, String> {
 fn settings() -> Value {
     json!({
         "searchableAttributes": ["content", "page_refs", "doc"],
-        // `works.code` (nested) is filterable so results can later be restricted to published
-        // works (`works.code EXISTS`) or a specific work (`works.code = "W-RFM"`); no UI yet.
-        "filterableAttributes": ["language", "doctype", "doc", "doc_slug", "date_sort", "works.code"],
+        // `has:` in a search filters by `has`, `mark:` by `marks`, `version:` by `versions`, `in:`
+        // by `doctype`, `doc`, `page_refs` and `works.page` (site/static/js/search-query.js).
+        // `years` is for the chart of the results (site/static/js/search.js).
+        "filterableAttributes": [
+            "language", "doctype", "doc", "doc_slug", "date_sort", "works.code", "works.page",
+            "page_refs", "has", "marks", "versions", "years"
+        ],
         // The orderings of the Nachlass Map, by which the site sorts equally relevant hits
         // (`sort` comes after the relevance rules below).
         "sortableAttributes": ["date_sort", "order_date", "order_name", "order_format"],
@@ -236,12 +240,15 @@ fn settings() -> Value {
         "pagination": { "maxTotalHits": 200000 },
         // The number of documents with hits (`facets: ["doc"]`), for all of them.
         "faceting": { "maxValuesPerFacet": 1000 },
-        // Conservative stop-word list: function words can be load-bearing in a philosophy
-        // corpus ("das Wort 'ist'"), so under-stop rather than over-stop. Tunable later.
-        "stopWords": [
-            "der", "die", "das", "den", "dem", "des", "ein", "eine", "einer", "und", "oder",
-            "the", "a", "an", "and", "or", "of", "to"
-        ]
+        // No stop words: in a phrase the index would accept any word in their place, so that
+        // "nach der Regel" also found "nach einer Regel". Outside phrases, search.js leaves the
+        // most common ones out of the search.
+        "stopWords": [],
+        // The formulas and drawings in the text (`record.rs`).
+        "separatorTokens": (0..IMAGE_MARKS)
+            .filter_map(|i| char::from_u32(IMAGE_MARK + i))
+            .map(String::from)
+            .collect::<Vec<_>>()
     })
 }
 

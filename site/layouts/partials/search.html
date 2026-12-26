@@ -8,49 +8,52 @@
   map (the list by relevance first).
 
   On the home page the list is the default and the script draws the map below the results.
-  On the Nachlass Map's pages (called with dict "embedded" true by map.html) the page's own
-  map is used and is the default. The orderings are always in the order name, date, format;
-  by name is the default on the home page, by date on the Nachlass Map's pages (whose static
-  map is in date order). The line of switchers is there on every view (orderings,
-  map or bars), even without a search configured; the search itself, its languages and the
-  list only on the Search view ("on": the page's `search` param). search.js shows and hides
-  them when map.js switches views. */ -}}
+  On the Nachlass Map (called with dict "embedded" true by map.html) the page's own map is
+  used and is the default. The orderings are always in the order name, date, format; by name is
+  the default on the home page, by date on the Nachlass Map (whose static map is in date
+  order), where the orderings and the layouts are there even without a search configured. */ -}}
 {{- $embedded := and (reflect.IsMap .) (index . "embedded") -}}
-{{- $on := or (not $embedded) (index . "on") -}}
 {{- $configured := and site.Params.meilihost site.Params.meilisearchkey -}}
 {{- if or $configured $embedded }}
 {{- $map := "" }}
 {{- $documents := 0 }}
 {{- with site.GetPage "/map" }}{{ $documents = .Params.documents }}{{ with .Resources.Get "data.json" }}{{ $map = .RelPermalink }}{{ end }}{{ end }}
+{{- /* For js/search-query.js: the documents and works that a query can name, and the words
+  that a * in it can stand for (written by tools/search_words.py). */}}
+{{- $pages := slice }}
+{{- range where site.RegularPages "Section" "" }}{{ if in (slice "Ms" "Ts" "Work") .Params.doctype }}{{ $pages = $pages | append (.File.ContentBaseName | urlize) }}{{ end }}{{ end }}
 {{- $langs := and $configured (not hugo.IsProduction) }}
 {{- $default := cond $embedded "map" "list" }}
 {{- $defaultOrder := cond $embedded "date" "name" }}
 <div class="search{{ if $embedded }} search-embedded{{ end }}" hidden
      {{- if $configured }} data-host="{{ site.Params.meilihost }}" data-key="{{ site.Params.meilisearchkey }}" data-index="{{ site.Params.meiliindex }}"{{ end }}
      {{- with $map }} data-map="{{ . }}"{{ end }}
+     {{- if $configured }} data-pages="{{ delimit $pages " " }}"
+     {{- with site.GetPage "/search-syntax" }}{{ with .Resources.Get "words-de.txt" }} data-words-de="{{ .RelPermalink }}"{{ end }}{{ with .Resources.Get "words-en.txt" }} data-words-en="{{ .RelPermalink }}"{{ end }}{{ end }}{{ end }}
      {{- with $documents }} data-documents="{{ . }}"{{ end }} data-default-order="{{ $defaultOrder }}"
-     {{- if $embedded }} data-default-view="map"{{ if not $on }} data-search="off"{{ end }}{{ end }}>
+     {{- if $embedded }} data-default-view="map"{{ end }}>
   {{- if $configured }}
-  {{- /* The magnifying glass of the Nachlass Map's Search view (tools/map), shown before the
-    placeholder while the box is empty (style.css); a placeholder can only be text. */}}
+  {{- /* The magnifying glass of the Nachlass Map's list of searches (tools/map), shown before the
+    placeholder while the box is empty (style.css); a placeholder can only be text. The box
+    is a textarea so that a long query shows in full, on several lines. */}}
   <span class="search-field">
-  <input type="search" class="search-input" autocomplete="off" spellcheck="false"{{ if not $on }} hidden{{ end }}
-         aria-label="Search Wittgenstein’s writings" placeholder="Search the Nachlass…">
+  <textarea rows="1" class="search-input" autocomplete="off" spellcheck="false" enterkeyhint="search"
+            aria-label="Search Wittgenstein’s writings" placeholder="Search the Nachlass…"></textarea>
   <span class="search-field-icon" aria-hidden="true"><svg viewBox="0 0 16 16"><circle cx="6.5" cy="6.5" r="4.75" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M10 10l4.5 4.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></span>
   {{- /* A "?" in a ring at the end of the box (drawn like the magnifying glass), to the page
-    explaining the search's syntax (phrases, exclusions, OR; search-syntax.md). */}}
+    explaining the search's syntax (search-syntax.md). */}}
   <span class="search-help"><a href="/search-syntax/" title="Search syntax" aria-label="Search syntax"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.75" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="8" y="12" text-anchor="middle" fill="currentColor">?</text></svg></a></span>
   </span>
   {{- end }}
   {{- if or $langs $map }}
   {{- /* Each visible group after the first is preceded by an interpunct (style.css). */}}
   <p class="search-options">
-    {{- if $langs }}<span class="search-langs"{{ if not $on }} hidden{{ end }}><button type="button" class="switch" data-lang="de" aria-current="true">German</button> | <button type="button" class="switch" data-lang="en">English</button></span>{{ end }}
+    {{- if $langs }}<span class="search-langs"><button type="button" class="switch" data-lang="de" aria-current="true">German</button> | <button type="button" class="switch" data-lang="en">English</button></span>{{ end }}
     {{- if $map }}<span class="search-orders">
       {{- range $i, $o := slice "name" "date" "format" }}{{ if $i }} | {{ end }}<button type="button" class="switch" data-order="{{ $o }}"{{ if eq $o $defaultOrder }} aria-current="true"{{ end }}>By {{ $o }}</button>{{ end -}}
     </span>
     {{- "" }}<span class="search-views">
-      {{- if $configured }}<span class="search-list"{{ if not $on }} hidden{{ end }}><button type="button" class="switch" data-view="list"{{ if eq $default "list" }} aria-current="true"{{ end }}>As list</button> | </span>{{ end -}}
+      {{- if $configured }}<span class="search-list"><button type="button" class="switch" data-view="list"{{ if eq $default "list" }} aria-current="true"{{ end }}>As list</button> | </span>{{ end -}}
       <button type="button" class="switch" data-view="map"{{ if eq $default "map" }} aria-current="true"{{ end }}>As map</button> | <button type="button" class="switch" data-view="bars">As bars</button></span>{{ end -}}
   </p>
   {{- end }}
@@ -66,8 +69,9 @@
   <div class="search-lightboxes"></div>
   {{- end }}
 </div>
-{{- if and $configured $on }}
+{{- if $configured }}
 <noscript><p class="search-nojs">Search requires JavaScript.</p></noscript>
 {{- end }}
+<script defer src="/js/search-query.js"></script>
 <script defer src="/js/search.js"></script>
 {{- end }}

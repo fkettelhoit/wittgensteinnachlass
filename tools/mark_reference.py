@@ -5,6 +5,10 @@ import re
 
 URL = '/marginal-marks/'
 ROTATIONS = {'down': 0, 'left': 90, 'right': -90}
+# Before a link to a search, in the colour of the text around it.
+SEARCH_ICON = ('<svg class="icon-search" viewBox="0 0 16 16" aria-hidden="true">'
+               '<circle cx="6.5" cy="6.5" r="4.75" fill="none" stroke="currentColor" stroke-width="1.5"/>'
+               '<path d="M10 10l4.5 4.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>')
 
 
 def read_key(path):
@@ -24,9 +28,9 @@ def load(directory):
     shapes = read_key(directory / 'reading-symbols.tsv')
     different = entries.keys() ^ shapes.keys()
     if different or not entries:
-        raise ValueError(f'Symbols and descriptions disagree: {sorted(different)}')
+        raise ValueError(f'Symbols and names disagree: {sorted(different)}')
     for key, entry in entries.items():
-        if not entry['shape'].strip() or not entry['description'].strip():
+        if not entry['shape'].strip():
             raise ValueError(f'Missing text for {key}')
         entry.update(shapes[key])
     return entries
@@ -69,23 +73,17 @@ def svg(entry, tip='', bars=''):
             f'{ink(entry, tip, bars)}</svg>')
 
 
-def periods(years):
-    """Keep gaps and shorten the second year as in the document list."""
-    groups = []
-    for year in sorted(set(map(int, years.split()))):
-        if groups and groups[-1][-1] + 1 == year:
-            groups[-1].append(year)
-        else:
-            groups.append([year])
-    ranges = []
-    for group in groups:
-        start, end = group[0], group[-1]
-        if start == end:
-            ranges.append(str(start))
-        else:
-            last = str(end)[-2:] if start // 100 == end // 100 else str(end)
-            ranges.append(f'<bdi style="white-space:nowrap">{start}–{last}</bdi>')
-    return ', '.join(ranges)
+def chart(years, span):
+    """A bar for each year of the span, as high as its share of the sign's most frequent year
+    (as for the results of a search, site/static/js/search.js)."""
+    most = max(years.values())
+    bars = ''.join(f'M{3 * i} 16v-{max(2, round(16 * years[year] / most))}h2V16z'
+                   for i, year in enumerate(span) if years.get(year))
+    width = 3 * len(span) - 1
+    label = f'{span[0]} to {span[-1]}, most in {max(years, key=years.get)}'
+    return (f'<span class="year-bars" role="img" aria-label="{label}" title="{label}">'
+            f'<svg viewBox="0 0 {width} 16" width="{width}" height="16" aria-hidden="true">'
+            f'<path class="all" d="M0 15.5H{width}"/><path d="{bars}"/></svg></span>')
 
 
 def document_counts(row):
@@ -98,34 +96,27 @@ def document_counts(row):
     return docs
 
 
-def summary(row):
+def summary(row, span):
+    """How many remarks and documents and when, then the documents."""
     docs = document_counts(row)
     count = sum(n for _, n in docs)
-    noun = 'remark' if count == 1 else 'remarks'
-    dates = periods(row['years'])
-    if int(row['undated']):
-        dates += (', ' if dates else '') + f"{int(row['undated'])}\u00a0undated"
-
-    def link(doc):
-        # The same partial as on the homepage adds the format icon in Hugo.
-        return f'<a href="/{doc.lower()}/">{doc}</a>'
-
-    # Keep short date lists together on narrow screens. Longer ones can
-    # still wrap at a comma. A lone document uses the same roman link.
-    when = f'<span style="display:inline-block;vertical-align:top">({dates})</span>'
-    remarks = f'<a href="{URL}{row["id"]}/">{count:,} {noun}</a>'
-    if len(docs) == 1:
-        return f'<div><em>{remarks}</em> in {link(docs[0][0])} {when}</div>'
-    total = f'<div><em>{remarks} in {len(docs)}\u00a0documents</em> {when}</div>'
-    # Follow the cutoff used in the document headers by tools/add_versions.py.
+    remarks = f'{count:,} {"remark" if count == 1 else "remarks"}'
+    documents = f'{len(docs)}\u00a0{"document" if len(docs) == 1 else "documents"}'
+    first, last = min(row['years']), max(row['years'])
+    years = f'{first}' if first == last else f'{first}–{last % 100}'
+    total = (f'<div><em><a href="{URL}{row["id"]}/">{remarks}</a> in {documents}, {years}</em>\u2002'
+             f'{chart(row["years"], span)}</div>')
+    # Follow the cutoff used in the document headers by tools/add_versions.py. The same partial
+    # as on the homepage adds the format icons in Hugo.
     shown = docs if len(docs) <= 5 else docs[:4]
-    breakdown = [f'{link(doc)}\u00a0({n:,})' for doc, n in shown]
+    breakdown = [f'<a href="/{doc.lower()}/">{doc}</a>\u00a0({n:,})' for doc, n in shown]
     if len(shown) < len(docs):
         breakdown.append(f'<span style="white-space:nowrap">and {len(docs) - len(shown)} more</span>')
     return total + f'<div>{", ".join(breakdown)}</div>'
 
 
-def page(entries, totals):
+def page(entries, totals, shown):
+    """The entries, with a search on the Nachlass Map for the signs that Reading shows."""
     if totals.keys() != entries.keys():
         raise ValueError('Check the marginal mark statistics')
     yield r"""---
@@ -144,10 +135,14 @@ outputs: [HTML]
     def frequency(key):
         return sum(n for _, n in document_counts(totals[key]))
 
-    for key in sorted(entries, key=frequency, reverse=True):
+    years = set().union(*(row['years'] for row in totals.values()))
+    span = range(min(years), max(years) + 1)
+    # The Reference V, which the Reading text never shows, comes last.
+    for key in sorted(entries, key=lambda k: (k in shown, frequency(k)), reverse=True):
         entry = entries[key]
         shape = escape(entry['shape'])
-        description = re.sub(r'\b(Ms|Ts)-(?=\d)', r'\1‑', escape(entry['description']))
+        search = f'<div>{SEARCH_ICON}<em><a href="/map/?q=mark%3A{key}">mark:{key}</a></em></div>' if key in shown else (
+            '<div>Used as a reference mark, not shown in the Reading text</div>')
         yield (f'<dt id="{key}" aria-label="{shape}" style="scroll-margin-top:2rem">{svg(entry)}</dt>'
-               f'<dd>{summary(totals[key])}<div>{description}</div></dd>')
+               f'<dd>{summary(totals[key], span)}{search}</dd>')
     yield '</dl>'

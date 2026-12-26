@@ -1,32 +1,32 @@
-id	name	shape	description
-slash	Slash	Rising diagonal	Often marks a passage selected for copying or already copied. It usually rises in the left margin and falls in the right.
-double-slash	Double slash	Two parallel rising diagonals	Many passages marked with two parallel strokes in Ms-115 and Ms-130 recur in Ts-228.
-reverse	Opposing slash	Falling diagonal	The upper end points away from the text. It sometimes crosses a slash pointing towards the text.
-pointed	Dotted slash	Rising diagonal with a dot below	In Ms-125 and Ms-126 a dot sits below the diagonal.
-cross	Oblique cross	Two crossing diagonals	Occurs beside passages and diagrams. A cross alone does not establish a cancellation.
-crossed-double	Crossed pair	Two parallel diagonals crossed by a third	In Ms-124 many passages marked this way recur in Ms-129.
-grid	Grid	Two pairs of crossing diagonals	In Ts-227 a grid in the margin and a corresponding mark in the line indicate where to leave a space.
-loop-return	Looped cross	Cross with a loop on the left	Often accompanied by a ring in Ms-107.
-upright	Upright	Vertical stroke	A long stroke can mark the extent of a passage. In Ts-227a a short one often draws attention to a correction.
-dash	Dash	Horizontal stroke	In Ms-104 short horizontal strokes occur beside proposition numbers.
-plus	Upright cross	Two strokes meeting at right angles	In Ms-104 Wittgenstein associates this mark with corrections to the numbering.
-kringel	Ring	Circle	Some passages with rings in the margin of Ms-109 appear indented in Ts-211.
-tick	Check	Check mark	In Ms-109 and Ms-112 many of these passages were left out when copying.
-double-tick	Double check	Two check marks	In Ms-109 most passages with this mark were left out of Ts-211.
-v	Shouldered v	Small v with a short horizontal stroke on the right	In Ms-119 and Ms-120 it marks passages that recur in Ms-116. The short stroke to the right distinguishes it from a check.
-insertion-v	Reference V	V	In Ms-104 a V can connect a misplaced proposition number with its intended position.
-barred-v	Barred V	V with a horizontal bar	Can link an insertion to its place. On page 276 of Ms-115, one, two and three bars distinguish three cross-references.
-asterisk	Star	Six-pointed star	Matching stars can link a note or an insertion to the text.
-long-s	Long S	Elongated S	Often accompanies passages left out in a particular round of copying.
-barred-s	Barred long S	Elongated S with a horizontal bar	The horizontal stroke crosses the middle of the curve.
-small-s	Small s	Small s	Often occurs beside a slash in Ms-118 and Ms-119.
-question	Query	Question mark	Occurs beside passages, individual words, references and numbers.
-dotted-s	Dotted S	Reversed question mark	In Ts-213 the curve and dot sometimes extend over several remarks.
-wavy	Wavy line	Vertical wavy stroke	Can draw attention to wording that needs revision, as in Ms-117.
-number-point	Number point	Dot	In Ms-104 small red dots occur beside a series of proposition numbers.
-capital-a	Capital A	A	The eight examples fall into two groups of four.
-c	Open C	C	Few of the passages marked only with C in Ms-136 to Ms-138 recur in Ts-232.
-k	Forked k	k	In Ms-124 it often marks passages with close parallels in earlier notebooks.
-ll	Paired L forms	L. L.	Several passages marked this way recur in Ms-144.
-u	Plain U	U	Occurs mainly in Ts-213.
-marked-u	Marked u	u with a curved stroke above	A curved stroke above the letter distinguishes it from the plain form.
+id	name	shape
+slash	Slash	Rising diagonal
+double-slash	Double slash	Two parallel rising diagonals
+reverse	Opposing slash	Falling diagonal
+pointed	Dotted slash	Rising diagonal with a dot below
+cross	Oblique cross	Two crossing diagonals
+crossed-double	Crossed pair	Two parallel diagonals crossed by a third
+grid	Grid	Two pairs of crossing diagonals
+loop-return	Looped cross	Cross with a loop on the left
+upright	Upright	Vertical stroke
+dash	Dash	Horizontal stroke
+plus	Upright cross	Two strokes meeting at right angles
+kringel	Ring	Circle
+tick	Check	Check mark
+double-tick	Double check	Two check marks
+v	Shouldered v	Small v with a short horizontal stroke on the right
+insertion-v	Reference V	V
+barred-v	Barred V	V with a horizontal bar
+asterisk	Star	Six-pointed star
+long-s	Long S	Elongated S
+barred-s	Barred long S	Elongated S with a horizontal bar
+small-s	Small s	Small s
+question	Query	Question mark
+dotted-s	Dotted S	Reversed question mark
+wavy	Wavy line	Vertical wavy stroke
+number-point	Number point	Dot
+u	Plain U	U
+capital-a	Capital A	A
+c	Open C	C
+k	Forked k	k
+ll	Paired L forms	L. L.
+marked-u	Marked u	u with a curved stroke above

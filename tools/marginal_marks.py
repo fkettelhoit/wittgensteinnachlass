@@ -6,7 +6,7 @@ the two bilingual views uses exactly the same data as the German-only pages.
 Hugo inserts marks only in the web edition.
 """
 import argparse
-from collections import defaultdict
+from collections import Counter, defaultdict
 import csv
 from html import escape
 import json
@@ -310,8 +310,7 @@ def index_marks(grouped, drawings, labels):
                     links[url] = min(links.get(url, 2), priority)
     totals = {}
     for sign, docs in refs.items():
-        years = set()
-        undated = 0
+        years = Counter()  # a remark dated to several years counts in equal parts
         for links in docs.values():
             for url in links:
                 dates = labels[url][2]
@@ -319,13 +318,28 @@ def index_marks(grouped, drawings, labels):
                     start, end = dates
                     if not 1800 <= start <= end <= 2000:
                         raise ValueError(f'Check dates for {url}')
-                    years.update(range(start, end + 1))
-                else:
-                    undated += 1
+                    for year in range(start, end + 1):
+                        years[year] += 1 / (end - start + 1)
         ordered = sorted(docs, key=lambda doc: (-len(docs[doc]), doc))
         totals[sign] = dict(id=sign, documents=' '.join(f'{d}={len(docs[d])}' for d in ordered),
-                            years=' '.join(map(str, sorted(years))), undated=str(undated))
+                            years=years)
     return refs, totals
+
+
+def reading_signs(grouped, drawings):
+    """{remark: its signs}, as the Reading text shows them, for the search and the map.
+
+    Include signs identified in a tracing, and every remark that a mark spans.
+    """
+    signs = defaultdict(set)
+    for marks in grouped.values():
+        for m in marks:
+            if field(m, 'reading') == '-':
+                continue
+            for url in [m['target'], *m['also'].split()]:
+                signs[url].update(drawings[d][0] for _, d, _ in m['parts'] if d in drawings)
+                signs[url].update(m['contained'].split())
+    return {url: sorted(found) for url, found in signs.items() if found}
 
 
 def occurrence_page(form, docs, labels):
@@ -333,7 +347,7 @@ def occurrence_page(form, docs, labels):
     # Keep the 31 lists out of the site's RSS feed.
     yield '---\ntitle: "Marginal Marks"\nlayout: about\nbuild:\n  list: local\n---\n'
     yield (f'<p><a href="{URL}#{sign}" aria-label="Back to the reference">'
-           f'{reference.svg(form)}</a> {escape(form["description"])}</p>\n')
+           f'{reference.svg(form)}</a></p>\n')
     if any(2 in links.values() for links in docs.values()):
         yield '<p>References in parentheses point to passages where the mark is not shown separately.</p>\n'
     yield '<dl class="sigils mark-index">'
@@ -355,9 +369,10 @@ def write_pages(content, assets):
     grouped = load(drawings)
     labels = headings(grouped)
     refs, totals = index_marks(grouped, drawings, labels)
+    signs = reading_signs(grouped, drawings)
     directory = content / URL.strip('/')
     directory.mkdir(parents=True, exist_ok=True)
-    (directory / '_index.md').write_text('\n'.join(reference.page(forms, totals)) + '\n', encoding='utf-8')
+    (directory / '_index.md').write_text('\n'.join(reference.page(forms, totals, set().union(*signs.values()))) + '\n', encoding='utf-8')
     for sign, docs in refs.items():
         lines = occurrence_page(forms[sign], docs, labels)
         (directory / f'{sign}.md').write_text('\n'.join(lines) + '\n', encoding='utf-8')
@@ -370,6 +385,8 @@ def write_pages(content, assets):
                 path = dest / f'{doc.lower()}.json'
                 path.write_text(json.dumps(data, ensure_ascii=False, separators=(',', ':')) + '\n',
                                 encoding='utf-8')
+    # For `mark:` in a search (tools/search-index).
+    (assets / 'signs.json').write_text(json.dumps(signs) + '\n', encoding='utf-8')
     print(f'Marginal marks: {len(grouped)} documents, {len(forms)} signs.')
 
 

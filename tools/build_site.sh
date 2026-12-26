@@ -19,7 +19,8 @@ SITE_DIR="$SCRIPT_DIR/../site"
 SIMILAR_TSV="$SCRIPT_DIR/../similar/similar.tsv"
 SITE_CONTENT_DIR="$SITE_DIR/content"
 
-rm -rf "$SITE_DIR/public"
+# KEEP_PUBLIC: set by local_site.sh, which renders the site elsewhere.
+[ -n "${KEEP_PUBLIC:-}" ] || rm -rf "$SITE_DIR/public"
 
 # The new content, synced into site/content/ at the end.
 CONTENT_DIR="$(mktemp -d)"
@@ -180,15 +181,15 @@ fi
 
 # Create the Nachlass Map at /map (every remark as a block; see tools/map/README.md).
 # It takes a while, so it is kept in site/.map-cache/ (git-ignored) and only made anew
-# when its inputs changed: md/, similar.tsv, or the scripts that make it.
+# when its inputs changed: md/, the marginal marks, or the scripts that make it.
 MAP_CACHE="$SITE_DIR/.map-cache"
-map_inputs="$(cat "$OUTPUT_DIR"/*.md "$SIMILAR_TSV" "$SCRIPT_DIR"/map/*.py "$SCRIPT_DIR/add_versions.py" | shasum | cut -d' ' -f1)"
+map_inputs="$(cat "$OUTPUT_DIR"/*.md "$OUTPUT_DIR/notation.tsv" "$SCRIPT_DIR"/../marginal-marks/*.tsv "$SCRIPT_DIR"/map/*.py "$SCRIPT_DIR"/{add_versions,search_words,marginal_marks,mark_reference}.py | shasum | cut -d' ' -f1)"
 if [ -d "$MAP_CACHE/map" ] && [ "$(cat "$MAP_CACHE/inputs" 2>/dev/null)" = "$map_inputs" ]; then
   echo "Nachlass Map: unchanged."
 else
   rm -rf "$MAP_CACHE"
   mkdir -p "$MAP_CACHE"
-  python3 "$SCRIPT_DIR/map/map.py" "$OUTPUT_DIR" "$SIMILAR_TSV" "$MAP_CACHE"
+  python3 "$SCRIPT_DIR/map/map.py" "$OUTPUT_DIR" "$MAP_CACHE"
   echo "$map_inputs" > "$MAP_CACHE/inputs"
 fi
 cp -R "$MAP_CACHE/map" "$CONTENT_DIR/map"
@@ -234,6 +235,11 @@ if [ -f "$SEARCH_SYNTAX_SRC" ]; then
     # Drop the leading "# Search Syntax" (title comes from the layout's <h1>).
     tail -n +2 "$SEARCH_SYNTAX_SRC"
   } > "$CONTENT_DIR/search-syntax/_index.md"
+  # The words that a * in a search can stand for, loaded by js/search.js.
+  python3 "$SCRIPT_DIR/search_words.py" "$OUTPUT_DIR" > "$CONTENT_DIR/search-syntax/words-de.txt" &
+  words_de=$!
+  python3 "$SCRIPT_DIR/search_words.py" "$EN_DIR" > "$CONTENT_DIR/search-syntax/words-en.txt"
+  wait "$words_de"
 fi
 
 # Generate bilingual pages for documents with English translations

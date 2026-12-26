@@ -1,0 +1,12 @@
+{{- /* A page that moved: a theme, a work or the published remarks on the Nachlass Map, now a
+  ready-made search (tools/map). */ -}}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>{{ .Title }}</title>
+  <meta name="robots" content="noindex">
+  <meta http-equiv="refresh" content="0; url={{ .Params.to }}">
+</head>
+<body><p><a href="{{ .Params.to }}">{{ .Title }}</a></p></body>
+</html>

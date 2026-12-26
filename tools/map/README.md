@@ -3,21 +3,19 @@
 Generates the **Nachlass Map** at `/map/`: every remark of the Nachlass (all `md/Ms-*.md` and `md/Ts-*.md`) as a small block, so that one can see at a glance where in the Nachlass something occurs. Run by `tools/build_site.sh`:
 
 ```
-python3 map.py ../../md ../../similar/similar.tsv ../../site/content
+python3 map.py ../../md ../../site/content
 ```
 
 ## Output
 
-`site/content/map/`, as static Hugo pages (layout: `site/layouts/partials/map.html`, styles: `site/static/css/map.css`):
+`site/content/map/`, as a static Hugo page (layout: `site/layouts/partials/map.html`, styles: `site/static/css/map.css`):
 
-- `_index.html`: the search (`/map/`, the default view): every remark, nothing highlighted until a search marks its hits,
-- `published.html`: the published remarks (`/map/published/`),
-- `themes/<key>.html`: one page per theme (`/map/themes/<key>/`), see `themes.py`,
-- `works/<code>.html`: one page per major work, i.e. those whose covers the home page shows directly (`/map/works/<code>/`),
-- `data.json`: the orderings, the remarks' heading ids and page references, and the documents' descriptions, for the optional scripts (`map.js`, and `search.js`, which can show search results as a map),
-- `preview.svg`: the beginning of the Mathematics map (by date), for the home page.
+- `_index.html`: the map (`/map/`): every remark, nothing highlighted until a search marks its results, and the list of ready-made searches,
+- `themes/<key>.html`, `published.html`, `works/<code>.html`: the addresses that some of these searches had as pages of their own (e.g. `/map/themes/math/`, `/map/works/pi/`), which lead to them,
+- `data.json`: the orderings, the remarks' heading ids and page references, and the documents' descriptions, for the scripts (`map.js`, and `search.js`, which can show search results as a map),
+- `preview.svg`: the beginning of the map of the search for Mathematics (by date), for the home page.
 
-The pages work without JavaScript: the blocks are in date order, the ordering of the home page's "By date" list, and each block's description shows in a popover when the pointer rests on it (`data-t`, drawn by CSS), e.g. `Ms-130,1[1] · version of Ts-227a,289[3] (PI)`. With JavaScript, the search and the line of switchers (`site/layouts/partials/search.html`, put in place of `#map-search` by `map.html`; `site/static/js/search.js`) add the search on the Search view (marking its hits on the map, or as a list), the orderings by name and by format and the bars layout ("As bars": one document per line, as long as its number of remarks) on every view; `site/static/js/map.js` links each block to its remark on the document page and switches between the views in place, keeping the search.
+Without JavaScript the map shows every remark: the blocks are in date order, the ordering of the home page's "By date" list, and each block's reference shows in a popover when the pointer rests on it (`data-t`, drawn by CSS). With JavaScript, the search and the line of switchers (`site/layouts/partials/search.html`, put in place of `#map-search` by `map.html`; `site/static/js/search.js`) add the search (marking its results on the map, or as a list), the orderings by name and by format and the bars layout ("As bars": one document per line, as long as its number of remarks); `site/static/js/map.js` links each block to its remark on the document page and puts a ready-made search into the search box.
 
 ## Layout
 
@@ -25,11 +23,20 @@ Each remark is a block of 3×3 px (plus a 1 px gap). Blocks fill columns of four
 
 ## What is highlighted
 
-**Published:** remarks that appear in an edited work (their heading links to it), plus their versions: remarks connected to a published remark through similar pairs (`similar/similar.tsv`) at or above the site-wide minimum score (`similar/min-score.txt`), i.e. the pairs that the document pages link as versions. A version's value is the best product of the pair scores along such a chain, so a remark 0.7 similar to a published one counts 0.7 and one 0.5 similar to that 0.35. The shade shows the value.
+The results of a search, in two ways. This is done in the browser, for any search (`mark` in `site/static/js/search.js`), and in the same way for the home page's picture (`marked` in `map.py`).
 
-**Works:** the same, starting from one work's remarks.
+- **Peach** shows how dense the results are around a remark, compared with the densest place of the same search. Every result in the document counts, the less the further away it is (one 8 remarks away about a third). A remark that is no result counts only as far as there are results on both sides of it, so nothing shows around a lone one. If a search has only lone results, all are in full peach. There is no rule for where a stretch of results begins or ends: the peach fades where they thin out. It is a guide for the eye, not a finding: the number 8 is a choice, and the length of a dense stretch makes no difference to its strength.
+- **Dark blocks** are the results themselves, ½ + ½ · the share of results among the 5 remarks on either side. The fewer results there are, the darker they are and the wider their peach, to be found among all the remarks: up to 30 results are black on a disc of 9 px, which shrinks gradually to the usual 5 px square at 600 results.
 
-**Themes:** a remark has evidence for a theme if it contains one of the theme's terms (`themes.py`) or, for Mathematics and Logic, formal notation (LaTeX formulas and plain-text arithmetic, logical symbols). Its shade is ½ · its own evidence (0 or 1) + ½ · the share of the 5 remarks on either side (in the same document) with evidence, so a remark without a term inside a stretch about the subject is shaded too.
+## Ready-made searches
+
+A click puts the query into the search box, where it can be read and changed.
+
+**Themes** (`presets.py`) consist of the words that Wittgenstein's remarks on a subject use, and for Mathematics and Logic also of the remarks with such notation (`has:maths`, `has:logic`).
+
+**Published remarks and works** (`version:published`, `version:PI`, …; the works whose covers the home page shows directly) are the remarks that appear in an edited work, plus their versions: the remarks connected to them through pairs of similar remarks (`similar/similar.tsv`) at or above the site-wide minimum score (`similar/min-score.txt`), i.e. the pairs that the document pages link as versions, and the versions of those. The index has the works of each remark's versions (`tools/search-index/src/versions.rs`).
+
+**Marginal marks** (`mark:slash`, …) are the remarks with the mark in the margin of the Reading text, the most frequent marks first. This includes signs identified within a tracing, and every remark that a mark spans, but not marks that only the Genetic text shows or that have no place beside the text (`reading_signs` in `tools/marginal_marks.py`), so the reference at `/marginal-marks/` counts a few more for some marks. There is no search for a mark that the Reading text never shows.
 
 ## Choice of themes
 
@@ -41,4 +48,4 @@ The themes are defined structurally, without using the editors' selections, so t
 4. it is defined by a subject, not by a register or an editorial collection (e.g. not "Culture & Art"),
 5. it has a few hundred remarks or more.
 
-A term is included if its ordinary meaning is clearly about the subject; words with an everyday second meaning (Satz, Regel, weiß, gewiß, Gefühl, …) are left out. Each theme also has English terms for the documents written or dictated in English.
+A word is included if its ordinary meaning is clearly about the subject; words with an everyday second meaning (Satz, Regel, weiß, gewiß, Gefühl, …) are left out, and so are words that add hardly any remarks to those found by the others, to keep the queries short. There are also English words for the documents written or dictated in English.

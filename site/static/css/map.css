@@ -1,6 +1,6 @@
 /* The Nachlass Map (tools/map/map.py): every remark a 3×3px block, four to a 16px column. */
 
-/* Blocks shade from --map-cell (0) to --map-hit (1), the document under the pointer in peach. */
+/* The blocks: --map-cell, a search's hits up to --map-hit; the document under the pointer in peach. */
 :root {
   --map-cell: #e3e3e3;
   --map-hit: #222;
@@ -49,8 +49,8 @@ body:has(> main.map-page) {
   & .search {
     margin-top: 1rem;
 
-    /* A blank line more above the search box (the Search view). */
-    &:has(.search-input:not([hidden])) {
+    /* A blank line more above the search box. */
+    &:has(.search-input) {
       margin-top: 3rem;
     }
   }
@@ -64,38 +64,26 @@ body:has(> main.map-page) {
     margin-top: 0;
   }
 
-  & > .map-summary {
-    margin-bottom: 0;
-  }
-
   & > .map:last-child,
   & > .map:has(+ .search-end[hidden]:last-child) {
     margin-bottom: 4rem;
   }
 }
 
-/* The Search view's magnifying glass, before its label. */
-.icon-search {
-  width: 0.7em;
-  height: 0.7em;
-  margin-right: 0.18em;
-  vertical-align: -0.05em;
-}
-
-/* A theme's terms, below the map. */
-.map-terms {
-  margin-bottom: 4rem;
-
-  & p {
-    margin: 0.25rem 0 0;
-  }
+/* A marginal mark in the list of searches: as high as the capitals, on the line, over a space as
+   wide (tools/map/map.py), which has the underline of the other links. */
+.icon-mark {
+  width: 1em;
+  height: 1em;
+  margin-right: -1em;
+  vertical-align: -0.125em;
 }
 
 /* --- The blocks --- */
 
 .map {
   position: relative;
-  z-index: 0; /* the hits' layers (below) stay inside the map */
+  z-index: 0; /* the peach (below) stays inside the map */
   margin: 1.5rem 0 1rem;
   font-size: 14px;
   line-height: 16px;
@@ -186,50 +174,78 @@ body:has(> main.map-page) {
     right: 10px;
   }
 
-  /* Shades: s1 (faint) to s10 (full). */
-  & .s1 { background-color: color-mix(in srgb, var(--hit) 10%, var(--cell)); }
-  & .s2 { background-color: color-mix(in srgb, var(--hit) 20%, var(--cell)); }
-  & .s3 { background-color: color-mix(in srgb, var(--hit) 30%, var(--cell)); }
-  & .s4 { background-color: color-mix(in srgb, var(--hit) 40%, var(--cell)); }
-  & .s5 { background-color: color-mix(in srgb, var(--hit) 50%, var(--cell)); }
-  & .s6 { background-color: color-mix(in srgb, var(--hit) 60%, var(--cell)); }
-  & .s7 { background-color: color-mix(in srgb, var(--hit) 70%, var(--cell)); }
-  & .s8 { background-color: color-mix(in srgb, var(--hit) 80%, var(--cell)); }
-  & .s9 { background-color: color-mix(in srgb, var(--hit) 90%, var(--cell)); }
-  & .s10 { background-color: var(--hit); }
+  /* What a search marks (js/search.js, mark): its hits, darker (s) the more of the remarks around
+     them are hits, and peach (p) on them and on the remarks between them, stronger the denser the
+     hits are. The peach is a square behind all the blocks (z-index), so that it shows between
+     them, and the colour of the blocks that are no hits. */
+  & .s5 { --shade: 50%; }
+  & .s6 { --shade: 60%; }
+  & .s7 { --shade: 70%; }
+  & .s8 { --shade: 80%; }
+  & .s9 { --shade: 90%; }
+  & .s10 { --shade: 100%; }
+  & .p1 { --peach: 10%; }
+  & .p2 { --peach: 20%; }
+  & .p3 { --peach: 30%; }
+  & .p4 { --peach: 40%; }
+  & .p5 { --peach: 50%; }
+  & .p6 { --peach: 60%; }
+  & .p7 { --peach: 70%; }
+  & .p8 { --peach: 80%; }
+  & .p9 { --peach: 90%; }
+  & .p10 { --peach: 100%; }
 
-  /* A search hit: a peach disc (::before) over the other blocks, its block (::after) on top. */
-  & i.hit {
+  & .hit {
+    background-color: color-mix(in srgb, var(--hit) var(--shade), var(--cell));
+  }
+
+  & .near {
+    background-color: color-mix(in srgb, var(--color-highlight) var(--peach), var(--cell));
+  }
+
+  & .hit,
+  & .near {
+    --glow: color-mix(in srgb, var(--color-highlight) var(--peach), var(--color-bg));
     position: relative;
 
     &::before {
       content: "";
       position: absolute;
-      z-index: 1;
-      top: -3px;
-      left: -3px;
-      width: 9px;
-      height: 9px;
-      border-radius: 50%;
-      background: var(--color-highlight);
+      z-index: -1;
+      inset: -1px;
+      border-radius: 1px;
+      background: var(--glow);
     }
 
-    &:not(:hover)::after {
-      content: "";
-      position: absolute;
-      z-index: 2;
-      inset: 0;
-      background: var(--hit);
-    }
-
-    /* Under the pointer (::after is the popover): lifted, the block drawn on the disc. */
+    /* Under the pointer (::after is the popover): lifted, over the other blocks. */
     &:hover {
       z-index: 4;
-
-      &::before {
-        background: linear-gradient(var(--hit), var(--hit)) center / 3px 3px no-repeat, var(--color-highlight);
-      }
     }
+  }
+
+  /* If there are few hits, to find them: on a disc over the blocks around them, the wider the
+     fewer they are (--ring, 3px down to the 1px of the square above). */
+  &.few .hit::before {
+    z-index: 1;
+    inset: calc(-1 * var(--ring));
+    border-radius: calc(1.75 * var(--ring) - 0.75px);
+  }
+
+  /* Their blocks over the discs of hits beside them (under the pointer, ::after is the popover). */
+  &.few .hit:not(:hover)::after {
+    content: "";
+    position: absolute;
+    z-index: 2;
+    inset: 0;
+    background: inherit;
+  }
+
+  /* A hit under the pointer: the block on a full disc. */
+  & .hit:hover::before {
+    z-index: 1;
+    inset: -3px;
+    border-radius: 50%;
+    background: linear-gradient(var(--hit), var(--hit)) center / 3px 3px no-repeat, var(--glow);
   }
 }
 

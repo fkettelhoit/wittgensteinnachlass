@@ -16,9 +16,9 @@
 //! bilingual page reuses the German heading, so the same fragment is correct for both
 //! languages — English records only differ by the `/en/` URL prefix and the content.
 
-use crate::record::WorkLink;
+use crate::record::{Image, WorkLink, IMAGE_MARK, IMAGE_MARKS};
 use crate::slug;
-use regex::Regex;
+use regex::{Captures, Regex};
 
 /// Compiled regexes, built once and reused across every remark.
 pub struct Res {
@@ -27,7 +27,8 @@ pub struct Res {
     work_link: Regex,
     date: Regex,
     series: Regex,
-    math_inline: Regex,
+    image: Regex,
+    attribute: Regex,
     em: Regex,
     intraword_pre: Regex,
     intraword_post: Regex,
@@ -54,8 +55,10 @@ impl Res {
             date: Regex::new(r"^(\d{2})\.(\d{2})\.(\d{4})$").unwrap(),
             // Published series number, e.g. `<span class="series-number">1˙1</span>`.
             series: Regex::new(r#"<span class="series-number">(.*?)</span>"#).unwrap(),
-            // Inline math: a rendered LaTeX formula image.
-            math_inline: Regex::new(r#"<img class="math[^"]*"[^>]*>"#).unwrap(),
+            // A formula or drawing: `<img class="math …" src="../math/…" …>` or
+            // `![](../graphics/….svg)`.
+            image: Regex::new(r#"<img ([^>]*)>|!\[([^\]]*)\]\(([^)]*)\)"#).unwrap(),
+            attribute: Regex::new(r#"([a-z]+)="([^"]*)""#).unwrap(),
             // Markdown emphasis `_word_` (Wittgenstein's underlinings).
             em: Regex::new(r"_([^_]+)_").unwrap(),
             // Emphasis inside a word, `Empfindungs*begriff*` / `*Bewegungs*möglichkeit`
@@ -92,6 +95,7 @@ pub struct Remark {
     pub date_sort: Option<u64>,
     pub series_number: Option<String>,
     pub content: String,
+    pub images: Vec<Image>,
     pub works: Vec<WorkLink>,
 }
 
@@ -160,11 +164,52 @@ fn parse_date(line: &str, res: &Res) -> Option<(String, u64)> {
     Some((format!("{y}-{m}-{d}"), sort))
 }
 
-/// Strip markdown/HTML to plain searchable text (adapted from `tools/covers/parse.rs`).
-fn strip_markup(text: &str, res: &Res) -> String {
+/// An image from its tag or its Markdown, with the path the site serves it at (as in
+/// tools/sanitize_content.py).
+fn parse_image(cap: &Captures, res: &Res) -> Image {
+    let text = |s: &str| {
+        s.replace("&lt;", "<").replace("&gt;", ">").replace("&quot;", "\"").replace("&#39;", "'").replace("&amp;", "&")
+    };
+    let mut image = Image { src: String::new(), class: String::new(), style: String::new(), alt: String::new() };
+    match cap.get(1) {
+        Some(tag) => {
+            for a in res.attribute.captures_iter(tag.as_str()) {
+                match &a[1] {
+                    "src" => image.src = text(&a[2]),
+                    "class" => image.class = a[2].to_string(),
+                    "style" => image.style = a[2].to_string(),
+                    "alt" => image.alt = text(&a[2]),
+                    _ => {}
+                }
+            }
+        }
+        None => {
+            image.alt = cap[2].to_string();
+            image.src = cap[3].to_string();
+        }
+    }
+    if let Some(path) = image.src.strip_prefix("..") {
+        image.src = path.to_string();
+    }
+    image
+}
+
+/// Strip markdown/HTML to plain searchable text (adapted from `tools/covers/parse.rs`), with a
+/// character in place of each formula and drawing, which are added to `images`.
+fn strip_markup(text: &str, res: &Res, images: &mut Vec<Image>) -> String {
     let mut s = crate::coded::plain(text);
     s = res.strike.replace_all(&s, "").to_string();
-    s = res.math_inline.replace_all(&s, "").to_string();
+    s = res
+        .image
+        .replace_all(&s, |cap: &Captures| {
+            let mark = IMAGE_MARK + images.len() as u32;
+            if images.len() as u32 >= IMAGE_MARKS {
+                return String::new();
+            }
+            images.push(parse_image(cap, res));
+            char::from_u32(mark).map(String::from).unwrap_or_default()
+        })
+        .to_string();
     s = res.tag.replace_all(&s, "").to_string();
     s = s.replace("**", "");
     s = res.intraword_pre.replace_all(&s, "$1$2").to_string();
@@ -175,8 +220,9 @@ fn strip_markup(text: &str, res: &Res) -> String {
     s
 }
 
-/// Extract the optional date, optional series number, and plain-text content from a body.
-fn parse_body(lines: &[&str], res: &Res) -> (Option<String>, Option<u64>, Option<String>, String) {
+/// The optional date, optional series number, plain-text content and images of a body.
+fn parse_body(lines: &[&str], res: &Res) -> (Option<String>, Option<u64>, Option<String>, String, Vec<Image>) {
+    let mut images = Vec::new();
     let mut date = None;
     let mut date_sort = None;
     let mut series = None;
@@ -186,10 +232,6 @@ fn parse_body(lines: &[&str], res: &Res) -> (Option<String>, Option<u64>, Option
         let t = raw.trim();
 
         if t.is_empty() || t.starts_with('#') || is_horizontal_rule(t) {
-            continue;
-        }
-        // Standalone graphics/image lines carry no searchable prose.
-        if t.starts_with("![") || t.starts_with("<img") {
             continue;
         }
         // The written date appears on its own line, right after the heading.
@@ -211,7 +253,7 @@ fn parse_body(lines: &[&str], res: &Res) -> (Option<String>, Option<u64>, Option
         }
         s = res.series.replace_all(&s, "").to_string();
 
-        let stripped = strip_markup(&s, res);
+        let stripped = strip_markup(&s, res, &mut images);
         let stripped = stripped.trim();
         if stripped.is_empty() {
             continue;
@@ -223,7 +265,7 @@ fn parse_body(lines: &[&str], res: &Res) -> (Option<String>, Option<u64>, Option
     }
 
     let content = res.ws.replace_all(&buf, " ").trim().to_string();
-    (date, date_sort, series, content)
+    (date, date_sort, series, content, images)
 }
 
 /// Parse one document or English file into its remarks. Returns `None` for files with no
@@ -240,7 +282,7 @@ pub fn parse_file(content: &str, res: &Res) -> Option<(DocMeta, Vec<Remark>)> {
             continue;
         }
 
-        let (date, date_sort, series_number, content) = parse_body(&body, res);
+        let (date, date_sort, series_number, content, images) = parse_body(&body, res);
         remarks.push(Remark {
             page_refs,
             fragment,
@@ -249,6 +291,7 @@ pub fn parse_file(content: &str, res: &Res) -> Option<(DocMeta, Vec<Remark>)> {
             date_sort,
             series_number,
             content,
+            images,
             works: parse_works(&heading, res),
         });
     }
@@ -267,10 +310,11 @@ fn parse_works(heading: &str, res: &Res) -> Vec<WorkLink> {
     for cap in res.work_link.captures_iter(heading) {
         let label = cap[1].to_string();
         let url = cap[2].replace('.', "-").replace('+', "--").to_lowercase();
-        // Work-level code (for filtering) from the part slug, e.g. "/w-rfm-3/…" -> "W-RFM".
+        // The page (for filtering) and the work-level code, e.g. "/w-rfm-3/…" -> "w-rfm-3", "W-RFM".
         let slug = url.trim_start_matches('/').split('/').next().unwrap_or("");
         let code = work_code(&slug.to_uppercase());
-        out.push(WorkLink { code, label, url });
+        let page = slug.to_string();
+        out.push(WorkLink { code, page, label, url });
     }
     out
 }
@@ -348,6 +392,32 @@ Nach meinem Tod zu senden
     }
 
     #[test]
+    fn formulas_and_drawings_leave_a_mark() {
+        let res = Res::new();
+        let doc = r#"# Ms-105
+
+### <span class="fac">[4\[2\]](https://cdn/webp/Ms-105/4.webp)</span>
+
+Also <img class="math math-inline" src="../math/105,4-1.svg" alt="a &lt; b" style="width:1em">: <s>nicht <img class="math math-inline" src="../math/105,4-2.svg" alt="c"></s> so.
+
+![](../graphics/105,4.svg)
+
+### <span class="fac">[4\[3\]](https://cdn/webp/Ms-105/4.webp)</span>
+
+![](../graphics/105,4-2.svg)
+"#;
+        let (_, remarks) = parse_file(doc, &res).unwrap();
+        assert_eq!(remarks[0].content, "Also \u{e100}: so. \u{e101}");
+        let formula = &remarks[0].images[0];
+        assert_eq!((formula.src.as_str(), formula.alt.as_str()), ("/math/105,4-1.svg", "a < b"));
+        assert_eq!((formula.class.as_str(), formula.style.as_str()), ("math math-inline", "width:1em"));
+        assert_eq!(remarks[0].images[1].src, "/graphics/105,4.svg");
+        assert_eq!(remarks[0].images.len(), 2);
+        // A remark that is only a drawing is indexed too.
+        assert_eq!(remarks[1].content, "\u{e100}");
+    }
+
+    #[test]
     fn reads_labels_without_facsimile() {
         // Pages without a facsimile are plain-text labels; a remark with only such labels
         // is still indexed.
@@ -380,7 +450,8 @@ Nach meinem Tod zu senden
         let works = parse_works(heading, &res);
         assert_eq!(works.len(), 1);
         assert_eq!(works[0].label, "RFM III"); // exactly as the doc page shows it
-        assert_eq!(works[0].code, "W-RFM"); // collapsed work code, for filtering
+        assert_eq!(works[0].code, "W-RFM"); // collapsed work code
+        assert_eq!(works[0].page, "w-rfm-3"); // for filtering
         assert_eq!(works[0].url, "/w-rfm-3/#ms-122-5r-2--5v-1"); // part page, canonical heading id
     }
 

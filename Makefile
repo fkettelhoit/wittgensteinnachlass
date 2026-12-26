@@ -13,7 +13,7 @@ COVERS_FLAGS ?=
 # preview the layouts with the language controls hidden.
 ENV ?= staging
 
-.PHONY: all production staging quick serve deploy content check-fonts viz covers epub epub-reading epub-genetic pdf pdf-reading pdf-genetic graphics fix translate verify check check-html check-links check-render check-epub index similar clean
+.PHONY: all production staging quick serve local deploy content check-fonts viz covers epub epub-reading epub-genetic pdf pdf-reading pdf-genetic graphics fix translate verify check check-html check-links check-render check-epub check-search index similar clean
 
 # --- Full site builds -------------------------------------------------------
 # Both environments generate the bilingual pages. Production hides the
@@ -45,6 +45,11 @@ serve: content
 		HUGO_PARAMS_MEILISEARCHKEY="$$MEILI_SEARCH_KEY" \
 		HUGO_PARAMS_MEILIINDEX="$$MEILI_INDEX_PREFIX" \
 		hugo server -s site -e $(ENV)
+
+# The same with a search of its own instead of the live one, to try out changes to the search
+# or the texts without deploying: http://localhost:1314/ (see tools/local_site.sh).
+local:
+	tools/local_site.sh
 
 # --- Deploy -----------------------------------------------------------------
 # Production Hugo build + lftp mirror to BunnyCDN. Does NOT regenerate assets —
@@ -121,7 +126,7 @@ verify:
 # Check HTML, links between remarks, image references, work selections and assembly, and translation quality.
 # Exact reviewed pairs replace only the Git staleness check. Missing English remarks
 # are checked within translated documents. Read-only, no LLM, needs full Git history.
-check: check-html check-links
+check: check-html check-links check-search
 	cd tools/translate && cargo run --release -- check
 
 # --- Misc -------------------------------------------------------------------
@@ -148,6 +153,10 @@ check-html:
 # (`[→ 386](/ts-228/#96.5)`). Part of `make check`.
 check-links:
 	python3 tools/check_links.py
+
+# Test the search's query language (site/static/js/search-query.js). Part of `make check`.
+check-search:
+	node --test tools/search_query_test.js
 
 # Fail the build on any invalid EPUB. pandoc copies the raw HTML of the sources into the
 # EPUB's XHTML unchecked, so HTML-isms there (unclosed <img>, paragraph-spanning <s>, …)
